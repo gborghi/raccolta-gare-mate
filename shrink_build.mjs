@@ -149,5 +149,6 @@ await import("./scripts/write-redirects.mjs")       // old URLs of vanished gara
 await import("./scripts/strip-public-answers.mjs")   // quesiti.json: no answer letter in the published JSON
 await import("./scripts/make-search-meta.mjs")       // static/searchMeta.json (search: metadata / campo:valore)
 process.env.HOST = "github"; await import("./scripts/host-urls.mjs") // sitemap/robots/RSS -> GitHub base URL
+runNode("scripts/version-assets.mjs")                 // index.css/prescript.js/postscript.js?v=<hash>: no stale immutable JS/CSS on phones
 await import("./scripts/write-mirror-manifest.mjs")   // LAST: hashes of every published file
 console.log("shrink_build done")

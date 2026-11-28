@@ -89,6 +89,11 @@ build: it rebuilds `public/` from the committed `content/` and publishes to GitH
    `scripts/inject-quesito-search.mjs`, `scripts/fix-404.mjs` (base-path-independent 404),
    `robots.txt`/`.nojekyll` and, LAST, `scripts/write-mirror-manifest.mjs` →
    `public/mirror-manifest.json` (sha256 + size of every file, `source_sha` = commit built).
+   Just before the manifest, `scripts/version-assets.mjs` appends `?v=<sha256[:10]>` to the
+   `index.css` / `prescript.js` / `postscript.js` references in every HTML page. Those files keep
+   the same name on every release but Cloudflare serves `*.js`/`*.css` as `immutable` for a week:
+   without the hash a phone that visited before a deploy kept the OLD postscript.js next to the new
+   HTML, the masthead lens had no search modal to open and a tap did nothing (2026-11-28).
 2. Content link fixes are committed in `content/` (and re-applied by `preprocess.mjs`, which calls
    `scripts/fix-content-links.mjs`): lower-case `_attachments` names, `[[src_X__Qnn]]` atom links →
    `[[Quesiti/src_X#qnn|…]]`, unconverted PDFs → Google Drive (`pdf_drive_map.json`).

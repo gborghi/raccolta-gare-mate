@@ -168,6 +168,20 @@
   background: rgba(241, 247, 242, 0.12);
   border-color: rgba(241, 247, 242, 0.5);
 }
+// Touch: the glyph buttons are 35px; widen the hit area to ~43px without moving anything
+// (gap between buttons is 8.8px, so the 4px halos never overlap) and drop the 300ms tap
+// delay / double-tap-zoom heuristics that can swallow a quick tap on a phone.
+.navbar-icon {
+  position: relative;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+.navbar-icon::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 999px;
+}
 // sun/moon swap keyed off the theme attribute (no JS needed)
 .navbar-dark .navbar-moon {
   display: none;

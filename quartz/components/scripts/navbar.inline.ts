@@ -54,6 +54,28 @@ function applyLeftCollapsed() {
 applyLeftCollapsed()
 document.addEventListener("nav", applyLeftCollapsed)
 
+// Masthead lens -> search modal. The modal (and its hidden `.search-button` host) is
+// built by searchDepth.inline.ts; if the lens is tapped before that script has run
+// (slow phone, big bundle) the tap used to vanish. Now the request is remembered
+// (`__rgmSearchPending`, consumed by searchDepth once its UI exists) and, if nothing
+// opens within a moment, we fall back to the /cerca page, which carries the same
+// search. Never a dead tap.
+function openSearchFromLens() {
+  const w = window as any
+  const btn = document.querySelector(".search-button") as HTMLElement | null
+  if (btn) {
+    btn.click()
+    return
+  }
+  w.__rgmSearchPending = true
+  window.setTimeout(() => {
+    if (!w.__rgmSearchPending) return
+    w.__rgmSearchPending = false
+    const base = (document.body && document.body.dataset.basepath) || w.__basepath || ""
+    window.location.assign(`${base}/cerca`)
+  }, 2500)
+}
+
 // Wire the two masthead icon buttons to the existing Quartz controls that live in the
 // left sidebar (search modal + darkmode). We delegate on `document` — which persists
 // across SPA navigations — so a single listener keeps working without rebinding, and no
@@ -66,7 +88,7 @@ if (!(window as any).__navbarToolsBound) {
     if (!el) return
     if (el.closest(".navbar-search")) {
       e.preventDefault()
-      ;(document.querySelector(".search-button") as HTMLElement | null)?.click()
+      openSearchFromLens()
     } else if (el.closest(".navbar-dark")) {
       e.preventDefault()
       ;(document.querySelector(".darkmode") as HTMLElement | null)?.click()

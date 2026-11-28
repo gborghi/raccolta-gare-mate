@@ -398,6 +398,7 @@ function ensureUI(): void {
   })
 
   const open = () => {
+    ;(window as any).__rgmSearchPending = false
     modal.classList.add("active")
     document.documentElement.style.overflow = "hidden"
     currentPage = 0
@@ -409,6 +410,12 @@ function ensureUI(): void {
     document.documentElement.style.overflow = ""
   }
   btn.addEventListener("click", open)
+  // A lens tap that arrived before this UI existed (navbar.inline.ts) is honoured now.
+  const pendingWin = window as any
+  if (pendingWin.__rgmSearchPending) {
+    pendingWin.__rgmSearchPending = false
+    open()
+  }
   modal.addEventListener("click", (e) => {
     if (e.target === modal) close()
   })
@@ -464,4 +471,7 @@ function init(): void {
   if (!document.querySelector(".sd-button")) ensureUI()
 }
 
+// Build the UI as soon as the script runs (not only on the first "nav"), so the masthead
+// lens has something to open as early as possible.
+if (document.body) init()
 document.addEventListener("nav", init)
