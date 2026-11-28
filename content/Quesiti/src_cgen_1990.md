@@ -96,6 +96,7 @@ level: Concours Général
 **Metodo:** [[method_casework|Disjonction de cas]], [[method_conteggio|Dénombrement]], [[method_simmetria|Symétrie]]
 **Abilita:** [[skill_conteggio_sistematico|Dénombrement systématique]], [[skill_ragionamento_geometrico|Raisonnement géométrique]], [[skill_astrazione|Abstraction]], [[skill_casework_accurato|Analyse par cas soigneuse]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatoire, logique et probabilités]], [[Geometria|Géométrie]]
+**Risposta:** **(n^4+11n^2)/12** · *risposta dedotta, non ufficiale*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1nhKbZvmUSbxmq3S4Zes7ayJUhrv7gn3l/view)
 
 

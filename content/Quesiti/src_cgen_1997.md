@@ -27,6 +27,7 @@ level: Concours Général
 **Metodo:** [[method_estremalita|Extrémalité]], [[method_invarianti|Invariants]]
 **Abilita:** [[skill_lettura_attenta|Lecture attentive]], [[skill_conteggio_sistematico|Dénombrement systématique]], [[skill_astrazione|Abstraction]], [[skill_riconoscimento_pattern|Reconnaissance de motifs]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatoire, logique et probabilités]], [[Aritmetica e Teoria dei Numeri|Arithmétique et théorie des nombres]]
+**Risposta:** **1** · *risposta dedotta, non ufficiale*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1pKFVBDr_77MyLEG9kgjZwRVwwc89CZlc/view)
 
 
@@ -130,6 +131,7 @@ level: Concours Général
 **Metodo:** [[method_estremalita|Extrémalité]], [[method_trigonometria|Trigonométrie]]
 **Abilita:** [[skill_ragionamento_geometrico|Raisonnement géométrique]], [[skill_stima|Estimation]], [[skill_manipolazione_algebrica|Manipulation algébrique]]
 **Area:** [[Geometria|Géométrie]]
+**Risposta:** **√3** · *risposta dedotta, non ufficiale*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1pKFVBDr_77MyLEG9kgjZwRVwwc89CZlc/view)
 
 
