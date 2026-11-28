@@ -184,3 +184,12 @@ Il mirror su Cloudflare Pages (progetto `raccolta-gare-mate`) parte ora da qui: 
 (copia verificata di GitHub Pages contro `mirror-manifest.json` + `_headers`) e `wrangler-action pages deploy`. Segreti del repo:
 `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` (mai su pull_request). Il workflow `Deploy Cloudflare` di gborghi/Olimat (privato,
 fallisce per billing GitHub) è lasciato com'è ma è superato.
+
+## Slider di precisione e ripiego della lente (2026-11-28)
+
+Il selettore a caselle dei livelli è sostituito da uno slider cumulativo "Precisione della ricerca"
+(Rapido → Standard → Quesiti → Completo; scelta in `localStorage` chiave `rgm-search-tiers` come array
+`[0..N]`, quindi i valori salvati con le caselle restano leggibili). Su telefono parte da Standard e si
+ferma a Quesiti (Completo è troppo pesante), con avviso del peso. Se la lente non apre la modale entro
+2 s (`window.__rgmSearchPending` ancora vero) porta a `/cerca`.
+

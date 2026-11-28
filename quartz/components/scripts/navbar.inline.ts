@@ -63,17 +63,20 @@ document.addEventListener("nav", applyLeftCollapsed)
 function openSearchFromLens() {
   const w = window as any
   const btn = document.querySelector(".search-button") as HTMLElement | null
-  if (btn) {
-    btn.click()
-    return
-  }
+  // searchDepth clears the flag when the modal opens. If nothing opens within 2 s (stale
+  // cached script, slow phone, script error) go to /cerca instead of a dead tap.
   w.__rgmSearchPending = true
+  if (btn) btn.click()
   window.setTimeout(() => {
     if (!w.__rgmSearchPending) return
     w.__rgmSearchPending = false
+    if (/\/cerca(\.html)?\/?$/.test(location.pathname)) {
+      ;(document.querySelector(".cerca-searchbar input, .qtable-search") as HTMLElement | null)?.focus()
+      return
+    }
     const base = (document.body && document.body.dataset.basepath) || w.__basepath || ""
     window.location.assign(`${base}/cerca`)
-  }, 2500)
+  }, 2000)
 }
 
 // Wire the two masthead icon buttons to the existing Quartz controls that live in the
