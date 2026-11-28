@@ -176,3 +176,11 @@ all'URL del proprio host (unici file che differiscono tra GitHub e Cloudflare).
 **Regola concordata (Kepler/Plato, 2026-10-02):** finché Kepler non conferma che le PR di contenuto (#6, #8 della
 fisica) e le traduzioni sono nel vault Dropbox con diff zero, **nessuna build o deploy può eseguire `preprocess.mjs`**:
 si costruisce solo dal `content/` committato (i workflow CI non lo chiamano).
+
+## Deploy Cloudflare dai repo pubblici (dal 2026-11-28)
+
+Il mirror su Cloudflare Pages (progetto `raccolta-gare-mate`) parte ora da qui: `.github/workflows/cf-deploy.yml`
+(dopo ogni «Deploy Quartz site to GitHub Pages» riuscito su main, a mano con workflow_dispatch, e ogni 6 ore). Fa `CF_MIRROR=1 node emit-cf-files.mjs`
+(copia verificata di GitHub Pages contro `mirror-manifest.json` + `_headers`) e `wrangler-action pages deploy`. Segreti del repo:
+`CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` (mai su pull_request). Il workflow `Deploy Cloudflare` di gborghi/Olimat (privato,
+fallisce per billing GitHub) è lasciato com'è ma è superato.
