@@ -99,6 +99,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 **Metodo:** [[method_conteggio|Conteggio]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]], [[skill_modellizzazione|Modellizzazione / traduzione del testo]]
 **Area:** [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** **1449** · *risposta dedotta, non ufficiale*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1Ql9xQ-e5xytGlZTTveTqhm66M4i7szXQ/view)
 
 

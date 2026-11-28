@@ -683,6 +683,7 @@ level: 2 livello
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
 **Area:** [[Geometria]]
+**Risposta:** **72°** · *risposta dedotta, non ufficiale*
 **Fonte:** [apri PDF p.5](https://drive.google.com/file/d/1s6UyQ15nCr6Jb0xSTXHYJl6BSsatJ-nt/view)
 
 
