@@ -290,7 +290,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove 2019 mutually visible lattice points exist in the plane*
+*Prove que existem 2019 pontos da rede mutuamente visíveis no plano.*
 
 > No plano cartesiano, todos os pontos com ambas coordenadas inteiras são pintados de azul. Dois pontos azuis são ditos mutuamente visíveis se o segmento de reta que os conecta não possui outros pontos azuis. Prove que existe um conjunto de $2019$ pontos azuis que são mutuamente visíveis dois a dois.
 
@@ -316,7 +316,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Prove 2019 mutually visible lattice points exist in the plane*
+*Prove que existem 2019 pontos da rede mutuamente visíveis no plano.*
 
 > In the Cartesian plane, all points with both integer coordinates are colored blue. Two blue points are said to be *mutually visible* if the line segment connecting them contains no other blue points. Prove that there exists a set of $2019$ blue points that are pairwise mutually visible.
 

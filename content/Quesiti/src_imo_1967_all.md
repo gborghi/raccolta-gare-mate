@@ -144,7 +144,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Find all n with c_n=0 given infinitely many zero power sums*
+*Trovare tutti gli n tali che c_n=0, dato che esistono infinite somme di potenze nulle.*
 
 > Si consideri la successione $\{c_n\}$, dove
 > $$c_1 = a_1 + a_2 + \cdots + a_8,$$

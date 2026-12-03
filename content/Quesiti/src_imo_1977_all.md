@@ -144,7 +144,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Find pairs (a,b) with q^2+r=1977 for a^2+b^2 over a+b*
+*Trovare coppie (a,b) tali che q^2+r=1977 per a^2+b^2 su a+b*
 
 > Siano $a$ e $b$ interi positivi. Quando $a^2 + b^2$ viene diviso per $a + b$, il quoziente è $q$ e il resto è $r$. Trovare tutte le coppie $(a, b)$ tali che $q^2 + r = 1977$.
 

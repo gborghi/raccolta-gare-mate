@@ -190,7 +190,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Which word has more letters than the number it names?*
+*Qual palavra tem mais letras do que o número que ela nomeia?*
 
 > Quantas alternativas contêm uma palavra com mais letras que a palavra na alternativa correta?
 >
@@ -225,7 +225,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Which word has more letters than the number it names?*
+*Qual palavra tem mais letras do que o número que ela nomeia?*
 
 > Which of the following alternatives contains a word with more letters than the number named by that word?
 > 
@@ -304,7 +304,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find which number has exactly 2014 positive divisors*
+*Descubra qual número tem exatamente 2014 divisores positivos*
 
 > Para descobrir a quantidade de divisores positivos de um número inteiro positivo $n$ basta tomar sua fatoração em primos e calcular o produto dos expoentes dos primos adicionados de 1. Por exemplo, $2800 = 2^4 \cdot 5^2 \cdot 7$ possui $(4+1)(2+1)(1+1) = 5 \cdot 3 \cdot 2 = 30$ divisores positivos. Qual é o menor inteiro positivo com exatamente 2014 divisores positivos?
 >
@@ -337,7 +337,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find which number has exactly 2014 positive divisors*
+*Descubra qual número tem exatamente 2014 divisores positivos*
 
 > To find the number of positive divisors of a positive integer $n$, it suffices to take its prime factorization and compute the product of the exponents of the primes each increased by 1. For example, $2880 = 2^5 \cdot 3^2 \cdot 5 \cdot 7$ has $(5+1)(2+1)(1+1)(1+1) = 5 \cdot 3 \cdot 2 \cdot 2 = 36$ divisors. What is the least positive integer with exactly 2014 positive divisors?
 > 
@@ -537,7 +537,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find minimum cost to visit all five cities given price table*
+*Encontre o custo mínimo para visitar todas as cinco cidades, dada a tabela de preços.*
 
 > A tabela ao lado mostra o preço em reais das passagens para viagens entre duas das cidades $A$, $B$, $C$, $D$ e $E$. As linhas indicam a cidade de partida e as colunas a de chegada. Por exemplo, para ir de $A$ até $B$ precisamos gastar 3 reais. Note que o preço de ida e o preço de volta entre duas mesmas cidades podem ser diferentes. Pablo quer sair de uma dessas cidades e visitar todas as demais gastando o mínimo possível (não é necessário que ele volte para a cidade de onde partiu). Quanto Pablo irá gastar?
 >
@@ -572,7 +572,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find minimum cost to visit all five cities given price table*
+*Encontre o custo mínimo para visitar todas as cinco cidades, dada a tabela de preços.*
 
 > The table below shows the price in reais of trips between two of the five cities $A$, $B$, $C$, $D$, and $E$. The rows indicate the city of departure and the columns the city of arrival. For example, going from $A$ to $B$ costs 1 real and from $B$ to $A$ costs 2 reais. Pablo wants to visit all five cities spending the minimum possible (note that the price of the return trip to the starting city is also included). How much does Pablo need to spend?
 > 
@@ -594,7 +594,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Rectangle divided by three segments; find total area given white region areas*
+*Retângulo dividido por três segmentos; determine a área total dadas as áreas das regiões brancas*
 
 > O retângulo da figura foi repartido por meio de três segmentos em várias regiões, algumas retangulares e outras triangulares. A linha não paralela aos lados é uma diagonal e os números indicam as áreas em m$^2$ das regiões brancas em que se encontram. Qual é a área do retângulo original?
 >
@@ -628,7 +628,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Rectangle divided by three segments; find total area given white region areas*
+*Retângulo dividido por três segmentos; determine a área total dadas as áreas das regiões brancas*
 
 > The rectangle in the figure was divided by three segments into several regions, some rectangular and others triangular. One line is parallel to neither side; one is a diagonal; the numbers indicate the areas in $\text{m}^2$ of the white regions (24, 18, and 8). What is the area of the original rectangle?
 > 
@@ -817,7 +817,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count valid pieces in simplified triomino with vertices 0–5*
+*Conte peças válidas em um triominó simplificado com vértices 0–5*
 
 > O jogo de triminó simplificado é composto por peças na forma de triângulo em que cada um dos vértices possui um número de 0 a 5. Sabe-se que para qualquer peça do triminó simplificado quando se coloca o menor dos números no vértice superior os números estão em ordem crescente no sentido horário, ou seja, $X \le Y \le Z$. A peça faz parte do triminó simplificado quando $X \le Y \le Z$. Por exemplo, das quatro peças a seguir, três primeiras peças fazem parte do jogo, mas a quarta não. Existem quantas peças em um jogo de triminó simplificado?
 >
@@ -852,7 +852,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count valid pieces in simplified triomino with vertices 0–5*
+*Conte peças válidas em um triominó simplificado com vértices 0–5*
 
 > The simplified triomino game is made up of pieces in the shape of a triangle in which each of the three vertices carries a number from 0 to 5. For any piece of the triomino, the numbers at the vertices must be in strictly increasing order when read clockwise starting from the top vertex (i.e., $X \le Y \le Z$ where $X$ is the top vertex). A piece belongs to the game when $X \le Y \le Z$. Of the four sample pieces shown, the first three belong to the game but the fourth does not. How many pieces are there in a simplified triomino set?
 > 
@@ -874,7 +874,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Shortest path A to D choosing circular arc trails with given angles*
+*Caminho mais curto de A a D, escolhendo trajetórias em arco circular com ângulos dados*
 
 > Lentos e calmos, o mais jogo de corrida, possui atalhos em alguns trechos das pistas. Considere o trecho abaixo de uma das pistas. Os atalhos são sempre arcos de circunferência com centro onde seria feita a curva no trecho normal. Considerando os dados da figura, em qual circunstância ele percorre a menor distância para ir do ponto $A$ até o ponto $D$?
 >
@@ -917,7 +917,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Shortest path A to D choosing circular arc trails with given angles*
+*Caminho mais curto de A a D, escolhendo trajetórias em arco circular com ângulos dados*
 
 > In the game Lento e Calmo (Slow and Calm), a racing game, there are trails on some stretches of the tracks. The trails are always arcs of a circle with the center given in the figure. The trails are not the same as the straight stretches of the path. Given the data of the figure — trail 1 subtends an arc of $100^\circ$ and trail 2 subtends an arc of $120^\circ$ at their respective centers — in which circumstance does the player cover the shortest distance from point $A$ to point $D$?
 >
@@ -943,7 +943,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find angle x with isosceles triangles and parallel chords on a circle*
+*Encontre o ângulo x com triângulos isósceles e cordas paralelas em uma circunferência*
 
 > Considere a figura ao lado, onde os pontos de $A$ até $I$ estão sobre uma circunferência. Sabe-se que os triângulos $ABC$, $CDE$, $EFG$ e $GHI$ são isósceles, que $BC$, $DE$, $FG$ e $HI$ são segmentos paralelos e que $AB$, $CD$, $EF$ e $GH$ são segmentos paralelos. Qual a medida do ângulo $x = \angle APC$ em graus?
 >
@@ -980,7 +980,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find angle x with isosceles triangles and parallel chords on a circle*
+*Encontre o ângulo x com triângulos isósceles e cordas paralelas em uma circunferência*
 
 > Consider the figure on the right, where points $A$ through $I$ lie on a circle. It is known that triangles $ABC$, $CDE$, $EFG$, and $GHI$ are isosceles, and that segments $BC$, $DE$, $FG$, and $HI$ are parallel. What is the measure of angle $x = \angle APC$?
 > 
@@ -1320,7 +1320,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count ways to fill 2×2014 Bitonho table with 0s and 1s*
+*Conte o número de maneiras de preencher uma tabela Bitonho 2×2014 com 0s e 1s.*
 
 > Bitonho está jogando em seu celular o Super Paciência, cujo objetivo é preencher um tabuleiro $2 \times 2014$ com zeros e uns de modo que dois números vizinhos iguais em uma mesma linha impedem que se preencha também com números iguais as casas correspondentes da outra linha. Por exemplo, no desenho abaixo, os valores de $A$ e $B$ não podem ser iguais. De quantas maneiras Bitonho pode preencher um tabuleiro de Super Paciência?
 >
@@ -1357,7 +1357,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count ways to fill 2×2014 Bitonho table with 0s and 1s*
+*Conte o número de maneiras de preencher uma tabela Bitonho 2×2014 com 0s e 1s.*
 
 > Bitonho is a game of filling a $2 \times 2014$ table with zeros and ones in such a way that if two horizontally adjacent cells in the same row are equal, then the two cells of the other row in the same columns are not equal. For example, in the drawing below, cells $A$ and $B$ are not equal. In how many ways can a $2 \times 2014$ table be filled following the Bitonho rule?
 > 

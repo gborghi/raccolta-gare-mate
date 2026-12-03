@@ -60,7 +60,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum operations to mark integer n on real line starting from 0 and 1*
+*Número mínimo de operações para marcar o inteiro n na reta real, partindo de 0 e 1*
 
 > São dadas a reta real e os únicos pontos marcados $0$ e $1$. Podemos realizar quantas vezes quisermos a seguinte operação: tomamos dois pontos já marcados $a$ e $b$ e marcamos o simétrico de $a$ com relação a $b$. Seja $f(n)$ a quantidade mínima de operações necessárias para marcar na reta real o número $n$ (que é o número a uma distância $|n|$ do $0$ e está à direita de $0$ se $n > 0$ e à esquerda de $0$ se $n < 0$). Por exemplo, $f(0) = f(1) = 0$ e $f(-1) = f(2) = 1$. Encontre $f(n)$.
 
@@ -88,7 +88,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Minimum operations to mark integer n on real line starting from 0 and 1*
+*Número mínimo de operações para marcar o inteiro n na reta real, partindo de 0 e 1*
 
 > We are given the real line with only the points $0$ and $1$ marked. We may perform the following operation as many times as we wish: choose two already-marked points $a$ and $b$, and mark the reflection of $a$ across $b$. Let $f(n)$ be the minimum number of operations needed to mark the real number $n$ (which is the number at distance $|n|$ from $0$, to the right of $0$ if $n > 0$ and to the left of $0$ if $n < 0$). For example, $f(0) = f(1) = 0$ and $f(-1) = f(2) = 1$. Find $f(n)$.
 
@@ -156,7 +156,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*For every positive m there exists n_m so unit sum of n-th powers of reciprocals holds*
+*Para todo m positivo, existe n_m tal que a soma unitária das potências n-ésimas dos inversos vale.*
 
 > Prove que para todo inteiro positivo $m$, existe um inteiro positivo $n_m$ tal que para todo inteiro positivo $n \ge n_m$, existem inteiros positivos (não necessariamente distintos) $a_1, a_2, \ldots, a_n$ tais que
 > $$\frac{1}{a_1^m} + \frac{1}{a_2^m} + \cdots + \frac{1}{a_n^m} = 1.$$
@@ -186,7 +186,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*For every positive m there exists n_m so unit sum of n-th powers of reciprocals holds*
+*Para todo m positivo, existe n_m tal que a soma unitária das potências n-ésimas dos inversos vale.*
 
 > Prove that for every positive integer $m$, there exists a positive integer $n_m$ such that for every positive integer $n \ge n_m$, there exist positive integers (not necessarily distinct) $a_1, a_2, \ldots, a_n$ such that
 > $$\frac{1}{a_1^n} + \frac{1}{a_2^n} + \cdots + \frac{1}{a_n^n} = 1.$$
@@ -204,7 +204,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Partition positive integers into two or three subsets with ratio bounds*
+*Particione os inteiros positivos em dois ou três subconjuntos com limites de razão*
 
 > (a) Prove que dadas constantes $a, b$ com $1 < a < 2 < b$, não existe partição do conjunto dos inteiros positivos em dois subconjuntos $A_0, A_1$ tal que: se $j \in \{0, 1\}$ e $m, n$ pertencem a $A_j$, então $n/m < a$ ou $n/m > b$.
 >
@@ -240,7 +240,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Partition positive integers into two or three subsets with ratio bounds*
+*Particione os inteiros positivos em dois ou três subconjuntos com limites de razão*
 
 > (a) Prove that given constants $a, b$ with $1 < a < 2 < b$, there is no partition of the set of positive integers into two subsets $A_0, A_1$ such that: if $j \in \{0,1\}$ and $m, n$ belong to $A_j$, then $n/m < a$ or $n/m > b$.
 > 

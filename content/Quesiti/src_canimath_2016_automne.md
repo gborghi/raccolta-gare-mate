@@ -74,7 +74,7 @@ La logica: chi ha rotto la finestra tra quattro bambini
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Area of triangle AOF given isosceles right triangles with OA=8 cm*
+*Aire du triangle AOF, étant donné des triangles rectangles isocèles avec OA=8 cm*
 
 > Dans la figure ci-dessous, les triangles $ABO$, $BCO$, $CDO$, $DEO$ et $FEO$ sont rectangles isocèles. On suppose que $OA = 8$ cm. Déterminer l’aire de $AOF$ en cm$^2$.
 
@@ -105,7 +105,7 @@ La logica: chi ha rotto la finestra tra quattro bambini
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Area of triangle AOF given isosceles right triangles with OA=8 cm*
+*Aire du triangle AOF, étant donné des triangles rectangles isocèles avec OA=8 cm*
 
 > In the figure below, the triangles $ABO$, $BCO$, $CDO$, $DEO$ and $FEO$ are isosceles right triangles. We are given that $OA = 8$ cm. Determine the area of triangle $AOF$ in cm$^2$.
 
@@ -216,7 +216,7 @@ La logica: chi ha rotto la finestra tra quattro bambini
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find all balanced four-digit palindromes that are sums of two four-digit palindromes*
+*Trouver tous les palindromes à quatre chiffres équilibrés qui sont des sommes de deux palindromes à quatre chiffres.*
 
 > Un palindrome est un nombre dont l’écriture décimale ne change pas si on inverse l’ordre des chiffres. Par exemple, 3773 est un palindrome. Un nombre à quatre chiffres $abcd$ est dit équilibré si $a + b = c + d$ (par exemple, 2736 est équilibré). Déterminer tous les nombres équilibrés à quatre chiffres qui sont somme de deux palindromes à quatre chiffres.
 >
@@ -247,7 +247,7 @@ La logica: chi ha rotto la finestra tra quattro bambini
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find all balanced four-digit palindromes that are sums of two four-digit palindromes*
+*Trouver tous les palindromes à quatre chiffres équilibrés qui sont des sommes de deux palindromes à quatre chiffres.*
 
 > A palindrome is a number whose decimal representation does not change when the digits are reversed. For example, 3773 is a palindrome. A number $\overline{abcd}$ is called *balanced* if $a + b = c + d$ (for example, 2736 is balanced). Determine all balanced four-digit numbers that are the sum of two four-digit palindromes.
 > 
@@ -266,7 +266,7 @@ La logica: chi ha rotto la finestra tra quattro bambini
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find all n≥3 integers placeable on a circle so each equals product of two neighbours*
+*Trouver tous les entiers n≥3 pouvant être placés sur un cercle de sorte que chacun soit égal au produit de ses deux voisins.*
 
 > Déterminer tous les entiers $n \geq 3$ tels que l’on puisse placer $n$ nombres réels deux à deux distincts sur un cercle de sorte que chacun de ces nombres soit le produit de ses deux voisins.
 
@@ -291,7 +291,7 @@ La logica: chi ha rotto la finestra tra quattro bambini
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find all n≥3 integers placeable on a circle so each equals product of two neighbours*
+*Trouver tous les entiers n≥3 pouvant être placés sur un cercle de sorte que chacun soit égal au produit de ses deux voisins.*
 
 > Determine all integers $n \geq 3$ such that one can place $n$ distinct real numbers on a circle so that each of these numbers is equal to the product of its two neighbours.
 

@@ -72,7 +72,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Farm divided into triangular lots; find original area given smallest lot is 40 alqueires*
+*Fazenda dividida em lotes triangulares; determine a área original sabendo que o menor lote tem 40 alqueires.*
 
 > Um fazendeiro resolveu repartir sua fazenda para seus cinco filhos. O desenho ao lado (fora de escala) representa a fazenda e as partes dos herdeiros, que são da forma triangular, de modo que
 > $$BD = \frac{BC}{4}, \quad AE = \frac{AC}{3}, \quad DF = \frac{DC}{2} \quad \text{e} \quad EG = GC.$$
@@ -106,7 +106,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Farm divided into triangular lots; find original area given smallest lot is 40 alqueires*
+*Fazenda dividida em lotes triangulares; determine a área original sabendo que o menor lote tem 40 alqueires.*
 
 > A farmer decided to divide his farm among his five children. The drawing (not to scale) represents the farm and the dividing borders, which are triangular, such that
 > $$BD = \frac{BC}{4}, \quad AE = \frac{AC}{3}, \quad DF = \frac{DC}{4}, \quad \text{and} \quad EG = GC.$$
@@ -127,7 +127,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Starting from 2002, reach 13 by repeatedly doubling or removing the units digit*
+*A partir de 2002, alcance 13 repetidamente dobrando ou removendo a casa das unidades.*
 
 > Dado um número, pode-se escrever o seu dobro ou suprimir o seu algarismo das unidades. Apresente uma seqüência que começa com 2002 e termina com 13, usando somente essas duas operações.
 
@@ -155,7 +155,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Starting from 2002, reach 13 by repeatedly doubling or removing the units digit*
+*A partir de 2002, alcance 13 repetidamente dobrando ou removendo a casa das unidades.*
 
 > Given a number, you can write its double or remove (suppress) its units digit. Present a sequence starting with 2002 and ending with 13, using only these two operations.
 
@@ -172,7 +172,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Three friends with dresses and shoes in three colors; deduce each friend's dress color*
+*Três amigos com vestidos e sapatos em três cores; deduza a cor do vestido de cada amigo*
 
 > Três amigas foram para uma festa com vestidos azul, preto e branco, respectivamente. Seus pares de sapato apresentavam essas mesmas três cores, mas somente Ana usava vestido e sapatos de mesma cor. Nem o vestido nem os sapatos de Júlia eram brancos. Marisa usava sapatos azuis. Descreva a cor do vestido de cada uma das moças.
 
@@ -200,7 +200,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Three friends with dresses and shoes in three colors; deduce each friend's dress color*
+*Três amigos com vestidos e sapatos em três cores; deduza a cor do vestido de cada amigo*
 
 > Three friends went to a party wearing dresses of blue, black, and white (one color each), respectively. Their pairs of shoes also came in the same three colors, but each friend wore shoes of a different color from her dress. Ana wore white shoes. Neither J\'{u}lia's dress nor J\'{u}lia's shoes were white. Marisa wore blue shoes. Determine the color of the dress of each of the three girls.
 
@@ -217,7 +217,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Pick-up sticks: score exactly 40 points; count distinct numbers of sticks that suffice*
+*Palitos: obtenha exatamente 40 pontos; conte os números distintos de palitos que são suficientes*
 
 > No jogo pega-varetas, as varetas verdes valem 5 pontos cada uma, as azuis valem 10 pontos, as amarelas valem 15, as vermelhas, 20 e a preta, 50. Existem 5 varetas verdes, 5 azuis, 10 amarelas, 10 vermelhas e 1 preta. Carlinhos conseguiu fazer 40 pontos numa jogada. Levando em conta apenas a quantidade de varetas e suas cores, de quantas maneiras diferentes ele poderia ter conseguido essa pontuação, supondo que em cada caso fosse possível pegar as varetas necessárias?
 
@@ -245,7 +245,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Pick-up sticks: score exactly 40 points; count distinct numbers of sticks that suffice*
+*Palitos: obtenha exatamente 40 pontos; conte os números distintos de palitos que são suficientes*
 
 > In the game of pega-varetas (pick-up sticks), green sticks are worth 5 points each, blue sticks are worth 10 points, yellow sticks are worth 15 points, and red sticks are worth 20 points. There are 5 sticks of each color. Carlinhos managed to score 40 points in one round. Considering only the number of sticks of each color, in how many different ways could he have achieved this score, assuming it was always possible to pick sticks of any color?
 
@@ -262,7 +262,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Fill 8×8 grid with distinct positive integers where adjacent cells differ by 1; find diagonal sum*
+*Preencha uma grade 8×8 com números inteiros positivos distintos, de modo que células adjacentes difiram em 1; encontre a soma diagonal.*
 
 > Nas casas de um tabuleiro $8 \times 8$ foram escritos números inteiros positivos de forma que a diferença entre números escritos em casas vizinhas (quadrados com um lado comum) é 1. Sabe-se que numa das casas está escrito 17 e, em outra, está escrito 3. Desenhe um tabuleiro $8 \times 8$, preencha-o segundo essas regras e calcule a soma dos números escritos nas duas diagonais do tabuleiro.
 
@@ -290,7 +290,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Fill 8×8 grid with distinct positive integers where adjacent cells differ by 1; find diagonal sum*
+*Preencha uma grade 8×8 com números inteiros positivos distintos, de modo que células adjacentes difiram em 1; encontre a soma diagonal.*
 
 > In the cells of an $8 \times 8$ table, distinct positive integers are written such that the difference between integers written in neighboring cells (cells sharing a side) is always 1. In one cell the number 17 is written, and in another the number 3 is written. Fill in the $8 \times 8$ table following these rules and calculate the sum of the numbers written in the two main diagonals of the table.
 

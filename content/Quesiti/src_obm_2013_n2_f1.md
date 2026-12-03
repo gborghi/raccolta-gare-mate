@@ -343,7 +343,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Divisibility-by-7 trick: count multiples via doubling last digit; find concatenated number*
+*Truque da divisibilidade por 7: conte os múltiplos duplicando o último dígito; encontre o número concatenado*
 
 > Dalvenilson (ops, aluno $D$) procurou um amigo para aprender qual era o jeito ensinado pelo professor para verificar se um número é múltiplo de 7 sem realizar a divisão. O método ensinado é tomar o dígito das unidades, apagá-lo e subtrair o seu dobro no número que sobrou. Por exemplo, para 1001 teremos: $100 - 2\cdot 1 = 98$ e, repetindo, teremos $9 - 2\cdot 8 = -7$, que é um múltiplo de 7. Então, 98 e 1001 são múltiplos de 7. Sabendo disso, qual dos números a seguir é um múltiplo de 7?
 >
@@ -376,7 +376,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Divisibility-by-7 trick: count multiples via doubling last digit; find concatenated number*
+*Truque da divisibilidade por 7: conte os múltiplos duplicando o último dígito; encontre o número concatenado*
 
 > Dalvenibon (another alias of student $D$) found a friend to teach him a trick to check divisibility by 7: erase the units digit of the number and subtract twice that digit from the remaining number. For example, for 1001: remove the last digit 1, and compute $100 - 2\cdot 1 = 98$, which is a multiple of 7. Repeating, $9 - 2\cdot 8 = 9 - 16 = -7$, a multiple of 7. This confirms 1001 is a multiple of 7. Similarly 98: $9 - 2\cdot 8 = -7$, a multiple of 7. Using this method to list all positive multiples of 7 less than 100 in increasing order and concatenating them, what is the resulting number?
 > 
@@ -449,7 +449,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Three-door problem: deduce which door hides the car from porter statements*
+*Problema das três portas: deduza qual porta esconde o carro a partir das declarações do porteiro*
 
 > O programa “Quem não quer o bode?” ficou muito famoso nos Estados Unidos. O programa era como a seguir: o participante deve escolher uma dentre três portas. Atrás de uma das portas, há um carro e atrás de cada uma das outras duas, há um bode. O convidado ganhará o que estiver atrás da porta escolhida. Entretanto, os organizadores do programa perceberam, com o passar do tempo, que aproximadamente dois em cada três participantes ganhavam o carro e, com isso, decidiram mudar o programa. Agora, cada uma das três portas teriam números de 1 a 3 e haveria um porteiro identificado com o número da porta. Cada porteiro faz uma afirmação que pode ser verdade ou mentira. Em seguida, o participante escolhe a porta na qual acredita que o carro está. Em um dos programas, foram ditas as seguintes afirmações pelos porteiros:
 >
@@ -495,7 +495,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Three-door problem: deduce which door hides the car from porter statements*
+*Problema das três portas: deduza qual porta esconde o carro a partir das declarações do porteiro*
 
 > Program $O$ became famous in the United States. The original program: a participant chooses one of three doors; behind one there is a car, behind the others goats. The host (who knows where the car is) opens one of the unchosen doors revealing a goat. In the new version of the program, each of the three doors has a porter who makes a statement. The participant then chooses a door. The three porters state:
 > 
@@ -781,7 +781,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count integers up to 100 that are perfect powers a^b with b>1*
+*Conte os inteiros até 100 que são potências perfeitas a^b com b>1*
 
 > Uma potência perfeita é um número inteiro da forma $a^b$, $a$ e $b$ inteiros, $b > 1$. Para quantos inteiros positivos menores ou iguais a $100$ a maior potência perfeita que não o excede é um quadrado perfeito?
 >
@@ -814,7 +814,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count integers up to 100 that are perfect powers a^b with b>1*
+*Conte os inteiros até 100 que são potências perfeitas a^b com b>1*
 
 > A \emph{perfect power} is a positive integer of the form $a^b$, where $a$ and $b$ are positive integers with $b > 1$. For how many positive integers less than or equal to 100 is the number a perfect power that exceeds a perfect square? In other words, for how many positive integers $n \le 100$ does there exist an integer $a$ and $b > 1$ such that $n = a^b$?
 > 
@@ -834,7 +834,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Hero and villain: find angle BHA from arc and arrow velocities*
+*Herói e vilão: encontre o ângulo BHA a partir das velocidades do arco e da flecha*
 
 > Em um desenho animado, um herói na posição $H$ enfrenta um vilão na posição $V$ para defender o amigo, que está na posição $A$. O herói está localizado no ponto médio do segmento $VA$. O vilão usa então um ataque de energia com trajetória de um arco de circunferência de centro em $H$ para acertar o amigo em $A$. O herói prevê o perigo e simultaneamente solta um ataque de energia em linha reta para colidir com o ataque do vilão no ponto $B$.
 >
@@ -871,7 +871,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Hero and villain: find angle BHA from arc and arrow velocities*
+*Herói e vilão: encontre o ângulo BHA a partir das velocidades do arco e da flecha*
 
 > In an animated drawing, a villain is at position $V$ and fires an energy beam along the arc of a circle from point $H$ to hit the friend at $A$. The hero is at position $H$ and fires an arrow in a straight line toward $A$. Given that $VA = 60\,\text{m}$, the beam travels at $10\,\text{m/s}$, and the arrow travels at $15\,\text{m/s}$, and that the hero fires exactly when the beam is launched so both arrive at $A$ simultaneously, determine the value of angle $\angle BHA$.
 > 
@@ -1001,7 +1001,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Inscribed pentagon: find angle DAE given BCE=35 and AB perpendicular CD*
+*Pentágono inscrito: determine o ângulo DAE, sabendo que BCE=35 e que AB é perpendicular a CD.*
 
 > Na figura ao lado o ponto $O$ é o centro da circunferência que passa pelos pontos $A$, $B$, $C$, $D$ e $E$. Sabendo que o diâmetro $AB$ e a corda $CD$ são perpendiculares e que $\angle BCE = 35º$, o valor em graus do ângulo $\angle DAE$ é:
 >
@@ -1034,7 +1034,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Inscribed pentagon: find angle DAE given BCE=35 and AB perpendicular CD*
+*Pentágono inscrito: determine o ângulo DAE, sabendo que BCE=35 e que AB é perpendicular a CD.*
 
 > In the figure, $O$ is the centre of a circle passing through points $A$, $B$, $C$, $D$, $E$ (in order on the circle). Chords $AB$ and $CD$ are perpendicular to each other, and $\angle BCE = 35^\circ$. Find the value in degrees of angle $\angle DAE$.
 > 
@@ -1055,7 +1055,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Recursive sequence mod 4 with count of multiples of 4; find 2013th term*
+*Sequência recursiva módulo 4 com contagem de múltiplos de 4; ache o 2013º termo*
 
 > Cada termo de uma sequência é definido como o resto por 4 da soma do termo anterior e da quantidade de múltiplos de 4 que já apareceram na sequência. Sabendo que o primeiro termo é 0, o $2013º$ termo da sequência é:
 >
@@ -1088,7 +1088,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Recursive sequence mod 4 with count of multiples of 4; find 2013th term*
+*Sequência recursiva módulo 4 com contagem de múltiplos de 4; ache o 2013º termo*
 
 > Each term of a sequence is defined as the remainder when dividing by 4 the sum of the previous term and the number of multiples of 4 that appear among the sequence terms up to that point. Given that the first term is 0, what is the $2013^{\text{th}}$ term of the sequence?
 > 
@@ -1108,7 +1108,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count 3-digit numbers that stay valid when calculator rotated 180 degrees*
+*Conte os números de 3 dígitos que permanecem válidos quando a calculadora é girada 180 graus.*
 
 > Juquinha gosta muito de brincar com sua calculadora. Os algarismos na calculadora ficam de acordo com a figura a seguir:
 >
@@ -1145,7 +1145,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count 3-digit numbers that stay valid when calculator rotated 180 degrees*
+*Conte os números de 3 dígitos que permanecem válidos quando a calculadora é girada 180 graus.*
 
 > Juquinha likes to play with her calculator. The digits on the calculator appear on a 7-segment display. She defined numbers called \emph{interesting inverted} as numbers that, when the calculator is rotated $180^\circ$, still display a valid number (digits 0, 1, 2, 5, 6, 8, 9 remain valid when rotated; note that rotated $0\to 0$, $1\to 1$, $2\to 2$, $5\to 5$, $6\to 9$, $8\to 8$, $9\to 6$). For example, 25 inverted gives 52, which is a valid number. But 3 is not interesting inverted because rotating gives a shape that is not a digit. How many 3-digit interesting inverted numbers are there? (Sequences with a leading zero on the left are not valid numbers.)
 > 
@@ -1220,7 +1220,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find CG in two overlapping rectangles with parallel sides*
+*Encontre CG em dois retângulos sobrepostos com lados paralelos*
 
 > Na figura ao lado, os retângulos $ABCD$ e $EFGH$ têm os lados paralelos. Sabendo que $AE = 3$, $BF = 4$ e $DH = 5$. Qual a medida de $CG$?
 >
@@ -1255,7 +1255,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find CG in two overlapping rectangles with parallel sides*
+*Encontre CG em dois retângulos sobrepostos com lados paralelos*
 
 > In the figure, rectangles $ABCD$ and $EFGH$ have parallel sides. Given that $AE = 3$, $BF = 4$, and $DH = 5$, find the measure of $CG$.
 > 

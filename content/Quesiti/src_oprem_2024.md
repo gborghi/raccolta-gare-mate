@@ -414,7 +414,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 3 (general track without maths speciality, and all technological track): Pascal pyramids of absolute differences — construction, counting entries, perfect pyramids, and where the largest entry must lie via a greatest-neighbour path argument.*
+*Exercice 3 (filière générale sans spécialité mathématiques, et toute la filière technologique) : Pyramides de Pascal des différences absolues — construction, comptage des termes, pyramides parfaites, et détermination de l’emplacement où doit se trouver le plus grand terme au moyen d’un argument fondé sur un chemin des plus grands voisins.*
 
 > Exercice 3 (candidats de la voie générale NE suivant PAS l’enseignement « spé maths » et TOUS les candidats de la voie technologique)
 >
@@ -527,7 +527,7 @@ level: Olympiades Première
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Exercise 3 (general track without maths speciality, and all technological track): Pascal pyramids of absolute differences — construction, counting entries, perfect pyramids, and where the largest entry must lie via a greatest-neighbour path argument.*
+*Exercice 3 (filière générale sans spécialité mathématiques, et toute la filière technologique) : Pyramides de Pascal des différences absolues — construction, comptage des termes, pyramides parfaites, et détermination de l’emplacement où doit se trouver le plus grand terme au moyen d’un argument fondé sur un chemin des plus grands voisins.*
 
 > **Exercise 3 (candidates of the general track NOT following the « spé maths » option AND ALL candidates of the technological track)**
 > 

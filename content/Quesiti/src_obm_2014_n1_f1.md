@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Analog clock: count how many times the two hands point in a given configuration over a span*
+*Relógio analógico: conte quantas vezes os dois ponteiros apontam para uma configuração dada ao longo de um intervalo.*
 
 > Todo relógio analógico tem pelo menos dois ponteiros: um para mostrar a hora e outro mais comprido para mostrar o minuto. Joãozinho percebeu que esses ponteiros às vezes ficam alinhados, opostos ou então sobrepostos, como na figura. Quantas vezes isto acontece entre as 7 horas da manhã de um dia até as 7 horas da manhã do dia seguinte?
 >
@@ -53,7 +53,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Analog clock: count how many times the two hands point in a given configuration over a span*
+*Relógio analógico: conte quantas vezes os dois ponteiros apontam para uma configuração dada ao longo de um intervalo.*
 
 > Every analog clock has at least two hands: one to show the hour and the other to show the minute. Joaozinho notices that these hands are sometimes very far apart and sometimes very close, as in the figure. How many times, between $5$ hours and $7$ minutes of one morning and $7$ hours of the morning of the following day, does the configuration occur?
 > 
@@ -134,7 +134,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest positive difference between a five-digit and a four-digit number with all nine digits distinct*
+*Menor diferença positiva entre um número de cinco algarismos e um número de quatro algarismos, tendo todos os nove algarismos distintos*
 
 > Qual é a menor diferença entre um número inteiro positivo de quatro algarismos e um número inteiro positivo de três algarismos, sendo todos os sete algarismos distintos?
 >
@@ -170,7 +170,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Smallest positive difference between a five-digit and a four-digit number with all nine digits distinct*
+*Menor diferença positiva entre um número de cinco algarismos e um número de quatro algarismos, tendo todos os nove algarismos distintos*
 
 > What is the smallest positive difference between a positive integer with five digits and a positive integer with four digits, with the nine digits all distinct?
 > 
@@ -384,7 +384,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*15 coins of 25 and 10 centavos totaling a given amount; pick the correct equation*
+*15 moedas de 25 e 10 centavos totalizando um valor dado; escolha a equação correta*
 
 > Wagner tem $15$ moedas, algumas de $25$ centavos e outras de $10$ centavos, no valor total de 2 reais e 70 centavos. Se $x$ é o número de moedas de $25$ centavos que ele tem, qual das equações abaixo permite obter esse número?
 >
@@ -422,7 +422,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*15 coins of 25 and 10 centavos totaling a given amount; pick the correct equation*
+*15 moedas de 25 e 10 centavos totalizando um valor dado; escolha a equação correta*
 
 > Wagner has $15$ coins, some of $25$ centavos and others of $10$ centavos. Let $x$ be the number of $25$-centavo coins. Which of the equations below allows finding this number?
 > 
@@ -627,7 +627,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Rectangle split by three concurrent segments; given areas 24, 18, 8; find total area*
+*Retângulo dividido por três segmentos concorrentes; áreas dadas: 24, 18, 8; determine a área total*
 
 > O retângulo da figura foi repartido em várias regiões por meio de três segmentos concorrentes, sendo um deles uma de suas diagonais e os outros dois paralelos aos lados do mesmo. Os números indicam as áreas em $\text{m}^2$ das regiões brancas em que se encontram. Qual é a área do retângulo original?
 >
@@ -663,7 +663,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Rectangle split by three concurrent segments; given areas 24, 18, 8; find total area*
+*Retângulo dividido por três segmentos concorrentes; áreas dadas: 24, 18, 8; determine a área total*
 
 > The rectangle of the figure was divided into several regions by means of three concurrent segments, one of them being a diagonal of the rectangle and the others parallel to the sides. The numbers indicate the areas, in $\text{m}^2$, of some regions; the values shown are $24$, $18$ and $8$. What is the area of the original rectangle?
 > 
@@ -742,7 +742,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count positive integers with four distinct digits whose sum is 7*
+*Conte os números inteiros positivos com quatro algarismos distintos cuja soma é 7.*
 
 > O número $2014$ tem quatro algarismos distintos cuja soma é $7$. Quantos números inteiros positivos têm essas duas propriedades?
 >
@@ -778,7 +778,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count positive integers with four distinct digits whose sum is 7*
+*Conte os números inteiros positivos com quatro algarismos distintos cuja soma é 7.*
 
 > The number $2014$ has four distinct digits whose sum is $7$. How many positive integers have these properties?
 > 
@@ -1028,7 +1028,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Gray region as union of equal rectangles with no gaps/overlaps; find gray area*
+*Região cinza como união de retângulos iguais sem lacunas/sobreposições; determine a área cinza*
 
 > A região cinza na figura ao lado é formada pela união de quatro retângulos iguais, sem buracos nem sobreposições. A linha pontilhada é um quadrado. Qual é a área da região cinza?
 >
@@ -1066,7 +1066,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Gray region as union of equal rectangles with no gaps/overlaps; find gray area*
+*Região cinza como união de retângulos iguais sem lacunas/sobreposições; determine a área cinza*
 
 > The gray region in the figure is the union of equal rectangles, without gaps nor overlaps. The dashed line is indicated in the figure. What is the area of the gray region?
 > 
@@ -1146,7 +1146,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Rectangular block of 6 black and 6 white cubes; identify the view from behind*
+*Bloco retangular com 6 cubos pretos e 6 cubos brancos; identifique a vista de trás*
 
 > A figura à direita mostra um bloco retangular montado com seis cubinhos pretos e seis cubinhos brancos, todos de mesmo tamanho. Qual das figuras abaixo mostra o mesmo bloco visto por trás?
 >
@@ -1184,7 +1184,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Rectangular block of 6 black and 6 white cubes; identify the view from behind*
+*Bloco retangular com 6 cubos pretos e 6 cubos brancos; identifique a vista de trás*
 
 > The figure to the right shows a rectangular block assembled with six black little cubes and six white little cubes, all of the same size. Which of the figures below shows the same block seen from behind?
 > 

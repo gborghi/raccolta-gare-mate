@@ -15,7 +15,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Sparkling reals defined via parity of floor of x^(2^n); prove each interval [k,k+1) contains a unique sparkling real using sequences a_n, b_n*
+*Nombres réels scintillants définis au moyen de la parité de la partie entière de x^(2^n) ; prouver que chaque intervalle [k,k+1) contient un nombre réel scintillant unique en utilisant les suites a_n, b_n.*
 
 > Problème 1 : En pleine effervescence
 >
@@ -112,7 +112,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sparkling reals defined via parity of floor of x^(2^n); prove each interval [k,k+1) contains a unique sparkling real using sequences a_n, b_n*
+*Nombres réels scintillants définis au moyen de la parité de la partie entière de x^(2^n) ; prouver que chaque intervalle [k,k+1) contient un nombre réel scintillant unique en utilisant les suites a_n, b_n.*
 
 > Problem 1: In full effervescence.
 > 
@@ -383,7 +383,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Probabilistic team tournament: a rigged-coin duel between two players, a regular tournament, the team elimination tournament with win probabilities a_i/(a_i+b_j), and proof via tableau transformations that A's winning probability is independent of player order*
+*Tournoi par équipes probabiliste : un duel à la pièce truquée entre deux joueurs, un tournoi ordinaire, le tournoi à élimination par équipes avec des probabilités de victoire a_i/(a_i+b_j), et une démonstration par transformations de tableaux montrant que la probabilité de victoire de A est indépendante de l'ordre des joueurs.*
 
 > Problème 3 : Un tournoi par équipes
 >
@@ -535,7 +535,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Probabilistic team tournament: a rigged-coin duel between two players, a regular tournament, the team elimination tournament with win probabilities a_i/(a_i+b_j), and proof via tableau transformations that A's winning probability is independent of player order*
+*Tournoi par équipes probabiliste : un duel à la pièce truquée entre deux joueurs, un tournoi ordinaire, le tournoi à élimination par équipes avec des probabilités de victoire a_i/(a_i+b_j), et une démonstration par transformations de tableaux montrant que la probabilité de victoire de A est indépendante de l'ordre des joueurs.*
 
 > Problem 3: A team tournament.
 > 

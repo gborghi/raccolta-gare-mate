@@ -60,7 +60,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Integer sequences; infinitely many N and M with ratio conditions*
+*Sequências inteiras; infinitamente muitos N e M com condições de razão*
 
 > Determine se existem $a, b, c, d$ inteiros tais que as sequências $(\alpha_n)_{n \ge 0}$ e $(\beta_n)_{n \ge 0}$ definidas por
 >
@@ -112,7 +112,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Integer sequences; infinitely many N and M with ratio conditions*
+*Sequências inteiras; infinitamente muitos N e M com condições de razão*
 
 > Determine whether there exist integers $a, b, c, d$ such that the sequences $(a_n)_{n \ge 0}$ and $(\beta_n)_{n \ge 0}$ defined by
 > $$a_0 = \beta_0 = 0;$$

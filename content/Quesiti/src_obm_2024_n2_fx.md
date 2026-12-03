@@ -185,7 +185,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count 10-digit numbers with digits in {1,2,3} divisible by 99*
+*Conte o número de números de 10 dígitos com dígitos em {1,2,3} divisíveis por 99*
 
 > Um número é chamado trilegal se seus algarismos pertencem ao conjunto $\{1, 2, 3\}$ e se ele é divisível por $99$. Quantos são os números trilegais de $10$ algarismos?
 
@@ -213,7 +213,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count 10-digit numbers with digits in {1,2,3} divisible by 99*
+*Conte o número de números de 10 dígitos com dígitos em {1,2,3} divisíveis por 99*
 
 > A number is called *trilegal* if all its digits belong to the set $\{1, 2, 3\}$ and it is divisible by $99$. How many trilegal numbers have exactly $10$ digits?
 
@@ -230,7 +230,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Esmeralda's iterated quadratic equations with distinct positive integer roots*
+*Equações quadráticas iteradas de Esmeralda com raízes inteiras positivas distintas*
 
 > Esmeralda escolhe dois inteiros positivos distintos $a$ e $b$, com $b > a$, e escreve a equação $x^2 - ax + b = 0$ no quadro. Se a equação possui raízes inteiras positivas distintas $c$ e $d$, com $d > c$, ela escreve a equação $x^2 - cx + d = 0$ no quadro. Ela repete o procedimento enquanto obtiver raízes inteiras positivas distintas. Caso ela escreva uma equação na qual isso não ocorre, ela para.
 >
@@ -266,7 +266,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Esmeralda's iterated quadratic equations with distinct positive integer roots*
+*Equações quadráticas iteradas de Esmeralda com raízes inteiras positivas distintas*
 
 > Esmeralda chooses two distinct positive integers $a$ and $b$, with $a > b$, and writes the equation $x^2 - ax + b = 0$ on the board. If the equation has distinct positive integer roots $c$ and $d$, with $c > d$, she then writes the equation $x^2 - cx + d = 0$ on the board. She repeats this procedure as long as she keeps obtaining distinct positive integer roots. If she writes an equation for which this does not happen, she stops.
 > 

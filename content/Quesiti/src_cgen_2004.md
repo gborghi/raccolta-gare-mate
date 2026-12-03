@@ -125,7 +125,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Study of the surface z^2 = x(x-1) - y(y-1): plane sections, axis of symmetry, nature of the surface, and rational/integer condition*
+*Étude de la surface z^2 = x(x-1) - y(y-1) : sections planes, axe de symétrie, nature de la surface, et condition rationnelle/entière*
 
 > Étude d'une surface
 >
@@ -175,7 +175,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Study of the surface z^2 = x(x-1) - y(y-1): plane sections, axis of symmetry, nature of the surface, and rational/integer condition*
+*Étude de la surface z^2 = x(x-1) - y(y-1) : sections planes, axe de symétrie, nature de la surface, et condition rationnelle/entière*
 
 > Study of a surface.
 > 
@@ -205,7 +205,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Study of the limit of lambda_n (proportion of AD inside the circles): integral computations, inequalities, and convergence*
+*Étude de la limite de lambda_n (proportion de AD à l'intérieur des cercles) : calculs d'intégrales, inégalités et convergence*
 
 > Étude d'une limite
 >
@@ -263,7 +263,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Study of the limit of lambda_n (proportion of AD inside the circles): integral computations, inequalities, and convergence*
+*Étude de la limite de lambda_n (proportion de AD à l'intérieur des cercles) : calculs d'intégrales, inégalités et convergence*
 
 > Study of a limit.
 > 
@@ -508,7 +508,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Return to the initial problem: product of sums of two squares, induction that every prime dividing n^2+1 is a sum of two squares, infinitude, and rationality of L(n,k)*
+*Retour au problème initial : produit de sommes de deux carrés, induction montrant que tout nombre premier divisant n^2+1 est une somme de deux carrés, infinité, et rationalité de L(n,k)*
 
 > Retour au problème initial
 >
@@ -573,7 +573,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Return to the initial problem: product of sums of two squares, induction that every prime dividing n^2+1 is a sum of two squares, infinitude, and rationality of L(n,k)*
+*Retour au problème initial : produit de sommes de deux carrés, induction montrant que tout nombre premier divisant n^2+1 est une somme de deux carrés, infinité, et rationalité de L(n,k)*
 
 > Return to the initial problem.
 > 

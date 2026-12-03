@@ -137,7 +137,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Rational points with rational polynomial values of bounded height: count ≤ c·n^(3/k).*
+*Pontos racionais com valores de polinômios racionais de altura limitada: contagem ≤ c·n^(3/k).*
 
 > Dado um racional $x=\frac{p}{q}$, com $p$, $q$ inteiros, $q>0$ e $\operatorname{mdc}(p,q)=1$, definimos $\operatorname{den}(x)=q$.
 >
@@ -179,7 +179,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Rational points with rational polynomial values of bounded height: count ≤ c·n^(3/k).*
+*Pontos racionais com valores de polinômios racionais de altura limitada: contagem ≤ c·n^(3/k).*
 
 > For a rational number $x=\frac pq$, with $p, q$ integers, $q>0$ and $\gcd(p,q)=1$, define $\operatorname{den}(x)=q$.
 >
@@ -342,7 +342,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Contracting linear map T(x,y) = (λx, Uy) and a T-invariant set X near the origin; prove |y| ≤ C|x|^α.*
+*Aplicação linear contraente T(x,y) = (λx, Uy) e um conjunto X invariante por T próximo da origem; prove que |y| ≤ C|x|^α.*
 
 > Sejam $k\ge 2$ um inteiro e $0<\lambda<1$. Identificamos $\mathbb R^k=\mathbb R\times\mathbb R^{k-1}$ e consideramos em $\mathbb R^k$ a norma euclidiana $|\cdot|$. Para $s>0$, seja $B[s]=\{z\in\mathbb R^k:\ |z|\le s\}$.
 >
@@ -396,7 +396,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Contracting linear map T(x,y) = (λx, Uy) and a T-invariant set X near the origin; prove |y| ≤ C|x|^α.*
+*Aplicação linear contraente T(x,y) = (λx, Uy) e um conjunto X invariante por T próximo da origem; prove que |y| ≤ C|x|^α.*
 
 > Let $k\ge2$ be an integer and $0<\lambda<1$. We identify $\mathbb R^k=\mathbb R\times\mathbb R^{k-1}$ and consider on $\mathbb R^k$ the Euclidean norm $|\cdot|$. For $s>0$, let $B[s]=\{z\in\mathbb R^k:\ |z|\le s\}$.
 >

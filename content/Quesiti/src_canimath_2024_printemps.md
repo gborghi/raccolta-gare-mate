@@ -210,7 +210,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Graph connectivity: between any two cities, path via concrete roads with at most 2 intermediates*
+*Connectivité du graphe : entre deux villes quelconques, un chemin passant par des routes en béton avec au plus 2 villes intermédiaires.*
 
 > Au pays d’Animath se trouvent au moins quatre villes. Deux villes quelconques sont reliées soit par une route en béton, soit par un sentier de terre (mais pas par les deux en même temps). Alice ne souhaite emprunter que des routes en béton. Elle remarque que pour aller à la capitale depuis sa ville natale, quel que soit le chemin, elle devra toujours passer par au moins deux villes intermédiaires.
 >
@@ -241,7 +241,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Graph connectivity: between any two cities, path via concrete roads with at most 2 intermediates*
+*Connectivité du graphe : entre deux villes quelconques, un chemin passant par des routes en béton avec au plus 2 villes intermédiaires.*
 
 > At the Animath camp there are at least four cities. Any two cities are connected either by a concrete road or by a dirt path (but not both at the same time). She does not wish to use any dirt paths. She notices that to travel from her home city to any other city, using only concrete roads, she must always pass through at least two intermediate cities.
 > 
@@ -260,7 +260,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find all values of symmetric product expression given equal ratios*
+*Trouver toutes les valeurs de l'expression du produit symétrique donnée les rapports égaux*
 
 > Soient $x$, $y$, $z$ trois réels non nuls (non nécessairement positifs) tels que
 > $$\frac{x + y}{z} = \frac{y + z}{x} = \frac{z + x}{y}.$$
@@ -290,7 +290,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find all values of symmetric product expression given equal ratios*
+*Trouver toutes les valeurs de l'expression du produit symétrique donnée les rapports égaux*
 
 > Let $x, y, z$ be three non-zero real numbers (not necessarily positive) such that
 > $$\frac{x+y}{z} = \frac{y+z}{x} = \frac{z+x}{y}.$$
@@ -460,7 +460,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Triangle with incenter: show angle BID is at least 90 degrees*
+*Triangle avec centre du cercle inscrit : montrer que l'angle BID vaut au moins 90 degrés*
 
 > Soit $ABC$ un triangle non plat. Soit $I$ le centre de son cercle inscrit et soit $D$ le point d’intersection de la bissectrice de l’angle $\widehat{BAC}$ avec le segment $[BC]$. Montrer que $\widehat{BID} \neq 90^\circ$.
 
@@ -487,7 +487,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triangle with incenter: show angle BID is at least 90 degrees*
+*Triangle avec centre du cercle inscrit : montrer que l'angle BID vaut au moins 90 degrés*
 
 > Let $ABC$ be a non-flat triangle. Let $I$ be the center of its inscribed circle and $D$ the point of intersection of the bisector of angle $\widehat{BAC}$ with the segment $[BC]$. Show that $\widehat{BID} \ge 90^\circ$.
 
@@ -558,7 +558,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find all primes p such that 1..p can be partitioned into groups of equal consecutive sums*
+*Trouver tous les nombres premiers p tels que l'ensemble {1, …, p} puisse être partitionné en groupes ayant des sommes consécutives égales.*
 
 > Déterminer tous les nombres premiers $p$ vérifiant la propriété suivante : si on écrit les entiers de $1$ à $p$ au tableau, on peut les séparer en plusieurs groupes de nombres consécutifs de même somme.
 
@@ -585,7 +585,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find all primes p such that 1..p can be partitioned into groups of equal consecutive sums*
+*Trouver tous les nombres premiers p tels que l'ensemble {1, …, p} puisse être partitionné en groupes ayant des sommes consécutives égales.*
 
 > Determine all prime numbers $p$ satisfying the following property: if one writes the integers from $1$ to $p$ on a board, one can separate them into several groups where the sum of the integers in each group is the same, and within each group the integers form a set of consecutive integers.
 
@@ -706,7 +706,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find largest c so that sum of 1/z_i < c guarantees Theo can give every student a liked gift*
+*Trouver le plus grand c tel que la condition « somme des 1/z_i < c » garantisse que Theo puisse donner à chaque élève un cadeau qui lui plaît.*
 
 > Au stage Animath, il y a $n$ élèves, numérotés de $1$ à $n$, où $n \geqslant 2$ est un entier naturel. Théo dispose d’une infinité de cadeaux différents, où chaque cadeau n’existe qu’en un seul exemplaire. De plus, l’élève numéro $i$ aime un nombre fini $x_i > 0$ de cadeaux parmi les cadeaux proposés par Théo.
 >
@@ -737,7 +737,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find largest c so that sum of 1/z_i < c guarantees Theo can give every student a liked gift*
+*Trouver le plus grand c tel que la condition « somme des 1/z_i < c » garantisse que Theo puisse donner à chaque élève un cadeau qui lui plaît.*
 
 > At the Animath camp, there are $n$ students, numbered from $1$ to $n$, where $n \ge 2$ is a natural number. Théo has infinitely many different gifts, each existing in only one copy. Moreover, student number $i$ likes a finite number $z_i > 0$ of the gifts proposed by Théo.
 > 

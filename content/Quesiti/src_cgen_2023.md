@@ -15,7 +15,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*A recursively defined sequence built from the function r(n) (largest k with n/k integer); show its terms are positive rationals and that every positive rational appears exactly once.*
+*Une suite définie par récurrence, construite à partir de la fonction r(n) (le plus grand k tel que n/k soit un entier) ; montrer que ses termes sont des nombres rationnels positifs et que tout nombre rationnel positif apparaît exactement une fois.*
 
 > Problème 1 : Soyons rationnels !
 >
@@ -75,7 +75,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*A recursively defined sequence built from the function r(n) (largest k with n/k integer); show its terms are positive rationals and that every positive rational appears exactly once.*
+*Une suite définie par récurrence, construite à partir de la fonction r(n) (le plus grand k tel que n/k soit un entier) ; montrer que ses termes sont des nombres rationnels positifs et que tout nombre rationnel positif apparaît exactement une fois.*
 
 > Problem 1: Let us be rational.
 > 
@@ -109,7 +109,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Sympathetic polynomials: study existence/uniqueness of strictly positive roots of equations x^d + (1/n)x - 1 = 0 and their limits, then classify polynomials as initially/falsely/truly sympathetic and study convergence of the positive roots of a convergent sequence of such polynomials.*
+*Polynômes sympathiques : étudier l'existence et l'unicité des racines strictement positives des équations x^d + (1/n)x - 1 = 0 ainsi que leurs limites, puis classer les polynômes comme sympathiques initialement, faussement sympathiques ou véritablement sympathiques, et étudier la convergence des racines positives d'une suite convergente de tels polynômes.*
 
 > Problème 2 : Limite sympathique !
 >
@@ -283,7 +283,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sympathetic polynomials: study existence/uniqueness of strictly positive roots of equations x^d + (1/n)x - 1 = 0 and their limits, then classify polynomials as initially/falsely/truly sympathetic and study convergence of the positive roots of a convergent sequence of such polynomials.*
+*Polynômes sympathiques : étudier l'existence et l'unicité des racines strictement positives des équations x^d + (1/n)x - 1 = 0 ainsi que leurs limites, puis classer les polynômes comme sympathiques initialement, faussement sympathiques ou véritablement sympathiques, et étudier la convergence des racines positives d'une suite convergente de tels polynômes.*
 
 > Problem 2: Sympathetic limit.
 > 
@@ -372,7 +372,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*In an orthonormal frame, study polynomials whose graph passes through all vertices of a regular k-gon centered at O: case of equilateral triangles, squares centered at O, the lower bound d >= k-1, and the sufficiency of every d >= k-1 (via Chebyshev polynomials).*
+*Dans un repère orthonormé, étudier les polynômes dont le graphe passe par tous les sommets d'un k-gone régulier centré en O : cas des triangles équilatéraux, des carrés centrés en O, la borne inférieure d >= k-1, et la suffisance de tout d >= k-1 (au moyen des polynômes de Tchebychev).*
 
 > Problème 3 : Polynômes et polygones réguliers
 >
@@ -541,7 +541,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*In an orthonormal frame, study polynomials whose graph passes through all vertices of a regular k-gon centered at O: case of equilateral triangles, squares centered at O, the lower bound d >= k-1, and the sufficiency of every d >= k-1 (via Chebyshev polynomials).*
+*Dans un repère orthonormé, étudier les polynômes dont le graphe passe par tous les sommets d'un k-gone régulier centré en O : cas des triangles équilatéraux, des carrés centrés en O, la borne inférieure d >= k-1, et la suffisance de tout d >= k-1 (au moyen des polynômes de Tchebychev).*
 
 > Problem 3: Polynomials and regular polygons.
 > 

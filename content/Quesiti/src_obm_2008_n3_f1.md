@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find ratio alpha/beta in a figure with four equal segments*
+*Encontre a razão alfa/beta em uma figura com quatro segmentos iguais*
 
 > No desenho temos $AE = BE = CE = CD$. Além disso, $\alpha$ e $\beta$ são medidas de ângulos. Qual é o valor da razão $\dfrac{\alpha}{\beta}$?
 >
@@ -49,7 +49,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find ratio alpha/beta in a figure with four equal segments*
+*Encontre a razão alfa/beta em uma figura com quatro segmentos iguais*
 
 > In the drawing we have $AE = BE = CE = CD$. Moreover, $\alpha$ and $\beta$ are measures of angles. What is the value of the ratio $\dfrac{\alpha}{\beta}$?
 > 
@@ -123,7 +123,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Positive integer a and 1/a on a number line; find their sum*
+*Número inteiro positivo a e 1/a em uma reta numérica; encontre a soma deles*
 
 > O número inteiro positivo $a$ e o número $\dfrac{1}{a}$ localizam-se na reta da seguinte maneira:
 >
@@ -162,7 +162,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Positive integer a and 1/a on a number line; find their sum*
+*Número inteiro positivo a e 1/a em uma reta numérica; encontre a soma deles*
 
 > The positive integer $a$ and the number $\dfrac{1}{a}$ are located on the line in the following manner. (On the number line there are marks at $0$, at $\dfrac{1}{a}$, and at $a$; the distance from $\dfrac{1}{a}$ to $a$ is $\dfrac{80}{9}$.)
 > 
@@ -345,7 +345,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Nine ordered numbers: middle is the mean of all; find total sum*
+*Nove números ordenados: o do meio é a média de todos; ache a soma total*
 
 > Nove números são escritos em ordem crescente. O número do meio é a média aritmética dos nove números. A média aritmética dos $5$ maiores é $68$ e a média aritmética dos $5$ menores é $44$. A soma de todos os números é:
 >
@@ -378,7 +378,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Nine ordered numbers: middle is the mean of all; find total sum*
+*Nove números ordenados: o do meio é a média de todos; ache a soma total*
 
 > Nine numbers are written in increasing order. The middle number is the arithmetic mean of the nine numbers. The arithmetic mean of the $5$ largest is $68$ and the arithmetic mean of the $5$ smallest is $44$. The sum of all the numbers is:
 > 
@@ -500,7 +500,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Integer n such that n×2^n has 2008 more divisors than n; find digit sum of n*
+*Inteiro n tal que n×2^n tem 2008 divisores a mais que n; determine a soma dos algarismos de n*
 
 > O inteiro $n$ é tal que $n \cdot 2^n$ possui $2008$ divisores a mais que $n$. A soma dos algarismos de $n$ é igual a:
 >
@@ -532,7 +532,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Integer n such that n×2^n has 2008 more divisors than n; find digit sum of n*
+*Inteiro n tal que n×2^n tem 2008 divisores a mais que n; determine a soma dos algarismos de n*
 
 > The integer $n$ is such that $n \cdot 2^n$ has $2008$ more divisors than $n$. The sum of the digits of $n$ is equal to:
 > 
@@ -602,7 +602,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Wooden cube with 3 red and 3 blue faces cut into 27; count cubes with red and blue face*
+*Cubo de madeira com 3 faces vermelhas e 3 faces azuis, cortado em 27; conte os cubos com face vermelha e face azul*
 
 > Tenho um cubo de madeira, com três faces vermelhas e três faces azuis, de modo que faces opostas tenham cores diferentes. O cubo é cortado em $3 \times 3 \times 3 = 27$ cubos menores. Quantos destes cubos menores têm, pelo menos, uma face vermelha e outra azul?
 >
@@ -634,7 +634,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Wooden cube with 3 red and 3 blue faces cut into 27; count cubes with red and blue face*
+*Cubo de madeira com 3 faces vermelhas e 3 faces azuis, cortado em 27; conte os cubos com face vermelha e face azul*
 
 > I have a wooden cube, with three red faces and three blue faces, in such a way that opposite faces have different colors. The cube is cut into $3 \times 3 \times 3 = 27$ smaller cubes. How many of these smaller cubes have, at the same time, one red face and another blue one?
 > 
@@ -761,7 +761,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Cards: a square design in 5 regions painted with 5 colors; count distinct under rotation*
+*Cartas: um desenho quadrado em 5 regiões pintadas com 5 cores; conte as distintas sob rotação*
 
 > Soninha tem muitos cartões, todos com o mesmo desenho em uma das faces. Ela vai usar cinco cores diferentes (verde, amarelo, azul, vermelho e laranja) para pintar cada uma das cinco partes do desenho, cada parte com uma cor diferente, de modo que não haja dois cartões pintados da mesma forma. Na figura abaixo, por exemplo, os cartões são iguais, pois um deles pode ser girado para se obter o outro. Quantos cartões diferentes Soninha conseguirá produzir?
 >
@@ -795,7 +795,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Cards: a square design in 5 regions painted with 5 colors; count distinct under rotation*
+*Cartas: um desenho quadrado em 5 regiões pintadas com 5 cores; conte as distintas sob rotação*
 
 > Soninha has many cards, all with the same drawing on one of the faces. She is going to use five different colors (green, yellow, blue, red and orange) to paint each one of the five parts of the drawing, each part with a different color, in such a way that no two cards are equal. As shown in the figure below, for example, two cards are considered equal, since one of them can be turned to obtain the other. How many different cards can Soninha produce?
 > 
@@ -1077,7 +1077,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count functions f(x)=cx/(2x+3) with f(f(x))=x for all x*
+*Conte as funções f(x)=cx/(2x+3) tais que f(f(x))=x para todo x*
 
 > Considere a função $f$, definida no conjunto dos números reais e satisfazendo $f(x) = \dfrac{cx}{2x+3}$, para todo $x \neq -\dfrac{3}{2}$. Determine o número de tais funções $f$ para as quais $f(f(x)) = x$, para todo $x$ tal que $f(f(x))$ está bem definida.
 >
@@ -1109,7 +1109,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count functions f(x)=cx/(2x+3) with f(f(x))=x for all x*
+*Conte as funções f(x)=cx/(2x+3) tais que f(f(x))=x para todo x*
 
 > Consider the function $f$, defined on the set of real numbers and satisfying $f(x) = \dfrac{cx}{2x+3}$, for all $x \neq -\dfrac{3}{2}$. Determine the number of such functions $f$ for which $f(f(x)) = x$, for all $x$ for which $f(f(x))$ is well defined.
 > 
@@ -1128,7 +1128,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Cone of height 5cm filled with sand to 3cm, then inverted; find sand level height*
+*Cone de altura 5 cm, preenchido com areia até 3 cm, depois invertido; determine a altura do nível da areia.*
 
 > O brinquedo favorito de Cícero é um cone reto de vidro com $5$ cm de altura. Cícero encheu o cone com areia até a altura de $3$ cm, como mostrado na figura 1. Em seguida, Cícero fechou a base do cone e virou-o de cabeça para baixo, como indicado na figura 2. A que altura da base do cone, em cm, ficou a marca de areia?
 >
@@ -1160,7 +1160,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Cone of height 5cm filled with sand to 3cm, then inverted; find sand level height*
+*Cone de altura 5 cm, preenchido com areia até 3 cm, depois invertido; determine a altura do nível da areia.*
 
 > Cicero's favorite toy is a straight glass cone with $5$ cm of height. Cicero filled the cone with sand up to a height of $3$ cm, as shown in figure 1. Then, Cicero closed the base of the cone and turned it upside down, as indicated in figure 2. At what height from the base of the cone, in cm, does the mark of sand stand?
 > 
@@ -1180,7 +1180,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Multiplicative magic square with cells 4, AC, C, 24; find A+B+C+D*
+*Quadrado mágico multiplicativo com células 4, AC, C, 24; encontre A+B+C+D*
 
 > Abaixo temos um quadrado mágico multiplicativo, onde o produto dos números em cada linha, coluna e diagonal é o mesmo e igual ao número de quatro dígitos $ABCD$, onde cada letra representa um dígito e cada casa contém um número inteiro. Se $AC$ representa o número de dois dígitos no centro do quadrado, a soma $A + B + C + D$ vale:
 >
@@ -1219,7 +1219,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Multiplicative magic square with cells 4, AC, C, 24; find A+B+C+D*
+*Quadrado mágico multiplicativo com células 4, AC, C, 24; encontre A+B+C+D*
 
 > Below we have a multiplicative magic square, where the product of the numbers in each row, column and diagonal is the same and equal to the four-digit number $ABCD$, where each letter represents a digit and each cell contains an integer. If $AC$ represents the two-digit number in the center of the square, the sum $A + B + C + D$ is: (In the $3\times 3$ grid: the top-right cell is $4$; the center cell is $AC$; the bottom-middle cell is $C$; and the bottom-right cell is $24$.)
 > 
@@ -1240,7 +1240,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*10 people of different heights in a line, decreasing from the tallest to both ends; count arrangements*
+*10 pessoas de alturas diferentes em fila, com alturas decrescentes desde a mais alta até as duas extremidades; conte as disposições.*
 
 > Considere $10$ pessoas, todas de alturas diferentes, as quais devem ficar em fila de tal modo que, a partir da pessoa mais alta, as alturas devem decrescer para ambos os lados da fila (se a pessoa mais alta for a primeira ou a última da fila, todas as pessoas a partir dela devem estar em ordem decrescente de altura). Obedecendo essas condições, de quantos modos essas pessoas podem ficar em fila?
 >
@@ -1272,7 +1272,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*10 people of different heights in a line, decreasing from the tallest to both ends; count arrangements*
+*10 pessoas de alturas diferentes em fila, com alturas decrescentes desde a mais alta até as duas extremidades; conte as disposições.*
 
 > Consider $10$ people, all of different heights, who must stand in a line in such a way that, starting from the tallest person, the heights must decrease toward both sides of the line (if the tallest person is the first or the last of the line, all the people from her onward must be in decreasing order of height). Obeying these conditions, in how many ways can these people stand in a line?
 > 

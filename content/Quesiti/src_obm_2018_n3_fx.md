@@ -274,7 +274,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Board with 1–10; erase a,b write a+b+ab/S; find operation count and max remaining value*
+*Tabuleiro com 1–10; apague a,b, escreva a+b+ab/S; encontre a contagem de operações e o valor máximo restante*
 
 > Numa lousa estão escritos inicialmente os números $1, 2, \ldots, 10$. Para quaisquer dois números $a$ e $b$ na lousa chamamos de $S_{a,b}$ a soma de todos os números na lousa com exceção de $a$ e $b$. Uma operação permitida é escolher dois números $a$ e $b$ na lousa, apagá-los e escrever o número
 > $$a + b + \frac{ab}{S_{a,b}}.$$
@@ -314,7 +314,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Board with 1–10; erase a,b write a+b+ab/S; find operation count and max remaining value*
+*Tabuleiro com 1–10; apague a,b, escreva a+b+ab/S; encontre a contagem de operações e o valor máximo restante*
 
 > On a board the numbers $1, 2, \ldots, 10$ are written. At each step we choose two numbers $a$ and $b$ on the board, erase them, and write the number
 > $$a + b + \frac{ab}{S_{a,b}}$$
@@ -337,7 +337,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Digit sum s(n): find all positive integer pairs (a,b) making s(an+b)−s(n) finitely valued*
+*Soma dos dígitos s(n): encontre todos os pares de inteiros positivos (a,b) para os quais s(an+b)−s(n) tenha valor finito*
 
 > Para todo inteiro positivo $n$ definimos $s(n)$ como a soma dos dígitos de $n$. Determine todos os pares $(a, b)$ de inteiros positivos para os quais
 > $$s(an + b) - s(n)$$
@@ -369,7 +369,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Digit sum s(n): find all positive integer pairs (a,b) making s(an+b)−s(n) finitely valued*
+*Soma dos dígitos s(n): encontre todos os pares de inteiros positivos (a,b) para os quais s(an+b)−s(n) tenha valor finito*
 
 > For every positive integer $n$, define $s(n)$ as the sum of the digits of $n$. Determine all pairs $(a, b)$ of positive integers for which
 > $$s(an + b) - s(n)$$

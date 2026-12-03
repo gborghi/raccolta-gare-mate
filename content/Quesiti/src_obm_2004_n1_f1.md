@@ -68,7 +68,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Which of the given products is odd?*
+*Qual dos produtos dados é ímpar?*
 
 > Qual dos números a seguir é ímpar?
 >
@@ -101,7 +101,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Which of the given products is odd?*
+*Qual dos produtos dados é ímpar?*
 
 > Which of the following products is odd?
 > 
@@ -484,7 +484,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Which garden fence project costs the most to build?*
+*Qual projeto de cerca de jardim tem o maior custo de construção?*
 
 > Um arquiteto apresenta ao seu cliente cinco plantas diferentes para o projeto de ajardinamento de um terreno retangular, onde as linhas cheias representam a cerca que deve ser construída para proteger as flores. As regiões claras são todas retangulares e o tipo de cerca é o mesmo em todos os casos. Em qual dos projetos o custo da construção da cerca será maior?
 >
@@ -519,7 +519,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Which garden fence project costs the most to build?*
+*Qual projeto de cerca de jardim tem o maior custo de construção?*
 
 > An architect presents to his client five different floor plans for an irregular terrain to be used as a garden, where the dark lines represent the fence that must be built to protect the flowers. The light regions in all cases are rectangular and the type of fence is the same in all cases. Which project will have the highest construction cost for the fence?
 > 
@@ -651,7 +651,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*When must a craftsman's assistant stop to match output?*
+*Quando deve o assistente de um artesão parar para igualar a produção?*
 
 > Um artesão começa a trabalhar às $8$ h e produz $6$ braceletes a cada vinte minutos; seu auxiliar começa a trabalhar uma hora depois e produz $8$ braceletes do mesmo tipo a cada meia hora. O artesão pára de trabalhar às $12$ h mas avisa ao seu auxiliar que este deverá continuar trabalhando até produzir o mesmo que ele. A que horas o auxiliar irá parar?
 >
@@ -682,7 +682,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*When must a craftsman's assistant stop to match output?*
+*Quando deve o assistente de um artesão parar para igualar a produção?*
 
 > A craftsman starts working at $8$ h and produces $6$ bracelets every $20$ minutes; his assistant starts working $1$ hour later and produces $8$ bracelets of the same type every $1$ hour. The craftsman will work until $12$ h and has told his assistant how many hours he should work to produce the same number as the craftsman. At what time should the assistant stop?
 > 
@@ -861,7 +861,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Fraction of people with blonde hair from a pie chart*
+*Fração de pessoas com cabelo loiro a partir de um gráfico de pizza*
 
 > Os resultados de uma pesquisa das cores de cabelo de $1200$ pessoas são mostrados no gráfico abaixo.
 >
@@ -901,7 +901,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Fraction of people with blonde hair from a pie chart*
+*Fração de pessoas com cabelo loiro a partir de um gráfico de pizza*
 
 > The results of a survey on the hair color of $1200$ people are shown in the pie chart below. The chart shows: chestnut $30\%$, black $24\%$, auburn $16\%$, and blonde (the remaining sector). How many of these people have blonde hair?
 > 
@@ -981,7 +981,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find the units digit of a 4-digit sum on a blurry calculator*
+*Encontre a casa das unidades da soma de um número de 4 dígitos em uma calculadora embaçada*
 
 > Ao somar cinco números consecutivos em sua calculadora, Esmeralda encontrou um número de $4$ algarismos: $2\,0\,0\,*$. O último algarismo não está nítido, pois o visor da calculadora está arranhado, mas ela sabe que ele não é zero. Este algarismo só pode ser:
 >
@@ -1014,7 +1014,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find the units digit of a 4-digit sum on a blurry calculator*
+*Encontre a casa das unidades da soma de um número de 4 dígitos em uma calculadora embaçada*
 
 > When adding five consecutive numbers on her calculator, Esmeralda found a $4$-digit number: $200\square$. The last digit is not clear because the calculator screen is scratched, but she knows it is not zero. This digit can only be:
 > 
@@ -1034,7 +1034,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Deduce in which box the coin is, given placement clues*
+*Deduza em qual caixa a moeda está, com base nas pistas de posicionamento.*
 
 > Sobre uma mesa estão três caixas e três objetos, cada um em uma caixa diferente: uma moeda, um grampo e uma borracha. Sabe-se que
 >
@@ -1078,7 +1078,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Deduce in which box the coin is, given placement clues*
+*Deduza em qual caixa a moeda está, com base nas pistas de posicionamento.*
 
 > On a table there are three boxes and three objects, one in each box: a coin, a stamp, and an eraser. It is known that:
 > \begin{itemize}
@@ -1272,7 +1272,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Which views match the 3D object shown?*
+*Quais vistas correspondem ao objeto 3D mostrado?*
 
 > Observe a figura:
 >
@@ -1315,7 +1315,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Which views match the 3D object shown?*
+*Quais vistas correspondem ao objeto 3D mostrado?*
 
 > Observe the figure. Two of the figures below represent the object shown above placed in other positions. They are:
 > 

@@ -141,7 +141,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*A system of three equations each with a sum of two square roots has exactly one nonnegative solution*
+*Um sistema de três equações, cada uma com a soma de duas raízes quadradas, tem exatamente uma solução não negativa.*
 
 > São dados reais positivos $a$, $b$, $c$. Prove que o sistema de equações
 > $$\begin{cases} 2x + y + z = \sqrt{c^2 + z^2} + \sqrt{c^2 + y^2} \\ x + 2y + z = \sqrt{b^2 + x^2} + \sqrt{b^2 + z^2} \\ x + y + 2z = \sqrt{a^2 + x^2} + \sqrt{a^2 + y^2} \end{cases}$$
@@ -173,7 +173,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*A system of three equations each with a sum of two square roots has exactly one nonnegative solution*
+*Um sistema de três equações, cada uma com a soma de duas raízes quadradas, tem exatamente uma solução não negativa.*
 
 > Let $a$, $b$, $c$ be given real numbers. Prove that the system of equations
 > $$\begin{cases} 2x + y + z = \sqrt{c^2 + x^2} + \sqrt{c^2 + y^2} \\ x + 2y + z = \sqrt{b^2 + x^2} + \sqrt{b^2 + z^2} \\ x + y + 2z = \sqrt{a^2 + x^2} + \sqrt{a^2 + y^2} \end{cases}$$
@@ -240,7 +240,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Determine the exponent beta(M,k) in the asymptotic count of multiples of k-prime powers with exponents >= k*
+*Determine o expoente beta(M,k) na contagem assintótica de múltiplos de potências k-primas com expoentes >= k*
 
 > Sejam $M$, $k$ inteiros positivos. Seja $X_{M,k}$ o conjunto dos números da forma $p_1^{\alpha_1} p_2^{\alpha_2} \cdots p_r^{\alpha_r}$ onde $p_1, p_2, \ldots, p_r$ são primos tais que $M \leq p_1 < p_2 < \cdots < p_r$ e $\alpha_1, \alpha_2, \ldots, \alpha_r$ são inteiros maiores ou iguais a $k$. Prove que existem reais positivos $c(M, k)$ e $\beta(M, k)$ tais que
 > $$\lim_{n \to \infty} \frac{|X_{M,k} \cap \{0, 1, \ldots, n\}|}{n^{\beta(M,k)}} = c(M, k),$$
@@ -272,7 +272,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Determine the exponent beta(M,k) in the asymptotic count of multiples of k-prime powers with exponents >= k*
+*Determine o expoente beta(M,k) na contagem assintótica de múltiplos de potências k-primas com expoentes >= k*
 
 > Let $M$, $k$ be positive integers. Let $X_{M,k}$ be the set of multiples of numbers of the form $p_1^{a_1} p_2^{a_2} \cdots p_k^{a_k}$ where $p_1, p_2, \ldots, p_k$ are prime numbers such that $M \leq p_1 < p_2 < \cdots < p_k$ and $a_1, a_2, \ldots, a_k$ are integers greater than or equal to $k$. Prove that there exist positive real numbers $c(M, k)$ and $\beta(M, k)$ such that
 > $$\lim_{n \to \infty} \frac{|X_{M,k} \cap \{0, 1, \ldots, n\}|}{n^{\beta(M,k)}} = c(M, k),$$
@@ -291,7 +291,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Limit of f(n)/n! where f(n) counts derangements with no 2-cycles (secret friend with no 'jam')*
+*Limite de f(n)/n!, onde f(n) conta os derangamentos sem 2-ciclos (amigo secreto sem 'jam')*
 
 > Em um amigo oculto, suponha que ninguém tira a si mesmo. Dizemos que o amigo oculto tem “marmelada” se existirem duas pessoas $A$ e $B$ tais que $A$ tirou $B$ e $B$ tirou $A$. Para cada inteiro positivo $n$, seja $f(n)$ o número de amigos ocultos com $n$ pessoas onde não há “marmelada”, i.e. $f(n)$ é igual ao número de permutações $\sigma$ de $\{1, 2, \ldots, n\}$ tais que:
 >
@@ -334,7 +334,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Limit of f(n)/n! where f(n) counts derangements with no 2-cycles (secret friend with no 'jam')*
+*Limite de f(n)/n!, onde f(n) conta os derangamentos sem 2-ciclos (amigo secreto sem 'jam')*
 
 > In a friends gathering, suppose no one is their own secret friend. We say that two people $A$ and $B$ have a "jam" (marmelada) if there exist two people $A$ and $B$ such that $B$ is $A$'s secret friend and $A$ is $B$'s secret friend. For each positive integer $n$, let $f(n)$ be the number of secret-friend drawings with $n$ people that have no "jam", i.e. $f(n)$ is the number of permutations $\sigma$ of $\{1, 2, \ldots, n\}$ such that:
 > 

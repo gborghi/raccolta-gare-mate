@@ -235,7 +235,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*600-page book printed blank on pages whose number is a multiple of 3 or 4; count printed pages*
+*Livro de 600 páginas, impresso em branco nas páginas cujo número é múltiplo de 3 ou 4; conte as páginas impressas.*
 
 > Devido a um defeito de impressão, um livro de $600$ páginas apresenta em branco todas as páginas cujos números são múltiplos de $3$ ou de $4$. Quantas páginas estão impressas?
 >
@@ -267,7 +267,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*600-page book printed blank on pages whose number is a multiple of 3 or 4; count printed pages*
+*Livro de 600 páginas, impresso em branco nas páginas cujo número é múltiplo de 3 ou 4; conte as páginas impressas.*
 
 > Due to a printing defect, a $600$-page book has blank all the pages whose numbers are multiples of $3$ or of $4$. How many pages are printed?
 > A) $100$ \quad B) $150$ \quad C) $250$ \quad D) $300$ \quad E) $430$
@@ -350,7 +350,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sequence where each term from the third is the sum of the two preceding; given 2nd=1, 5th=2005, find 6th*
+*Sequência em que cada termo a partir do terceiro é a soma dos dois anteriores; dado que o 2º termo é 1 e o 5º termo é 2005, determine o 6º termo.*
 
 > Numa seqüência, cada termo, a partir do terceiro, é a soma dos dois termos anteriores mais próximos. O segundo termo é igual a $1$ e o quinto termo vale $2005$. Qual é o sexto termo?
 >
@@ -382,7 +382,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sequence where each term from the third is the sum of the two preceding; given 2nd=1, 5th=2005, find 6th*
+*Sequência em que cada termo a partir do terceiro é a soma dos dois anteriores; dado que o 2º termo é 1 e o 5º termo é 2005, determine o 6º termo.*
 
 > In a sequence, each term, starting from the third, is the sum of the two nearest preceding terms. The second term equals $1$ and the fifth term equals $2005$. What is the sixth term?
 > A) $3\,002$ \quad B) $3\,008$ \quad C) $3\,010$ \quad D) $4\,002$ \quad E) $5\,004$
@@ -669,7 +669,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two equilateral triangles standing on a line with base angles 75 and 65; find top angle x*
+*Dois triângulos equiláteros apoiados sobre uma reta, com ângulos da base 75 e 65; determine o ângulo superior x.*
 
 > Na figura, os dois triângulos são eqüiláteros. Qual é o valor do ângulo $x$?
 >
@@ -701,7 +701,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Two equilateral triangles standing on a line with base angles 75 and 65; find top angle x*
+*Dois triângulos equiláteros apoiados sobre uma reta, com ângulos da base 75 e 65; determine o ângulo superior x.*
 
 > In the figure, the two triangles are equilateral. What is the value of the angle $x$? (The triangles stand on a horizontal line, making angles of $75^\circ$ and $65^\circ$ with it; $x$ is the angle at their intersection at the top.)
 > A) $30^\circ$ \quad B) $40^\circ$ \quad C) $50^\circ$ \quad D) $60^\circ$ \quad E) $70^\circ$
@@ -772,7 +772,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Locksmith welds equal S-shaped pieces (10,5,5,10 cm) using 20 m of rod; which drawing is the panel's end*
+*O serralheiro solda peças em forma de S iguais (10,5,5,10 cm) usando 20 m de haste; qual desenho é a extremidade do painel?*
 
 > Um serralheiro solda varetas de metal para produzir peças iguais que serão juntadas para formar o painel abaixo. O desenho ao lado apresenta as medidas, em centímetros, de uma dessas peças. O serralheiro usa exatamente $20$ metros de vareta para fazer o seu trabalho. Qual dos desenhos abaixo representa o final do painel?
 >
@@ -806,7 +806,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Locksmith welds equal S-shaped pieces (10,5,5,10 cm) using 20 m of rod; which drawing is the panel's end*
+*O serralheiro solda peças em forma de S iguais (10,5,5,10 cm) usando 20 m de haste; qual desenho é a extremidade do painel?*
 
 > A locksmith welds metal rods to produce equal pieces that will be joined to form the panel below. The drawing alongside shows the measurements, in centimetres, of one of these pieces (an S/zig-zag shape with segments $10$, $5$, $5$, $10$). The locksmith uses exactly $20$ metres of rod to do his work. Which of the drawings below represents the end of the panel?
 > (Options A-E are drawings.)
@@ -877,7 +877,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count numbers between 10 and 13000 made of consecutive digits in increasing order*
+*Conte os números entre 10 e 13000 formados por dígitos consecutivos em ordem crescente*
 
 > Quantos números entre $10$ e $13000$, quando lidos da esquerda para a direita, são formados por dígitos consecutivos e em ordem crescente? Exemplificando, $456$ é um desses números, mas $7890$ não é:
 > A) $10$ \quad B) $13$ \quad C) $18$ \quad D) $22$ \quad E) $25$
@@ -907,7 +907,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count numbers between 10 and 13000 made of consecutive digits in increasing order*
+*Conte os números entre 10 e 13000 formados por dígitos consecutivos em ordem crescente*
 
 > How many numbers between $10$ and $13000$, when read from left to right, are formed by consecutive digits in increasing order? For example, $456$ is one such number, but $7890$ is not.
 > A) $10$ \quad B) $13$ \quad C) $18$ \quad D) $22$ \quad E) $25$
@@ -1248,7 +1248,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Place chosen numbers from 1..10 in white circles so neighbours sum to a perfect square; 2 given; find total sum*
+*Coloque os números escolhidos de 1..10 nos círculos brancos de modo que a soma dos vizinhos seja um quadrado perfeito; 2 são dados; encontre a soma total*
 
 > Dentre os números $1$, $2$, $3$, $4$, $5$, $6$, $7$, $8$, $9$ e $10$, escolha alguns e coloque-os nos círculos brancos de tal forma que a soma dos números em dois círculos vizinhos seja sempre um quadrado perfeito. Atenção: o $2$ já foi colocado em um dos círculos e não é permitido colocar números repetidos; além disso, círculos separados pelo retângulo preto não são vizinhos. A soma dos números colocados em todos os círculos brancos é:
 > A) $36$ \quad B) $46$ \quad C) $47$ \quad D) $49$ \quad E) $55$
@@ -1280,7 +1280,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Place chosen numbers from 1..10 in white circles so neighbours sum to a perfect square; 2 given; find total sum*
+*Coloque os números escolhidos de 1..10 nos círculos brancos de modo que a soma dos vizinhos seja um quadrado perfeito; 2 são dados; encontre a soma total*
 
 > Among the numbers $1, 2, 3, 4, 5, 6, 7, 8, 9$ and $10$, choose some and place them in the white circles so that the sum of the numbers in two neighbouring circles is always a perfect square. Note: the $2$ has already been placed in one of the circles, and repeated numbers are not allowed; moreover, circles separated by the black rectangle are not neighbours. The sum of the numbers placed in all the white circles is:
 > A) $36$ \quad B) $46$ \quad C) $47$ \quad D) $49$ \quad E) $55$

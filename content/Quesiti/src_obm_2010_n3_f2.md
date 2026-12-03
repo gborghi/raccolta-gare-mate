@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest N whose product by 3 has all digits 7; find digit sum of N*
+*Menor N cujo produto por 3 tem todos os dígitos iguais a 7; determine a soma dos dígitos de N*
 
 > Seja $N$ o menor número inteiro positivo que multiplicado por $33$ resulta em um número cujos algarismos são todos iguais a $7$. Determine a soma dos algarismos de $N$.
 
@@ -43,7 +43,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Smallest N whose product by 3 has all digits 7; find digit sum of N*
+*Menor N cujo produto por 3 tem todos os dígitos iguais a 7; determine a soma dos dígitos de N*
 
 > Let $N$ be the smallest positive integer such that multiplying $N$ by $3$ gives a number whose digits are all equal to $7$. Determine the sum of the digits of $N$.
 
@@ -60,7 +60,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Integer quadratic with parameters r,s; count possible values of |r-s|*
+*Quadrática inteira com parâmetros r, s; conte os valores possíveis de |r-s|*
 
 > Sejam $r$ e $s$ números inteiros. Sabe-se que a equação do segundo grau
 > $$x^2 - (r+s)x + rs + 2010 = 0$$
@@ -92,7 +92,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Integer quadratic with parameters r,s; count possible values of |r-s|*
+*Quadrática inteira com parâmetros r, s; conte os valores possíveis de |r-s|*
 
 > Let $r$ and $s$ be integers. Suppose that the equation of the second degree
 > $$x^2 - (r+s)x + rs + 2010 = 0$$
@@ -160,7 +160,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*2×4 grid painted with 3 colors; count paintings with exactly one cut column*
+*Grade 2×4 pintada com 3 cores; conte as pinturas com exatamente uma coluna cortada*
 
 > Cada uma das oito casas de um retângulo de duas linhas e quatro colunas é pintada de uma entre três cores. Uma coluna é chamada de corte se as suas duas casas são da mesma cor. De quantas maneiras é possível pintar o retângulo de modo que haja exatamente um corte?
 
@@ -188,7 +188,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*2×4 grid painted with 3 colors; count paintings with exactly one cut column*
+*Grade 2×4 pintada com 3 cores; conte as pinturas com exatamente uma coluna cortada*
 
 > Each of the eight cells of a $2$-row, $4$-column rectangle is painted with one of three colors. A column is called a \emph{cut} if its two cells are the same color. In how many ways is it possible to paint the rectangle so that there is exactly one cut?
 

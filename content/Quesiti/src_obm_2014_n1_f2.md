@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Positive integer sequence with even/odd rule; find 2014th term*
+*Sequência de números inteiros positivos com regra de paridade; encontre o 2014º termo*
 
 > Carolina escreve uma sequência de números inteiros positivos, na qual, se um número é par, o número seguinte é a sua metade e, se o número é ímpar, o número seguinte é sete unidades maior. O primeiro número da sequência é 10 e, então, os três primeiros números desta sequência são 10, 5, 12, $\ldots$ . Qual é o 2014º número desta sequência?
 
@@ -43,7 +43,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Positive integer sequence with even/odd rule; find 2014th term*
+*Sequência de números inteiros positivos com regra de paridade; encontre o 2014º termo*
 
 > Carolina writes a sequence of positive integers in which: if a number is even, the next number is half of it; if it is odd, the next number is seven units greater. The first number of the sequence is 10, so the first three numbers of this sequence are 10, 5, 12, $\ldots$ What is the 2014th number in this sequence?
 
@@ -203,7 +203,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count pairs of positive integers under 100 where sum equals twice the difference*
+*Conte pares de inteiros positivos menores que 100 em que a soma é igual ao dobro da diferença.*
 
 > O conjunto de números $\{18, 54\}$ tem a seguinte propriedade: a soma dos seus elementos, 72, é igual ao dobro de sua diferença, 36. Quantos conjuntos de dois números inteiros positivos, ambos menores do que 100, possuem esta propriedade?
 >
@@ -235,7 +235,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count pairs of positive integers under 100 where sum equals twice the difference*
+*Conte pares de inteiros positivos menores que 100 em que a soma é igual ao dobro da diferença.*
 
 > The set $\{18, 54\}$ has the property that the sum of its elements, 72, equals twice their difference, 36. How many sets of two positive integers, both less than 100, have this property?
 > 
@@ -254,7 +254,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*3x3 board filled with integers 1-9; four 2x2 subboard products minus 100 given; find border sum*
+*Tabuleiro 3x3 preenchido com os inteiros de 1 a 9; são fornecidos quatro produtos de subtabuleiros 2x2 menos 100; determine a soma da borda.*
 
 > Juliana escreveu nas casas de um tabuleiro os números inteiros de 1 a 9, um em cada casa. Depois disto, ela somou os quatro números escritos em cada um dos quatro tabuleiros contidos no tabuleiro e anotou o resultado abaixo de cada tabuleiro, conforme indicado a seguir:
 >
@@ -290,7 +290,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*3x3 board filled with integers 1-9; four 2x2 subboard products minus 100 given; find border sum*
+*Tabuleiro 3x3 preenchido com os inteiros de 1 a 9; são fornecidos quatro produtos de subtabuleiros 2x2 menos 100; determine a soma da borda.*
 
 > Juliana writes in the cells of a $3 \times 3$ board nine integers from 1 to 9, one in each cell. She then copies the four numbers written in each of the four $2 \times 2$ sub-boards contained in the $3 \times 3$ board, and notes down the result of the product of those four numbers minus 100, as indicated in the figure. The four results shown are 30, 19, 12, and 21.
 > 
@@ -311,7 +311,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number 2014: even, no repeated digits, digit sum prime; find smallest and largest with same properties*
+*Número 2014: par, sem dígitos repetidos, soma dos dígitos prima; encontre o menor e o maior com as mesmas propriedades*
 
 > O número 2014 é par, não possui algarismos repetidos em sua representação e a soma desses algarismos é um número primo.
 >
@@ -345,7 +345,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Number 2014: even, no repeated digits, digit sum prime; find smallest and largest with same properties*
+*Número 2014: par, sem dígitos repetidos, soma dos dígitos prima; encontre o menor e o maior com as mesmas propriedades*
 
 > The number 2014 is even, has no repeated digits in its representation, and the sum of its digits is a prime number.
 > a) What is the smallest positive integer with these three properties?
@@ -364,7 +364,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Square EFGH inscribed in square ABCD with midpoints I,J,K,L; find three areas*
+*Quadrado EFGH inscrito no quadrado ABCD, com pontos médios I, J, K, L; determine três áreas*
 
 > Na figura ao lado, temos $AF = 12$ cm, $AE = 16$ cm. Os vértices do quadrado $EFGH$ pertencem aos lados do quadrado $ABCD$ e os pontos $I$, $J$, $K$, $L$ são pontos médios dos lados de $EFGH$.
 >
@@ -404,7 +404,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Square EFGH inscribed in square ABCD with midpoints I,J,K,L; find three areas*
+*Quadrado EFGH inscrito no quadrado ABCD, com pontos médios I, J, K, L; determine três áreas*
 
 > In the figure, we have $AF = 12$ cm and $AE = 16$ cm. The vertices of square $EFGH$ lie on the sides of square $ABCD$, and the points $I$, $J$, $K$, $L$ are midpoints of the sides of $EFGH$.
 > 
@@ -427,7 +427,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Place +, -, x signs between digits of 2014; count integer and distinct results*
+*Coloque sinais +, -, x entre os dígitos de 2014; conte os resultados inteiros e distintos*
 
 > Colocando sinais de $+$ ou $-$ ou $\times$ ou $\div$ entre os algarismos de 2014 e calculando o valor da expressão, podemos obter muitos resultados diferentes. Por exemplo, $2 + 0 - 1 \times 4 = -2$, $2 - 0 \div 1 \times 4 = 2$ e $2 + 0 + 1 \times 4 = 6$.
 >
@@ -469,7 +469,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Place +, -, x signs between digits of 2014; count integer and distinct results*
+*Coloque sinais +, -, x entre os dígitos de 2014; conte os resultados inteiros e distintos*
 
 > By placing signs $+$, $-$, or $\times$ between the digits of 2014 and computing the value of the expression, we can obtain different results. For example, $2 + 0 - 1 \times 4 = -2$, $2 - 0 + 1 \times 4 = 6$.
 > 

@@ -83,7 +83,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Prove binomial-sum with 2^3k not divisible by 5*
+*Dimostrare la somma binomiale con 2^3k non divisibile per 5*
 
 > Dimostrare che il numero
 > $$\sum_{k=0}^{n} \binom{2n+1}{2k+1} 2^{3k}$$

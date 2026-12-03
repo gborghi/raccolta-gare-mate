@@ -111,7 +111,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Round-table dinner seatings with two new neighbours each*
+*Dispositions des places lors des dîners en table ronde, avec deux nouveaux voisins chacun*
 
 > Dix-sept personnes dînent chaque samedi soir autour d'une table ronde. Combien de fois est-il possible d'aller dîner si chacun veut avoir deux nouveaux voisins à chaque fois ? Quel est le résultat pour dix-huit personnes ?
 
@@ -138,7 +138,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Round-table dinner seatings with two new neighbours each*
+*Dispositions des places lors des dîners en table ronde, avec deux nouveaux voisins chacun*
 
 > Seventeen people dine every Saturday evening around a round table. How many Saturdays is it possible to dine together if each person wishes to have two new neighbours every time? What is the result for eighteen people?
 

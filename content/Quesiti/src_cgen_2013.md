@@ -15,7 +15,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Superbe sequences of positive integers where every term divides the sum of all terms; characterize lengths 2-4, distinctness, primes, arithmetic ones, infinite magnifique sequences, and extensions.*
+*Superbes suites d'entiers positifs où chaque terme divise la somme de tous les termes ; caractériser les longueurs 2-4, la distinctivité, les nombres premiers, les suites arithmétiques, les suites magnifiques infinies et les extensions.*
 
 > Problème 1 : De superbes suites
 >
@@ -94,7 +94,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Superbe sequences of positive integers where every term divides the sum of all terms; characterize lengths 2-4, distinctness, primes, arithmetic ones, infinite magnifique sequences, and extensions.*
+*Superbes suites d'entiers positifs où chaque terme divise la somme de tous les termes ; caractériser les longueurs 2-4, la distinctivité, les nombres premiers, les suites arithmétiques, les suites magnifiques infinies et les extensions.*
 
 > Problem 1: Of superbe sequences.
 > 
@@ -222,7 +222,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Sisyphe's dice game on 106 cells: wins by reaching/passing cell 100, loses on a prime cell below 100. Probabilities p_n, the position variable X, an algorithm for P(X=k), and an estimate of the gain probability via conditional probabilities alpha_p over consecutive primes.*
+*Le jeu de dés de Sisyphe sur 106 cases : victoire en atteignant ou en dépassant la case 100, défaite sur une case premier inférieure à 100. Probabilités p_n, variable de position X, algorithme pour P(X=k), et estimation de la probabilité de gain au moyen des probabilités conditionnelles alpha_p sur des nombres premiers consécutifs.*
 
 > Problème 3 : Il faut passer les premiers
 >
@@ -309,7 +309,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sisyphe's dice game on 106 cells: wins by reaching/passing cell 100, loses on a prime cell below 100. Probabilities p_n, the position variable X, an algorithm for P(X=k), and an estimate of the gain probability via conditional probabilities alpha_p over consecutive primes.*
+*Le jeu de dés de Sisyphe sur 106 cases : victoire en atteignant ou en dépassant la case 100, défaite sur une case premier inférieure à 100. Probabilités p_n, variable de position X, algorithme pour P(X=k), et estimation de la probabilité de gain au moyen des probabilités conditionnelles alpha_p sur des nombres premiers consécutifs.*
 
 > Problem 3: Il faut passer les premiers (One must let the primes pass).
 > 

@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Stone-pile game: prove final pile count is invariant*
+*Jogo das pilhas de pedras: prove que o número final de pilhas é invariante*
 
 > Um jogo para uma pessoa tem as seguintes regras: inicialmente há dez pilhas de pedras, com $1, 2, 3, \ldots, 10$ pedras, respectivamente. Uma jogada consiste em fazer uma das duas seguintes operações:
 >
@@ -57,7 +57,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Stone-pile game: prove final pile count is invariant*
+*Jogo das pilhas de pedras: prove que o número final de pilhas é invariante*
 
 > A game for one person has the following rules: initially there are ten piles of stones, with $1, 2, 3, \ldots, 10$ stones respectively. A move consists of performing one of the following two operations:
 > 
@@ -223,7 +223,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Same-parity sum function: prove growth bound with constant c*
+*Função de soma de paridade igual: prove a cota de crescimento com constante c*
 
 > Sendo $n$ inteiro positivo, defina $S(n)$ como o menor inteiro positivo tal que $S(n)$ e $n$ têm a mesma paridade, $S(n) \ge n$ e tais que não existam inteiros positivos $k, x_1, x_2, \ldots, x_k$ tais que $x_1 + x_2 + \cdots + x_k = n$ e $x_1^2 + x_2^2 + \cdots + x_k^2 = S(n)$. Prove que existem uma constante real $c > 0$ e um inteiro positivo $n_0$ tal que $S(n) \ge cn^{3/2}$ para todo $n > n_0$.
 
@@ -251,7 +251,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Same-parity sum function: prove growth bound with constant c*
+*Função de soma de paridade igual: prove a cota de crescimento com constante c*
 
 > Let $n$ be a positive integer. Define $S(n)$ as the smallest positive integer such that $S(n)$ and $n$ have the same parity and there do **not** exist positive integers $k, x_1, x_2, \ldots, x_k$ such that $x_1 + x_2 + \cdots + x_k = n$ and $x_1^2 + x_2^2 + \cdots + x_k^2 = S(n)$. Prove that there exist a real constant $c > 0$ and a positive integer $n_0$ such that $S(n) \ge cn^{3/2}$ for every $n \ge n_0$.
 

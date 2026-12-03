@@ -60,7 +60,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count two-digit composites formed from distinct digits among 2,3,4,5,6*
+*Conte os números compostos de dois algarismos formados com algarismos distintos dentre 2,3,4,5,6.*
 
 > Quantos números compostos de dois algarismos distintos podem ser formados usando os algarismos $2$, $3$, $4$, $5$ e $6$?
 
@@ -88,7 +88,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count two-digit composites formed from distinct digits among 2,3,4,5,6*
+*Conte os números compostos de dois algarismos formados com algarismos distintos dentre 2,3,4,5,6.*
 
 > How many composite two-digit numbers can be formed using distinct digits chosen from $\{2, 3, 4, 5, 6\}$?
 
@@ -150,7 +150,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count two-digit numbers whose 4th power ends in 01*
+*Conte os números de dois algarismos cuja 4ª potência termina em 01*
 
 > O número $7$, quando elevado à quarta potência, termina com $01$: $7^4 = 2401$. Quantos são os números de dois algarismos que, quando elevados à quarta potência, terminam com $01$?
 
@@ -178,7 +178,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count two-digit numbers whose 4th power ends in 01*
+*Conte os números de dois algarismos cuja 4ª potência termina em 01*
 
 > The number $7$, when raised to the fourth power, ends in $01$: $7^4 = 2401$. How many two-digit numbers, when raised to the fourth power, end in $01$?
 
@@ -350,7 +350,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count ordered pairs (a,b) of positive integers with a+b+gcd(a,b)=33*
+*Conte o número de pares ordenados (a,b) de inteiros positivos tais que a+b+gcd(a,b)=33*
 
 > Quantos são os pares ordenados $(a,b)$, com $a$, $b$ inteiros positivos, tais que
 > $$a + b + \operatorname{mdc}(a, b) = 33?$$
@@ -380,7 +380,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count ordered pairs (a,b) of positive integers with a+b+gcd(a,b)=33*
+*Conte o número de pares ordenados (a,b) de inteiros positivos tais que a+b+gcd(a,b)=33*
 
 > How many ordered pairs $(a, b)$, with $a$ and $b$ positive integers, satisfy
 > $$a + b + \gcd(a, b) = 33?$$

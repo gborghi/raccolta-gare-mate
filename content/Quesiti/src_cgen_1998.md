@@ -71,7 +71,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Real sequence with floor recurrence; prove periodicity*
+*Suite réelle avec récurrence impliquant la partie entière ; prouver la périodicité*
 
 > Soit $(u_n)_{n \in \mathbb{N}}$ une suite réelle vérifiant, pour tout entier $n$, la relation :
 > $$u_{n+2} = \lfloor u_{n+1} \rfloor - u_n.$$
@@ -103,7 +103,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Real sequence with floor recurrence; prove periodicity*
+*Suite réelle avec récurrence impliquant la partie entière ; prouver la périodicité*
 
 > Let $(u_n)_{n \in \mathbb{N}}$ be a real sequence satisfying, for every integer $n$, the relation:
 > $$u_{n+2} = \lfloor u_{n+1} \rfloor - u_n,$$
@@ -124,7 +124,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find the range of a function defined by a nested-radical floor expression*
+*Trouver l'ensemble des valeurs d'une fonction définie par une expression de plafond à radical imbriqué*
 
 > Pour tout réel $x$ on note $E(x)$, le plus grand entier relatif inférieur ou égal à $x$. Soit $k$ un entier fixé, supérieur ou égal à $2$. On considère la fonction $f$ de $\mathbb{N}$ dans $\mathbb{N}$ définie par :
 > $$f(n) = n + E\left(\sqrt[k]{n + \sqrt{n}}\right).$$
@@ -156,7 +156,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find the range of a function defined by a nested-radical floor expression*
+*Trouver l'ensemble des valeurs d'une fonction définie par une expression de plafond à radical imbriqué*
 
 > For every real $x$, let $E(x)$ denote the greatest integer less than or equal to $x$. Let $k$ be a fixed integer greater than or equal to $2$. Consider the function $f$ from $\mathbb{N}$ to $\mathbb{N}$ defined by:
 > $$f(n) = n + E\!\left(\sqrt[k]{n + \sqrt{n}}\right).$$
@@ -237,7 +237,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Prove existence of a 2n-5 point set piercing all triangles from an n-point set*
+*Démontrer l'existence d'un ensemble de 2n-5 points perçant tous les triangles d'un ensemble de n points.*
 
 > Soit $n$ un entier supérieur ou égal à $3$. On considère un ensemble $A$ de $n$ points du plan, cet ensemble ne contenant pas trois points alignés.
 >
@@ -268,7 +268,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Prove existence of a 2n-5 point set piercing all triangles from an n-point set*
+*Démontrer l'existence d'un ensemble de 2n-5 points perçant tous les triangles d'un ensemble de n points.*
 
 > Let $n$ be an integer greater than or equal to $3$. Consider a set $A$ of $n$ points in the plane such that no three points of $A$ are collinear.
 > 

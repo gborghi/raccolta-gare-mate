@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count cubes in cubic frames (skeletons); find special frame size*
+*Conte cubos em estruturas cúbicas (esqueletos); encontre o tamanho especial da estrutura*
 
 > Zuleica cola cubinhos iguais de isopor para montar “esqueletos” de cubos, estruturas conforme o exemplo dado.
 >
@@ -57,7 +57,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count cubes in cubic frames (skeletons); find special frame size*
+*Conte cubos em estruturas cúbicas (esqueletos); encontre o tamanho especial da estrutura*
 
 > Zuleica glues equal polystyrene cubes to build \"skeletons\" of cubes (cubic frames), as in the example shown in the figure.
 > 
@@ -212,7 +212,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Cryptarithmetic expression with 8 distinct nonzero digits; prove and solve*
+*Expressão de criptaritmética com 8 dígitos distintos e não nulos; prove e resolva*
 
 > Na expressão abaixo, cada letra representa um algarismo diferente de zero e duas letras diferentes representam algarismos diferentes:
 > $$(F + E + L + I + Z) \times (A + N + O) \times (N + O + V + O)$$
@@ -256,7 +256,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Cryptarithmetic expression with 8 distinct nonzero digits; prove and solve*
+*Expressão de criptaritmética com 8 dígitos distintos e não nulos; prove e resolva*
 
 > In the expression below, each letter represents a nonzero digit and two different letters represent different digits:
 > $$( F + E + L + Z ) \times ( A + N + O ) \times ( N + O + V + O )$$

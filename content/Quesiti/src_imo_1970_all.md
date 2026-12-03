@@ -130,7 +130,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Find n where six consecutive integers split into equal products*
+*Trovare n tale che sei interi consecutivi si suddividano in prodotti uguali*
 
 > Trovare l'insieme di tutti gli interi positivi $n$ con la proprietà che l'insieme $\{n, n+1, n+2, n+3, n+4, n+5\}$ possa essere partizionato in due sottoinsiemi tali che il prodotto dei numeri in un sottoinsieme sia uguale al prodotto dei numeri nell'altro sottoinsieme.
 

@@ -66,7 +66,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find maximum ratio CD/AD in right-trapezoid with perpendicular diagonal*
+*Encontre a razão máxima CD/AD em um trapézio retângulo com diagonal perpendicular*
 
 > Seja $ABCD$ um trapézio retângulo de bases $AB$ e $CD$, com ângulos retos em $A$ e $D$. Dado que a diagonal menor $BD$ é perpendicular ao lado $BC$, determine o menor valor possível para a razão $\dfrac{CD}{AD}$.
 
@@ -94,7 +94,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find maximum ratio CD/AD in right-trapezoid with perpendicular diagonal*
+*Encontre a razão máxima CD/AD em um trapézio retângulo com diagonal perpendicular*
 
 > Let $ABCD$ be a right trapezoid with bases $AB$ and $CD$, with right angles at $A$ and $D$. Given that the shorter diagonal $BD$ is perpendicular to side $BC$, find the maximum possible value of the ratio $\dfrac{CD}{AD}$.
 

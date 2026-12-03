@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find angle BFC in right triangle with bisector and perpendicular conditions*
+*Determine o ângulo BFC em um triângulo retângulo com condições de bissetriz e perpendicularidade.*
 
 > Seja $ABC$ um triângulo acutângulo, e $D$ um ponto sobre $BC$ tal que $AD$ é perpendicular a $BC$. A bissetriz do ângulo $\angle DAC$ intersecta o segmento $DC$ em $E$. Seja $F$ o ponto sobre a reta $AE$ tal que $BF$ é perpendicular a $AE$. Se $\angle BAE = 45^\circ$, calcule a medida do ângulo $\angle BFC$.
 
@@ -43,7 +43,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find angle BFC in right triangle with bisector and perpendicular conditions*
+*Determine o ângulo BFC em um triângulo retângulo com condições de bissetriz e perpendicularidade.*
 
 > Let $ABC$ be a right triangle and $D$ a point on $BC$ such that $AD \perp BC$. The bisector of angle $\angle DAC$ meets segment $DC$ at $E$. Let $F$ be the point on line $AE$ such that $BF \perp AE$. Given that $\angle BAE = 45^\circ$, find the measure of $\angle BFC$.
 
@@ -60,7 +60,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all equations on a blackboard where erased digits give two integer solutions*
+*Encontre todas as equações no quadro-negro em que dígitos apagados resultem em duas soluções inteiras.*
 
 > Em uma lousa encontra-se o seguinte texto:
 >
@@ -96,7 +96,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find all equations on a blackboard where erased digits give two integer solutions*
+*Encontre todas as equações no quadro-negro em que dígitos apagados resultem em duas soluções inteiras.*
 
 > On a blackboard the following text is found:
 > 
@@ -117,7 +117,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find smallest x_1 so that an infinite integer sequence contains 2020*
+*Encontre o menor x_1 tal que uma sequência inteira infinita contenha 2020*
 
 > Consideremos uma sequência infinita $x_1, x_2, \ldots$ de números inteiros positivos tais que, para todo inteiro $n \ge 1$:
 >
@@ -156,7 +156,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find smallest x_1 so that an infinite integer sequence contains 2020*
+*Encontre o menor x_1 tal que uma sequência inteira infinita contenha 2020*
 
 > Consider an infinite sequence $x_1, x_2, \ldots$ of positive integers such that, for every integer $n \ge 1$:
 > 
@@ -282,7 +282,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find k for which Arnaldo wins a 2020x2020 coloring board game*
+*Encontre k para o qual Arnaldo vence um jogo de tabuleiro de coloração 2020x2020*
 
 > Seja $k$ um número inteiro positivo. Arnaldo e Bernaldo jogam um jogo em um tabuleiro $2020 \times 2020$. Inicialmente todas as casas do tabuleiro estão vazias. Uma jogada consiste em escolher uma casa vazia e colocar nesta uma ficha azul ou uma ficha vermelha. Arnaldo vence o jogo se em algum momento existirem $k$ casas consecutivas em uma mesma linha ou coluna preenchidas com fichas de uma mesma cor. Bernaldo vence se todo o tabuleiro é preenchido sem que Arnaldo vença. Arnaldo é o primeiro a jogar e, a partir de então, cada jogador joga alternadamente. Quais são os valores de $k$ para os quais Arnaldo tem uma estratégia vencedora?
 
@@ -312,7 +312,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find k for which Arnaldo wins a 2020x2020 coloring board game*
+*Encontre k para o qual Arnaldo vence um jogo de tabuleiro de coloração 2020x2020*
 
 > Let $k$ be a positive integer. Arnaldo and Bernaldo play a game on a $2020 \times 2020$ board. Initially all cells of the board are empty. A move consists of choosing an empty cell and placing either a blue or a red token on it. Bernaldo wins if at any moment there exist $k$ consecutive cells in the same row or column all filled with tokens of the same color. Arnaldo goes first, and from then on the players alternate. Arnaldo wins if at some point the entire board is filled without Bernaldo winning.
 > 

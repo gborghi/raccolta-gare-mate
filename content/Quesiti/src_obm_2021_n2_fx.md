@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Length (lonjura) defined by iterating the divisor-count operation until reaching 2; count numbers of length 2 and the maximal length in 3..1000*
+*Comprimento (lonjura) definido pela iteração da operação de contagem de divisores até se chegar a 2; conte os números de comprimento 2 e o comprimento máximo em 3..1000*
 
 > Um matemático está se divertindo com números naturais e seus divisores positivos. Para cada inteiro positivo $n \geq 3$, ele faz a seguinte sequência de operações: calcula a quantidade de divisores positivos de $n$, depois ele toma o número obtido e calcula a quantidade de divisores positivos e assim sucessivamente, até obter o número $2$, quando ele finalmente para. A lonjura de $n$ é definida como a quantidade de operações necessárias para se obter o número $2$. Note que sempre se chega em $2$.
 >
@@ -55,7 +55,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Length (lonjura) defined by iterating the divisor-count operation until reaching 2; count numbers of length 2 and the maximal length in 3..1000*
+*Comprimento (lonjura) definido pela iteração da operação de contagem de divisores até se chegar a 2; conte os números de comprimento 2 e o comprimento máximo em 3..1000*
 
 > A mathematician is having fun with natural numbers and their positive divisors. For each positive integer $n$, he carries out the following sequence of operations: he computes the number of positive divisors of $n$, then, from the number obtained, he again computes its number of positive divisors, and so on successively, until he finally obtains the number $2$, at which point he stops. The *lonjura* of $n$ is defined as the number of operations needed to obtain the number $2$. Note that one always ends up at $2$.
 > 
@@ -78,7 +78,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Acute triangle; A_1 is the midpoint of the major arc BC, A_2,A_3 feet of perpendiculars onto AB,AC; prove A_2A_3 bisects BC and that the three analogous lines are concurrent*
+*Triângulo acutângulo; A_1 é o ponto médio do arco maior BC; A_2 e A_3 são os pés das perpendiculares a AB e AC, respectivamente; prove que A_2A_3 bissetora de BC e que as três retas análogas são concorrentes.*
 
 > Seja $ABC$ um triângulo acutângulo. Defina $A_1$ como o ponto médio do maior arco $BC$ do circuncírculo de $ABC$. Sejam $A_2$ e $A_3$ os pés das perperdiculares de $A_1$ até as retas $AB$ e $AC$, respectivamente. Defina $B_2$, $B_3$, $C_2$ e $C_3$ de modo análogo.
 >
@@ -114,7 +114,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Acute triangle; A_1 is the midpoint of the major arc BC, A_2,A_3 feet of perpendiculars onto AB,AC; prove A_2A_3 bisects BC and that the three analogous lines are concurrent*
+*Triângulo acutângulo; A_1 é o ponto médio do arco maior BC; A_2 e A_3 são os pés das perpendiculares a AB e AC, respectivamente; prove que A_2A_3 bissetora de BC e que as três retas análogas são concorrentes.*
 
 > Let $ABC$ be an acute triangle. Define $A_1$ as the midpoint of the major arc $BC$ of the circumcircle of $ABC$. Let $A_2$ and $A_3$ be the feet of the perpendiculars from $A_1$ onto the lines $AB$ and $AC$, respectively. Define $B_1$, $B_2$, $B_3$ and $C_1$, $C_2$, $C_3$ analogously.
 > 
@@ -135,7 +135,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Round-robin with 2021 teams, 3/1/0 scoring; top two play the final, OBM has the tiebreak advantage and won its first match. Find the minimum final score giving a chance at the final*
+*Rodada todos contra todos com 2021 equipes, pontuação 3/1/0; as duas melhores disputam a final, a OBM tem a vantagem no desempate e venceu sua primeira partida. Encontre a pontuação mínima na final que dê uma chance de chegar à final.*
 
 > Em um campeonato de futebol com $2021$ times, todos jogam contra todos exatamente uma vez. Ao final de cada partida, em caso de empate, cada time ganha $1$ ponto e, caso contrário, o vencedor da partida ganha $3$ pontos e o perdedor não ganha e nem perde ponto. Ao final do campeonato, os dois times com as maiores pontuações disputam uma final. O OBM Futebol Clube venceu a sua primeira partida e sabe-se que, por terem vencido o campeonato anterior, eles levam vantagem em qualquer caso de empate na soma de pontos final. Qual é a pontuação final mínima para que o OBM Futebol Clube tenha alguma chance de ir para a final?
 
@@ -163,7 +163,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Round-robin with 2021 teams, 3/1/0 scoring; top two play the final, OBM has the tiebreak advantage and won its first match. Find the minimum final score giving a chance at the final*
+*Rodada todos contra todos com 2021 equipes, pontuação 3/1/0; as duas melhores disputam a final, a OBM tem a vantagem no desempate e venceu sua primeira partida. Encontre a pontuação mínima na final que dê uma chance de chegar à final.*
 
 > In a football championship with $2021$ teams, the teams play against each other, all of them playing exactly once against each of the others. At the end of each match, in case of a draw, each team earns $1$ point; otherwise, the winner of the match earns $3$ points and the loser $0$ points. At the end of the championship, the two teams with the highest scores dispute the final. In case of a tie in points, the result of the first match played between them decides who has the advantage; that is, in any tie in final points the head-to-head winner has the advantage. The OBM Football Club won its first match, and it is known that, being the champion of the previous edition, it takes the advantage in any tie in final points. What is the minimum final score so that the OBM Football Club has some chance of reaching the final?
 
@@ -180,7 +180,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Right triangle ABC (right angle at B) with inscribed square BDEF; incircles of CFE and EDA have radii c and b; inside the square two circles of radius b are tangent and two of radius a are tangent. Find a/c*
+*Triângulo retângulo ABC (ângulo reto em B) com quadrado inscrito BDEF; as incírculos de CFE e EDA têm raios c e b; dentro do quadrado, dois círculos de raio b são tangentes entre si e dois círculos de raio a são tangentes entre si. Determine a/c.*
 
 > Na figura a seguir temos um triângulo $ABC$, retângulo em $B$, e $BDEF$ é um quadrado inscrito nesse triângulo. As circunferências inscritas nos triângulos $CFE$ e $EDA$ possuem raios $c$ e $b$, respectivamente. No interior do quadrado desenham-se duas circunferências de raio $b$ e duas circunferências de raio $a$, cada uma tangente a um dos lados do quadrado, como mostra a figura. Sabe-se que as circunferências de raio $b$ no interior do quadrado são tangentes entre si e tangentes às duas de raio $a$. Lembre-se que quando temos duas circunferências tangentes, o centro é colinear com o ponto de tangência.
 >
@@ -212,7 +212,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Right triangle ABC (right angle at B) with inscribed square BDEF; incircles of CFE and EDA have radii c and b; inside the square two circles of radius b are tangent and two of radius a are tangent. Find a/c*
+*Triângulo retângulo ABC (ângulo reto em B) com quadrado inscrito BDEF; as incírculos de CFE e EDA têm raios c e b; dentro do quadrado, dois círculos de raio b são tangentes entre si e dois círculos de raio a são tangentes entre si. Determine a/c.*
 
 > In the figure below we have a triangle $ABC$, right-angled at $B$, and $BDEF$ is a square inscribed in this triangle. The circles inscribed in the triangles $CFE$ and $EDA$ have radii $c$ and $b$, respectively. Inside the square, two circles of radius $b$ and two circles of radius $a$ are drawn. The two circles of radius $b$ are tangent to each other and the two circles of radius $a$ are tangent to each other. Recall that when two circles are tangent, the center is collinear with the point of tangency.
 > 
@@ -302,7 +302,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*For real a>=1, A(a)={floor(na)}; suppose every positive integer not in A(a) leaves the same remainder r mod 2021. Find all possible a*
+*Para a real tal que a >= 1, A(a) = {floor(na)}; suponha que todo inteiro positivo que não pertence a A(a) deixe o mesmo resto r módulo 2021. Encontre todos os a possíveis.*
 
 > Seja $\alpha \geq 1$ um número real. Considere o conjunto
 > $$A(\alpha) = \{\lfloor n\alpha \rfloor \mid n \text{ inteiro positivo}\} = \{\lfloor \alpha \rfloor, \lfloor 2\alpha \rfloor, \lfloor 3\alpha \rfloor, \lfloor 4\alpha \rfloor, \ldots\}.$$
@@ -340,7 +340,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*For real a>=1, A(a)={floor(na)}; suppose every positive integer not in A(a) leaves the same remainder r mod 2021. Find all possible a*
+*Para a real tal que a >= 1, A(a) = {floor(na)}; suponha que todo inteiro positivo que não pertence a A(a) deixe o mesmo resto r módulo 2021. Encontre todos os a possíveis.*
 
 > Let $\alpha \geq 1$ be a real number. Consider the set
 > $$A(\alpha)=\{\lfloor n\alpha \rfloor \mid n \text{ a positive integer}\}=\{\lfloor \alpha \rfloor, \lfloor 2\alpha \rfloor, \lfloor 3\alpha \rfloor, \lfloor 4\alpha \rfloor, \ldots\}.$$

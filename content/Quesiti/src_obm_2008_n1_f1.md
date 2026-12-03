@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Segments of 1 cm to form equilateral triangles; which count is impossible*
+*Segmentos de 1 cm para formar triângulos equiláteros; qual contagem é impossível*
 
 > Com segmentos de 1 cm de comprimento podemos formar triângulos. Por exemplo, com nove desses segmentos podemos formar um triângulo eqüilátero de lado 3 cm. Com qual número de segmentos a seguir é impossível formar um triângulo?
 >
@@ -48,7 +48,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Segments of 1 cm to form equilateral triangles; which count is impossible*
+*Segmentos de 1 cm para formar triângulos equiláteros; qual contagem é impossível*
 
 > With segments of 1 cm in length we can form triangles. For example, with nine segments we can form an equilateral triangle of side 3. With which number of segments is it impossible to form an equilateral triangle?
 > 
@@ -142,7 +142,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Color preference survey with pie charts; determine overall ranking*
+*Pesquisa de preferência de cores com gráficos de pizza; determine a classificação geral*
 
 > Uma pesquisa foi feita entre pessoas de ambos os sexos, em igual número, com a seguinte pergunta: Entre as cores azul, vermelho e amarelo, qual é a cor que você prefere?
 >
@@ -183,7 +183,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Color preference survey with pie charts; determine overall ranking*
+*Pesquisa de preferência de cores com gráficos de pizza; determine a classificação geral*
 
 > A survey was conducted with people of both sexes, in equal numbers, asking: Among the colors blue, red, and yellow, which do you prefer? Each person gave exactly one answer. The results appear in pie charts below.
 > 
@@ -471,7 +471,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two equal trapezoids joined to form a square with inner square hole; find area*
+*Dois trapézios iguais unidos formam um quadrado com um furo quadrado interno; determine a área.*
 
 > Juntando quatro trapézios iguais de bases $30\,\text{cm}$ e $50\,\text{cm}$, como o da figura ao lado, podemos formar um quadrado de área $2500\,\text{cm}^2$, com um “buraco” quadrado no meio. Qual é a área de cada trapézio, em $\text{cm}^2$?
 >
@@ -504,7 +504,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Two equal trapezoids joined to form a square with inner square hole; find area*
+*Dois trapézios iguais unidos formam um quadrado com um furo quadrado interno; determine a área.*
 
 > By joining two equal trapezoids with bases $30\,\text{cm}$ and $50\,\text{cm}$, side by side, we can form a square of area $2500\,\text{cm}^2$, with a square hole in the middle. What is the area of each trapezoid, in $\text{cm}^2$?
 > 
@@ -738,7 +738,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triangle with AE=BE=CE=CD and angles alpha, beta; find alpha/beta*
+*Triângulo com AE=BE=CE=CD e ângulos alfa, beta; ache alfa/beta*
 
 > No desenho temos $AE = BE = CE = CD$. Além disso, $\alpha$ e $\beta$ são medidas de ângulos. Qual é o valor da razão $\dfrac{\alpha}{\beta}$?
 >
@@ -771,7 +771,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triangle with AE=BE=CE=CD and angles alpha, beta; find alpha/beta*
+*Triângulo com AE=BE=CE=CD e ângulos alfa, beta; ache alfa/beta*
 
 > In the drawing, $AE = BE = CE = CD$. Also, $\alpha$ and $\beta$ are angle measures. What is the value of the ratio $\dfrac{\alpha}{\beta}$?
 > 
@@ -1011,7 +1011,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Cards with 5 colors in 5 regions; rotations make cards equivalent; count distinct cards*
+*Cartas com 5 cores em 5 regiões; rotações tornam as cartas equivalentes; conte as cartas distintas*
 
 > Soninha tem muitos cartões, todos com o mesmo desenho em uma das faces. Ela vai usar cinco cores diferentes (verde, amarelo, azul, vermelho e laranja) para pintar cada uma das cinco partes do desenho, cada parte com uma cor diferente, de modo que não haja dois cartões pintados da mesma forma. Na figura abaixo, por exemplo, os cartões são iguais, pois um deles pode ser girado para se obter o outro. Quantos cartões diferentes Soninha conseguirá produzir?
 >
@@ -1046,7 +1046,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Cards with 5 colors in 5 regions; rotations make cards equivalent; count distinct cards*
+*Cartas com 5 cores em 5 regiões; rotações tornam as cartas equivalentes; conte as cartas distintas*
 
 > Soninha has many cards. Each card has five different colors (green, blue, red, yellow, orange), one in each region of the design. In the figure below, for example, the two cards shown are equal, since one can be rotated to match the other. How many different cards can Soninha produce?
 > 

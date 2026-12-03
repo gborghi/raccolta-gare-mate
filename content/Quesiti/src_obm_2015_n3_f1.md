@@ -182,7 +182,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Self-referential: count vowels and consonants in the correct answer*
+*Auto-referencial: conte vogais e consoantes na resposta correta*
 
 > Qual é a soma dos quadrados das quantidades de vogais e consoantes da resposta correta? Não conte as letras A, B, C, D, E das alternativas.
 >
@@ -215,7 +215,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Self-referential: count vowels and consonants in the correct answer*
+*Auto-referencial: conte vogais e consoantes na resposta correta*
 
 > What is the number of vowels and consonants in the correct answer? The answers are not the letter labels (A, B, C, D, E) but the option texts themselves.
 > 
@@ -235,7 +235,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Next year after 2015 with identical calendar (same day-of-week for every date)*
+*Ano seguinte após 2015, com calendário idêntico (mesmo dia da semana para cada data)*
 
 > Dizemos que dois anos coincidem se têm a mesma quantidade de dias e os dias da semana de todos os seus dias coincidem. O ano de 2015 coincide com 2009; qual é o próximo ano que coincide com 2015? Lembre-se de que os anos múltiplos de 4 no século XXI (com exceção de 2100) são bissextos e têm 366 dias; os demais anos têm 365 dias.
 >
@@ -268,7 +268,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Next year after 2015 with identical calendar (same day-of-week for every date)*
+*Ano seguinte após 2015, com calendário idêntico (mesmo dia da semana para cada data)*
 
 > We say that two years have the same calendar if they have the same number of days and the days of the week coincide on every date. The year 2015 coincides with 2009. Knowing that years that are multiples of 4 in the 21st century (with the exception of 2100) are leap years with 366 days, and all others have 365 days, what is the next year after 2015 that has the same calendar as 2015?
 > 
@@ -288,7 +288,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triangle with distinct integer sides, largest side 2015, minimize area*
+*Triângulo com lados inteiros distintos, maior lado 2015, minimizar a área*
 
 > Um triângulo tem lados inteiros distintos, o maior deles medindo 2015. Quais são as medidas dos dois outros lados se a área do triângulo é a menor possível?
 >
@@ -321,7 +321,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triangle with distinct integer sides, largest side 2015, minimize area*
+*Triângulo com lados inteiros distintos, maior lado 2015, minimizar a área*
 
 > A triangle has all sides with distinct integer lengths, the largest of which is 2015. What are the lengths of the other two sides that make the area of the triangle as small as possible?
 > 
@@ -341,7 +341,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Cyclist Esmeralda meets walker Jade on the way back; find total walk time*
+*A ciclista Esmeralda encontra o caminhante Jade no caminho de volta; determine o tempo total de caminhada.*
 
 > Esmeralda e Jade saíram da secretaria da OBM e foram para o Jardim Botânico. As duas saíram ao mesmo tempo, Esmeralda de bicicleta e Jade caminhando. A velocidade de Esmeralda é o quádruplo da velocidade de Jade, e as duas velocidades são constantes. Esmeralda chegou ao Jardim Botânico, esperou 5 minutos e depois voltou pelo mesmo caminho, encontrando Jade indo, bem na metade do caminho. Quanto tempo demora a caminhada de Jade da secretaria até o Jardim Botânico?
 >
@@ -374,7 +374,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Cyclist Esmeralda meets walker Jade on the way back; find total walk time*
+*A ciclista Esmeralda encontra o caminhante Jade no caminho de volta; determine o tempo total de caminhada.*
 
 > Esmeralda and Jade left the secretary's office of the Botanical Garden at the same time. Esmeralda went by bicycle and Jade on foot. Esmeralda's speed is four times Jade's speed, and both speeds are constant. Esmeralda arrived at the garden 5 minutes early and waited for Jade. When Jade was at the halfway point of the path, Esmeralda began walking back and met Jade. How long does Jade's entire walk from the secretary's office to the Botanical Garden take?
 > 
@@ -394,7 +394,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Identify which number is a root of a quadratic with odd integer coefficients*
+*Identifique qual número é raiz de uma quadrática com coeficientes inteiros ímpares.*
 
 > Um número é dito impadrático quando é raiz de uma equação quadrática com coeficientes inteiros ímpares. Por exemplo, $\dfrac{1+\sqrt{5}}{2}$ é impadrático, pois é raiz da equação $x^2 - x - 1 = 0$. Qual dos números a seguir é impadrático?
 >
@@ -427,7 +427,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Identify which number is a root of a quadratic with odd integer coefficients*
+*Identifique qual número é raiz de uma quadrática com coeficientes inteiros ímpares.*
 
 > A number is called \emph{impar-quadratic} (irrational-odd) if it is a root of a quadratic equation with odd integer coefficients. For example, $\dfrac{1+\sqrt{2}}{2}$ is impar-quadratic, since it is a root of $x^2 - x - 1 = 0$. Which of the following numbers is impar-quadratic?
 > 
@@ -610,7 +610,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Angle relation in triangle ABC with midpoint M of AB and given side lengths*
+*Relação angular no triângulo ABC, com M sendo o ponto médio de AB e comprimentos dos lados dados*
 
 > No triângulo $ABC$, $AB = 2$, $BC = \sqrt{2}$. Seja $M$ o ponto médio do lado $AB$. Se $m(\widehat{BAC}) = \alpha$ e $m(\widehat{BMC}) = \beta$ e $m(\widehat{MBC}) = \gamma$, então:
 >
@@ -645,7 +645,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Angle relation in triangle ABC with midpoint M of AB and given side lengths*
+*Relação angular no triângulo ABC, com M sendo o ponto médio de AB e comprimentos dos lados dados*
 
 > In triangle $ABC$, $AB = 2$ and $BC = \sqrt{2}$. Let $M$ be the midpoint of side $AB$. Set $\alpha = m(\widehat{BAC})$, $\beta = m(\widehat{MBC})$, and $\gamma = m(\widehat{BMC})$. Then:
 > 
@@ -840,7 +840,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest n such that n! ends in exactly 2016 trailing zeros*
+*Menor n tal que n! termina com exatamente 2016 zeros à direita*
 
 > Para $n$ inteiro positivo, o fatorial de $n$ é $n! = 1 \cdot 2 \cdot 3 \cdot \ldots \cdot n$. Não existe $n$ para o qual $n!$ termina em 2015 zeros, mas existe $n$ para o qual $n!$ termina em 2016 zeros. O menor valor de $n$ para o qual isso ocorre é:
 >
@@ -873,7 +873,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Smallest n such that n! ends in exactly 2016 trailing zeros*
+*Menor n tal que n! termina com exatamente 2016 zeros à direita*
 
 > For a positive integer $n$, the factorial is $n! = 1 \cdot 2 \cdot 3 \cdots n$. There is no $n$ for which $n!$ ends in exactly 2015 trailing zeros. Find the smallest $n$ such that $n!$ ends in exactly 2016 trailing zeros.
 > 
@@ -946,7 +946,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*How many digits does the smallest m with digit-sum function f(m)=2015 have*
+*Quantos dígitos tem o menor m cuja função soma-dos-dígitos é f(m)=2015?*
 
 > A função piso, $\lfloor x \rfloor$, indica o maior inteiro menor ou igual a $x$. Por exemplo, $\lfloor 3{,}45 \rfloor = 3$ e $\lfloor 41 \rfloor = 41$. Considere a função $f$, definida nos inteiros não negativos, tal que $f(0) = 0$ e $$f(n) = f\!\left(\left\lfloor \frac{n}{10} \right\rfloor\right) + n - 10\left\lfloor \frac{n}{10} \right\rfloor.$$ Quantos algarismos tem o menor inteiro positivo $m$ tal que $f(m) = 2015$?
 >
@@ -979,7 +979,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*How many digits does the smallest m with digit-sum function f(m)=2015 have*
+*Quantos dígitos tem o menor m cuja função soma-dos-dígitos é f(m)=2015?*
 
 > The floor function $\lfloor x \rfloor$ denotes the largest integer less than or equal to $x$. For example, $\lfloor 3.45 \rfloor = 3$ and $\lfloor 41 \rfloor = 41$. Consider the function $f$ defined on non-negative integers by $f(0) = 0$ and $$f(n) = f\!\left(\left\lfloor \frac{n}{10} \right\rfloor\right) + n - 10\left\lfloor \frac{n}{10} \right\rfloor$$ for all positive integers $n$. How many digits does the smallest positive integer $m$ with $f(m) = 2015$ have?
 > 
@@ -1052,7 +1052,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count four-digit multiples of 99 with all distinct digits*
+*Conte os múltiplos de 99 de quatro dígitos com todos os dígitos distintos.*
 
 > Existem quantos múltiplos de $99$ com quatro dígitos distintos? Lembre-se de que números com quatro algarismos não podem começar com zero à esquerda; em particular, $0123 = 123$ tem três algarismos.
 >
@@ -1085,7 +1085,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count four-digit multiples of 99 with all distinct digits*
+*Conte os múltiplos de 99 de quatro dígitos com todos os dígitos distintos.*
 
 > How many multiples of 99 have exactly four distinct digits? (Four-digit numbers cannot start with zero; for example, $0123 = 123$ has only three digits.)
 > 

@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Form two 4-digit numbers using digits 1 to 8 once each; maximize the difference (find their sum) and minimize the sum (find the smallest possible difference).*
+*Forme dois números de 4 algarismos usando os algarismos de 1 a 8, cada um uma única vez; maximize a diferença (encontre a soma deles) e minimize a soma (encontre a menor diferença possível).*
 
 > Elaine usa cada um dos algarismos de $1$ a $8$ para escrever dois números de quatro algarismos cada.
 >
@@ -55,7 +55,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Form two 4-digit numbers using digits 1 to 8 once each; maximize the difference (find their sum) and minimize the sum (find the smallest possible difference).*
+*Forme dois números de 4 algarismos usando os algarismos de 1 a 8, cada um uma única vez; maximize a diferença (encontre a soma deles) e minimize a soma (encontre a menor diferença possível).*
 
 > Elaine uses each of the digits from $1$ to $8$ to write two four-digit numbers, using each digit once.
 > 
@@ -78,7 +78,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two different hexagons with all interior angles 120 degrees; find the perimeter of ABCDEF and the value of ST+PU from given side lengths.*
+*Dois hexágonos distintos, ambos com todos os ângulos internos iguais a 120 graus; determine o perímetro de ABCDEF e o valor de ST+PU a partir dos comprimentos dos lados fornecidos.*
 
 > Ana desenhou dois hexágonos diferentes com ângulos internos de 120º cada um. Um deles é o hexágono $ABCDEF$ e o outro é o hexágono $PQRSTU$.
 >
@@ -118,7 +118,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Two different hexagons with all interior angles 120 degrees; find the perimeter of ABCDEF and the value of ST+PU from given side lengths.*
+*Dois hexágonos distintos, ambos com todos os ângulos internos iguais a 120 graus; determine o perímetro de ABCDEF e o valor de ST+PU a partir dos comprimentos dos lados fornecidos.*
 
 > Ana drew two different hexagons with interior angles of $120^\circ$ each. One of them is the hexagon $ABCDEF$ and the other is the hexagon $PQRSTU$.
 > 
@@ -141,7 +141,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*From a pile of 25 cards Doroti takes some and returns the rest to Cristina; using divisibility/coprimality/parity facts about the two counts, find the numbers.*
+*De um monte de 25 cartas, Doroti pega algumas e devolve o restante a Cristina; usando fatos sobre divisibilidade/coprimalidade/paridade relativos às duas contagens, determine os números.*
 
 > Cristina mostrou uma pilha de cartões numerados de $1$ a $25$ e pediu para sua amiga Doroti escolher seis desses cartões. Cristina anotou os números e devolveu os cartões à pilha. Em seguida, pediu para Doroti fazer mais uma escolha de seis cartões e anotou novamente os números.
 >
@@ -181,7 +181,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*From a pile of 25 cards Doroti takes some and returns the rest to Cristina; using divisibility/coprimality/parity facts about the two counts, find the numbers.*
+*De um monte de 25 cartas, Doroti pega algumas e devolve o restante a Cristina; usando fatos sobre divisibilidade/coprimalidade/paridade relativos às duas contagens, determine os números.*
 
 > Cristina shows Doroti a pile of $25$ cards and asks her friend Doroti to choose some of them and return the rest to Cristina. Cristina then notes down the numbers of cards Doroti has and the numbers of cards she herself has. Below are the situations.
 > 
@@ -204,7 +204,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*A wooden cube of edge 7 cm is sawn into four rectangular blocks by cuts parallel to its faces; given total surface areas 136, 46, 94 of three blocks, find the cube's surface area and the fourth block's surface area.*
+*Um cubo de madeira com aresta de 7 cm é serrado em quatro blocos retangulares por cortes paralelos às suas faces; sendo 136, 46 e 94 as áreas superficiais totais de três blocos, determine a área superficial do cubo e a área superficial do quarto bloco.*
 
 > Beto serrou um cubo de madeira de aresta $7$ cm em quatro blocos retangulares por meio de cortes paralelos às faces, conforme indicado na figura. Os números da figura indicam, em cm$^2$, a área total da superfície de três desses blocos.
 >
@@ -246,7 +246,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*A wooden cube of edge 7 cm is sawn into four rectangular blocks by cuts parallel to its faces; given total surface areas 136, 46, 94 of three blocks, find the cube's surface area and the fourth block's surface area.*
+*Um cubo de madeira com aresta de 7 cm é serrado em quatro blocos retangulares por cortes paralelos às suas faces; sendo 136, 46 e 94 as áreas superficiais totais de três blocos, determine a área superficial do cubo e a área superficial do quarto bloco.*
 
 > Beto sawed a wooden cube of edge $7$ cm into four rectangular blocks by means of cuts parallel to its faces. The numbers in the figure indicate, in cm$^2$, the total surface area of three of the blocks ($136$, $46$ and $94$).
 > 
@@ -271,7 +271,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Amoebas fuse in pairs (red+red->1 blue, red+blue->2 red, blue+blue->2 red); from 19 blue and 95 red, find the maximum size of the next generation and the number of blue amoebas when the total is 100.*
+*As amebas se fundem em pares (vermelha+vermelha→1 azul, vermelha+azul→2 vermelhas, azul+azul→2 vermelhas); partindo de 19 azuis e 95 vermelhas, determine o tamanho máximo da próxima geração e o número de amebas azuis quando o total for 100.*
 
 > Quando duas amebas vermelhas se juntam, elas se transformam em uma única ameba azul; quando uma ameba vermelha se junta com uma ameba azul, as duas se transformam em três amebas vermelhas e quando duas amebas azuis se juntam, elas se transformam em quatro amebas vermelhas. Fernando observa um tubo de ensaio que contém inicialmente $19$ amebas azuis e $95$ amebas vermelhas.
 >
@@ -311,7 +311,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Amoebas fuse in pairs (red+red->1 blue, red+blue->2 red, blue+blue->2 red); from 19 blue and 95 red, find the maximum size of the next generation and the number of blue amoebas when the total is 100.*
+*As amebas se fundem em pares (vermelha+vermelha→1 azul, vermelha+azul→2 vermelhas, azul+azul→2 vermelhas); partindo de 19 azuis e 95 vermelhas, determine o tamanho máximo da próxima geração e o número de amebas azuis quando o total for 100.*
 
 > When two red amoebas join together, they transform into a single blue amoeba; when one red amoeba joins with one blue amoeba, the two transform into two red amoebas; and when two blue amoebas join together, they transform into two red amoebas. Fernando observes a test tube that initially contains $19$ blue amoebas and $95$ red amoebas.
 > 

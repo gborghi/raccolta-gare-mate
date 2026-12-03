@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count integers between 10 and 13000 whose digits are consecutive and increasing*
+*Conte os inteiros entre 10 e 13000 cujos dígitos são consecutivos e crescentes.*
 
 > Quantos números entre $10$ e $13000$, quando lidos da esquerda para a direita, são formados por dígitos consecutivos e em ordem crescente? Exemplificando, $456$ é um desses números, mas $7890$ não é:
 >
@@ -50,7 +50,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count integers between 10 and 13000 whose digits are consecutive and increasing*
+*Conte os inteiros entre 10 e 13000 cujos dígitos são consecutivos e crescentes.*
 
 > How many numbers between $10$ and $13000$, read from left to right, are formed by consecutive digits in increasing order? For example, $456$ is one of these numbers, but $7890$ is not.
 > (A) $10$ (B) $13$ (C) $18$ (D) $22$ (E) $25$
@@ -746,7 +746,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Numbers 1..12 around a circle with neighbor sums triangular; find number opposite 12*
+*Números de 1 a 12 dispostos em círculo, com as somas dos vizinhos formando números triangulares; determine o número oposto a 12.*
 
 > Esmeralda adora os números triangulares (ou seja, os números $1$, $3$, $6$, $10$, $15$, $21$, $28\ldots$), tanto que mudou de lugar os números $1$, $2$, $3$, $\ldots$, $11$ do relógio de parede do seu quarto de modo que a soma de cada par de números vizinhos é um número triangular. Ela deixou o $12$ no seu lugar original. Que número ocupa o lugar que era do $6$ no relógio original?
 >
@@ -781,7 +781,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Numbers 1..12 around a circle with neighbor sums triangular; find number opposite 12*
+*Números de 1 a 12 dispostos em círculo, com as somas dos vizinhos formando números triangulares; determine o número oposto a 12.*
 
 > Esmeralda adores the triangular numbers (i.e., the numbers $1$, $3$, $6$, $10$, $15$, $21$, $28$, ...), so much so that she decided to place the numbers $1$, $2$, $3$, ..., $12$ around a circle in such a way that the sum of each pair of neighboring numbers is a triangular number. She left $12$ out at first. The number opposite to $12$ in her arrangement (the original number) is:
 > (A) $1$ (B) $4$ (C) $3$ (D) $6$ (E) $10$
@@ -801,7 +801,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sequence with a_{n+1}=a_{n+2}(a_{n+1}+a_n), given a_5=35 find a_4*
+*Sequência com a_{n+1}=a_{n+2}(a_{n+1}+a_n), dado a_5=35, determine a_4*
 
 > Os termos $a_n$ de uma seqüência de inteiros positivos satisfazem a relação
 > $$a_{n+3} = a_{n+2}(a_{n+1} + a_n) \text{ para } n = 1, 2, 3\ldots$$
@@ -840,7 +840,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sequence with a_{n+1}=a_{n+2}(a_{n+1}+a_n), given a_5=35 find a_4*
+*Sequência com a_{n+1}=a_{n+2}(a_{n+1}+a_n), dado a_5=35, determine a_4*
 
 > The terms $a_n$ of a sequence of positive integers satisfy the relation
 > $$a_{n+1} = a_{n+2}(a_{n+1} + a_n)\quad\text{for } n = 1, 2, 3, \ldots$$
@@ -1031,7 +1031,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Angle of a parallelogram such that perpendiculars to its sides form another parallelogram with equal angles*
+*Ângulo de um paralelogramo tal que as perpendiculares aos seus lados formam outro paralelogramo com ângulos iguais*
 
 > Traçando as quatro retas perpendiculares aos lados de um paralelogramo não retângulo pelos seus pontos médios, obtém-se uma região do plano limitada por essas quatro retas. Podemos afirmar que a área dessa região é igual à área do paralelogramo se um dos ângulos do paralelogramo for igual a:
 >
@@ -1064,7 +1064,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Angle of a parallelogram such that perpendiculars to its sides form another parallelogram with equal angles*
+*Ângulo de um paralelogramo tal que as perpendiculares aos seus lados formam outro paralelogramo com ângulos iguais*
 
 > Drawing four lines perpendicular to the sides of a parallelogram, we obtain a region bounded by these four lines which is also a parallelogram. We can state that one of the angles of the original parallelogram, in order for the two parallelograms to have equal angles, is:
 > (A) $30^\circ$ (B) $45^\circ$ (C) $60^\circ$ (D) $75^\circ$ (E) $90^\circ$

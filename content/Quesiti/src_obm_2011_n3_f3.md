@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove every positive integer n has a chapa with exactly n digits*
+*Prove que todo número inteiro positivo n tem uma chapa com exatamente n dígitos.*
 
 > Dizemos que um número inteiro positivo é chapa quando ele é formado apenas por algarismos não nulos e a soma dos quadrados de todos os seus algarismos é também um quadrado perfeito. Por exemplo, 221 é chapa pois $2^2 + 2^2 + 1^2 = 9$ e todos os seus algarismos são não nulos, 403 não é chapa, pois, apesar de $4^2 + 0^2 + 3^2 = 5^2$, um de seus algarismos de 403 é nulo e 12 não é chapa pois $1^2 + 2^2 = 5$ não é quadrado perfeito.
 >
@@ -47,7 +47,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Prove every positive integer n has a chapa with exactly n digits*
+*Prove que todo número inteiro positivo n tem uma chapa com exatamente n dígitos.*
 
 > We say that a positive integer is a **chapa** if it is formed only by non-zero digits and the sum of the squares of its digits is also a perfect square. For example, 221 is a chapa because $2^2 + 2^2 + 1^2 = 9 = 3^2$ and all its digits are non-zero; 403 is not a chapa because $4^2 + 0^2 + 3^2 = 5^2$ but one of its digits is zero; and 5 is not a chapa because $1^2 + 2^2 = 5$ is not a perfect square (note: if all digits of 403 are non-zero then $1^2 + 2^2 = 5$ is not a perfect square).
 > 
@@ -66,7 +66,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find minimum m so every distribution of 2011 stickers among 33 friends is incomplete*
+*Encontre o mínimo m tal que toda distribuição de 2011 adesivos entre 33 amigos seja incompleta.*
 
 > Um álbum, composto por 2011 figurinhas, está sendo colecionado por 33 amigos. Uma distribuição de figurinhas entre os 33 amigos é incompleta quando existe pelo menos uma figurinha que nenhum dos 33 amigos tem. Determinar o menor valor de $m$ com a seguinte propriedade: toda distribuição de figurinhas entre os 33 amigos tal que, para quaisquer dois dos amigos, faltam, para ambos, pelo menos $m$ figurinhas em comum, é incompleta.
 
@@ -95,7 +95,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find minimum m so every distribution of 2011 stickers among 33 friends is incomplete*
+*Encontre o mínimo m tal que toda distribuição de 2011 adesivos entre 33 amigos seja incompleta.*
 
 > An album composed of 2011 stickers is being collected by 33 friends. A distribution among the 33 friends is called *incomplete* when there exists at least one of the 33 friends who has fewer than $m$ stickers. Determine the minimum value of $m$ with the following property: every distribution of stickers among the 33 friends is such that, for any two friends, both are missing, for each of them, at least $m$ stickers in common.
 

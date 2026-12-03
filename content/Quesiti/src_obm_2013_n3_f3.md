@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Tangent lines from exterior point, find CE in terms of a,b*
+*Retas tangentes a partir de um ponto exterior: determine CE em função de a e b*
 
 > Seja $\Gamma$ um círculo e $A$ um ponto exterior a $\Gamma$. As retas tangentes a $\Gamma$ que passam por $A$ tocam $\Gamma$ em $B$ e $C$. Seja $M$ o ponto médio de $AB$. O segmento $MC$ corta $\Gamma$ novamente em $D$ e a reta $AD$ corta $\Gamma$ novamente em $E$. Sendo $AB = a$ e $BC = b$, calcular $CE$ em função de $a$ e $b$.
 
@@ -43,7 +43,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Tangent lines from exterior point, find CE in terms of a,b*
+*Retas tangentes a partir de um ponto exterior: determine CE em função de a e b*
 
 > Let $\Gamma$ be a circle and $A$ a point exterior to $\Gamma$. The tangent lines to $\Gamma$ passing through $A$ touch $\Gamma$ at $B$ and $C$. Let $M$ be the midpoint of $AB$. The segment $MC$ meets $\Gamma$ again at $D$, and the line $AD$ meets $\Gamma$ again at $E$. Given that $AB = a$ and $BC = b$, find $CE$ in terms of $a$ and $b$.
 
@@ -60,7 +60,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Game: Arnaldo picks from A, Bernaldo picks any positive integer, minimize divisors of ab*
+*Jogo: Arnaldo escolhe de A, Bernaldo escolhe qualquer número inteiro positivo, minimize os divisores de ab*
 
 > Arnaldo e Bernaldo fazem a seguinte brincadeira: dado um conjunto finito de inteiros positivos $A$ fixado, que os dois conhecem, Arnaldo escolhe um número $a$ pertencente a $A$, mas não conta a ninguém qual número escolheu. Em seguida, Bernaldo pode escolher um inteiro positivo $b$ qualquer ($b$ pode pertencer a $A$ ou não). Então Arnaldo fala apenas o número de divisores inteiros positivos do produto $ab$. Mostre que Bernaldo pode escolher $b$ de modo que consiga descobrir o número $a$ escolhido por Arnaldo.
 
@@ -88,7 +88,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Game: Arnaldo picks from A, Bernaldo picks any positive integer, minimize divisors of ab*
+*Jogo: Arnaldo escolhe de A, Bernaldo escolhe qualquer número inteiro positivo, minimize os divisores de ab*
 
 > Arnaldo and Bernaldo play the following game: given a fixed finite set $A$ of positive integers, Arnaldo chooses a number $a$ belonging to $A$ (but tells no one which number he chose). Then Bernaldo chooses any positive integer $b$ (which may or may not belong to $A$). Arnaldo then announces only the number of positive divisors of the product $ab$. Show that Arnaldo can always choose $b$ in a way that allows him to discover the number $a$ chosen by Arnaldo.
 
@@ -105,7 +105,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all injective functions from nonzero reals satisfying a functional equation*
+*Encontre todas as funções injetivas de reais não nulos que satisfazem uma equação funcional*
 
 > Encontre todas as funções injetoras $f$ dos reais não nulos nos reais não nulos tais que
 > $$f(x+y)\cdot\bigl(f(x)+f(y)\bigr)=f(xy)$$
@@ -137,7 +137,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find all injective functions from nonzero reals satisfying a functional equation*
+*Encontre todas as funções injetivas de reais não nulos que satisfazem uma equação funcional*
 
 > Find all injective functions $f$ from the nonzero reals to the nonzero reals such that
 > $$f(x+y) \cdot \bigl(f(x) + f(y)\bigr) = f(xy)$$
@@ -201,7 +201,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Irrational x in (0,1): count distinct k-digit blocks in decimal expansion, prove p(k)>=k+1*
+*x irracional em (0,1): conte os blocos distintos de k dígitos na expansão decimal, prove p(k)>=k+1*
 
 > Seja $x$ um número irracional entre $0$ e $1$ e $x=0,a_1a_2a_3\ldots$ sua representação decimal. Para cada $k\ge 1$, seja $p(k)$ a quantidade de sequências distintas $a_{j+1}a_{j+2}\ldots a_{j+k}$ de $k$ algarismos consecutivos na representação decimal de $x$. Prove que $p(k)\ge k+1$ para todo $k$ inteiro positivo.
 
@@ -229,7 +229,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Irrational x in (0,1): count distinct k-digit blocks in decimal expansion, prove p(k)>=k+1*
+*x irracional em (0,1): conte os blocos distintos de k dígitos na expansão decimal, prove p(k)>=k+1*
 
 > Let $x$ be an irrational number with $0 < x < 1$, and let $x = 0.a_1 a_2 a_3 \cdots$ be its decimal expansion. For each $k \ge 1$, let $p(k)$ denote the number of distinct sequences of $k$ consecutive digits in the decimal expansion of $x$. Prove that $p(k) \ge k+1$ for every positive integer $k$.
 

@@ -15,7 +15,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Single problem (Exercice 1) in four parts on 'trios' (a,b,c) with ab+bc+ca=0: geometric loci, integer/primitive trios and counting, a star-product of trios via complex numbers, and the arithmetic of integers represented by u^2+3v^2.*
+*Problème unique (Exercice 1), en quatre parties, sur les « trios » (a,b,c) tels que ab+bc+ca=0 : lieux géométriques, trios entiers/primitifs et dénombrement, un produit en étoile de trios au moyen des nombres complexes, et l'arithmétique des entiers représentés par u^2+3v^2.*
 
 > On appelle trio tout triplet de nombres réels $(a, b, c)$ non tous nuls et vérifiant la relation :
 > $$ab + bc + ca = 0.$$
@@ -112,7 +112,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Single problem (Exercice 1) in four parts on 'trios' (a,b,c) with ab+bc+ca=0: geometric loci, integer/primitive trios and counting, a star-product of trios via complex numbers, and the arithmetic of integers represented by u^2+3v^2.*
+*Problème unique (Exercice 1), en quatre parties, sur les « trios » (a,b,c) tels que ab+bc+ca=0 : lieux géométriques, trios entiers/primitifs et dénombrement, un produit en étoile de trios au moyen des nombres complexes, et l'arithmétique des entiers représentés par u^2+3v^2.*
 
 > A \textbf{trio} is any triple of real numbers $(a,b,c)$, not all zero, satisfying the relation
 > $$ab+bc+ca=0.$$

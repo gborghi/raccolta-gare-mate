@@ -153,7 +153,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count permutations of 1..9 where all elements between i and i+1 are less than i*
+*Conte as permutações de 1..9 em que todos os elementos entre i e i+1 são menores que i*
 
 > Quantas permutações de $1, 2, 3, \ldots, 9$ há com a propriedade de que, para todo $1 \le i < 9$, os números que aparecem entre $i$ e $i + 1$ (onde $i$ pode aparecer tanto antes como depois de $i + 1$) são todos menores do que $i$? Por exemplo, $976412358$ é uma permutação com esta propriedade.
 
@@ -181,7 +181,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count permutations of 1..9 where all elements between i and i+1 are less than i*
+*Conte as permutações de 1..9 em que todos os elementos entre i e i+1 são menores que i*
 
 > How many permutations of $1, 2, 3, \ldots, 9$ have the property that, for every $1 \le i < 9$, all numbers appearing between $i$ and $i+1$ in the permutation (where $i$ may appear either before or after $i+1$) are all less than $i$? For example, $976412358$ is a permutation with this property.
 

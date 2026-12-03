@@ -115,7 +115,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ways to view a cube with three painted faces from visible sides*
+*Maneiras de visualizar um cubo com três faces pintadas a partir dos lados visíveis*
 
 > Soninha pintou as seis faces de um cubo da seguinte maneira: uma face preta e a face oposta vermelha, uma face amarela e a face oposta azul, uma face branca e a oposta verde. Ao olhar para o cubo, de modo a ver três faces, como na figura, e considerando apenas o conjunto das cores das três faces visíveis, de quantas maneiras diferentes pode ser visto esse cubo?
 
@@ -146,7 +146,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Ways to view a cube with three painted faces from visible sides*
+*Maneiras de visualizar um cubo com três faces pintadas a partir dos lados visíveis*
 
 > Soninha painted six faces of a cube in the following way: one face preta (black) and the opposite face vermelha (red), one face amarela (yellow) and the opposite face azul (blue), one face branca (white) and the opposite face verde (green). Looking at the cube so as to see three faces at once, and considering only the set of colors of the three visible faces, in how many different ways can this cube be seen?
 
@@ -166,7 +166,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Last digit when Esmeralda writes positive integers in sequence and stops at the 149162536th digit*
+*O último dígito quando Esmeralda escreve números inteiros positivos em sequência e para no 149162536º dígito*
 
 > Esmeralda foi escrevendo os quadrados dos números inteiros positivos um em seguida ao outro formando o número $149162536\ldots$ e parou quando chegou no centésimo algarismo. Qual foi o último algarismo que ela escreveu?
 
@@ -195,7 +195,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Last digit when Esmeralda writes positive integers in sequence and stops at the 149162536th digit*
+*O último dígito quando Esmeralda escreve números inteiros positivos em sequência e para no 149162536º dígito*
 
 > Esmeralda wrote the positive integers one after another forming a sequence: $1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, \ldots$ and stopped when she reached the $149{,}162{,}536$th digit. What was the last digit she wrote?
 
@@ -260,7 +260,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum candidates scoring highest in a 10-question contest with given scoring rules*
+*Máximo de candidatos com a maior pontuação em uma competição de 10 questões, com regras de pontuação estabelecidas*
 
 > Num concurso com $10$ questões, cada resposta correta valia $3$ pontos, cada resposta errada valia $1$ ponto negativo e cada questão não respondida valia $0$ ponto. Não houve dois candidatos que apresentassem a mesma nota, feitas as correções. Quantos candidatos no máximo fizeram essa prova?
 
@@ -289,7 +289,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Maximum candidates scoring highest in a 10-question contest with given scoring rules*
+*Máximo de candidatos com a maior pontuação em uma competição de 10 questões, com regras de pontuação estabelecidas*
 
 > A contest has $10$ questions; each correct answer scores $3$ points, each wrong answer scores $-1$ point, and each unanswered question scores $0$ points. No two candidates gave the same set of answers, and corrections were done by the same mark sheet. How many candidates at most could have achieved the highest score in this contest?
 
@@ -372,7 +372,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Card faces: sum of digits on reverse; find cards where one face is double the other*
+*Faces das cartas: soma dos dígitos no verso; encontre as cartas em que uma face é o dobro da outra*
 
 > Maria tem $90$ cartões. Ela numerou os cartões de $10$ a $99$ numa das faces e, para cada número escrito, escreveu a soma dos seus algarismos na outra face. Por exemplo, o cartão de número $43$ tem o número $7$ escrito no verso. Em quais cartões um número de uma face é o dobro do número escrito na outra face?
 
@@ -400,7 +400,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Card faces: sum of digits on reverse; find cards where one face is double the other*
+*Faces das cartas: soma dos dígitos no verso; encontre as cartas em que uma face é o dobro da outra*
 
 > Maria has $90$ cards numbered from $10$ to $99$ on one face; on the other face of each card she wrote the sum of the digits of the number on the front. For example, the card with $43$ on the front has $7$ written on the back. In how many cards is the number on one face exactly double the number on the other face?
 
@@ -417,7 +417,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum cuts to merge squares into one; area-preserving cuts of 3x3 and 4x4 into 5x5*
+*Cortes mínimos para unir quadrados em um só; cortes que preservam a área, de 3x3 e 4x4 para 5x5*
 
 > Fazendo três cortes num quadrado $3\times 3$ e juntando as quatro partes resultantes a um quadrado $4\times 4$, obtemos um quadrado $5\times 5$, conforme indicado na figura. Os cortes devem ser paralelos aos lados dos quadrados e não pode haver sobreposição de figuras para a realização dos cortes.
 >
@@ -455,7 +455,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Minimum cuts to merge squares into one; area-preserving cuts of 3x3 and 4x4 into 5x5*
+*Cortes mínimos para unir quadrados em um só; cortes que preservam a área, de 3x3 e 4x4 para 5x5*
 
 > Making three cuts in a $3\times 3$ square and joining the resulting pieces to a $4\times 4$ square, we obtain a $5\times 5$ square, as indicated in the figure. The cuts must be parallel to the sides of the squares and there must be no overlapping of pieces during assembly.
 > 

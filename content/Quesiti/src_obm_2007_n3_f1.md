@@ -178,7 +178,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Die with opposite faces summing 7 rolled four times; find direction of face 1*
+*Um dado em que as faces opostas somam 7 foi lançado quatro vezes; determine a direção da face 1.*
 
 > O desenho abaixo mostra um dado comum cujas somas das pontuações em faces opostas é sempre igual a 7. Ele é colocado em uma mesa horizontal com a face “1” voltada para Leste. O dado é, então, movido quatro vezes. Um movimento consiste em uma rotação de 90° em relação a uma aresta. Depois do primeiro movimento a face em contato com a mesa passa a ser a “1”, depois a “2”, então a “3” e, finalmente, a face “5”. Para que sentido está voltada a face “1” após esta seqüência de movimentos?
 >
@@ -213,7 +213,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Die with opposite faces summing 7 rolled four times; find direction of face 1*
+*Um dado em que as faces opostas somam 7 foi lançado quatro vezes; determine a direção da face 1.*
 
 > The drawing below shows an ordinary die whose sums of the points on opposite faces are always equal to 7. It is placed on a horizontal table with face ``1'' facing East (Leste). The die is then moved four times. A movement consists of a $90^\circ$ rotation about an edge. After the first movement the face in contact with the table becomes ``1'', then ``2'', and finally face ``5''. In which direction is face ``1'' facing after this sequence of movements? (The figure indicates the North and East directions.)
 > 
@@ -235,7 +235,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Numbers grouped into pairs with equal product; which pairs with 10*
+*Números agrupados em pares com produto igual; quais pares com 10*
 
 > Os números $72$, $8$, $24$, $10$, $5$, $45$, $36$, $15$ são agrupados em duplas de modo que o produto de cada dupla é o mesmo. Qual número fica com o $10$?
 >
@@ -268,7 +268,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Numbers grouped into pairs with equal product; which pairs with 10*
+*Números agrupados em pares com produto igual; quais pares com 10*
 
 > The numbers $72$, $8$, $24$, $10$, $5$, $45$, $36$, $15$ are grouped into pairs so that the product of each pair is the same. Which number is paired with $10$?
 > 
@@ -338,7 +338,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sequence 27,207,2007,...; which listed integer is a multiple of 81*
+*Sequência 27,207,2007,...; qual número inteiro da lista é múltiplo de 81?*
 
 > Considere a seguinte seqüência:
 > $$27=3\times3\times3,\quad 207=3\times3\times23,\quad 2007=3\times3\times223,\quad 20007=3\times3\times2223,\ \ldots$$
@@ -375,7 +375,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sequence 27,207,2007,...; which listed integer is a multiple of 81*
+*Sequência 27,207,2007,...; qual número inteiro da lista é múltiplo de 81?*
 
 > Consider the following sequence:
 > $$27=3\times3\times3,\quad 207=3\times3\times23,\quad 2007=3\times3\times223,\quad 20007=3\times3\times2223,\ \ldots$$
@@ -397,7 +397,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Which positive integer n makes the sum of fractions equal to 309*
+*Qual número inteiro positivo n faz com que a soma das frações seja igual a 309?*
 
 > Qual dos inteiros positivos abaixo satisfaz a seguinte equação:
 > $$\frac{4}{n^4}+\frac{5}{n^4}+\frac{6}{n^4}+\cdots+\frac{n^4-6}{n^4}+\frac{n^4-5}{n^4}+\frac{n^4-4}{n^4}=309\,?$$
@@ -432,7 +432,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Which positive integer n makes the sum of fractions equal to 309*
+*Qual número inteiro positivo n faz com que a soma das frações seja igual a 309?*
 
 > Which of the positive integers below satisfies the following equation:
 > $$\frac{4}{n^4}+\frac{5}{n^4}+\frac{6}{n^4}+\cdots+\frac{n^4-6}{n^4}+\frac{n^4-5}{n^4}+\frac{n^4-4}{n^4}=309\,?$$
@@ -575,7 +575,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count quasi-anagrams of BACANA that start with A*
+*Conte os quase-anagramas de BACANA que começam com A*
 
 > Dizemos que uma palavra $Q$ é quase-anagrama de outra palavra $P$ quando $Q$ pode ser obtida retirando-se uma letra de $P$ e trocando a ordem das letras restantes, resultando em uma palavra com uma letra a menos do que $P$. Um quase-anagrama pode ter sentido em algum idioma ou não. Por exemplo, RARO, RACR e ARCO são quase-anagramas de CARRO.
 >
@@ -612,7 +612,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count quasi-anagrams of BACANA that start with A*
+*Conte os quase-anagramas de BACANA que começam com A*
 
 > We say a word $Q$ is a \textit{quasi-anagram} of another word $P$ when $Q$ can be obtained by removing one letter from $P$ and shuffling the order of the remaining letters, resulting in a word with one letter fewer than $P$. A quasi-anagram word need not have meaning in any language. For example, RARO, RACR and ARCO are quasi-anagrams of CARRO.
 > 
@@ -752,7 +752,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Repunits; find possible q with pX^2+qX+r a repunit for every repunit X*
+*Repunitos; encontre possíveis q tais que pX^2+qX+r seja um repuito para todo repuito X*
 
 > Dizemos que um natural $X$ é um repunit quando os seus algarismos são todos iguais a 1, ou seja, quando $X$ é da forma $11\ldots 1$.
 >
@@ -789,7 +789,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Repunits; find possible q with pX^2+qX+r a repunit for every repunit X*
+*Repunitos; encontre possíveis q tais que pX^2+qX+r seja um repuito para todo repuito X*
 
 > We say a natural number $X$ is a \textit{repunit} when all its digits are equal to 1, i.e., when $X$ is of the form $11\ldots1$.
 > 
@@ -917,7 +917,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count integer pairs with x^8+3y^4=4x^2 y^3 and 1<=y<=2007*
+*Conte pares de inteiros tais que x^8+3y^4=4x^2 y^3 e 1<=y<=2007*
 
 > O número de pares $(x, y)$ de inteiros positivos que satisfazem a equação
 > $$x^8 + 3y^4 = 4x^2 y^3,$$
@@ -954,7 +954,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count integer pairs with x^8+3y^4=4x^2 y^3 and 1<=y<=2007*
+*Conte pares de inteiros tais que x^8+3y^4=4x^2 y^3 e 1<=y<=2007*
 
 > The number of pairs $(x,y)$ of positive integers that satisfy the equation
 > $$x^8+3y^4=4x^2y^3,$$
@@ -1102,7 +1102,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest integer perimeter of a triangle with one side 5sqrt3/2*
+*Menor perímetro inteiro de um triângulo com um lado igual a 5sqrt3/2*
 
 > Qual o menor perímetro inteiro possível de um triângulo que possui um dos lados com medida igual a $\dfrac{5\sqrt{3}}{2}$?
 >
@@ -1135,7 +1135,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Smallest integer perimeter of a triangle with one side 5sqrt3/2*
+*Menor perímetro inteiro de um triângulo com um lado igual a 5sqrt3/2*
 
 > What is the smallest possible integer perimeter of a triangle that has one of its sides with measure equal to $\dfrac{5\sqrt{3}}{2}$?
 > 

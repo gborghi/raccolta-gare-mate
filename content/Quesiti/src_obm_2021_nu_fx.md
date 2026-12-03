@@ -15,7 +15,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Circulant 3x3 matrices with det=1: rational entries infinite, integer entries finite*
+*Matrizes circulantes 3x3 com det=1: entradas racionais infinitas, entradas inteiras finitas*
 
 > Considere as matrizes da forma
 > $$M = \begin{pmatrix} a & b & c \\ c & a & b \\ b & c & a \end{pmatrix} \quad \text{e} \quad \det M = 1.$$
@@ -55,7 +55,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Circulant 3x3 matrices with det=1: rational entries infinite, integer entries finite*
+*Matrizes circulantes 3x3 com det=1: entradas racionais infinitas, entradas inteiras finitas*
 
 > Consider matrices of the form
 > $$M = \begin{pmatrix} a & b & c \\ c & a & b \\ b & c & a \end{pmatrix} \qquad \text{with} \quad \det M = 1.$$
@@ -129,7 +129,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all positive integers k for which floor(α^n) = m²−k for all large n*
+*Encontre todos os inteiros positivos k para os quais floor(α^n) = m²−k para todo n grande.*
 
 > Encontre todos os inteiros positivos $k$ para os quais existem um irracional $\alpha > 1$ e um inteiro positivo $N$ tal que $\lfloor \alpha^n \rfloor$ é da forma $m^2 - k$ com $m$ inteiro para todo $n$ inteiro com $n > N$.
 
@@ -157,7 +157,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find all positive integers k for which floor(α^n) = m²−k for all large n*
+*Encontre todos os inteiros positivos k para os quais floor(α^n) = m²−k para todo n grande.*
 
 > Find all positive integers $k$ for which there exist an irrational number $\alpha > 1$ and a positive integer $N$ such that $\lfloor \alpha^n \rfloor$ is of the form $m^2 - k$ for some integer $m$, for every integer $n > N$.
 
@@ -174,7 +174,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*For n>1 let k(n) be the max perfect-power exponent; find limit of Cesaro mean*
+*Para n>1, seja k(n) o expoente máximo de potência perfeita; determine o limite da média de Cesàro.*
 
 > Para cada inteiro $n > 1$ seja $k(n)$ o maior inteiro positivo $k$ tal que $n = m^k$ para algum inteiro positivo $m$. Determine
 > $$\lim_{n \to \infty} \frac{1}{n} \sum_{j=2}^{n} k(j).$$
@@ -205,7 +205,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*For n>1 let k(n) be the max perfect-power exponent; find limit of Cesaro mean*
+*Para n>1, seja k(n) o expoente máximo de potência perfeita; determine o limite da média de Cesàro.*
 
 > For each integer $n > 1$, let $k(n)$ be the largest positive integer $k$ such that $n = m^k$ for some positive integer $m$. Determine
 > $$\lim_{n \to \infty} \frac{1}{n} \sum_{j=2}^{n} k(j).$$

@@ -60,7 +60,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Greedy coprime sequence: find a_0 for which every term is a prime or a prime power*
+*Sequência gulosa de números coprimos: encontre a_0 tal que cada termo seja um número primo ou uma potência de um número primo*
 
 > Dado um inteiro $a_0 > 1$ definimos uma seqüência $(a_n)_{n \ge 0}$ da seguinte forma; para cada $k \ge 0$, $a_{k+1}$ é o menor inteiro $a_{k+1} > a_k$ tal que $\mathrm{mdc}(a_{k+1}, a_0 \cdot a_1 \cdots a_k) = 1$. Diga para quais valores de $a_0$ temos que todos os termos $a_k$ da seqüência são primos ou potências de primos.
 
@@ -88,7 +88,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Greedy coprime sequence: find a_0 for which every term is a prime or a prime power*
+*Sequência gulosa de números coprimos: encontre a_0 tal que cada termo seja um número primo ou uma potência de um número primo*
 
 > Given an integer $a_0 > 1$, we define a sequence $(a_n)_{n \ge 0}$ in the following way: for each $k \ge 0$, $a_{k+1}$ is the smallest integer $a_{k+1} > a_k$ such that $\gcd(a_{k+1}, a_0 \cdot a_1 \cdots a_k) = 1$. Determine for which values of $a_0$ all the terms $a_k$ of the sequence are primes or powers of primes.
 
@@ -105,7 +105,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triangle with side AB trisected and two perpendicularity conditions; find ratio DB/DC*
+*Triângulo com o lado AB trissecionado e duas condições de perpendicularidade; determine a razão DB/DC*
 
 > $E$ e $F$ são pontos do lado $AB$, do triângulo $ABC$, tais que $AE = EF = FB$. $D$ é ponto da reta $BC$ tal que $BC$ é perpendicular a $ED$. $AD$ é perpendicular a $CF$. Os ângulos $BDF$ e $CFA$ medem $x$ e $3x$, respectivamente. Calcule a razão $\frac{DB}{DC}$.
 
@@ -133,7 +133,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triangle with side AB trisected and two perpendicularity conditions; find ratio DB/DC*
+*Triângulo com o lado AB trissecionado e duas condições de perpendicularidade; determine a razão DB/DC*
 
 > $E$ and $F$ are points on side $AB$ of triangle $ABC$, such that $AE = EF = FB$. $D$ is a point on line $BC$ such that $BC$ is perpendicular to $ED$, and $AD$ is perpendicular to $CF$. The angles $\angle BDF$ and $\angle CFA$ measure $x$ and $3x$, respectively. Calculate the ratio $\frac{DB}{DC}$.
 
@@ -150,7 +150,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Starting from 1, press sin or cos 2001 times (radians); find the largest possible result*
+*Partindo de 1, pressione sin ou cos 2001 vezes (em radianos); encontre o maior resultado possível.*
 
 > Uma calculadora tem o número $1$ na tela. Devemos efetuar $2001$ operações, cada uma das quais consistindo em pressionar a tecla sen ou a tecla cos. Essas operações calculam respectivamente o seno e o cosseno com argumentos em radianos. Qual é o maior resultado possível depois das $2001$ operações?
 
@@ -178,7 +178,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Starting from 1, press sin or cos 2001 times (radians); find the largest possible result*
+*Partindo de 1, pressione sin ou cos 2001 vezes (em radianos); encontre o maior resultado possível.*
 
 > A calculator has the number $1$ on its display. We must perform $2001$ operations, each of which consists of pressing one of the two keys $\sin$ or $\cos$ exactly once. These operations compute, respectively, the sine or the cosine of their argument, in radians. What is the largest possible result obtainable after these $2001$ operations?
 
@@ -195,7 +195,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Convex quadrilateral: the four mid-perpendiculars to the sides concur iff it is cyclic*
+*Quadrilátero convexo: as quatro mediatrizes dos lados concorrem se, e somente se, o quadrilátero for cíclico.*
 
 > Em um quadrilátero convexo, a altura em relação a um lado é definida como a perpendicular a esse lado passando pelo ponto médio do lado oposto. Prove que as quatro alturas têm um ponto comum se e somente se o quadrilátero é inscritível, isto é, se e somente se existe uma circunferência que contém seus quatro vértices.
 
@@ -223,7 +223,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Convex quadrilateral: the four mid-perpendiculars to the sides concur iff it is cyclic*
+*Quadrilátero convexo: as quatro mediatrizes dos lados concorrem se, e somente se, o quadrilátero for cíclico.*
 
 > In a convex quadrilateral, the \emph{altitude} relative to a side is defined as the perpendicular to that side passing through the midpoint of the opposite side. Prove that the four altitudes have a common point if and only if the quadrilateral is inscriptible, that is, if and only if there exists a circle that contains its four vertices.
 
@@ -240,7 +240,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Stones in a row of cups with two moves; prove a terminal configuration is reached and is unique*
+*Pedras em uma fileira de copos com dois movimentos; prove que se atinge uma configuração terminal e que ela é única*
 
 > Temos uma fileira longa de copos e $n$ pedras no copo central (copo $0$). Os seguintes movimentos são permitidos:
 >
@@ -284,7 +284,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Stones in a row of cups with two moves; prove a terminal configuration is reached and is unique*
+*Pedras em uma fileira de copos com dois movimentos; prove que se atinge uma configuração terminal e que ela é única*
 
 > We have a long row of cups and $n$ stones in the central cup (cup $0$). The following moves are permitted:
 > 

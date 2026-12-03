@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count two-digit numbers that are neither prime nor multiples of 2, 3, or 5*
+*Conte os números de dois algarismos que não são nem primos nem múltiplos de 2, 3 ou 5.*
 
 > Quantos números de dois algarismos não são primos nem múltiplos de 2, 3 ou 5?
 >
@@ -48,7 +48,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count two-digit numbers that are neither prime nor multiples of 2, 3, or 5*
+*Conte os números de dois algarismos que não são nem primos nem múltiplos de 2, 3 ou 5.*
 
 > How many two-digit numbers are neither prime nor multiples of 2, 3, or 5?
 > 
@@ -68,7 +68,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triangle CDE from 90 degree rotation of ABC around C; find angle alpha*
+*Triângulo CDE resultante da rotação de 90 graus de ABC em torno de C; determine o ângulo alfa*
 
 > O triângulo $CDE$ pode ser obtido pela rotação do triângulo $ABC$ de $90^\circ$ no sentido anti-horário ao redor de $C$, conforme mostrado no desenho abaixo. Podemos afirmar que $\alpha$ é igual a:
 >
@@ -103,7 +103,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triangle CDE from 90 degree rotation of ABC around C; find angle alpha*
+*Triângulo CDE resultante da rotação de 90 graus de ABC em torno de C; determine o ângulo alfa*
 
 > Triangle $CDE$ can be obtained by rotating triangle $ABC$ by $90^\circ$ counterclockwise around $C$, as shown in the drawing below. We can state that $\alpha$ is equal to:
 > 
@@ -178,7 +178,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Pear 90% water, dehydrate to 60% water; find litres evaporated from 100 kg*
+*Pera com 90% de água, desidratar até 60% de água; encontrar os litros evaporados a partir de 100 kg*
 
 > Uma pera tem cerca de 90% de água e 10% de matéria sólida. Um produtor coloca 100 quilogramas de pera para desidratar até o ponto em que a água represente 60% da massa total. Quantos litros de água serão evaporados? (lembre-se: 1 litro de água tem massa de 1 quilograma).
 >
@@ -209,7 +209,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Pear 90% water, dehydrate to 60% water; find litres evaporated from 100 kg*
+*Pera com 90% de água, desidratar até 60% de água; encontrar os litros evaporados a partir de 100 kg*
 
 > A pear is about 90% water and 10% solid matter. A producer places 100 kilograms of pears to dehydrate until the water represents 60% of the total mass. How many litres of water will be evaporated? (Recall: 1 litre of water has a mass of 1 kilogram.)
 > 
@@ -391,7 +391,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Points on circle with 35 degree arcs; smallest n>1 with P_n = P_1*
+*Pontos em uma circunferência com arcos de 35 graus; menor n>1 tal que P_n = P_1*
 
 > Os pontos $P_1, P_2, P_3, \ldots$ estão nesta ordem sobre uma circunferência e são tais que o arco que une cada ponto ao seguinte mede $35°$. O menor valor de $n > 1$ tal que $P_n$ coincide com $P_1$ é:
 >
@@ -424,7 +424,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Points on circle with 35 degree arcs; smallest n>1 with P_n = P_1*
+*Pontos em uma circunferência com arcos de 35 graus; menor n>1 tal que P_n = P_1*
 
 > The points $P_1, P_2, P_3, \ldots$ are in this order on a circle and are such that the arc joining each point to the next measures $35^\circ$. The smallest value of $n > 1$ such that $P_n$ coincides with $P_1$ is:
 > 
@@ -608,7 +608,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count distinct integer solutions of (-6x^2+12x-2)^(x^2-2x+2)=4*
+*Conte o número de soluções inteiras distintas de (-6x^2+12x-2)^(x^2-2x+2)=4*
 
 > O número de soluções inteiras distintas da equação $(-6x^2 + 12x - 2)^{x^2 - 2x + 2} = 4$ é:
 >
@@ -641,7 +641,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count distinct integer solutions of (-6x^2+12x-2)^(x^2-2x+2)=4*
+*Conte o número de soluções inteiras distintas de (-6x^2+12x-2)^(x^2-2x+2)=4*
 
 > The number of distinct integer solutions of the equation $(-6x^2 + 12x - 2)^{x^2 - 2x + 2} = 4$ is:
 > 
@@ -714,7 +714,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Five animals (dogs tell truth, wolves lie); given statements, count the wolves*
+*Cinco animais (cães dizem a verdade, lobos mentem); dadas as afirmações, conte os lobos*
 
 > Cinco animais $A$, $B$, $C$, $D$ e $E$ são cães ou são lobos. Cães sempre contam a verdade e lobos sempre mentem. $A$ diz que $B$ é um cão. $B$ diz que $C$ é um lobo. $C$ diz que $D$ é um lobo. $D$ diz que $B$ e $E$ são animais de espécies diferentes. $E$ diz que $A$ é um cão. Quantos lobos há entre os cinco animais?
 >
@@ -747,7 +747,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Five animals (dogs tell truth, wolves lie); given statements, count the wolves*
+*Cinco animais (cães dizem a verdade, lobos mentem); dadas as afirmações, conte os lobos*
 
 > Five animals $A$, $B$, $C$, $D$ and $E$ are either dogs or wolves. Dogs always tell the truth and wolves always lie. $A$ says that $B$ is a dog. $B$ says that $C$ is a wolf. $C$ says that $D$ is a wolf. $D$ says that $B$ and $E$ are animals of different species. $E$ says that $A$ is a dog. How many wolves are there among the five animals?
 > 
@@ -877,7 +877,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Identify which cube net shows the highlighted cross-section of the cube with a plane*
+*Identifique qual rede de cubo mostra a seção transversal destacada do cubo por um plano.*
 
 > Somente uma das figuras a seguir representa a planificação de um cubo na qual está destacada a sua interseção com um plano. Qual?
 >
@@ -912,7 +912,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Identify which cube net shows the highlighted cross-section of the cube with a plane*
+*Identifique qual rede de cubo mostra a seção transversal destacada do cubo por um plano.*
 
 > Only one of the figures below represents the net (unfolding) of a cube on which is highlighted its intersection with a plane. Which one?
 > 
@@ -1146,7 +1146,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Acute triangle ABC; max of sum of distances from an interior/boundary point to the three sides*
+*Triângulo agudo ABC; máximo da soma das distâncias de um ponto interior/da fronteira aos três lados*
 
 > Para cada ponto pertencente ao interior e aos lados de um triângulo acutângulo $ABC$, considere a soma de suas distâncias aos três lados do triângulo. O valor máximo desta soma é igual
 >
@@ -1187,7 +1187,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Acute triangle ABC; max of sum of distances from an interior/boundary point to the three sides*
+*Triângulo agudo ABC; máximo da soma das distâncias de um ponto interior/da fronteira aos três lados*
 
 > For each point belonging to the interior and to the sides of an acute triangle $ABC$, consider the sum of its distances to the three sides of the triangle. The maximum value of this sum is equal to:
 > 

@@ -15,7 +15,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Study the function f that swaps primes and exponents in a prime factorization, and the iterated sequences f^i(n).*
+*Étudiez la fonction f qui échange les nombres premiers et les exposants dans une factorisation en nombres premiers, ainsi que les suites itérées f^i(n).*
 
 > Problème 1 : Les premiers sont en haut, les exposants sont en bas
 >
@@ -103,7 +103,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Study the function f that swaps primes and exponents in a prime factorization, and the iterated sequences f^i(n).*
+*Étudiez la fonction f qui échange les nombres premiers et les exposants dans une factorisation en nombres premiers, ainsi que les suites itérées f^i(n).*
 
 > Problem 1: The primes on top, the exponents on the bottom.
 > 
@@ -154,7 +154,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*For a sequence of positive reals where at least half of any initial segment is at least twice the last term, show the sequence tends to 0.*
+*Pour une suite de nombres réels positifs telle que, dans tout segment initial, au moins la moitié des termes soient au moins le double du dernier terme, montrer que la suite tend vers 0.*
 
 > Problème 2 : Une suite majoritairement décroissante
 >
@@ -185,7 +185,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*For a sequence of positive reals where at least half of any initial segment is at least twice the last term, show the sequence tends to 0.*
+*Pour une suite de nombres réels positifs telle que, dans tout segment initial, au moins la moitié des termes soient au moins le double du dernier terme, montrer que la suite tend vers 0.*
 
 > Problem 2: A mostly decreasing sequence.
 > 
@@ -204,7 +204,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*A postman visits each of n houses in a row exactly once per trip; count trips, find min and max trip lengths, and the expected length of a random trip.*
+*Un facteur visite chacune des n maisons disposées en ligne exactement une fois par trajet ; compter les trajets, déterminer les longueurs minimale et maximale des trajets, ainsi que la longueur attendue d'un trajet aléatoire.*
 
 > Problème 3 : Le facteur sonne toujours une fois (et une seule)
 >
@@ -265,7 +265,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*A postman visits each of n houses in a row exactly once per trip; count trips, find min and max trip lengths, and the expected length of a random trip.*
+*Un facteur visite chacune des n maisons disposées en ligne exactement une fois par trajet ; compter les trajets, déterminer les longueurs minimale et maximale des trajets, ainsi que la longueur attendue d'un trajet aléatoire.*
 
 > Problem 3: The mailbox rings each time exactly once (and only once).
 > 

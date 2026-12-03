@@ -92,7 +92,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count three-digit positive integers whose digit sum equals 4*
+*Conte os números inteiros positivos de três algarismos cuja soma dos algarismos é igual a 4.*
 
 > Quantos números inteiros positivos de três algarismos têm a soma de seus algarismos igual a $4$?
 > Observação: lembre-se de que zeros à esquerda não devem ser contados como algarismos; por exemplo, o número $031$ tem dois algarismos.
@@ -130,7 +130,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count three-digit positive integers whose digit sum equals 4*
+*Conte os números inteiros positivos de três algarismos cuja soma dos algarismos é igual a 4.*
 
 > How many positive integers with three digits have the sum of their digits equal to $4$? Observation: remember that none of the zeros on the left counts as a digit; for example, the number $031$ has two digits.
 > 
@@ -380,7 +380,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Fraction a/b between 0 and 1/7 from number line position; find possible a+b*
+*Fração a/b, entre 0 e 1/7, a partir da posição na reta numérica; determine os possíveis valores de a+b*
 
 > A fração $\dfrac{a}{b}$, onde $a$ e $b$ são inteiros positivos, representa um número entre $0$ e $1$, na posição indicada no desenho ao lado. Qual é um possível valor para a soma $a+b$?
 >
@@ -418,7 +418,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Fraction a/b between 0 and 1/7 from number line position; find possible a+b*
+*Fração a/b, entre 0 e 1/7, a partir da posição na reta numérica; determine os possíveis valores de a+b*
 
 > The fraction $\dfrac{a}{b}$, where $a$ and $b$ are positive integers, represents a number between $0$ and $\dfrac{1}{7}$, in the position shown in the diagram beside. What is a possible value for the sum $a + b$?
 > 
@@ -668,7 +668,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Queue: 7 people separate them, 6 behind Esmeralda, 2 enter between; find Esmeralda's position*
+*Fila: 7 pessoas separam eles, 6 atrás de Esmeralda, 2 entram no meio; determine a posição de Esmeralda*
 
 > Esmeralda e Pérola estão numa fila. Faltam $7$ pessoas para serem atendidas antes de Pérola e há $6$ pessoas depois de Esmeralda. Duas outras pessoas estão entre Esmeralda e Pérola. Dos números abaixo, qual pode ser o número de pessoas na fila?
 >
@@ -704,7 +704,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Queue: 7 people separate them, 6 behind Esmeralda, 2 enter between; find Esmeralda's position*
+*Fila: 7 pessoas separam eles, 6 atrás de Esmeralda, 2 entram no meio; determine a posição de Esmeralda*
 
 > Esmeralda and Perola are in a queue. Perola notices that $7$ people separate them and that there are $6$ people behind Esmeralda. Two extra people then enter the queue between Esmeralda and Perola. The numbers below could be Esmeralda's position counting from the front of the queue, except:
 > 
@@ -725,7 +725,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Fill table cells with product of row and column headers; count odd-numbered cells*
+*Preencha as células da tabela com o produto dos cabeçalhos da linha e da coluna; conte as células de número ímpar.*
 
 > Preenchemos as casas vazias da tabela ao lado com o produto dos números que estão sombreados na mesma linha e na mesma coluna da casa vazia a ser preenchida. Quantas dessas casas conterão números primos?
 >
@@ -765,7 +765,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Fill table cells with product of row and column headers; count odd-numbered cells*
+*Preencha as células da tabela com o produto dos cabeçalhos da linha e da coluna; conte as células de número ímpar.*
 
 > Fill the empty cells of the table with the product of the numbers of the corresponding row and column. How many cells will contain odd numbers?
 > 
@@ -842,7 +842,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Barcode of black/white bars with three widths; count codes for thin/medium/thick separated by thin whites*
+*Código de barras de barras pretas/brancas com três larguras; códigos de contagem para finas/médias/grossas, separados por brancos finos*
 
 > Um código de barras é formado por barras verticais pretas de três larguras diferentes. Duas barras pretas sempre são separadas por uma barra branca, também com três larguras diferentes. O código começa e termina com uma barra preta, como no exemplo ao lado.
 >
@@ -882,7 +882,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Barcode of black/white bars with three widths; count codes for thin/medium/thick separated by thin whites*
+*Código de barras de barras pretas/brancas com três larguras; códigos de contagem para finas/médias/grossas, separados por brancos finos*
 
 > A barcode is formed by vertical black bars of three different widths. Two black bars are always separated by a white bar, also of three different widths. The code starts and ends with a black bar, as in the example below. Considering the code $S$, formed by a thin black bar, a medium one and a thick one, separated by thin white bars, how many different codes $S$ can be formed?
 > 

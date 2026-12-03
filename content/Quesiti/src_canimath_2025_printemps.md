@@ -262,7 +262,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Prove all collinear integer-distance points have even pairwise distances*
+*Démontrer que tous les points colinéaires à distances entières entre eux ont des distances deux à deux paires.*
 
 > Soit $n \geq 1$ un entier. Rémi a choisi $2n + 1$ points alignés et deux à deux distincts tels que toutes les distances entre deux de ces points sont des nombres entiers. Elsa se rend compte que peu importe le point qu'elle choisit parmi les $2n + 1$ points, lorsqu'elle calcule la somme des $2n$ distances de ce point aux $2n$ autres points, elle obtient un entier pair.
 >
@@ -291,7 +291,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Prove all collinear integer-distance points have even pairwise distances*
+*Démontrer que tous les points colinéaires à distances entières entre eux ont des distances deux à deux paires.*
 
 > Let $n \geq 1$ be an integer. Rémi chose $2n+1$ collinear, pairwise distinct points such that all pairwise distances between these points are integers. Elsa observes that, for any point she picks among the $2n+1$ points, when she computes the $2n$ distances from that point to each of the other $2n$ points, she obtains an even count of odd distances.
 > 
@@ -556,7 +556,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find all n>=2 for which two cyclic-sum sets each cover n consecutive integers*
+*Trouver tous les n>=2 pour lesquels deux ensembles de sommes cycliques couvrent chacun n entiers consécutifs.*
 
 > Déterminer tous les entiers positifs $n \geq 2$ pour lesquels il existe des entiers positifs $a_1, a_2, \ldots, a_n$ tels que les deux ensembles
 > $$\{a_1, a_2, \ldots, a_n\} \quad \text{et} \quad \{a_1+a_2,\, a_2+a_3,\, \ldots,\, a_n+a_1\}$$
@@ -583,7 +583,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find all n>=2 for which two cyclic-sum sets each cover n consecutive integers*
+*Trouver tous les n>=2 pour lesquels deux ensembles de sommes cycliques couvrent chacun n entiers consécutifs.*
 
 > Determine all strictly positive integers $n \geq 2$ for which there exist strictly positive integers $a_1, a_2, \ldots, a_n$ such that both sets
 > $$\{a_1, a_2, \ldots, a_n\} \quad \text{and} \quad \{a_1+a_2,\, a_2+a_3,\, \ldots,\, a_{n-1}+a_n,\, a_n+a_1\}$$

@@ -15,7 +15,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Atypical n-hour clock where 1+6=2; choose n so that 1+12=2*
+*Horloge atypique à n heures où 1+6=2 ; choisir n tel que 1+12=2*
 
 > **1. Une montre atypique.** Quand on regarde une montre du commerce et que la petite aiguille ajoute 12 (heures) à la position graduée sur 1 (heure), elle revient sur la position 1 (heure), comme dans le croquis ci-contre. En quelque sorte, $1 + 12 = 1$.
 >
@@ -59,7 +59,7 @@ level: Olympiades Première
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Atypical n-hour clock where 1+6=2; choose n so that 1+12=2*
+*Horloge atypique à n heures où 1+6=2 ; choisir n tel que 1+12=2*
 
 > **Exercise 1 - For all candidates**
 > 
@@ -314,7 +314,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Cut a quarter-disk into two equal areas along the axis of symmetry: where to cut*
+*Coupez un quart de disque en deux parties de même aire le long de l'axe de symétrie : où couper ?*
 
 > **Exercice 1 (tous les candidats)**
 >
@@ -348,7 +348,7 @@ level: Olympiades Première
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Cut a quarter-disk into two equal areas along the axis of symmetry: where to cut*
+*Coupez un quart de disque en deux parties de même aire le long de l'axe de symétrie : où couper ?*
 
 > **Exercise 1 - For all candidates**
 > 
@@ -853,7 +853,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 3 intro: prove 1+...+m=m(m+1)/2 by reversal, derive shifted-sum formula, and the examples 6, 7, 204*
+*Intro de l'exercice 3 : prouver que 1+...+m=m(m+1)/2 par inversion, déduire la formule de la somme décalée, et les exemples 6, 7, 204*
 
 > **Exercice 3** (candidats de la voie générale NE suivant PAS l’enseignement « spé maths » et TOUS les candidats de la voie technologique)
 >
@@ -944,7 +944,7 @@ level: Olympiades Première
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Exercise 3 intro: prove 1+...+m=m(m+1)/2 by reversal, derive shifted-sum formula, and the examples 6, 7, 204*
+*Intro de l'exercice 3 : prouver que 1+...+m=m(m+1)/2 par inversion, déduire la formule de la somme décalée, et les exemples 6, 7, 204*
 
 > **Exercise 3 - For candidates of the general stream NOT following the 'spe maths' specialty, and ALL technological-stream candidates**
 > 

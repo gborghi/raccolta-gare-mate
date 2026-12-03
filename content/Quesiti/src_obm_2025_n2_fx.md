@@ -105,7 +105,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove quadrilateral KDMR is cyclic in acute triangle with orthocenter*
+*Prove que o quadrilátero KDMR é cíclico num triângulo acutângulo com ortocentro.*
 
 > Seja $ABC$ um triângulo acutângulo com $AB < AC$. Sejam $D$, $E$, $F$ os pés das alturas de $A$, $B$, $C$, respectivamente, e seja $M$ o ponto médio de $BC$. Seja $P$ o ponto de interseção das retas $EF$ e $BC$. Seja $H$ o ortocentro de $ABC$. A reta $PH$ intersecta o círculo de diâmetro $AH$ novamente no ponto $J$. Seja $R$ a reflexão de $A$ por $BC$. As retas $JD$ e $PR$ se encontram em $K$. Prove que o quadrilátero $KDMR$ é cíclico.
 
@@ -133,7 +133,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Prove quadrilateral KDMR is cyclic in acute triangle with orthocenter*
+*Prove que o quadrilátero KDMR é cíclico num triângulo acutângulo com ortocentro.*
 
 > Let $ABC$ be an acute triangle with $AB < AC$. Let $D$, $E$, $F$ be the feet of the altitudes from $A$, $B$, $C$ respectively, and let $M$ be the midpoint of $BC$. Let $H$ be the orthocenter of $ABC$. Let $P$ be the intersection of lines $EF$ and $BC$. The line $PH$ meets the circle with diameter $AH$ again at point $J$. Let $R$ be the reflection of $A$ over $BC$. The lines $JD$ and $PR$ meet at $K$. Prove that the quadrilateral $KDMR$ is cyclic.
 
@@ -219,7 +219,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Integer-coefficient quadratic with positive real root less than 1/2*
+*Quadrática com coeficientes inteiros e raiz real positiva menor que 1/2*
 
 > A equação $ax^2 + bx + c = 0$, com $a$, $b$, $c$ inteiros não nulos, tem uma solução real positiva menor do que $\dfrac{1}{2025}$.
 >
@@ -255,7 +255,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Integer-coefficient quadratic with positive real root less than 1/2*
+*Quadrática com coeficientes inteiros e raiz real positiva menor que 1/2*
 
 > The equation $ax^2 + bx + c = 0$, with $a$, $b$, $c$ non-zero integers, has a positive real solution less than $\dfrac{1}{2}$.
 > 

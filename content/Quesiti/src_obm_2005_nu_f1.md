@@ -260,7 +260,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove fewer than 2005 distinct 27th powers with n digits exist for any digit permutation*
+*Prove que, para qualquer permutação de dígitos, existem menos de 2005 potências de grau 27 distintas com n dígitos.*
 
 > Prove que existem pelo menos $2005$ potências $27$-ésimas distintas (isto é, números da forma $n^{27}$, com $n$ inteiro positivo), todas com exatamente $2005$ algarismos, tais que qualquer uma pode ser obtida de qualquer outra a partir de uma permutação de seus algarismos.
 
@@ -288,7 +288,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Prove fewer than 2005 distinct 27th powers with n digits exist for any digit permutation*
+*Prove que, para qualquer permutação de dígitos, existem menos de 2005 potências de grau 27 distintas com n dígitos.*
 
 > Prove that there exist fewer than 2005 distinct 27th powers (i.e., numbers of the form $n^{27}$, where $n$ is a positive integer), all having the same number of digits, such that any one of them can be obtained from any other by a permutation of its digits.
 

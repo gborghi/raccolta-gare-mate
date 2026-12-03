@@ -78,7 +78,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find positive integers n with floor(sqrt(n))=2013; prove perfect square condition*
+*Encontre inteiros positivos n tais que floor(sqrt(n))=2013; prove a condição de quadrado perfeito*
 
 > a) Encontre todos os inteiros positivos $n$ tais que $\lfloor \sqrt{n} \rfloor = 2013$.
 >
@@ -114,7 +114,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find positive integers n with floor(sqrt(n))=2013; prove perfect square condition*
+*Encontre inteiros positivos n tais que floor(sqrt(n))=2013; prove a condição de quadrado perfeito*
 
 > a) Find all positive integers $n$ such that $\lfloor \sqrt{n} \rfloor = 2013$.
 > 
@@ -135,7 +135,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triangle with circumscribed circle; perpendiculars from D to sides; midpoints perpendicular*
+*Triângulo com circunferência circunscrita; perpendiculares de D às laterais; pontos médios perpendiculares*
 
 > Seja $ABC$ um triângulo. Seja $D$ um ponto na circunferência circunscrita ao triângulo e sejam $E$ e $F$ os pés das perpendiculares de $A$ até $DB$ e $DC$, respectivamente. Finalmente, seja $N$ o ponto médio de $EF$. Sendo $M$ o ponto médio do lado $BC$, prove que as retas $NA$ e $NM$ são perpendiculares.
 >
@@ -167,7 +167,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triangle with circumscribed circle; perpendiculars from D to sides; midpoints perpendicular*
+*Triângulo com circunferência circunscrita; perpendiculares de D às laterais; pontos médios perpendiculares*
 
 > Let $ABC$ be a triangle. Let $D$ be a point on the circumscribed circle of the triangle, and let $E$ and $F$ be the feet of the perpendiculars from $D$ to $AB$ and $DC$, respectively. Let $M$ be the midpoint of side $BC$. Suppose that $N$ is the midpoint of $EF$. Prove that lines $NA$ and $NM$ are perpendicular.
 > 
@@ -186,7 +186,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find two-digit numbers whose quadroid divides them*
+*Encontre números de dois algarismos cujo quadroide os divide.*
 
 > Dado um número de dois dígitos chamamos de seu quadroido o número formado juntando os quadrados de seus dígitos na mesma ordem do número. Por exemplo, os quadroidos de $19$, $72$, $65$ e $23$ são $181$, $494$, $3625$ e $49$, respectivamente. Ache todos os números de dois dígitos que dividem seu quadroido.
 
@@ -214,7 +214,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find two-digit numbers whose quadroid divides them*
+*Encontre números de dois algarismos cujo quadroide os divide.*
 
 > Given a two-digit number, we call its *quadroid* the number formed by concatenating the squares of its digits in the same order. For example, the quadroids of $19$, $72$, $65$ and $23$ are $181$, $494$, $3625$ and $49$, respectively. Find all two-digit numbers whose quadroid divides them.
 
@@ -277,7 +277,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*n semirays from each of A and B; minimum distinct circles through intersection points*
+*n semirretas de cada um de A e B; mínimo de círculos distintos passando pelos pontos de interseção*
 
 > Considere um inteiro positivo $n$ e dois pontos $A$ e $B$ em um plano. Partindo do ponto $A$, são traçadas $n$ semirretas e partindo do ponto $B$, são traçadas $n$ semirretas de modo que todas elas estejam no mesmo semiplano definido pela reta $AB$ e que os ângulos formados pelas $2n$ semirretas com o segmento $AB$ sejam todos agudos. Defina circunferências passando pelos pontos $A$, $B$ e cada ponto de encontro entre as semirretas. Qual a menor quantidade de circunferências distintas que podem ser definidas por essa construção?
 
@@ -305,7 +305,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*n semirays from each of A and B; minimum distinct circles through intersection points*
+*n semirretas de cada um de A e B; mínimo de círculos distintos passando pelos pontos de interseção*
 
 > Consider a positive integer $n$ and two points $A$ and $B$ in a plane. Starting from point $A$, $n$ semirays are drawn, and starting from point $B$, $n$ semirays are drawn, in such a way that all of them lie in the half-plane defined by line $AB$, and that all angles formed by the $2n$ semirays with segment $AB$ are acute. Define circles passing through $A$, $B$ and through each intersection point between a semiray from $A$ and a semiray from $B$. What is the minimum number of **distinct** circles that can be defined by this construction?
 

@@ -60,7 +60,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find ZYX from a cryptarithmetic column addition*
+*Encontre ZYX a partir de uma adição colunar de criptaritmética*
 
 > Na adição a seguir de três números de quatro algarismos cada um, as diferentes letras representam diferentes algarismos. Qual é o número $\overline{ZYX}$?
 >
@@ -91,7 +91,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find ZYX from a cryptarithmetic column addition*
+*Encontre ZYX a partir de uma adição colunar de criptaritmética*
 
 > In the addition of three 4-digit numbers below, different letters represent different digits. What is the number $\overline{ZYX}$?
 > $$\begin{array}{r} XXXX \\ +\; YYYY \\ \hline ZZZZ \\ \hline YXXZ \end{array}$$
@@ -295,7 +295,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Dice game: complete table and find scores from partial info*
+*Jogo de dados: complete a tabela e encontre as pontuações a partir de informações parciais*
 
 > Ana, Beto e Carlos inventaram um jogo em que cada um deles joga um dado e registra como ganho (pontos positivos) o dobro dos pontos obtidos no lançamento, ao mesmo tempo em que os outros dois anotam, cada um, esses pontos como dívidas (pontos negativos). O saldo é revisto a cada jogada.
 >
@@ -355,7 +355,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Dice game: complete table and find scores from partial info*
+*Jogo de dados: complete a tabela e encontre as pontuações a partir de informações parciais*
 
 > Ana, Beto, and Carlos invented a game in which each of them rolls a die and records the gain (positive points) or double the points of the other two obtained in the roll, at the same time the others note them as losses (negative). The score is reviewed after each roll.
 > 

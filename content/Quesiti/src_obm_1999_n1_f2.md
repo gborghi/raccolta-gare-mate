@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Remove 10 digits from a long number to maximize the remaining value*
+*Remova 10 dígitos de um número longo para maximizar o valor restante*
 
 > Corte 10 algarismos do número $1234512345123451234512345$, para que o número restante seja o maior possível.
 
@@ -44,7 +44,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Remove 10 digits from a long number to maximize the remaining value*
+*Remova 10 dígitos de um número longo para maximizar o valor restante*
 
 > Remove 10 digits from the number $12345123451234512345$ so that the remaining number is as large as possible.
 

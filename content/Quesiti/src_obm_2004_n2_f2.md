@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find digit sum a+b+c from a long multiplication*
+*Encontre a soma dos dígitos a+b+c a partir de uma multiplicação longa*
 
 > Na multiplicação a seguir, $a$, $b$ e $c$ são algarismos:
 > $$
@@ -49,7 +49,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find digit sum a+b+c from a long multiplication*
+*Encontre a soma dos dígitos a+b+c a partir de uma multiplicação longa*
 
 > In the following multiplication, $a$, $b$, and $c$ are digits:
 > $$\begin{array}{r} 1\;a\;b \\ \times\quad b\;3 \\ \hline * * * \\ * * * \\ \hline 1\;c\;c\;0\;1 \end{array}$$

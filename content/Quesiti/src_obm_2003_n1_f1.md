@@ -1064,7 +1064,7 @@ $$\begin{array}{|c|c|c|}
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest number obtainable from calculator tree diagram with keys A and B*
+*Maior número obtível a partir do diagrama em árvore da calculadora com as teclas A e B*
 
 > Uma certa máquina tem um visor, onde aparece um número inteiro $x$, e duas teclas A e B. Quando se aperta a tecla A o número do visor é substituído por $2x + 1$. Quando se aperta a tecla B o número do visor é substituído por $3x - 1$.
 >
@@ -1106,7 +1106,7 @@ $$\begin{array}{|c|c|c|}
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Largest number obtainable from calculator tree diagram with keys A and B*
+*Maior número obtível a partir do diagrama em árvore da calculadora com as teclas A e B*
 
 > A certain machine has a display showing a positive integer $x$ and two keys A and B. When key A is pressed, the number on the display is replaced by $2x + 1$. When key B is pressed, the number on the display is replaced by $x - 1$. If the display initially shows 5 and we press key A (the number becomes $2 \times 5 + 1 = 11$), then pressing key B replaces it by $x - 1$. The tree diagram of results that can be obtained is shown in the figure. The largest number of two digits that can be obtained is:
 > 
@@ -1197,7 +1197,7 @@ $$\begin{array}{|c|c|c|}
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*How many cells did Camila mark in the board game with Lara*
+*Quantas células Camila marcou no jogo de tabuleiro com Lara?*
 
 > Camila e Lara estão disputando o seguinte jogo num tabuleiro $4 \times 4$: Camila marca algumas casas do tabuleiro e informa à Lara o número de casas marcadas na vizinhança de cada casa do tabuleiro. Neste jogo, duas casas distintas são consideradas vizinhas se possuem um lado ou um canto (vértice) em comum. Lara deve descobrir quais casas foram marcadas por Camila. Após marcar algumas casas, Camila passou para Lara o seguinte tabuleiro:
 >
@@ -1268,7 +1268,7 @@ $$\begin{array}{|c|c|c|c|}
 <div class="qlang-split" data-lang="en"></div>
 
 
-*How many cells did Camila mark in the board game with Lara*
+*Quantas células Camila marcou no jogo de tabuleiro com Lara?*
 
 > Camila and Lara are playing a game on a $4 \times 4$ board. Camila marks some cells of the board and tells Lara the number of marked cells in the neighbourhood (sharing a side or vertex, i.e., an edge or corner) of each cell. In this game, two distinct cells are considered neighbours if they share a side or a corner. Lara must find out which cells were marked by Camila. After marking some cells, Camila passes the following board to Lara:
 > 

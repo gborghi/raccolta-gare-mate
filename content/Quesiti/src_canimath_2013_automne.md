@@ -62,7 +62,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Count afternoon naps given constraints over 15-day observation*
+*Compter les siestes de l'après-midi selon les contraintes sur une période d'observation de 15 jours*
 
 > Au cours d’un certain nombre de jours, on a observé que chacun des jours où il a plu le matin, il a fait beau l’après-midi, et que chacun des jours où il a plu l’après-midi, il avait fait beau le matin.
 >
@@ -97,7 +97,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count afternoon naps given constraints over 15-day observation*
+*Compter les siestes de l'après-midi selon les contraintes sur une période d'observation de 15 jours*
 
 > During a certain number of days, it was observed that each day on which it rained in the morning it also rained in the afternoon, and that each day on which it rained in the afternoon it had been fine in the morning. During the observation period, it rained on $15$ days, there were $8$ fine mornings, and $13$ fine afternoons.
 > 
@@ -186,7 +186,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Four concentric circles with equal-radius tangent circles; find r/R*
+*Quatre cercles concentriques tangents, de rayon égal ; trouver r/R*
 
 > Quatre cercles $C_1$, $C_2$, $C_3$, $C_4$ de rayons identiques $r$ sont tangents intérieurement à un cercle de rayon $R$. On pose $C_5 = C_1$. On suppose que pour tout $i = 1, 2, 3, 4$, les cercles $C_i$ et $C_{i+1}$ sont tangents. Déterminer la valeur du rapport $r/R$.
 
@@ -215,7 +215,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Four concentric circles with equal-radius tangent circles; find r/R*
+*Quatre cercles concentriques tangents, de rayon égal ; trouver r/R*
 
 > Four circles $C_1, C_2, C_3, C_4$ with identical radii $r$ are each inscribed inside a circle of radius $R$. We set $C_5 = C_1$. We suppose that for each $i = 1, 2, 3, 4$, the circles $C_i$ and $C_{i+1}$ are tangent to each other. Determine the value of the ratio $r/R$.
 

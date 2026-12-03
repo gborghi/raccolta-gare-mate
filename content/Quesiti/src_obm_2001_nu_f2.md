@@ -60,7 +60,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Every line through origin meets infinitely many circles centered at integer points*
+*Toda reta que passa pela origem intercepta infinitas circunferências centradas em pontos inteiros.*
 
 > Seja $\varepsilon$ um número real positivo arbitrário. Com centro em todos os pontos do plano com coordenadas inteiras, traça-se um círculo de raio $\varepsilon$. Prove que toda reta passando pela origem intercepta uma infinidade desses círculos.
 
@@ -88,7 +88,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Every line through origin meets infinitely many circles centered at integer points*
+*Toda reta que passa pela origem intercepta infinitas circunferências centradas em pontos inteiros.*
 
 > Let $\varepsilon$ be an arbitrary positive real number. With center at every point of the plane with integer coordinates, draw a circle of radius $\varepsilon$. Prove that every line passing through the origin meets infinitely many of these circles.
 
@@ -105,7 +105,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Existence of X in SL(2,Z) such that X^t AX equals one of four matrices*
+*Existência de X em SL(2,Z) tal que X^t AX seja igual a uma de quatro matrizes*
 
 > Definimos $SL(2, \mathbb{Z})$ como o conjunto das matrizes $2 \times 2$ com coeficientes inteiros e determinante $1$. Seja $A \in SL(2, \mathbb{Z})$ uma matriz tal que existe $n > 0$ inteiro com $A^n = I$. Prove que existe $X \in SL(2, \mathbb{Z})$ tal que $X^{-1} A X$ é igual a uma das matrizes:
 > $$\pm \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix};\quad \pm \begin{pmatrix} 0 & -1 \\ 1 & 1 \end{pmatrix};\quad \pm \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix};\quad \pm \begin{pmatrix} 0 & -1 \\ 1 & -1 \end{pmatrix}.$$
@@ -135,7 +135,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Existence of X in SL(2,Z) such that X^t AX equals one of four matrices*
+*Existência de X em SL(2,Z) tal que X^t AX seja igual a uma de quatro matrizes*
 
 > Define $SL(2,\mathbb{Z})$ as the set of $2 \times 2$ matrices with integer entries and determinant $1$. Let $A \in SL(2,\mathbb{Z})$ be a matrix such that there exists $n > 0$ an integer with $A^n = I$. Prove that there exists $X \in SL(2,\mathbb{Z})$ such that $X^T A X$ equals one of the following matrices:
 > $$\pm\begin{pmatrix}1 & 0\\0 & 1\end{pmatrix},\quad \pm\begin{pmatrix}0 & -1\\1 & 0\end{pmatrix},\quad \pm\begin{pmatrix}0 & -1\\1 & -1\end{pmatrix},\quad \pm\begin{pmatrix}0 & -1\\1 & 1\end{pmatrix}.$$

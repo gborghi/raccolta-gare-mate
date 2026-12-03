@@ -119,7 +119,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find two 3-digit numbers with digits 1–6 minimising their difference*
+*Encontre dois números de 3 algarismos com algarismos de 1 a 6, minimizando a diferença entre eles.*
 
 > Encontre dois números de três algarismos cada um, usando cada um dos dígitos $1, 2, 3, 4, 5, 6$ exatamente uma vez, de forma que a diferença entre eles (o maior menos o menor) seja a menor possível.
 
@@ -148,7 +148,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find two 3-digit numbers with digits 1–6 minimising their difference*
+*Encontre dois números de 3 algarismos com algarismos de 1 a 6, minimizando a diferença entre eles.*
 
 > Find two three-digit numbers, each using each of the digits $1, 2, 3, 4, 5, 6$ exactly once (one digit per number per position, six digits total across both numbers), such that their difference is as small as possible (the larger minus the smaller). What is that minimum difference?
 
@@ -213,7 +213,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Game with 20 balls on table: which player wins?*
+*Jogo com 20 bolas na mesa: qual jogador vence?*
 
 > Existem 20 balas sobre uma mesa e duas crianças começam a comê-las, uma criança de cada vez. Em cada vez, cada criança deve comer pelo menos uma bala e está proibida de comer mais que a metade das balas que existem sobre a mesa. Nesta brincadeira, ganha a criança que deixar apenas uma bala sobre a mesa. Qual das duas crianças pode sempre ganhar na brincadeira: a primeira ou a segunda a jogar? Como deve fazer para ganhar?
 
@@ -242,7 +242,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Game with 20 balls on table: which player wins?*
+*Jogo com 20 bolas na mesa: qual jogador vence?*
 
 > There are 20 balls on a table and two children take turns eating them, one child at a time. In each turn, a child must eat at least one ball but is forbidden to eat more than half the balls currently on the table. In this game, the child who is forced to eat the last ball loses. Determine which child wins — the first or the second — and describe a winning strategy.
 
@@ -260,7 +260,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Wooden cube 10 cm painted, cut into 1 cm³ cubes: count by painted faces*
+*Cubo de madeira de 10 cm, pintado, cortado em cubos de 1 cm³: conte pelos faces pintadas*
 
 > Pintam-se de preto todas as faces de um cubo de madeira cujas arestas medem 10 centímetros. Por cortes paralelos às faces, o cubo é dividido em 1000 cubos pequenos, cada um com arestas medindo 1 centímetro. Determine:
 > a) o número de cubos que não possuem nenhuma face pintada de preto.
@@ -297,7 +297,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Wooden cube 10 cm painted, cut into 1 cm³ cubes: count by painted faces*
+*Cubo de madeira de 10 cm, pintado, cortado em cubos de 1 cm³: conte pelos faces pintadas*
 
 > The faces of a wooden cube whose edges measure 10 centimetres are painted black. The cube is then divided into 1000 small cubes, each with edges measuring 1 centimetre. Determine:
 > a) the number of small cubes that have no painted face;

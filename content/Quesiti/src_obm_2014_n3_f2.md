@@ -154,7 +154,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count subsets of {1,...,2014} with median 2012, find remainder mod 2014*
+*Conte o número de subconjuntos de {1,...,2014} com mediana 2012, encontre o resto módulo 2014*
 
 > A mediana de um conjunto $\{a_1, a_2, \ldots, a_n\}$ com $a_1 < a_2 < \cdots < a_n$ é igual à média dos dois termos centrais $\dfrac{a_{n/2} + a_{n/2+1}}{2}$ se $n$ é par e ao termo central $a_{(n+1)/2}$ se $n$ é ímpar. Sendo $M$ a quantidade de subconjuntos de $\{1, 2, \ldots, 2014\}$ com mediana igual a $2012$, encontre o resto da divisão de $M$ por $2014$.
 
@@ -182,7 +182,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count subsets of {1,...,2014} with median 2012, find remainder mod 2014*
+*Conte o número de subconjuntos de {1,...,2014} com mediana 2012, encontre o resto módulo 2014*
 
 > The median of a set $\{a_1, a_2, \ldots, a_n\}$ with $a_1 < a_2 < \cdots < a_n$ is defined as the mean of the two central terms $\dfrac{a_{n/2} + a_{n/2+1}}{2}$ when $n$ is even, and as $a_{(n+1)/2}$ when $n$ is odd. Let $M$ be the number of subsets of $\{1, 2, \ldots, 2014\}$ with median equal to $2012$. Find the remainder of the division of $M$ by $2014$.
 
@@ -289,7 +289,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum students in classroom vote with given fraction constraints*
+*Máximo de alunos na sala de aula que votam com as restrições de fração dadas*
 
 > Numa sala de aula, o professor fez uma votação para ver se adiava ou não a data da prova de Matemática. Um terço dos alunos foi contra o adiamento e o restante a favor. Vários alunos argumentaram e o professor fez nova votação, na qual $8$ alunos mudaram de opinião, de modo que $\dfrac{3}{4}$ dos alunos passaram a ser contra o adiamento da prova. No máximo, quantos alunos participaram da votação?
 
@@ -317,7 +317,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Maximum students in classroom vote with given fraction constraints*
+*Máximo de alunos na sala de aula que votam com as restrições de fração dadas*
 
 > In a classroom, a teacher held a vote on whether to postpone the mathematics exam. One third of the students voted in favour of postponement and the rest voted against. Several students argued and the teacher held a new vote, in which exactly $8$ students changed their minds, so that $\dfrac{3}{4}$ of the students voted against postponement. What is the maximum number of students who could have participated in the vote?
 

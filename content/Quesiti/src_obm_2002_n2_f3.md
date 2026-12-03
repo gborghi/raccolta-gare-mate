@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of triangle obtained by reflecting each vertex of a right triangle across the opposite side*
+*Área do triângulo obtido ao refletir cada vértice de um triângulo retângulo em relação ao lado oposto*
 
 > No desenho ao lado, a reta $t$ é perpendicular ao segmento $AB$ e passa pelo seu ponto médio $M$. Dizemos que $A$ é o simétrico de $B$ em relação à reta $t$ (ou em relação ao segmento $PQ$).
 >
@@ -54,7 +54,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Area of triangle obtained by reflecting each vertex of a right triangle across the opposite side*
+*Área do triângulo obtido ao refletir cada vértice de um triângulo retângulo em relação ao lado oposto*
 
 > In the drawing alongside, the line $t$ is perpendicular to the segment $AB$ and passes through its midpoint $M$. We say that $A$ is the reflection of $B$ with respect to the line $t$ (or with respect to the segment $PQ$).
 > 
@@ -122,7 +122,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Matchstick game on an m x n board; first to complete a unit square wins; determine the player with a winning strategy*
+*Jogo de palitos em um tabuleiro m x n; quem completar primeiro um quadrado unitário vence; determine o jogador que possui uma estratégia vencedora.*
 
 > São dados um tabuleiro quadriculado $m \times n$ e palitinhos do tamanho dos lados das casas. Dois jogadores jogam alternadamente e, em cada jogada, um dos jogadores coloca um palitinho sobre um lado de uma casa do tabuleiro, sendo proibido sobrepor palitinhos.
 >
@@ -154,7 +154,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Matchstick game on an m x n board; first to complete a unit square wins; determine the player with a winning strategy*
+*Jogo de palitos em um tabuleiro m x n; quem completar primeiro um quadrado unitário vence; determine o jogador que possui uma estratégia vencedora.*
 
 > You are given a checkered $m \times n$ board and matchsticks of the size of the sides of the cells. Two players play alternately and, on each move, one of the players places a matchstick on a side of a cell of the board, it being forbidden to overlap matchsticks.
 > 
@@ -218,7 +218,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triangle inscribed in a circle; perpendiculars from P on arc AB to BO and AO; prove an isosceles triangle and a product relation*
+*Triângulo inscrito numa circunferência; perpendiculares traçadas de P, sobre o arco AB, a BO e AO; prove um triângulo isósceles e uma relação de produto*
 
 > Seja $ABC$ um triângulo inscrito em uma circunferência de centro $O$ e $P$ um ponto sobre o arco $AB$ que não contém $C$. A perpendicular traçada por $P$ à reta $BO$ intersecta $AB$ em $S$ e $BC$ em $T$. A perpendicular traçada por $P$ a $AO$ intersecta $AB$ em $Q$ e $AC$ em $R$.
 >
@@ -258,7 +258,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triangle inscribed in a circle; perpendiculars from P on arc AB to BO and AO; prove an isosceles triangle and a product relation*
+*Triângulo inscrito numa circunferência; perpendiculares traçadas de P, sobre o arco AB, a BO e AO; prove um triângulo isósceles e uma relação de produto*
 
 > Let $ABC$ be a triangle inscribed in a circle with center $O$, and let $P$ be a point on the arc $AB$ that does not contain $C$. The perpendicular drawn from $P$ to the line $BO$ intersects $AB$ at $S$ and $BC$ at $T$. The perpendicular drawn from $P$ to $AO$ intersects $AB$ at $Q$ and $AC$ at $R$.
 > 
@@ -281,7 +281,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Euler totient phi: prove that for every m there exists n with phi(n) = m!*
+*Totiente de Euler phi: prove que, para todo m, existe n tal que phi(n) = m!.*
 
 > Seja $n$ um inteiro positivo. Definimos $\varphi(n) = \left(1 - \dfrac{1}{p_1}\right) \cdot \left(1 - \dfrac{1}{p_2}\right) \cdot \ldots \cdot \left(1 - \dfrac{1}{p_k}\right) \cdot n$, onde $p_1, p_2, \ldots, p_k$ são os fatores primos distintos de $n$. Prove que para todo $m \ge 1$, existe $n$ tal que $\varphi(n) = m!$.
 >
@@ -313,7 +313,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Euler totient phi: prove that for every m there exists n with phi(n) = m!*
+*Totiente de Euler phi: prove que, para todo m, existe n tal que phi(n) = m!.*
 
 > Let $n$ be a positive integer. We define $\varphi(n) = \left(1 - \dfrac{1}{p_1}\right) \cdot \left(1 - \dfrac{1}{p_2}\right) \cdot \ldots \cdot \left(1 - \dfrac{1}{p_k}\right) \cdot n$, where $p_1, p_2, \ldots, p_k$ are the distinct prime factors of $n$. Prove that for every $m \ge 1$, there exists $n$ such that $\varphi(n) = m!$.
 > 

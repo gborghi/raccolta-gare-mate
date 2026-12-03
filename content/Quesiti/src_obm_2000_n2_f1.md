@@ -917,7 +917,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count rectangles with both A and B as vertices on a 9x9 grid*
+*Conte os retângulos que têm tanto A quanto B como vértices em uma grade 9x9*
 
 > Quantos são os retângulos que têm os pontos $A$ e $B$ como vértices, e cujos vértices estão entre os pontos de interseção das $9$ retas horizontais com as $9$ retas verticais da figura abaixo?
 >
@@ -952,7 +952,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count rectangles with both A and B as vertices on a 9x9 grid*
+*Conte os retângulos que têm tanto A quanto B como vértices em uma grade 9x9*
 
 > How many rectangles contain both points $A$ and $B$ as vertices, with all vertices at the intersections of the $9$ horizontal lines with the $9$ vertical lines shown in the figure?
 > 
@@ -1027,7 +1027,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Travel time from Iracimimirm to Salvador with moving traffic jam*
+*Tempo de viagem de Iracimimirm até Salvador com engarrafamento em movimento*
 
 > De Itacimirim a Salvador, pela estrada do Coco, são $60\text{ km}$. Às $11$ horas, a $15\text{ km}$ de Salvador, dá-se um acidente que provoca um engarrafamento, que cresce à velocidade de $4\text{ km/h}$, no sentido de Itacimirim. A que horas, aproximadamente, devemos sair de Itacimirim para chegar a Salvador ao meio-dia, sabendo que viajamos a $60\text{ km/h}$, exceto na zona de engarrafamento, onde a velocidade é $6\text{ km/h}$?
 >
@@ -1060,7 +1060,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Travel time from Iracimimirm to Salvador with moving traffic jam*
+*Tempo de viagem de Iracimimirm até Salvador com engarrafamento em movimento*
 
 > From Iracimimirm to Salvador along the Coconut Road it is $60\text{ km}$. At $11{:}00$, an accident causes a traffic jam that extends $15\text{ km}$ in the direction of Salvador and moves at $4\text{ km/h}$. We leave Iracimimirm at $11{:}00$, traveling at $60\text{ km/h}$; in the jam zone our speed drops to $6\text{ km/h}$. Approximately what time do we arrive in Salvador?
 > 

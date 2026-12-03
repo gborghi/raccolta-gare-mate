@@ -60,7 +60,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Three integers on a board; each move erases two and writes their sum minus one; can starting from 2,2,2 or 3,3,3 yield 17,75,91?*
+*Três inteiros em um quadro; cada movimento apaga dois e escreve a soma deles menos um; partindo de 2,2,2 ou 3,3,3, é possível obter 17,75,91?*
 
 > Num quadro-negro são escritos três inteiros. Começa-se, então, uma sequência de movimentos onde, em cada passo, apaga-se um deles e escreve-se em seu lugar a soma dos outros dois diminuída de uma unidade. Após vários movimentos, estão escritos no quadro os números $17$, $75$ e $91$. É possível que no início estejam escritos no quadro:
 >
@@ -96,7 +96,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Three integers on a board; each move erases two and writes their sum minus one; can starting from 2,2,2 or 3,3,3 yield 17,75,91?*
+*Três inteiros em um quadro; cada movimento apaga dois e escreve a soma deles menos um; partindo de 2,2,2 ou 3,3,3, é possível obter 17,75,91?*
 
 > On a blackboard three integers are written. Then a sequence of moves is performed in which, at each step, one erases two of them and writes in their place a number equal to the sum of the two erased ones diminished by one unit. After several moves the numbers $17$, $75$ and $91$ are obtained on the blackboard. Is it possible that the numbers written at the start were:
 > 
@@ -162,7 +162,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find the largest natural number that, for some rearrangement (a,b,c,d) of (3,6,9,12), equals the integer cube root of 3^a 6^b 9^c 12^d.*
+*Encontre o maior número natural que, para alguma permutação (a,b,c,d) de (3,6,9,12), é igual à raiz cúbica inteira de 3^a 6^b 9^c 12^d.*
 
 > Determine o maior natural $n$ para o qual existe uma reordenação $(a, b, c, d)$ de $(3, 6, 9, 12)$ (isto é, $\{a, b, c, d\} = \{3, 6, 9, 12\}$) tal que o número $\sqrt[n]{3^{a} \cdot 6^{b} \cdot 9^{c} \cdot 12^{d}}$ seja inteiro. Justifique sua resposta.
 
@@ -190,7 +190,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find the largest natural number that, for some rearrangement (a,b,c,d) of (3,6,9,12), equals the integer cube root of 3^a 6^b 9^c 12^d.*
+*Encontre o maior número natural que, para alguma permutação (a,b,c,d) de (3,6,9,12), é igual à raiz cúbica inteira de 3^a 6^b 9^c 12^d.*
 
 > Determine the largest natural number for which there exists a rearrangement $(a, b, c, d)$ of $(3, 6, 9, 12)$ (that is, $\{a, b, c, d\} = \{3, 6, 9, 12\}$) such that the number $\sqrt[3]{3^a \cdot 6^b \cdot 9^c \cdot 12^d}$ is an integer. Justify your answer.
 
@@ -207,7 +207,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Adding two already-reduced fractions A/B + C/D over their lcm denominator; prove the resulting fraction is already in lowest terms.*
+*Adição de duas frações já reduzidas, A/B + C/D, com denominador igual ao mmc; prove que a fração resultante já está na forma irredutível.*
 
 > Um professor de matemática passou aos seus alunos a adição $\dfrac{A}{B} + \dfrac{C}{D}$, onde $A$, $B$, $C$ e $D$ são inteiros positivos, as frações estão simplificadas ao máximo e os denominadores são números primos entre si. Os alunos adicionaram as frações tirando o mínimo múltiplo comum dos denominadores das parcelas e escrevendo este como o denominador do resultado. Mostre que a fração que os alunos encontraram como resultado está simplificada.
 
@@ -235,7 +235,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Adding two already-reduced fractions A/B + C/D over their lcm denominator; prove the resulting fraction is already in lowest terms.*
+*Adição de duas frações já reduzidas, A/B + C/D, com denominador igual ao mmc; prove que a fração resultante já está na forma irredutível.*
 
 > A mathematics teacher gave his students the addition $\dfrac{A}{B} + \dfrac{C}{D}$, where $A$, $B$, $C$ and $D$ are positive integers and the fractions are already simplified to the maximum (that is, the denominators are coprime with their respective numerators). After simplifying it to the minimum (that is, writing the result with the least common denominator and then reducing the result), show that the fraction the students will find as result is already simplified.
 

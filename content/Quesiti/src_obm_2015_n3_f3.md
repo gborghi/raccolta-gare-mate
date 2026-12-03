@@ -60,7 +60,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest k so every 4n-element subset contains k pairs {a,b} with b multiple of a*
+*Maior k tal que todo subconjunto de 4n elementos contenha k pares {a,b} em que b é múltiplo de a*
 
 > Seja $S = \{1, 2, 3, \ldots, 6n\}$, $n > 1$. Encontre o maior valor de $k$ para o qual a seguinte afirmação é verdadeira: todo subconjunto $A$ de $S$ com $4n$ elementos tem pelo menos $k$ subconjuntos $\{a, b\}$ com $a < b$ e $b$ múltiplo de $a$.
 
@@ -86,7 +86,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Largest k so every 4n-element subset contains k pairs {a,b} with b multiple of a*
+*Maior k tal que todo subconjunto de 4n elementos contenha k pares {a,b} em que b é múltiplo de a*
 
 > Let $S = \{1, 2, 3, \ldots, 6n\}$, $n > 1$. Find the largest value of $k$ for which the following statement is true: every subset $A$ of $S$ with $4n$ elements has at least $k$ two-element subsets $\{a, b\}$ with $a < b$ and $b$ a multiple of $a$.
 
@@ -220,7 +220,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Polynomial f with rational coefficients and integer-valued set S of size n+1 forcing g(t)=f(t) for all t*
+*Polinômio f com coeficientes racionais e conjunto S de valores inteiros, de tamanho n+1, que força g(t)=f(t) para todo t*
 
 > É verdade que existem um polinômio $f(x)$ de coeficientes racionais, nem todos inteiros, de grau $n > 0$, um polinômio $g(x)$, com todos os coeficientes inteiros, e um conjunto $S$ com $n + 1$ inteiros tais que $g(t) = f(t)$ para todo $t \in S$?
 
@@ -248,7 +248,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Polynomial f with rational coefficients and integer-valued set S of size n+1 forcing g(t)=f(t) for all t*
+*Polinômio f com coeficientes racionais e conjunto S de valores inteiros, de tamanho n+1, que força g(t)=f(t) para todo t*
 
 > Is it true that for every polynomial $f(x)$ with rational coefficients, not all integer coefficients, of degree $n > 0$, and for every polynomial $g(x)$ with all integer coefficients, there exists a set $S$ with $n + 1$ integers such that $g(t) = f(t)$ for all $t \in S$?
 

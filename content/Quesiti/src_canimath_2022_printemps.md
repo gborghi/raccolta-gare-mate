@@ -69,7 +69,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Isosceles triangle, symmetric point and altitude foot, find the three angles*
+*Triangle isocèle, point symétrique et pied de la hauteur, trouver les trois angles*
 
 > Soit $AMC$ un triangle isocèle en $M$ et tel que l’angle $\widehat{AMC}$ est aigu. Soit $B$ le symétrique du point $A$ par rapport au point $M$ et soit $H$ le pied de la hauteur issue du sommet $C$ dans le triangle $ABC$. On suppose que $AH = HM$. Calculer les valeurs des trois angles du triangle $ABC$.
 
@@ -94,7 +94,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Isosceles triangle, symmetric point and altitude foot, find the three angles*
+*Triangle isocèle, point symétrique et pied de la hauteur, trouver les trois angles*
 
 > Let $AMC$ be a triangle isosceles at $M$ and such that the angle $\widehat{AMC}$ is acute. Let $B$ be the symmetric of point $A$ with respect to point $M$, and let $H$ be the foot of the altitude from vertex $C$ in triangle $ABC$. Suppose that $AH = HM$. Calculate the values of the three angles of triangle $ABC$.
 
@@ -167,7 +167,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Triangle with two equal-length points on the longest side, prove an angle identity*
+*Triangle avec deux points de même longueur sur le côté le plus long, démontrer une identité angulaire*
 
 > Soit $ABC$ un triangle dans lequel $BC > AB$ et $BC > AC$. Soit $P$ le point du segment $[BC]$ tel que $AB = BP$ et soit $Q$ le point du segment $[BC]$ tel que $AC = CQ$. Montrer que
 > $$\widehat{BAC} + 2\widehat{PAQ} = 180^\circ.$$
@@ -195,7 +195,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triangle with two equal-length points on the longest side, prove an angle identity*
+*Triangle avec deux points de même longueur sur le côté le plus long, démontrer une identité angulaire*
 
 > Let $ABC$ be a triangle in which $BC > AB$ and $BC > AC$. Let $P$ be the point of segment $[BC]$ such that $AB = BP$, and let $Q$ be the point of segment $[BC]$ such that $AC = CQ$. Show that
 > $$\widehat{BAC} + 2\widehat{PAQ} = 180^\circ.$$
@@ -315,7 +315,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Three-colored plane with all colors present; prove a right triangle with three different-colored vertices*
+*Plan trichromatique avec toutes les couleurs présentes ; prouver l'existence d'un triangle rectangle dont les sommets sont de trois couleurs différentes*
 
 > On colorie chaque point du plan avec l’une des trois couleurs bleu, vert ou rouge. Pour chaque couleur, on suppose qu’il existe au moins un point du plan colorié avec cette couleur. Montrer qu’il existe un triangle rectangle dont les trois sommets sont de couleurs différentes deux à deux.
 
@@ -342,7 +342,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Three-colored plane with all colors present; prove a right triangle with three different-colored vertices*
+*Plan trichromatique avec toutes les couleurs présentes ; prouver l'existence d'un triangle rectangle dont les sommets sont de trois couleurs différentes*
 
 > Each point of the plane is colored with one of the three colors blue, green or red. For each color, suppose that there exists at least one point of the plane colored with that color. Show that there exists a right triangle whose three vertices are of pairwise different colors.
 
@@ -359,7 +359,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Diamonds and crystals treasure split in half; find the initial total diamond value*
+*Le trésor de diamants et de cristaux est partagé en deux ; trouvez la valeur totale initiale des diamants.*
 
 > Le prix (en euros) d’un diamant correspond à sa masse (en grammes) élevée au carré puis multipliée par $100$. Le prix (en euros) d’un cristal correspond à trois fois sa masse (en grammes). Martin et Théodore déterrent un trésor composé de pierres précieuses qui sont soit des diamants soit des cristaux et dont la valeur totale est de $5\,000\,000\,\text{\euro}$. Ils découpent chaque pierre précieuse en deux, et prennent chacun une moitié de chaque pierre. La valeur totale des pierres de Martin vaut $2\,000\,000\,\text{\euro}$. En euros, quelle était la valeur totale initiale des diamants contenus dans le trésor ?
 >
@@ -391,7 +391,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Diamonds and crystals treasure split in half; find the initial total diamond value*
+*Le trésor de diamants et de cristaux est partagé en deux ; trouvez la valeur totale initiale des diamants.*
 
 > The price (in euros) of a diamond corresponds to its mass (in grams) raised to the square and then multiplied by $100$. The price (in euros) of a crystal corresponds to three times its mass (in grams). Martin and Theodore unearth a treasure made up of precious stones which are either diamonds or crystals and whose total value is $5\,000\,000\,\text{\euro}$. They cut each precious stone in two, and each takes one half of every stone. The total value of Martin's stones is worth $2\,000\,000\,\text{\euro}$. In euros, what was the initial total value of the diamonds contained in the treasure?
 > 
@@ -410,7 +410,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Isosceles triangle, symmetric point and altitude foot, find the three angles (lycee)*
+*Triangle isocèle, point symétrique et pied de la hauteur, trouver les trois angles (lycée)*
 
 > Soit $AMC$ un triangle isocèle en $M$ et tel que l'angle $\widehat{AMC}$ est aigu. Soit $B$ le symétrique du point $A$ par rapport au point $M$ et soit $H$ le pied de la hauteur issue du sommet $C$ dans le triangle $ABC$. On suppose que $AH = HM$. Calculer les valeurs des trois angles du triangle $ABC$.
 
@@ -435,7 +435,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Isosceles triangle, symmetric point and altitude foot, find the three angles (lycee)*
+*Triangle isocèle, point symétrique et pied de la hauteur, trouver les trois angles (lycée)*
 
 > Let $AMC$ be a triangle isosceles at $M$ and such that the angle $\widehat{AMC}$ is acute. Let $B$ be the symmetric of point $A$ with respect to point $M$, and let $H$ be the foot of the altitude from vertex $C$ in triangle $ABC$. Suppose that $AH = HM$. Calculate the values of the three angles of triangle $ABC$.
 
@@ -602,7 +602,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Three-colored plane with all colors present; prove a right triangle with three different-colored vertices (lycee)*
+*Plan trichromatique avec toutes les couleurs présentes ; prouver l'existence d'un triangle rectangle dont les sommets sont de trois couleurs différentes (lycée)*
 
 > On colorie chaque point du plan avec l'une des trois couleurs bleu, vert ou rouge. Pour chaque couleur, on suppose qu'il existe au moins un point du plan colorié avec cette couleur. Montrer qu'il existe un triangle rectangle dont les trois sommets sont de couleurs différentes deux à deux.
 
@@ -627,7 +627,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Three-colored plane with all colors present; prove a right triangle with three different-colored vertices (lycee)*
+*Plan trichromatique avec toutes les couleurs présentes ; prouver l'existence d'un triangle rectangle dont les sommets sont de trois couleurs différentes (lycée)*
 
 > Each point of the plane is colored with one of the three colors blue, green or red. For each color, suppose that there exists at least one point of the plane colored with that color. Show that there exists a right triangle whose three vertices are of pairwise different colors.
 
@@ -644,7 +644,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Increasing positive integers with a divisibility hypothesis; prove two inequalities*
+*Entiers positifs croissants avec une hypothèse de divisibilité ; prouver deux inégalités*
 
 > Soient $a_1 < \ldots < a_n$ des entiers strictement positifs. On suppose que pour toute paire d'entiers $(i, j)$ vérifiant $1 \leqslant i < j \leqslant n$, le nombre $\dfrac{a_i}{a_j - a_i}$ est un entier.
 >
@@ -679,7 +679,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Increasing positive integers with a divisibility hypothesis; prove two inequalities*
+*Entiers positifs croissants avec une hypothèse de divisibilité ; prouver deux inégalités*
 
 > Let $a_1 < \ldots < a_n$ be strictly positive integers. Suppose that for every pair of integers $(i, j)$ verifying $1 \le i < j \le n$, the number $\dfrac{a_i}{a_j - a_i}$ is an integer.
 > 

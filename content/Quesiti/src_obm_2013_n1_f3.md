@@ -155,7 +155,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Square paper folded at each vertex forms a pinwheel; find gray/white area ratio and overlap area*
+*Papel quadrado dobrado em cada vértice forma uma pipa; determine a razão entre as áreas cinza e branca e a área de sobreposição.*
 
 > Paulo possui uma folha de papel $ABCD$ quadrada de lado $20$ cm. A frente da folha é branca e o verso é cinza. O ponto $E$ é marcado no centro da folha. Ele decide fazer um cata-vento com a folha. Para isso, ele recorta o segmento $BE$ e dobra a ponta que estava no ponto $B$ até o ponto $E$. Ele repete o procedimento para cada um dos outros três vértices do quadrado, completando o cata-vento.
 >
@@ -197,7 +197,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Square paper folded at each vertex forms a pinwheel; find gray/white area ratio and overlap area*
+*Papel quadrado dobrado em cada vértice forma uma pipa; determine a razão entre as áreas cinza e branca e a área de sobreposição.*
 
 > Paulo has a square sheet of paper $ABCD$ with side $20$ cm. The front of the sheet is white and the back is gray. He marks the center $X$ of the square $ABCD$. To make the fold he cuts along segment $BE$, where $E$ is the midpoint of a side, and folds the triangular flap so that point $B$ meets point $E$ (i.e., vertex $B$ is folded to meet the center $X$ of the fold). He repeats the procedure for each of the other three vertices of the square, completing the pinwheel (*cata-vento*), as shown in the figure.
 > 
@@ -279,7 +279,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Fill 3x3 grid with distinct positive integers so any two adjacent numbers divide each other*
+*Preencha uma grade 3x3 com números inteiros positivos distintos de modo que quaisquer dois números adjacentes se dividam mutuamente.*
 
 > Desejamos preencher tabuleiros $3 \times 3$ com $9$ inteiros positivos distintos sendo que números $a$ e $b$ que têm um lado em comum devem ser tais que $a$ é divisível por $b$ ou $b$ é divisível por $a$.
 >
@@ -323,7 +323,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Fill 3x3 grid with distinct positive integers so any two adjacent numbers divide each other*
+*Preencha uma grade 3x3 com números inteiros positivos distintos de modo que quaisquer dois números adjacentes se dividam mutuamente.*
 
 > We wish to fill a $3 \times 3$ table with $9$ distinct positive integers such that any two numbers sharing a side satisfy: one is divisible by the other (i.e., for any two adjacent entries $a$ and $b$, either $a \mid b$ or $b \mid a$).
 > 

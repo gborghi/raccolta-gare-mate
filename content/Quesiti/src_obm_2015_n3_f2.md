@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Esmeralda solves bx=a instead of ax=b; her root is the correct root minus 60; find m+n from correct root m+sqrt(n)*
+*Esmeralda resolve bx=a em vez de ax=b; sua raiz é a raiz correta menos 60; determine m+n a partir da raiz correta m+sqrt(n)*
 
 > O professor Piraldo passou para Esmeralda uma equação da forma $ax = b$, sendo $a$ e $b$ reais. Esmeralda se enganou e resolveu a equação $bx = a$, obtendo uma solução que é igual à correta menos $60$. Se a solução correta é da forma $m + \sqrt{n}$ com $m$ e $n$ inteiros, qual é o valor de $m + n$?
 
@@ -43,7 +43,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Esmeralda solves bx=a instead of ax=b; her root is the correct root minus 60; find m+n from correct root m+sqrt(n)*
+*Esmeralda resolve bx=a em vez de ax=b; sua raiz é a raiz correta menos 60; determine m+n a partir da raiz correta m+sqrt(n)*
 
 > (Part A) Professor Piraldo gave Esmeralda an equation of the form $ax = b$, where $a$ and $b$ are real. Esmeralda makes a mistake and solves the equation $bx = a$, obtaining a solution that is equal to the correct solution minus $60$. If the correct solution is of the form $m + \sqrt{n}$ with $m$ and $n$ integers, what is the value of $m + n$?
 
@@ -105,7 +105,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triangle inscribed in circle with given angles; random interior point X, probability X is closer to B than to A or C; find p×q*
+*Triângulo inscrito numa circunferência com ângulos dados; ponto interno aleatório X; probabilidade de X estar mais próximo de B do que de A ou C; determine p×q*
 
 > Três pontos $A$, $B$ e $C$ são marcados no bordo de um círculo de modo que $m(\widehat{BAC}) = 60^\circ$, $m(\widehat{ABC}) = 80^\circ$ e $m(\widehat{ACB}) = 40^\circ$. Escolhemos ao acaso um ponto $X$ no interior do círculo. A probabilidade de que, entre os pontos $A$, $B$ e $C$, o mais distante de $X$ seja $B$ é $\frac{p}{q}$, em que $p$ e $q$ são primos entre si. Quanto vale $p \cdot q$?
 
@@ -133,7 +133,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triangle inscribed in circle with given angles; random interior point X, probability X is closer to B than to A or C; find p×q*
+*Triângulo inscrito numa circunferência com ângulos dados; ponto interno aleatório X; probabilidade de X estar mais próximo de B do que de A ou C; determine p×q*
 
 > (Part A) Three points $A$, $B$ and $C$ are marked on the boundary of a circle in such a way that $m(\widehat{BAC}) = 60^\circ$, $m(\widehat{ABC}) = 80^\circ$ and $m(\widehat{ACB}) = 40^\circ$. A point $X$ is chosen at random in the interior of the circle. The probability that, among $A$, $B$ or $C$, the point $X$ is closer to $B$ is $\frac{p}{q}$, where $p$ and $q$ are coprime integers. How much is $p \cdot q$?
 
@@ -150,7 +150,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count 5-element subsets of {1,...,20} that in increasing order have consecutive differences greater than 1,2,3,4*
+*Conte os subconjuntos de 5 elementos de {1,...,20} que, em ordem crescente, têm diferenças consecutivas maiores que 1,2,3,4.*
 
 > Um subconjunto de $5$ elementos do conjunto $\{1, 2, 3, \ldots, 20\}$ é dito largo se ao colocar os seus elementos em ordem crescente tivermos a propriedade de que a diferença do segundo menos o primeiro é maior que $1$, do terceiro para o segundo é maior que $2$, do quarto para o terceiro é maior que $3$ e do quinto para o quarto é maior que $4$. Existem quantos subconjuntos largos?
 
@@ -178,7 +178,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count 5-element subsets of {1,...,20} that in increasing order have consecutive differences greater than 1,2,3,4*
+*Conte os subconjuntos de 5 elementos de {1,...,20} que, em ordem crescente, têm diferenças consecutivas maiores que 1,2,3,4.*
 
 > (Part A) A subset of $5$ elements of the set $\{1, 2, 3, \ldots, 20\}$ is called $largo$ (large) if, when we write its elements in increasing order, they have the property that the difference between the second and the first element is greater than $1$, the difference between the third and the second is greater than $2$, the difference between the fourth and the third is greater than $3$, and the difference between the fifth and the fourth is greater than $4$. How many large subsets are there?
 
@@ -195,7 +195,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Recursively defined functions f,g on nonnegative integers; count n in [0,2015] with f(n)=0*
+*Funções f,g definidas recursivamente em inteiros não negativos; conte n em [0,2015] tal que f(n)=0*
 
 > Sejam $f$ e $g$ funções dos inteiros não negativos nos inteiros não negativos tais que $f(0) = g(0) = 0$, $f(2x + 1) = g(x)$, $g(2x) = f(x)$ e $f(2x) = g(2x + 1) = x$ para todo $x$ inteiro não negativo. Quantos valores de $n$ tais que $0 \leq n \leq 2015$ satisfazem $f(n) = 0$?
 
@@ -223,7 +223,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Recursively defined functions f,g on nonnegative integers; count n in [0,2015] with f(n)=0*
+*Funções f,g definidas recursivamente em inteiros não negativos; conte n em [0,2015] tal que f(n)=0*
 
 > (Part A) Let $f$ and $g$ be functions from the nonnegative integers to the nonnegative integers such that $f(0) = g(0) = 0$, and (functional equations relating $f(2x+1)$, $g(2x)$, $f(x)$, $g(2x+1)$, and $x$) hold for every nonnegative integer $x$. How many values of $n$ with $0 \le n \le 2015$ satisfy $f(n) = 0$?
 
@@ -381,7 +381,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest integer a>1 such that a^(2^n)-1 is a multiple of 2015 for some positive integer n*
+*Menor inteiro a>1 tal que a^(2^n)-1 seja múltiplo de 2015 para algum inteiro positivo n*
 
 > Qual é o menor inteiro $a > 1$ para o qual existe $n$ inteiro positivo tal que $a^{2^n} - 1$ é múltiplo de $2015$?
 
@@ -409,7 +409,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Smallest integer a>1 such that a^(2^n)-1 is a multiple of 2015 for some positive integer n*
+*Menor inteiro a>1 tal que a^(2^n)-1 seja múltiplo de 2015 para algum inteiro positivo n*
 
 > (Part B) What is the smallest integer $a > 1$ for which there exists a positive integer $n$ such that $a^{2^n} - 1$ is a multiple of $2015$?
 

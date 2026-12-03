@@ -145,7 +145,7 @@ level: TFJM²
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*On the Nine Men's Morris board, define a 'mill figure': points and straight segments with each segment holding 3 points and each point on 2 segments; find minimal point count, connectedness, similarity classes and counting, with a generalized variant.*
+*Sur le plateau de Nine Men's Morris, définissez une « figure de moulin » : des points et des segments rectilignes, chaque segment contenant 3 points et chaque point appartenant à 2 segments ; déterminez le nombre minimal de points, la connexité, les classes de similitude et le dénombrement, avec une variante généralisée.*
 
 > 2. Jeu du Moulin
 >
@@ -242,7 +242,7 @@ level: TFJM²
 <div class="qlang-split" data-lang="en"></div>
 
 
-*On the Nine Men's Morris board, define a 'mill figure': points and straight segments with each segment holding 3 points and each point on 2 segments; find minimal point count, connectedness, similarity classes and counting, with a generalized variant.*
+*Sur le plateau de Nine Men's Morris, définissez une « figure de moulin » : des points et des segments rectilignes, chaque segment contenant 3 points et chaque point appartenant à 2 segments ; déterminez le nombre minimal de points, la connexité, les classes de similitude et le dénombrement, avec une variante généralisée.*
 
 > 2. The game of the Mill.
 > 
@@ -293,7 +293,7 @@ level: TFJM²
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Among N barrels, exactly k are contaminated by a lethal dye; using detectors that test mixtures of chosen barrels, find a strategy minimizing the number of detectors $D_{N,k}(S)$ under perfect, threshold-sensitive, probabilistic and dynamic detector models.*
+*Parmi N fûts, exactement k sont contaminés par un colorant mortel ; en utilisant des détecteurs qui testent des mélanges de fûts choisis, trouver une stratégie minimisant le nombre de détecteurs $D_{N,k}(S)$ dans le cadre de modèles de détecteurs parfaits, sensibles au seuil, probabilistes et dynamiques.*
 
 > 3. Poison dans les boissons
 >
@@ -388,7 +388,7 @@ level: TFJM²
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Among N barrels, exactly k are contaminated by a lethal dye; using detectors that test mixtures of chosen barrels, find a strategy minimizing the number of detectors $D_{N,k}(S)$ under perfect, threshold-sensitive, probabilistic and dynamic detector models.*
+*Parmi N fûts, exactement k sont contaminés par un colorant mortel ; en utilisant des détecteurs qui testent des mélanges de fûts choisis, trouver une stratégie minimisant le nombre de détecteurs $D_{N,k}(S)$ dans le cadre de modèles de détecteurs parfaits, sensibles au seuil, probabilistes et dynamiques.*
 
 > 3. Poison in the beverages.
 > 
@@ -436,7 +436,7 @@ level: TFJM²
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Necklaces of beads of length l with integer values summing to price p, considered equal up to rotation and avoiding m consecutive value-0 beads; count necklaces $C(l,p,m)$ and the restricted set $C_D(l,p,m)$ using only values in a subset D.*
+*Colliers de perles de longueur l, aux valeurs entières dont la somme vaut le prix p, considérés comme équivalents à rotation près et évitant m perles consécutives de valeur 0 ; compter les colliers $C(l,p,m)$ et l'ensemble restreint $C_D(l,p,m)$ en n'utilisant que des valeurs appartenant à un sous-ensemble D.*
 
 > 4. Colliers de perles
 >
@@ -525,7 +525,7 @@ level: TFJM²
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Necklaces of beads of length l with integer values summing to price p, considered equal up to rotation and avoiding m consecutive value-0 beads; count necklaces $C(l,p,m)$ and the restricted set $C_D(l,p,m)$ using only values in a subset D.*
+*Colliers de perles de longueur l, aux valeurs entières dont la somme vaut le prix p, considérés comme équivalents à rotation près et évitant m perles consécutives de valeur 0 ; compter les colliers $C(l,p,m)$ et l'ensemble restreint $C_D(l,p,m)$ en n'utilisant que des valeurs appartenant à un sous-ensemble D.*
 
 > 4. Necklaces of pearls.
 > 
@@ -574,7 +574,7 @@ level: TFJM²
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*On a climbing wall modeled in the plane, define a 'path' of n grips each at distance l from the previous, going up within angle alpha of the vertical; find conditions for two distinct paths to coexist, the minimum number of grips, and arrangements maximizing the count of distinct paths.*
+*Sur un mur d'escalade modélisé dans le plan, on définit un « chemin » composé de n prises, chacune à une distance l de la précédente, remontant selon une direction formant un angle inférieur ou égal à alpha avec la verticale ; déterminer les conditions pour que deux chemins distincts coexistent, le nombre minimal de prises, ainsi que les configurations qui maximisent le nombre de chemins distincts.*
 
 > 5. Parcours d'escalade
 >
@@ -671,7 +671,7 @@ level: TFJM²
 <div class="qlang-split" data-lang="en"></div>
 
 
-*On a climbing wall modeled in the plane, define a 'path' of n grips each at distance l from the previous, going up within angle alpha of the vertical; find conditions for two distinct paths to coexist, the minimum number of grips, and arrangements maximizing the count of distinct paths.*
+*Sur un mur d'escalade modélisé dans le plan, on définit un « chemin » composé de n prises, chacune à une distance l de la précédente, remontant selon une direction formant un angle inférieur ou égal à alpha avec la verticale ; déterminer les conditions pour que deux chemins distincts coexistent, le nombre minimal de prises, ainsi que les configurations qui maximisent le nombre de chemins distincts.*
 
 > 5. Climbing course.
 > 
@@ -723,7 +723,7 @@ level: TFJM²
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*In an m x n grid of stools, people are ill at ease near occupied neighbours; study quasi-complete seatings and the max number seated, then variants with oriented seats facing distance 1, with water fountains replacing seats, and the expected number seated under uniform random arrival E(m,n).*
+*Dans une grille de tabourets de m x n, les personnes se sentent mal à l'aise à proximité de voisins occupés ; étudiez les agencements quasi complets et le nombre maximal de personnes assises, puis les variantes avec des sièges orientés faisant face à une distance de 1, avec des fontaines d'eau remplaçant les sièges, et le nombre attendu de personnes assises dans le cadre d'une arrivée aléatoire uniforme E(m,n).*
 
 > 6. Malaise dans la salle d'attente
 >
@@ -808,7 +808,7 @@ level: TFJM²
 <div class="qlang-split" data-lang="en"></div>
 
 
-*In an m x n grid of stools, people are ill at ease near occupied neighbours; study quasi-complete seatings and the max number seated, then variants with oriented seats facing distance 1, with water fountains replacing seats, and the expected number seated under uniform random arrival E(m,n).*
+*Dans une grille de tabourets de m x n, les personnes se sentent mal à l'aise à proximité de voisins occupés ; étudiez les agencements quasi complets et le nombre maximal de personnes assises, puis les variantes avec des sièges orientés faisant face à une distance de 1, avec des fontaines d'eau remplaçant les sièges, et le nombre attendu de personnes assises dans le cadre d'une arrivée aléatoire uniforme E(m,n).*
 
 > 6. Discomfort in the waiting room.
 > 
@@ -852,7 +852,7 @@ level: TFJM²
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Define a 'permutative' number whose double has the same digits except one digit (0 to 4) replaced by its double; 'rotative' moves the first digit to last and 'fitatory' moves the last digit to first. Decide existence and count such n-digit numbers, also in other bases.*
+*Définir un nombre « permutatif » dont le double possède les mêmes chiffres, à l'exception d'un chiffre (de 0 à 4) remplacé par son double ; « rotatif » déplace le premier chiffre en dernière position, et « fitatoire » déplace le dernier chiffre en première position. Déterminer l'existence et compter de tels nombres à n chiffres, y compris dans d'autres bases.*
 
 > 7. Double et chiffres
 >
@@ -934,7 +934,7 @@ level: TFJM²
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Define a 'permutative' number whose double has the same digits except one digit (0 to 4) replaced by its double; 'rotative' moves the first digit to last and 'fitatory' moves the last digit to first. Decide existence and count such n-digit numbers, also in other bases.*
+*Définir un nombre « permutatif » dont le double possède les mêmes chiffres, à l'exception d'un chiffre (de 0 à 4) remplacé par son double ; « rotatif » déplace le premier chiffre en dernière position, et « fitatoire » déplace le dernier chiffre en première position. Déterminer l'existence et compter de tels nombres à n chiffres, y compris dans d'autres bases.*
 
 > 7. Double and digits.
 > 
@@ -980,7 +980,7 @@ level: TFJM²
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Gaston's insertion-by-interval sorting algorithm G inserts a_k into the k-th position whose subinterval [(k-1)/k, k/k] it falls in; study fixed points, the count N(L) of preimages, its min/max over permutations, the iterated-sort count N'(L), and worst-case number of iterations to sort.*
+*L'algorithme de tri par insertion par intervalles G de Gaston insère a_k à la k-ième position dans l'intervalle partiel [(k-1)/k, k/k] où a_k se situe ; étudier les points fixes, le nombre N(L) de préimages, son minimum et son maximum sur les permutations, le nombre d'itérations de tri N'(L), et le nombre d'itérations dans le pire des cas pour trier.*
 
 > 8. Tri trop rapide
 >
@@ -1098,7 +1098,7 @@ level: TFJM²
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Gaston's insertion-by-interval sorting algorithm G inserts a_k into the k-th position whose subinterval [(k-1)/k, k/k] it falls in; study fixed points, the count N(L) of preimages, its min/max over permutations, the iterated-sort count N'(L), and worst-case number of iterations to sort.*
+*L'algorithme de tri par insertion par intervalles G de Gaston insère a_k à la k-ième position dans l'intervalle partiel [(k-1)/k, k/k] où a_k se situe ; étudier les points fixes, le nombre N(L) de préimages, son minimum et son maximum sur les permutations, le nombre d'itérations de tri N'(L), et le nombre d'itérations dans le pire des cas pour trier.*
 
 > 8. Sorting too fast.
 > 

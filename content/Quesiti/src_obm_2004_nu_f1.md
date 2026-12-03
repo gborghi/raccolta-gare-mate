@@ -195,7 +195,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Matrix with a_{ij}=m(i-1)+j; find lambda for limit of phi(n)/n^lambda*
+*Matriz com a_{ij}=m(i-1)+j; encontre lambda para o limite de phi(n)/n^lambda*
 
 > Considere a matriz $A$ $n \times n$ definida por $a_{ij} = n(i-1)+j$, para todos $1 \leq i, j \leq n$.
 >
@@ -233,7 +233,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Matrix with a_{ij}=m(i-1)+j; find lambda for limit of phi(n)/n^lambda*
+*Matriz com a_{ij}=m(i-1)+j; encontre lambda para o limite de phi(n)/n^lambda*
 
 > Consider an $n \times n$ matrix $A$ defined by $a_{ij} = m(i-1)+j$ for all $1 \le i,j \le n$. Let $\varphi(n)$ be the sum of the determinants of all $k \times k$ submatrices of $A$ (over all choices of $k$ rows and $k$ columns of $A$).
 > 

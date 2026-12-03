@@ -222,7 +222,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count ways to paint equal cubes with orange faces, no two identical*
+*Conte o número de maneiras de pintar cubos iguais com faces laranja, sem dois idênticos*
 
 > Lara tem cubos iguais e quer pintá-los de maneiras diferentes, utilizando as cores laranja ou azul para colorir cada uma de suas faces.
 >
@@ -254,7 +254,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count ways to paint equal cubes with orange faces, no two identical*
+*Conte o número de maneiras de pintar cubos iguais com faces laranja, sem dois idênticos*
 
 > Lara has equal cubes and wants to paint them in different ways, using the colour orange to paint each of the 6 faces. For two cubes that cannot be confused (i.e., one cannot be rotated to look identical to the other), for example, there is only one way to paint a cube with one orange face. How many differently painted cubes can she obtain?
 
@@ -373,7 +373,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all 3-digit multiples of 7 where successor is multiple of 11*
+*Encontre todos os múltiplos de 7 de 3 dígitos cujo sucessor seja múltiplo de 11*
 
 > Considere três números inteiros positivos consecutivos de três algarismos tais que o menor é múltiplo de $7$, o seguinte é múltiplo de $9$ e o maior é múltiplo de $11$. Escreva todas as seqüências de números que satisfazem essas propriedades.
 
@@ -401,7 +401,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find all 3-digit multiples of 7 where successor is multiple of 11*
+*Encontre todos os múltiplos de 7 de 3 dígitos cujo sucessor seja múltiplo de 11*
 
 > Consider three consecutive positive integers of three digits such that the smallest is a multiple of $7$, the middle one is a multiple of $9$, and the largest is a multiple of $11$. Write all sequences of numbers that satisfy these properties.
 

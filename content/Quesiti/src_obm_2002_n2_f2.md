@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two walkers leave simultaneously toward each other; find each travel time*
+*Dois caminhantes partem simultaneamente um em direção ao outro; determine o tempo de percurso de cada um.*
 
 > Geraldinho e Magrão saíram de suas casas no mesmo instante com a intenção de um visitar o outro, caminhando pelo mesmo percurso. Geraldinho ia pensando num problema de olimpíada e Magrão ia refletindo sobre questões filosóficas e nem perceberam quando se cruzaram. Dez minutos depois, Geraldinho chegava à casa de Magrão e meia hora mais tarde, Magrão chegava à casa de Geraldinho. Quanto tempo cada um deles andou?
 >
@@ -49,7 +49,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Two walkers leave simultaneously toward each other; find each travel time*
+*Dois caminhantes partem simultaneamente um em direção ao outro; determine o tempo de percurso de cada um.*
 
 > Geraldinho and Magrão left their houses at the same instant, walking toward each other along the same path. Geraldinho was thinking about an olympiad problem and Magrão was reflecting on philosophical ideas; they did not notice each other when they crossed. Ten minutes later, Geraldinho arrived at Magrão's house, and Magrão arrived at Geraldinho's house half an hour later still. How long did each of them walk?
 > 
@@ -70,7 +70,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Quarter-circle panel in 4 colors; which color covers the largest area?*
+*Painel em formato de quarto de círculo com 4 cores; qual cor cobre a maior área?*
 
 > Um grande painel na forma de um quarto de círculo foi composto com $4$ cores, conforme indicado na figura ao lado, onde o segmento divide o setor em duas partes iguais e o arco interno é uma semicircunferência. Qual é a cor que cobre a maior área?
 
@@ -100,7 +100,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Quarter-circle panel in 4 colors; which color covers the largest area?*
+*Painel em formato de quarto de círculo com 4 cores; qual cor cobre a maior área?*
 
 > A large panel in the shape of a quarter circle was composed of $4$ colors, as indicated in the figure alongside, where the segment divides the sector into two equal parts and the inner arc is a semicircle. What is the color that covers the largest area?
 
@@ -119,7 +119,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*8×8 table with neighbor-difference 1, entries 17 and 3 present; find sum of main diagonals*
+*Tabela 8×8 com diferença entre vizinhos igual a 1, contendo os valores 17 e 3; determine a soma das diagonais principais.*
 
 > Nas casas de um tabuleiro $8 \times 8$ foram escritos números inteiros positivos de forma que a diferença entre números escritos em casas vizinhas (quadrados com um lado comum) é $1$. Sabe-se que numa das casas está escrito $17$ e, em outra, está escrito $3$. Calcule a soma dos números escritos nas duas diagonais do tabuleiro.
 
@@ -148,7 +148,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*8×8 table with neighbor-difference 1, entries 17 and 3 present; find sum of main diagonals*
+*Tabela 8×8 com diferença entre vizinhos igual a 1, contendo os valores 17 e 3; determine a soma das diagonais principais.*
 
 > In the cells of an $8 \times 8$ table, positive integers are written such that the difference between numbers written in neighboring cells (cells that share a common side) is $1$. It is known that in one of the cells the number $17$ is written, and in another cell the number $3$ is written. Calculate the sum of all numbers written on the two main diagonals of the table.
 
@@ -165,7 +165,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Four birds equidistant from observer post; find distance given BD=16 and angle BAD=45°*
+*Quatro aves equidistantes do posto de observação; determine a distância, sabendo que BD=16 e o ângulo BAD=45°.*
 
 > O professor Pardal está estudando o comportamento familiar de uma espécie de pássaro. Os pontos $A$, $B$, $C$ e $D$ da figura ao lado representam a disposição de quatro ninhos desses pássaros. O professor construiu um posto de observação equidistante dos quatro ninhos.
 >
@@ -200,7 +200,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Four birds equidistant from observer post; find distance given BD=16 and angle BAD=45°*
+*Quatro aves equidistantes do posto de observação; determine a distância, sabendo que BD=16 e o ângulo BAD=45°.*
 
 > Professor Pardal is studying the behavior of a family of a certain bird species. Points $A$, $B$, $C$, and $D$ in the figure alongside represent the positions of four baby birds. The professor built an observation post equidistant from the four baby birds.
 > 
@@ -221,7 +221,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sequence starting at 7; each next term is the digit sum of the previous term squared, plus 1; find the 2002nd element*
+*Sequência que começa em 7; cada termo seguinte é a soma dos dígitos do termo anterior elevada ao quadrado, mais 1; encontre o 2002º elemento.*
 
 > O primeiro número de uma seqüência é $7$. O próximo é obtido da seguinte maneira: Calculamos o quadrado do número anterior $7^2 = 49$ e a seguir efetuamos a soma de seus algarismos e adicionamos $1$, isto é, o segundo número é $4 + 9 + 1 = 14$. Repetimos este processo, obtendo $14^2 = 196$ e o terceiro número da seqüência é $1 + 9 + 6 + 1 = 17$ e assim sucessivamente. Qual o $2002^\circ$ elemento desta seqüência?
 
@@ -250,7 +250,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sequence starting at 7; each next term is the digit sum of the previous term squared, plus 1; find the 2002nd element*
+*Sequência que começa em 7; cada termo seguinte é a soma dos dígitos do termo anterior elevada ao quadrado, mais 1; encontre o 2002º elemento.*
 
 > The first number of a sequence is $7$. The next one is obtained in the following way: we compute the square of the previous number, $7^2 = 49$, and then we take the sum of its digits and add $1$, that is, the second number is $4 + 9 + 1 = 14$. We repeat this process, obtaining $14^2 = 196$ and the third number of the sequence is $1 + 9 + 6 + 1 = 17$, and so on successively. What is the $2002^\circ$ element of this sequence?
 

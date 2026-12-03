@@ -277,7 +277,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Distinct x,y with x-1/x=y-1/y, find xy*
+*Encontre xy para x,y distintos tais que x-1/x=y-1/y*
 
 > Os números $x$ e $y$ são distintos e satisfazem $x - \dfrac{1}{x} = y - \dfrac{1}{y}$. Então $xy$ é igual a
 >
@@ -318,7 +318,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Distinct x,y with x-1/x=y-1/y, find xy*
+*Encontre xy para x,y distintos tais que x-1/x=y-1/y*
 
 > The numbers $x$ and $y$ are distinct and satisfy $x - \dfrac{1}{x} = y - \dfrac{1}{y}$. Then $xy$ is equal to
 >
@@ -476,7 +476,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count 3-digit integers with no digit equal to 2,5,7,8*
+*Conte os inteiros de 3 dígitos cujo nenhum dígito é igual a 2,5,7,8*
 
 > Quantos inteiros da lista $100, 101, 102, \ldots, 999$ não possuem algarismos iguais a $2$, $5$, $7$ ou $8$?
 >
@@ -517,7 +517,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count 3-digit integers with no digit equal to 2,5,7,8*
+*Conte os inteiros de 3 dígitos cujo nenhum dígito é igual a 2,5,7,8*
 
 > How many integers in the list $100, 101, 102, \ldots, 999$ do not have digits equal to $2$, $5$, $7$ or $8$?
 >
@@ -938,7 +938,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Positive integers sum 83 product 1024; find the smallest*
+*Números inteiros positivos com soma 83 e produto 1024; encontre o menor.*
 
 > Alguns números inteiros positivos, não necessariamente distintos, estão escritos na lousa. A soma deles é $83$ e o produto é $1024$. O menor número é igual a
 >
@@ -978,7 +978,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Positive integers sum 83 product 1024; find the smallest*
+*Números inteiros positivos com soma 83 e produto 1024; encontre o menor.*
 
 > Some positive integers, not necessarily distinct, are written on the blackboard. Their sum is $83$ and their product is $1024$. The smallest number is equal to
 >
@@ -1068,7 +1068,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Regular polygon, sides PQ and TS extended meet at X with angle 140, find sides*
+*Polígono regular, os lados PQ e TS, quando prolongados, se encontram em X formando um ângulo de 140; determine os lados.*
 
 > Os pontos $P$, $Q$, $R$, $S$ e $T$ são vértices de um polígono regular. Os lados $PQ$ e $TS$ são prolongados até se encontrarem em $X$, como mostra a figura, e $Q\hat{X}S$ mede $140^\circ$. Quantos lados o polígono tem?
 >
@@ -1110,7 +1110,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Regular polygon, sides PQ and TS extended meet at X with angle 140, find sides*
+*Polígono regular, os lados PQ e TS, quando prolongados, se encontram em X formando um ângulo de 140; determine os lados.*
 
 > The points $P$, $Q$, $R$, $S$ and $T$ are vertices of a regular polygon. The sides $PQ$ and $TS$ are extended until they meet at $X$, as the figure shows, and $Q\hat{X}S$ measures $140^\circ$. How many sides does the polygon have?
 >
@@ -1135,7 +1135,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Icosahedron net, faces 1-5 around each vertex, find number at question mark*
+*Desenvolvimento plano do icosaedro, faces 1-5 ao redor de cada vértice, encontre o número no ponto de interrogação*
 
 > A figura a seguir foi recortada em cartolina e depois dobrada para formar um icosaedro. As faces em branco foram numeradas de modo que ao redor de cada vértice (pontas do sólido) apareçam os números de $1$ a $5$. Qual número está na face com a interrogação?
 >
@@ -1177,7 +1177,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Icosahedron net, faces 1-5 around each vertex, find number at question mark*
+*Desenvolvimento plano do icosaedro, faces 1-5 ao redor de cada vértice, encontre o número no ponto de interrogação*
 
 > The figure below was cut from cartolina and then folded to form an icosahedron. The blank faces were numbered so that around each vertex (points of the solid) the numbers from $1$ to $5$ appear. Which number is on the face with the question mark?
 >

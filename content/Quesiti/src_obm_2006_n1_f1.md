@@ -282,7 +282,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count three-digit odd numbers with distinct digits divisible by 3*
+*Conte os números ímpares de três algarismos com algarismos distintos e divisíveis por 3.*
 
 > Quantos números de três algarismos ímpares distintos são divisíveis por 3?
 >
@@ -323,7 +323,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count three-digit odd numbers with distinct digits divisible by 3*
+*Conte os números ímpares de três algarismos com algarismos distintos e divisíveis por 3.*
 
 > How many three-digit odd numbers with three distinct digits are divisible by 3?
 >
@@ -611,7 +611,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Digital clock: pairs of digits that always show on all four digits*
+*Relógio digital: pares de dígitos que sempre aparecem nos quatro dígitos*
 
 > Num relógio digital, as horas são exibidas por meio de quatro algarismos. Por exemplo, ao mostrar 00:00 sabemos que é meia-noite e ao mostrar 23:59 sabemos que falta um minuto para meia-noite. Quantas vezes por dia os quatro algarismos mostrados são todos pares?
 >
@@ -652,7 +652,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Digital clock: pairs of digits that always show on all four digits*
+*Relógio digital: pares de dígitos que sempre aparecem nos quatro dígitos*
 
 > On a digital clock, the time is shown by means of four digits. For example, at 00:00 we know it is midnight and at 23:59 we know there is one minute to midnight. How many times per day are all four digits shown equal in pairs?
 >
@@ -1085,7 +1085,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find Neto's age in 2006 from sum of birth years*
+*Descubra a idade de Neto em 2006 a partir da soma dos anos de nascimento*
 
 > No fim de 1994, Neto tinha a metade da idade de sua avó. A soma dos anos de nascimento dos dois é 3844. Quantos anos Neto completa em 2006?
 >
@@ -1124,7 +1124,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find Neto's age in 2006 from sum of birth years*
+*Descubra a idade de Neto em 2006 a partir da soma dos anos de nascimento*
 
 > At the end of 1994, Neto was half the age of his grandmother. The sum of their birth years is 3844. How old does Neto turn in 2006?
 >

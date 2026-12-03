@@ -128,7 +128,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count of 'bacium' numbers (3.5 times an integer) in a range*
+*Contagem de números 'bacium' (3,5 vezes um inteiro) num intervalo*
 
 > Um número é chamado de bacana se ele é um número inteiro ou é a metade de um número inteiro. Por exemplo, e $7$ são bacanas. Quantos números bacanas existem entre $2{,}1$ e $33{,}3$?
 >
@@ -164,7 +164,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count of 'bacium' numbers (3.5 times an integer) in a range*
+*Contagem de números 'bacium' (3,5 vezes um inteiro) num intervalo*
 
 > In a certain context a number is called a bacium if it is an integer that is $3{,}5$ times another integer. For example, $3{,}5$ is a bacium, since it is $3{,}5$ times $1$. How many bacium numbers exist between $2{,}1$ and $33{,}3$?
 > 
@@ -715,7 +715,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Mass of one student given the ten pairwise sums of five students*
+*Massa de um aluno, dadas as dez somas pareadas de cinco alunos*
 
 > As massas de todos os pares possíveis formados com $5$ estudantes são $90$kg, $92$kg, $93$kg, $94$kg, $95$kg, $96$kg, $97$kg, $98$kg, $100$kg e $101$kg. Qual é a massa do estudante de massa intermediária?
 >
@@ -751,7 +751,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Mass of one student given the ten pairwise sums of five students*
+*Massa de um aluno, dadas as dez somas pareadas de cinco alunos*
 
 > The masses of all pairs among $5$ students are $90$kg, $92$kg, $93$kg, $94$kg, $95$kg, $96$kg, $97$kg, $98$kg, $100$kg and $101$kg. What is the mass of one of the students?
 > 
@@ -1123,7 +1123,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count integers in (23456,65432) with odd digit product not a multiple of 7*
+*Conte os inteiros em (23456,65432) cujo produto dos dígitos é ímpar e não é múltiplo de 7*
 
 > Quantos números existem entre $23456$ e $65432$ tais que o produto de seus algarismos é um número ímpar que não é um múltiplo de $7$?
 >
@@ -1159,7 +1159,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count integers in (23456,65432) with odd digit product not a multiple of 7*
+*Conte os inteiros em (23456,65432) cujo produto dos dígitos é ímpar e não é múltiplo de 7*
 
 > How many numbers exist between $23456$ and $65432$ such that the product of their digits is an odd number that is not a multiple of $7$?
 > 
@@ -1180,7 +1180,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of a square with an inscribed semicircle whose center lies on a diagonal*
+*Área de um quadrado com um semicírculo inscrito cujo centro está sobre uma diagonal*
 
 > Na figura abaixo temos um semicírculo de raio $1$ inscrito em um quadrado de modo que seu centro passe por uma das diagonais do quadrado. Qual é a área do quadrado?
 >
@@ -1218,7 +1218,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Area of a square with an inscribed semicircle whose center lies on a diagonal*
+*Área de um quadrado com um semicírculo inscrito cujo centro está sobre uma diagonal*
 
 > In the figure of radius $r$ we have a semicircle inscribed in a square in such a way that its center passes through one of the diagonals of the square. What is the area of the square?
 > 
@@ -1298,7 +1298,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Year in which the gcd of year and OBM edition is maximized*
+*Ano em que o mdc do ano e da edição da OBM é maximizado*
 
 > Em $2012$ estamos realizando a edição $34$ da OBM, e $\mathrm{mdc}(2012, 34) = 2$. Supondo que a OBM sempre será realizada todo ano, qual é o maior valor possível para o mdc do ano e da edição da OBM realizada no ano?
 >
@@ -1334,7 +1334,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Year in which the gcd of year and OBM edition is maximized*
+*Ano em que o mdc do ano e da edição da OBM é maximizado*
 
 > In $2012$ we are holding edition $34$ of the OBM, and $\mathrm{mdc}(2012, 34) = 2$. Supposing that the OBM is always held every year, in which year will the largest possible value for the $\mathrm{mdc}$ of the year and the edition of the OBM held in that year occur?
 > 

@@ -385,7 +385,7 @@ $$\begin{array}{|c|c|c|}\hline & 14 & x \\ \hline 26 & & 13 \\ \hline & & \\\hli
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Pascal-triangle-like pyramid with bottom row 3,5,x,6 and top 42; find x*
+*Pirâmide semelhante ao triângulo de Pascal, com a fileira de baixo 3,5,x,6 e o topo 42; ache x*
 
 > Na figura, o número $8$ foi obtido somando-se os dois números diretamente abaixo de sua casinha. Os outros números nas três linhas superiores são obtidos da mesma forma. Qual é o valor de $x$?
 >
@@ -434,7 +434,7 @@ $$\begin{array}{|c|c|c|}\hline & 14 & x \\ \hline 26 & & 13 \\ \hline & & \\\hli
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Pascal-triangle-like pyramid with bottom row 3,5,x,6 and top 42; find x*
+*Pirâmide semelhante ao triângulo de Pascal, com a fileira de baixo 3,5,x,6 e o topo 42; ache x*
 
 > In the figure, the number 42 is obtained as the top of a pyramid in which each number (except those in the bottom row) equals the sum of the two numbers directly below it. The bottom row is $3,\ 5,\ x,\ 6$. What is the value of $x$?
 > 

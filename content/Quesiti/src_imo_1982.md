@@ -15,7 +15,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Determine f(1982) for a subadditive integer function*
+*Determinare f(1982) per una funzione intera subadditiva*
 
 > La funzione $f(n)$ è definita per tutti gli interi positivi $n$ e prende valori interi non negativi. Inoltre, per tutti gli $m, n$:
 > $$f(m + n) - f(m) - f(n) = 0 \text{ oppure } 1$$

@@ -58,7 +58,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all integers n>1 such that digit sum divides remainder mod n*
+*Encontre todos os inteiros n>1 tais que a soma das cifras divide o resto módulo n.*
 
 > Encontre todos os inteiros $n$, $n > 1$, com a seguinte propriedade: para todo $k$, $0 \le k < n$, existe um múltiplo de $n$ cuja soma dos algarismos, na base decimal, deixa resto $k$ na divisão por $n$.
 
@@ -86,7 +86,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find all integers n>1 such that digit sum divides remainder mod n*
+*Encontre todos os inteiros n>1 tais que a soma das cifras divide o resto módulo n.*
 
 > Find all integers $n > 1$ with the following property: for every $k$ with $0 \le k \le n$, there exists a multiple of $n$ whose digit sum, in base ten, leaves remainder $k$ when divided by $n$.
 
@@ -103,7 +103,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Combinatorial stone-pile game: determine winner for each N*
+*Jogo combinatório de pilhas de pedras: determine o vencedor para cada N*
 
 > Seja $N$ um inteiro maior do que 2. Arnaldo e Bernaldo disputam o seguinte jogo: há $N$ pedras em uma pilha. Na primeira jogada, feita por Arnaldo, ele deve tirar uma quantidade $k$ de pedras da pilha com $1 \le k < N$. Em seguida, Bernaldo deve retirar uma quantidade de pedras $m$ da pilha com $1 \le m \le 2k$, e assim por diante, ou seja, cada jogador, alternadamente, tira uma quantidade de pedras da pilha entre $1$ e o dobro da última quantidade de pedras que seu oponente tirou, inclusive. Ganha o jogador que tirar a última pedra.
 >
@@ -135,7 +135,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Combinatorial stone-pile game: determine winner for each N*
+*Jogo combinatório de pilhas de pedras: determine o vencedor para cada N*
 
 > Let $N$ be an integer greater than 2. Arnaldo and Bernaldo play the following game: there are $N$ stones in a pile. On the first move, made by Arnaldo, he must remove a quantity $k$ of stones from the pile with $1 \le k \le N$. Then Bernaldo must remove a quantity of stones from the pile with $1 \le m \le 2k$, and so on; each player, alternately, removes a quantity of stones from the pile between $1$ and twice the quantity that the opponent removed, inclusive. The player who takes the last stone wins.
 > 
@@ -154,7 +154,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Infinite polynomial sequence: find largest k such that P_{2014}(x) is divisible by x^k*
+*Sequência polinomial infinita: encontre o maior k tal que P_{2014}(x) seja divisível por x^k*
 
 > Uma sequência infinita de polinômios $P_0(x)$, $P_1(x)$, $P_2(x)$, $\ldots$, $P_n(x)$, $\ldots$ é definida por
 > $$P_0(x) = x \quad \text{e} \quad P_n(x) = P_{n-1}(x-1) \cdot P_{n-1}(x+1), \text{ para todo } n \ge 1.$$
@@ -187,7 +187,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Infinite polynomial sequence: find largest k such that P_{2014}(x) is divisible by x^k*
+*Sequência polinomial infinita: encontre o maior k tal que P_{2014}(x) seja divisível por x^k*
 
 > An infinite sequence of polynomials $P_0(x), P_1(x), P_2(x), \ldots, P_n(x), \ldots$ is defined by
 > $$P_0(x) = x \quad \text{and} \quad P_n(x) = P_{n-1}(x-1) \cdot P_{n-1}(x+1), \text{ for all } n \ge 1.$$

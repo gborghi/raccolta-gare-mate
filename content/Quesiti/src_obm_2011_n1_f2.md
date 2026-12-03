@@ -154,7 +154,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Total mass of a 4x4x4 cube built from small cubes weighted by neighbor count*
+*Massa total de um cubo 4x4x4 construído a partir de cubos pequenos cujo peso é dado pelo número de vizinhos*
 
 > Com cubinhos de mesmo tamanho construiu-se um cubo $4 \times 4 \times 4$. Os cubinhos são feitos de madeiras diferentes e foram colados assim: cubinhos com três cubos vizinhos (cubos com faces comuns) pesam $10$ gramas, com quatro vizinhos pesam $8$ gramas, com cinco vizinhos pesam $6$ gramas e com seis vizinhos pesam $4$ gramas. Qual é a massa do cubo, em gramas?
 
@@ -182,7 +182,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Total mass of a 4x4x4 cube built from small cubes weighted by neighbor count*
+*Massa total de um cubo 4x4x4 construído a partir de cubos pequenos cujo peso é dado pelo número de vizinhos*
 
 > With small cubes of the same size, a $4 \times 4 \times 4$ large cube was built. The small cubes are made of different materials: a small cube that has exactly $3$ face-neighbors (cubes sharing a face with it) weighs $10$ grams; one with $4$ face-neighbors weighs $8$ grams; one with $5$ face-neighbors weighs $6$ grams; and one with $6$ face-neighbors weighs $4$ grams. What is the total mass of the large cube, in grams?
 
@@ -199,7 +199,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count 3-digit numbers with no zero digit having at least two equal digits*
+*Conte os números de 3 algarismos sem o algarismo zero que tenham pelo menos dois algarismos iguais.*
 
 > Quantos números de três algarismos diferentes de zero têm pelo menos dois algarismos iguais?
 
@@ -227,7 +227,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count 3-digit numbers with no zero digit having at least two equal digits*
+*Conte os números de 3 algarismos sem o algarismo zero que tenham pelo menos dois algarismos iguais.*
 
 > How many $3$-digit numbers that contain no zero digit have at least two equal digits?
 
@@ -244,7 +244,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count brothers of 60 that are less than 1000*
+*Conte os irmãos de 60 que são menores que 1000*
 
 > Dizemos que dois ou mais números são irmãos quando têm exatamente os mesmos fatores primos. Por exemplo, os números $10 = 2 \times 5$ e $20 = 2^2 \times 5$ são irmãos, pois têm $2$ e $5$ como seus únicos fatores primos. O número $60$ tem quantos irmãos menores do que $1000$?
 
@@ -272,7 +272,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count brothers of 60 that are less than 1000*
+*Conte os irmãos de 60 que são menores que 1000*
 
 > We say two or more numbers are \textit{brothers} when they have exactly the same prime factors. For example, $10 = 2 \times 5$ and $20 = 2^2 \times 5$ are brothers, since $2$ and $5$ are their only prime factors. The number $60$ can have brothers less than $1000$. How many brothers less than $1000$ does $60$ have?
 

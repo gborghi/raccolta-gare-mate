@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Islands with each island on exactly two routes; swapping routes to connect them; number of cycles and minimum months.*
+*Ilhas, com cada ilha em exatamente duas rotas; troca de rotas para conectá-las; número de ciclos e meses mínimos.*
 
 > Maria possui $n$ ilhas. Alguns pares de ilhas distintas são ligados por rotas marítimas, nas quais circulam navios em ambos os sentidos. Cada ilha pertence a exatamente duas rotas e não há duas rotas entre o mesmo par de ilhas.
 >
@@ -81,7 +81,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Islands with each island on exactly two routes; swapping routes to connect them; number of cycles and minimum months.*
+*Ilhas, com cada ilha em exatamente duas rotas; troca de rotas para conectá-las; número de ciclos e meses mínimos.*
 
 ![[src_obm_2026_n2_fx__Q01.png]]
 
@@ -119,7 +119,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Acute triangle with orthocentre H, angle PHQ = 90°, BX ∥ PH, CX ∥ QH; prove HX ⊥ PQ.*
+*Triângulo acutângulo com ortocentro H, ângulo PHQ = 90°, BX ∥ PH, CX ∥ QH; prove que HX ⊥ PQ.*
 
 > Seja $ABC$ um triângulo acutângulo com ortocentro $H$. Sejam $P$ e $Q$ pontos nos interiores dos lados $AB$ e $AC$, respectivamente, tais que $\angle PHQ=90^\circ$. Seja $X$ um ponto tal que $BX$ é paralelo a $PH$ e $CX$ é paralelo a $QH$. Mostre que $HX$ e $PQ$ são perpendiculares.
 
@@ -149,7 +149,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Acute triangle with orthocentre H, angle PHQ = 90°, BX ∥ PH, CX ∥ QH; prove HX ⊥ PQ.*
+*Triângulo acutângulo com ortocentro H, ângulo PHQ = 90°, BX ∥ PH, CX ∥ QH; prove que HX ⊥ PQ.*
 
 > Let $ABC$ be an acute triangle with orthocentre $H$. Let $P$ and $Q$ be points in the interiors of sides $AB$ and $AC$, respectively, such that $\angle PHQ=90^\circ$. Let $X$ be a point such that $BX$ is parallel to $PH$ and $CX$ is parallel to $QH$. Show that $HX$ and $PQ$ are perpendicular.
 
@@ -168,7 +168,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest c such that floor(x√n) > floor(x√(n−1)) > … > floor(x√1) for all x ≥ c.*
+*Menor c tal que floor(x√n) > floor(x√(n−1)) > … > floor(x√1) para todo x ≥ c.*
 
 > Seja $n$ um inteiro positivo. Determine, em função de $n$, o menor número real $c$ tal que, para todo número real $x\ge c$, temos
 >
@@ -206,7 +206,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Smallest c such that floor(x√n) > floor(x√(n−1)) > … > floor(x√1) for all x ≥ c.*
+*Menor c tal que floor(x√n) > floor(x√(n−1)) > … > floor(x√1) para todo x ≥ c.*
 
 > Let $n$ be a positive integer. Determine, as a function of $n$, the smallest real number $c$ such that, for every real number $x\ge c$,
 >
@@ -357,7 +357,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*100 × 100 board with 50 numbered diagonal cells; maximum number of extra cells filled with no adjacent distinct numbers.*
+*Tabuleiro 100 × 100 com 50 células diagonais numeradas; número máximo de células adicionais preenchidas sem números distintos adjacentes.*
 
 > Em um tabuleiro $100\times 100$, há $50$ casas previamente numeradas da seguinte forma:
 >
@@ -401,7 +401,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*100 × 100 board with 50 numbered diagonal cells; maximum number of extra cells filled with no adjacent distinct numbers.*
+*Tabuleiro 100 × 100 com 50 células diagonais numeradas; número máximo de células adicionais preenchidas sem números distintos adjacentes.*
 
 ![[src_obm_2026_n2_fx__Q06.png]]
 

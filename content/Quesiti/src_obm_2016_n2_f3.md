@@ -78,7 +78,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sequence of squares, each new square built on the diagonal of the previous larger one*
+*Sequência de quadrados, cada novo quadrado construído sobre a diagonal do quadrado anterior, maior.*
 
 > Janaína desenha uma sequência de figuras conforme a ilustração a seguir. Cada figura tem um quadrado a mais do que a figura anterior e esse quadrado que foi acrescentado tem lado igual à diagonal do maior quadrado da figura anterior. Além disso, todos os quadrados de cada figura têm um vértice comum. O quadrado da figura $1$ tem área de $2\ \mathrm{cm}^2$.
 >
@@ -124,7 +124,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sequence of squares, each new square built on the diagonal of the previous larger one*
+*Sequência de quadrados, cada novo quadrado construído sobre a diagonal do quadrado anterior, maior.*
 
 > Janaina draws a sequence of figures as shown below. Each figure has one square more than the previous figure, and each added square has side equal to the diagonal of the larger square of the previous figure. Moreover, all the squares of each figure share a common vertex. The square of figure $1$ has area $2\ \mathrm{cm}^2$.
 > 
@@ -301,7 +301,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two-player coprime-halving number game; determine the winner for given N*
+*Jogo numérico de divisão por dois com coprimos para dois jogadores; determine o vencedor para o N dado*
 
 > Seja $N$ um inteiro, $N \ge 2$.
 >
@@ -361,7 +361,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Two-player coprime-halving number game; determine the winner for given N*
+*Jogo numérico de divisão por dois com coprimos para dois jogadores; determine o vencedor para o N dado*
 
 > Let $N$ be an integer, $N \ge 2$.
 > 

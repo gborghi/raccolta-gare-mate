@@ -80,7 +80,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count distinct sums when three dice are thrown*
+*Conte o número de somas distintas quando três dados são lançados*
 
 > Um menino joga três dados e soma os números que aparecem nas faces voltadas para cima. O número dos diferentes resultados dessa adição é:
 >
@@ -121,7 +121,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count distinct sums when three dice are thrown*
+*Conte o número de somas distintas quando três dados são lançados*
 
 > A boy throws three dice and adds the numbers that appear on the top faces. The number of different possible results of this sum is:
 >
@@ -210,7 +210,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Lap count for slower cyclist when faster completes lap 80*
+*Número de voltas do ciclista mais lento quando o mais rápido completa a volta 80*
 
 > Numa competição de ciclismo, Carlinhos dá uma volta completa na pista em $30$ segundos, enquanto que Paulinho leva $32$ segundos para completar uma volta. Quando Carlinhos completar a volta número $80$, Paulinho estará completando a volta número:
 >
@@ -249,7 +249,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Lap count for slower cyclist when faster completes lap 80*
+*Número de voltas do ciclista mais lento quando o mais rápido completa a volta 80*
 
 > In a cycling competition, Carlinho completes one full lap of the track in $30$ seconds, while Paulinho takes $32$ seconds to complete one lap. When Carlinho completes lap number $80$, Paulinho will be completing lap number:
 >
@@ -337,7 +337,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count 3-digit numbers whose digit sum is 25*
+*Conte o número de números de 3 dígitos cuja soma dos dígitos é 25*
 
 > Quantos números de $3$ algarismos existem cuja soma dos algarismos é $25$?
 >
@@ -378,7 +378,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count 3-digit numbers whose digit sum is 25*
+*Conte o número de números de 3 dígitos cuja soma dos dígitos é 25*
 
 > How many $3$-digit numbers are there whose digit sum equals $25$?
 >
@@ -402,7 +402,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Identify the youngest among four boys from age relations*
+*Identifique o mais jovem entre quatro meninos a partir das relações de idade.*
 
 > João é mais velho que Pedro, que é mais novo que Carlos; Antônio é mais velho do que Carlos, que é mais novo do que João. Antônio não é mais novo do que João e todos os quatro meninos têm idades diferentes. O mais jovem deles é:
 > A) João
@@ -442,7 +442,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Identify the youngest among four boys from age relations*
+*Identifique o mais jovem entre quatro meninos a partir das relações de idade.*
 
 > João is older than Pedro, who is younger than Carlos; António is older than Carlos, who is younger than João. António is not younger than João, and all four boys have different ages. The youngest of them is:
 >
@@ -466,7 +466,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find last number in a circle chain where every three consecutive sum to 12*
+*Encontre o último número em uma cadeia circular onde a soma de cada três consecutivos é 12*
 
 > Escreva um número em cada círculo da fila abaixo, de modo que a soma de três números quaisquer vizinhos (consecutivos) seja $12$.
 >
@@ -517,7 +517,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find last number in a circle chain where every three consecutive sum to 12*
+*Encontre o último número em uma cadeia circular onde a soma de cada três consecutivos é 12*
 
 > Write a number in each circle in the row below so that the sum of any three consecutive numbers is $12$. The first circle contains $3$ and the sixth circle contains $5$.
 >
@@ -547,7 +547,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count unit cubes with exactly 2 painted faces after separating a painted rectangular solid*
+*Conte os cubos unitários com exatamente 2 faces pintadas após separar um sólido retangular pintado.*
 
 > Dezesseis cubos de $1\,\text{cm}$ de lado são colocados juntos, formando o paralelepípedo representado abaixo. A superfície do mesmo foi pintada de verde e, em seguida, os cubos foram separados. O número de cubos com exatamente duas faces verdes é:
 >
@@ -590,7 +590,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count unit cubes with exactly 2 painted faces after separating a painted rectangular solid*
+*Conte os cubos unitários com exatamente 2 faces pintadas após separar um sólido retangular pintado.*
 
 > Sixteen unit cubes (each with $1\,\text{cm}$ side) are placed together forming the rectangular solid (cuboid) shown above. The surface of the solid was painted green; then the cubes were separated. The number of cubes that have exactly two green faces is:
 >
@@ -1004,7 +1004,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count distinct 4-letter surnames with a 2-letter alphabet*
+*Conte o número de sobrenomes distintos de 4 letras com um alfabeto de 2 letras*
 
 > O alfabeto usado no planeta X tem somente duas letras: X e x. O sobrenome (nome de família) de cada um de seus habitantes é uma seqüência formada por $4$ letras. Por exemplo, xXxx é um possível sobrenome utilizado nesse planeta. O maior número de sobrenomes diferentes que podem ser dados no planeta X é:
 >
@@ -1045,7 +1045,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count distinct 4-letter surnames with a 2-letter alphabet*
+*Conte o número de sobrenomes distintos de 4 letras com um alfabeto de 2 letras*
 
 > The alphabet used on planet X has only two letters: X and x. A surname (family name) of each of its inhabitants is a sequence of $4$ letters. The maximum number of different surnames that can be given on planet X is:
 >
@@ -1268,7 +1268,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Determine the day when both a liar and a truth-teller say 'Tomorrow is a lying day'*
+*Determine o dia em que tanto um mentiroso quanto um verdadeiro dizem "Amanhã é um dia de mentiras".*
 
 > Pedro e Maria formam um estranho casal. Pedro mente às quartas, quintas e sextas-feiras, dizendo a verdade no resto da semana. Maria mente aos domingos, segundas e terças-feiras, dizendo a verdade no resto da semana. Certo dia, ambos dizem: ''Amanhã é dia de mentir''. O dia em que foi feita essa afirmação era:
 >
@@ -1309,7 +1309,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Determine the day when both a liar and a truth-teller say 'Tomorrow is a lying day'*
+*Determine o dia em que tanto um mentiroso quanto um verdadeiro dizem "Amanhã é um dia de mentiras".*
 
 > Pedro and Maria form a peculiar couple. Pedro lies on Wednesdays, Thursdays, and Fridays, and tells the truth on the rest of the week. Maria lies on Sundays, Mondays, and Tuesdays, and tells the truth on the rest of the week. One day, both say: "Tomorrow is a lying day." The day on which this statement was made was:
 >

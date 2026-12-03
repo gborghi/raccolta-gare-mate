@@ -216,7 +216,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count matrices M_i with A^4 = M_i among three given matrices*
+*Conte as matrizes M_i com A^4 = M_i entre três matrizes dadas.*
 
 > Sejam $M_1 = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$, $M_2 = \begin{pmatrix} 2 & 1 \\ 0 & 2 \end{pmatrix}$, $M_3 = \begin{pmatrix} 2 & 0 \\ 0 & 2 \end{pmatrix}$. Para cada uma das matrizes $M_i$ ($i = 1, 2, 3$), determine quantas matrizes $A$ existem com $A^4 = M_i$.
 
@@ -244,7 +244,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count matrices M_i with A^4 = M_i among three given matrices*
+*Conte as matrizes M_i com A^4 = M_i entre três matrizes dadas.*
 
 > Let $M_1 = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$, $M_2 = \begin{pmatrix} 2 & 1 \\ 0 & 2 \end{pmatrix}$, $M_3 = \begin{pmatrix} 2 & 0 \\ 0 & 2 \end{pmatrix}$. For each of the matrices $M_i$ ($i = 1, 2, 3$), determine how many matrices $A$ exist such that $A^4 = M_i$.
 

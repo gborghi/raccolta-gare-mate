@@ -124,7 +124,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count 'power-hour' minutes between 00:00 and 02:59*
+*Conte os minutos de "power-hour" entre 00:00 e 02:59*
 
 > Uma hora potência é uma hora cujo formato representa uma potência perfeita de número inteiro com expoente maior que $1$, ou seja, algo no formato $a^b$ em que $a$ e $b$ são inteiros e $b > 1$. Por exemplo, $03{:}43$ é uma hora potência afinal $343 = 7^3$, mas $01{:}10$ não é uma hora potência, afinal $110$ não é potência exata de número inteiro. Também $02{:}89$ não é hora potência, embora $289 = 17^2$, pois não existe a hora $02{:}89$ já que os minutos vão apenas até $60$. Quantas horas potências existem depois de $00{:}00$ e antes de $02{:}59$?
 
@@ -152,7 +152,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count 'power-hour' minutes between 00:00 and 02:59*
+*Conte os minutos de "power-hour" entre 00:00 e 02:59*
 
 > A \textit{hora potência} (power hour) is an hour whose format represents a perfect power of a positive integer with exponent greater than $1$; that is, something in the format $a^b$ where $a$ and $b$ are positive integers and $b > 1$. For example, $03{:}43$ is a power hour because $343 = 7^3$, but $01{:}10$ is not a power hour because $110$ is not a perfect power. Also, $02{:}89$ is not a power hour because there is no time $02{:}89$. How many power-hour minutes are there from $00{:}00$ to $02{:}59$?
 
@@ -218,7 +218,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Max bishops on 8x8 board with no two attacking each other*
+*Máximo de bispos em um tabuleiro 8x8 sem que dois ataquem um ao outro*
 
 > Um bispo é uma peça do jogo de xadrez que só pode fazer movimentos diagonais, isto é, ele pode se deslocar quantas casas quiser desde que elas estejam em uma diagonal. Na figura abaixo, indicamos as possíveis direções de movimentos do bispo a partir de uma determinada casa do tabuleiro. Dizemos que dois bispos se atacam quando um deles está em uma casa do tabuleiro que pode ser alcançada pelo outro bispo. Qual é o maior número de bispos que podemos colocar em um tabuleiro $8 \times 8$ sem que haja dois bispos se atacando?
 
@@ -249,7 +249,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Max bishops on 8x8 board with no two attacking each other*
+*Máximo de bispos em um tabuleiro 8x8 sem que dois ataquem um ao outro*
 
 > A \textit{bispo} (bishop) is a chess piece that can only make diagonal moves; that is, it can move any number of squares diagonally. In the figure below, the possible directions of movement of a bishop from a given square of the board are indicated. We say that two bishops \textit{attack each other} when one of them is in a square that can be reached by the other. What is the maximum number of bishops that can be placed on an $8 \times 8$ chessboard such that no two bishops attack each other?
 

@@ -70,7 +70,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find the number of floors of two buildings given total bathrooms and bedrooms*
+*Trouver le nombre d'étages de deux bâtiments à partir du nombre total de salles de bains et de chambres à coucher.*
 
 > Alexie et Baptiste possèdent chacun un immeuble. Chaque étage du bâtiment d'Alexie possède $3$ salles de bains et $2$ chambres. Baptiste quant à lui, possède $4$ salles de bains et $3$ chambres par étage. Il y a au total (c'est à dire dans les deux bâtiments) $25$ salles de bains et $18$ chambres. Trouver le nombre d'étages des immeubles d'Alexie et Baptiste.
 >
@@ -99,7 +99,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find the number of floors of two buildings given total bathrooms and bedrooms*
+*Trouver le nombre d'étages de deux bâtiments à partir du nombre total de salles de bains et de chambres à coucher.*
 
 > Alexie and Baptiste each own a building. Each floor of Alexie's building has $3$ bathrooms and $2$ bedrooms. Baptiste, as for him, has $4$ bathrooms and $3$ bedrooms per floor. There are in total (that is, in the two buildings) $25$ bathrooms and $18$ bedrooms. Find the number of floors of Alexie's and Baptiste's buildings.
 > 
@@ -117,7 +117,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find angle FEA in a square with E on diagonal BD such that EB=AB and F on line AD*
+*Trouver l'angle FEA dans un carré où E se trouve sur la diagonale BD tel que EB=AB et où F se trouve sur la droite AD.*
 
 > Soit $ABCD$ un carré et $E$ le point du segment $[BD]$ tel que $EB = AB$. On définit le point $F$ comme le point d'intersection des droites $(CE)$ et $(AD)$. Trouver la valeur de l'angle $\widehat{FEA}$.
 
@@ -142,7 +142,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find angle FEA in a square with E on diagonal BD such that EB=AB and F on line AD*
+*Trouver l'angle FEA dans un carré où E se trouve sur la diagonale BD tel que EB=AB et où F se trouve sur la droite AD.*
 
 > Let $ABCD$ be a square and $E$ the point of the segment $[BD]$ such that $EB = AB$. We define the point $F$ as the point of intersection of the lines $(CE)$ and $(AD)$. Find the value of the angle $\widehat{FEA}$.
 
@@ -159,7 +159,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Determine each shepherd's perfect-square sheep count given sum bounds and parity*
+*Déterminez le nombre de moutons, qui est un carré parfait, de chaque berger, étant donnés les bornes de la somme et la parité.*
 
 > Noémie et Tristan sont des bergers. Chacun possède un nombre de moutons qui est un carré parfait, c'est-à-dire un entier qui peut s'écrire de la forme $n^2 = n \times n$ avec $n$ un entier positif ou nul. On note donc $a^2$ le nombre de moutons de Noémie et $b^2$ celui de Tristan. Après un rapide comptage du nombre total de moutons, ils déduisent que $97 \leqslant a^2 + b^2 \leqslant 108$. Déterminer le nombre de moutons de chacun en sachant que :
 >
@@ -192,7 +192,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Determine each shepherd's perfect-square sheep count given sum bounds and parity*
+*Déterminez le nombre de moutons, qui est un carré parfait, de chaque berger, étant donnés les bornes de la somme et la parité.*
 
 > Noémie and Tristan are shepherds. Each of them owns a number of sheep that is a perfect square, that is to say an integer that can be written in the form $n^2 = n \times n$ with $n$ a non-negative integer. We thus write $a^2$ for the number of Noémie's sheep and $b^2$ for that of Tristan. After a quick count of the total number of sheep, they deduce that $97 \le a^2 + b^2 \le 108$. Determine the number of sheep of each one, knowing that:
 > 
@@ -213,7 +213,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Prove triangles ADE and BCE have equal area in a trapezoid with E the diagonal intersection*
+*Démontrer que les triangles ADE et BCE ont la même aire dans un trapèze où E est l'intersection des diagonales.*
 
 > Soit $ABCD$ un trapèze (non croisé) tel que les droites $(AB)$ et $(CD)$ soient parallèles. Notons $E$ le point d'intersection des diagonales $[AC]$ et $[BD]$. Montrer que l'aire du triangle $ADE$ est égale à l'aire du triangle $BCE$.
 
@@ -240,7 +240,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Prove triangles ADE and BCE have equal area in a trapezoid with E the diagonal intersection*
+*Démontrer que les triangles ADE et BCE ont la même aire dans un trapèze où E est l'intersection des diagonales.*
 
 > Let $ABCD$ be a trapezoid (non self-crossing) such that the lines $(AB)$ and $(CD)$ are parallel. We write $E$ for the point of intersection of the diagonals $[AC]$ and $[BD]$. Show that the area of the triangle $ADE$ equals the area of the triangle $BCE$.
 
@@ -301,7 +301,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Count integer triples summing to zero with absolute-value sum equal to 2k*
+*Compter les triplets d'entiers dont la somme est nulle et dont la somme des valeurs absolues est égale à 2k*
 
 > Soit $k$ un entier strictement positif. Pour tout réel $x$, le nombre réel $|x|$ est la valeur absolue de $x$, qui vaut $x$ si $x$ est positif, $-x$ si $x$ est négatif. Trouver le nombre de triplets $(x, y, z)$ où $x, y, z$ sont des entiers tels que $x + y + z = 0$ et $|x| + |y| + |z| = 2k$.
 
@@ -328,7 +328,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count integer triples summing to zero with absolute-value sum equal to 2k*
+*Compter les triplets d'entiers dont la somme est nulle et dont la somme des valeurs absolues est égale à 2k*
 
 > Let $k$ be a strictly positive integer. For every real number $x$, the number $|x|$ is the absolute value of $x$, which equals $x$ if $x$ is positive and $-x$ if $x$ is negative. Find the number of triples $(x, y, z)$ where $x, y, z$ are integers such that $x + y + z = 0$ and $|x| + |y| + |z| = 2k$.
 
@@ -395,7 +395,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find the number of floors of two buildings given total bathrooms and bedrooms (lycée)*
+*Trouver le nombre d'étages de deux bâtiments à partir du nombre total de salles de bains et de chambres à coucher (lycée)*
 
 > Alexie et Baptiste possèdent chacun un immeuble. Chaque étage du batiment d’Alexie possède $3$ salles de bains et $2$ chambres. Baptiste quant à lui, possède $4$ salles de bains et $3$ chambres par étage. Il y a au total $25$ salles de bains et $18$ chambres. Trouver le nombre d’étages des immeubles d’Alexie et Baptiste.
 >
@@ -424,7 +424,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find the number of floors of two buildings given total bathrooms and bedrooms (lycée)*
+*Trouver le nombre d'étages de deux bâtiments à partir du nombre total de salles de bains et de chambres à coucher (lycée)*
 
 > Alexie and Baptiste each own a building. Each floor of Alexie's building has $3$ bathrooms and $2$ bedrooms. Baptiste, as for him, has $4$ bathrooms and $3$ bedrooms per floor. There are in total $25$ bathrooms and $18$ bedrooms. Find the number of floors of Alexie's and Baptiste's buildings.
 > 
@@ -442,7 +442,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find angle FEA in a square with E on diagonal BD such that EB=AB (lycée)*
+*Trouver l'angle FEA dans un carré où E se trouve sur la diagonale BD tel que EB=AB (lycée)*
 
 > Soit $ABCD$ un carré et $E$ le point du segment $[BD]$ tel que $EB = AB$. On définit le point $F$ comme le point d’intersection des droites $(CE)$ et $(AD)$. Trouver la valeur de l’angle $\widehat{FEA}$.
 
@@ -469,7 +469,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find angle FEA in a square with E on diagonal BD such that EB=AB (lycée)*
+*Trouver l'angle FEA dans un carré où E se trouve sur la diagonale BD tel que EB=AB (lycée)*
 
 > Let $ABCD$ be a square and $E$ the point of the segment $[BD]$ such that $EB = AB$. We define the point $F$ as the point of intersection of the lines $(CE)$ and $(AD)$. Find the value of the angle $\widehat{FEA}$.
 
@@ -486,7 +486,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Determine each shepherd's perfect-square sheep count given sum bounds and parity (lycée)*
+*Déterminer, pour chaque berger, le nombre de moutons qui est un carré parfait, étant donnés les bornes de la somme et la parité (lycée)*
 
 > Noémie et Tristan sont des bergers. Chacun possède un nombre de moutons qui est un carré parfait, c’est-à-dire un entier qui peut s’écrire de la forme $n^2 = n \times n$ avec $n$ un entier positif ou nul. On note donc $a^2$ le nombre de moutons de Noémie et $b^2$ celui de Tristan. Après un rapide comptage du nombre total de moutons, ils déduisent que $97 \leqslant a^2 + b^2 \leqslant 108$. Déterminer le nombre de moutons de chacun en sachant que :
 >
@@ -519,7 +519,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Determine each shepherd's perfect-square sheep count given sum bounds and parity (lycée)*
+*Déterminer, pour chaque berger, le nombre de moutons qui est un carré parfait, étant donnés les bornes de la somme et la parité (lycée)*
 
 > Noémie and Tristan are shepherds. Each of them owns a number of sheep that is a perfect square, that is to say an integer that can be written in the form $n^2 = n \times n$ with $n$ a non-negative integer. We thus write $a^2$ for the number of Noémie's sheep and $b^2$ for that of Tristan. After a quick count of the total number of sheep, they deduce that $97 \le a^2 + b^2 \le 108$. Determine the number of sheep of each one, knowing that:
 > 
@@ -540,7 +540,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Count possible numbers of even entries in a 3x3 grid with all row and column sums odd*
+*Compter le nombre possible d'entrées paires dans une grille 3x3 dont toutes les sommes des lignes et des colonnes sont impaires.*
 
 > On place $9$ entiers dans les cases d’une grille $3 \times 3$ de telle sorte que la somme des nombres d’une colonne ou d’une ligne soit toujours impaire. Quelles valeurs peut prendre le nombre de cases paires d’une telle configuration ?
 
@@ -567,7 +567,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count possible numbers of even entries in a 3x3 grid with all row and column sums odd*
+*Compter le nombre possible d'entrées paires dans une grille 3x3 dont toutes les sommes des lignes et des colonnes sont impaires.*
 
 > We place $9$ integers in the cells of a $3 \times 3$ grid in such a way that the sum of the numbers of a column or of a row is always odd. What values can the number of even cells of such a configuration take?
 
@@ -584,7 +584,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Count reals x in [1,10] with fractional-part(x) squared equal to fractional-part(x squared)*
+*Compter les réels x dans [1,10] tels que (fractional-part(x))² soit égal à fractional-part(x²).*
 
 > Pour tout nombre réel $x$, on note $\lfloor x \rfloor$ le plus grand entier inférieur ou égal à $x$, puis on appelle partie fractionnaire de $x$ le nombre $\langle x \rangle$ défini comme $\langle x \rangle = x - \lfloor x \rfloor$. Combien y a-t-il de réels $x$ vérifiant $1 \leqslant x \leqslant 10$ et $\langle x \rangle^2 = \langle x^2 \rangle$ ?
 
@@ -611,7 +611,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count reals x in [1,10] with fractional-part(x) squared equal to fractional-part(x squared)*
+*Compter les réels x dans [1,10] tels que (fractional-part(x))² soit égal à fractional-part(x²).*
 
 > For every real number $x$, we write $\lfloor x \rfloor$ for the greatest integer less than or equal to $x$, then we call *fractional part* of $x$ the number $\langle x \rangle$ defined by $\langle x \rangle = x - \lfloor x \rfloor$. How many real numbers $x$ are there verifying $1 \le x \le 10$ and $\langle x \rangle^2 = \langle x^2 \rangle$?
 
@@ -715,7 +715,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find all values C that are products of integers differing by 5 and also by 8*
+*Trouver toutes les valeurs C qui sont des produits d'entiers diffèrents de 5 et aussi de 8.*
 
 > Suzanne multiplie deux entiers dont la différence vaut $5$ et Martin multiplie deux entiers dont la différence vaut $8$. Ils obtiennent le même résultat, que l’on note $C$. Quelles sont les valeurs possibles de $C$ ?
 
@@ -742,7 +742,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find all values C that are products of integers differing by 5 and also by 8*
+*Trouver toutes les valeurs C qui sont des produits d'entiers diffèrents de 5 et aussi de 8.*
 
 > Suzanne multiplies two integers whose difference equals $5$ and Martin multiplies two integers whose difference equals $8$. They obtain the same result, that we write $C$. What are the possible values of $C$?
 

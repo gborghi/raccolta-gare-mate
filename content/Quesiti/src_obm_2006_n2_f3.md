@@ -280,7 +280,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove tournament with no k-cycle has a winner and a loser*
+*Prove que um torneio sem k-ciclos tem um vencedor e um perdedor.*
 
 > Em um torneio de tênis de mesa (no qual nenhum jogo termina empatado), cada um dos $n$ participantes jogou uma única vez contra cada um dos outros. Sabe-se que, para todo $k > 2$, não existem $k$ jogadores $J_1, J_2, \ldots, J_k$ tais que $J_1$ ganhou de $J_2$, $J_2$ ganhou de $J_3$, $J_3$ ganhou de $J_4$, $\ldots$, $J_{k-1}$ ganhou de $J_k$, $J_k$ ganhou de $J_1$.
 >
@@ -312,7 +312,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Prove tournament with no k-cycle has a winner and a loser*
+*Prove que um torneio sem k-ciclos tem um vencedor e um perdedor.*
 
 > In a table tennis tournament (in which no game ends in a draw), each of the $n$ participants played exactly once against each of the others. It is known that for all $k > 2$, there do not exist $k$ players $J_1, J_2, \ldots, J_k$ such that $J_1$ beat $J_2$, $J_2$ beat $J_3$, $J_3$ beat $J_4$, $\ldots$, $J_{k-1}$ beat $J_k$, and $J_k$ beat $J_1$.
 > 

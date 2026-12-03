@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Fill n×n grid with 1–4 so each cell has exactly one neighbor with same number*
+*Preencha a grade n×n com os números 1–4 de modo que cada célula tenha exatamente um vizinho com o mesmo número.*
 
 > Em cada casa de um tabuleiro $n \times n$, colocamos um dos números $1, 2, 3, 4$, de modo que cada casa tem exatamente uma casa vizinha com o mesmo número. É possível fazer isso quando
 >
@@ -55,7 +55,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Fill n×n grid with 1–4 so each cell has exactly one neighbor with same number*
+*Preencha a grade n×n com os números 1–4 de modo que cada célula tenha exatamente um vizinho com o mesmo número.*
 
 > In each cell of an $n \times n$ grid we place one of the numbers $1, 2, 3, 4$, in such a way that each cell has exactly one neighboring cell with the same number. Is it possible to do this when
 > 
@@ -174,7 +174,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Primes p,q with (p²+q²)/(p+q) integer implies that value is prime*
+*Primos p,q tais que (p²+q²)/(p+q) é inteiro implicam que esse valor é primo*
 
 > Mostre que se $p, q$ são inteiros positivos primos tais que $r = \dfrac{p^2 + q^2}{p + q}$ é inteiro, então $r$ é primo.
 
@@ -202,7 +202,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Primes p,q with (p²+q²)/(p+q) integer implies that value is prime*
+*Primos p,q tais que (p²+q²)/(p+q) é inteiro implicam que esse valor é primo*
 
 > Show that if $p, q$ are positive prime integers such that $r = \dfrac{p^2 + q^2}{p + q}$ is an integer, then $r$ is prime.
 
@@ -219,7 +219,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Acute triangle with AB/√2 = BH = OB: find all angles*
+*Triângulo acutângulo com AB/√2 = BH = OB: determine todos os ângulos*
 
 > Seja $ABC$ um triângulo acutângulo e $O$, $H$ seu circuncentro e ortocentro, respectivamente. Sabendo que
 > $$\frac{AB}{\sqrt{2}} = BH = OB,$$
@@ -251,7 +251,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Acute triangle with AB/√2 = BH = OB: find all angles*
+*Triângulo acutângulo com AB/√2 = BH = OB: determine todos os ângulos*
 
 > Let $ABC$ be an acute triangle and let $O$, $H$ be its circumcenter and orthocenter, respectively. Given that
 > $$\frac{AB}{\sqrt{2}} = BH = OB,$$

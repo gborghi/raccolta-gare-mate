@@ -106,7 +106,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*From a 5-day attendance table where each student missed exactly 2 days, find what percent of total absences fell on the lowest-attendance day*
+*A partir de uma tabela de presença de 5 dias, na qual cada aluno faltou exatamente 2 dias, determine qual porcentagem do total de ausências ocorreu no dia de menor presença.*
 
 > Num curso com duração de cinco dias, a frequência dos alunos foi registrada na tabela abaixo:
 >
@@ -147,7 +147,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*From a 5-day attendance table where each student missed exactly 2 days, find what percent of total absences fell on the lowest-attendance day*
+*A partir de uma tabela de presença de 5 dias, na qual cada aluno faltou exatamente 2 dias, determine qual porcentagem do total de ausências ocorreu no dia de menor presença.*
 
 > In a course lasting five days, the attendance of the students was recorded in the table below:
 > 
@@ -170,7 +170,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Cover an 88 cm x 95 cm table with 10 cm square sheets; find area covered by four overlapping sheets*
+*Cubra uma mesa de 88 cm x 95 cm com folhas quadradas de 10 cm; determine a área coberta por quatro folhas sobrepostas.*
 
 > Mariazinha deseja cobrir o tampo de uma mesa retangular de $88$ cm por $95$ cm colando quadrados de cartolina de lado $10$ cm, a partir de um canto, como mostrado na figura. Ela cola os quadrados sem buracos nem superposições, até chegar às bordas opostas. Aí, em vez de cortar as folhas para não ultrapassar as bordas, ela as sobrepõe, formando regiões retangulares com duas folhas de espessura (região cinza) e uma pequena região retangular com quatro folhas de espessura (região preta). Qual é a área da região coberta por quatro folhas?
 
@@ -201,7 +201,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Cover an 88 cm x 95 cm table with 10 cm square sheets; find area covered by four overlapping sheets*
+*Cubra uma mesa de 88 cm x 95 cm com folhas quadradas de 10 cm; determine a área coberta por quatro folhas sobrepostas.*
 
 > Mariazinha wants to cover the top of a rectangular table measuring $88$ cm by $95$ cm with square sheets of cardstock of side $10$ cm, starting from one corner, as shown in the figure. The sheets are cut from a roll $10$ cm wide and placed in rows, without superpositions, up to reaching the borders. Since the sheets must not surpass the edges, they are folded over the borders, forming rectangular regions with two thicknesses of sheets (gray region) and a rectangular region with four thicknesses of sheets (dark gray region). What is the area of the region covered by four sheets?
 
@@ -220,7 +220,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*In the 2008-digit number 200920092009...2009, erase fewest digits so the remaining digit sum is 2008*
+*No número de 2008 dígitos 200920092009...2009, apague o menor número de dígitos de modo que a soma dos dígitos restantes seja 2008.*
 
 > O número $200920092009\ldots 2009$ tem $2008$ algarismos. Qual é a menor quantidade de algarismos que devem ser apagados, de modo que a soma dos algarismos que restarem seja $2008$?
 
@@ -249,7 +249,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*In the 2008-digit number 200920092009...2009, erase fewest digits so the remaining digit sum is 2008*
+*No número de 2008 dígitos 200920092009...2009, apague o menor número de dígitos de modo que a soma dos dígitos restantes seja 2008.*
 
 > The number $200920092009\ldots 2009$ has $2008$ digits. What is the smallest quantity of digits that must be erased, so that the sum of the remaining digits is $2008$?
 
@@ -266,7 +266,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Family of numbers that all share at least one common digit; find the largest possible number of members*
+*Família de números que compartilham todos pelo menos um dígito comum; determine o maior número possível de membros.*
 
 > Dizemos que dois ou mais números, com a mesma quantidade de algarismos, são membros da mesma família, quando todos possuem pelo menos um algarismo comum. Por exemplo, os números $72$, $32$, $25$ e $22$ pertencem à mesma família, pois todos possuem o algarismo $2$, enquanto que os números $123$, $245$ e $568$ não pertencem à mesma família, pois não há um algarismo que apareça nesses três números. Qual é a maior quantidade de membros de uma família, cujos elementos têm três algarismos?
 
@@ -295,7 +295,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Family of numbers that all share at least one common digit; find the largest possible number of members*
+*Família de números que compartilham todos pelo menos um dígito comum; determine o maior número possível de membros.*
 
 > We say that two or more numbers belong to the same family when they all possess at least one digit in common. For example, the numbers $72$, $32$, $25$ and $22$ belong to the same family, since they all possess the digit $2$, whereas the numbers $123$, $245$ and $568$ do not belong to the same family, since there is no digit that appears in all three of these numbers. Determine the largest quantity of members of a family whose elements have at least one digit in common.
 
@@ -312,7 +312,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Figures built from right triangles with legs 6,8,10 by gluing equal sides; compare perimeters and maximize with three triangles*
+*Figuras construídas a partir de triângulos retângulos de catetos 6, 8, 10, colando lados iguais; compare os perímetros e maximize com três triângulos.*
 
 > Carlinhos tem folhas iguais na forma de triângulos retângulos de lados $6$ cm, $8$ cm e $10$ cm. Em cada triângulo, o ângulo assinalado opõe-se ao menor lado. Fazendo coincidir lados iguais desses triângulos sobre uma mesa, sem superpor as folhas, ele desenha o contorno de cada figura obtida (linha grossa), como nos exemplos ao lado. O perímetro de uma figura é o comprimento do seu contorno.
 >
@@ -350,7 +350,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Figures built from right triangles with legs 6,8,10 by gluing equal sides; compare perimeters and maximize with three triangles*
+*Figuras construídas a partir de triângulos retângulos de catetos 6, 8, 10, colando lados iguais; compare os perímetros e maximize com três triângulos.*
 
 > Carlinhos makes paper figures in the shape of right triangles with sides $6$ cm, $8$ cm and $10$ cm. In each triangle, the angle marked with $\circ$ is the smaller one. By making equal sides of these triangles coincide over a sheet, without overlapping, he draws the contour of each figure obtained (thick line), as in the examples alongside. The perimeter of a figure is the length of its contour.
 > 
@@ -430,7 +430,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Chess: 7 rounds, 4 games/round, 8 players; after round 3, can there be a tied first-place group with the rest tied second, and can all scores differ*
+*Xadrez: 7 rodadas, 4 partidas por rodada, 8 jogadores; após a 3ª rodada, pode haver um grupo empatado na primeira colocação, com o restante empatado na segunda, e todas as pontuações podem ser diferentes?*
 
 > Um campeonato de xadrez de $7$ rodadas, com $4$ jogos por rodada, tem $8$ participantes, cujas pontuações por jogo são as usuais: um ponto por vitória, meio ponto por empate e nenhum ponto por derrota. Cada par de jogadores se enfrenta exatamente uma vez.
 >
@@ -466,7 +466,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Chess: 7 rounds, 4 games/round, 8 players; after round 3, can there be a tied first-place group with the rest tied second, and can all scores differ*
+*Xadrez: 7 rodadas, 4 partidas por rodada, 8 jogadores; após a 3ª rodada, pode haver um grupo empatado na primeira colocação, com o restante empatado na segunda, e todas as pontuações podem ser diferentes?*
 
 > A chess championship has $7$ rounds, with $4$ games per round, $8$ participants, whose scores per game are as usual: one point for a victory, half a point for a draw and no point for a defeat. Each pair of players faces each other exactly once.
 > 

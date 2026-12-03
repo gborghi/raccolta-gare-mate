@@ -231,7 +231,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count triangles of perimeter 7 with integer sides*
+*Conte os triângulos de perímetro 7 com lados inteiros*
 
 > Quantos triângulos não congruentes de perímetro $7$ têm todos os lados com comprimentos inteiros?
 >
@@ -263,7 +263,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count triangles of perimeter 7 with integer sides*
+*Conte os triângulos de perímetro 7 com lados inteiros*
 
 > How many triangles with perimeter $7$ have all sides with integer lengths?
 > 
@@ -337,7 +337,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Self-referential product of vowel-count and consonant-count of the correct option*
+*Produto autorreferencial da contagem de vogais e da contagem de consoantes da opção correta*
 
 > Qual é o produto da quantidade de vogais pela quantidade de consoantes na alternativa correta? (Não considere as letras A, B, C, D, E das alternativas na contagem.)
 >
@@ -369,7 +369,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Self-referential product of vowel-count and consonant-count of the correct option*
+*Produto autorreferencial da contagem de vogais e da contagem de consoantes da opção correta*
 
 > What is the product of the quantity of vowels by the quantity of consonants in the correct alternative? (Do not consider the letters A, B, C, D, E of the alternatives in the count.)
 > 
@@ -490,7 +490,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find angle ADE given angle difference and a perpendicular from bisector foot*
+*Determine o ângulo ADE, dada a diferença angular e uma perpendicular partindo do pé da bissetriz.*
 
 > Em um triângulo $ABC$ com $m(A\hat{B}C) - m(B\hat{A}C) = 50$, a bissetriz do ângulo $A\hat{C}B$ intersecta o lado $AB$ em $D$. Seja $E$ o ponto do lado $AC$ tal que $m(C\hat{D}E) = 90$. A medida do ângulo $A\hat{D}E$ é:
 >
@@ -520,7 +520,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find angle ADE given angle difference and a perpendicular from bisector foot*
+*Determine o ângulo ADE, dada a diferença angular e uma perpendicular partindo do pé da bissetriz.*
 
 > In the triangle $ABC$, $m(A\hat{B}C) - m(B\hat{A}C) = 50^\circ$, the bisector of angle $A\hat{C}B$ intersects side $AB$ at $D$. Let $E$ be the point of $AC$ such that $m(C\hat{D}E) = 90^\circ$. The measure of angle $A\hat{D}E$ is:
 > 
@@ -538,7 +538,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sum of digits of the number subtracted to turn 13/14 into 14/15*
+*Soma dos algarismos do número subtraído para transformar 13/14 em 14/15*
 
 > Subtraindo um mesmo número do numerador e do denominador da fração $\dfrac{13}{14}$, obtemos a fração $\dfrac{14}{13}$. A soma dos algarismos desse número é:
 >
@@ -570,7 +570,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sum of digits of the number subtracted to turn 13/14 into 14/15*
+*Soma dos algarismos do número subtraído para transformar 13/14 em 14/15*
 
 > Subtracting a same number from the numerator and the denominator of the fraction $\dfrac{13}{14}$, we obtain the fraction $\dfrac{14}{15}$. The sum of the digits of this number is:
 > 
@@ -691,7 +691,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Value of n given repeated tear-one-into-n yields 2011 pieces*
+*Valor de n, dado que rasgar uma coisa em n partes repetidamente resulta em 2011 pedaços*
 
 > Safira rasgou uma folha de papel em $n$ pedaços e, em seguida, pegou um desses pedaços e rasgou também em $n$ pedaços. Não satisfeita, ela pegou um desses últimos pedaços e também rasgou em $n$ pedaços. Qual dos números a seguir pode representar a quantidade final de pedaços em que Safira rasgou a folha?
 >
@@ -723,7 +723,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Value of n given repeated tear-one-into-n yields 2011 pieces*
+*Valor de n, dado que rasgar uma coisa em n partes repetidamente resulta em 2011 pedaços*
 
 > Safira tore a sheet of paper into $n$ pieces and then took one of those pieces and tore it again into $n$ pieces. She continued this process, that is, on each step she took one of the pieces and tore it into $n$ pieces. Knowing that the final quantity of pieces of paper she obtained is $2011$, into how many pieces did Safira tear the sheet?
 > 

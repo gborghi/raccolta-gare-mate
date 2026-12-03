@@ -146,7 +146,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Find a with nonneg x_k satisfying three power-sum relations*
+*Trovare a con x_k non negativi che soddisfano tre relazioni tra somme di potenze.*
 
 > Trovare tutti i numeri reali $a$ per i quali esistono numeri reali non negativi $x_1, x_2, x_3, x_4, x_5$ che soddisfano le relazioni
 > $$\sum_{k=1}^{5} k x_k = a, \quad \sum_{k=1}^{5} k^3 x_k = a^2, \quad \sum_{k=1}^{5} k^5 x_k = a^3.$$
@@ -179,7 +179,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*prove formula for count of n-jump paths*
+*Dimostrare la formula per il conteggio dei cammini a n salti*
 
 > Siano $A$ ed $E$ vertici opposti di un ottagono regolare. Una rana comincia a saltare dal vertice $A$. Da qualsiasi vertice dell'ottagono eccetto $E$, essa può saltare verso uno qualsiasi dei due vertici adiacenti. Quando raggiunge il vertice $E$, la rana si ferma e rimane lì. Sia $a_n$ il numero di percorsi distinti di esattamente $n$ salti che terminano in $E$. Dimostrare che $a_{2n-1} = 0$ e
 > $$a_{2n} = \frac{1}{\sqrt{2}}\left(x^{n-1} - y^{n-1}\right), \quad n = 1, 2, 3, \ldots,$$

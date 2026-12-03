@@ -71,7 +71,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Maximize the volume of a right cylinder inscribed in a capsule formed by a sphere and a cone sharing the same axis*
+*Maximiser le volume d'un cylindre droit inscrit dans une capsule formée d'une sphère et d'un cône partageant le même axe.*
 
 > Une capsule spatiale a la forme du solide de révolution délimité par une sphère de centre $O$, de rayon $R$, et un cône de sommet $O$ qui rencontre cette sphère selon un cercle de rayon $r$.
 >
@@ -102,7 +102,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Maximize the volume of a right cylinder inscribed in a capsule formed by a sphere and a cone sharing the same axis*
+*Maximiser le volume d'un cylindre droit inscrit dans une capsule formée d'une sphère et d'un cône partageant le même axe.*
 
 > A space capsule has the shape of the solid of revolution bounded by a sphere of center $O$ and radius $R$, and a cone with apex $O$ which meets this sphere along a circle of radius $r$.
 > 
@@ -244,7 +244,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*For a fixed oriented angle alpha, find the locus Gamma of point C seeing AB under that angle, show the centroid G and incenter I describe arcs, then choose C minimizing GI and maximize that minimum over alpha*
+*Pour un angle orienté alpha fixé, déterminer le lieu géométrique Gamma des points C qui voient AB sous cet angle, montrer que le centre de gravité G et le centre du cercle inscrit I décrivent des arcs, puis choisir C de manière à minimiser GI et à maximiser cette valeur minimale par rapport à alpha.*
 
 > Dans le plan, soient $A$ et $B$ deux points distincts. Pour tout point $C$ extérieur à la droite $(AB)$, on note $G$ l’isobarycentre du triangle $ABC$ et $I$ le centre de son cercle inscrit.
 >
@@ -277,7 +277,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*For a fixed oriented angle alpha, find the locus Gamma of point C seeing AB under that angle, show the centroid G and incenter I describe arcs, then choose C minimizing GI and maximize that minimum over alpha*
+*Pour un angle orienté alpha fixé, déterminer le lieu géométrique Gamma des points C qui voient AB sous cet angle, montrer que le centre de gravité G et le centre du cercle inscrit I décrivent des arcs, puis choisir C de manière à minimiser GI et à maximiser cette valeur minimale par rapport à alpha.*
 
 > In the plane, let $A$ and $B$ be two distinct points. For every point $C$ exterior to the line $(AB)$, denote by $G$ the isobarycenter (centroid) of triangle $ABC$ and by $I$ the center of its inscribed circle.
 > \textbf{1.} Let $\alpha$ be a real number such that $0 < \alpha < \pi$. What is the set $\Gamma$ of points $C$ such that

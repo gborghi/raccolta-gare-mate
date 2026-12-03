@@ -150,7 +150,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find smallest positive integer that is 'thrown' (arranjado)*
+*Encontre o menor inteiro positivo que é 'lançado' (arranjado)*
 
 > Um número inteiro positivo é arrojado quando tem 8 divisores positivos cuja soma é 3240. Por exemplo, o número 2006 é arrojado porque seus 8 divisores positivos, 1, 2, 17, 34, 59, 118, 1003 e 2006, somam 3240. Encontre o menor número inteiro positivo arrojado.
 
@@ -178,7 +178,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find smallest positive integer that is 'thrown' (arranjado)*
+*Encontre o menor inteiro positivo que é 'lançado' (arranjado)*
 
 > A positive integer is called \emph{thrown} (arrojado) when it has 8 positive divisors whose sum is 3240. For example, 2006 is thrown because its 8 positive divisors are $1, 2, 17, 34, 59, 118, 1003, 2006$, and their sum is 3240. Find the smallest thrown positive integer.
 

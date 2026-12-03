@@ -58,7 +58,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all n for which a triangle can be divided into n triangles with equal vertex degree*
+*Encontre todos os n para os quais um triângulo pode ser dividido em n triângulos com grau de vértice igual.*
 
 > Determine todos os valores de $n$ tais que é possível dividir um triângulo em $n$ triângulos de modo que não haja três vértices alinhados e em cada vértice incida o mesmo número de segmentos.
 >
@@ -92,7 +92,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find all n for which a triangle can be divided into n triangles with equal vertex degree*
+*Encontre todos os n para os quais um triângulo pode ser dividido em n triângulos com grau de vértice igual.*
 
 > Determine all values of $n$ for which it is possible to divide a triangle into $n$ triangles such that no three vertices are collinear and every vertex is incident to the same number of segments.
 > 
@@ -113,7 +113,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sequence of integers with cubic recurrence: can more than half the terms be negative?*
+*Sequência de inteiros com recorrência cúbica: mais da metade dos termos pode ser negativa?*
 
 > Seja $x_1, x_2, \ldots, x_{2004}$ uma seqüência de números inteiros satisfazendo $x_{k+3} = x_{k+2} + x_{k+1} x_k$, $1 \le k \le 2001$.
 >
@@ -145,7 +145,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sequence of integers with cubic recurrence: can more than half the terms be negative?*
+*Sequência de inteiros com recorrência cúbica: mais da metade dos termos pode ser negativa?*
 
 > Let $x_1, x_2, \ldots, x_{2004}$ be a sequence of integers satisfying $x_{k+3} = x_{k+2} + x_{k+1} x_k$ for $1 \le k \le 2001$.
 > 
@@ -164,7 +164,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*10x10 table with digits 0–9 each 10 times; largest n guaranteeing a row/column with ≥n distinct digits*
+*Tabela 10x10 com os dígitos de 0 a 9, cada um aparecendo 10 vezes; maior n que garante uma linha/coluna com ≥n dígitos distintos*
 
 > Considere todas as maneiras de colocarmos nas casas de um tabuleiro $10 \times 10$ exatamente dez vezes cada um dos algarismos $0, 1, 2, \ldots, 9$.
 >
@@ -196,7 +196,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*10x10 table with digits 0–9 each 10 times; largest n guaranteeing a row/column with ≥n distinct digits*
+*Tabela 10x10 com os dígitos de 0 a 9, cada um aparecendo 10 vezes; maior n que garante uma linha/coluna com ≥n dígitos distintos*
 
 > Consider all ways of placing the digits $0, 1, 2, \ldots, 9$ in the cells of a $10 \times 10$ table such that each digit appears exactly ten times.
 > 
@@ -215,7 +215,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sequence with a_n·a_{n+4}=a_{n+1}a_{n+3}+a_{n+2}^2 and initial 1s; show all terms are integers*
+*Sequência com a_n·a_{n+4}=a_{n+1}a_{n+3}+a_{n+2}^2 e valores iniciais iguais a 1; mostre que todos os termos são inteiros*
 
 > Considere a seqüência $(a_n)_{n \in \mathbb{N}}$ com $a_0 = a_1 = a_2 = a_3 = 1$ e $a_n a_{n+4} = a_{n+1} a_{n+3} + a_{n+2}^2$.
 >
@@ -247,7 +247,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sequence with a_n·a_{n+4}=a_{n+1}a_{n+3}+a_{n+2}^2 and initial 1s; show all terms are integers*
+*Sequência com a_n·a_{n+4}=a_{n+1}a_{n+3}+a_{n+2}^2 e valores iniciais iguais a 1; mostre que todos os termos são inteiros*
 
 > Consider the sequence $(a_n)_{n \ge 0}$ with $a_0 = a_1 = a_2 = a_3 = 1$ and
 > $$a_n a_{n+4} = a_{n+1} a_{n+3} + a_{n+2}^2.$$
@@ -266,7 +266,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Periodic points of a planar map; prove A_b has a minimum and find it*
+*Pontos periódicos de um mapa plano; prove que A_b tem um mínimo e determine-o*
 
 > Sejam $a$ e $b$ números reais. Considere a função $f_{a,b} : \mathbb{R}^2 \to \mathbb{R}^2$ definida por
 > $$
@@ -310,7 +310,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Periodic points of a planar map; prove A_b has a minimum and find it*
+*Pontos periódicos de um mapa plano; prove que A_b tem um mínimo e determine-o*
 
 > Let $a$ and $b$ be real numbers. Consider the function $f_{a,b} : \mathbb{R}^2 \to \mathbb{R}^2$ defined by
 > $$f_{a,b}(x, y) = (a - by - x^2,\; x).$$

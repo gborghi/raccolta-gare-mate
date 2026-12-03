@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Six-number sequence with equal consecutive-triple sums; find product of two blanked numbers*
+*Sequência de seis números com somas iguais de trios consecutivos; determine o produto de dois números ocultos.*
 
 > Raquel estava completando um quebra-cabeças que consistia em escrever seis números em sequência, um por quadradinho, de modo que a soma de três números consecutivos fosse sempre a mesma. Depois que ela completou a sequência, escrevendo os seis números, derrubou tinta sobre a revista, borrando quatro números, conforme mostra a figura. Ela se lembra de que um dos números borrados era o sete. Qual é o produto dos seis números que ela escreveu?
 
@@ -48,7 +48,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Six-number sequence with equal consecutive-triple sums; find product of two blanked numbers*
+*Sequência de seis números com somas iguais de trios consecutivos; determine o produto de dois números ocultos.*
 
 > Raquel was completing a puzzle that consisted of writing six numbers in a row, one per box, such that the sum of any three consecutive numbers was always the same. After she completed the sequence by writing the six numbers, she spilled ink on the magazine, blotting out four numbers, as shown in the figure. She remembers that one of the two numbers she had written (i.e., one of the two visible numbers) was a seven. What is the product of the two numbers she wrote?
 > 
@@ -258,7 +258,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Erase integers 1–1000 two by two starting from second; count students*
+*Apague os inteiros de 1 a 1000, dois a dois, começando pelo segundo; conte os alunos*
 
 > A professora Maria escreveu no quadro-negro todos os números inteiros de $1$ a $1000$. Chamou um aluno e pediu que ele apagasse os números, a partir do segundo, de dois em dois. Assim, o primeiro aluno apagou o $2$, depois o $4$, o $6$ etc. Em seguida, ela pediu que o próximo aluno fizesse o mesmo, e depois chamou outro para fazer o mesmo, até sobrar um número no quadro-negro. Quantos alunos foram até o quadro negro?
 
@@ -286,7 +286,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Erase integers 1–1000 two by two starting from second; count students*
+*Apague os inteiros de 1 a 1000, dois a dois, começando pelo segundo; conte os alunos*
 
 > Teacher Maria wrote on the blackboard all integers from $1$ to $1000$. She called a student and asked him to erase numbers starting from the second one, erasing every other number (i.e., erasing the 2nd, 4th, 6th, $\ldots$). Then she asked the next student to do the same with the remaining numbers (starting from the second remaining number, erasing every other one), and so on. How many students went to the blackboard?
 
@@ -303,7 +303,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Table with X=product and Y=quotient; find row 10 and sum in row 2013*
+*Tabela com X=produto e Y=quociente; encontre a linha 10 e a soma na linha 2013*
 
 > Na tabela ao lado, a partir da segunda linha, o número escrito na coluna $X$ é igual ao produto dos números da linha anterior e o número escrito na coluna $Y$ é igual ao quociente do número escrito na coluna $X$ da linha anterior pelo número da coluna $Y$ da linha anterior.
 >
@@ -346,7 +346,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Table with X=product and Y=quotient; find row 10 and sum in row 2013*
+*Tabela com X=produto e Y=quociente; encontre a linha 10 e a soma na linha 2013*
 
 > In the table to the side, starting from the second row, the number written in column $X$ is equal to the product of the numbers in column $Y$ of the previous row and the number written in column $X$ of the previous row, and the number written in column $Y$ is equal to the quotient of the number written in column $X$ of the previous row divided by the number written in column $Y$ of the previous row.
 > 

@@ -131,7 +131,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of quadrilateral XYBC from right triangle ABC with special points*
+*Área do quadrilátero XYBC a partir do triângulo retângulo ABC com pontos especiais*
 
 > Seja $ABC$ um triângulo retângulo em $A$. Considere $M$ e $N$ pontos sobre a hipotenusa $BC$ tais que $CN = NM = MB$. Os pontos $X$ e $Y$ são tais que $XA = AM$ e $YA = AN$. Determine a área do quadrilátero $XYBC$, sabendo que o triângulo $ABC$ tem área $12\text{ cm}^2$.
 
@@ -161,7 +161,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Area of quadrilateral XYBC from right triangle ABC with special points*
+*Área do quadrilátero XYBC a partir do triângulo retângulo ABC com pontos especiais*
 
 > Let $ABC$ be a right triangle with the right angle at $A$. Consider $M$ and $N$ points on the hypotenuse $BC$ such that $CN = NM = MB$. The points $X$ and $Y$ are such that $XA = AM$ and $YA = AN$. Determine the area of quadrilateral $XYBC$, given that triangle $ABC$ has area $12\text{ cm}^2$.
 

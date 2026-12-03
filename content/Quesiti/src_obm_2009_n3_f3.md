@@ -105,7 +105,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Chip-firing on integer lattice with 2009 stones; prove termination and confluence*
+*Disparo de fichas em rede inteira com 2009 pedras; prove a terminação e a confluência*
 
 > São colocadas $2009$ pedras em alguns pontos $(x, y)$ de coordenadas inteiras do plano cartesiano. Uma operação consiste em escolher um ponto $(a, b)$ que tenha quatro ou mais pedras, retirar quatro pedras de $(a, b)$ e colocar uma pedra em cada um dos pontos
 > $$(a,\, b - 1),\quad (a,\, b + 1),\quad (a - 1,\, b),\quad (a + 1,\, b).$$
@@ -139,7 +139,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Chip-firing on integer lattice with 2009 stones; prove termination and confluence*
+*Disparo de fichas em rede inteira com 2009 pedras; prove a terminação e a confluência*
 
 > 2009 stones are placed at some points $(x, y)$ with integer coordinates in the Cartesian plane. An operation consists of choosing a point $(a, b)$ that has four or more stones, removing four stones from $(a, b)$, and placing one stone at each of the four points
 > $$(a-1,\,b),\quad (a,\,b+1),\quad (a-1,\,b),\quad (a+1,\,b).$$
@@ -160,7 +160,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove there exists n₀ such that a cube can be dissected into n smaller cubes for all n≥n₀*
+*Prove que existe n₀ tal que um cubo pode ser dissecado em n cubos menores para todo n≥n₀.*
 
 > Mostre que existe um inteiro positivo $n_0$ com a seguinte propriedade: para qualquer inteiro $n \ge n_0$ é possível particionar um cubo em $n$ cubos menores.
 
@@ -188,7 +188,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Prove there exists n₀ such that a cube can be dissected into n smaller cubes for all n≥n₀*
+*Prove que existe n₀ tal que um cubo pode ser dissecado em n cubos menores para todo n≥n₀.*
 
 > Show that there exists a positive integer $n_0$ with the following property: for any integer $n \ge n_0$, it is possible to partition a cube into $n$ smaller (not necessarily equal) cubes.
 

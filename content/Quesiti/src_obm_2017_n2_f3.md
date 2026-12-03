@@ -72,7 +72,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Real equation in x,y,z; prove C=-1 and find solution*
+*Equação real em x,y,z; prove que C=-1 e encontre a solução*
 
 > Sabemos que o número real $C$ e números reais não-nulos $x$, $y$ e $z$, dois a dois distintos, satisfazem:
 > $$x + \frac{y}{z} + \frac{z}{y} = y + \frac{z}{x} + \frac{x}{z} = z + \frac{x}{y} + \frac{y}{x} = C.$$
@@ -110,7 +110,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Real equation in x,y,z; prove C=-1 and find solution*
+*Equação real em x,y,z; prove que C=-1 e encontre a solução*
 
 > We know that $C$ is a real number and $x$, $y$, $z$ are distinct nonzero real numbers satisfying:
 > $$x + \frac{y}{z} = y + \frac{z}{x} = z + \frac{x}{y} = C.$$
@@ -132,7 +132,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*n×n table with black/white cells; row and column each contain different counts*
+*Tabela n×n com células pretas/brancas; cada linha e cada coluna contêm contagens diferentes.*
 
 > Seja $n > 1$ um inteiro e considere um tabuleiro $n \times n$, em que algumas das $n^2$ casas foram pintadas de preto, e as restantes foram pintadas de branco. Prove que é possível escolhermos uma das $n^2$ casas do tabuleiro, de modo que, ao removermos completamente a linha e a coluna que a contém, haja um número diferente de casas pretas e de casas brancas, dentre as $(n-1)^2$ casas restantes.
 
@@ -160,7 +160,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*n×n table with black/white cells; row and column each contain different counts*
+*Tabela n×n com células pretas/brancas; cada linha e cada coluna contêm contagens diferentes.*
 
 > Let $n > 1$ be a positive integer. Consider an $n \times n$ table in which some of the $n^2$ cells are painted black and the remaining cells are painted white. Prove that it is possible to choose $(n-1)^2$ cells from the table such that, after removing the row and column containing each chosen cell, the number of black cells and white cells remaining is different.
 

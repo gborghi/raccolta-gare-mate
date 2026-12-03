@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count right triangles with legs parallel to board edges on 5x5 grid*
+*Conte triângulos retângulos com catetos paralelos às bordas do tabuleiro numa grade 5x5*
 
 > Num tabuleiro quadrado $5 \times 5$, serão colocados três botões idênticos, cada um no centro de uma casa, determinando um triângulo.
 >
@@ -45,7 +45,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count right triangles with legs parallel to board edges on 5x5 grid*
+*Conte triângulos retângulos com catetos paralelos às bordas do tabuleiro numa grade 5x5*
 
 > On a $5 \times 5$ board, three identical buttons are to be placed, each at the center of a cell, determining a triangle. In how many ways can the buttons be placed to form a right triangle with legs parallel to the sides of the board?
 

@@ -169,7 +169,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Roots of quadratic: find a-b given product and sum conditions*
+*Raízes de equação quadrática: determine a-b a partir das condições de produto e soma*
 
 > Sendo $a \neq b$ e $b \neq 0$, sabe-se que as raízes da equação $x^2 + ax + b = 0$ são exatamente $a$ e $b$. Então, $a - b$ é igual a:
 >
@@ -202,7 +202,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Roots of quadratic: find a-b given product and sum conditions*
+*Raízes de equação quadrática: determine a-b a partir das condições de produto e soma*
 
 > Given $a \neq b$, $b \neq 0$, and knowing that the roots of the equation $x^2 + ax + b = 0$ are exactly $a$ and $b$, then $a - b$ equals:
 > 
@@ -222,7 +222,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Rectangle ABCD divided into four smaller rectangles, find area*
+*Retângulo ABCD dividido em quatro retângulos menores; determine a área.*
 
 > Um retângulo $ABCD$ está dividido em quatro retângulos menores. As áreas de três deles estão na figura abaixo. Qual é a área do retângulo $ABCD$?
 >
@@ -259,7 +259,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Rectangle ABCD divided into four smaller rectangles, find area*
+*Retângulo ABCD dividido em quatro retângulos menores; determine a área.*
 
 > A rectangle $ABCD$ is divided into four smaller rectangles as shown in the figure. The areas of three of them are shown. What is the area of rectangle $ABCD$?
 > 
@@ -281,7 +281,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Soccer ball: count seams from pentagons and hexagons*
+*Bola de futebol: conte as costuras a partir dos pentágonos e hexágonos*
 
 > Uma bola de futebol é feita com 32 peças de couro. 12 delas são pentágonos regulares e as outras 20 são hexágonos também regulares. Os lados dos pentágonos são iguais aos dos hexágonos de forma que possam ser costurados. Cada costura une dois lados de duas dessas peças. Quantas são as costuras feitas na fabricação de uma bola de futebol?
 >
@@ -314,7 +314,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Soccer ball: count seams from pentagons and hexagons*
+*Bola de futebol: conte as costuras a partir dos pentágonos e hexágonos*
 
 > A soccer ball is made with 32 leather pieces. 12 of them are regular pentagons and the other 20 are regular hexagons. The sides of the pentagons are equal to the sides of the hexagons, and each piece is sewn to the others along shared sides. Each seam joins two sides of two pieces. How many seams are made in the manufacture of a soccer ball?
 > 
@@ -387,7 +387,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Integer values of x making (x+99)/(x+19) an integer*
+*Valores inteiros de x para os quais (x+99)/(x+19) é um número inteiro*
 
 > Quantos são os possíveis valores inteiros de $x$ para que $\dfrac{x+99}{x+19}$ seja um número inteiro?
 >
@@ -420,7 +420,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Integer values of x making (x+99)/(x+19) an integer*
+*Valores inteiros de x para os quais (x+99)/(x+19) é um número inteiro*
 
 > How many integer values of $x$ are there such that $\dfrac{x+99}{x+19}$ is an integer?
 > 
@@ -546,7 +546,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Equation f(f(f(n)))=16 with piecewise f, count solutions*
+*Equação f(f(f(n)))=16 com f por partes, conte o número de soluções*
 
 > Para todo $n$ natural definimos a função $f$ por:
 > $$f(n) = \begin{cases} \dfrac{n}{2} & \text{se } n \text{ é par,} \\ 3n+1 & \text{se } n \text{ é ímpar.} \end{cases}$$
@@ -583,7 +583,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Equation f(f(f(n)))=16 with piecewise f, count solutions*
+*Equação f(f(f(n)))=16 com f por partes, conte o número de soluções*
 
 > For every natural number $n$ we define the function $f$ by:
 > $$f(n) = \begin{cases} \dfrac{n}{2} & \text{if } n \text{ is even,} \\ 3n+1 & \text{if } n \text{ is odd.} \end{cases}$$
@@ -923,7 +923,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count positive integer pairs (x,y) with 2x+3y=101*
+*Conte o número de pares de inteiros positivos (x,y) tais que 2x+3y=101*
 
 > Quantos são os pares $(x, y)$ de inteiros positivos que satisfazem a equação $2x + 3y = 101$?
 >
@@ -956,7 +956,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count positive integer pairs (x,y) with 2x+3y=101*
+*Conte o número de pares de inteiros positivos (x,y) tais que 2x+3y=101*
 
 > How many pairs $(x, y)$ of positive integers satisfy the equation $2x + 3y = 101$?
 > 
@@ -976,7 +976,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count integers 10-1000 with strictly increasing digits*
+*Conte os inteiros de 10 a 1000 com dígitos estritamente crescentes*
 
 > Quantos números inteiros entre 10 e 1000 possuem seus dígitos em ordem estritamente crescente? (Por exemplo, 47 e 126 são números deste tipo; 52 e 566 não).
 >
@@ -1009,7 +1009,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count integers 10-1000 with strictly increasing digits*
+*Conte os inteiros de 10 a 1000 com dígitos estritamente crescentes*
 
 > How many integers between 10 and 1000 have their digits in strictly increasing order? (For example, 47 and 126 are of this type; 52 and 566 are not.)
 > 

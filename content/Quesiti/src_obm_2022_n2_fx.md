@@ -241,7 +241,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Divisor-addition process from 2022; find largest unattainable number*
+*Processo de adição de divisores a partir de 2022; encontre o maior número inalcançável*
 
 > Inicialmente um número está escrito no quadro. Então, a cada minuto, Esmeralda escolhe um divisor $d > 1$ do número $n$ escrito na lousa, apaga $n$ e escreve $n + d$. Se o número inicial é $2022$, qual é o maior número composto que Esmeralda nunca poderá escrever no quadro?
 
@@ -269,7 +269,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Divisor-addition process from 2022; find largest unattainable number*
+*Processo de adição de divisores a partir de 2022; encontre o maior número inalcançável*
 
 > Initially, a number is written on the chalkboard. Then, each minute, Esmeralda chooses a divisor $d > 1$ of the number $n$ currently on the board, erases $n$, and writes $n + d$. If the initial number is $2022$, what is the largest number that Esmeralda can never write on the chalkboard?
 

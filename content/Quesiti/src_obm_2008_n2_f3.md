@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Domino precious sets: prove, count doubles, count all*
+*Conjuntos preciosos de dominós: prove, conte os duplos, conte todos*
 
 > Um dominó é formado por 28 peças diferentes. Cada peça tem duas metades, sendo que cada metade tem de zero a seis pontos.
 >
@@ -63,7 +63,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Domino precious sets: prove, count doubles, count all*
+*Conjuntos preciosos de dominós: prove, conte os duplos, conte todos*
 
 > A domino set is formed by 28 different pieces. Each piece has two halves, each half having from zero to six dots.
 > 

@@ -74,7 +74,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Unit square ABCD with E on diagonal AC and AE=1; find angle BEC in degrees*
+*Carré unité ABCD, avec E sur la diagonale AC et AE=1 ; trouver l'angle BEC en degrés.*
 
 > Soit $ABCD$ un carré de côté $1$. Soit $E$ le point du segment $[AC]$ tel que $AE = 1$. Calculer la valeur, en degrés, de l’angle $\widehat{BEC}$.
 
@@ -105,7 +105,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Unit square ABCD with E on diagonal AC and AE=1; find angle BEC in degrees*
+*Carré unité ABCD, avec E sur la diagonale AC et AE=1 ; trouver l'angle BEC en degrés.*
 
 > Let $ABCD$ be a square with side $1$. Let $E$ be the point on the segment $[AC]$ such that $AE = 1$. Compute, in degrees, the value of the angle $\widehat{BEC}$.
 
@@ -125,7 +125,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*5x5 grid of positive integers with every row sum odd; prove some column sum is also odd*
+*Grille 5x5 d'entiers positifs dont la somme de chaque ligne est impaire ; prouver que la somme de l'une des colonnes est aussi impaire.*
 
 > Dans chacune des cases d’un tableau carré de taille $5 \times 5$, on inscrit un entier strictement positif. On suppose que, pour chaque ligne du tableau, la somme des entiers inscrits dans les cases de cette ligne est un entier impair. Montrer qu’il existe une colonne du tableau telle que la somme des entiers inscrits dans les cases de cette colonne est également impaire.
 
@@ -154,7 +154,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*5x5 grid of positive integers with every row sum odd; prove some column sum is also odd*
+*Grille 5x5 d'entiers positifs dont la somme de chaque ligne est impaire ; prouver que la somme de l'une des colonnes est aussi impaire.*
 
 > In each of the cells of a square table of size $5 \times 5$, one writes a strictly positive integer. Suppose that, for each row of the table, the sum of the integers written in the cells of that row is an odd integer. Show that there exists a column of the table such that the sum of the integers written in the cells of that column is also odd.
 
@@ -173,7 +173,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*20 dwarves around a round table; neighbouring nugget counts differ by 2 or 3 and all are distinct; find the greatest possible spread*
+*20 nains autour d'une table ronde ; les nombres de pépites des nains voisins diffèrent de 2 ou 3, et tous les nombres sont distincts ; trouver l'étendue maximale possible.*
 
 > Un groupe de $20$ nains sortant de la mine s’assoit autour d’une table ronde pour compter les pépites d’or que chacun a minées. Ils font les constats suivants :
 >
@@ -214,7 +214,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*20 dwarves around a round table; neighbouring nugget counts differ by 2 or 3 and all are distinct; find the greatest possible spread*
+*20 nains autour d'une table ronde ; les nombres de pépites des nains voisins diffèrent de 2 ou 3, et tous les nombres sont distincts ; trouver l'étendue maximale possible.*
 
 > A group of $20$ dwarves coming out of the mine sits down around a round table to count the gold nuggets each one has mined. They make the following observations:
 > 
@@ -287,7 +287,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Prove that if 2^n and 5^n have the same leading digit, that digit must be 3*
+*Démontrez que si 2^n et 5^n ont le même chiffre significatif le plus à gauche, ce chiffre doit être 3.*
 
 > Pour tout entier $m$ strictement positif, on appelle premier chiffre de $m$ le chiffre le plus à gauche dans son écriture décimale. Soit $n$ un entier strictement positif. On suppose que les deux entiers $2^n$ et $5^n$ possèdent le même premier chiffre. Montrer que ce même premier chiffre est $3$.
 
@@ -316,7 +316,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Prove that if 2^n and 5^n have the same leading digit, that digit must be 3*
+*Démontrez que si 2^n et 5^n ont le même chiffre significatif le plus à gauche, ce chiffre doit être 3.*
 
 > For every strictly positive integer $m$, the \emph{first digit} of $m$ denotes the leftmost digit in its decimal writing. Let $n$ be a strictly positive integer. Suppose that the two integers $2^n$ and $5^n$ have the same first digit. Show that this common first digit is $3$.
 
@@ -335,7 +335,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Regular sets are arithmetic progressions; super-regular if the set and its reciprocals are both regular; find the largest n with a super-regular set of n distinct nonzero reals*
+*Les ensembles réguliers sont des progressions arithmétiques ; super-réguliers si l'ensemble et ses inverses sont tous deux réguliers ; trouver le plus grand n pour lequel il existe un ensemble super-régulier de n réels distincts non nuls.*
 
 > Un ensemble de $n$ nombres réels non nuls et tous distincts est dit régulier si, lorsque l’on écrit ces nombres au tableau dans l’ordre croissant, la différence entre deux nombres voisins est toujours la même, quels que soient les deux entiers voisins choisis. Par exemple, l’ensemble $\{4, 18, -3, 11\}$ est régulier car ses éléments s’écrivent $-3$, $4$, $11$ et $18$ dans l’ordre croissant et on a bien $4 - (-3) = 11 - 4 = 18 - 11$.
 >
@@ -372,7 +372,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Regular sets are arithmetic progressions; super-regular if the set and its reciprocals are both regular; find the largest n with a super-regular set of n distinct nonzero reals*
+*Les ensembles réguliers sont des progressions arithmétiques ; super-réguliers si l'ensemble et ses inverses sont tous deux réguliers ; trouver le plus grand n pour lequel il existe un ensemble super-régulier de n réels distincts non nuls.*
 
 > A set of $n$ nonzero and pairwise distinct real numbers is called \emph{regular} if, when one writes these numbers on the board in increasing order, the difference between two neighbouring numbers is always the same, whichever two neighbouring numbers are chosen. For example, the set $\{4, 18, -3, 11\}$ is regular because its elements are written $-3, 4, 11$ and $18$ in increasing order, and indeed $4 - (-3) = 11 - 4 = 18 - 11$.
 > 
@@ -395,7 +395,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Average of five grades is 16, three known grades are 13,14,17; find the sum of the two forgotten grades*
+*La moyenne de cinq notes est 16 ; trois notes connues sont 13, 14, 17 ; trouver la somme des deux notes oubliées.*
 
 > Maena a reçu cinq notes ce trimestre mais ne connaît que les trois premières, qui sont $13$, $14$ et $17$. La moyenne (où toutes les notes ont la même importance) de ces cinq notes est $16$. Quelle est la moyenne des deux notes que Maena ne connait pas encore ?
 >
@@ -428,7 +428,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Average of five grades is 16, three known grades are 13,14,17; find the sum of the two forgotten grades*
+*La moyenne de cinq notes est 16 ; trois notes connues sont 13, 14, 17 ; trouver la somme des deux notes oubliées.*
 
 > Maena has received five grades this term but only remembers the first three, which are $13$, $14$ and $17$. She knows that the average (assuming the five grades have the same weight) of her five grades equals $16$. What is the sum of the two grades Maena does not remember?
 > 
@@ -449,7 +449,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Unit square ABCD with E on diagonal AC and AE=1; find angle BEC in degrees (lycee)*
+*Carré unité ABCD, avec E sur la diagonale AC et AE=1 ; trouver l'angle BEC en degrés (lycée)*
 
 > Soit $ABCD$ un carré de côté $1$. Soit $E$ le point du segment $[AC]$ tel que $AE = 1$. Calculer la valeur, en degrés, de l’angle $\widehat{BEC}$.
 
@@ -478,7 +478,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Unit square ABCD with E on diagonal AC and AE=1; find angle BEC in degrees (lycee)*
+*Carré unité ABCD, avec E sur la diagonale AC et AE=1 ; trouver l'angle BEC en degrés (lycée)*
 
 > Let $ABCD$ be a square with side $1$. Let $E$ be the point on the segment $[AC]$ such that $AE = 1$. Compute, in degrees, the value of the angle $\widehat{BEC}$.
 
@@ -498,7 +498,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*5x5 grid of positive integers with every row sum odd; prove some column sum is also odd (lycee)*
+*Grille 5x5 d'entiers positifs dont chaque somme de ligne est impaire ; prouver que l'une des sommes de colonnes est aussi impaire (lycée)*
 
 > Dans chacune des cases d’un tableau carré de taille $5 \times 5$, on inscrit un entier strictement positif. On suppose que, pour chaque ligne du tableau, la somme des entiers inscrits dans les cases de cette ligne est un entier impair. Montrer qu’il existe une colonne du tableau telle que la somme des entiers inscrits dans les cases de cette colonne est également impaire.
 
@@ -525,7 +525,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*5x5 grid of positive integers with every row sum odd; prove some column sum is also odd (lycee)*
+*Grille 5x5 d'entiers positifs dont chaque somme de ligne est impaire ; prouver que l'une des sommes de colonnes est aussi impaire (lycée)*
 
 > In each of the cells of a square table of size $5 \times 5$, one writes a strictly positive integer. Suppose that, for each row of the table, the sum of the integers written in the cells of that row is an odd integer. Show that there exists a column of the table such that the sum of the integers written in the cells of that column is also odd.
 
@@ -608,7 +608,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Prove that if 2^n and 5^n share the same leading digit, that digit is 3 (lycee)*
+*Démontrer que si 2^n et 5^n ont le même chiffre significatif le plus à gauche, ce chiffre est 3 (lycée)*
 
 > Pour tout entier $m$ strictement positif, on appelle premier chiffre de $m$ le chiffre le plus à gauche dans son écriture décimale. Soit $n$ un entier strictement positif. On suppose que les deux entiers $2^n$ et $5^n$ possèdent le même premier chiffre. Montrer que ce même premier chiffre est $3$.
 
@@ -638,7 +638,7 @@ Dimostrare che se 2^n e 5^n condividono la stessa cifra principale, quella cifra
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Prove that if 2^n and 5^n share the same leading digit, that digit is 3 (lycee)*
+*Démontrer que si 2^n et 5^n ont le même chiffre significatif le plus à gauche, ce chiffre est 3 (lycée)*
 
 > For every strictly positive integer $m$, the \emph{first digit} of $m$ denotes the leftmost digit in its decimal writing. Let $n$ be a strictly positive integer. Suppose that the two integers $2^n$ and $5^n$ have the same first digit. Show that this common first digit is $3$.
 
@@ -657,7 +657,7 @@ Dimostrare che se 2^n e 5^n condividono la stessa cifra principale, quella cifra
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Regular sets are arithmetic progressions; super-regular if both the set and its reciprocals are regular; largest n with a super-regular set of n distinct nonzero reals (lycee)*
+*Les ensembles réguliers sont des progressions arithmétiques ; super-réguliers si l'ensemble et ses inverses sont tous deux réguliers ; plus grande valeur de n pour laquelle il existe un ensemble super-régulier de n réels distincts non nuls (lycée)*
 
 > Un ensemble de $n$ nombres réels non nuls et tous distincts est dit régulier si, lorsque l’on écrit ces nombres au tableau dans l’ordre croissant, la différence entre deux nombres voisins est toujours la même, quels que soient les deux entiers voisins choisis. Par exemple, l’ensemble $\{4, 18, -3, 11\}$ est régulier car ses éléments s’écrivent $-3$, $4$, $11$ et $18$ dans l’ordre croissant et on a bien $4 - (-3) = 11 - 4 = 18 - 11$.
 >
@@ -692,7 +692,7 @@ Dimostrare che se 2^n e 5^n condividono la stessa cifra principale, quella cifra
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Regular sets are arithmetic progressions; super-regular if both the set and its reciprocals are regular; largest n with a super-regular set of n distinct nonzero reals (lycee)*
+*Les ensembles réguliers sont des progressions arithmétiques ; super-réguliers si l'ensemble et ses inverses sont tous deux réguliers ; plus grande valeur de n pour laquelle il existe un ensemble super-régulier de n réels distincts non nuls (lycée)*
 
 > A set of $n$ nonzero and pairwise distinct real numbers is called \emph{regular} if, when one writes these numbers on the board in increasing order, the difference between two neighbouring numbers is always the same, whichever two neighbouring numbers are chosen. For example, the set $\{4, 18, -3, 11\}$ is regular because its elements are written $-3, 4, 11$ and $18$ in increasing order, and indeed $4 - (-3) = 11 - 4 = 18 - 11$.
 > 
@@ -715,7 +715,7 @@ Dimostrare che se 2^n e 5^n condividono la stessa cifra principale, quella cifra
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Rectangle ABCD, M midpoint of CD; a line parallel to AB meets AD, AM, BM, BC at P, Q, R, S; line DR meets AM at X and BC at Y; given DX=6, XR=4, find RY*
+*Rectangle ABCD, M milieu de CD ; une droite parallèle à AB coupe AD, AM, BM, BC en P, Q, R, S ; la droite DR coupe AM en X et BC en Y ; étant donné DX=6, XR=4, trouver RY*
 
 > Soit $ABCD$ un rectangle et $M$ le milieu du segment $[CD]$. Une droite parallèle à $(AB)$ coupe les segments $[AD]$, $[AM]$, $[BM]$, $[BC]$ respectivement en les points $P$, $Q$, $R$ et $S$. La droite $(DR)$ coupe le segment $[AM]$ en $X$ et le segment $[BC]$ en $Y$. Si $DX = 6$ et $XR = 4$, quelle est la longueur du segment $[RY]$ ?
 
@@ -742,7 +742,7 @@ Dimostrare che se 2^n e 5^n condividono la stessa cifra principale, quella cifra
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Rectangle ABCD, M midpoint of CD; a line parallel to AB meets AD, AM, BM, BC at P, Q, R, S; line DR meets AM at X and BC at Y; given DX=6, XR=4, find RY*
+*Rectangle ABCD, M milieu de CD ; une droite parallèle à AB coupe AD, AM, BM, BC en P, Q, R, S ; la droite DR coupe AM en X et BC en Y ; étant donné DX=6, XR=4, trouver RY*
 
 > Let $ABCD$ be a rectangle and $M$ the midpoint of the segment $[CD]$. A line parallel to $(AB)$ meets the segments $[AD]$, $[AM]$, $[BM]$, $[BC]$ respectively at the points $P$, $Q$, $R$ and $S$. The line $(DR)$ meets the segment $[AM]$ at $X$ and the segment $[BC]$ at $Y$. If $DX = 6$ and $XR = 4$, what is the length of the segment $[RY]$?
 
@@ -761,7 +761,7 @@ Dimostrare che se 2^n e 5^n condividono la stessa cifra principale, quella cifra
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Tokens in a 30x30 grid: at most one per cell, every empty cell shares row/column with a token, every token has at most one other token in its row or column; find the smallest k so that every k x k subsquare always contains a token*
+*Jetons dans une grille 30x30 : au plus un par cellule, chaque cellule vide partage une ligne ou une colonne avec un jeton, chaque jeton a au plus un autre jeton dans sa ligne ou sa colonne ; trouver le plus petit k tel que chaque sous-carré k x k contienne toujours un jeton.*
 
 > Théo place des jetons dans les cases d’un tableau de taille $30 \times 30$ en respectant les règles suivantes :
 >
@@ -804,7 +804,7 @@ Dimostrare che se 2^n e 5^n condividono la stessa cifra principale, quella cifra
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Tokens in a 30x30 grid: at most one per cell, every empty cell shares row/column with a token, every token has at most one other token in its row or column; find the smallest k so that every k x k subsquare always contains a token*
+*Jetons dans une grille 30x30 : au plus un par cellule, chaque cellule vide partage une ligne ou une colonne avec un jeton, chaque jeton a au plus un autre jeton dans sa ligne ou sa colonne ; trouver le plus petit k tel que chaque sous-carré k x k contienne toujours un jeton.*
 
 > Theo places tokens in the cells of a table of size $30 \times 30$ while respecting the following rules:
 > 

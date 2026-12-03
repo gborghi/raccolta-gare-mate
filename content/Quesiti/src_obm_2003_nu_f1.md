@@ -15,7 +15,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Volume of convex polyhedron with integer vertices on sphere radius sqrt(2)*
+*Volume do poliedro convexo com vértices inteiros sobre uma esfera de raio sqrt(2)*
 
 > Seja $X \subseteq \mathbb{R}^3$ o poliedro convexo cujos vértices são todos os pontos $(x, y, z) \in \mathbb{Z}^3$ com $x^2 + y^2 + z^2 = 2$. Calcule o volume de $X$.
 
@@ -46,7 +46,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Volume of convex polyhedron with integer vertices on sphere radius sqrt(2)*
+*Volume do poliedro convexo com vértices inteiros sobre uma esfera de raio sqrt(2)*
 
 > Let $X \subseteq \mathbb{R}^3$ be the convex polyhedron whose vertices are all points $(x, y, z) \in \mathbb{Z}^3$ with $x^2 + y^2 + z^2 = 2$. Calculate the volume of $X$.
 
@@ -65,7 +65,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count ways to schedule rest days with no three consecutive training days*
+*Conte o número de maneiras de agendar dias de descanso sem três dias de treino consecutivos.*
 
 > O tenista Berrando Gemigemi tem 30 dias para preparar-se para um torneio. Se ele treina 3 dias seguidos ele tem fadiga muscular. Ele, então, decide que, durante esses 30 dias, irá treinar 20 dias, sem nunca treinar 3 dias seguidos, e descansar nos outros 10 dias. De quantas maneiras diferentes ele pode escolher os 10 dias de descanso?
 
@@ -93,7 +93,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count ways to schedule rest days with no three consecutive training days*
+*Conte o número de maneiras de agendar dias de descanso sem três dias de treino consecutivos.*
 
 > A tennis player has 30 days to prepare for a tournament. If he trains 3 consecutive days, the following days he suffers muscle fatigue. He decides that during those 30 days he will train exactly 20 days, never train 3 consecutive days in a row, and rest the remaining 10 days. In how many different ways can he choose the 10 rest days?
 

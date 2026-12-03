@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count 3-digit numbers that 'detonate' 314 (every digit strictly greater).*
+*Conte os números de 3 dígitos que 'detonam' 314 (cada dígito estritamente maior).*
 
 > Um número natural $A$ de três algarismos detona um número natural $B$ de três algarismos se cada algarismo de $A$ é maior do que o algarismo correspondente de $B$. Por exemplo, $876$ detona $345$; porém, $651$ não detona $542$ pois $1 < 2$. Quantos números de três algarismos detonam $314$?
 >
@@ -45,7 +45,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count 3-digit numbers that 'detonate' 314 (every digit strictly greater).*
+*Conte os números de 3 dígitos que 'detonam' 314 (cada dígito estritamente maior).*
 
 > A three-digit natural number $A$ \textit{detonates} a three-digit natural number $B$ if each digit of $A$ is greater than the corresponding digit of $B$. For example, $876$ detonates $345$; however, $651$ does not detonate $542$ because $1 < 2$. How many three-digit numbers detonate $314$? (A) $120$ (B) $240$ (C) $360$ (D) $480$ (E) $600$
 
@@ -62,7 +62,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Positive integers m,n with 15m=20n; mn is necessarily a multiple of which value.*
+*Números inteiros positivos m,n tais que 15m=20n; mn é necessariamente múltiplo de qual valor?*
 
 > Os inteiros positivos $m$ e $n$ satisfazem $15m = 20n$. Então é possível afirmar, com certeza, que $mn$ é múltiplo de:
 >
@@ -92,7 +92,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Positive integers m,n with 15m=20n; mn is necessarily a multiple of which value.*
+*Números inteiros positivos m,n tais que 15m=20n; mn é necessariamente múltiplo de qual valor?*
 
 > The positive integers $m$ and $n$ satisfy $15m = 20n$. Then it is possible to affirm, with certainty, that $mn$ is a multiple of: (A) $5$ (B) $10$ (C) $12$ (D) $15$ (E) $20$
 
@@ -156,7 +156,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Square A'B'C'D' from a 25-degree clockwise rotation of ABCD about midpoint of AB; acute angle between AC and B'D'.*
+*Quadrado A'B'C'D' obtido por uma rotação de 25 graus no sentido horário de ABCD em torno do ponto médio de AB; ângulo agudo entre AC e B'D'.*
 
 > Na figura, o quadrado $A'B'C'D'$ foi obtido a partir de uma rotação no sentido horário do quadrado $ABCD$ de $25$ graus em torno do ponto médio de $AB$. Qual é o ângulo agudo, em graus, entre as retas $AC$ e $B'D'$?
 >
@@ -188,7 +188,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Square A'B'C'D' from a 25-degree clockwise rotation of ABCD about midpoint of AB; acute angle between AC and B'D'.*
+*Quadrado A'B'C'D' obtido por uma rotação de 25 graus no sentido horário de ABCD em torno do ponto médio de AB; ângulo agudo entre AC e B'D'.*
 
 > In the figure, the square $A'B'C'D'$ was obtained from a clockwise rotation of the square $ABCD$ by $25$ degrees about the midpoint of $AB$. What is the acute angle, in degrees, between the lines $AC$ and $B'D'$? (A) $5$ (B) $25$ (C) $45$ (D) $65$ (E) $85$
 
@@ -207,7 +207,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*One of five numbers divides the sum of the other four; which one.*
+*Um dos cinco números divide a soma dos outros quatro; qual deles?*
 
 > Um dos cinco números a seguir é divisor da soma dos outros quatro. Qual é esse número?
 >
@@ -237,7 +237,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*One of five numbers divides the sum of the other four; which one.*
+*Um dos cinco números divide a soma dos outros quatro; qual deles?*
 
 > One of the following five numbers is a divisor of the sum of the other four. Which is that number? (A) $20$ (B) $24$ (C) $28$ (D) $38$ (E) $42$
 
@@ -254,7 +254,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Logic: Agilulfo is punished only if he gets a warning and his mother is home; given he was not punished, which statement is certainly true.*
+*Lógica: Agilulfo é punido somente se receber um aviso e sua mãe estiver em casa; sendo dado que ele não foi punido, qual afirmação é certamente verdadeira?*
 
 > Sempre que Agilulfo volta para casa depois da escola com uma advertência, se sua mãe está em casa, ela o coloca de castigo. Sabendo-se que ontem à tarde Agilulfo não foi colocado de castigo, qual das seguintes afirmações é certamente verdadeira?
 >
@@ -288,7 +288,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Logic: Agilulfo is punished only if he gets a warning and his mother is home; given he was not punished, which statement is certainly true.*
+*Lógica: Agilulfo é punido somente se receber um aviso e sua mãe estiver em casa; sendo dado que ele não foi punido, qual afirmação é certamente verdadeira?*
 
 > Whenever Agilulfo comes home from school with a warning (advertencia), if his mother is at home, she puts him under punishment. Knowing that yesterday afternoon Agilulfo was not put under punishment, which of the following statements is certainly true? (A) Agilulfo received a warning yesterday. (B) Agilulfo did not receive a warning yesterday. (C) Yesterday afternoon his mother was at home. (D) Yesterday afternoon his mother was not at home. (E) None of the above statements is certainly true.
 
@@ -407,7 +407,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*On a neighborhood map (houses A,B,C,D), count from how many houses one can start a route traversing every street exactly once.*
+*Num mapa de vizinhança (casas A, B, C, D), conte a partir de quantas casas se pode iniciar uma rota que percorra cada rua exatamente uma vez.*
 
 > A figura ao lado é o mapa de um bairro: os pontos $A$, $B$, $C$ e $D$ são as casas e os segmentos são as ruas. De quantas casas é possível fazer um caminho que passa exatamente uma vez por cada uma das ruas? É permitido passar mais de uma vez por uma mesma casa.
 >
@@ -439,7 +439,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*On a neighborhood map (houses A,B,C,D), count from how many houses one can start a route traversing every street exactly once.*
+*Num mapa de vizinhança (casas A, B, C, D), conte a partir de quantas casas se pode iniciar uma rota que percorra cada rua exatamente uma vez.*
 
 > The figure beside is the map of a neighborhood: the points $A$, $B$, $C$ and $D$ are houses and the segments are streets. From how many houses is it possible to make a route that passes exactly once through each of the streets? It is allowed to pass more than once through the same house. (A) $0$ (B) $1$ (C) $2$ (D) $3$ (E) $4$
 
@@ -458,7 +458,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*From noon, when do the hour and minute hands first form a 145-degree angle.*
+*A partir do meio-dia, quando os ponteiros das horas e dos minutos formam, pela primeira vez, um ângulo de 145 graus?*
 
 > O relógio de parede indica inicialmente meio-dia. Os ponteiros das horas e dos minutos irão formar um ângulo de $145$ graus pela primeira vez:
 >
@@ -498,7 +498,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*From noon, when do the hour and minute hands first form a 145-degree angle.*
+*A partir do meio-dia, quando os ponteiros das horas e dos minutos formam, pela primeira vez, um ângulo de 145 graus?*
 
 > The wall clock initially indicates noon. The hour and minute hands will form an angle of $145$ degrees for the first time: (A) between 12h and 12h10min. (B) between 12h10min and 12h15min. (C) between 12h15min and 12h20min. (D) between 12h20min and 12h25min. (E) after 12h25min.
 
@@ -517,7 +517,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Positive integer n such that the number of divisors of 2n equals twice the number of divisors of n; conclude what n is.*
+*Número inteiro positivo n tal que o número de divisores de 2n é igual ao dobro do número de divisores de n; conclua qual é n.*
 
 > Considere o número inteiro positivo $n$ tal que o número de divisores positivos do dobro de $n$ é igual ao dobro do número de divisores positivos de $n$. Podemos concluir que $n$ é
 >
@@ -547,7 +547,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Positive integer n such that the number of divisors of 2n equals twice the number of divisors of n; conclude what n is.*
+*Número inteiro positivo n tal que o número de divisores de 2n é igual ao dobro do número de divisores de n; conclua qual é n.*
 
 > Consider the positive integer $n$ such that the number of positive divisors of the double of $n$ is equal to the double of the number of positive divisors of $n$. We can conclude that $n$ is (A) a prime number (B) an even number (C) an odd number (D) a perfect square (E) an integer power of $2$
 
@@ -611,7 +611,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*6-question test for 18 students; each student got exactly 4 right and each question had the same number m of correct answers; find m.*
+*Prova com 6 questões para 18 alunos; cada aluno acertou exatamente 4 questões, e cada questão teve o mesmo número m de respostas corretas; determine m.*
 
 > O professor Piraldo aplicou uma prova de $6$ questões para $18$ estudantes. Cada questão vale $0$ ou $1$ ponto; não há pontuações parciais. Após a prova, Piraldo elaborou uma tabela como a seguinte para organizar as notas, em que cada linha representa um estudante e cada coluna representa uma questão.
 >
@@ -645,7 +645,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*6-question test for 18 students; each student got exactly 4 right and each question had the same number m of correct answers; find m.*
+*Prova com 6 questões para 18 alunos; cada aluno acertou exatamente 4 questões, e cada questão teve o mesmo número m de respostas corretas; determine m.*
 
 > Professor Piraldo applied a test of $6$ questions to $18$ students. Each question is worth $0$ or $1$ point; there are no partial scores. After the test, Piraldo made a table like the one below to organize the grades, in which each row represents a student and each column represents a question. $$\begin{array}{c|cccccc} \text{Students} & 1 & 2 & 3 & 4 & 5 & 6 \\ \hline \text{Arnaldo} & 0 & 1 & 1 & 1 & 1 & 0 \\ \text{Bernaldo} & 1 & 1 & 1 & 0 & 0 & 1 \\ \text{Cernaldo} & 0 & 1 & 1 & 1 & 1 & 0 \\ \vdots & & & & & & \end{array}$$ Piraldo found that each student got exactly $4$ questions correct and that each question had the same number $m$ of correct answers. What is the value of $m$? (A) $8$ (B) $9$ (C) $10$ (D) $12$ (E) $14$
 
@@ -662,7 +662,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Function f:Z->Z with f(0)=0, f(1)=1, f(2)=2 and f(x+12)=f(x+21)=f(x); find f(2009).*
+*Função f:Z->Z com f(0)=0, f(1)=1, f(2)=2 e f(x+12)=f(x+21)=f(x); determine f(2009).*
 
 > Seja $f : \mathbb{Z} \to \mathbb{Z}$ uma função tal que $f(0) = 0$, $f(1) = 1$, $f(2) = 2$ e $f(x + 12) = f(x + 21) = f(x)$ para todo $x \in \mathbb{Z}$. Então $f(2009)$ é:
 >
@@ -692,7 +692,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Function f:Z->Z with f(0)=0, f(1)=1, f(2)=2 and f(x+12)=f(x+21)=f(x); find f(2009).*
+*Função f:Z->Z com f(0)=0, f(1)=1, f(2)=2 e f(x+12)=f(x+21)=f(x); determine f(2009).*
 
 > Let $f : \mathbb{Z} \to \mathbb{Z}$ be a function such that $f(0) = 0$, $f(1) = 1$, $f(2) = 2$ and $f(x+12) = f(x+21) = f(x)$ for every $x \in \mathbb{Z}$. Then $f(2009)$ is: (A) $0$ (B) $1$ (C) $2$ (D) $3$ (E) $2009$
 
@@ -807,7 +807,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Over all Goldbach representations of 126 as a sum of two primes, find the largest difference between the two primes.*
+*Entre todas as representações de 126 como soma de dois números primos na forma de Goldbach, determine a maior diferença entre os dois números primos.*
 
 > A famosa Conjectura de Goldbach diz que todo número inteiro par maior que $2$ pode ser escrito como a soma de dois números primos. Por exemplo, $18$ pode ser representado por $5 + 13$ ou, ainda, por $7 + 11$. Considerando todas as possíveis representações de $126$, qual a maior diferença entre os dois primos que a formam?
 >
@@ -837,7 +837,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Over all Goldbach representations of 126 as a sum of two primes, find the largest difference between the two primes.*
+*Entre todas as representações de 126 como soma de dois números primos na forma de Goldbach, determine a maior diferença entre os dois números primos.*
 
 > The famous Goldbach Conjecture says that every even integer greater than $2$ can be written as the sum of two prime numbers. For example, $18$ can be represented as $5 + 13$ or, also, as $7 + 11$. Considering all the possible representations of $126$ as a sum of two primes, what is the largest difference between the two primes that form it? (A) $112$ (B) $100$ (C) $92$ (D) $88$ (E) $80$
 
@@ -901,7 +901,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*S_n is the sum of the first ten positive multiples of n; compute S_1+S_2+...+S_10.*
+*S_n é a soma dos dez primeiros múltiplos positivos de n; calcule S_1+S_2+...+S_10.*
 
 > Para cada número natural $n$, seja $S_n$ a soma dos dez primeiros múltiplos positivos de $n$. Por exemplo, $S_2 = 2 + 4 + 6 + 8 + 10 + 12 + 14 + 16 + 18 + 20$. Quanto é $S_1 + S_2 + S_3 + \cdots + S_{10}$?
 >
@@ -931,7 +931,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*S_n is the sum of the first ten positive multiples of n; compute S_1+S_2+...+S_10.*
+*S_n é a soma dos dez primeiros múltiplos positivos de n; calcule S_1+S_2+...+S_10.*
 
 > For each natural number $n$, let $S_n$ be the sum of the first ten positive multiples of $n$. For example, $S_2 = 2 + 4 + 6 + 8 + 10 + 12 + 14 + 16 + 18 + 20$. What is $S_1 + S_2 + S_3 + \cdots + S_{10}$? (A) $2925$ (B) $3025$ (C) $3125$ (D) $3225$ (E) $3325$
 
@@ -999,7 +999,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two cars start at the same time from A and B toward each other on a straight road; given distances apart when each reaches midpoint M, find distance between cities.*
+*Dois carros partem ao mesmo tempo de A e B, em direção um ao outro, por uma estrada reta; dadas as distâncias entre eles quando cada um alcança o ponto médio M, determine a distância entre as cidades.*
 
 > Dois carros deixam simultaneamente as cidades $A$ e $B$ indo de uma cidade em direção à outra, com velocidades constantes, e em sentidos opostos. As duas cidades são ligadas por uma estrada reta. Quando o carro mais rápido chega ao ponto médio $M$ de $AB$, a distância entre os dois carros é de $96$ km. Quando o carro mais lento chega ao ponto $M$, os carros estão a $160$ km um do outro. Qual a distância, em km, entre as duas cidades?
 >
@@ -1027,7 +1027,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Two cars start at the same time from A and B toward each other on a straight road; given distances apart when each reaches midpoint M, find distance between cities.*
+*Dois carros partem ao mesmo tempo de A e B, em direção um ao outro, por uma estrada reta; dadas as distâncias entre eles quando cada um alcança o ponto médio M, determine a distância entre as cidades.*
 
 > Two cars leave the cities $A$ and $B$ simultaneously, going from one city toward the other, with constant velocities, in opposite directions. The two cities are connected by a straight road. When the faster car reaches the midpoint $M$ of $AB$, the distance between the two cars is $96$ km. When the slower car reaches the point $M$, the cars are $160$ km apart. What is the distance, in km, between the two cities? (A) $320$ (B) $420$ (C) $480$ (D) $520$ (E) $560$
 
@@ -1090,7 +1090,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Cubes stacked into a block; given its left view and front view, determine which of the figures cannot be the top view.*
+*Cubos empilhados formando um bloco; dadas a vista lateral esquerda e a vista frontal, determine qual das figuras não pode ser a vista superior.*
 
 > Alguns cubos foram empilhados formando um bloco. As figuras ao lado representam a vista da esquerda e da frente desse bloco. Olhando o bloco de cima, qual das figuras a seguir não pode ser vista?
 
@@ -1120,7 +1120,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Cubes stacked into a block; given its left view and front view, determine which of the figures cannot be the top view.*
+*Cubos empilhados formando um bloco; dadas a vista lateral esquerda e a vista frontal, determine qual das figuras não pode ser a vista superior.*
 
 > Some cubes were stacked forming a block. The figures beside represent the view from the left and the view from the front of this block. Looking at the block from above, which of the figures below can \textbf{not} be seen? (Each option shows a configuration labeled with 'left' (esquerda) and 'front' (frente) directions.)
 
@@ -1139,7 +1139,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Rectangular notebook sheet with yellow borders of 24 cm and red borders of 36 cm; each point painted the color of its nearest side; find the yellow area.*
+*Folha retangular de caderno com bordas amarelas de 24 cm e bordas vermelhas de 36 cm; cada ponto pintado com a cor do seu lado mais próximo; determine a área amarela.*
 
 > Uma folha de caderno de Carlos é um retângulo com dois lados (bordas) amarelos de $24$ cm e dois lados (bordas) vermelhos de $36$ cm. Carlos pinta cada ponto do retângulo na mesma cor do lado mais próximo desse ponto. Qual é a área da região pintada de amarelo?
 >
@@ -1169,7 +1169,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Rectangular notebook sheet with yellow borders of 24 cm and red borders of 36 cm; each point painted the color of its nearest side; find the yellow area.*
+*Folha retangular de caderno com bordas amarelas de 24 cm e bordas vermelhas de 36 cm; cada ponto pintado com a cor do seu lado mais próximo; determine a área amarela.*
 
 > A sheet of Carlos's notebook is a rectangle with two yellow sides (borders) of $24$ cm and two red sides (borders) of $36$ cm. Carlos paints each point of the rectangle in the same color as the side nearest to that point. What is the area of the region painted yellow? (A) $144$ cm$^2$ (B) $288$ cm$^2$ (C) $364$ cm$^2$ (D) $442$ cm$^2$ (E) $524$ cm$^2$
 
@@ -1186,7 +1186,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*The sides of a triangle form an arithmetic progression with common difference t; find the distance between incenter and centroid.*
+*Os lados de um triângulo formam uma progressão aritmética com razão t; determine a distância entre o incentro e o centróide.*
 
 > Os lados de um triângulo formam uma progressão aritmética de razão $t$. Então a distância entre o incentro e o baricentro deste triângulo é:
 >
@@ -1216,7 +1216,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*The sides of a triangle form an arithmetic progression with common difference t; find the distance between incenter and centroid.*
+*Os lados de um triângulo formam uma progressão aritmética com razão t; determine a distância entre o incentro e o centróide.*
 
 > The sides of a triangle form an arithmetic progression with common difference (ratio) $t$. Then the distance between the incenter and the barycenter (centroid) of this triangle is: (A) $t$ (B) $\frac{t}{2}$ (C) $\frac{t}{3}$ (D) $\frac{2t}{3}$ (E) data is insufficient
 

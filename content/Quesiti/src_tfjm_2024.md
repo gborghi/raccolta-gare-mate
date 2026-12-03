@@ -15,7 +15,7 @@ level: TFJM²
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Triominoes: triangular tiles bearing numbers from 1 to n on each side (then on vertices); count the tiles and find which n admit a matching configuration, a straight-line arrangement, or a full rhombus.*
+*Triominos : des tuiles triangulaires portant des nombres de 1 à n sur chaque côté (puis sur les sommets) ; compter les tuiles et déterminer pour quels n il existe une configuration d'appariement, un agencement en ligne droite ou un losange complet.*
 
 > Soit $n \geqslant 1$ un entier, fixé dans la suite du problème. Alexander a des pièces triangulaires, appelées triominos. Sur chaque triomino, trois nombres entre $1$ et $n$ sont inscrits, un sur chaque côté. Un même nombre peut apparaître plusieurs fois sur un triomino.
 >
@@ -98,7 +98,7 @@ level: TFJM²
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triominoes: triangular tiles bearing numbers from 1 to n on each side (then on vertices); count the tiles and find which n admit a matching configuration, a straight-line arrangement, or a full rhombus.*
+*Triominos : des tuiles triangulaires portant des nombres de 1 à n sur chaque côté (puis sur les sommets) ; compter les tuiles et déterminer pour quels n il existe une configuration d'appariement, un agencement en ligne droite ou un losange complet.*
 
 > Alexander has triangular pieces, called triominoes. On each triomino, three numbers between $1$ and $n$ are inscribed, one on each side. A same number may appear several times on a triomino.
 > 
@@ -388,7 +388,7 @@ level: TFJM²
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Depollution of the Seine: a discrete dynamical model of clean vs. polluted water volumes in a basin where bacteria reproduce (factor K) and die at midnight; study the recurrence v_T under several movement rules, stirring, evaporation, and weather.*
+*Dépollution de la Seine : un modèle dynamique discret des volumes d’eau propre et d’eau polluée dans un bassin où les bactéries se reproduisent (facteur K) et meurent à minuit ; étudier la récurrence v_T sous plusieurs règles de mouvement, l’agitation, l’évaporation et la météo.*
 
 > Pour les épreuves de natation des Jeux Olympiques de $2024$, certains bassins, alimentés par la Seine, doivent être dépollués.
 >
@@ -498,7 +498,7 @@ La depolluzione della Senna: un modello dinamico discreto di netto vs. Volumi di
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Depollution of the Seine: a discrete dynamical model of clean vs. polluted water volumes in a basin where bacteria reproduce (factor K) and die at midnight; study the recurrence v_T under several movement rules, stirring, evaporation, and weather.*
+*Dépollution de la Seine : un modèle dynamique discret des volumes d’eau propre et d’eau polluée dans un bassin où les bactéries se reproduisent (facteur K) et meurent à minuit ; étudier la récurrence v_T sous plusieurs règles de mouvement, l’agitation, l’évaporation et la météo.*
 
 > For the swimming events of the Olympic Games of $2024$, certain basins, supplied by the Seine, must be depolluted.
 > 
@@ -562,7 +562,7 @@ La depolluzione della Senna: un modello dinamico discreto di netto vs. Volumi di
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Free electron: a charged particle moves along circular arcs of radius 1 (counterclockwise), reversing direction when a button is pressed (or reflecting off mirrors); study guiding it between points, avoiding a circle, through n points, gathering k electrons, and admirable polygons.*
+*Électron libre : une particule chargée se déplace le long d'arcs de cercle de rayon 1 (dans le sens inverse des aiguilles d'une montre), change de direction lorsqu'on appuie sur un bouton (ou se réfléchit sur des miroirs) ; étudier sa guidage entre des points, en évitant un cercle, en passant par n points, en rassemblant k électrons, et des polygones admirables.*
 
 > Nicolas joue dans un laboratoire de physique. Il dispose d’un canon à électrons immergé dans un champ magnétique constant uniforme. Les lois de la physique classique nous renseignent alors que l’électron se déplace alors à vitesse constante en décrivant un cercle dans le sens trigonométrique, que l’on supposera de rayon $1$.
 >
@@ -655,7 +655,7 @@ La depolluzione della Senna: un modello dinamico discreto di netto vs. Volumi di
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Free electron: a charged particle moves along circular arcs of radius 1 (counterclockwise), reversing direction when a button is pressed (or reflecting off mirrors); study guiding it between points, avoiding a circle, through n points, gathering k electrons, and admirable polygons.*
+*Électron libre : une particule chargée se déplace le long d'arcs de cercle de rayon 1 (dans le sens inverse des aiguilles d'une montre), change de direction lorsqu'on appuie sur un bouton (ou se réfléchit sur des miroirs) ; étudier sa guidage entre des points, en évitant un cercle, en passant par n points, en rassemblant k électrons, et des polygones admirables.*
 
 > Nicolas works in a physics laboratory. He has an electron gun immersed in a constant uniform magnetic field. The laws of classical physics then tell us that the electron moves at constant speed describing a circle in the trigonometric (counterclockwise) sense, which one will suppose of radius $1$.
 > 
@@ -706,7 +706,7 @@ La depolluzione della Senna: un modello dinamico discreto di netto vs. Volumi di
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Rigged coins: Felix flips a coin landing heads with probability p; Clara predicts upcoming flips to maximize her guaranteed (worst-case over p) expected gain across strategies, then with two coins, guessing which coin, and a switch point K.*
+*Pièces truquées : Felix lance une pièce qui tombe sur pile avec une probabilité p ; Clara prédit les lancers à venir afin de maximiser son gain espéré garanti (dans le pire des cas par rapport à p) sur l'ensemble des stratégies, puis il y a deux pièces, un jeu de devinette sur la pièce concernée, et un point de bascule K.*
 
 > Soit $n \geqslant 1$ un entier. Félix et Clara jouent à un jeu de pile ou face. Félix possède une pièce truquée qui tombe sur pile avec probabilité $p \in [0, 1]$. Le jeu se déroule de la manière suivante : Félix lance une première fois la pièce, puis Clara essaye de prédire le résultat du lancer suivant, Félix lance à nouveau la pièce, Clara fait une prédiction et ainsi de suite. Si on numérote les lancers de $0$ à $n$, Félix lance donc $n + 1$ fois la pièce (on suppose les lancers indépendants) et Clara fait $n$ prédictions pour les lancers $1, 2, \ldots, n$. Les $n + 1$ lancers et les $n$ prédictions constituent une partie.
 >
@@ -813,7 +813,7 @@ La depolluzione della Senna: un modello dinamico discreto di netto vs. Volumi di
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Rigged coins: Felix flips a coin landing heads with probability p; Clara predicts upcoming flips to maximize her guaranteed (worst-case over p) expected gain across strategies, then with two coins, guessing which coin, and a switch point K.*
+*Pièces truquées : Felix lance une pièce qui tombe sur pile avec une probabilité p ; Clara prédit les lancers à venir afin de maximiser son gain espéré garanti (dans le pire des cas par rapport à p) sur l'ensemble des stratégies, puis il y a deux pièces, un jeu de devinette sur la pièce concernée, et un point de bascule K.*
 
 > Let $n \ge 1$ be an integer. Felix and Clara play heads-or-tails. Felix possesses a rigged coin that falls on heads with probability $p \in [0,1]$. Felix flips the coin a first time, then Clara tries to predict the result of the next flip, Felix flips the coin again, Clara makes a prediction, and so on. The first prediction of Clara concerns flip number $2$; in total Felix flips the coin $n+1$ times (the flips are supposed independent) and Clara makes $n$ predictions for flips $2, 3, \dots, n+1$. The $n+1$ flips and the $n$ predictions constitute a $\textbf{game}$.
 > 
@@ -864,7 +864,7 @@ La depolluzione della Senna: un modello dinamico discreto di netto vs. Volumi di
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Funny cookies: dough deposited along segments, each point P filling a disk of radius R(P); characterize which planar shapes (disk, rectangle, triangle, annulus) are cookies / r-cookies, the dough quantity needed, and which contours bound r-cookies.*
+*Biscuits amusants : la pâte est déposée le long de segments, chaque point P remplit un disque de rayon R(P) ; caractériser quelles formes planes (disque, rectangle, triangle, anneau) sont des biscuits / des r-biscuits, la quantité de pâte nécessaire, et quels contours délimitent les r-biscuits.*
 
 > Fabrice a décidé de faire des cookies aux formes mathématiques pour les goûters du $\mathrm{TFJM}^2$. Il dispose d’une poche à douille qui lui permet de déposer comme il le souhaite de la pâte à cookie dans le plan suivant un nombre fini de segments de ligne droite (le point étant accepté comme exemple de segment de longueur $0$). En chaque point $P$ de l’un de ces segments, la poche à douille permet à Fabrice de déposer de la pâte en quantité $R(P) \geqslant 0$ plus ou moins importante.
 >
@@ -973,7 +973,7 @@ La depolluzione della Senna: un modello dinamico discreto di netto vs. Volumi di
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Funny cookies: dough deposited along segments, each point P filling a disk of radius R(P); characterize which planar shapes (disk, rectangle, triangle, annulus) are cookies / r-cookies, the dough quantity needed, and which contours bound r-cookies.*
+*Biscuits amusants : la pâte est déposée le long de segments, chaque point P remplit un disque de rayon R(P) ; caractériser quelles formes planes (disque, rectangle, triangle, anneau) sont des biscuits / des r-biscuits, la quantité de pâte nécessaire, et quels contours délimitent les r-biscuits.*
 
 > Fabrice has decided to make cookies with mathematical shapes for the snacks of the $\mathrm{TFJM}^2$. He has a piping bag that lets him deposit cookie dough in the plane following a precise model. The dough deposited at a given instant lies along a straight-line segment (a point being accepted as the limit of a segment of length $0$). At each point $P$ of one of these segments, the piping bag lets Fabrice deposit a more or less large quantity $R(P) \ge 0$ of dough.
 > 
@@ -1032,7 +1032,7 @@ La depolluzione della Senna: un modello dinamico discreto di netto vs. Volumi di
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Game creation: number N cards 1..N so that each authorized/forbidden pair is decided by reading the manual page indexed by the sum (or GCD, LCM, product) of the two card numbers; characterize admissible configurations and find the minimal M (>=N) making every configuration M-admissible.*
+*Création d'un jeu : nombre N de cartes 1..N, de sorte que chaque paire autorisée/interdite soit déterminée en consultant la page du manuel indexée par la somme (ou le PGCD, le PPCM, le produit) des deux numéros de cartes ; caractériser les configurations admissibles et trouver le plus petit M (>=N) rendant chaque configuration M-admissible.*
 
 > Anaïs cherche à créer un jeu de société. Ce jeu nécessite de numéroter des cartes avec certaines contraintes. Le jeu est constitué d’un ensemble de $N \geq 2$ cartes comportant chacune un symbole différent. Chaque paire de symboles (différents) est autorisée ou interdite. On appelle configuration l’ensemble des paires autorisées.
 >
@@ -1111,7 +1111,7 @@ La depolluzione della Senna: un modello dinamico discreto di netto vs. Volumi di
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Game creation: number N cards 1..N so that each authorized/forbidden pair is decided by reading the manual page indexed by the sum (or GCD, LCM, product) of the two card numbers; characterize admissible configurations and find the minimal M (>=N) making every configuration M-admissible.*
+*Création d'un jeu : nombre N de cartes 1..N, de sorte que chaque paire autorisée/interdite soit déterminée en consultant la page du manuel indexée par la somme (ou le PGCD, le PPCM, le produit) des deux numéros de cartes ; caractériser les configurations admissibles et trouver le plus petit M (>=N) rendant chaque configuration M-admissible.*
 
 > Anaïs wants to create a board game. This game requires numbering cards with certain constraints. The game consists of cards, each card bearing a number comprised between $1$ and $N \ge 2$ and possibly a (distinct) symbol, together with a rule manual. Each pair of (distinct) symbols is $\textbf{authorized}$ or $\textbf{forbidden}$. One calls $\textbf{configuration}$ the set of authorized pairs.
 > 

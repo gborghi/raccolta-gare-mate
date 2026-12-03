@@ -63,7 +63,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Longest sequence ending in 103 where each term plus its digit sum gives the next term*
+*Sequência mais longa que termina em 103, na qual cada termo somado à sua soma dos dígitos resulta no termo seguinte*
 
 > Considere as seqüências de inteiros positivos tais que cada termo mais a soma dos seus algarismos é igual ao termo seguinte. Por exemplo: $6, 12, 15, 21, 24, 30, 33, 39$ é uma seqüência nessas condições.
 >
@@ -102,7 +102,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Longest sequence ending in 103 where each term plus its digit sum gives the next term*
+*Sequência mais longa que termina em 103, na qual cada termo somado à sua soma dos dígitos resulta no termo seguinte*
 
 > Consider the sequences of positive integers such that each term plus the sum of its digits is equal to the following term. For example: $6, 12, 15, 21, 24, 30, 33, 39$ is a sequence under these conditions.
 > 
@@ -123,7 +123,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Divide a square of side 2003 into 6364 squares whose sides are powers of 2*
+*Divida um quadrado de lado 2003 em 6364 quadrados cujos lados são potências de 2.*
 
 > Os números $1, 2, 4, 8, 16, 32, 64, \ldots$ são potências de $2$.
 >
@@ -162,7 +162,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Divide a square of side 2003 into 6364 squares whose sides are powers of 2*
+*Divida um quadrado de lado 2003 em 6364 quadrados cujos lados são potências de 2.*
 
 > The numbers $1, 2, 4, 8, 16, 32, 64, \ldots$ are powers of $2$.
 > 
@@ -246,7 +246,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Building a rectangle's perimeter from 2003 integer-length rods by breaking some: one break not always enough, two breaks always suffice*
+*Construindo o perímetro de um retângulo a partir de 2003 hastes de comprimento inteiro, quebrando algumas: uma quebra nem sempre basta; duas quebras sempre são suficientes.*
 
 > Queremos construir o perímetro de um retângulo utilizando $2003$ varetas cujas medidas são inteiros positivos. Para isso às vezes teremos de quebrar algumas delas, mas todas as varetas e pedaços de varetas devem ser utilizados na construção do retângulo.
 >
@@ -284,7 +284,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Building a rectangle's perimeter from 2003 integer-length rods by breaking some: one break not always enough, two breaks always suffice*
+*Construindo o perímetro de um retângulo a partir de 2003 hastes de comprimento inteiro, quebrando algumas: uma quebra nem sempre basta; duas quebras sempre são suficientes.*
 
 > We want to construct the perimeter of a rectangle using $2003$ rods whose measures are positive integers. To do this we will sometimes have to break some of them, but all rods and pieces of rods must be used in the construction of the rectangle.
 > 

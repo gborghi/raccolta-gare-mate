@@ -67,7 +67,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count right triangles with legs parallel to grid edges on a 5x5 board*
+*Conte os triângulos retângulos com catetos paralelos às arestas da grade em um tabuleiro 5x5*
 
 > Num tabuleiro quadrado $5 \times 5$, serão colocados três botões idênticos, cada um no centro de uma casa, determinando um triângulo.
 >
@@ -104,7 +104,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count right triangles with legs parallel to grid edges on a 5x5 board*
+*Conte os triângulos retângulos com catetos paralelos às arestas da grade em um tabuleiro 5x5*
 
 > On a square board $5 \times 5$, three identical buttons will be placed, each one in the center of a cell, determining a triangle.
 > 
@@ -203,7 +203,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Rectangle ABCD with diagonals; triangle BME with ME=MB and BE=BA; find its area and prove BD parallel EC*
+*Retângulo ABCD com diagonais; triângulo BME com ME=MB e BE=BA; determine sua área e prove que BD é paralelo a EC*
 
 > No retângulo $ABCD$, com diagonais $AC$ e $BD$, os lados $AB$ e $BC$ medem, respectivamente, $13$ cm e $14$ cm. Sendo $M$ a intersecção das diagonais, considere o triângulo $BME$, tal que $ME = MB$ e $BE = BA$, sendo $E \neq A$.
 >
@@ -239,7 +239,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Rectangle ABCD with diagonals; triangle BME with ME=MB and BE=BA; find its area and prove BD parallel EC*
+*Retângulo ABCD com diagonais; triângulo BME com ME=MB e BE=BA; determine sua área e prove que BD é paralelo a EC*
 
 > In the rectangle $ABCD$, with diagonals $AC$ and $BD$, the sides $AB$ and $BC$ measure, respectively, $13$ cm and $14$ cm. Let $M$ be the intersection of the diagonals; consider the triangle $BME$, such that $ME = MB$ and $BE = BA$, with $E \neq A$.
 > 

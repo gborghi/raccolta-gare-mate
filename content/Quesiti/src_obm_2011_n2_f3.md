@@ -162,7 +162,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Max count of positive integers with all distinct-element subset sums not divisible by any perfect square*
+*Número máximo de inteiros positivos cujas somas dos subconjuntos com todos os elementos distintos não são divisíveis por nenhum quadrado perfeito*
 
 > Esmeralda escreveu uma lista de números inteiros positivos em uma folha de papel. Renan percebeu que todos os números da lista e todas as somas de qualquer quantidade de números distintos da lista não eram divisíveis por nenhum quadrado perfeito diferente de $1$. Qual a quantidade máxima de números na lista de Esmeralda?
 
@@ -190,7 +190,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Max count of positive integers with all distinct-element subset sums not divisible by any perfect square*
+*Número máximo de inteiros positivos cujas somas dos subconjuntos com todos os elementos distintos não são divisíveis por nenhum quadrado perfeito*
 
 > Esmeralda wrote a list of positive integers on a sheet of paper. Renan noticed that all the numbers on the list, and all sums of any quantity of distinct numbers from the list, are not divisible by any perfect square different from $1$. What is the maximum number of numbers on Esmeralda's list?
 

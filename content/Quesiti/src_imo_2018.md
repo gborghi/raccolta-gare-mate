@@ -45,7 +45,7 @@ level: IMO
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Interi n con successione ciclica ai·ai+1+1=ai+2*
+*Integers n with cyclic sequence ai·ai+1+1=ai+2*
 
 > Find all integers $n \geq 3$ for which there exist real numbers $a_1, a_2, \ldots, a_{n+2}$ satisfying $a_{n+1} = a_1$, $a_{n+2} = a_2$ and
 > $$a_i a_{i+1} + 1 = a_{i+2}$$
@@ -152,7 +152,7 @@ level: IMO
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Successione interi con somma ciclica intera diventa costante*
+*Sequence of integers with a cyclic sum that is an integer becomes constant*
 
 > On his turn, Ben places a new blue
 > stone on any unoccupied site. (A site occupied by a blue stone is allowed to be at any distance from

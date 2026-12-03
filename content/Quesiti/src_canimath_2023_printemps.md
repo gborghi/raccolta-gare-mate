@@ -70,7 +70,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*In triangle ABC with angle CAB = 20 degrees, D the midpoint of [AB], and angle CDB = 40 degrees; find angle ABC.*
+*Dans le triangle ABC, où l'angle CAB = 20 degrés, D est le milieu de [AB] et l'angle CDB = 40 degrés, déterminer l'angle ABC.*
 
 > Soit $ABC$ un triangle vérifiant $\widehat{CAB} = 20^\circ$. Soit $D$ le milieu du segment $[AB]$. On suppose que $\widehat{CDB} = 40^\circ$. Que vaut l'angle $\widehat{ABC}$ ?
 
@@ -97,7 +97,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*In triangle ABC with angle CAB = 20 degrees, D the midpoint of [AB], and angle CDB = 40 degrees; find angle ABC.*
+*Dans le triangle ABC, où l'angle CAB = 20 degrés, D est le milieu de [AB] et l'angle CDB = 40 degrés, déterminer l'angle ABC.*
 
 > Let $ABC$ be a triangle satisfying $\widehat{CAB} = 20^\circ$. Let $D$ be the midpoint of the segment $[AB]$. Suppose that $\widehat{CDB} = 40^\circ$. What is the angle $\widehat{ABC}$?
 
@@ -114,7 +114,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*In a 5x5 grid of 25 white cells, find the smallest number of cells to color red so that every 2x3 and 3x2 rectangle contains at least one red cell.*
+*Dans une grille 5x5 composée de 25 cellules blanches, déterminez le plus petit nombre de cellules à colorier en rouge afin que chaque rectangle 2x3 et 3x2 contienne au moins une cellule rouge.*
 
 > On considère une grille $5 \times 5$, composée de $25$ cases blanches. Vincent souhaite colorier en rouge certaines cases de la grille de telle sorte que tout rectangle $2 \times 3$ ou $3 \times 2$ contienne au moins une case coloriée. Quel est le plus petit nombre de cases qu'il peut colorier ?
 >
@@ -145,7 +145,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*In a 5x5 grid of 25 white cells, find the smallest number of cells to color red so that every 2x3 and 3x2 rectangle contains at least one red cell.*
+*Dans une grille 5x5 composée de 25 cellules blanches, déterminez le plus petit nombre de cellules à colorier en rouge afin que chaque rectangle 2x3 et 3x2 contienne au moins une cellule rouge.*
 
 > Consider a $5 \times 5$ grid, made up of $25$ white cells. Vincent wants to color some cells of the grid red so that every $2 \times 3$ or $3 \times 2$ rectangle contains at least one colored cell. What is the smallest number of cells that he can color?
 > 
@@ -166,7 +166,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*In a pentagon ABCDE with all sides equal, with angles BCD and CDE right angles and A not inside quadrilateral BCDE, P the intersection of lines (AC) and (BD); prove AP = PD.*
+*Dans un pentagone ABCDE aux côtés tous égaux, où les angles BCD et CDE sont des angles droits et où A n’est pas à l’intérieur du quadrilatère BCDE, P étant l’intersection des droites (AC) et (BD), démontrer que AP = PD.*
 
 > Soit $ABCDE$ un pentagone dont tous les côtés sont de même longueur, tel que les angles $\widehat{BCD}$ et $\widehat{CDE}$ soient droits, et tel que le point $A$ n'est pas à l'intérieur du quadrilatère $BCDE$. Soit $P$ le point d'intersection des droites $(AC)$ et $(BD)$. Montrer que $AP = PD$.
 
@@ -191,7 +191,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*In a pentagon ABCDE with all sides equal, with angles BCD and CDE right angles and A not inside quadrilateral BCDE, P the intersection of lines (AC) and (BD); prove AP = PD.*
+*Dans un pentagone ABCDE aux côtés tous égaux, où les angles BCD et CDE sont des angles droits et où A n’est pas à l’intérieur du quadrilatère BCDE, P étant l’intersection des droites (AC) et (BD), démontrer que AP = PD.*
 
 > Let $ABCDE$ be a pentagon all of whose sides have the same length, such that the angles $\widehat{BCD}$ and $\widehat{CDE}$ are right angles, and such that the point $A$ does not lie inside the quadrilateral $BCDE$. Let $P$ be the point of intersection of the lines $(AC)$ and $(BD)$. Show that $AP = PD$.
 
@@ -208,7 +208,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Theo's grades are integers from 1 to 5 with average at most 3; he replaces every grade equal to 1 with a 3; show the new average remains at most 4.*
+*Les notes de Theo sont des entiers compris entre 1 et 5, avec une moyenne au plus égale à 3 ; il remplace chaque note égale à 1 par un 3 ; montrer que la nouvelle moyenne reste au plus égale à 4.*
 
 > Théo a reçu ses notes du trimestre, qui sont toutes des entiers compris entre $1$ et $5$ ($1$ et $5$ inclus). Il constate que la moyenne de ses notes est inférieure ou égale à $3$. Ainsi, pour qu'il ne soit pas privé de dessert pendant une semaine, il compte remplacer sur son relevé de notes toutes ses notes égales à $1$ par autant de notes égales à $3$. Montrer qu'après cette transformation, la moyenne des notes reste inférieure ou égale à $4$.
 
@@ -235,7 +235,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Theo's grades are integers from 1 to 5 with average at most 3; he replaces every grade equal to 1 with a 3; show the new average remains at most 4.*
+*Les notes de Theo sont des entiers compris entre 1 et 5, avec une moyenne au plus égale à 3 ; il remplace chaque note égale à 1 par un 3 ; montrer que la nouvelle moyenne reste au plus égale à 4.*
 
 > Theo has received his grades for the trimester, which are all integers between $1$ and $5$ (inclusive). He notes that the average of his grades is less than or equal to $3$. Thus, so as not to be deprived of dessert for a week, he intends to replace, on his report, all his grades equal to $1$ by as many grades equal to $3$. Show that after this transformation, the average of the grades remains less than or equal to $4$.
 
@@ -252,7 +252,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*A pair (x,y) with 1<=y<x is 'joli' if x and y have exactly x-y common positive divisors; with s(n) the number of joli pairs with 1<=y<x<=n, decide whether s(n)=2022 or s(n)=2023 is achievable.*
+*Une paire (x,y) telle que 1<=y<x est « joli » si x et y ont exactement x-y diviseurs positifs communs ; en notant s(n) le nombre de paires joli telles que 1<=y<x<=n, déterminer si s(n)=2022 ou s(n)=2023 est réalisable.*
 
 > Soit $x, y$ des entiers positifs tels que $1 \leqslant y < x$, on dit que le couple $(x, y)$ est joli si $x$ et $y$ ont exactement $x - y$ diviseurs positifs en commun. Par exemple, $30$ et $42$ ont exactement $4$ diviseurs en commun : $1$, $2$, $3$ et $6$. Comme $42 - 30 = 12 \neq 4$, le couple $(42, 30)$ n'est donc pas joli. Par contre, le couple $(8, 6)$ est joli, car $6$ et $8$ ont $8 - 6 = 2$ diviseurs positifs en commun : $1$ et $2$.
 >
@@ -291,7 +291,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*A pair (x,y) with 1<=y<x is 'joli' if x and y have exactly x-y common positive divisors; with s(n) the number of joli pairs with 1<=y<x<=n, decide whether s(n)=2022 or s(n)=2023 is achievable.*
+*Une paire (x,y) telle que 1<=y<x est « joli » si x et y ont exactement x-y diviseurs positifs communs ; en notant s(n) le nombre de paires joli telles que 1<=y<x<=n, déterminer si s(n)=2022 ou s(n)=2023 est réalisable.*
 
 > Let $x, y$ be positive integers such that $1 \leqslant y < x$. We say that the pair $(x, y)$ is *joli* if $x$ and $y$ have exactly $x - y$ common positive divisors. For example, $30$ and $42$ have exactly $4$ common divisors: $1, 2, 3$ and $6$. Since $42 - 30 = 12 \neq 4$, the pair $(42, 30)$ is therefore not joli. On the other hand, the pair $(8, 6)$ is joli, because $6$ and $8$ have $8 - 6 = 2$ common positive divisors: $1$ and $2$.
 > 
@@ -314,7 +314,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*In a 10x10 grid with rows numbered 1 (top) to 10 (bottom) and columns 1 (left) to 10 (right), Martin colors cells so that each colored cell c has at most one other colored cell with both column number and row number greater than or equal to those of c; find the maximum number of colored cells.*
+*Dans une grille 10x10 dont les lignes sont numérotées de 1 (en haut) à 10 (en bas) et les colonnes de 1 (à gauche) à 10 (à droite), Martin colore des cases de telle sorte que chaque case colorée c a au plus une autre case colorée dont le numéro de colonne et le numéro de ligne sont tous deux supérieurs ou égaux à ceux de c ; déterminez le nombre maximal de cases colorées.*
 
 > On considère une grille $10 \times 10$, composée de $100$ cases. Les lignes de la grille sont numérotées de haut en bas dans l'ordre de $1$ à $10$ : la ligne la plus haute a le numéro $1$, la plus basse le numéro $10$. Les colonnes de la grille sont numérotées de gauche à droite dans l'ordre de $1$ à $10$ : la colonne la plus à gauche a le numéro $1$, la plus à droite le numéro $10$. Martin colorie certaines cases de la grille, de sorte que pour toute case coloriée $c$, il existe au plus une case coloriée différente de $c$ dont le numéro de la colonne est supérieur ou égal à celui de la colonne de $c$ et dont le numéro de la ligne est supérieur ou égal à celui de la ligne de $c$.
 >
@@ -345,7 +345,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*In a 10x10 grid with rows numbered 1 (top) to 10 (bottom) and columns 1 (left) to 10 (right), Martin colors cells so that each colored cell c has at most one other colored cell with both column number and row number greater than or equal to those of c; find the maximum number of colored cells.*
+*Dans une grille 10x10 dont les lignes sont numérotées de 1 (en haut) à 10 (en bas) et les colonnes de 1 (à gauche) à 10 (à droite), Martin colore des cases de telle sorte que chaque case colorée c a au plus une autre case colorée dont le numéro de colonne et le numéro de ligne sont tous deux supérieurs ou égaux à ceux de c ; déterminez le nombre maximal de cases colorées.*
 
 > Consider a $10 \times 10$ grid, made up of $100$ cells. The rows of the grid are numbered from top to bottom in order from $1$ to $10$: the top row has number $1$, the bottom row has number $10$. The columns of the grid are numbered from left to right in order from $1$ to $10$: the leftmost column has number $1$, the rightmost column has number $10$. Martin colors certain cells of the grid in such a way that, for every colored cell $c$, there is at most one colored cell different from $c$ whose column number is greater than or equal to that of the column of $c$ and whose row number is greater than or equal to that of the row of $c$.
 > 
@@ -364,7 +364,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Count the integers n such that n/3 and 3n are both integers between 1 and 1000 inclusive.*
+*Comptez les entiers n tels que n/3 et 3n soient tous deux des entiers compris entre 1 et 1000 inclus.*
 
 > Combien y a-t-il de nombres entiers $n$ tels que $\dfrac{n}{3}$ et $3n$ soient tous deux des nombres entiers entre $1$ et $1000$ ($1$ et $1000$ inclus) ?
 >
@@ -397,7 +397,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count the integers n such that n/3 and 3n are both integers between 1 and 1000 inclusive.*
+*Comptez les entiers n tels que n/3 et 3n soient tous deux des entiers compris entre 1 et 1000 inclus.*
 
 > How many integers $n$ are there such that $\dfrac{n}{3}$ and $3n$ are both integers between $1$ and $1000$ (with $1$ and $1000$ included)?
 > 
@@ -417,7 +417,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*In triangle ABC with angle CAB = 20 degrees, D the midpoint of [AB], and angle CDB = 40 degrees; find angle ABC.*
+*Dans le triangle ABC, où l'angle CAB = 20 degrés, D est le milieu de [AB] et l'angle CDB = 40 degrés, déterminer l'angle ABC.*
 
 > Soit $ABC$ un triangle vérifiant $\widehat{CAB} = 20^\circ$. Soit $D$ le milieu du segment $[AB]$. On suppose que $\widehat{CDB} = 40^\circ$. Que vaut l’angle $\widehat{ABC}$ ?
 
@@ -444,7 +444,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*In triangle ABC with angle CAB = 20 degrees, D the midpoint of [AB], and angle CDB = 40 degrees; find angle ABC.*
+*Dans le triangle ABC, où l'angle CAB = 20 degrés, D est le milieu de [AB] et l'angle CDB = 40 degrés, déterminer l'angle ABC.*
 
 > Let $ABC$ be a triangle satisfying $\widehat{CAB} = 20^\circ$. Let $D$ be the midpoint of the segment $[AB]$. Suppose that $\widehat{CDB} = 40^\circ$. What is the angle $\widehat{ABC}$?
 
@@ -461,7 +461,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Using the numbers 1 to 22 exactly once each as numerators and denominators, Antoine writes 11 fractions; find the maximum possible number of fractions having integer values.*
+*En utilisant les nombres de 1 à 22, chacun exactement une fois, comme numérateurs et dénominateurs, Antoine écrit 11 fractions ; déterminez le nombre maximal possible de fractions ayant des valeurs entières.*
 
 > En utilisant les nombres de $1$ à $22$ exactement une fois chacun, Antoine écrit $11$ fractions : par exemple il peut écrire les fractions
 > $$\frac{10}{2},\ \frac{4}{3},\ \frac{15}{5},\ \frac{7}{6},\ \frac{8}{9},\ \frac{11}{19},\ \frac{12}{14},\ \frac{13}{17},\ \frac{22}{21},\ \frac{18}{16}\ \text{et}\ \frac{20}{1}.$$
@@ -494,7 +494,7 @@ Usando i numeri da 1 a 22 esattamente una volta ciascuno come numeratori e denom
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Using the numbers 1 to 22 exactly once each as numerators and denominators, Antoine writes 11 fractions; find the maximum possible number of fractions having integer values.*
+*En utilisant les nombres de 1 à 22, chacun exactement une fois, comme numérateurs et dénominateurs, Antoine écrit 11 fractions ; déterminez le nombre maximal possible de fractions ayant des valeurs entières.*
 
 > Using the numbers from $1$ to $22$ exactly once each, Antoine writes $11$ fractions: for example, he could write the fractions
 > $$\frac{10}{2},\ \frac{4}{3},\ \frac{15}{5},\ \frac{7}{6},\ \frac{8}{9},\ \frac{11}{19},\ \frac{12}{14},\ \frac{13}{17},\ \frac{22}{21},\ \frac{18}{16}\ \text{and}\ \frac{20}{1}.$$
@@ -514,7 +514,7 @@ Usando i numeri da 1 a 22 esattamente una volta ciascuno come numeratori e denom
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Given 100 distinct integers 1 <= a_1 < a_2 < ... < a_100 <= 400 with d_i = a_{i+1} - a_i, show that at least 15 of d_1,...,d_99 are equal to one another.*
+*Étant donnés 100 entiers distincts 1 <= a_1 < a_2 < ... < a_100 <= 400, avec d_i = a_{i+1} - a_i, montrer que au moins 15 des d_1,...,d_99 sont égaux entre eux.*
 
 > Soit $a_1, \ldots, a_{100}$ entiers distincts tels que $1 \leqslant a_1 < a_2 < \cdots < a_{100} \leqslant 400$.
 >
@@ -543,7 +543,7 @@ Usando i numeri da 1 a 22 esattamente una volta ciascuno come numeratori e denom
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Given 100 distinct integers 1 <= a_1 < a_2 < ... < a_100 <= 400 with d_i = a_{i+1} - a_i, show that at least 15 of d_1,...,d_99 are equal to one another.*
+*Étant donnés 100 entiers distincts 1 <= a_1 < a_2 < ... < a_100 <= 400, avec d_i = a_{i+1} - a_i, montrer que au moins 15 des d_1,...,d_99 sont égaux entre eux.*
 
 > Let $a_1, \ldots, a_{100}$ be $100$ distinct integers such that $1 \leqslant a_1 < a_2 < \cdots < a_{100} \leqslant 400$. For every integer $i$ such that $1 \leqslant i \leqslant 99$, set $d_i = a_{i+1} - a_i$. Show that at least $15$ of the numbers among $d_1, d_2, \ldots, d_{99}$ are equal to one another.
 
@@ -560,7 +560,7 @@ Usando i numeri da 1 a 22 esattamente una volta ciascuno come numeratori e denom
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*In a rhombus ABCD with E the intersection of the diagonals, F the midpoint of [BE], G the midpoint of [AD], I the intersection of (FG) and (AC), and K the reflection of A across I; find EK/EA.*
+*Dans un losange ABCD, où E est l'intersection des diagonales, F est le milieu de [BE], G est le milieu de [AD], I est l'intersection de (FG) et (AC), et K est le symétrique de A par rapport à I, déterminer EK/EA.*
 
 > Soit $ABCD$ un losange, et soit $E$ le point d’intersection des diagonales. Soit $F$ le milieu du segment $[BE]$, et $G$ le milieu du segment $[AD]$. Soit $I$ le point d’intersection des droites $(FG)$ et $(AC)$, et soit $K$ le symétrique de $A$ par rapport au point $I$. Que vaut $\dfrac{EK}{EA}$ ?
 
@@ -587,7 +587,7 @@ Usando i numeri da 1 a 22 esattamente una volta ciascuno come numeratori e denom
 <div class="qlang-split" data-lang="en"></div>
 
 
-*In a rhombus ABCD with E the intersection of the diagonals, F the midpoint of [BE], G the midpoint of [AD], I the intersection of (FG) and (AC), and K the reflection of A across I; find EK/EA.*
+*Dans un losange ABCD, où E est l'intersection des diagonales, F est le milieu de [BE], G est le milieu de [AD], I est l'intersection de (FG) et (AC), et K est le symétrique de A par rapport à I, déterminer EK/EA.*
 
 > Let $ABCD$ be a rhombus, and let $E$ be the point of intersection of the diagonals. Let $F$ be the midpoint of the segment $[BE]$, and $G$ the midpoint of the segment $[AD]$. Let $I$ be the point of intersection of the lines $(FG)$ and $(AC)$, and let $K$ be the symmetric point of $A$ with respect to the point $I$. What is the value of $\dfrac{EK}{EA}$?
 
@@ -604,7 +604,7 @@ Usando i numeri da 1 a 22 esattamente una volta ciascuno come numeratori e denom
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*In a 10x10 grid with rows numbered 1 (top) to 10 (bottom) and columns 1 (left) to 10 (right), Martin colors cells so that each colored cell c has at most one other colored cell with both column number and row number greater than or equal to those of c; find the maximum number of colored cells.*
+*Dans une grille 10x10 dont les lignes sont numérotées de 1 (en haut) à 10 (en bas) et les colonnes de 1 (à gauche) à 10 (à droite), Martin colore des cases de telle sorte que chaque case colorée c a au plus une autre case colorée dont le numéro de colonne et le numéro de ligne sont tous deux supérieurs ou égaux à ceux de c ; déterminez le nombre maximal de cases colorées.*
 
 > On considère une grille $10 \times 10$, composée de $100$ cases. Les lignes de la grille sont numérotées de haut en bas dans l’ordre de $1$ à $10$ : la ligne la plus haute a le numéro $1$, la plus basse le numéro $10$. Les colonnes de la grille sont numérotées de gauche à droite dans l’ordre de $1$ à $10$ : la colonne la plus à gauche a le numéro $1$, la plus à droite le numéro $10$. Martin colorie certaines cases de la grille, de sorte que pour toute case coloriée $c$, il existe au plus une case coloriée différente de $c$ dont le numéro de la colonne est supérieur ou égal à celui de la colonne de $c$ et dont le numéro de la ligne est supérieur ou égal à celui de la ligne de $c$.
 >
@@ -635,7 +635,7 @@ Usando i numeri da 1 a 22 esattamente una volta ciascuno come numeratori e denom
 <div class="qlang-split" data-lang="en"></div>
 
 
-*In a 10x10 grid with rows numbered 1 (top) to 10 (bottom) and columns 1 (left) to 10 (right), Martin colors cells so that each colored cell c has at most one other colored cell with both column number and row number greater than or equal to those of c; find the maximum number of colored cells.*
+*Dans une grille 10x10 dont les lignes sont numérotées de 1 (en haut) à 10 (en bas) et les colonnes de 1 (à gauche) à 10 (à droite), Martin colore des cases de telle sorte que chaque case colorée c a au plus une autre case colorée dont le numéro de colonne et le numéro de ligne sont tous deux supérieurs ou égaux à ceux de c ; déterminez le nombre maximal de cases colorées.*
 
 > Consider a $10 \times 10$ grid, made up of $100$ cells. The rows of the grid are numbered from top to bottom in order from $1$ to $10$: the top row has number $1$, the bottom row has number $10$. The columns of the grid are numbered from left to right in order from $1$ to $10$: the leftmost column has number $1$, the rightmost column has number $10$. Martin colors certain cells of the grid in such a way that, for every colored cell $c$, there is at most one colored cell different from $c$ whose column number is greater than or equal to that of the column of $c$ and whose row number is greater than or equal to that of the row of $c$.
 > 
@@ -654,7 +654,7 @@ Usando i numeri da 1 a 22 esattamente una volta ciascuno come numeratori e denom
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*For which positive integers n can Aline write 2n real numbers, not all equal, such that for every choice of n of them the sum of the chosen n equals the product of the other n?*
+*Pour quels entiers positifs n Aline peut-elle écrire 2n nombres réels, pas tous égaux, tels que, pour tout choix de n d'entre eux, la somme des n nombres choisis soit égale au produit des n autres ?*
 
 > Soit $n$ un entier strictement positif. Aline souhaite écrire $2n$ nombres réels au tableau de sorte que
 >
@@ -694,7 +694,7 @@ Per quali interi positivi n Aline può scrivere 2n numeri reali, non tutti ugual
 <div class="qlang-split" data-lang="en"></div>
 
 
-*For which positive integers n can Aline write 2n real numbers, not all equal, such that for every choice of n of them the sum of the chosen n equals the product of the other n?*
+*Pour quels entiers positifs n Aline peut-elle écrire 2n nombres réels, pas tous égaux, tels que, pour tout choix de n d'entre eux, la somme des n nombres choisis soit égale au produit des n autres ?*
 
 > Let $n$ be a strictly positive integer. Aline wants to write $2n$ real numbers on the board in such a way that:
 > 
@@ -717,7 +717,7 @@ Per quali interi positivi n Aline può scrivere 2n numeri reali, non tutti ugual
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*For a fixed integer n>=2, a positive integer S is 'special' if for every k and every ordered decomposition of n into k positive parts n_1<=...<=n_k there exist integers 0<=a_1<a_2<...<a_k with sum a_i n_i = S; show n^2-2n is not special and find all special numbers.*
+*Pour un entier fixé n>=2, un entier positif S est « spécial » si, pour tout k et pour toute décomposition ordonnée de n en k parties positives n_1<=...<=n_k, il existe des entiers 0<=a_1<a_2<...<a_k tels que la somme a_i n_i vaut S ; montrer que n^2-2n n'est pas spécial et trouver tous les nombres spéciaux.*
 
 > Soit $n \geqslant 2$ un entier fixé. Un nombre $S$ est dit spécial si pour tout entier strictement positif $k$ et pour toute décomposition de $n$ en somme de $k$ entiers strictement positifs
 > $$n = n_1 + n_2 + \cdots + n_k$$
@@ -755,7 +755,7 @@ Per quali interi positivi n Aline può scrivere 2n numeri reali, non tutti ugual
 <div class="qlang-split" data-lang="en"></div>
 
 
-*For a fixed integer n>=2, a positive integer S is 'special' if for every k and every ordered decomposition of n into k positive parts n_1<=...<=n_k there exist integers 0<=a_1<a_2<...<a_k with sum a_i n_i = S; show n^2-2n is not special and find all special numbers.*
+*Pour un entier fixé n>=2, un entier positif S est « spécial » si, pour tout k et pour toute décomposition ordonnée de n en k parties positives n_1<=...<=n_k, il existe des entiers 0<=a_1<a_2<...<a_k tels que la somme a_i n_i vaut S ; montrer que n^2-2n n'est pas spécial et trouver tous les nombres spéciaux.*
 
 > Let $n \geqslant 2$ be a fixed integer. A number $S$ is said to be *special* if, for every strictly positive integer $k$ and for every decomposition of $n$ as a sum of $k$ strictly positive integers
 > $$n = n_1 + n_2 + \cdots + n_k,$$

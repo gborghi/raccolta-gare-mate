@@ -119,7 +119,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count matrices of order 4 over Z/(p) whose square is the identity*
+*Conte as matrizes de ordem 4 sobre Z/(p) cuo quadrado é a matriz identidade*
 
 > Seja $p > 2$ um número primo. Seja $X_p$ o conjunto de todas as matrizes quadradas $A$ com coeficientes em $\mathbb{Z}/(p)$ e de ordem $4$ para as quais $A^2 = I$:
 > $$X_p = \left\{ A \in \bigl(\mathbb{Z}/(p)\bigr)^{4 \times 4} \mid A^2 = I \right\}.$$
@@ -155,7 +155,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count matrices of order 4 over Z/(p) whose square is the identity*
+*Conte as matrizes de ordem 4 sobre Z/(p) cuo quadrado é a matriz identidade*
 
 > Let $p > 2$ be a prime number. Let $X_p$ be the set of all square matrices $A$ with coefficients in $\mathbb{Z}/(p)$ and of order $4$ such that
 > $$A^2 = I : \quad X_p = \left\{ A \in (\mathbb{Z}/(p))^{4 \times 4} \mid A^2 = I \right\}.$$

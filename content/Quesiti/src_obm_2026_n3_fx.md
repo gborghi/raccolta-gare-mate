@@ -82,7 +82,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Odd prime p: least k such that binomials C(n,0), …, C(n,k) hit every residue mod p for some n.*
+*Primo ímpar p: menor k tal que os binomiais C(n,0), …, C(n,k) atinjam todos os resíduos módulo p para algum n.*
 
 > Seja $p$ um número primo ímpar. Determine o menor inteiro positivo $k$ tal que existe um inteiro positivo $n$ de modo que, quando os números $\binom{n}{0}$, $\binom{n}{1}$, $\ldots$, $\binom{n}{k}$ são divididos por $p$, cada um dos restos $0$, $1$, $\ldots$, $p-1$ aparece pelo menos uma vez.
 >
@@ -120,7 +120,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Odd prime p: least k such that binomials C(n,0), …, C(n,k) hit every residue mod p for some n.*
+*Primo ímpar p: menor k tal que os binomiais C(n,0), …, C(n,k) atinjam todos os resíduos módulo p para algum n.*
 
 > Let $p$ be an odd prime. Determine the smallest positive integer $k$ for which there exists a positive integer $n$ such that, when the numbers $\binom n0, \binom n1, \dots, \binom nk$ are divided by $p$, each of the remainders $0, 1, \dots, p-1$ appears at least once.
 >
@@ -271,7 +271,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*100 × 100 board with 50 numbered diagonal cells; maximum number of extra cells filled with no adjacent distinct numbers.*
+*Tabuleiro 100 × 100 com 50 células diagonais numeradas; número máximo de células adicionais preenchidas sem números distintos adjacentes.*
 
 > Em um tabuleiro $100\times 100$, há $50$ casas previamente numeradas da seguinte forma:
 >
@@ -315,7 +315,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*100 × 100 board with 50 numbered diagonal cells; maximum number of extra cells filled with no adjacent distinct numbers.*
+*Tabuleiro 100 × 100 com 50 células diagonais numeradas; número máximo de células adicionais preenchidas sem números distintos adjacentes.*
 
 ![[src_obm_2026_n3_fx__Q05.png]]
 

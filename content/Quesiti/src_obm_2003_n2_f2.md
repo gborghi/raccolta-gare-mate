@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find the area of square BEFG given the areas of squares ABCD and FHIJ*
+*Determine a área do quadrado BEFG, conhecendo as áreas dos quadrados ABCD e FHIJ.*
 
 > No desenho ao lado, o quadrado $ABCD$ tem área de $30\,\text{cm}^2$ e o quadrado $FHIJ$ tem área de $20\,\text{cm}^2$. Os vértices $A$, $D$, $E$, $H$ e $I$ dos três quadrados pertencem a uma mesma reta. Calcule a área do quadrado $BEFG$.
 
@@ -50,7 +50,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find the area of square BEFG given the areas of squares ABCD and FHIJ*
+*Determine a área do quadrado BEFG, conhecendo as áreas dos quadrados ABCD e FHIJ.*
 
 > In the drawing alongside, square $ABCD$ has area $30\,\text{cm}^2$ and square $FHIJ$ has area $20\,\text{cm}^2$. The vertices $A$, $D$, $E$, $H$ and $I$ of the two squares lie on a same straight line. Calculate the area of square $BEFG$.
 
@@ -71,7 +71,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Choose 13 integers from 1 to 26 containing 4 such that no chosen number divides another*
+*Escolha 13 inteiros de 1 a 26, incluindo o 4, de modo que nenhum número escolhido divida outro.*
 
 > Dados os números inteiros de $1$ a $26$, escolha $13$ dentre eles de forma que:
 > 1) O número $4$ está entre os números escolhidos.
@@ -107,7 +107,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Choose 13 integers from 1 to 26 containing 4 such that no chosen number divides another*
+*Escolha 13 inteiros de 1 a 26, incluindo o 4, de modo que nenhum número escolhido divida outro.*
 
 > Among the integers from $1$ to $26$, choose $13$ of them in such a way that:
 > 1) the number $4$ is among the chosen numbers;
@@ -128,7 +128,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find the area of a paper region after folding and unfolding a rectangle three times*
+*Encontre a área de uma região do papel após dobrar e desdobrar um retângulo três vezes.*
 
 > Uma folha retangular $ABCD$ de área $1000\,\text{cm}^2$ foi dobrada ao meio e em seguida desdobrada (segmento $MN$); foi dobrada e desdobrada novamente (segmento $MC$) e finalmente, dobrada e desdobrada segundo a diagonal $BD$. Calcule a área do pedaço de papel limitado pelos três vincos (região escura no desenho).
 
@@ -163,7 +163,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find the area of a paper region after folding and unfolding a rectangle three times*
+*Encontre a área de uma região do papel após dobrar e desdobrar um retângulo três vezes.*
 
 > A rectangular sheet $ABCD$ of area $300\,\text{cm}^2$ was folded in half and then unfolded (segment $MN$); it was folded again and unfolded (segment $MC$) and finally folded and unfolded along the diagonal $BD$. Calculate the area of the piece of paper bounded by the dotted lines (the dark region in the figure).
 
@@ -184,7 +184,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all 'powerful' numbers less than 100, where a number equals the product of its proper divisors*
+*Encontre todos os números "poderosos" menores que 100, onde um número é igual ao produto de seus divisores próprios.*
 
 > Considere o produto de todos os divisores positivos de um número inteiro positivo, diferentes desse número. Dizemos que o número é poderoso se o produto desses divisores for igual ao quadrado do número. Por exemplo, o número $12$ é poderoso, pois seus divisores positivos menores do que ele são $1$, $2$, $3$, $4$ e $6$ e $1 \cdot 2 \cdot 3 \cdot 4 \cdot 6 = 144 = 12^{2}$. Apresente todos os números poderosos menores do que $100$.
 
@@ -216,7 +216,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find all 'powerful' numbers less than 100, where a number equals the product of its proper divisors*
+*Encontre todos os números "poderosos" menores que 100, onde um número é igual ao produto de seus divisores próprios.*
 
 > Consider the product of all positive divisors of a positive integer, different from this number itself. We say that a number is $\textit{powerful}$ if it is equal to that product. For example, the number $12$ is powerful, since its positive divisors smaller than it are $1$, $2$, $3$, $4$, $6$ and $1\cdot 2\cdot 3\cdot 4\cdot 6 = 144 = 12^2$. Present all powerful numbers less than $100$.
 
@@ -294,7 +294,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find another four-digit 'biquadrado' number, equal to the sum of squares of its two two-digit halves*
+*Encontre outro número 'biquadrado' de quatro dígitos, igual à soma dos quadrados das suas duas metades de dois dígitos.*
 
 > Dizemos que um número $N$ de quatro algarismos é biquadrado quando é igual à soma dos quadrados de dois números: um é formado pelos dois primeiros algarismos de $N$, na ordem em que aparecem em $N$ e o outro, pelos dois últimos algarismos de $N$, também na ordem em que aparecem em $N$.
 >
@@ -332,7 +332,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find another four-digit 'biquadrado' number, equal to the sum of squares of its two two-digit halves*
+*Encontre outro número 'biquadrado' de quatro dígitos, igual à soma dos quadrados das suas duas metades de dois dígitos.*
 
 > We say that a four-digit number $N$ is $\textit{biquadrado}$ when it is equal to the sum of the squares of the two numbers formed by its two halves: one formed by the first two digits of $N$, in order, and the other formed by the last two digits of $N$, also in the order in which they appear in $N$. For example, $1233$ is biquadrado since $1233 = 12^2 + 33^2$. Find another biquadrado number.
 > 

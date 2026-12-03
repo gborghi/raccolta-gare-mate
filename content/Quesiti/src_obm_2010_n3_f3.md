@@ -208,7 +208,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all n for which n points (no 3 collinear) can be colored so every triangle has no obtuse angle*
+*Encontre todos os n para os quais n pontos (sem 3 colineares) podem ser coloridos de modo que todo triângulo não tenha ângulo obtuso.*
 
 > Determine todos os valores de $n$ para os quais existe um conjunto $S$ de $n$ pontos, sem que haja três deles colineares, com a seguinte propriedade: é possível pintar todos os pontos de $S$ de modo que todos os ângulos determinados por três pontos de $S$, todos da mesma cor ou de três cores diferentes, não sejam obtusos. A quantidade de cores disponíveis é ilimitada.
 
@@ -236,7 +236,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find all n for which n points (no 3 collinear) can be colored so every triangle has no obtuse angle*
+*Encontre todos os n para os quais n pontos (sem 3 colineares) podem ser coloridos de modo que todo triângulo não tenha ângulo obtuso.*
 
 > Determine all values of $n$ for which there exists a set $S$ of $n$ points, with no three collinear, having the following property: it is possible to color all points of $S$ so that every angle determined by three points of $S$ — whether all three of the same color or of three different colors — is non-obtuse. The number of available colors is unlimited.
 

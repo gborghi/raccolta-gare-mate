@@ -207,7 +207,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find a particular solution of a linear ODE with zero initial data*
+*Encontre uma solução particular de uma EDO linear com dados iniciais nulos.*
 
 > As funções $y_{1}(t)=(1+t^{2})\cdot e^{t^{2}}$, $y_{2}(t)=(t+t^{2})\cdot e^{t^{2}}$ e $y_{3}(t)=(-1-t+t^{2})\cdot e^{t^{2}}$ são soluções da equação diferencial
 > $$y''(t)+a(t)\cdot y'(t)+b(t)\cdot y(t)=c(t),$$
@@ -245,7 +245,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find a particular solution of a linear ODE with zero initial data*
+*Encontre uma solução particular de uma EDO linear com dados iniciais nulos.*
 
 > The functions $y_1(t) = (1 + t^2)\,e^{t}$, $y_2(t) = (1 + t^2)\,e^{-t}$, and $y_3(t) = (-1 + t^2)\,e^{-t}$ are solutions of the differential equation
 > $$y''(t) + a(t)\,y'(t) + b(t)\,y(t) = c(t),$$

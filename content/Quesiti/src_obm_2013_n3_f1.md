@@ -169,7 +169,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Among 1..n with given counts of multiples of 5 and 6, max multiples of 7*
+*Entre 1..n, com contagens dadas de múltiplos de 5 e 6, máximo de múltiplos de 7*
 
 > Entre os números naturais de $1$ até $n$, pelo menos $11$ são divisíveis por $5$ e no máximo $9$ são divisíveis por $6$. No máximo, quantos desses números são divisíveis por $7$?
 >
@@ -201,7 +201,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Among 1..n with given counts of multiples of 5 and 6, max multiples of 7*
+*Entre 1..n, com contagens dadas de múltiplos de 5 e 6, máximo de múltiplos de 7*
 
 > Among the natural numbers from $1$ to $n$, at least $11$ are divisible by $5$ and at most $9$ are divisible by $6$. At most, how many of these numbers are divisible by $7$?
 > 
@@ -785,7 +785,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Probability that f(k), the largest perfect power not exceeding k, is a perfect square*
+*Probabilidade de que f(k), a maior potência perfeita não superior a k, seja um quadrado perfeito*
 
 > Uma potência perfeita é um número inteiro da forma $a^b$, $a$ e $b$ inteiros, $b > 1$. Seja $f(n)$ a maior potência perfeita que não excede $n$. Por exemplo, $f(7) = 4$, $f(8) = 8$ e $f(99) = 81$. Sorteando ao acaso um número inteiro $k$ com $1 \le k \le 100$, qual a probabilidade de $f(k)$ ser um quadrado perfeito?
 >
@@ -817,7 +817,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Probability that f(k), the largest perfect power not exceeding k, is a perfect square*
+*Probabilidade de que f(k), a maior potência perfeita não superior a k, seja um quadrado perfeito*
 
 > A \emph{perfect power} is an integer of the form $a^b$, where $a$ and $b$ are integers, $b > 1$. Let $f(n)$ be the largest perfect power that does not exceed $n$. For example, $f(7) = 4$, $f(8) = 8$ and $f(99) = 81$. Drawing at random an integer $k$ with $1 \le k \le 100$, what is the probability that $f(k)$ is a perfect square?
 > 
@@ -942,7 +942,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Distribute 10 white and 8 red balls into 5 equal boxes, each box different number of white balls*
+*Distribua 10 bolas brancas e 8 bolas vermelhas em 5 caixas iguais, sendo que cada caixa tem um número diferente de bolas brancas.*
 
 > De quantos modos podemos distribuir $10$ bolas brancas e $8$ bolas vermelhas em cinco caixas iguais, de modo que em cada caixa haja pelo menos uma bola e que em cada caixa haja um número diferente de bolas brancas?
 >
@@ -974,7 +974,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Distribute 10 white and 8 red balls into 5 equal boxes, each box different number of white balls*
+*Distribua 10 bolas brancas e 8 bolas vermelhas em 5 caixas iguais, sendo que cada caixa tem um número diferente de bolas brancas.*
 
 > In how many ways can we distribute $10$ white balls and $8$ red balls into five equal boxes, in such a way that each box has at least one ball and that each box has a different number of white balls?
 > 
@@ -1043,7 +1043,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count positive integers k<2013 with integers a,b,c satisfying a^2+b+c=b^2+c+a=c^2+a+b=k*
+*Conte os inteiros positivos k<2013 para os quais existem inteiros a,b,c satisfazendo a^2+b+c=b^2+c+a=c^2+a+b=k.*
 
 > Para quantos inteiros positivos $k$ menores que $2013$, existem inteiros $a$, $b$ e $c$, não necessariamente distintos, satisfazendo
 > $$a^2 + b + c = b^2 + c + a = c^2 + a + b = k \,?$$
@@ -1077,7 +1077,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count positive integers k<2013 with integers a,b,c satisfying a^2+b+c=b^2+c+a=c^2+a+b=k*
+*Conte os inteiros positivos k<2013 para os quais existem inteiros a,b,c satisfazendo a^2+b+c=b^2+c+a=c^2+a+b=k.*
 
 > For how many positive integers $k$ less than $2013$ do there exist integers $a$, $b$ and $c$, not necessarily distinct, satisfying
 > $$a^2 + b + c = b^2 + c + a = c^2 + a + b = k\,?$$
@@ -1145,7 +1145,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count 4-digit numbers with distinct digits avoiding 1 in units, 2 in tens, 3 in hundreds, 4 in thousands*
+*Conte os números de 4 dígitos com dígitos distintos, evitando 1 na unidade, 2 na dezena, 3 na centena e 4 no milhar.*
 
 > Quantos números de quatro algarismos distintos não têm $1$ nas unidades, nem $2$ nas dezenas, nem $3$ nas centenas e nem $4$ nos milhares?
 >
@@ -1185,7 +1185,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count 4-digit numbers with distinct digits avoiding 1 in units, 2 in tens, 3 in hundreds, 4 in thousands*
+*Conte os números de 4 dígitos com dígitos distintos, evitando 1 na unidade, 2 na dezena, 3 na centena e 4 no milhar.*
 
 > How many four-digit numbers with distinct digits do not have $1$ in the units, nor $2$ in the tens, nor $3$ in the hundreds, nor $4$ in the thousands?
 > 
@@ -1204,7 +1204,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find y where x,y positive integers and x(x+2+4+6+...+4024)=2013^y*
+*Encontre y, sendo x e y inteiros positivos, e x(x+2+4+6+...+4024)=2013^y*
 
 > Se $x$ e $y$ são inteiros positivos tais que $x(x + 2 + 4 + 6 + \cdots + 4024) = 2013^y$, qual é o valor de $y$?
 >
@@ -1237,7 +1237,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find y where x,y positive integers and x(x+2+4+6+...+4024)=2013^y*
+*Encontre y, sendo x e y inteiros positivos, e x(x+2+4+6+...+4024)=2013^y*
 
 > If $x$ and $y$ are positive integers such that $x(x + 2 + 4 + 6 + \cdots + 4024) = 2013^y$, what is the value of $y$?
 > 

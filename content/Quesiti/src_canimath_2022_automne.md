@@ -196,7 +196,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Odd positive integer n; divisors of 2n; find odd divisor in (k, 2k]*
+*Entier positif impair n ; diviseurs de 2n ; trouver un diviseur impair dans (k, 2k]*
 
 > Soit $n$ un entier positif impair et $k$ un entier strictement positif. On suppose que le nombre de diviseurs positifs de $2n$ qui sont inférieurs ou égaux à $k$ est impair. Montrer qu'il existe un diviseur $d$ de $2n$ pour lequel $k < d \leqslant 2k$.
 
@@ -223,7 +223,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Odd positive integer n; divisors of 2n; find odd divisor in (k, 2k]*
+*Entier positif impair n ; diviseurs de 2n ; trouver un diviseur impair dans (k, 2k]*
 
 > Let $n$ be an odd positive integer and $k$ a strictly positive integer. Suppose that the number of positive divisors of $2n$ that are less than or equal to $k$ is odd. Show that there exists a divisor $d$ of $2n$ such that $k < d \le 2k$ and $d$ is odd.
 
@@ -240,7 +240,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*n lines, each intersecting exactly 10 others; find possible n*
+*n droites, chacune coupant exactement 10 autres ; trouver les valeurs possibles de n*
 
 > Soit $n$ un entier positif non nul. On suppose qu'il existe un ensemble de $n$ droites distinctes dans le plan telles que chacune d'elles en intersecte exactement dix autres. Quelles sont les valeurs possibles pour $n$ ?
 
@@ -265,7 +265,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*n lines, each intersecting exactly 10 others; find possible n*
+*n droites, chacune coupant exactement 10 autres ; trouver les valeurs possibles de n*
 
 > Let $n$ be a non-zero positive integer. Suppose there exists a set of $n$ distinct lines in the plane such that each of them intersects exactly ten others. What are the possible values of $n$?
 
@@ -661,7 +661,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Largest r such that n reals contain r with no two at distance 1 (or alpha)*
+*Plus grande valeur de r telle que, parmi n nombres réels, on puisse en choisir r sans que deux d'entre eux soient à distance 1 (ou alpha).*
 
 > Soit $n$ un entier strictement positif.
 >
@@ -700,7 +700,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Largest r such that n reals contain r with no two at distance 1 (or alpha)*
+*Plus grande valeur de r telle que, parmi n nombres réels, on puisse en choisir r sans que deux d'entre eux soient à distance 1 (ou alpha).*
 
 > Let $n$ be a strictly positive integer.
 > 

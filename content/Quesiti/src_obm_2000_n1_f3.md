@@ -160,7 +160,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*5×5 table with numbers 1–25; find all possible sums after sign-swaps*
+*Tabela 5×5 com os números de 1 a 25; encontre todas as somas possíveis após as trocas de sinal*
 
 > Considere a seguinte tabela $5 \times 5$, preenchida com os números de $1$ a $25$:
 > $$\begin{array}{|c|c|c|c|c|}\hline 1 & 2 & 3 & 4 & 5 \\ \hline 6 & 7 & 8 & 9 & 10 \\ \hline 11 & 12 & 13 & 14 & 15 \\ \hline 16 & 17 & 18 & 19 & 20 \\ \hline 21 & 22 & 23 & 24 & 25 \\ \hline \end{array}$$
@@ -195,7 +195,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*5×5 table with numbers 1–25; find all possible sums after sign-swaps*
+*Tabela 5×5 com os números de 1 a 25; encontre todas as somas possíveis após as trocas de sinal*
 
 > Consider the following $5 \times 5$ table filled with the numbers from $1$ to $25$:
 > $$\begin{array}{|c|c|c|c|c|}\hline 1 & 2 & 3 & 4 & 5 \\ \hline 6 & 7 & 8 & 9 & 10 \\ \hline 11 & 12 & 13 & 14 & 15 \\ \hline 16 & 17 & 18 & 19 & 20 \\ \hline 21 & 22 & 23 & 24 & 25 \\ \hline \end{array}$$

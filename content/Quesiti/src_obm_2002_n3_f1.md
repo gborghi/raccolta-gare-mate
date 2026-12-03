@@ -417,7 +417,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Marcelo's walk to school; fraction of path covered when he turns back, given timing*
+*A caminhada de Marcelo até a escola; fração do percurso percorrida quando ele volta, dado o cronograma*
 
 > Marcelo leva exatamente 20 minutos para ir de sua casa até a escola. Uma certa vez, durante o caminho, percebeu que esquecera em casa a revista Eureka! que ia mostrar para a classe; ele sabia que se continuasse a andar, chegaria à escola 8 minutos antes do sinal, mas se voltasse para pegar a revista, no mesmo passo, chegaria atrasado 10 minutos. Que fração do caminho já tinha percorrido neste ponto?
 >
@@ -453,7 +453,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Marcelo's walk to school; fraction of path covered when he turns back, given timing*
+*A caminhada de Marcelo até a escola; fração do percurso percorrida quando ele volta, dado o cronograma*
 
 > Marcelo takes exactly 20 minutes to go from his house to school. One day, while walking, he realized he had forgotten a comic book to show to a classmate; he went back home and went out again, arriving at school 8 minutes after the time he would normally have arrived, that is, 10 minutes late. What fraction of the path had he already walked when he turned back?
 > (A) $\dfrac{2}{5}$ (B) $\dfrac{9}{20}$ (C) $\dfrac{1}{2}$ (D) $\dfrac{2}{3}$ (E) $\dfrac{9}{10}$
@@ -651,7 +651,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Group of doctors and lawyers: deduce relation from given arithmetic means of ages*
+*Grupo de médicos e advogados: deduzir a relação a partir das médias aritméticas das idades dadas*
 
 > A média aritmética das idades de um grupo de médicos e advogados é 40 anos. A média aritmética das idades dos médicos é 35 anos e a dos advogados é 50 anos. Pode-se, então, afirmar que:
 >
@@ -696,7 +696,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Group of doctors and lawyers: deduce relation from given arithmetic means of ages*
+*Grupo de médicos e advogados: deduzir a relação a partir das médias aritméticas das idades dadas*
 
 > The arithmetic mean of the ages of a group of doctors and lawyers is 40 years. The arithmetic mean of the ages of the doctors is 35 years and that of the lawyers is 50 years. We can then state:
 >
@@ -779,7 +779,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Spotting the flaw in a fallacious proof that 4 > 4 starting from a > 4*
+*Identificando a falha numa prova falaciosa de que 4 > 4, partindo de a > 4*
 
 > Vamos provar que 4 é maior que 4.
 >
@@ -869,7 +869,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Spotting the flaw in a fallacious proof that 4 > 4 starting from a > 4*
+*Identificando a falha numa prova falaciosa de que 4 > 4, partindo de a > 4*
 
 > We are going to prove that 4 is greater than 4. Let $a$ and $b$ be two numbers such that $a>4$ and $a=b$.
 > 1) We subtract 4 from the two terms of this equation: $a=b$, so $a-4=b-4$.
@@ -896,7 +896,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count the total number of letters of the incorrect answers across all questions of this test*
+*Conte o número total de letras das respostas incorretas em todas as questões desta prova.*
 
 > Qual é a quantidade total de letras de todas as respostas incorretas desta questão?
 >
@@ -934,7 +934,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count the total number of letters of the incorrect answers across all questions of this test*
+*Conte o número total de letras das respostas incorretas em todas as questões desta prova.*
 
 > What is the total quantity of letters of the answers (alternatives) that are incorrect responses of this very test?
 > (A) Forty-eight. (B) Forty-nine. (C) Fifty. (D) Fifty-one. (E) Fifty-two.
@@ -955,7 +955,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Divisibility claims about x^3+y^3+z^3 given that x+y+z=0*
+*Afastos de divisibilidade sobre x^3+y^3+z^3, dado que x+y+z=0*
 
 > Sejam $x$, $y$, $z$ números inteiros tais que $x+y+z=0$. Sobre $x^3+y^3+z^3$ são feitas as seguintes afirmativas:
 >
@@ -1012,7 +1012,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Divisibility claims about x^3+y^3+z^3 given that x+y+z=0*
+*Afastos de divisibilidade sobre x^3+y^3+z^3, dado que x+y+z=0*
 
 > Let $x$, $y$, $z$ be integers such that $x+y+z=0$. About $x^3+y^3+z^3$ the following statements are made:
 > i) It is necessarily a multiple of 2.
@@ -1160,7 +1160,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Circle with AB=6, BC=2, AC a diameter, angles ABD and CBD equal; find BD*
+*Círculo com AB=6, BC=2, AC um diâmetro, ângulos ABD e CBD iguais; determine BD*
 
 > Na circunferência abaixo, temos que: $AB = 4$, $BC = 2$, $AC$ é diâmetro e os ângulos $A\hat{B}D$ e $C\hat{B}D$ são iguais. Qual é o valor de $BD$?
 >
@@ -1198,7 +1198,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Circle with AB=6, BC=2, AC a diameter, angles ABD and CBD equal; find BD*
+*Círculo com AB=6, BC=2, AC um diâmetro, ângulos ABD e CBD iguais; determine BD*
 
 > In the circle below, we have that $AB=6$, $BC=2$, $AC$ is a diameter and the angles $A\hat{B}D$ and $C\hat{B}D$ are equal. What is the value of $BD$?
 > (A) $2\sqrt3+1$ (B) $\dfrac{9}{\sqrt5}$ (C) $3\sqrt2$ (D) $2+\sqrt5$ (E) 4
@@ -1399,7 +1399,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*N is a positive integer with all distinct digits, first is 0, last unknown, multiple of 198; find units digit of N/198*
+*N é um número inteiro positivo com todos os dígitos distintos, o primeiro dígito é 0, o último é desconhecido, N é múltiplo de 198; determine o dígito das unidades de N/198.*
 
 > $N=\square539984\square$ é um número inteiro positivo com oito algarismos, sendo o primeiro e o último desconhecidos. Sabendo que $N$ é um múltiplo de 198, encontre o algarismo das unidades de $N/198$.
 >
@@ -1438,7 +1438,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*N is a positive integer with all distinct digits, first is 0, last unknown, multiple of 198; find units digit of N/198*
+*N é um número inteiro positivo com todos os dígitos distintos, o primeiro dígito é 0, o último é desconhecido, N é múltiplo de 198; determine o dígito das unidades de N/198.*
 
 > $N=05399840$ is a positive integer with all distinct digits, the first being 0 and the last unknown. Knowing that $N$ is a multiple of 198, find the units digit of $N/198$.
 > (A) 5 (B) 6 (C) 7 (D) 8 (E) 9
@@ -1459,7 +1459,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Martian domino: pieces have 3 numbers each from 0..6, one piece per unordered triple; find total sum of all numbers*
+*Dominó marciano: cada peça tem 3 números, cada um no intervalo de 0 a 6; uma peça por tripla não ordenada; determine a soma total de todos os números.*
 
 > No triminó marciano, as peças têm 3 números cada (diferente do dominó da terra, onde cada peça tem apenas 2 números). Os números no triminó marciano também variam de 0 a 6, e para cada escolha de 3 números (não necessariamente distintos) existe uma e somente uma peça que contém esses 3 números. Qual é a soma dos números de todas as peças do triminó marciano?
 >
@@ -1497,7 +1497,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Martian domino: pieces have 3 numbers each from 0..6, one piece per unordered triple; find total sum of all numbers*
+*Dominó marciano: cada peça tem 3 números, cada um no intervalo de 0 a 6; uma peça por tripla não ordenada; determine a soma total de todos os números.*
 
 > In the Martian domino, the pieces have 3 numbers each (different from the earthly domino, where each piece has only 2 numbers). The numbers in the Martian domino also vary from 0 to 6, and each piece has a choice of 3 numbers (not necessarily distinct), there existing one and only one piece that contains those 3 numbers. What is the sum of the numbers of all the pieces of the Martian domino?
 > (A) 756 (B) 1512 (C) 84 (D) 315 (E) 900
@@ -1581,7 +1581,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two people each roll a die; one wins on even product, other on odd; probability the even chooser wins*
+*Duas pessoas jogam um dado cada uma; uma vence se o produto for par, a outra se for ímpar; probabilidade de o escolhedor do par vencer*
 
 > Duas pessoas vão disputar uma partida de par ou ímpar. Elas não gostam do zero e, assim, cada uma coloca 1, 2, 3, 4 ou 5 dedos com igual probabilidade.
 > A probabilidade de que a pessoa que escolheu par ganhe é:
@@ -1620,7 +1620,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Two people each roll a die; one wins on even product, other on odd; probability the even chooser wins*
+*Duas pessoas jogam um dado cada uma; uma vence se o produto for par, a outra se for ímpar; probabilidade de o escolhedor do par vencer*
 
 > Two people are going to dispute a game by tossing an even (par) or odd (impar) die. They do not like zero and so each one rolls a die, and the person who chose the even result (par) wins. The probability that the person who chose even (par) wins is:
 > (A) $1/2$ (B) $2/5$ (C) $3/5$ (D) $12/25$ (E) $13/25$

@@ -676,7 +676,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count positive integers x with floor(x/3)+floor(x/5)... =10*
+*Conte os inteiros positivos x tais que floor(x/3)+floor(x/5)... =10*
 
 > A notação $\lfloor x \rfloor$ significa o maior inteiro que não supera $x$. Por exemplo, $\lfloor 3{,}5 \rfloor = 3$ e $\lfloor 5 \rfloor = 5$. O número de inteiros positivos $x$ para os quais $\left\lfloor x^{1/2} \right\rfloor + \left\lfloor x^{1/3} \right\rfloor = 10$ é:
 >
@@ -721,7 +721,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count positive integers x with floor(x/3)+floor(x/5)... =10*
+*Conte os inteiros positivos x tais que floor(x/3)+floor(x/5)... =10*
 
 > The notation $\lfloor x \rfloor$ means the largest whole number that does not exceed $x$. For example, $\lfloor 3{,}5 \rfloor = 3$ and $\lfloor 5 \rfloor = 5$. How many positive integers $x$ are there for which $\left\lfloor \dfrac{x}{3} \right\rfloor + \left\lfloor \dfrac{x}{5} \right\rfloor = 10$?
 >
@@ -1046,7 +1046,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two two-digit numbers whose sum is twice the product of their digits*
+*Dois números de dois algarismos cuja soma é o dobro do produto de seus algarismos*
 
 > Quantos são os números inteiros de dois algarismos que são o dobro do produto de seus algarismos?
 >
@@ -1091,7 +1091,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Two two-digit numbers whose sum is twice the product of their digits*
+*Dois números de dois algarismos cuja soma é o dobro do produto de seus algarismos*
 
 > How many two-digit numbers are there that are equal to twice the product of their digits?
 >
@@ -1330,7 +1330,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count rectangles with vertices A,B among 9x9 grid line intersections*
+*Conte retângulos com vértices A, B entre as interseções das linhas de uma grade 9x9*
 
 > Quantos são os retângulos que têm os pontos $A$ e $B$ como vértices, e cujos vértices estão entre os pontos de interseção das 9 retas horizontais com as 9 retas verticais da figura abaixo?
 >
@@ -1375,7 +1375,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count rectangles with vertices A,B among 9x9 grid line intersections*
+*Conte retângulos com vértices A, B entre as interseções das linhas de uma grade 9x9*
 
 > How many rectangles are there having the points $A$ and $B$ as vertices, and whose vertices are among the intersection points of the 9 horizontal lines with the 9 vertical lines of the figure below?
 >
@@ -1753,7 +1753,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count three-digit numbers with one digit equal to mean of the other two*
+*Conte os números de três algarismos em que um algarismo é igual à média dos outros dois.*
 
 > Quantos números de três algarismos (que não começam com 0) possuem um algarismo que é a média aritmética dos outros dois?
 >
@@ -1798,7 +1798,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count three-digit numbers with one digit equal to mean of the other two*
+*Conte os números de três algarismos em que um algarismo é igual à média dos outros dois.*
 
 > How many three-digit numbers (which do not start with 0) have a digit equal to the arithmetic mean of the other two?
 >

@@ -167,7 +167,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Invertible matrix C in M_2(Z) with given CAC^{-1} forms*
+*Matriz invertível C em M_2(Z) com formas CAC^{-1} dadas*
 
 > Seja $M_2(\mathbb{Z})$ o conjunto das matrizes $2 \times 2$ com entradas inteiras. Seja $A \in M_2(\mathbb{Z})$ tal que
 > $$A^2 + 5I = 0,$$
@@ -201,7 +201,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Invertible matrix C in M_2(Z) with given CAC^{-1} forms*
+*Matriz invertível C em M_2(Z) com formas CAC^{-1} dadas*
 
 > Let $M_2(\mathbb{Z})$ be the set of $2\times 2$ matrices with integer entries. Let $A\in M_2(\mathbb{Z})$ be such that
 > $$A^2+5I=0,$$

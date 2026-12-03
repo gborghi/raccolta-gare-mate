@@ -118,7 +118,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*2% increase of integer equals successor; find their sum*
+*Aumento de 2% de um inteiro é igual ao sucessor; encontre a soma deles*
 
 > Aumentando $2\%$ o valor um número inteiro positivo, obtemos o seu sucessor. Qual é a soma desses dois números?
 >
@@ -149,7 +149,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*2% increase of integer equals successor; find their sum*
+*Aumento de 2% de um inteiro é igual ao sucessor; encontre a soma deles*
 
 > Increasing a positive integer by $2\%$ of itself yields its successor (the next integer). What is the sum of these two numbers?
 > 
@@ -654,7 +654,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find goals suffered by Esmeralda FC from incomplete championship table*
+*Encontre os gols sofridos pelo Esmeralda FC a partir da tabela do campeonato incompleta.*
 
 > Um jornal publicou a tabela de um campeonato de futebol formado por quatro times, apresentando os gols marcados e os gols sofridos por cada time. Por uma falha de impressão, a tabela saiu com dois números borrados, conforme reprodução a seguir.
 >
@@ -700,7 +700,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find goals suffered by Esmeralda FC from incomplete championship table*
+*Encontre os gols sofridos pelo Esmeralda FC a partir da tabela do campeonato incompleta.*
 
 > A newspaper published the standings of a football championship with four teams, showing goals scored and goals suffered by each team. Due to a printing error, some entries are missing (shown as $***$):
 > 
@@ -937,7 +937,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Which first break guarantees Fabio gets the almond square*
+*Qual primeira quebra garante que Fabio receba o quadrado de amêndoa?*
 
 > A figura representa uma barra de chocolate que tem um amendoim apenas num pedaço. Elias e Fábio querem repartir o chocolate, mas nenhum deles gosta de amendoim. Então combinam dividir o chocolate quebrando-o ao longo das linhas verticais ou horizontais da barra, um depois do outro e retirando o pedaço escolhido, até que alguém tenha que ficar com o pedaço do amendoim. Por sorteio, coube a Elias começar a divisão, sendo proibido ficar com mais da metade do chocolate logo no começo. Qual deve ser a primeira divisão de Elias para garantir que Fábio fique com o amendoim ao final?
 >
@@ -984,7 +984,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Which first break guarantees Fabio gets the almond square*
+*Qual primeira quebra garante que Fabio receba o quadrado de amêndoa?*
 
 > The figure represents a chocolate bar that has a single chocolate-covered almond in one square. Neither Elias nor F\'{a}bio likes almonds. They decide to share the chocolate by breaking it along the vertical or horizontal lines, one piece at a time, taking turns; by lottery, Elias goes first, and it is forbidden to take more than half the chocolate. Which choice guarantees that F\'{a}bio will end up with the almond chocolate square?
 >
@@ -1084,7 +1084,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find the missing face number on an icosahedron net*
+*Encontre o número da face faltante na rede de um icosaedro*
 
 > A figura a seguir foi recortada em cartolina e depois dobrada para formar um icosaedro. As faces em branco foram numeradas de modo que ao redor de cada vértice (pontas do sólido) apareçam os números de $1$ a $5$. Qual número está na face com a interrogação?
 >
@@ -1119,7 +1119,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find the missing face number on an icosahedron net*
+*Encontre o número da face faltante na rede de um icosaedro*
 
 > The figure below is a net (plan) of an icosahedron (a solid all of whose faces are equilateral triangles). The faces are numbered $1$ to $5$ in such a way that around each vertex of the solid the numbers $1$ to $5$ all appear. What number is on the face marked with ``?''?
 > 

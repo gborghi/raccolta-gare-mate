@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest N so that 33N has all digits equal to 7; find digit sum of N*
+*Menor N tal que 33N tenha todos os dígitos iguais a 7; determine a soma dos dígitos de N*
 
 > Seja $N$ o menor número inteiro positivo que multiplicado por $33$ resulta em um número cujos algarismos são todos iguais a $7$. Determine a soma dos algarismos de $N$.
 
@@ -43,7 +43,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Smallest N so that 33N has all digits equal to 7; find digit sum of N*
+*Menor N tal que 33N tenha todos os dígitos iguais a 7; determine a soma dos dígitos de N*
 
 > Let $N$ be the smallest positive integer such that $N \times 33$ yields a number whose digits are all equal to $7$. Find the sum of the digits of $N$.
 
@@ -199,7 +199,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Integer r,s; quadratic with integer roots; count possible values of |r−s|*
+*Inteiros r,s; quadrática com raízes inteiras; conte o número de valores possíveis de |r−s|*
 
 > Sejam $r$ e $s$ números inteiros. Sabe-se que a equação do segundo grau
 > $$x^2 - (r + s)x + rs + 2010 = 0$$
@@ -231,7 +231,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Integer r,s; quadratic with integer roots; count possible values of |r−s|*
+*Inteiros r,s; quadrática com raízes inteiras; conte o número de valores possíveis de |r−s|*
 
 > Let $r$ and $s$ be integers. It is known that the quadratic equation
 > $$x^2 - (r + s)x + rs + 2010 = 0$$

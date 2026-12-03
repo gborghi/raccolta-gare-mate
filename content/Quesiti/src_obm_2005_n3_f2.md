@@ -109,7 +109,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of fourth lot when quadrangular land divided into four lots*
+*Área do quarto lote quando o terreno quadrangular é dividido em quatro lotes*
 
 > Um terreno quadrangular foi dividido em quatro lotes menores por duas cercas retas unindo os pontos médios dos lados do terreno. As áreas de três dos lotes estão indicadas em metros quadrados no mapa ao lado: $250$, $200$ e $210$. Qual é a área do quarto lote, representado pela região destacada no mapa?
 
@@ -139,7 +139,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Area of fourth lot when quadrangular land divided into four lots*
+*Área do quarto lote quando o terreno quadrangular é dividido em quatro lotes*
 
 > A quadrangular plot of land was divided into four smaller lots by two straight lines joining the midpoints of opposite sides of the plot. The areas of three of the lots are indicated in the figure (in square meters on the map): $250$, $200$, and $210$. What is the area of the fourth lot, represented by the shaded region in the figure?
 
@@ -203,7 +203,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum questions to determine polynomial with positive integer coefficients*
+*Número mínimo de perguntas para determinar um polinômio com coeficientes inteiros positivos*
 
 > Você tem que determinar o polinômio $p(x)$ de coeficientes inteiros positivos fazendo perguntas da forma “Qual é o valor numérico de $p(k)$?”, sendo $k$ um inteiro positivo à sua escolha. Qual é o menor número de perguntas suficiente para garantir que se descubra o polinômio?
 
@@ -231,7 +231,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Minimum questions to determine polynomial with positive integer coefficients*
+*Número mínimo de perguntas para determinar um polinômio com coeficientes inteiros positivos*
 
 > You want to determine a polynomial $p(x)$ with positive integer coefficients by asking questions of the form "What is the numerical value of $p(k)$?", where $k$ is an integer of your choice. What is the minimum number of questions sufficient to guarantee that the polynomial is determined?
 

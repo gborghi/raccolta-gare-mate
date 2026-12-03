@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest positive integer m so the quadratic has an integer solution*
+*Menor inteiro positivo m tal que a equação quadrática tenha uma solução inteira*
 
 > A equação do segundo grau $x^2 - 5x + m = 2011$ tem pelo menos uma solução inteira. Qual é o menor valor inteiro positivo possível de $m$?
 
@@ -44,7 +44,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Smallest positive integer m so the quadratic has an integer solution*
+*Menor inteiro positivo m tal que a equação quadrática tenha uma solução inteira*
 
 > The second-degree equation $x^2 - 5x + m = 2011$ has at least one integer solution. What is the smallest positive integer value of $m$?
 
@@ -61,7 +61,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count anagrams of FELICIDADE that are alternated (consonant/vowel)*
+*Conte os anagramas de FELICIDADE que são alternados (consoante/vogal)*
 
 > Uma sequência de letras, com ou sem sentido, é dita alternada quando é formada alternadamente por consoantes e vogais. Por exemplo, EZEQAF, MATEMÁTICA, LEGAL e ANIMADA são palavras alternadas, mas DSOIUF, DINHEIRO e ORDINÁRIO não são. Quantos anagramas da palavra FELICIDADE (incluindo a palavra FELICIDADE) são sequências alternadas?
 
@@ -90,7 +90,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count anagrams of FELICIDADE that are alternated (consonant/vowel)*
+*Conte os anagramas de FELICIDADE que são alternados (consoante/vogal)*
 
 > A sequence of letters, with or without meaning, is called $alternated$ when it is formed by alternating consonants and vowels. For example, EZEQAF, MATEMATICA, LEGAL and ANIMADA are alternated words, whereas DSOIUF, OLIMPIADA and ORDINARIO are not. How many anagrams of the word FELICIDADE (including the word FELICIDADE itself) are alternated sequences?
 
@@ -199,7 +199,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Odd function on nonzero reals with a squared-sum identity; find nearest integer to f(33)*
+*Função ímpar nos reais não nulos com uma identidade de soma de quadrados; encontre o inteiro mais próximo de f(33)*
 
 > Seja $f$ uma função dos reais não nulos nos reais não nulos tal que
 >
@@ -237,7 +237,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Odd function on nonzero reals with a squared-sum identity; find nearest integer to f(33)*
+*Função ímpar nos reais não nulos com uma identidade de soma de quadrados; encontre o inteiro mais próximo de f(33)*
 
 > Let $f$ be a function from the nonzero reals to the nonzero reals such that
 > \begin{itemize}
@@ -358,7 +358,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Integer-coeff polynomial: P(x)=2011 has roots 1 and t, P(x)=0 has an integer root; find all t*
+*Polinômio de coeficientes inteiros: P(x)=2011 tem raízes 1 e t, P(x)=0 tem uma raiz inteira; determine todos os t*
 
 > Seja $P(x)$ um polinômio de coeficientes inteiros. Sabe-se que $P(x) = 2011$ tem pelo menos duas raízes inteiras distintas iguais a $1$ e $t$, e que $P(x) = 0$ tem pelo menos uma raiz inteira. Determine todos os possíveis valores de $t$.
 
@@ -386,7 +386,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Integer-coeff polynomial: P(x)=2011 has roots 1 and t, P(x)=0 has an integer root; find all t*
+*Polinômio de coeficientes inteiros: P(x)=2011 tem raízes 1 e t, P(x)=0 tem uma raiz inteira; determine todos os t*
 
 > Let $P(x)$ be a polynomial with integer coefficients. It is known that $P(x) = 2011$ has at least two distinct integer roots equal to $1$ and $t$, and that $P(x) = 0$ has at least one integer root. Determine all possible values of $t$.
 
@@ -403,7 +403,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Proper colorings of a disk split into n cyclic sectors with k colors*
+*Colorações próprias de um disco dividido em n setores cíclicos com k cores*
 
 > Esmeralda tem um círculo de cartolina dividido em $n$ setores circulares, numerados de $1$ a $n$, no sentido horário. De quantas maneiras Esmeralda pode pintar a cartolina, pintando cada setor com uma cor, tendo disponíveis $k$ cores e de modo que quaisquer dois setores circulares vizinhos (isto é, que têm um segmento em comum como fronteira) tenham cores diferentes? Note que isso implica que os setores de números $1$ e $n$ devem ter cores diferentes.
 
@@ -431,7 +431,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Proper colorings of a disk split into n cyclic sectors with k colors*
+*Colorações próprias de um disco dividido em n setores cíclicos com k cores*
 
 > Esmeralda has a circle of cardboard divided into $n$ circular sectors, numbered from $1$ to $n$, in clockwise order. In how many ways can Esmeralda paint the cardboard, painting each sector with a single color, having $k$ colors available, so that any two neighboring circular sectors (that is, sectors that share a segment in common, a border) have different colors? Note that this implies that the sectors numbered $1$ and $n$ must have different colors.
 

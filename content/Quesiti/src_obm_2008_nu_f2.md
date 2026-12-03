@@ -288,7 +288,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count ordered tuples with product at most n; bound f(n) between two powers*
+*Conte tuplas ordenadas com produto no máximo n; delimite f(n) entre duas potências*
 
 > Para $n$ inteiro positivo seja $f(n)$ o número de produtos de inteiros maiores que $1$ cujo resultado é no máximo $n$, isto é, $f(n)$ é o número de $k$-uplas $(a_1,a_2,\ldots,a_k)$ onde $k$ é algum natural, $a_i\ge 2$ é inteiro para todo $i$ e $a_1\cdot a_2\cdots a_k\le n$ (contando a $0$-upla vazia $()$, cujo produto dos termos é $1$).
 >
@@ -330,7 +330,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count ordered tuples with product at most n; bound f(n) between two powers*
+*Conte tuplas ordenadas com produto no máximo n; delimite f(n) entre duas potências*
 
 > For a positive integer $n$, let $f(n)$ be the number of products of integers greater than $1$ whose result is at most $n$; that is, $f(n)$ is the number of $k$-tuples $(a_1,a_2,\ldots,a_k)$ where $k$ is some natural number, $a_1\ge 2$ is an integer, and $a_1\cdot a_2\cdots a_k\le n$ for every $i$ and $a_1\cdot a_2\cdots a_k\le n$ (counting the empty $0$-tuple $()$, whose product is $1$, as one term). So, for example, $f(1)=1$ by the $0$-tuple; $f(6)=9$ by the $0$-tuple $()$, the $1$-tuples $(2),(3),(4),(5),(6)$, the $2$-tuples $(2,2),(2,3)$, and $(3,2)$.
 > 

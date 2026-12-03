@@ -87,7 +87,7 @@ level: gara del pubblico
 <div class="qlang-switch" data-default="it"></div>
 
 
-*successione di interi*
+*sequence of integers*
 
 > **Anna scolara distratta** (55 punti)
 > 

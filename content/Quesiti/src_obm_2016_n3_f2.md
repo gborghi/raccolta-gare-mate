@@ -60,7 +60,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find a+b given a shared root of two polynomials*
+*Encontre a+b, dado uma raiz comum de dois polinômios*
 
 > Seja $r$ uma raiz da equação $x^2 - 12x - 12 = 0$. Sabe-se que $r$ também é raiz da equação $x^4 - ax^3 - b = 0$, sendo $a$ e $b$ racionais positivos. Calcule $a + b$.
 
@@ -88,7 +88,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find a+b given a shared root of two polynomials*
+*Encontre a+b, dado uma raiz comum de dois polinômios*
 
 > Let $r$ be a root of the equation $x^2 - 12x - 12 = 0$. We know that $r$ is also a root of the equation $x^4 - ax^2 - b = 0$, where $a$ and $b$ are real numbers. Find $a + b$.
 
@@ -293,7 +293,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count brown cells in 7x7 coloring with row-red and column-blue majority constraints*
+*Conte as células marrons na coloração 7x7 com restrições de maioria vermelha nas linhas e maioria azul nas colunas.*
 
 > Janaína quer pintar as casas de um tabuleiro $7 \times 7$ de vermelho, azul ou de marrom, da seguinte maneira: em cada linha, o número de casas vermelhas não pode ser menor que o número de casas com cada uma das outras cores e, em cada coluna, o número de casas azuis não pode ser menor que o número de casas com cada uma das outras cores. Quantas casas serão pintadas de marrom?
 
@@ -321,7 +321,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count brown cells in 7x7 coloring with row-red and column-blue majority constraints*
+*Conte as células marrons na coloração 7x7 com restrições de maioria vermelha nas linhas e maioria azul nas colunas.*
 
 > Janaína wants to paint the cells of a $7 \times 7$ board red, blue, or brown in the following way: in each row, the number of red cells cannot be less than the number of cells of each of the other colors; in each column, the number of blue cells cannot be less than the number of cells of each of the other colors. How many cells will be painted brown?
 

@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find 4-digit number from exactly one true clue*
+*Encontre um número de 4 dígitos a partir de exatamente uma pista verdadeira*
 
 > Arnaldo pensou em um número de quatro dígitos e desafiou Bernardo a descobrir qual era o número. Para tanto, passou as seguintes três dicas para Bernardo, sendo que exatamente uma das dicas é falsa.
 >
@@ -58,7 +58,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find 4-digit number from exactly one true clue*
+*Encontre um número de 4 dígitos a partir de exatamente uma pista verdadeira*
 
 > Arnaldo thought of a four-digit number and challenged Bernardo to discover which number it was. To help, he gave Bernardo the following three clues, exactly one of which is true:
 > 
@@ -192,7 +192,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find the third smallest prime of the form n^2+5*
+*Encontre o terceiro número primo mais pequeno da forma n^2+5*
 
 > Os dois menores números primos da forma $n^2+5$ são $6^2+5=41$ e $12^2+5=149$. Qual é o terceiro menor primo dessa forma?
 
@@ -222,7 +222,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find the third smallest prime of the form n^2+5*
+*Encontre o terceiro número primo mais pequeno da forma n^2+5*
 
 > The two smallest prime numbers of the form $n^2 + 5$ are $6^2 + 5 = 41$ and $12^2 + 5 = 149$. What is the third smallest prime of this form?
 
@@ -296,7 +296,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Quadratic with two roots; prove b<0*
+*Quadrática com duas raízes; prove que b<0*
 
 > Considere a equação $ax^2+bx+c=0$, em que $a$, $b$ e $c$ são reais e $a>0$. Suponha que esta equação tenha duas raízes reais $r$ e $s$ tais que $0<r<1$ e $0<s<1$. Mostre que $b+c<0$.
 
@@ -326,7 +326,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Quadratic with two roots; prove b<0*
+*Quadrática com duas raízes; prove que b<0*
 
 > Consider the equation $ax^2 + bx + c = 0$, where $a$, $b$, $c$ are real and $a > 0$. Suppose that this equation has two real roots $r$ and $s$ such that $0 < r < 1$ and $0 < s < 1$. Prove that $b < 0$.
 

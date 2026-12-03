@@ -209,7 +209,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count ant paths from A to B on grid avoiding four interior vertices*
+*Conte os caminhos de formigas de A a B na grade, evitando quatro vértices internos*
 
 > Uma formiga deve caminhar ao longo das linhas pretas do desenho abaixo do vértice $A$ até o vértice $B$ deslocando-se apenas um quadradinho para a esquerda ou para cima. Sabendo que a formiga não pode passar pelos vértices do quadrado preto, determine o número de caminhos diferentes que a formiga pode percorrer.
 
@@ -239,7 +239,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count ant paths from A to B on grid avoiding four interior vertices*
+*Conte os caminhos de formigas de A a B na grade, evitando quatro vértices internos*
 
 > An ant must walk along the black lines of the figure below from vertex $A$ to vertex $B$. Knowing that vertex $B$ is just one square to the upper-right of vertex $A$, and that the ant cannot pass through the vertices of the small inner square, determine the number of different paths the ant can take.
 
@@ -258,7 +258,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Palindromes in base 10: find all two-digit ab with ab+ba and ab×ba both palindromes*
+*Palíndromos na base 10: encontre todos os números de dois dígitos ab tais que ab+ba e ab×ba sejam ambos palíndromos*
 
 > Um número é palíndromo quando a sequência de dígitos que obtemos ao lê-lo da esquerda para a direita é a mesma que obtemos ao lê-lo da direita para a esquerda. Por exemplo, $12321$ é palíndromo. Determine todos os números de dois algarismos $ab$ tais que $ab + ba$ e $ab \times ba$ são palíndromos. Por exemplo, $12 + 21 = 33$ e $12 \times 21 = 252$ mostram que o número $12$ satisfaz essas condições.
 
@@ -286,7 +286,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Palindromes in base 10: find all two-digit ab with ab+ba and ab×ba both palindromes*
+*Palíndromos na base 10: encontre todos os números de dois dígitos ab tais que ab+ba e ab×ba sejam ambos palíndromos*
 
 > A number is a *palindrome* when the sequence of digits reading left to right is the same as reading right to left. For example, $12321$ is a palindrome. Determine all two-digit numbers $\overline{ab}$ (in base 10) such that $\overline{ab} + \overline{ba}$ and $\overline{ab} \times \overline{ba}$ are both palindromes. For example, $12 + 21 = 33$ and $12 \times 21 = 252$ show that the number $12$ satisfies these conditions.
 

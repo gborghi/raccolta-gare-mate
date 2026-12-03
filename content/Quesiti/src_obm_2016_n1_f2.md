@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count integers less than 2016 whose cube has fewer than 10 digits*
+*Conte os inteiros menores que 2016 cujo cubo tem menos de 10 dígitos.*
 
 > Elevando o número $2016$ ao cubo, obtemos o número $8193540096$, de dez algarismos. Quantos números inteiros menores do que $2016$ têm como cubo um número de dez algarismos?
 
@@ -43,7 +43,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count integers less than 2016 whose cube has fewer than 10 digits*
+*Conte os inteiros menores que 2016 cujo cubo tem menos de 10 dígitos.*
 
 > Raising the number $2016$ to the cube gives the $10$-digit number $8{,}193{,}540{,}096$. How many positive integers less than $2016$ have a cube with fewer than ten digits?
 
@@ -106,7 +106,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Square ABCD split into two congruent rectangles and two squares of areas 64 and 121; find area of ABCD*
+*O quadrado ABCD está dividido em dois retângulos congruentes e dois quadrados de áreas 64 e 121; determine a área de ABCD.*
 
 > O quadrado $ABCD$ foi dividido em dois retângulos congruentes e mais dois quadrados cujas áreas em metros quadrados estão indicadas na figura. Qual é a área do quadrado $ABCD$ em metros quadrados?
 
@@ -136,7 +136,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Square ABCD split into two congruent rectangles and two squares of areas 64 and 121; find area of ABCD*
+*O quadrado ABCD está dividido em dois retângulos congruentes e dois quadrados de áreas 64 e 121; determine a área de ABCD.*
 
 > The square $ABCD$ is divided into two congruent rectangles and two squares whose areas, in square metres, are indicated in the figure ($64$ and $121$). What is the area of square $ABCD$ in square metres?
 
@@ -155,7 +155,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Long multiplication AAB × CC with digits 2,3,5,7 as A,B,C,D; find ABCD*
+*Multiplicação longa AAB × CC com os dígitos 2,3,5,7 como A,B,C,D; encontre ABCD*
 
 > Na conta de multiplicar a seguir, os algarismos primos $2$, $3$, $5$ e $7$ são representados pelas letras $A$, $B$, $C$, $D$, não necessariamente nessa ordem. Qual é o número $ABCD$?
 > $$\begin{array}{r} A\;A\;B \\ \times\quad C\;C \\ \hline D\;C\;D\;B \\ D\;C\;D\;B \\ \hline D\;B\;B\;A\;B \end{array}$$
@@ -186,7 +186,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Long multiplication AAB × CC with digits 2,3,5,7 as A,B,C,D; find ABCD*
+*Multiplicação longa AAB × CC com os dígitos 2,3,5,7 como A,B,C,D; encontre ABCD*
 
 > In the multiplication below, the prime digits $2, 3, 5, 7$ are represented by the letters $A$, $B$, $C$, $D$ (not necessarily in that order). What is the number $ABCD$?\n$$\begin{array}{r} A\;A\;B \\ \times\quad C\;C \\ \hline D\;C\;D\;B \\ D\;B\;A\;B\;\phantom{0} \\ \hline D\;B\;A\;B\;\phantom{00} \end{array}$$
 
@@ -205,7 +205,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two gray squares share a vertex; white square has a vertex on each side; find angle X*
+*Dois quadrados cinza compartilham um vértice; o quadrado branco tem um vértice em cada lado; encontre o ângulo X*
 
 > Na figura, os quadrados cinzentos têm um vértice comum e o quadrado maior tem um vértice de cada um desses quadrados em seus lados. As medidas de alguns ângulos, em graus, estão indicadas na figura. Qual é o valor de $X$?
 
@@ -235,7 +235,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Two gray squares share a vertex; white square has a vertex on each side; find angle X*
+*Dois quadrados cinza compartilham um vértice; o quadrado branco tem um vértice em cada lado; encontre o ângulo X*
 
 > In the figure, the two gray squares share a common vertex, and the white square has one vertex on each side of those gray squares. The measures of some angles (in degrees) are shown in the figure: $47^\circ$, $122^\circ$, and $X^\circ$. What is the value of $X$?
 

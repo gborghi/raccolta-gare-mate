@@ -137,7 +137,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count composite numbers in the set {1, 101, 1001, ..., 1000000000001}*
+*Conte os números compostos no conjunto {1, 101, 1001, ..., 1000000000001}*
 
 > No conjunto $\{101,\ 1\,001,\ 10\,001,\ \ldots,\ 1\,000\,000\,000\,001\}$ cada elemento é um número formado pelo algarismo $1$ nas extremidades e por algarismos $0$ entre eles. Alguns desses elementos são números primos e outros são compostos. Sobre a quantidade de números compostos podemos afirmar que:
 >
@@ -174,7 +174,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count composite numbers in the set {1, 101, 1001, ..., 1000000000001}*
+*Conte os números compostos no conjunto {1, 101, 1001, ..., 1000000000001}*
 
 > In the set $\{1,\ 101,\ 1001,\ \ldots,\ 1\,000\,000\,000\,001\}$ each element is a number formed by the digit $1$ at the extremities and digits $0$ between them. Some of these elements are prime numbers and others are composite. About the quantity of composite numbers we can state that:
 > 
@@ -489,7 +489,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Rectangle with distinct integer sides whose perimeter equals area (annulled)*
+*Retângulo com lados inteiros distintos cujo perímetro é igual à área (anulado)*
 
 > As medidas dos lados de um retângulo são números inteiros distintos. Os comprimentos de tais lados para que o perímetro e a área do retângulo se exprimam pelo mesmo número são:
 >
@@ -526,7 +526,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Rectangle with distinct integer sides whose perimeter equals area (annulled)*
+*Retângulo com lados inteiros distintos cujo perímetro é igual à área (anulado)*
 
 > The measures of the sides of a rectangle are distinct integers. The lengths of these sides, such that the perimeter and the area of the rectangle are expressed by the same number, are:
 > 
@@ -607,7 +607,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest n>1 such that P_n coincides with P_1 for 35-degree arcs on a circle*
+*Menor n>1 tal que P_n coincida com P_1 para arcos de 35 graus em uma circunferência*
 
 > Os pontos $P_1, P_2, P_3, \ldots$ estão nesta ordem sobre uma circunferência e são tais que o arco que une cada ponto ao seguinte mede $35^\circ$. O menor valor de $n > 1$ tal que $P_n$ coincide com $P_1$ é:
 >
@@ -644,7 +644,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Smallest n>1 such that P_n coincides with P_1 for 35-degree arcs on a circle*
+*Menor n>1 tal que P_n coincida com P_1 para arcos de 35 graus em uma circunferência*
 
 > The points $P_1, P_2, P_3, \ldots$ are, in this order, on a circle and are such that the arc joining each point to the next measures $35^\circ$. The smallest value of $n > 1$ such that $P_n$ coincides with $P_1$ is:
 > 
@@ -666,7 +666,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Which statement is true for a 6-row 9-column board with 32 occupied cells*
+*Qual afirmação é verdadeira para um tabuleiro de 6 linhas e 9 colunas com 32 células ocupadas?*
 
 > Em um tabuleiro retangular com $6$ linhas e $9$ colunas, $32$ casas estão ocupadas. Podemos afirmar que:
 >
@@ -711,7 +711,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Which statement is true for a 6-row 9-column board with 32 occupied cells*
+*Qual afirmação é verdadeira para um tabuleiro de 6 linhas e 9 colunas com 32 células ocupadas?*
 
 > On a rectangular board with $6$ rows and $9$ columns, $32$ cells are occupied. We can state that:
 >
@@ -1150,7 +1150,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Which figure is the net of a cube showing its intersection with a plane*
+*Qual figura é a rede de um cubo que mostra sua interseção com um plano?*
 
 > Somente uma das figuras a seguir representa a planificação de um cubo na qual está destacada a sua interseção com um plano. Qual?
 >
@@ -1187,7 +1187,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Which figure is the net of a cube showing its intersection with a plane*
+*Qual figura é a rede de um cubo que mostra sua interseção com um plano?*
 
 > Only one of the following figures represents the net (planification) of a cube on which its intersection with a plane is highlighted. Which one?
 
@@ -1343,7 +1343,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*White tiles needed when 80 black tiles are used in the mosaic sequence*
+*Ladrilhos brancos necessários quando 80 ladrilhos pretos são usados na sequência do mosaico*
 
 > Com azulejos quadrados brancos e pretos todos do mesmo tamanho, construímos os seguintes mosaicos.
 >
@@ -1386,7 +1386,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*White tiles needed when 80 black tiles are used in the mosaic sequence*
+*Ladrilhos brancos necessários quando 80 ladrilhos pretos são usados na sequência do mosaico*
 
 > With white and black square tiles, all of the same size, the following mosaics are built. The rule for building these mosaics is the following: initially we form a square with $1$ white tile surrounded by black tiles; next, another square, with $4$ white tiles, also surrounded by black tiles; and so on successively. With $80$ black tiles, how many white tiles will be needed to make a sequence of mosaics like this one?
 > 

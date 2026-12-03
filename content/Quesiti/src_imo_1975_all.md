@@ -179,7 +179,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Find homogeneous two-variable polynomials with cyclic condition*
+*Trovare polinomi omogenei a due variabili con condizione ciclica*
 
 > Trovare tutti i polinomi $P$, in due variabili, con le seguenti proprietà:
 > 

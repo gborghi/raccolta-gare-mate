@@ -530,7 +530,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 2, Q4: prove pi_n <= n and find equality cases*
+*Exercice 2, Q4 : prouver que pi_n <= n et trouver les cas d'égalité*
 
 > Démontrer que pour tout entier naturel $n$, $\pi_n \le n$. Pour quel(s) entier(s) $n$ a-t-on $\pi_n = n$ ?
 
@@ -562,7 +562,7 @@ level: Olympiades Première
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Exercise 2, Q4: prove pi_n <= n and find equality cases*
+*Exercice 2, Q4 : prouver que pi_n <= n et trouver les cas d'égalité*
 
 > Exercise 2 - (4) Demonstrate that for every natural integer $n$, $\pi_n \le n$. For which integer(s) $n$ does one have $\pi_n = n$?
 
@@ -1288,7 +1288,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 3, Q5: a=5, tile grids with b=6, b=9, and b divisible by 3 with b>=6*
+*Exercice 3, Q5 : a=5, grilles de tuiles avec b=6, b=9, et b divisible par 3 avec b>=6*
 
 > 5. On suppose dans cette question que $a = 5$. On s’aidera au besoin des $16$ petits triominos qu’on disposera sur les grilles ad-hoc pour ses tests au brouillon.
 >
@@ -1326,7 +1326,7 @@ level: Olympiades Première
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Exercise 3, Q5: a=5, tile grids with b=6, b=9, and b divisible by 3 with b>=6*
+*Exercice 3, Q5 : a=5, grilles de tuiles avec b=6, b=9, et b divisible par 3 avec b>=6*
 
 > Exercise 3 - (5) One supposes here that $a = 5$. One will help oneself, if needed, with the $16$ small triominoes one has at one's disposal for tests on rough draft. (5a) Represent a convenient tiling of a grid when $b = 6$. (5b) Represent a convenient tiling of a grid when $b = 9$. (5c) One supposes $b$ divisible by $3$, $b \ge 6$. Show that one can tile a grid of size $5 \times b$.
 

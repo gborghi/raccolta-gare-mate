@@ -153,7 +153,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Type-W triangles (perpendicular medians from A and B): geometric loci, then integer-sided solutions and prime divisors of u^2-uv-v^2*
+*Triangles de type W (médianes perpendiculaires issues de A et B) : lieux géométriques, puis solutions à côtés entiers et diviseurs premiers de u^2-uv-v^2*
 
 > Dans tout l’exercice, étant donné un triangle non aplati $ABC$, on note $a$, $b$ et $c$ les longueurs respectives des côtés $BC$, $CA$ et $AB$. On dira que ce triangle est de type $\mathscr{W}$ si ses médianes issues de $A$ et de $B$ sont perpendiculaires.
 >
@@ -349,7 +349,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Type-W triangles (perpendicular medians from A and B): geometric loci, then integer-sided solutions and prime divisors of u^2-uv-v^2*
+*Triangles de type W (médianes perpendiculaires issues de A et B) : lieux géométriques, puis solutions à côtés entiers et diviseurs premiers de u^2-uv-v^2*
 
 > Throughout this exercise, given a non-degenerate triangle $ABC$, one denotes by $a$, $b$, $c$ the lengths of the sides $BC$, $CA$, $AB$ respectively. One says that a triangle is of type $\mathscr{W}$ if its medians issued from $A$ and from $B$ are perpendicular.
 > 

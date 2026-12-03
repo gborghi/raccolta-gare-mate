@@ -76,7 +76,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ratio of red painted area to unpainted white area when a painted cube is cut into 27 cubes*
+*Razão entre a área pintada de vermelho e a área branca não pintada quando um cubo pintado é cortado em 27 cubos*
 
 > Um cubo de madeira, pintado de vermelho, foi serrado em $27$ cubos menores iguais e as faces desses cubos ainda não pintadas o foram de branco. Qual é a razão entre a área da superfície total pintada em vermelho e a área da superfície total pintada de branco?
 >
@@ -114,7 +114,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Ratio of red painted area to unpainted white area when a painted cube is cut into 27 cubes*
+*Razão entre a área pintada de vermelho e a área branca não pintada quando um cubo pintado é cortado em 27 cubos*
 
 > A wooden cube, painted red, was sawn into $27$ equal smaller cubes, whose faces that were inside are still not painted (the inner faces stay white). What is the ratio between the total painted (red) area and the area of the unpainted (white) surface?
 > 
@@ -206,7 +206,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest possible N such that any two of 30, 72, N have product divisible by the third*
+*Maior N possível tal que o produto de quaisquer dois dos números 30, 72, N seja divisível pelo terceiro*
 
 > Os inteiros positivos $30$, $72$ e $N$ possuem a propriedade de que o produto de quaisquer dois é divisível pelo terceiro. Qual o menor valor possível de $N$?
 >
@@ -242,7 +242,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Largest possible N such that any two of 30, 72, N have product divisible by the third*
+*Maior N possível tal que o produto de quaisquer dois dos números 30, 72, N seja divisível pelo terceiro*
 
 > The positive integers $30$, $72$ and $N$ have the property that the product of any two of them is divisible by the third. What is the largest possible value of $N$?
 > 
@@ -663,7 +663,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Measure of angle ADE in a triangle where angle B - angle C = 50 deg, with bisector and a right angle*
+*Medida do ângulo ADE num triângulo onde ângulo B - ângulo C = 50 graus, com bissetriz e um ângulo reto*
 
 > Em um triângulo $ABC$ com $m(\widehat{ABC}) - m(\widehat{BAC}) = 50^{\circ}$, a bissetriz do ângulo $\widehat{ACB}$ intersecta o lado $AB$ em $D$. Seja $E$ o ponto do lado $AC$ tal que $m(\widehat{CDE}) = 90^{\circ}$. A medida do ângulo $\widehat{ADE}$ é:
 >
@@ -699,7 +699,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Measure of angle ADE in a triangle where angle B - angle C = 50 deg, with bisector and a right angle*
+*Medida do ângulo ADE num triângulo onde ângulo B - ângulo C = 50 graus, com bissetriz e um ângulo reto*
 
 > In a triangle $ABC$, $m(\widehat{ABC}) - m(\widehat{ACB}) = 50^\circ$, and the bisector from $A$ intersects the side $BC$ at point $D$. If $E$ is the point of side $AC$ such that $m(\widehat{CDE}) = 90^\circ$, the measure of angle $\widehat{ADE}$ is:
 > 
@@ -1448,7 +1448,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Length BE for E the intersection of the diagonals of a cyclic quadrilateral*
+*Comprimento BE, sendo E a interseção das diagonais de um quadrilátero cíclico*
 
 > Seja $ABCD$ um quadrilátero inscritível (ou seja, cujos vértices pertencem a uma circunferência) com $AB = 4$, $BC = 8\sqrt{3}$, $AC = 4\sqrt{13}$ e $AD = 2\sqrt{13}$. Sendo $E$ a interseção das diagonais $AC$ e $BD$, o comprimento do segmento $BE$ é:
 >
@@ -1484,7 +1484,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Length BE for E the intersection of the diagonals of a cyclic quadrilateral*
+*Comprimento BE, sendo E a interseção das diagonais de um quadrilátero cíclico*
 
 > Let $ABCD$ be an inscribed quadrilateral (whose vertices belong to a circumference) with $AB = 4$, $BC = 8\sqrt{3}$, $AC = 4\sqrt{13}$ and $AD = 2\sqrt{13}$. Being $E$ the intersection of the diagonals $AC$ and $BD$, the length of the segment $BE$ is:
 > 

@@ -87,7 +87,7 @@ level: squadre
 <div class="qlang-switch" data-default="it"></div>
 
 
-*successione di interi*
+*sequence of integers*
 
 > **Anna scolara distratta** — 55 punti
 > 
@@ -104,7 +104,7 @@ level: squadre
 <div class="qlang-split" data-lang="en"></div>
 
 
-*successione di interi*
+*sequence of integers*
 
 > **Anna, a distracted student** — 55 points
 >

@@ -15,7 +15,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Remarkable families of functions on [0,+inf): show the set of polynomial functions is contained in / characterized by sets closed under sum, composition, difference and product (properties P1-P6).*
+*Familles remarquables de fonctions sur [0,+inf) : montrer que l'ensemble des fonctions polynomiales est contenu dans / caractérisé par des ensembles stables par somme, composition, différence et produit (propriétés P1-P6).*
 
 > On note $\mathscr{P}$ l’ensemble des fonctions définies sur $[0,+\infty[$ et à valeurs dans $[0,+\infty[$.
 >
@@ -128,7 +128,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Remarkable families of functions on [0,+inf): show the set of polynomial functions is contained in / characterized by sets closed under sum, composition, difference and product (properties P1-P6).*
+*Familles remarquables de fonctions sur [0,+inf) : montrer que l'ensemble des fonctions polynomiales est contenu dans / caractérisé par des ensembles stables par somme, composition, différence et produit (propriétés P1-P6).*
 
 > We denote by $\mathscr{P}$ the set of functions defined on $[0,+\infty[$ with values in $[0,+\infty[$. For $f$ and $g$ in $\mathscr{P}$, one defines the function $h = f \circ g$ by setting, for every real number $x \ge 0$:
 > $$h(x) = f(g(x)).$$
@@ -192,7 +192,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Jovial numbers: integers p that admit a strictly increasing sequence of integers >=2 ending at p whose reciprocals sum to 1; examples, two integer sequences, and an optimal upper bound for jovial numbers of fixed order proved by induction.*
+*Nombres joviaux : entiers p admettant une suite strictement croissante d'entiers >=2 se terminant en p, dont les inverses somment à 1 ; exemples, deux suites d'entiers, et une borne supérieure optimale pour les nombres joviaux d'ordre fixé, démontrée par récurrence.*
 
 > Soient $n$ et $p$ deux entiers tels que $p \geqslant 2$ et $n \geqslant 1$. On dit que $p$ est jovial d’ordre $n$ s’il existe des entiers $a_1, \ldots, a_n$ tels que :
 > $$2 \leqslant a_1 < a_2 < \cdots < a_n, \quad a_n = p \quad \text{et} \quad \frac{1}{a_1} + \cdots + \frac{1}{a_n} = 1.$$
@@ -321,7 +321,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Jovial numbers: integers p that admit a strictly increasing sequence of integers >=2 ending at p whose reciprocals sum to 1; examples, two integer sequences, and an optimal upper bound for jovial numbers of fixed order proved by induction.*
+*Nombres joviaux : entiers p admettant une suite strictement croissante d'entiers >=2 se terminant en p, dont les inverses somment à 1 ; exemples, deux suites d'entiers, et une borne supérieure optimale pour les nombres joviaux d'ordre fixé, démontrée par récurrence.*
 
 > A natural integer $p \ge 2$ is said to be $\textit{jovial of order } k$ if there exist integers $a_1, \ldots, a_k$ such that:
 > $$2 \le a_1 < a_2 < \cdots < a_k, \qquad a_k = p \quad \text{and} \quad \frac{1}{a_1} + \cdots + \frac{1}{a_k} = 1.$$

@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove every positive integer is 'gaudy' (has multiple starting with 2008)*
+*Prove que todo número inteiro positivo é 'gaudy' (tem múltiplos que começam com 2008).*
 
 > Vamos chamar de garboso o número que possui um múltiplo cujas quatro primeiras casas de sua representação decimal são $2008$. Por exemplo, $7$ é garboso pois $200858$ é múltiplo de $7$ e começa com $2008$. Observe que $200858 = 28694 \times 7$. Mostre que todos os inteiros positivos são garbosos.
 
@@ -43,7 +43,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Prove every positive integer is 'gaudy' (has multiple starting with 2008)*
+*Prove que todo número inteiro positivo é 'gaudy' (tem múltiplos que começam com 2008).*
 
 > We call a positive integer *gaudy* if it has a multiple whose first four decimal digits are $2008$. For example, $7$ is gaudy because $200858$ is a multiple of $7$ and begins with $2008$ (note that $200858 = 28694 \times 7$). Prove that every positive integer is gaudy.
 

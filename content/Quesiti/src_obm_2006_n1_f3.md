@@ -90,7 +90,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Cryptarithmetic addition: find value of each symbol*
+*Adição criptaritmética: encontre o valor de cada símbolo*
 
 > Na adição abaixo, cada símbolo representa um único algarismo e símbolos diferentes representam algarismos diferentes.
 >
@@ -126,7 +126,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Cryptarithmetic addition: find value of each symbol*
+*Adição criptaritmética: encontre o valor de cada símbolo*
 
 > In the addition below, each symbol represents a unique digit and different symbols represent different digits.
 > 
@@ -147,7 +147,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Dartboard scoring: count distinct scores with 2 arrows, then participants with 3 arrows*
+*Pontuação no alvo de dardos: conte as pontuações distintas com 2 flechas e depois os participantes com 3 flechas.*
 
 > Um atirador lança flechas no alvo representado ao lado. Os números indicam a pontuação obtida em cada região atingida pela flecha (se a flecha acertar exatamente uma linha, a pontuação é a menor das duas regiões). Note que a região fora do retângulo não rende pontos.
 >
@@ -187,7 +187,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Dartboard scoring: count distinct scores with 2 arrows, then participants with 3 arrows*
+*Pontuação no alvo de dardos: conte as pontuações distintas com 2 flechas e depois os participantes com 3 flechas.*
 
 > An archer shoots arrows at the target shown on the right. The numbers indicate the score obtained in each region hit by an arrow (if the arrow hits a line exactly, the score is the lesser of the two adjacent regions). Note that the rectangle region scores $0$ points.
 > 

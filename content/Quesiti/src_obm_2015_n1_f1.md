@@ -86,7 +86,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Time to cut a log into 9 pieces given cost of 5 cuts*
+*Hora de cortar um tronco em 9 pedaços, dado o custo de 5 cortes*
 
 > Para cortar um tronco reto de eucalipto em 6 partes, o madeireiro Josué faz 5 cortes. Ele leva meia hora para fazer os cortes, que são feitos sempre da mesma maneira. Quanto tempo Josué levará para cortar outro tronco igual em 9 pedaços?
 >
@@ -129,7 +129,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Time to cut a log into 9 pieces given cost of 5 cuts*
+*Hora de cortar um tronco em 9 pedaços, dado o custo de 5 cortes*
 
 > To cut a straight eucalyptus trunk into 6 parts, the woodsman Josué makes 5 cuts. He takes half an hour to make these cuts, which are always made in the same way. How long will Josué take to cut another identical trunk into 9 pieces?
 >
@@ -225,7 +225,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find value of a purchase given a change error*
+*Encontre o valor de uma compra dado um erro no troco*
 
 > Joana fez uma compra e, na hora de pagar, deu uma nota de 50 reais. O caixa reclamou, dizendo que o dinheiro não dava. Ela deu mais uma nota de 50 e o caixa deu um troco de 27 reais. Então Joana reclamou, corretamente, que ainda faltavam 9 reais de troco. Qual era o valor da compra?
 >
@@ -270,7 +270,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find value of a purchase given a change error*
+*Encontre o valor de uma compra dado um erro no troco*
 
 > Joana went to a store, chose a product and gave the cashier a single banknote, telling the cashier no change was owed. She then realised the note was either a 50-real note or a 20-real note. The cashier gave back 27 reais. Joana correctly claimed she had been given 9 reais less change than she should have. What was the value of the purchase?
 >
@@ -654,7 +654,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find cinema ticket price given equal total expenses*
+*Determine o preço do ingresso de cinema, sabendo que as despesas totais são iguais.*
 
 > Carlos e seus dois amigos, Danilo e Edson, foram ao cinema. Carlos pagou a entrada de todos, Danilo pagou a pipoca e o suco para todos e Edson pagou o estacionamento do carro. Para acertar as contas, Danilo e Edson pagaram R\$ 8,00 e R\$ 14,00, respectivamente, para Carlos, pois a despesa total de cada um foi de R\$ 32,00. Qual era o preço da entrada no cinema?
 >
@@ -696,7 +696,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find cinema ticket price given equal total expenses*
+*Determine o preço do ingresso de cinema, sabendo que as despesas totais são iguais.*
 
 > Carlos and his friends, Danilo and Edson, went to the cinema. Carlos paid the entrance tickets for everyone, Danilo paid for the popcorn and Edson paid for the car parking. To settle the accounts, Danilo paid Carlos R\$8.00 and Edson paid Carlos R\$14.00, so that the total expense of each one came to R\$32.00. What was the price of one cinema ticket?
 >

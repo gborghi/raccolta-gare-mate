@@ -111,7 +111,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find angle EGB in rectangle given angle FAE = 20°*
+*Determine o ângulo EGB no retângulo, sabendo que o ângulo FAE = 20°.*
 
 > No retângulo $ABCD$, $E$ é o ponto médio do lado $BC$ e $F$ é o ponto médio do lado $CD$. A interseção de $DE$ com $FB$ é $G$.
 >
@@ -145,7 +145,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find angle EGB in rectangle given angle FAE = 20°*
+*Determine o ângulo EGB no retângulo, sabendo que o ângulo FAE = 20°.*
 
 > In rectangle $ABCD$, $E$ is the midpoint of side $BC$ and $F$ is the midpoint of side $CD$. $G$ is the intersection of diagonal $DE$ with segment $FB$.
 > 
@@ -166,7 +166,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find side of square I in rectangle divided into 9 squares with square A having side 1*
+*Encontre o lado do quadrado I no retângulo dividido em 9 quadrados, sendo que o quadrado A tem lado 1.*
 
 > O retângulo ao lado está dividido em 9 quadrados, $A$, $B$, $C$, $D$, $E$, $F$, $G$, $H$ e $I$. O quadrado $A$ tem lado $1$.
 >
@@ -200,7 +200,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find side of square I in rectangle divided into 9 squares with square A having side 1*
+*Encontre o lado do quadrado I no retângulo dividido em 9 quadrados, sendo que o quadrado A tem lado 1.*
 
 > A rectangle is divided into 9 squares $A, B, C, D, E, F, G, H, I$ (arranged as shown). Square $A$ has side length $1$.
 > 

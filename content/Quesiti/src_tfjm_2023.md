@@ -15,7 +15,7 @@ level: TFJM²
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Largest axis-aligned square stamp that fits inside a package of given shape, then total area with two disjoint stamps*
+*Plus grand timbre carré aligné sur les axes pouvant tenir à l'intérieur d'un colis de forme donnée, puis aire totale avec deux timbres disjoints*
 
 > 1. Philatélie
 >
@@ -85,7 +85,7 @@ level: TFJM²
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Largest axis-aligned square stamp that fits inside a package of given shape, then total area with two disjoint stamps*
+*Plus grand timbre carré aligné sur les axes pouvant tenir à l'intérieur d'un colis de forme donnée, puis aire totale avec deux timbres disjoints*
 
 > Philately. Roman is a not-quite-ordinary stamp collector: he does not collect stamps, but ink stamps (tampons). When given a package of a certain shape, he looks for the largest ink stamp to apply to it. The package is laid flat with a fixed orientation, and the ink stamps are squares whose sides are parallel to the axes of a fixed orthogonal coordinate frame.\n\n1. What is the largest possible ink stamp if the package is:\n   - A rectangle of sides $a$ and $b$ (with $a \\neq b$), whose sides are parallel to the axes?\n   - A disk of radius $r$?\n   - An isosceles right triangle whose legs (the sides of the right angle), of length $a$, are parallel to the axes?\n\n2. We now suppose that the package is a convex polygon, that is, a polygon all of whose interior angles measure strictly between $0^\\circ$ and $180^\\circ$. Roman looks at the number of ways (potentially infinite) of placing the ink stamp of maximal size on the package. Which are the possible numbers of ways?\n\nAfter reflection, Roman tells himself a package would carry more ink stamps if he could place 2 ink stamps rather than one; he then seeks to maximize their total size. The 2 ink stamps must be placed inside the package, must be axis-aligned squares, and must not overlap (they may nonetheless touch, having only points in common). Denote by $A_p$ the largest area Roman can obtain if he first applies one ink stamp of maximal size, then a second one in the space that remains; and by $A_{\\text{dis}}$ the largest total area he can obtain if he can place the two ink stamps as he wishes, provided they are disjoint.\n\n3. Do we always have $A_p = A_{\\text{dis}}$? If not, what can the ratio $A_{\\text{dis}}/A_p$ be worth?\n\n4. What can $A_{\\text{dis}}$ be worth if the package is:\n   - A rectangle of sides $a$ and $b$ (with $a \\neq b$), whose sides are parallel to the axes?\n   - A disk of radius $r$?\n   - An isosceles right triangle whose legs, of length $a$, are parallel to the axes?\n\n5. We now suppose the package is a convex polygon. Find, as a function of the number of sides of the polygon, the possible values for the ratio $A_{\\text{dis}}/A_p$.\n\n6. We now realize that the ink stamps do not reproduce well if they touch, so Roman now imposes that the union of two ink stamps of arbitrary sizes, when he places them, must not be superposable (the two ink stamps no longer count as the same shuffle, i.e. must not overlap nor touch in a segment). What can $A_{\\text{dis}}$ be worth if the package is:\n   - A rectangle of sides $a$ and $b$ (with $a \\neq b$), whose sides are parallel to the axes?\n   - A disk of radius $r$?\n   - An isosceles right triangle whose legs, of length $a$, are parallel to the axes?\n\n7. Redo the problem if the ink stamps can no longer be required to be axis-aligned. In particular, find the package shapes that allow Roman to place 2 ink stamps whose total area increases as much as possible.\n\n8. Propose and study other lines of research.
 
@@ -106,7 +106,7 @@ level: TFJM²
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Counting orientations of rivers between villages with assigned altitudes so water flows downhill; functions n_k(P) on graph families*
+*Comptage des orientations des rivières entre villages aux altitudes assignées, de sorte que l'eau s'écoule vers le bas ; fonctions n_k(P) sur les familles de graphes*
 
 > 2. La montagne aux ruisseaux
 >
@@ -183,7 +183,7 @@ level: TFJM²
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Counting orientations of rivers between villages with assigned altitudes so water flows downhill; functions n_k(P) on graph families*
+*Comptage des orientations des rivières entre villages aux altitudes assignées, de sorte que l'eau s'écoule vers le bas ; fonctions n_k(P) sur les familles de graphes*
 
 > The mountain of streams. Olympe is an apprentice landscape designer. She has been entrusted with building a mountain, on which she installs villages. Rivers connect the villages two by two, and we always assume there is at least 1 village. There can be at most one river between two villages.\n\nOlympe wants each village at a different altitude and assigns to the $v$ villages the altitudes $1\\text{km}, 2\\text{km}, \\dots, v\\text{km}$. An orientation of the rivers is a choice, for each river, of a flow direction. For a given orientation, an assignment of altitudes to the villages is valid if for every river the water flows from the higher village to the lower one (downhill). For $k \\in \\mathbb{N}$, $n_k(P)$ denotes the number of orientations of the rivers of $P$ such that there are exactly $k$ valid ways of assigning altitudes. For example, $n_0(P)$ is the number of orientations for which there is no valid altitude assignment.\n\n1. Given a plan $P$ with $v$ villages and $r$ rivers, how many orientations of the rivers exist?\n\n2. Which are the plans $P$ that Olympe can receive such that $n_0(P) = n$ for:\n   a) $n = 0$?\n   b) $n = 1$?\n   c) $n = 2$?\n   d) $n = 4$?\n   e) $n = 6$?\n\n3. For which integers $n \\geqslant 0$ does there exist a plan $P$ such that $n_0(P) = n$?\n\nFor $v \\in \\mathbb{N}^*$, we define different plans of $v$ villages: the cycle $C_v$, the grid $Q_v$ (only for $v$ even), the complete plan $K_v$, the star $E_v$ and the line $L_v$ (see figure 4).\n\n4. Compute $n_1(P)$ in the following cases:\n   a) $P$ is the cycle $C_v$.\n   b) $P$ is the grid $Q_v$.\n\n5. For which integers $n \\geqslant 0$ does there exist a plan $P$ such that $n_1(P) = n$?\n\n6. Compute $n_k(P)$ for all $k \\in \\mathbb{N}$ in the following cases:\n   a) $P$ is the complete plan $K_v$.\n   b) $P$ is the star $E_v$.\n   c) $P$ is the line $L_v$.\n\n7. Characterize the pairs of integers $(k, n)$ such that there exists a plan $P$ satisfying $n_k(P) = n$.\n\n8. Propose and study other lines of research.
 
@@ -409,7 +409,7 @@ level: TFJM²
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Sets of points/polygons with all integer-degree angles; maxima under convexity, concyclicity, collinearity, and two-line constraints*
+*Ensembles de points/polygones ayant tous des angles de degré entier ; maxima sous convexité, concyclicité, colinéarité et contraintes à deux droites*
 
 > Angles entiers
 >
@@ -464,7 +464,7 @@ level: TFJM²
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sets of points/polygons with all integer-degree angles; maxima under convexity, concyclicity, collinearity, and two-line constraints*
+*Ensembles de points/polygones ayant tous des angles de degré entier ; maxima sous convexité, concyclicité, colinéarité et contraintes à deux droites*
 
 > Integer angles (Angles entiers). To pass the time, Emmanuel amuses himself drawing geometric figures. But when he draws arbitrary figures, he cannot always measure the angles with a protractor. It is annoying when he reports an angle that is not an integer number of degrees, that is, not in $\\{0^\\circ, 1^\\circ, \\dots, 360^\\circ\\}$. He says that a set of points of the plane has integer angles (aux angles entiers) if for any three distinct points of the set, whether aligned or not, the triangle they form (possibly flattened) has three integer angles.\n\n1. For which $n \\geqslant 3$ does the regular $n$-gon have integer angles?\n\nA polygon is said convex if its interior angles measure strictly between $0^\\circ$ and $180^\\circ$.\n\n2. What is the maximal $n$ such that there exists a convex $n$-gon with integer angles? And imposing that the polygon be not regular?\n\n3. Redo the preceding question imposing this:\n   a) Four points are never on the same circle.\n   b) Four points are never simultaneously on the same circle.\n\n4. We now impose that the points form a convex polygon. What is the maximal number of points forming a set with integer angles? Same question imposing at the same time that no three points are aligned and that no more than three points are on the same circle.\n\n5. Emmanuel now traces two distinct parallel lines and imposes that each point be on one of the two lines. What is the maximal number of points forming a set with integer angles under this constraint? Same question imposing moreover that there be just as many points on each line.\n\n6. Emmanuel now traces two lines forming an integer angle $\\theta$ instead of two parallel lines. Redo the preceding question as a function of $\\theta$.\n\n7. Redo the previous question if Emmanuel's protractor is not graduated in degrees but in grades (a full turn being $400$ grades).\n\n8. Propose and study other lines of research.
 

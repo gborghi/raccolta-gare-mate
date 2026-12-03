@@ -1065,7 +1065,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest integer perimeter of a triangle with one side 5√3/2*
+*Menor perímetro inteiro de um triângulo com um lado igual a 5√3/2*
 
 > Qual o menor perímetro inteiro possível de um triângulo que possui um dos lados com medida igual a $\dfrac{5\sqrt{3}}{2}$?
 >
@@ -1098,7 +1098,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Smallest integer perimeter of a triangle with one side 5√3/2*
+*Menor perímetro inteiro de um triângulo com um lado igual a 5√3/2*
 
 > What is the smallest possible integer perimeter of a triangle that has one of its sides with measure equal to $\dfrac{5\sqrt{3}}{2}$?
 > 
@@ -1224,7 +1224,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Billiard ball on 3x6 table, distance from P where it hits PQ*
+*Bola de bilhar em mesa 3x6, distância a partir de P, onde ela atinge PQ*
 
 > Uma mesa de bilhar tem dimensões de $3$ metros por $6$ metros e tem caçapas nos seus quatro cantos $P$, $Q$, $R$ e $S$. Quando uma bola bate na borda da mesa, sua trajetória forma um ângulo igual ao que a trajetória anterior formava.
 >
@@ -1260,7 +1260,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Billiard ball on 3x6 table, distance from P where it hits PQ*
+*Bola de bilhar em mesa 3x6, distância a partir de P, onde ela atinge PQ*
 
 > A billiard table has dimensions of $3$ meters by $6$ meters and has pockets at its four corners $P, Q, R$ and $S$. When a ball hits the edge of the table, its trajectory forms an angle equal to the one the previous trajectory formed. A ball, initially at $1$ meter from pocket $P$, is hit from side $SP$ in the direction of side $PQ$, as the figure shows. At how many meters from $P$ does the ball hit side $PQ$ if the ball falls into pocket $S$ after two bounces off the edge of the table?
 > 

@@ -176,7 +176,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Table tennis series; count matches between Adriano and Bruno*
+*Série de tênis de mesa; conte as partidas entre Adriano e Bruno*
 
 > Adriano, Bruno e Carlos disputaram uma série de partidas de tênis de mesa. Cada vez que um jogador perdia, era substituído pelo que estava a esperar. A primeira partida foi disputada por Adriano e Bruno. Sabe-se que Adriano venceu $12$ partidas e Bruno $21$. Quantas vezes Adriano e Bruno se enfrentaram?
 
@@ -204,7 +204,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Table tennis series; count matches between Adriano and Bruno*
+*Série de tênis de mesa; conte as partidas entre Adriano e Bruno*
 
 > Adriano, Bruno and Carlos played a series of table tennis matches. Each time a player lost, he was replaced by the player who had been waiting. The first match was disputed by Adriano and Bruno. It is known that Adriano won $12$ matches and Bruno won $21$ matches. How many times did Adriano and Bruno face each other?
 

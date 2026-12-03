@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Fraction of a number equals 1/5; find 4/5 of the number*
+*A fração de um número é igual a 1/5; encontre 4/5 do número.*
 
 > Se $\frac{1}{8}$ de um número é $\frac{1}{5}$, quanto vale $\frac{4}{5}$ desse número?
 >
@@ -46,7 +46,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Fraction of a number equals 1/5; find 4/5 of the number*
+*A fração de um número é igual a 1/5; encontre 4/5 do número.*
 
 > If $\frac{1}{8}$ of a number is $\frac{1}{5}$, how much is $\frac{4}{5}$ of that number?
 > 
@@ -65,7 +65,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Regular hexagon from toothpicks; hexagon with 4x area needs how many toothpicks*
+*Hexágono regular feito com palitos; quantos palitos são necessários para um hexágono com área 4x?*
 
 > Usando palitos de fósforos, podemos construir um hexágono regular, formado por seis triângulos equiláteros unitários, como mostra a figura. Juntando mais palitos a esse hexágono, queremos obter outro hexágono regular com o quádruplo da área, também formado por triângulos equiláteros unitários. Quantos palitos deverão ser acrescentados?
 >
@@ -102,7 +102,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Regular hexagon from toothpicks; hexagon with 4x area needs how many toothpicks*
+*Hexágono regular feito com palitos; quantos palitos são necessários para um hexágono com área 4x?*
 
 > Using toothpicks as matches, one can build a regular hexagon formed by six equilateral triangles, as shown in the figure. Wishing to build another regular hexagon whose area is four times the area of the first hexagon, also formed by unit equilateral triangles, how many toothpicks will be needed?
 > 
@@ -230,7 +230,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Neighborhood map: count houses reachable traversing each street at most once*
+*Mapa do bairro: conte as casas alcançáveis percorrendo cada rua no máximo uma vez*
 
 > A figura ao lado é o mapa de um bairro: os pontos $A$, $B$, $C$ e $D$ são as casas e os segmentos são as ruas. De quantas casas é possível fazer um caminho que passa exatamente uma vez por cada uma das ruas? É permitido passar mais de uma vez por uma mesma casa.
 >
@@ -267,7 +267,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Neighborhood map: count houses reachable traversing each street at most once*
+*Mapa do bairro: conte as casas alcançáveis percorrendo cada rua no máximo uma vez*
 
 > The figure shows a neighborhood map; points $A$, $B$, $C$, $D$ are houses and the segments are streets. How many houses is it possible to start from and pass through each street at most once?
 > 
@@ -342,7 +342,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count 3-digit numbers each of whose digits exceeds corresponding digit of 314*
+*Conte os números de 3 algarismos em que cada algarismo é maior que o algarismo correspondente de 314.*
 
 > Um número natural $A$ de três algarismos detona um número natural $B$ de três algarismos se cada algarismo de $A$ é maior do que o algarismo correspondente de $B$. Por exemplo, $876$ detona $345$; porém, $651$ não detona $542$ pois $1 < 2$. Quantos números de três algarismos detonam $314$?
 >
@@ -375,7 +375,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count 3-digit numbers each of whose digits exceeds corresponding digit of 314*
+*Conte os números de 3 algarismos em que cada algarismo é maior que o algarismo correspondente de 314.*
 
 > A natural number $A$ with three digits *detonates* a natural number $B$ with three digits if each digit of $A$ is strictly greater than the corresponding digit of $B$. For example, $876$ detonates $345$; $876$ does not detonate $651$, nor does any number with fewer than three digits. How many three-digit numbers detonate $314$?
 > 
@@ -960,7 +960,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*18 students, 6 questions; each gets 4 right; each question correct same times; find m*
+*18 alunos, 6 perguntas; cada um acerta 4; cada pergunta é acertada o mesmo número de vezes; ache m*
 
 > O professor Piraldo aplicou uma prova de $6$ questões para $18$ estudantes. Cada questão vale $0$ ou $1$ ponto; não há pontuações parciais. Após a prova, Piraldo elaborou uma tabela como a seguinte para organizar as notas, em que cada linha representa um estudante e cada coluna representa uma questão.
 >
@@ -1010,7 +1010,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*18 students, 6 questions; each gets 4 right; each question correct same times; find m*
+*18 alunos, 6 perguntas; cada um acerta 4; cada pergunta é acertada o mesmo número de vezes; ache m*
 
 > Professor Piraldo gave a test of $6$ questions worth $0$ or $1$ point each, with no partial credit, to $18$ students. After the test, Piraldo made a table where each row represents a student and each column represents a question. The table (showing 3 of the 18 students) is:
 > 
@@ -1144,7 +1144,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two circles drawn on grid of 2cm squares; find minimum distance between them*
+*Dois círculos desenhados numa grade de quadrados de 2 cm; determine a distância mínima entre eles.*
 
 > Em uma folha quadriculada em que cada quadrado tem lado $2\,\mathrm{cm}$, são desenhados dois círculos como na figura ao lado. A distância mínima entre os dois círculos mede:
 >
@@ -1179,7 +1179,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Two circles drawn on grid of 2cm squares; find minimum distance between them*
+*Dois círculos desenhados numa grade de quadrados de 2 cm; determine a distância mínima entre eles.*
 
 > On a sheet of squared paper where each square has side $2$ cm, two circles are drawn as shown in the figure. The minimum distance between the two circles is:
 > 
@@ -1307,7 +1307,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Integers 0≤x≤y≤z≤u≤v≤t with w=2(x+y+z), t=u+v+2, w=9; find t*
+*Inteiros 0≤x≤y≤z≤u≤v≤t com w=2(x+y+z), t=u+v+2, w=9; ache t*
 
 > Os inteiros $0 < x < y < z < w < t$ são tais que $w = z(x + y)$ e $t = w(y + z)$. Sendo $w = 9$, então $t$ é igual a
 >
@@ -1340,7 +1340,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Integers 0≤x≤y≤z≤u≤v≤t with w=2(x+y+z), t=u+v+2, w=9; find t*
+*Inteiros 0≤x≤y≤z≤u≤v≤t com w=2(x+y+z), t=u+v+2, w=9; ache t*
 
 > The integers $0 \le x \le y \le z \le u \le v \le t$ satisfy $w = 2(x + y + z)$ and $t = u + v + 2$. If $w = 9$, then $t$ equals:
 > 
@@ -1360,7 +1360,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Stacked cubes: identify which front view is impossible given left and front views*
+*Cubos empilhados: identifique qual vista frontal é impossível, dadas as vistas lateral esquerda e frontal*
 
 > Alguns cubos foram empilhados formando um bloco. As figuras ao lado representam a vista da esquerda e da frente desse bloco. Olhando o bloco de cima, qual das figuras a seguir não pode ser vista?
 >
@@ -1395,7 +1395,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Stacked cubes: identify which front view is impossible given left and front views*
+*Cubos empilhados: identifique qual vista frontal é impossível, dadas as vistas lateral esquerda e frontal*
 
 > Some cubes are stacked to form a block. The figures on the left show the view from the left side and the view from the front. Which of the following figures **cannot** be the view from the front?
 > 

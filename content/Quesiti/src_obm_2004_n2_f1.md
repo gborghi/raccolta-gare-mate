@@ -507,7 +507,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count positive integers m making 2004/(m^2-2) a positive integer*
+*Conte o número de inteiros positivos m tais que 2004/(m^2-2) seja um inteiro positivo.*
 
 > Para quantos inteiros positivos $m$ o número $\dfrac{2004}{m^2 - 2}$ é um inteiro positivo?
 >
@@ -540,7 +540,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count positive integers m making 2004/(m^2-2) a positive integer*
+*Conte o número de inteiros positivos m tais que 2004/(m^2-2) seja um inteiro positivo.*
 
 > For how many positive integers $m$ is the number $\dfrac{2004}{m^2 - 2}$ a positive integer?
 > 
@@ -833,7 +833,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Which of five garden plans has the greatest total fence length*
+*Qual dos cinco planos de jardim tem o maior comprimento total da cerca?*
 
 > Um arquiteto apresenta ao seu cliente cinco plantas diferentes para o projeto de ajardinamento de um terreno retangular, onde as linhas cheias representam a cerca que deve ser construída para proteger as flores. As regiões claras são todas retangulares e o tipo de cerca é o mesmo em todos os casos. Em qual dos projetos o custo da construção da cerca será maior?
 >
@@ -867,7 +867,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Which of five garden plans has the greatest total fence length*
+*Qual dos cinco planos de jardim tem o maior comprimento total da cerca?*
 
 > An architect presents to his client five different plans for the project of landscaping a rectangular plot, where the solid lines represent the fence that must be built to protect the flowers. The shaded regions are the rectangular flower beds and the type of fence is the same in all cases. In which of these projects will the cost of building the fence be greatest?
 > 
@@ -941,7 +941,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Which two paper pieces fold into a cube*
+*Quais duas folhas de papel dobram-se formando um cubo?*
 
 > Um cubo pode ser construído, a partir dos dois pedaços de papelão apresentados em uma das alternativas a seguir, bastando apenas dobrar nas linhas tracejadas e unir nas linhas contínuas. Esses dois pedaços são:
 >
@@ -975,7 +975,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Which two paper pieces fold into a cube*
+*Quais duas folhas de papel dobram-se formando um cubo?*
 
 > A cube can be built, from two of the paper pieces presented in one of the alternatives below, only by folding along the dashed lines and joining along the solid lines. These two pieces are:
 > 
@@ -1046,7 +1046,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Logical deduction: which box holds the coin from ordering clues*
+*Dedução lógica: qual caixa contém a moeda a partir das pistas da ordem*
 
 > Sobre uma mesa estão três caixas e três objetos, cada um em uma caixa diferente: uma moeda, um grampo e uma borracha. Sabe-se que
 >
@@ -1092,7 +1092,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Logical deduction: which box holds the coin from ordering clues*
+*Dedução lógica: qual caixa contém a moeda a partir das pistas da ordem*
 
 > On a table there are three boxes and three objects, each one in a different box: a coin, a staple, and an eraser. It is known that:
 > - The green box is to the left of the blue box;
@@ -1281,7 +1281,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Time the assistant stops so as to match the artisan's bracelet output*
+*O tempo em que o assistente para para igualar a produção de braceletes do artesão*
 
 > Um artesão começa a trabalhar às 8h e produz 6 braceletes a cada vinte minutos; seu auxiliar começa a trabalhar uma hora depois e produz 8 braceletes do mesmo tipo a cada meia hora. O artesão pára de trabalhar às 12h mas avisa ao seu auxiliar que este deverá continuar trabalhando até produzir o mesmo que ele. A que horas o auxiliar irá parar?
 >
@@ -1314,7 +1314,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Time the assistant stops so as to match the artisan's bracelet output*
+*O tempo em que o assistente para para igualar a produção de braceletes do artesão*
 
 > An artisan starts working at 8 h and produces 6 bracelets every twenty minutes; his assistant starts working one hour later and produces 8 bracelets of the same type every half hour. The artisan stops working at 12 h but warns his assistant that he must continue working until he produces the same amount as the artisan. At what time will the assistant stop?
 > 
@@ -1334,7 +1334,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count six-digit numbers with two 1's that display as 2004 when 1-key is broken*
+*Conte os números de seis dígitos com dois 1's que são exibidos como 2004 quando a tecla 1 está quebrada.*
 
 > Esmeralda, a digitadora, tentou digitar um número de seis algarismos, mas os dois algarismos 1 não apareceram (a tecla devia estar com defeito). O que apareceu foi 2004. Quantos são os números de seis algarismos que ela pode ter tentado digitar?
 >
@@ -1367,7 +1367,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count six-digit numbers with two 1's that display as 2004 when 1-key is broken*
+*Conte os números de seis dígitos com dois 1's que são exibidos como 2004 quando a tecla 1 está quebrada.*
 
 > Esmeralda, the typist, tried to type a six-digit number, but the two digits 1 did not appear (the key was defective). What appeared was 2004. How many six-digit numbers could she have tried to type?
 > 

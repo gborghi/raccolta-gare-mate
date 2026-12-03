@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Erase even numbers from 1 to 2011; count remaining and count those written only with digits 0 and 1.*
+*Apague os números pares de 1 a 2011; conte os que restam e conte os que são escritos apenas com os dígitos 0 e 1.*
 
 > Esmeralda escreveu no quadro negro a sequência de todos os números inteiros de $1$ a $2011$. Em seguida, apagou todos os números pares da lista.
 >
@@ -51,7 +51,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Erase even numbers from 1 to 2011; count remaining and count those written only with digits 0 and 1.*
+*Apague os números pares de 1 a 2011; conte os que restam e conte os que são escritos apenas com os dígitos 0 e 1.*
 
 > Esmeralda wrote on the blackboard the sequence of all the integers from $1$ to $2011$. Then she erased all the even numbers in the list.
 > 
@@ -245,7 +245,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*On a 3x3 board fill 1 to 9 so that of the 8 sums (3 rows, 3 columns, 2 diagonals) exactly 3 are multiples of 3; and decide whether none can be a multiple of 3.*
+*Num tabuleiro 3x3, preencha com os números de 1 a 9 de modo que, das 8 somas (3 linhas, 3 colunas, 2 diagonais), exatamente 3 sejam múltiplos de 3; e decida se nenhuma delas pode ser múltiplo de 3.*
 
 > Num tabuleiro $3 \times 3$ escrevemos os números de $1$ a $9$, um em cada casa. Em seguida, achamos a soma dos números de cada linha, de cada coluna e de cada diagonal e contamos o número de somas que são múltiplos de três. Por exemplo, no tabuleiro ao lado as $8$ somas (as três linhas, as três colunas e as duas diagonais) são números múltiplos de $3$.
 >
@@ -281,7 +281,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*On a 3x3 board fill 1 to 9 so that of the 8 sums (3 rows, 3 columns, 2 diagonals) exactly 3 are multiples of 3; and decide whether none can be a multiple of 3.*
+*Num tabuleiro 3x3, preencha com os números de 1 a 9 de modo que, das 8 somas (3 linhas, 3 colunas, 2 diagonais), exatamente 3 sejam múltiplos de 3; e decida se nenhuma delas pode ser múltiplo de 3.*
 
 > On a $3 \times 3$ board we write the numbers from $1$ to $9$, one in each cell. In this way we form $8$ sums, of the three numbers in each row, in each column and in each of the two diagonals, and we count how many of these sums are multiples of $3$. For example, in the board on the side a tabuleiro is shown in which there are exactly $3$ sums that are multiples of $3$ (the three sums that are multiples of $3$ being indicated).
 > 

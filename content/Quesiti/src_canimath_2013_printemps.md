@@ -15,7 +15,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Rhombus with special point K on CD, prove A, K, P collinear*
+*Losange avec le point spécial K sur CD, prouver que A, K, P sont colinéaires*
 
 > Soit $ABCD$ un losange. Soit $K$ un point de la droite $(CD)$, autre que $C$ et $D$, tel que $AD = BK$. Soit $P$ le point d’intersection de la droite $(BD)$ avec la médiatrice de $[BC]$. Prouver que les points $A$, $K$ et $P$ sont alignés.
 
@@ -42,7 +42,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Rhombus with special point K on CD, prove A, K, P collinear*
+*Losange avec le point spécial K sur CD, prouver que A, K, P sont colinéaires*
 
 > Let $ABCD$ be a rhombus. Let $K$ be a point on line $(CD)$, other than $C$ and $D$, such that $AD = BK$. Let $P$ be the intersection point of line $(BD)$ with the perpendicular bisector of segment $[BC]$. Prove that points $A$, $K$, and $P$ are collinear.
 

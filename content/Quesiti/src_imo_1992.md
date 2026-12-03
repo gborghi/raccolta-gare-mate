@@ -135,7 +135,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Find locus of P with incircle tangent and midpoint condition*
+*Trovare il luogo geometrico di P con condizione di tangenza del cerchio inscritto e condizione del punto medio*
 
 > Nel piano sia $C$ un cerchio, $l$ una retta tangente al cerchio $C$, e $M$ un punto su $l$. Trovare il luogo geometrico di tutti i punti $P$ con la seguente proprietà: esistono due punti $Q$, $R$ su $l$ tali che $M$ è il punto medio di $QR$ e $C$ è il cerchio inscritto nel triangolo $PQR$.
 

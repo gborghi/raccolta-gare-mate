@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Car race: positions table after lap 17, recover starting grid, and determine the podium from lap times*
+*Corrida de carros: tabela de posições após a volta 17, recuperar o grid de partida e determinar o pódio a partir dos tempos por volta*
 
 > Em corridas de carros, é comum mostrar a posição dos pilotos em cada uma das voltas da corrida, relativamente à ordem de largada. Para isso, são usados os símbolos $-0$ para indicar que a posição é a mesma da largada, $\wedge$ ao lado de um número indicando quantas posições ele subiu em relação à largada e $\vee$ ao lado de um número indicando quantas posições ele caiu em relação à largada. Além disso, utiliza-se uma abreviação dos nomes dos pilotos. Na volta $17$ de uma corrida de $25$ voltas, a posição dos dez primeiros colocados era a seguinte:
 >
@@ -55,7 +55,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Car race: positions table after lap 17, recover starting grid, and determine the podium from lap times*
+*Corrida de carros: tabela de posições após a volta 17, recuperar o grid de partida e determinar o pódio a partir dos tempos por volta*
 
 > In car races, it is common to show the position of the drivers in each lap of the race, relative to the starting order. For this, the symbols $-0$ are used to indicate that the position is the same as at the start, $\wedge$ next to a number indicating how many positions the driver moved up relative to the start, and $\vee$ next to a number indicating how many positions the driver fell relative to the start. In addition, an abbreviation of the drivers' names is used. On lap $17$ of a $25$-lap race, the positions of the first ten drivers were as follows:
 > 
@@ -78,7 +78,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count the ways to build a 27 cm^3 and a 64 cm^3 cube from cubes of side 1, 2, 3 cm*
+*Conte o número de maneiras de construir um cubo de 27 cm³ e um cubo de 64 cm³ a partir de cubos de 1, 2 e 3 cm de aresta.*
 
 > Jacira tem muitos cubinhos cujos lados medem $1\text{ cm}$, $2\text{ cm}$ ou $3\text{ cm}$. Assim, por exemplo, ela tem duas maneiras diferentes de obter um cubo cujo volume é $8\text{ cm}^3$: uma delas é montar um cubo com $8$ cubinhos de $1\text{ cm}$ de lado e a outra é simplesmente pegar um cubo com $2\text{ cm}$ de lado, como mostrado na figura. Note que dois cubos de mesmo volume são obtidos de maneiras diferentes se, e somente se, são montados com diferentes números de cubos.
 >
@@ -116,7 +116,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count the ways to build a 27 cm^3 and a 64 cm^3 cube from cubes of side 1, 2, 3 cm*
+*Conte o número de maneiras de construir um cubo de 27 cm³ e um cubo de 64 cm³ a partir de cubos de 1, 2 e 3 cm de aresta.*
 
 > Jacira has many small cubes whose sides measure $1\text{ cm}$, $2\text{ cm}$, or $3\text{ cm}$. Thus, for example, she has two different ways to obtain a cube whose volume is $8\text{ cm}^3$: one of them is to build a cube with $8$ cubes of side $1\text{ cm}$ and the other is simply to take a cube of side $2\text{ cm}$, as shown in the figure. Note that two cubes of the same volume are obtained in different ways if, and only if, they are assembled with different numbers of cubes.
 > 
@@ -205,7 +205,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Rectangle split into a square plus four equal smaller rectangles that reassemble into a new square*
+*Retângulo dividido em um quadrado mais quatro retângulos menores iguais, que se recompõem em um novo quadrado*
 
 > Alguns retângulos podem ser divididos em um quadrado e quatro retângulos menores iguais, de modo que todas essas cinco partes podem ser reunidas para compor um novo quadrado.
 >
@@ -245,7 +245,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Rectangle split into a square plus four equal smaller rectangles that reassemble into a new square*
+*Retângulo dividido em um quadrado mais quatro retângulos menores iguais, que se recompõem em um novo quadrado*
 
 > Some rectangles can be divided into one square and four smaller equal rectangles, in such a way that all these five parts can be reunited to compose a new square.
 > 

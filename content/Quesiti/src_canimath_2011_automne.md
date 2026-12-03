@@ -54,7 +54,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Quadratic f with f(t)=f(f(f(t)))=0, show f(0)×f(1)=0*
+*Soit f une fonction quadratique telle que f(t)=f(f(f(t)))=0 ; montrer que f(0)×f(1)=0.*
 
 > Soit $a$, $b$ deux nombres réels et $f$ la fonction de $\mathbb{R}$ dans $\mathbb{R}$ qui à $x$ associe $x^2 + ax + b$. On suppose qu’il existe un réel $t$ tel que $f(t) = f(f(f(t))) = 0$.
 >
@@ -83,7 +83,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Quadratic f with f(t)=f(f(f(t)))=0, show f(0)×f(1)=0*
+*Soit f une fonction quadratique telle que f(t)=f(f(f(t)))=0 ; montrer que f(0)×f(1)=0.*
 
 > Let $a$, $b$ be two real numbers and $f$ the function from $\mathbb{R}$ to $\mathbb{R}$ which to $x$ associates $x^2 + ax + b$. Suppose that there exists a real number $t$ such that $f(t) = f(f(f(t))) = 0$. Show that $f(0) \times f(1) = 0$.
 
@@ -147,7 +147,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find all f from R∗ to R∗ with x f(x/2) - f(2/x) = 1*
+*Trouver toutes les fonctions f de R∗ vers R∗ telles que x f(x/2) - f(2/x) = 1*
 
 > Trouver toutes les fonctions $f : \mathbb{R}^* \to \mathbb{R}^*$ qui vérifient $x f\left(\frac{x}{2}\right) - f\left(\frac{2}{x}\right) = 1$ pour tout nombre réel non nul $x$.
 
@@ -174,7 +174,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find all f from R∗ to R∗ with x f(x/2) - f(2/x) = 1*
+*Trouver toutes les fonctions f de R∗ vers R∗ telles que x f(x/2) - f(2/x) = 1*
 
 > Find all functions $f : \mathbb{R}^* \to \mathbb{R}^*$ that satisfy $x f\left(\frac{x}{2}\right) - f\left(\frac{2}{x}\right) = 1$ for every nonzero real number $x$.
 
@@ -237,7 +237,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Ball: no boy danced with all girls; find a crossing pair of boys and girls*
+*Ball : aucun garçon n'a dansé avec toutes les filles ; trouvez une paire croisée de garçons et de filles*
 
 > Lors d’un bal, aucun garçon n’a dansé avec toutes les filles, et chaque fille a dansé avec au moins un garçon. Prouver que l’on peut trouver des garçons $g$ et $g'$, et des filles $f$ et $f'$, tels que $g$ ait dansé avec $f$ mais pas avec $f'$, et que $g'$ ait dansé avec $f'$ mais pas avec $f$.
 
@@ -264,7 +264,7 @@ Ballo: nessun ragazzo ha ballato con tutte le ragazze; trova un paio di ragazzi 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Ball: no boy danced with all girls; find a crossing pair of boys and girls*
+*Ball : aucun garçon n'a dansé avec toutes les filles ; trouvez une paire croisée de garçons et de filles*
 
 > At a ball, no boy has danced with all the girls, and each girl has danced with at least one boy. Prove that one can find boys $g$ and $g'$, and girls $f$ and $f'$, such that $g$ has danced with $f$ but not with $f'$, and $g'$ has danced with $f'$ but not with $f$.
 
@@ -281,7 +281,7 @@ Ballo: nessun ragazzo ha ballato con tutte le ragazze; trova un paio di ragazzi 
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find positive integer triples (p,n,m) with p prime and p^n+144=m^2*
+*Trouver les triplets d'entiers positifs (p,n,m) tels que p soit premier et p^n+144=m^2.*
 
 > Trouver tous les triplets d’entiers positifs $(p, n, m)$ tels que $p$ soit premier et $p^n + 144 = m^2$.
 
@@ -308,7 +308,7 @@ Ballo: nessun ragazzo ha ballato con tutte le ragazze; trova un paio di ragazzi 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find positive integer triples (p,n,m) with p prime and p^n+144=m^2*
+*Trouver les triplets d'entiers positifs (p,n,m) tels que p soit premier et p^n+144=m^2.*
 
 > Find all triples of positive integers $(p, n, m)$ such that $p$ is prime and $p^n + 144 = m^2$.
 

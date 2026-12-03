@@ -1048,7 +1048,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count white sticks in the 2002nd figure of a 3-by-n grid sequence*
+*Conte os palitos brancos na 2002ª figura de uma sequência de grades 3 por n*
 
 > As figuras a seguir são construídas com palitos pretos e brancos. Para construir as figuras, os palitos pretos foram colocados apenas nas bordas e os brancos apenas no interior. A figura de número $n$ corresponde a um retângulo $3$ por $n$. Continuando esse procedimento, quantos palitos brancos teremos na figura $2002$?
 >
@@ -1089,7 +1089,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count white sticks in the 2002nd figure of a 3-by-n grid sequence*
+*Conte os palitos brancos na 2002ª figura de uma sequência de grades 3 por n*
 
 > The figures below are constructed with black and white sticks. To construct the figures, the black sticks form the squares and the white sticks the interior. The figure of number $n$ corresponds to a rectangle $3$ by $n$. Continuing this procedure, how many white sticks will we have in figure $2002$?
 > 
@@ -1241,7 +1241,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find volume V removed twice from a wine-water mixture*
+*Encontre o volume V removido duas vezes de uma mistura de vinho e água*
 
 > Uma usina comprou $2000$ litros de leite puro e então retirou certo volume $V$ desse leite para produção de iogurte e substituiu esse volume por água. Em seguida, retirou novamente o mesmo volume $V$ da mistura e novamente substituiu por água. Na mistura final existem $1125$ litros de leite. O volume $V$ é:
 >
@@ -1278,7 +1278,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find volume V removed twice from a wine-water mixture*
+*Encontre o volume V removido duas vezes de uma mistura de vinho e água*
 
 > A factory bought $2000$ litres of pure wine and then removed a certain volume $V$ of wine to produce a juice and substituted this volume by water. Then, it removed again the same volume $V$ of the mixture and again substituted it by water. In the final mixture there exist $1125$ litres of wine. The volume $V$ is:
 > 

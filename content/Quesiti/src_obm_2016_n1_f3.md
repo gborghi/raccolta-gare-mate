@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Angle bisectors, parallel conditions; prove AB=AC from collinearity*
+*Bissetrizes de ângulos, condições de paralelismo; prove que AB=AC a partir da colinearidade*
 
 > Seja $ABC$ um triângulo. As retas $r$ e $s$ são as bissetrizes internas de $\angle ABC$ e $\angle BCA$, respectivamente. Os pontos $E$ sobre $r$ e $D$ sobre $s$ são tais que $AD \parallel BE$ e $AE \parallel CD$. As retas $BD$ e $CE$ se cortam em $F$. Seja $I$ o incentro do triângulo $ABC$. Mostre que se os pontos $A$, $F$ e $I$ são colineares então $AB = AC$.
 
@@ -43,7 +43,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Angle bisectors, parallel conditions; prove AB=AC from collinearity*
+*Bissetrizes de ângulos, condições de paralelismo; prove que AB=AC a partir da colinearidade*
 
 > Let $ABC$ be a triangle. The lines $r$ and $s$ are the internal bisectors of $\angle ABC$ and $\angle BCA$, respectively. The points $E$ on $r$ and $D$ on $s$ are such that $AD \parallel BE$ and $AE \parallel CD$. The lines $BD$ and $CE$ meet at $F$. Show that if the points $A$, $F$, $E$ are collinear, then $AB = AC$.
 
@@ -201,7 +201,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Polynomial sequence from recurrence; prove negative value for all n, then count such integers*
+*Sequência polinomial a partir de relação de recorrência; prove que o valor é negativo para todo n, depois conte tais inteiros*
 
 > Considere o polinômio do segundo grau $P(x) = 4x^2 + 12x - 3015$. Defina a sequência de polinômios por $P_1(x) = P(x)$ e $P_{n+1}(x) = \dfrac{P(P_n(x))}{2016}$ para todo inteiro $n \ge 1$.
 >
@@ -237,7 +237,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Polynomial sequence from recurrence; prove negative value for all n, then count such integers*
+*Sequência polinomial a partir de relação de recorrência; prove que o valor é negativo para todo n, depois conte tais inteiros*
 
 > Consider the degree-$2$ polynomial $P_1(x) = 4x^2 + 12x - 3015$. Define the sequence of polynomials by $P_{n+1}(x) = \frac{P_n(x)^2}{2016}$ for every integer $n \ge 1$.
 > 

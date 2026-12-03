@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count vowels in the correct answer to this problem*
+*Conte as vogais na resposta correta deste problema*
 
 > Quantas vogais têm a resposta correta desse problema? Não conte a letra A ou E das alternativas A e E.
 >
@@ -47,7 +47,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count vowels in the correct answer to this problem*
+*Conte as vogais na resposta correta deste problema*
 
 > How many vowels does the correct answer to this problem have? Do not count the letter A nor the letter E of the alternatives A) and E).
 > 
@@ -274,7 +274,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count 3-digit numbers ABC with ABC + BCA + CAB = AAA times 10*
+*Conte os números de 3 dígitos ABC tais que ABC + BCA + CAB = AAA vezes 10*
 
 > Os algarismos não nulos $A$, $B$ e $C$ formam os números $\overline{ABC}$, $\overline{BCA}$ e $\overline{CAB}$ tais que $\overline{ABC} + \overline{BCA} + \overline{CAB} = \overline{AAA} \times 10$. Quantos números $\overline{ABC}$ desse tipo existem?
 >
@@ -306,7 +306,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count 3-digit numbers ABC with ABC + BCA + CAB = AAA times 10*
+*Conte os números de 3 dígitos ABC tais que ABC + BCA + CAB = AAA vezes 10*
 
 > The digits $A$, $B$, $C$ are nonzero and form the numbers $\overline{ABC}$, $\overline{BCA}$ and $\overline{CAB}$ such that $\overline{ABC} + \overline{BCA} + \overline{CAB} = \overline{AAA} \times 10$. How many numbers $\overline{ABC}$ exist?
 > 
@@ -431,7 +431,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count convex quadrilaterals with AB=BC=CD=1, integer angles, angle condition*
+*Conte quadriláteros convexos com AB=BC=CD=1, ângulos inteiros, condição angular*
 
 > Seja $ABCD$ um quadrilátero convexo tal que $AB = BC = CD = 1$ e $m(A\hat{B}D) = m(A\hat{C}B)$. Sabendo que as medidas, em graus, dos ângulos $A\hat{B}D$ e $A\hat{C}D$ são inteiras, determine quantos quadriláteros $ABCD$ podem ser construídos satisfazendo as condições acima.
 >
@@ -463,7 +463,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count convex quadrilaterals with AB=BC=CD=1, integer angles, angle condition*
+*Conte quadriláteros convexos com AB=BC=CD=1, ângulos inteiros, condição angular*
 
 > Let $ABCD$ be a convex quadrilateral such that $AB = BC = CD = 1$ and $m(A\hat{B}D) = m(A\hat{C}B)$. Knowing that the angle measures, in degrees, are integers, determine how many quadrilaterals $ABCD$ can be constructed satisfying the above conditions.
 > 
@@ -482,7 +482,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find intermediate student mass from pairwise sums of 5 students*
+*Encontre a massa intermediária do aluno a partir das somas pareadas de 5 alunos*
 
 > As massas de todos os pares possíveis formados com 5 estudantes são 90 kg, 92 kg, 93 kg, 94 kg, 95 kg, 96 kg, 97 kg, 98 kg, 100 kg e 101 kg. Qual é a massa do estudante de massa intermediária?
 >
@@ -514,7 +514,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find intermediate student mass from pairwise sums of 5 students*
+*Encontre a massa intermediária do aluno a partir das somas pareadas de 5 alunos*
 
 > The masses of all possible pairs that can be formed from 5 students are 89 kg, 92 kg, 93 kg, 94 kg, 95 kg, 96 kg, 96 kg, 97 kg, 98 kg, 100 kg and 101 kg. What is the mass of the student of intermediate mass?
 > 
@@ -608,7 +608,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find angle PBQ given right angle ABC and angle between CD, AE equal to 40 degrees*
+*Determine o ângulo PBQ, sabendo que o ângulo ABC é reto e que o ângulo entre CD e AE é igual a 40 graus.*
 
 > Na figura a seguir, o ângulo $A\hat{B}C$ é reto; a reta $r$ corta os segmentos $\overline{AB}$ e $\overline{BC}$ em $D$ e $E$, respectivamente; as retas $CD$ e $AE$ se cortam em $F$; $P$ e $Q$ são as projeções ortogonais de $A$ e $C$ sobre a reta $r$, respectivamente.
 >
@@ -644,7 +644,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find angle PBQ given right angle ABC and angle between CD, AE equal to 40 degrees*
+*Determine o ângulo PBQ, sabendo que o ângulo ABC é reto e que o ângulo entre CD e AE é igual a 40 graus.*
 
 > In the figure to follow, the angle $A\hat{B}C$ is right, a line $r$ cuts the segments $\overline{AB}$ and $\overline{BC}$ at $D$ and $E$ respectively; let $F$ be the intersection point of the segments $\overline{CD}$ and $\overline{AE}$, and $P$ and $Q$ are the orthogonal projections of $A$ and $C$ onto the line $r$, respectively.
 > 

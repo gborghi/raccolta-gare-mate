@@ -15,7 +15,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Distribute b white and n black balls into two urns to maximize the probability of drawing a white ball*
+*Répartir b boules blanches et n boules noires dans deux urnes de manière à maximiser la probabilité d'extraire une boule blanche.*
 
 > On dispose de $b$ boules blanches et $n$ boules noires — au moins une de chaque — que l’on répartit entre deux urnes de façon qu’aucune d’elles ne soit vide ; on note $s$ le nombre de boules dans la première, et $r$ celui de ces boules qui sont blanches. L’évènement considéré est le tirage d’une boule au hasard dans l’une des urnes choisie au hasard ; le but de l’exercice est de déterminer les répartitions rendant maximale la probabilité $p$ de tirer une boule blanche.
 >
@@ -49,7 +49,7 @@ Distribuire le palline bianche e nere in due urne per massimizzare la probabilit
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Distribute b white and n black balls into two urns to maximize the probability of drawing a white ball*
+*Répartir b boules blanches et n boules noires dans deux urnes de manière à maximiser la probabilité d'extraire une boule blanche.*
 
 > We have $b$ white balls and $n$ black balls -- at least one of each -- which we distribute between two urns so that neither of them is empty; we denote by $s$ the number of balls in the first urn, and by $r$ the number of those balls that are white. The event considered is the drawing of one ball at random from one of the two urns, the urn itself being chosen at random; the aim of the exercise is to determine the distributions that make the probability $p$ of drawing a white ball maximal.
 > 
@@ -71,7 +71,7 @@ Distribuire le palline bianche e nere in due urne per massimizzare la probabilit
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Triangles ABC (called Cartesian) with integer sides and angle A = 2pi/3: rational lengths, incircle/excircle, and number-theoretic characterization*
+*Triangles ABC (dits cartésiens) aux côtés entiers et à l'angle A = 2pi/3 : longueurs rationnelles, cercle inscrit/cercle exinscrit, et caractérisation en théorie des nombres*
 
 > Ce problème traite des triangles $ABC$ dits cartésiens, c’est-à-dire à côtés entiers $BC = a$, $CA = b$ et $AB = c$ dont l’angle en $A$ mesure $\dfrac{2\pi}{3}$ radians. Sauf avis contraire, $ABC$ est supposé cartésien.
 >
@@ -105,7 +105,7 @@ Distribuire le palline bianche e nere in due urne per massimizzare la probabilit
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triangles ABC (called Cartesian) with integer sides and angle A = 2pi/3: rational lengths, incircle/excircle, and number-theoretic characterization*
+*Triangles ABC (dits cartésiens) aux côtés entiers et à l'angle A = 2pi/3 : longueurs rationnelles, cercle inscrit/cercle exinscrit, et caractérisation en théorie des nombres*
 
 > This problem deals with triangles $ABC$ said to be Cartesian, that is to say with integer sides $BC = a$, $CA = b$, $AB = c$ and angle at $A$ measuring $\dfrac{2\pi}{3}$ radians. Unless otherwise stated, $ABC$ is not assumed to be Cartesian.
 > 

@@ -187,7 +187,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Partition integers 1–10 into pairs with five distinct prime sums; extend to 1–20*
+*Partager les entiers de 1 à 10 en paires ayant cinq sommes premières distinctes ; étendre à 1–20*
 
 > a) Est-il possible de répartir les nombres $1, 2, 3, \ldots, 10$ en cinq paires de sorte que les cinq sommes par paires donnent cinq nombres premiers différents ?
 >
@@ -216,7 +216,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Partition integers 1–10 into pairs with five distinct prime sums; extend to 1–20*
+*Partager les entiers de 1 à 10 en paires ayant cinq sommes premières distinctes ; étendre à 1–20*
 
 > a) Is it possible to partition the integers $1, 2, 3, \ldots, 10$ into five pairs such that the five pairwise sums are five different prime numbers?
 > 
@@ -235,7 +235,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Football tournament: find number of teams given win/draw/loss scoring rules*
+*Tournoi de football : déterminer le nombre d'équipes à partir des règles de notation pour les victoires, les matchs nuls et les défaites*
 
 > Lors d’un tournoi de football, chaque équipe rencontre exactement deux fois chacune des autres. Il n’y a pas de match nul, une victoire rapporte deux points et une défaite ne rapporte rien. Il se trouve qu’une seule équipe a remporté le tournoi avec $26$ points, et qu’il y a deux équipes dernières ex-aequo avec $20$ points chacune. Déterminer le nombre d’équipes, et donner un exemple de tournoi où de tels résultats se produisent.
 
@@ -262,7 +262,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Football tournament: find number of teams given win/draw/loss scoring rules*
+*Tournoi de football : déterminer le nombre d'équipes à partir des règles de notation pour les victoires, les matchs nuls et les défaites*
 
 > In a football tournament, each team plays against every other team exactly twice. There are no draws; a win earns two points and a loss earns zero points. It turns out that only one team has won the tournament with $26$ points, and the two last-placed teams are tied with $20$ points each. Determine the number of teams, and give an example of a tournament where these results occur.
 
@@ -329,7 +329,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Integer sequences satisfying x_10 ≤ 2(x_1+…+x_9) with 10 terms*
+*Suites d'entiers à 10 termes satisfaisant x_10 ≤ 2(x_1+…+x_9)*
 
 > Déterminer tous les entiers $x_1, x_2, \cdots, x_9, x_{10}$ tels que
 > $$0 < x_1 < x_2 < \cdots < x_9 < x_{10}$$
@@ -359,7 +359,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Integer sequences satisfying x_10 ≤ 2(x_1+…+x_9) with 10 terms*
+*Suites d'entiers à 10 termes satisfaisant x_10 ≤ 2(x_1+…+x_9)*
 
 > Determine all integer sequences $x_1, x_2, \ldots, x_{10}$ such that
 > $$0 < x_1 < x_2 < \cdots < x_{10}$$

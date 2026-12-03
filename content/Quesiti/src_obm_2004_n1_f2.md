@@ -109,7 +109,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count two-digit numbers whose digit sum is a perfect square*
+*Conte os números de dois dígitos cuja soma dos dígitos é um quadrado perfeito.*
 
 > Quantos os números de dois algarismos têm a soma desses algarismos igual a um quadrado perfeito? Lembre-se que, por exemplo, 09 é um número de um algarismo.
 
@@ -138,7 +138,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count two-digit numbers whose digit sum is a perfect square*
+*Conte os números de dois dígitos cuja soma dos dígitos é um quadrado perfeito.*
 
 > How many two-digit numbers have a digit sum equal to a perfect square? Note that, for example, 09 is a two-digit number and $853$ is a three-digit number.
 
@@ -250,7 +250,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Fill 9×9 grid with 1–9 per column, row sums equal; find X+Y*
+*Preencha a grade 9×9 com números de 1 a 9 em cada coluna, com as somas das linhas iguais; encontre X+Y*
 
 > Na tabela a seguir, escreva os números de 1 a 9 em cada coluna, de modo que a soma dos números escritos nas 9 linhas seja a mesma, igual a $Y$. Seja $X$ a soma dos números de cada coluna. Calcule $X + Y$.
 
@@ -280,7 +280,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Fill 9×9 grid with 1–9 per column, row sums equal; find X+Y*
+*Preencha a grade 9×9 com números de 1 a 9 em cada coluna, com as somas das linhas iguais; encontre X+Y*
 
 > In the table below, write the numbers from 1 to 9 in each column so that the sum of the numbers written in the 9 rows is the same, equal to $Y$. $X$ is the sum of the numbers in each column. Find $X + Y$.
 
@@ -417,7 +417,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Digit-count toy: iterated row description gives sequence; find digits on line 10 and 2006*
+*Brinquedo de contagem de dígitos: a descrição de linha iterada gera uma sequência; encontre os dígitos na linha 10 e em 2006.*
 
 > Esmeralda inventou uma brincadeira. Digitou alguns algarismos na primeira linha de uma folha. Depois, na segunda linha, fez a descrição dos algarismos digitados da seguinte maneira: ela apresentou as quantidades de cada um dos que apareceram, em ordem crescente de algarismo. Por exemplo, após digitar 21035662112, ela digitou 103132131526, pois em 21035662112 existe um algarismo 0, três algarismos 1, três algarismos 2, um algarismo 3, um algarismo 5 e dois algarismos 6.
 >
@@ -453,7 +453,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Digit-count toy: iterated row description gives sequence; find digits on line 10 and 2006*
+*Brinquedo de contagem de dígitos: a descrição de linha iterada gera uma sequência; encontre os dígitos na linha 10 e em 2006.*
 
 > Esmeralda invented a toy. She typed some numbers in the first line of a sheet. Then, the description of the numbers typed appears on the second line: she presented the quantities of each number that appeared, in increasing order of the number. For example, after typing 21035662112, she typed $1\,0\;1\,1\;3\,2\;1\,5\;2\,6$, meaning: one 0, one 1, three 2s, one 5, two 6s.
 > 

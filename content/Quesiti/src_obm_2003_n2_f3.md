@@ -236,7 +236,7 @@ $$\begin{array}{|c|c|}\hline A & B \\ \hline C & D \\ \hline\end{array}$$
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find points on circle maximising quadrilateral area given interior point*
+*Encontre pontos na circunferência que maximizem a área do quadrilátero, dado um ponto interior*
 
 > São dados: uma circunferência $K$ e um ponto $A$ interior, fixo, distinto do centro. Determine os pontos $B$, $C$ e $D$ sobre a circunferência de forma que a área do quadrilátero $ABCD$ seja a maior possível.
 
@@ -266,7 +266,7 @@ $$\begin{array}{|c|c|}\hline A & B \\ \hline C & D \\ \hline\end{array}$$
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find points on circle maximising quadrilateral area given interior point*
+*Encontre pontos na circunferência que maximizem a área do quadrilátero, dado um ponto interior*
 
 > Given a circle $K$ and a fixed interior point $A$ distinct from the centre, determine the points $B$, $C$, and $D$ on $K$ such that the area of quadrilateral $ABCD$ is as large as possible.
 
@@ -283,7 +283,7 @@ $$\begin{array}{|c|c|}\hline A & B \\ \hline C & D \\ \hline\end{array}$$
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove Hamiltonian cycle in Tumbolia graph with at most one transport-mode change*
+*Prove a existência de um ciclo hamiltoniano no grafo Tumbolia com no máximo uma mudança de modo de transporte.*
 
 > Há $N$ cidades na Tumbólia. Cada duas cidades desse país são ligadas por uma rodovia ou uma ferrovia, não existindo nenhum par de cidades ligadas por ambos os meios.
 >
@@ -322,7 +322,7 @@ $$\begin{array}{|c|c|}\hline A & B \\ \hline C & D \\ \hline\end{array}$$
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Prove Hamiltonian cycle in Tumbolia graph with at most one transport-mode change*
+*Prove a existência de um ciclo hamiltoniano no grafo Tumbolia com no máximo uma mudança de modo de transporte.*
 
 > There are $N$ cities in Tumbolia. Each pair of cities is connected by either a road or a railway, with no pair connected by both.
 > 

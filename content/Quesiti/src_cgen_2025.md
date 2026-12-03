@@ -210,7 +210,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Positive and bounded sequences: for the recurrence u_{n+2}=u_{n+1}^2 - alpha u_n^4 with u_0=u_1=1, determine which real alpha make all terms positive (property P) and which make the sequence bounded (property B).*
+*Suites positives et bornées : pour la récurrence u_{n+2}=u_{n+1}^2 - alpha u_n^4 avec u_0=u_1=1, déterminer quels réels alpha rendent tous les termes positifs (propriété P) et quels réels alpha rendent la suite bornée (propriété B).*
 
 > Exercice 2 : Suite positive et suite bornée
 >
@@ -340,7 +340,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Positive and bounded sequences: for the recurrence u_{n+2}=u_{n+1}^2 - alpha u_n^4 with u_0=u_1=1, determine which real alpha make all terms positive (property P) and which make the sequence bounded (property B).*
+*Suites positives et bornées : pour la récurrence u_{n+2}=u_{n+1}^2 - alpha u_n^4 avec u_0=u_1=1, déterminer quels réels alpha rendent tous les termes positifs (propriété P) et quels réels alpha rendent la suite bornée (propriété B).*
 
 > Exercise 2: Positive sequence and bounded sequence.
 > 
@@ -412,7 +412,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Functional equation f(x+1)=1/2+sqrt(f(x)-f(x)^2): exhibit a continuous solution, prove every solution is periodic, and produce infinitely many continuous solutions with f(0)=1/2.*
+*Équation fonctionnelle f(x+1)=1/2+sqrt(f(x)-f(x)^2) : présenter une solution continue, prouver que toute solution est périodique, et fournir une infinité de solutions continues avec f(0)=1/2.*
 
 > Exercice 3
 >
@@ -458,7 +458,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Functional equation f(x+1)=1/2+sqrt(f(x)-f(x)^2): exhibit a continuous solution, prove every solution is periodic, and produce infinitely many continuous solutions with f(0)=1/2.*
+*Équation fonctionnelle f(x+1)=1/2+sqrt(f(x)-f(x)^2) : présenter une solution continue, prouver que toute solution est périodique, et fournir une infinité de solutions continues avec f(0)=1/2.*
 
 > Exercise 3.
 > 

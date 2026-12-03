@@ -68,7 +68,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count non-crossing quadrilaterals formed by joining one point from each of four circles containing 1,2,3,4 interior points*
+*Conte os quadriláteros não cruzantes formados ao unir um ponto de cada uma das quatro circunferências que contêm 1, 2, 3, 4 pontos interiores.*
 
 > Na figura abaixo, temos $4$ circunferências e alguns pontos destacados no interior dessas circunferências. Escolhendo exatamente um desses pontos dentro de cada uma das circunferências, e unindo-os por segmentos de reta que não se cruzam, formamos um quadrilátero. Quantos quadriláteros diferentes seremos capazes de desenhar nessas condições?
 >
@@ -103,7 +103,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count non-crossing quadrilaterals formed by joining one point from each of four circles containing 1,2,3,4 interior points*
+*Conte os quadriláteros não cruzantes formados ao unir um ponto de cada uma das quatro circunferências que contêm 1, 2, 3, 4 pontos interiores.*
 
 > In the figure below we have $4$ circumferences and some highlighted points in the interior of these circumferences. The circumferences contain in their interior, respectively, $1$, $2$, $3$ and $4$ of these highlighted points, and by joining $4$ of these points in such a way that they do not cross, distinct quadrilaterals are formed. How many distinct quadrilaterals can we draw under these conditions?
 > 
@@ -178,7 +178,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count two-digit numbers that are neither prime nor multiples of 2, 3 or 5*
+*Conte os números de dois algarismos que não são nem primos nem múltiplos de 2, 3 ou 5.*
 
 > Quantos números de dois algarismos não são primos nem múltiplos de $2$, $3$ ou $5$?
 >
@@ -211,7 +211,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count two-digit numbers that are neither prime nor multiples of 2, 3 or 5*
+*Conte os números de dois algarismos que não são nem primos nem múltiplos de 2, 3 ou 5.*
 
 > How many two-digit numbers are neither prime nor multiples of $2$, $3$ or $5$?
 > 
@@ -670,7 +670,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Weight of a 50-cent coin given mass-for-money equivalence with 20-cent coins*
+*Peso de uma moeda de 50 centavos, dada a equivalência massa-valor monetário com moedas de 20 centavos*
 
 > Em Tumbólia, um quilograma de moedas de $50$ centavos equivale em dinheiro a dois quilogramas de moedas de $20$ centavos. Sendo $8$ gramas o peso de uma moeda de $20$ centavos, uma moeda de $50$ centavos pesará:
 >
@@ -701,7 +701,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Weight of a 50-cent coin given mass-for-money equivalence with 20-cent coins*
+*Peso de uma moeda de 50 centavos, dada a equivalência massa-valor monetário com moedas de 20 centavos*
 
 > In Tumbolia, one kilogram of $50$-cent coins is equivalent in money to two kilograms of $20$-cent coins. Thus, one $50$-cent coin will weigh:
 > 
@@ -720,7 +720,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Common numerical value of perimeter and area of a rectangle with distinct integer sides*
+*Valor numérico comum do perímetro e da área de um retângulo com lados inteiros distintos*
 
 > As medidas dos lados de um retângulo são números inteiros distintos. O perímetro e a área do retângulo se exprimem pelo mesmo número. Determine esse número.
 >
@@ -753,7 +753,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Common numerical value of perimeter and area of a rectangle with distinct integer sides*
+*Valor numérico comum do perímetro e da área de um retângulo com lados inteiros distintos*
 
 > The measures of the sides of a rectangle are distinct integer numbers. The perimeter and the area of the rectangle are expressed by the same number. Determine these numbers.
 > 
@@ -773,7 +773,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sum of digits of a three-digit N such that 7N ends in 171*
+*Soma dos algarismos de um número de três algarismos N tal que 7N termina em 171*
 
 > O número $N$ de três algarismos multiplicado por $7$ deu como resultado um número que termina em $171$. A soma dos algarismos de $N$ é:
 >
@@ -806,7 +806,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sum of digits of a three-digit N such that 7N ends in 171*
+*Soma dos algarismos de um número de três algarismos N tal que 7N termina em 171*
 
 > The number $N$ of three digits multiplied by $7$ gives as a result a number that ends in $171$. The sum of the digits of $N$ is:
 > 
@@ -879,7 +879,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of boys in a class given remainders mod 4 and mod 5, with 15 girls and girls outnumbering boys*
+*Número de meninos numa turma, dados os restos módulo 4 e módulo 5, com 15 meninas e as meninas em maior número que os meninos*
 
 > Contando-se os alunos de uma classe de $4$ em $4$ sobram $2$, e contando-se de $5$ em $5$ sobra $1$. Sabendo-se que $15$ alunos são meninas e que nesta classe o número de meninas é maior que o número de meninos, o número de meninos nesta classe é:
 >
@@ -912,7 +912,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Number of boys in a class given remainders mod 4 and mod 5, with 15 girls and girls outnumbering boys*
+*Número de meninos numa turma, dados os restos módulo 4 e módulo 5, com 15 meninas e as meninas em maior número que os meninos*
 
 > Counting the students of a class $4$ at a time leaves $2$ over, and counting $5$ at a time leaves $1$ over. Knowing that $15$ students are girls and that in this class the number of girls is greater than the number of boys, the number of boys in this class is:
 > 
@@ -985,7 +985,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of wolves among five animals A–E that are dogs (truth) or wolves (liars), given their statements*
+*Número de lobos entre cinco animais A–E que são cães (verdadeiros) ou lobos (mentirosos), dadas as suas declarações*
 
 > Cinco animais $A$, $B$, $C$, $D$, e $E$, são cães ou são lobos. Cães sempre contam a verdade e lobos sempre mentem. $A$ diz que $B$ é um cão. $B$ diz que $C$ é um lobo. $C$ diz que $D$ é um lobo. $D$ diz que $B$ e $E$ são animais de espécies diferentes. $E$ diz que $A$ é um cão. Quantos lobos há entre os cinco animais?
 >
@@ -1018,7 +1018,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Number of wolves among five animals A–E that are dogs (truth) or wolves (liars), given their statements*
+*Número de lobos entre cinco animais A–E que são cães (verdadeiros) ou lobos (mentirosos), dadas as suas declarações*
 
 > Five animals $A$, $B$, $C$, $D$ and $E$ are dogs or are wolves. Dogs always tell the truth and wolves always lie. $A$ says that $B$ is a dog. $B$ says that $C$ is a wolf. $C$ says that $D$ is a dog. $D$ says that $B$ and $E$ are animals of different species. $E$ says that $A$ is a dog. How many wolves are there among the five animals?
 > 

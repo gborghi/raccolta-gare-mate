@@ -109,7 +109,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Rectangle with cevians; show a+b=c for areas of four regions*
+*Rectangle avec des ceviennes ; montrer que a+b=c pour les aires des quatre régions*
 
 > Soit $ABCD$ un rectangle. Soient $P$ un point sur le segment $[AB]$, et $Q$ un point sur le segment $[BC]$. Les segments $[AQ]$ et $[DP]$ s’intersectent en $X$, les segments $[AQ]$ et $[CP]$ s’intersectent en $Y$ et les segments $[CP]$ et $[DQ]$ s’intersectent en $Z$. On note respectivement $a$, $b$ et $c$ les aires du triangle $APX$, du triangle $CQZ$ et du quadrilatère $BPYQ$.
 >
@@ -140,7 +140,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Rectangle with cevians; show a+b=c for areas of four regions*
+*Rectangle avec des ceviennes ; montrer que a+b=c pour les aires des quatre régions*
 
 > Let $ABCD$ be a rectangle. Let $P$ be a point on segment $[AB]$, and $Q$ a point on segment $[BC]$. The segments $[AQ]$ and $[DP]$ intersect at $X$; the segments $[AQ]$ and $[CP]$ intersect at $Y$; the segments $[DP]$ and $[CP]$ intersect at $Z$. Let $a$, $b$, $c$ be the areas of triangle $APX$, of quadrilateral $BPYQ$, and of triangle $CQZ$ of the quadrilateral $DXYZ$, respectively.
 > 
@@ -357,7 +357,7 @@ Se il pavimento x^2) = pavimento x^2, mostrare il pavimento x^2), il pavimento x
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*m x n blue/red grid; maximize rows with blue majority plus columns with red majority*
+*Grille bleue/rouge de m x n ; maximiser le nombre de lignes ayant une majorité bleue plus le nombre de colonnes ayant une majorité rouge*
 
 > Soient $m$ et $n$ deux entiers impairs avec $m, n \geqslant 3$. Dans une grille $m \times n$, on colorie chaque petit carré en bleu ou en rouge. On note $A$ le nombre de lignes où les carrés bleus sont majoritaires, et $B$ le nombre de colonnes où les carrés rouges sont majoritaires.
 >
@@ -388,7 +388,7 @@ Se il pavimento x^2) = pavimento x^2, mostrare il pavimento x^2), il pavimento x
 <div class="qlang-split" data-lang="en"></div>
 
 
-*m x n blue/red grid; maximize rows with blue majority plus columns with red majority*
+*Grille bleue/rouge de m x n ; maximiser le nombre de lignes ayant une majorité bleue plus le nombre de colonnes ayant une majorité rouge*
 
 > Let $m$ and $n$ be integers with $m \geq 3$. In an $m \times n$ grid, each unit square is colored blue or red. Let $A$ be the number of rows in which the blue squares are in the majority, and $B$ the number of columns in which the red squares are in the majority.
 > 

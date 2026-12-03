@@ -15,7 +15,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Weight of a finite sequence of reals defined as the max of absolute partial sums; compare Isabelle's minimal weight I with Clara's greedy weight C.*
+*Poids d'une suite finie de réels défini comme le maximum des sommes partielles absolues ; comparer le poids minimal I d'Isabelle avec le poids glouton C de Clara.*
 
 > Problème 1 : Petits poids
 >
@@ -112,7 +112,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Weight of a finite sequence of reals defined as the max of absolute partial sums; compare Isabelle's minimal weight I with Clara's greedy weight C.*
+*Poids d'une suite finie de réels défini comme le maximum des sommes partielles absolues ; comparer le poids minimal I d'Isabelle avec le poids glouton C de Clara.*
 
 > Problem 1: Small weights.
 > 
@@ -266,7 +266,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Predictive means: sequences of type A where each term equals the average of the next n terms; show such sequences cannot be bounded above or below, and decide if a non-constant bounded one exists.*
+*Prédictif signifie : suites de type A dans lesquelles chaque terme est égal à la moyenne des n termes suivants ; montrer que de telles suites ne peuvent être majorées ni minorées, et déterminer s’il existe une suite bornée non constante.*
 
 > Problème 3 : Moyennes prévisionnelles
 >
@@ -333,7 +333,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Predictive means: sequences of type A where each term equals the average of the next n terms; show such sequences cannot be bounded above or below, and decide if a non-constant bounded one exists.*
+*Prédictif signifie : suites de type A dans lesquelles chaque terme est égal à la moyenne des n termes suivants ; montrer que de telles suites ne peuvent être majorées ni minorées, et déterminer s’il existe une suite bornée non constante.*
 
 > Problem 3: Predictive means.
 > 

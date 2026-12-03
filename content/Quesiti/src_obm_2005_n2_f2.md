@@ -166,7 +166,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Quadrilateral land divided into four lots; find area of fourth lot*
+*Terreno quadrilateral dividido em quatro lotes; determine a área do quarto lote*
 
 > Um terreno quadrangular foi dividido em quatro lotes menores por duas cercas retas unindo os pontos médios dos lados do terreno. As áreas de três dos lotes estão indicadas em metros quadrados no mapa a seguir.
 >
@@ -202,7 +202,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Quadrilateral land divided into four lots; find area of fourth lot*
+*Terreno quadrilateral dividido em quatro lotes; determine a área do quarto lote*
 
 > A quadrilateral plot of land was divided into four smaller lots by two straight lines connecting the midpoints of opposite sides. The areas of three of the four lots are indicated in the map below (in square meters): $200$, $210$, and $250$. What is the area of the fourth lot (represented by the dark region on the map)?
 
@@ -316,7 +316,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triangle cut from square cardboard; find sum of two marked angles*
+*Triângulo recortado de um quadrado de papelão; determine a soma dos dois ângulos marcados*
 
 > O canto de um quadrado de cartolina foi cortado com uma tesoura. A soma dos comprimentos dos catetos do triângulo recortado é igual ao comprimento do lado do quadrado. Qual o valor da soma dos ângulos $\alpha$ e $\beta$ marcados na figura abaixo?
 >
@@ -348,7 +348,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triangle cut from square cardboard; find sum of two marked angles*
+*Triângulo recortado de um quadrado de papelão; determine a soma dos dois ângulos marcados*
 
 > A right triangle is cut from a square piece of cardboard. The sum of the lengths of the two legs of the cut triangle equals the side length of the square. Find the value of the sum of the angles $\alpha + \beta$ marked in the figure, where the triangle has a $27^\circ$ angle and $\alpha$, $\beta$ are angles formed between the sides of the triangle and the sides of the remaining cardboard.
 
@@ -418,7 +418,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Domino sequences with houses 1-3: count arrangements, explain impossibility for 1-4*
+*Sequências de dominós com casas 1-3: conte as disposições, explique a impossibilidade para 1-4*
 
 > Cada peça de um jogo de dominó possui duas casas numeradas. Considere as $6$ peças formadas apenas pelos números $1$, $2$ e $3$.
 >
@@ -458,7 +458,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Domino sequences with houses 1-3: count arrangements, explain impossibility for 1-4*
+*Sequências de dominós com casas 1-3: conte as disposições, explique a impossibilidade para 1-4*
 
 > Each piece of a domino game has two numbered houses. Consider the $6$ pieces formed using only the numbers $1$, $2$, and $3$:
 > 

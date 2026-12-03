@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove a nonconstant polynomial with nonneg coefficients whose power is positive is itself positive*
+*Prove que um polinômio não constante com coeficientes não negativos, cuja potência é positiva, é ele mesmo positivo.*
 
 > Dizemos que um polinômio é positivista se ele pode ser escrito como o produto de dois polinômios não constantes com coeficientes reais maiores ou iguais a $0$. Seja $f(x)$ um polinômio não nulo tal que $f(x^n)$ é positivista para algum inteiro positivo $n$. Prove que $f(x)$ é positivista.
 >
@@ -47,7 +47,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Prove a nonconstant polynomial with nonneg coefficients whose power is positive is itself positive*
+*Prove que um polinômio não constante com coeficientes não negativos, cuja potência é positiva, é ele mesmo positivo.*
 
 > We say that a polynomial $f$ is *positive* if it can be written as the product of two nonconstant polynomials with all real coefficients greater than or equal to $0$. Let $f(x)$ be a nonconstant polynomial with nonnegative coefficients such that $f^n$ is positive for some positive integer $n$. Prove that $f(x)$ is positive.
 > 

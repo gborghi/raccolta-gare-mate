@@ -149,7 +149,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*TV 'with 20 polygons' means 20 along diagonal; count along diagonal for 60-polygon TV*
+*TV "com 20 polígonos" significa 20 ao longo da diagonal; conte ao longo da diagonal para a TV de 60 polígonos*
 
 > Dizer que uma tela de televisão tem $20$ polegadas significa que a diagonal da tela mede $20$ polegadas. Quantas telas de televisão de $20$ polegadas cabem numa de $60$ polegadas?
 >
@@ -188,7 +188,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*TV 'with 20 polygons' means 20 along diagonal; count along diagonal for 60-polygon TV*
+*TV "com 20 polígonos" significa 20 ao longo da diagonal; conte ao longo da diagonal para a TV de 60 polígonos*
 
 > Saying that a television set 'has 20 polygons' means that $20$ small polygonal tiles fit along the diagonal of the screen. How many polygons fit along the diagonal of a television set that 'has 60 polygons', if each tile is the same size?
 >
@@ -211,7 +211,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Dilute 2000 L milk twice with water; find V so milk equals water volume*
+*Dilua 2000 L de leite duas vezes com água; determine V de modo que o volume de leite seja igual ao volume de água.*
 
 > Uma usina comprou $2000$ litros de leite puro e então retirou certo volume $V$ de leite para produção de iogurte e substituiu este volume por água. Em seguida, retirou novamente o mesmo volume $V$ da mistura e substituiu novamente este volume por água. Na mistura final existem $1\,125$ litros de leite puro. O volume $V$ é:
 >
@@ -252,7 +252,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Dilute 2000 L milk twice with water; find V so milk equals water volume*
+*Dilua 2000 L de leite duas vezes com água; determine V de modo que o volume de leite seja igual ao volume de água.*
 
 > A factory buys $2000$ litres of pure milk and then removes a volume $V$ of milk. It then refills the container to $2000$ litres with water, removes the same volume $V$ of the mixture, and refills again to $2000$ litres with water. In the final mixture, the volume of milk equals the volume of water. The volume $V$ (in litres) is:
 >
@@ -1464,7 +1464,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*False proof that 4>4 using square roots; identify step with the error*
+*Prova falsa de que 4>4 usando raízes quadradas; identifique o passo com o erro*
 
 > Vamos provar que $4$ é maior que $4$.
 >
@@ -1552,7 +1552,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*False proof that 4>4 using square roots; identify step with the error*
+*Prova falsa de que 4>4 usando raízes quadradas; identifique o passo com o erro*
 
 > Consider the following argument which purports to prove that $4 > 4$. Choose $a = b$ with $a > 4$.
 >

@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Infinite integer sequence with zero sums and nonzero terms*
+*Sequência inteira infinita com somas nulas e termos não nulos*
 
 > Exiba uma sequência infinita $a_1, a_2, \ldots$ de inteiros com ambas as seguintes propriedades:
 >
@@ -53,7 +53,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Infinite integer sequence with zero sums and nonzero terms*
+*Sequência inteira infinita com somas nulas e termos não nulos*
 
 > Display an infinite sequence $a_1, a_2, \ldots$ of integers with both of the following properties:
 > 
@@ -123,7 +123,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Colonizing Mars: agencies alternate trips; determine which agency cannot fail first*
+*Colonizando Marte: as agências alternam as viagens; determine qual agência não pode falhar primeiro*
 
 > Seja $n$ um inteiro positivo. A humanidade vai começar a colonizar Marte. As agências SpaceY e SpaceZ serão as responsáveis por fazer as viagens entre os planetas. Para os foguetes não baterem, elas vão realizar viagens de forma alternada, sendo que a SpaceY fará a primeira viagem. Em cada viagem, a agência responsável realizará, conforme for possível, um entre dois tipos de missão:
 >
@@ -163,7 +163,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Colonizing Mars: agencies alternate trips; determine which agency cannot fail first*
+*Colonizando Marte: as agências alternam as viagens; determine qual agência não pode falhar primeiro*
 
 > Let $n$ be a positive integer. Humanity is about to begin colonizing Mars. Agencies SpaceY and SpaceZ are responsible for making the trips between planets. If the rockets do not fail, they will make trips alternately, with SpaceY making the first trip. In each trip, the agency will carry out one of the following types of mission:
 > 
@@ -282,7 +282,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sequence defined via smallest non-divisor; prove every positive integer appears*
+*Sequência definida pelo menor não divisor; prove que todo número inteiro positivo aparece*
 
 > Para $k$ inteiro positivo, seja $p(k)$ o menor primo que não divide $k$. Dado um inteiro positivo $a$, defina a sequência infinita $a_0, a_1, \ldots$ por $a_0 = a$ e, para $n > 0$, $a_n$ é o menor inteiro positivo com as seguintes propriedades:
 >
@@ -320,7 +320,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sequence defined via smallest non-divisor; prove every positive integer appears*
+*Sequência definida pelo menor não divisor; prove que todo número inteiro positivo aparece*
 
 > For $k$ a positive integer, let $p(k)$ denote the smallest prime that does not divide $k$. Given a positive integer $a$, define the infinite sequence $a_0, a_1, \ldots$ by $a_0 = a$ and, for $n > 0$, $a_n \neq a_i$ for $0 \leq i < n$; the sequence has the following properties:
 > 

@@ -47,7 +47,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Prove triangle isosceles from given tangent relation*
+*Dimostrare che il triangolo è isoscele a partire dalla relazione tangente data*
 
 > Siano $a, b, c$ le lunghezze dei lati di un triangolo e $\alpha, \beta, \gamma$ rispettivamente gli angoli opposti a tali lati. Dimostrare che se
 > $$a + b = \tan\frac{\gamma}{2}\,(a\tan\alpha + b\tan\beta),$$

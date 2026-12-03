@@ -105,7 +105,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two-player number game with n rounds and increment t; gcd scoring; determine the winner*
+*Jogo numérico para dois jogadores com n rodadas e incremento t; pontuação por mdc; determine o vencedor*
 
 > Duas pessoas disputam um jogo da maneira descrita a seguir.
 >
@@ -141,7 +141,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Two-player number game with n rounds and increment t; gcd scoring; determine the winner*
+*Jogo numérico para dois jogadores com n rodadas e incremento t; pontuação por mdc; determine o vencedor*
 
 > Two people play a game described as follows. Initially they choose two natural numbers $n \ge 2$ (the number of rounds) and $t \ge 1$ (the maximum increment). In the first round, player $A$ chooses a natural number $m_1 > 0$ and, afterwards, player $B$ chooses a natural number $n_1$ with $0 < n_1 < m_1$. In round $k$, for $2 \le k \le n$, player $A$ chooses a natural number $m_k$ with $n_{k-1} < m_k \le n_{k-1} + t$ and, afterwards, player $B$ chooses a natural number $n_k$ with $m_k < n_k \le m_k + t$. After these choices, in round $k$, player $A$ gains $\mathrm{mdc}(m_k, n_{k-1})$ points and player $B$ gains $\mathrm{mdc}(m_k, n_k)$ points. The player who gains the larger total number of points at the end of the $n$ rounds is considered the winner. In case of equal total scores, player $A$ is considered the winner. For each choice of $n$ and $t$, determine which of the two players has a winning strategy.
 

@@ -687,7 +687,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*When is √n/2 + 10/√n an integer?*
+*Quand √n/2 + 10/√n est-il un entier ?*
 
 > Déterminer tous les nombres entiers strictement positifs $n$ tels que $\dfrac{\sqrt{n}}{2}+\dfrac{10}{\sqrt{n}}$ est un nombre entier.
 
@@ -718,7 +718,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*When is √n/2 + 10/√n an integer?*
+*Quand √n/2 + 10/√n est-il un entier ?*
 
 > Determine all positive integers $n$ such that $\dfrac{\sqrt n}{2}+\dfrac{10}{\sqrt n}$ is an integer.
 

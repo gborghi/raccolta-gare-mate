@@ -68,7 +68,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Count 5-card hands containing four cards of the same value*
+*Comptez les mains de 5 cartes contenant quatre cartes de même valeur.*
 
 > On dispose d’un jeu contenant $52$ cartes. Chaque carte comporte une valeur parmi « $1, 2, 3, 4, 5, 6, 7, 8, 9, 10$, valet, dame, roi » ainsi qu’une couleur parmi « cœur, carreau, pique, trèfle », de telle sorte que, pour chaque valeur et chaque couleur, le jeu contient une unique carte comportant cette valeur et ayant cette couleur. Une main de $5$ cartes est un choix de $5$ cartes de ce jeu, sans se soucier de l’ordre dans lequel on choisit les cartes. Combien existe-t-il de mains de $5$ cartes qui contiennent quatre cartes ayant la même valeur ?
 >
@@ -99,7 +99,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count 5-card hands containing four cards of the same value*
+*Comptez les mains de 5 cartes contenant quatre cartes de même valeur.*
 
 > We are given a deck containing $52$ cards. Each card carries a *value* among "$1, 2, 3, 4, 5, 6, 7, 8, 9, 10$, jack, queen, king" as well as a *colour* (suit) among "heart, diamond, spade, club", in such a way that, for each value and each colour, the deck contains a unique card carrying that value and having that colour. A *hand of $5$ cards* is a choice of $5$ cards from this deck, without caring about the order in which the cards are chosen. How many hands of $5$ cards are there that contain four cards having the same value?
 > 
@@ -118,7 +118,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Isosceles triangle, bisector of angle B meets AC at D with BD=DA; find the angles*
+*Triangle isocèle, la bissectrice de l'angle B coupe AC en D avec BD=DA ; trouver les angles*
 
 > Soit $ABC$ un triangle isocèle en $A$. La bissectrice de l’angle $\widehat{ABC}$ coupe le côté $[AC]$ en $D$. On suppose que $BD = DA$. Déterminer les angles du triangle.
 
@@ -143,7 +143,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Isosceles triangle, bisector of angle B meets AC at D with BD=DA; find the angles*
+*Triangle isocèle, la bissectrice de l'angle B coupe AC en D avec BD=DA ; trouver les angles*
 
 > Let $ABC$ be a triangle isosceles at $A$. The bisector of the angle $\widehat{ABC}$ meets the side $[AC]$ at $D$. Suppose that $BD = DA$. Determine the angles of the triangle.
 
@@ -160,7 +160,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Sequence x -> x^2-2x+1 starting at 2; find the 2020th term*
+*Suite x -> x^2-2x+1, partant de 2 ; trouver le 2020e terme*
 
 > Un nombre apparait sur un écran d’ordinateur. On sait que si $x$ apparait sur l’écran, le nombre $x^2 - 2x + 1$ apparaît juste après. Si le premier nombre à apparaitre est $2$, quel est le $2020$-ème nombre à apparaître ?
 
@@ -187,7 +187,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sequence x -> x^2-2x+1 starting at 2; find the 2020th term*
+*Suite x -> x^2-2x+1, partant de 2 ; trouver le 2020e terme*
 
 > A number appears on a computer screen. We know that if $x$ appears on the screen, then the number $x^2 - 2x + 1$ appears just afterwards. If the first number to appear is $2$, what is the $2020$th number to appear?
 
@@ -204,7 +204,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Acute triangle: D foot of altitude from A, E reflection of D across line AC; prove FBC isosceles at B*
+*Triangle acutangle : D est le pied de la hauteur issue de A, E est l'image de D par réflexion par rapport à la droite AC ; démontrer que FBC est isocèle en B.*
 
 > Soit $ABC$ un triangle dont les angles sont tous aigus. Soit $D$ le pied de la hauteur issue du sommet $A$. Soit $E$ le symétrique du point $D$ par rapport à la droite $(AC)$. La perpendiculaire à la droite $(AE)$ passant par $B$ coupe la droite $(AC)$ en un point noté $F$. Démontrer que le triangle $FBC$ est isocèle en $B$.
 
@@ -229,7 +229,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Acute triangle: D foot of altitude from A, E reflection of D across line AC; prove FBC isosceles at B*
+*Triangle acutangle : D est le pied de la hauteur issue de A, E est l'image de D par réflexion par rapport à la droite AC ; démontrer que FBC est isocèle en B.*
 
 > Let $ABC$ be a triangle all of whose angles are acute. Let $D$ be the foot of the altitude from the vertex $A$. Let $E$ be the reflection of the point $D$ with respect to the line $(AC)$. The perpendicular to the line $(AE)$ passing through $B$ meets the line $(AC)$ at a point denoted $F$. Show that the triangle $FBC$ is isosceles at $B$.
 
@@ -349,7 +349,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find m,n,k where intermediate divisors of n are one more than those of m*
+*Trouver m, n, k tels que les diviseurs intermédiaires de n soient supérieurs d'une unité à ceux de m.*
 
 > Déterminer les entiers $m \ge 2$, $n \ge 2$ et $k \ge 3$ ayant la propriété suivante : $m$ et $n$ ont chacun $k$ diviseurs positifs et, si l’on note $d_1 < \ldots < d_k$ les diviseurs positifs de $m$ (avec $d_1 = 1$ et $d_k = m$) et $d_1' < \ldots < d_k'$ les diviseurs positifs de $n$ (avec $d_1' = 1$ et $d_k' = n$), alors $d_i' = d_i + 1$ pour tout entier $i$ tel que $2 \le i \le k - 1$.
 
@@ -376,7 +376,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find m,n,k where intermediate divisors of n are one more than those of m*
+*Trouver m, n, k tels que les diviseurs intermédiaires de n soient supérieurs d'une unité à ceux de m.*
 
 > Determine the integers $m \ge 2$, $n \ge 2$ and $k \ge 3$ having the following property: $m$ and $n$ each have $k$ positive divisors, and if $d_1 < \ldots < d_k$ are the positive divisors of $m$ (with $d_1 = 1$ and $d_k = m$) and $d_1' < \ldots < d_k'$ are the positive divisors of $n$ (with $d_1' = 1$ and $d_k' = n$), then $d_i' = d_i + 1$ for every integer $i$ such that $2 \le i \le k - 1$.
 
@@ -393,7 +393,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Count 5-card hands containing four cards of the same value (lycee)*
+*Compter les mains de 5 cartes contenant quatre cartes de même valeur (lycée)*
 
 > On dispose d'un jeu contenant $52$ cartes. Chaque carte comporte une valeur parmi « $1, 2, 3, 4, 5, 6, 7, 8, 9, 10$, valet, dame, roi » ainsi qu'une couleur parmi « cœur, carreau, pique, trèfle », de telle sorte que, pour chaque valeur et chaque couleur, le jeu contient une unique carte comportant cette valeur et ayant cette couleur. Une main de $5$ cartes est un choix de $5$ cartes de ce jeu, sans se soucier de l'ordre dans lequel on choisit les cartes. Combien existe-t-il de mains de $5$ cartes qui contiennent quatre cartes ayant la même valeur ?
 >
@@ -422,7 +422,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count 5-card hands containing four cards of the same value (lycee)*
+*Compter les mains de 5 cartes contenant quatre cartes de même valeur (lycée)*
 
 > We are given a deck containing $52$ cards. Each card carries a *value* among "$1, 2, 3, 4, 5, 6, 7, 8, 9, 10$, jack, queen, king" as well as a *colour* (suit) among "heart, diamond, spade, club", in such a way that, for each value and each colour, the deck contains a unique card carrying that value and having that colour. A *hand of $5$ cards* is a choice of $5$ cards from this deck, without caring about the order in which the cards are chosen. How many hands of $5$ cards are there that contain four cards having the same value?
 > 
@@ -441,7 +441,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Isosceles triangle, bisector of angle B meets AC at D with BD=DA; find the angles (lycee)*
+*Triangle isocèle, la bissectrice de l'angle B coupe AC en D avec BD=DA ; trouver les angles (lycée)*
 
 > Soit $ABC$ un triangle isocèle en $A$. La bissectrice de l'angle $\widehat{ABC}$ coupe le côté $[AC]$ en $D$. On suppose que $BD = DA$. Déterminer les angles du triangle $ABC$.
 
@@ -466,7 +466,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Isosceles triangle, bisector of angle B meets AC at D with BD=DA; find the angles (lycee)*
+*Triangle isocèle, la bissectrice de l'angle B coupe AC en D avec BD=DA ; trouver les angles (lycée)*
 
 > Let $ABC$ be a triangle isosceles at $A$. The bisector of the angle $\widehat{ABC}$ meets the side $[AC]$ at $D$. Suppose that $BD = DA$. Determine the angles of the triangle $ABC$.
 
@@ -528,7 +528,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*With min x_i >= max y_i, prove P <= G <= 2P for P=max(x_i-y_i), G=max x_i - min y_i*
+*Avec min x_i >= max y_i, démontrer que P <= G <= 2P pour P=max(x_i-y_i), G=max x_i - min y_i*
 
 > Soit $x_1, \ldots, x_n$ et $y_1, \ldots, y_n$ deux listes de réels telles que $\min_{1 \leqslant i \leqslant n} x_i \geqslant \max_{1 \leqslant i \leqslant n} y_i$. On pose alors $P = \max_{1 \leqslant i \leqslant n}(x_i - y_i)$ et $G = \max_{1 \leqslant i \leqslant n} x_i - \min_{1 \leqslant i \leqslant n} y_i$. Démontrer que $P \leqslant G \leqslant 2P$.
 >
@@ -559,7 +559,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*With min x_i >= max y_i, prove P <= G <= 2P for P=max(x_i-y_i), G=max x_i - min y_i*
+*Avec min x_i >= max y_i, démontrer que P <= G <= 2P pour P=max(x_i-y_i), G=max x_i - min y_i*
 
 > Let $x_1, \ldots, x_n$ and $y_1, \ldots, y_n$ be two lists of reals such that $\min_{1 \le i \le n} x_i \ge \max_{1 \le i \le n} y_i$. Set $P = \max_{1 \le i \le n}(x_i - y_i)$ and $G = \max_{1 \le i \le n} x_i - \min_{1 \le i \le n} y_i$. Show that $P \le G \le 2P$.
 > 
@@ -578,7 +578,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find all n>=0 with n = 2 s(n), where s(n) is the digit sum*
+*Trouver tous les n >= 0 tels que n = 2 s(n), où s(n) est la somme des chiffres.*
 
 > Pour tout entier $n \geqslant 0$, on nomme $s(n)$ la somme des chiffres de $n$. Déterminer tous les entiers $n \geqslant 0$ tels que $n \leqslant 2s(n)$.
 
@@ -605,7 +605,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find all n>=0 with n = 2 s(n), where s(n) is the digit sum*
+*Trouver tous les n >= 0 tels que n = 2 s(n), où s(n) est la somme des chiffres.*
 
 > For every integer $n \ge 0$, let $s(n)$ denote the sum of the digits of $n$. Determine all integers $n$ such that $n = 2s(n)$.
 
@@ -622,7 +622,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find m,n,k where intermediate divisors of n are one more than those of m (lycee)*
+*Trouver m, n, k tels que les diviseurs intermédiaires de n soient supérieurs de 1 à ceux de m (lycée)*
 
 > Déterminer les entiers $m \geqslant 2$, $n \geqslant 2$ et $k \geqslant 3$ ayant la propriété suivante : $m$ et $n$ ont chacun $k$ diviseurs positifs et, si l'on note $d_1 < \ldots < d_k$ les diviseurs positifs de $m$ (avec $d_1 = 1$ et $d_k = m$) et $d_1' < \ldots < d_k'$ les diviseurs positifs de $n$ (avec $d_1' = 1$ et $d_k' = n$), alors $d_i' = d_i + 1$ pour tout entier $i$ tel que $2 \leqslant i \leqslant k - 1$.
 
@@ -649,7 +649,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find m,n,k where intermediate divisors of n are one more than those of m (lycee)*
+*Trouver m, n, k tels que les diviseurs intermédiaires de n soient supérieurs de 1 à ceux de m (lycée)*
 
 > Determine the integers $m \ge 2$, $n \ge 2$ and $k \ge 3$ having the following property: $m$ and $n$ each have $k$ positive divisors, and if $d_1 < \ldots < d_k$ are the positive divisors of $m$ (with $d_1 = 1$ and $d_k = m$) and $d_1' < \ldots < d_k'$ are the positive divisors of $n$ (with $d_1' = 1$ and $d_k' = n$), then $d_i' = d_i + 1$ for every integer $i$ such that $2 \le i \le k - 1$.
 
@@ -716,7 +716,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find all S so that positive integers each <=10 summing to S can always be split into two groups each <=70*
+*Trouver tous les S tels que les entiers positifs, chacun ≤10 et dont la somme est égale à S, puissent toujours être répartis en deux groupes, chacun ≤70.*
 
 > La somme de certains entiers positifs (pas forcément distincts) inférieurs ou égaux à $10$ vaut $S$. Trouver toutes les valeurs de $S$ telles que, quels que soient ces entiers, ils peuvent toujours être partitionnés en deux groupes, chacun de somme inférieure ou égale à $70$.
 
@@ -743,7 +743,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find all S so that positive integers each <=10 summing to S can always be split into two groups each <=70*
+*Trouver tous les S tels que les entiers positifs, chacun ≤10 et dont la somme est égale à S, puissent toujours être répartis en deux groupes, chacun ≤70.*
 
 > The sum of some positive integers (not necessarily distinct), each less than or equal to $10$, equals $S$. Find all values of $S$ such that, whatever these integers are, they can **always** be partitioned into two groups, each of sum less than or equal to $70$.
 

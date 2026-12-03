@@ -15,7 +15,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Functional equation f(2x)=2f(x)^2-1 with f(0)=1; show f(x)=cos(x×sqrt(2a)) using trig substitution and limits.*
+*Équation fonctionnelle f(2x)=2f(x)^2-1 avec f(0)=1 ; montrer que f(x)=cos(x×sqrt(2a)) à l'aide d'un changement de variable trigonométrique et de limites.*
 
 > Le but de l'exercice est la recherche des fonctions $f$ définies sur $\mathbb{R}$, à valeurs dans l'intervalle $[-1, 1]$, vérifiant pour tout réel $x$ la relation $f(2x) = 2f(x)^2 - 1$, telles que $f(0) = 1$ et que $\frac{1 - f(x)}{x^2}$ admette une limite lorsque $x$ tend vers $0$, que l'on notera $a$.
 >
@@ -60,7 +60,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Functional equation f(2x)=2f(x)^2-1 with f(0)=1; show f(x)=cos(x×sqrt(2a)) using trig substitution and limits.*
+*Équation fonctionnelle f(2x)=2f(x)^2-1 avec f(0)=1 ; montrer que f(x)=cos(x×sqrt(2a)) à l'aide d'un changement de variable trigonométrique et de limites.*
 
 > Problem 1: Analysis. The goal of the exercise is to find the functions $f$ defined on $\mathbb{R}$, taking values in the interval $[-1,1]$, satisfying for every real $x$ the relation $f(2x) = 2f(x)^2 - 1$, such that $f(0) = 1$ and such that $\frac{1-f(x)}{x^2}$ admits a limit as $x$ tends to $0$, which will be denoted $a$. Recall that every $x$ in $[-1,1]$ can be written in a unique way as $x = \cos(\theta)$ with $\theta$ in $[0,\pi]$.
 > 
@@ -167,7 +167,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Periods of finite sequences; for coprime a,b show a sequence with periods a and b of length >= a+b-1 is constant; study the 0/1 sequence V and its symmetry property.*
+*Périodes des suites finies ; pour a et b premiers entre eux, montrer qu'une suite de périodes a et b, de longueur >= a+b-1, est constante ; étudier la suite 0/1 V et sa propriété de symétrie.*
 
 > Étant donné deux entiers $a$ et $b$, on désigne par $[\![a, b]\!]$ l'ensemble des nombres entiers compris au sens large entre $a$ et $b$. On considère une suite finie à $n$ termes $U = (u_1, u_2, \ldots, u_n)$. On dit qu'un entier strictement positif $p$ est une période de $U$ si l'on a $u_i = u_{i+p}$ pour tout entier $i$ tel que $1 \leqslant i \leqslant n - p$. Une suite peut avoir plusieurs périodes.
 >
@@ -212,7 +212,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Periods of finite sequences; for coprime a,b show a sequence with periods a and b of length >= a+b-1 is constant; study the 0/1 sequence V and its symmetry property.*
+*Périodes des suites finies ; pour a et b premiers entre eux, montrer qu'une suite de périodes a et b, de longueur >= a+b-1, est constante ; étudier la suite 0/1 V et sa propriété de symétrie.*
 
 > Problem 3: Arithmetic. Given two integers $a$ and $b$, we denote by $[\![a,b]\!]$ the set of integers lying in the broad sense between $a$ and $b$. We consider a finite sequence of $n$ terms $U = (u_1, u_2, \ldots, u_n)$. We say that a strictly positive integer $p$ is a period of $U$ if $u_i = u_{i+p}$ for every integer $i$ such that $1 \le i \le n - p$. A sequence may have several periods.
 > 

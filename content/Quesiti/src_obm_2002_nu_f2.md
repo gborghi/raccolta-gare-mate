@@ -63,7 +63,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Symmetric real matrix with row sums 1 and bounded off-diagonal; prove 0 < det A ≤ 1*
+*Matriz real simétrica com somas das linhas iguais a 1 e elementos fora da diagonal limitados; prove que 0 < det A ≤ 1*
 
 > Seja $A = (a_{ij})$ uma matriz real simétrica $n \times n$ tal que $a_{ii} = 1$ e $\displaystyle\sum_{j=1}^{n} |a_{ij}| < 2$ para todo $i \in \{1, 2, \ldots, n\}$. Prove que $0 < \det A \le 1$.
 
@@ -93,7 +93,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Symmetric real matrix with row sums 1 and bounded off-diagonal; prove 0 < det A ≤ 1*
+*Matriz real simétrica com somas das linhas iguais a 1 e elementos fora da diagonal limitados; prove que 0 < det A ≤ 1*
 
 > Let $A = (a_{ij})$ be a real symmetric $n \times n$ matrix such that $a_{ii} = 1$ and $\displaystyle\sum_{j=1}^{n} |a_{ij}| < 2$ for all $i \in \{1, 2, \ldots, n\}$. Prove that $0 < \det A \le 1$.
 

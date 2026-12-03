@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find sqrt(AB) where 19AB is a perfect square, A,B digits*
+*Encontre sqrt(AB), onde 19AB é um quadrado perfeito, A e B são dígitos.*
 
 > O número $19\overline{AB}$, onde $A$ e $B$ são dígitos, é um quadrado perfeito. O valor de $\sqrt{\overline{AB}}$, raiz quadrada do número cuja representação decimal é $\overline{AB}$, é:
 >
@@ -53,7 +53,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find sqrt(AB) where 19AB is a perfect square, A,B digits*
+*Encontre sqrt(AB), onde 19AB é um quadrado perfeito, A e B são dígitos.*
 
 > The number $19\overline{AB}$, where $A$ and $B$ are digits, is a perfect square. The value of $\sqrt{\overline{AB}}$ (the square root of the two-digit number $\overline{AB}$) is:
 > 
@@ -202,7 +202,7 @@ $$\begin{array}{|c|c|c|c|}\hline 1 & 2 & 1 & 1 \\ \hline 0 & 2 & 1 & 2 \\ \hline
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count arrangements of 35 people in a line with Arnaldo first among his 5 friends*
+*Conte o número de arranjos de 35 pessoas em uma fila, com Arnaldo em primeiro lugar entre seus 5 amigos.*
 
 > Cinco amigos, Arnaldo, Bernaldo, Cernaldo, Dernaldo e Ernaldo, devem formar uma fila com outras 30 pessoas. De quantas maneiras podemos formar esta fila de modo que Arnaldo fique na frente de seus 4 amigos?
 >
@@ -241,7 +241,7 @@ $$\begin{array}{|c|c|c|c|}\hline 1 & 2 & 1 & 1 \\ \hline 0 & 2 & 1 & 2 \\ \hline
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count arrangements of 35 people in a line with Arnaldo first among his 5 friends*
+*Conte o número de arranjos de 35 pessoas em uma fila, com Arnaldo em primeiro lugar entre seus 5 amigos.*
 
 > Five friends — Arnaldo, Bernaldo, Cornaldo, Dernaldo, and Ernaldo — must form a line together with another 30 people (35 people in total). In how many ways can we form this line so that Arnaldo is ahead of each of the other four friends? (Note: The friends do not need to be in consecutive positions.)
 > 
@@ -464,7 +464,7 @@ $$S = \frac{1}{2} + \frac{1}{4} + \frac{2}{8} + \frac{3}{16} + \frac{5}{32} + \f
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find n in tennis club with n left-handed, 2n right-handed players, given win ratio 3:4*
+*Encontre n no clube de tênis com n jogadores canhotos e 2n jogadores destros, dada a proporção de vitórias 3:4*
 
 > Um clube de tênis tem $n$ jogadores canhotos e $2n$ jogadores destros e, ao todo, há menos do que 20 jogadores. No último campeonato interno, no qual cada jogador enfrentou cada um dos outros jogadores do clube exatamente uma vez, a razão entre o número de jogos vencidos por jogadores canhotos e o número de jogos vencidos por jogadores destros foi $3:4$.
 >
@@ -504,7 +504,7 @@ $$S = \frac{1}{2} + \frac{1}{4} + \frac{2}{8} + \frac{3}{16} + \frac{5}{32} + \f
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find n in tennis club with n left-handed, 2n right-handed players, given win ratio 3:4*
+*Encontre n no clube de tênis com n jogadores canhotos e 2n jogadores destros, dada a proporção de vitórias 3:4*
 
 > A tennis club has $n$ left-handed players and $2n$ right-handed players, with fewer than 20 players in total. In the last championship, each player played against every other club player exactly once. Each left-handed player beat exactly 20 right-handed players (in total, across all matches), and the ratio of total games won by left-handed players to total games won by right-handed players is $3:4$. What is the value of $n$?
 > 
@@ -648,7 +648,7 @@ $$S = \frac{1}{2} + \frac{1}{4} + \frac{2}{8} + \frac{3}{16} + \frac{5}{32} + \f
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find f(21,12) from functional equations defining f on positive integer pairs*
+*Encontre f(21,12) a partir de equações funcionais que definem f em pares de inteiros positivos.*
 
 > A função $f$ é definida para todos os pares ordenados $(x; y)$ de inteiros positivos e tem as seguintes propriedades:
 > $$f(x;\, x) = x, \quad f(x;\, y) = f(y;\, x), \quad (x + y)f(x;\, y) = (2x + y)f(x;\, x + y).$$
@@ -701,7 +701,7 @@ $$f(x;\, x) = x, \quad f(x;\, y) = f(y;\, x), \quad (x + y)\,f(x;\, y) = (2x + y
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find f(21,12) from functional equations defining f on positive integer pairs*
+*Encontre f(21,12) a partir de equações funcionais que definem f em pares de inteiros positivos.*
 
 > The function $f$ is defined for all ordered pairs $(x; y)$ of positive integers and has the following properties:
 > $$f(x;\, x) = x, \quad f(x;\, y) = f(y;\, x), \quad (x + y)\,f(x;\, y) = (2x + y)\,f(x;\, y + x).$$
@@ -858,7 +858,7 @@ $$f(x;\, x) = x, \quad f(x;\, y) = f(y;\, x), \quad (x + y)\,f(x;\, y) = (2x + y
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find which player has fewer chances in coin-toss game with Beatriz,Isabele,Nicole*
+*Descubra qual jogador tem menos chances no jogo de cara ou coroa com Beatriz, Isabele e Nicole.*
 
 > Beatriz, Isabele e Nicole estão disputando um jogo fazendo lançamentos sucessivos com uma moeda. Beatriz ganha se, em dois lançamentos consecutivos, o primeiro resultar cara e o segundo coroa. Isabele ganha se forem obtidas duas coroas em dois lançamentos consecutivos, e Nicole ganha se forem obtidas duas caras em dois lançamentos consecutivos. Elas fazem os lançamentos até que uma das jogadoras seja vencedora. Qual(is) jogadora(s) possuem menos chances de ganhar o jogo?
 >
@@ -908,7 +908,7 @@ $$f(x;\, x) = x, \quad f(x;\, y) = f(y;\, x), \quad (x + y)\,f(x;\, y) = (2x + y
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find which player has fewer chances in coin-toss game with Beatriz,Isabele,Nicole*
+*Descubra qual jogador tem menos chances no jogo de cara ou coroa com Beatriz, Isabele e Nicole.*
 
 > Beatriz, Isabele, and Nicole are playing a game of consecutive coin tosses. Isabele wins if tails appear in two consecutive tosses; Nicole wins if heads appear in two consecutive tosses. They toss until one of them wins. Beatriz wins if neither Isabele nor Nicole has won yet when the game ends. Which player(s) have fewer chances of winning the game?
 > 
@@ -928,7 +928,7 @@ $$f(x;\, x) = x, \quad f(x;\, y) = f(y;\, x), \quad (x + y)\,f(x;\, y) = (2x + y
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Divide {2,3,5,7,11,13,17} into groups A,B with A-B=1; find digit sum of A×B*
+*Divida {2,3,5,7,11,13,17} em grupos A e B, com A-B=1; encontre a soma dos dígitos de A×B.*
 
 > Divida os números $2$, $3$, $5$, $7$, $11$, $13$ e $17$ em dois grupos $x$ e $y$ com produtos $A$ e $B$, respectivamente, de modo que $A - B = 1$.
 >
@@ -968,7 +968,7 @@ $$f(x;\, x) = x, \quad f(x;\, y) = f(y;\, x), \quad (x + y)\,f(x;\, y) = (2x + y
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Divide {2,3,5,7,11,13,17} into groups A,B with A-B=1; find digit sum of A×B*
+*Divida {2,3,5,7,11,13,17} em grupos A e B, com A-B=1; encontre a soma dos dígitos de A×B.*
 
 > Divide the numbers $2, 3, 5, 7, 11, 13$, and $17$ into two groups with products $A$ and $B$, such that $A - B = 1$. The sum of the digits of $A \cdot B$ is:
 > 
@@ -988,7 +988,7 @@ $$f(x;\, x) = x, \quad f(x;\, y) = f(y;\, x), \quad (x + y)\,f(x;\, y) = (2x + y
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find area of triangle BFG inside square ABCD with equilateral triangle BEF of side 1*
+*Encontre a área do triângulo BFG dentro do quadrado ABCD, com o triângulo equilátero BEF de lado 1.*
 
 > A figura a seguir mostra um quadrado $ABCD$ e um triângulo eqüilátero $BEF$, ambos com lado de medida $1\,\text{cm}$. Os pontos $A$, $B$ e $E$ são colineares, assim como os pontos $A$, $G$ e $F$.
 >
@@ -1031,7 +1031,7 @@ $$f(x;\, x) = x, \quad f(x;\, y) = f(y;\, x), \quad (x + y)\,f(x;\, y) = (2x + y
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find area of triangle BFG inside square ABCD with equilateral triangle BEF of side 1*
+*Encontre a área do triângulo BFG dentro do quadrado ABCD, com o triângulo equilátero BEF de lado 1.*
 
 > The figure below shows a square $ABCD$ and an equilateral triangle $BEF$, both with side length $1\,\text{cm}$. The points $A$, $B$, $E$ are collinear, and so are the points $A$, $G$, $F$.
 > 
@@ -1055,7 +1055,7 @@ $$f(x;\, x) = x, \quad f(x;\, y) = f(y;\, x), \quad (x + y)\,f(x;\, y) = (2x + y
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count guests at party given 77 plates of 4 types serving different numbers of people*
+*Conte os convidados na festa, sabendo que há 77 pratos de 4 tipos, cada um servindo um número diferente de pessoas.*
 
 > Numa festa típica, cada prato de arroz foi servido para duas pessoas, cada prato de maionese para três pessoas, cada prato de carne servia quatro pessoas e cada prato de doces dava exatamente para cinco pessoas. Foram utilizados $77$ pratos e todas as pessoas se serviram de todos os pratos oferecidos. Quantas pessoas havia na festa?
 >
@@ -1093,7 +1093,7 @@ $$f(x;\, x) = x, \quad f(x;\, y) = f(y;\, x), \quad (x + y)\,f(x;\, y) = (2x + y
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count guests at party given 77 plates of 4 types serving different numbers of people*
+*Conte os convidados na festa, sabendo que há 77 pratos de 4 tipos, cada um servindo um número diferente de pessoas.*
 
 > At a typical party, each plate of rice served $2$ people, each plate of mayonnaise served $3$ people, each plate of meat served $4$ people, and each plate of sweets served $5$ people. A total of $77$ plates were used and every person at the party was served exactly once. How many people were at the party?
 > 
@@ -1171,7 +1171,7 @@ $$f(x;\, x) = x, \quad f(x;\, y) = f(y;\, x), \quad (x + y)\,f(x;\, y) = (2x + y
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find speed of train given Augusto and Eduardo barely escape from bridge*
+*Determine a velocidade do trem, sabendo que Augusto e Eduardo mal conseguem escapar da ponte.*
 
 > Dois amigos, Augusto e Eduardo, atravessavam uma ponte onde passava uma linha férrea. Quando tinham percorrido dois quintos da ponte, ouviram o barulho de um trem que se aproximava por trás deles. Apavorados, começaram a correr, cada um para o seu lado. Tiveram sorte: Augusto, que tinha voltado, conseguiu sair da ponte no exato instante em que o trem nela ia entrar. Por sua vez, Eduardo, que continuou para a frente, conseguiu sair da ponte no instante em que o trem também ia fazê-lo. Refeitos do susto, quando se encontraram, comentaram que isto só foi possível porque correram a $15\,\text{km/h}$ e o trem estava a $x\,\text{km/h}$. O valor de $x$ é:
 >
@@ -1208,7 +1208,7 @@ $$f(x;\, x) = x, \quad f(x;\, y) = f(y;\, x), \quad (x + y)\,f(x;\, y) = (2x + y
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find speed of train given Augusto and Eduardo barely escape from bridge*
+*Determine a velocidade do trem, sabendo que Augusto e Eduardo mal conseguem escapar da ponte.*
 
 > Two friends, Augusto and Eduardo, are crossing a bridge. Each has walked $\dfrac{2}{5}$ of the bridge when a train appears from behind Augusto (coming from Augusto's side). If Augusto runs back at $15\,\text{km/h}$, he barely escapes (exits just as the train arrives). Eduardo runs forward at $15\,\text{km/h}$ and also barely escapes. What is the speed of the train, in $\text{km/h}$?
 > 

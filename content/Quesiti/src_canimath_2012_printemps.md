@@ -15,7 +15,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Splitting seven cheeses so two people each get three whole and share the seventh equally*
+*Partager sept fromages de telle sorte que deux personnes en reçoivent chacune trois entiers et partagent le septième à parts égales.*
 
 > Monsieur et Madame Mathon se partagent un plateau de sept fromages. Ils désirent en prendre chacun trois en entier, et partager le septième de sorte que chacun reçoive le même poids total de fromage. Est-il possible, quels que soient les poids des sept fromages, de choisir les trois fromages de l’un, les trois fromages de l’autre et comment découper le septième fromage de sorte que leur désir soit satisfait ?
 
@@ -42,7 +42,7 @@ Dividere sette formaggi in modo che due persone ottengano tre interi e condivida
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Splitting seven cheeses so two people each get three whole and share the seventh equally*
+*Partager sept fromages de telle sorte que deux personnes en reçoivent chacune trois entiers et partagent le septième à parts égales.*
 
 > Mr and Mrs Mathon share a board of seven cheeses. They each wish to take three of them whole, and to share the seventh one so that each receives the same total weight of cheese. Is it possible, whatever the weights of the seven cheeses, to choose the three cheeses of one person, the three cheeses of the other, and how to cut the seventh cheese so that their wish is satisfied?
 

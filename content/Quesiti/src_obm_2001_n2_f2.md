@@ -160,7 +160,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triangle ABC with external bisectors meeting; find angles*
+*Triângulo ABC com bissetrizes externas concorrendo; determine os ângulos*
 
 > As medidas dos ângulos do triângulo $ABC$ são tais que $\hat{A} < \hat{B} < 90^\circ < \hat{C}$. As bissetrizes externas dos ângulos $\hat{A}$ e $\hat{C}$ cortam os prolongamentos dos lados opostos $BC$ e $AB$ nos pontos $P$ e $Q$, respectivamente. Sabendo que $\overline{AP} = \overline{CQ} = \overline{AC}$, determine os ângulos de $ABC$.
 
@@ -188,7 +188,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triangle ABC with external bisectors meeting; find angles*
+*Triângulo ABC com bissetrizes externas concorrendo; determine os ângulos*
 
 > The measures of the angles of triangle $ABC$ are such that $\hat{A} < \hat{B} < 90^\circ < \hat{C}$. The external bisectors of angles $\hat{A}$ and $\hat{C}$ meet the extensions of sides $BC$ and $AB$ at points $P$ and $Q$, respectively. Given that $\overline{AP} = \overline{CQ} = \overline{AC}$, determine the angles of triangle $ABC$.
 
@@ -252,7 +252,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count ways to lace a shoe with 5 pairs of holes, symmetric pattern*
+*Conte o número de maneiras de amarrar um sapato com 5 pares de furos, em padrão simétrico*
 
 > O matemático excêntrico Jones, especialista em Teoria dos Nós, tem uma bota com $5$ pares de furos pelos quais o cadarço deve passar. Para não se aborrecer, ele gosta de diversificar as maneiras de passar o cadarço pelos furos, obedecendo sempre às seguintes regras:
 >
@@ -293,7 +293,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count ways to lace a shoe with 5 pairs of holes, symmetric pattern*
+*Conte o número de maneiras de amarrar um sapato com 5 pares de furos, em padrão simétrico*
 
 > The eccentric mathematician Jones, a specialist in Knot Theory, has a boot with $5$ pairs of holes through which the lace must pass, obeying the following rules:\n- the lace must be symmetric with respect to the vertical axis;\n- the lace must pass through each hole exactly once for each hole, being indifferent whether it does so from above or from below;\n- the lace must begin and end at the two upper holes and must connect directly (that is, without passing through other holes) the two lower holes.\nSome possible lacing patterns are shown. What is the total number of possibilities for the mathematician to lace his boot, following the rules?\n\n*Observation:* Lacings shown are considered equal if and only if the order in which the lace passes through the holes is the same.
 

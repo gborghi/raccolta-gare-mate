@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Which of the letters O, B, M can occupy a given (gray) cell of a 3x3 grid*
+*Qual das letras O, B, M pode ocupar uma célula (cinza) dada de uma grade 3x3?*
 
 > Os seguintes exemplos mostram que qualquer uma das letras pode figurar na casa cinza:
 >
@@ -68,7 +68,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Which of the letters O, B, M can occupy a given (gray) cell of a 3x3 grid*
+*Qual das letras O, B, M pode ocupar uma célula (cinza) dada de uma grade 3x3?*
 
 > In a $3\times 3$ grid one fills the cells with the letters O, B, M (subject to the rules of the problem). The examples below show that any one of the letters may appear in the highlighted (gray) cell. Which letters can occupy that cell? [Reconstructed from the answer key; the original option list is not reproduced in the source. Answer key indicates: O, B and M.]
 
@@ -88,7 +88,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Josias's position in a line, with the number ahead one quarter of the number behind*
+*A posição de Josias numa fila, sendo que o número à frente é um quarto do número atrás.*
 
 > Sendo $x$ a posição de Josias, $x-1$ pessoas chegaram antes dele e $2016-x$ pessoas chegaram depois dele. Assim, $x-1=\dfrac{2016-x}{4}$, ou seja, $4(x-1)=2016-x$. Qual é a posição $x$ de Josias na fila?
 
@@ -115,7 +115,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Josias's position in a line, with the number ahead one quarter of the number behind*
+*A posição de Josias numa fila, sendo que o número à frente é um quarto do número atrás.*
 
 > Josias is standing in a line. Let $x$ be his position, so $x-1$ people arrived before him and the people who arrived after him number $2016-x$. They satisfy $x-1=\frac{2016-x}{4}$, equivalently $4(x-1)=2016-x$. What is Josias's position $x$ in the line? [Answer key value: $x=404$.]
 
@@ -132,7 +132,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Side of a square equal in area to a rectangle of integer dimensions with perimeter 58 and square product*
+*Lado de um quadrado cuja área é igual à de um retângulo de dimensões inteiras, com perímetro 58 e produto dos lados quadrado*
 
 > Sejam $x$ e $y$ as dimensões inteiras de um retângulo de perímetro $58$, de modo que $x+y=29$. As dimensões possíveis são $(1,28),(2,27),(3,26),\dots,(14,15)$. Dentre esses pares, apenas um tem produto $x\cdot y$ igual a um quadrado perfeito, a saber $4\cdot 25=100$. Qual é o lado $n$ do quadrado de mesma área que esse retângulo?
 
@@ -161,7 +161,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Side of a square equal in area to a rectangle of integer dimensions with perimeter 58 and square product*
+*Lado de um quadrado cuja área é igual à de um retângulo de dimensões inteiras, com perímetro 58 e produto dos lados quadrado*
 
 > Let $x$ and $y$ be the integer dimensions of a rectangle whose perimeter is $58$, so $x+y=29$. The possible pairs are $(1,28),(2,27),(3,26),\dots,(14,15)$. Exactly one such pair has product $x\cdot y$ equal to a perfect square, namely $4\cdot 25=100$. Find the side $n$ of a square having the same area as that rectangle, i.e. $n=\sqrt{4\cdot 25}=\sqrt{100}=10$. [Answer key value: $n=10$.]
 
@@ -762,7 +762,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Counting 'sagaz' numbers abcd where the number minus its digit sum is at most 999*
+*Contando os números 'sagaz' abcd, nos quais o número menos a soma de seus dígitos é no máximo 999*
 
 > Dizemos que um número natural $n$ é sagaz quando a diferença entre $n$ e a soma dos seus algarismos é maior que $0$ e menor que $1000$. Quantos números sagazes existem?
 >
@@ -793,7 +793,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Counting 'sagaz' numbers abcd where the number minus its digit sum is at most 999*
+*Contando os números 'sagaz' abcd, nos quais o número menos a soma de seus dígitos é no máximo 999*
 
 > Consider a number of up to four digits $\overline{abcd}$ and note $\overline{abcd}-(a+b+c+d)=999a+99b+9c$. If $a\geq 1$ the result is at least $1000$, and any number with $5$ or more digits gives a difference at least $1000$. So a 'sagaz' number must satisfy $a=0$, giving $10$ options for $b$ etc.; the analysis shows the smaller term is $b=c=0$ with the product less than $1000$, and counting carefully there are $99+1=100$ sagaz numbers less than $1000$. How many sagaz numbers are there? [Answer key value: $100$.]
 

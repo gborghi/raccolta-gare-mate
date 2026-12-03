@@ -62,7 +62,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Chickens and cows; count cows given total animals and number of slippers*
+*Poules et vaches ; compter les vaches à partir du nombre total d'animaux et du nombre de pantoufles*
 
 > Monsieur Deschamps possède des poules et des vaches ; les poules ayant toutes deux pattes, et les vaches quatre. En prévision de l’hiver, il doit leur confectionner des pantoufles. Il possède 160 animaux en tout, et il a dû confectionner 400 pantoufles. Combien possède-t-il de vaches ?
 
@@ -91,7 +91,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Chickens and cows; count cows given total animals and number of slippers*
+*Poules et vaches ; compter les vaches à partir du nombre total d'animaux et du nombre de pantoufles*
 
 > Monsieur Deschamps owns chickens and cows; chickens have two legs and cows four. In preparation for winter, he must make slippers (pantoufles) for all of them. He has 160 animals in total and must make 400 slippers. How many cows does he own?
 
@@ -109,7 +109,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Isosceles triangle ABC with angle ABC = 60°; find all values of angle ACB*
+*Triangle isocèle ABC avec l'angle ABC = 60° ; trouver toutes les valeurs de l'angle ACB*
 
 > Soit $ABC$ un triangle isocèle tel que $\widehat{ABC} = 60^\circ$ ; on ne sait pas en quel sommet $ABC$ est isocèle. Trouver toutes les valeurs possibles de $\widehat{ACB}$.
 
@@ -136,7 +136,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Isosceles triangle ABC with angle ABC = 60°; find all values of angle ACB*
+*Triangle isocèle ABC avec l'angle ABC = 60° ; trouver toutes les valeurs de l'angle ACB*
 
 > Let $ABC$ be an isosceles triangle such that $\widehat{ABC} = 60^\circ$; we do not know which vertex is the apex. Find all possible values of $\widehat{ACB}$.
 
@@ -198,7 +198,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Count 3-digit integers whose digits form an arithmetic progression left to right*
+*Compter les entiers à 3 chiffres dont les chiffres forment une progression arithmétique de gauche à droite.*
 
 > Combien existe-t-il de nombres compris entre 100 et 999 (inclus) dont les chiffres forment une progression arithmétique si on les lit de gauche à droite ?
 >
@@ -228,7 +228,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count 3-digit integers whose digits form an arithmetic progression left to right*
+*Compter les entiers à 3 chiffres dont les chiffres forment une progression arithmétique de gauche à droite.*
 
 > How many integers between 100 and 999 (inclusive) are such that their digits form an arithmetic progression when read from left to right?\\
 > We say that a sequence of three numbers $a$, $b$, $c$ forms an arithmetic progression if $a + c = 2b$.
@@ -356,7 +356,7 @@ L'ordinamento rigoroso delle frazioni implica l'ordinamento dei loro medianti?
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Integer with exactly 300 ones, no zeros in decimal, and a perfect square*
+*Nombre entier ayant exactement 300 uns, ne contenant aucun zéro en écriture décimale, et étant un carré parfait*
 
 > Existe-t-il un entier dont l’écriture décimale contienne exactement 300 chiffres « 1 », aucun autre chiffre différent de « 0 », et qui soit un carré parfait ?
 >
@@ -385,7 +385,7 @@ L'ordinamento rigoroso delle frazioni implica l'ordinamento dei loro medianti?
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Integer with exactly 300 ones, no zeros in decimal, and a perfect square*
+*Nombre entier ayant exactement 300 uns, ne contenant aucun zéro en écriture décimale, et étant un carré parfait*
 
 > Does there exist an integer whose decimal representation contains exactly 300 digits equal to $1$, no digit equal to $0$, and which is a perfect square?\\
 > We say that an integer $n$ is a perfect square if there exists an integer $k$ such that $n = k^2$. For example, $9 = 3 \times 3$ is a perfect square but $2$ is not.
@@ -403,7 +403,7 @@ L'ordinamento rigoroso delle frazioni implica l'ordinamento dei loro medianti?
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Chickens and cows; count cows given total animals and slippers (lycée version)*
+*Poules et vaches ; compter les vaches à partir du nombre total d'animaux et de chaussons (version lycée)*
 
 > Monsieur Deschamps possède des poules et des vaches ; les poules ayant toutes deux pattes, et les vaches quatre. En prévision de l'hiver, il doit leur confectionner des pantoufles. Il possède 160 animaux en tout, et il a dû confectionner 400 pantoufles. Combien possède-t-il de vaches ?
 >
@@ -434,7 +434,7 @@ L'ordinamento rigoroso delle frazioni implica l'ordinamento dei loro medianti?
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Chickens and cows; count cows given total animals and slippers (lycée version)*
+*Poules et vaches ; compter les vaches à partir du nombre total d'animaux et de chaussons (version lycée)*
 
 > Monsieur Deschamps owns chickens and cows; chickens have two legs and cows four. In preparation for winter, he must make slippers (pantoufles) for all of them. He has 160 animals in total and must make 400 slippers. How many cows does he own?
 
@@ -602,7 +602,7 @@ L'ordinamento rigoroso delle frazioni implica l'ordinamento dei loro medianti?
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Integer with exactly 300 ones, no zeros, and perfect square (lycée version)*
+*Nombre entier ayant exactement 300 uns, aucun zéro, et étant un carré parfait (version lycée)*
 
 > Existe-t-il un entier dont l'écriture décimale contienne exactement 300 chiffres « 1 », aucun autre chiffre différent de « 0 », et qui soit un carré parfait ?
 >
@@ -631,7 +631,7 @@ L'ordinamento rigoroso delle frazioni implica l'ordinamento dei loro medianti?
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Integer with exactly 300 ones, no zeros, and perfect square (lycée version)*
+*Nombre entier ayant exactement 300 uns, aucun zéro, et étant un carré parfait (version lycée)*
 
 > Does there exist an integer whose decimal representation contains exactly 300 digits equal to $1$, no digit equal to $0$, and which is a perfect square?\\
 > We say that an integer $n$ is a perfect square if there exists an integer $k$ such that $n = k^2$. For example, $9 = 3 \times 3$ is a perfect square but $2$ is not.
@@ -705,7 +705,7 @@ Gioco di divisione: dimostra che Paul vince per N=2019 e perde per N=2020
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Triangle ABC altitudes: feet E, F; show AFHE is parallelogram given AH perpendicular to EF*
+*Hauteurs du triangle ABC : pieds E, F ; montrer que AFHE est un parallélogramme sachant que AH est perpendiculaire à EF*
 
 > Soit $ABC$ un triangle. Soit $E$ le pied de la hauteur de $ABC$ issue de $B$, et $F$ le pied de la hauteur de $ABC$ issue de $C$. On note également $H$ le point d'intersection des droites $(BE)$ et $(FC)$, et $O$ le centre du cercle circonscrit à $ABC$. Démontrer que, si $AF = FC$, alors le quadrilatère $EHFO$ est un parallélogramme.
 
@@ -732,7 +732,7 @@ Gioco di divisione: dimostra che Paul vince per N=2019 e perde per N=2020
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triangle ABC altitudes: feet E, F; show AFHE is parallelogram given AH perpendicular to EF*
+*Hauteurs du triangle ABC : pieds E, F ; montrer que AFHE est un parallélogramme sachant que AH est perpendiculaire à EF*
 
 > Let $ABC$ be a triangle. Let $E$ be the foot of the altitude from $B$ of triangle $ABC$, and $F$ the foot of the altitude from $C$ of triangle $ABC$. Let $H$ be the intersection point of the lines $(BE)$ and $(CF)$, and $O$ the centre of the circumscribed circle of $ABC$. Note that $H$ is the orthocentre of the triangle. Show that $AF = AE$ and that the quadrilateral $AFHE$ is a parallelogram.
 
@@ -749,7 +749,7 @@ Gioco di divisione: dimostra che Paul vince per N=2019 e perde per N=2020
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*2020 points on circle numbered 1–2020; find 1010 chords matching each point once with sum a-b equal to 1010^2*
+*2020 points sur un cercle numérotés de 1 à 2020 ; trouver 1010 cordes telles que chaque point soit associé une fois à une corde et que la somme a-b soit égale à 1010^2*
 
 > On place 2020 points sur un cercle, numérotés au hasard de 1 à 2020 ; tous les numéros sont différents. Pour une corde reliant un sommet de numéro $a$ à un sommet de numéro $b$, avec $a > b$, on associe à la corde la valeur $a - b$. Montrer qu'il est possible de relier les sommets par 1010 cordes telles que :
 >
@@ -782,7 +782,7 @@ Gioco di divisione: dimostra che Paul vince per N=2019 e perde per N=2020
 <div class="qlang-split" data-lang="en"></div>
 
 
-*2020 points on circle numbered 1–2020; find 1010 chords matching each point once with sum a-b equal to 1010^2*
+*2020 points sur un cercle numérotés de 1 à 2020 ; trouver 1010 cordes telles que chaque point soit associé une fois à une corde et que la somme a-b soit égale à 1010^2*
 
 > We place 2020 points on a circle, numbered at random from 1 to 2020; the numbers are all distinct. For each chord connecting two points, we associate the value $a - b$ where $a > b$ are the numbers of the two endpoints. Show that it is possible to connect the points by 1010 chords such that:
 > 

@@ -63,7 +63,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count 2x2 integer matrices with determinant kn+1 mod n*
+*Conte o número de matrizes inteiras 2x2 com determinante kn+1 mod n*
 
 > Prove que, para todo inteiro $n \ge 2$, o número de matrizes quadradas $2 \times 2$ com entradas inteiras e pertencentes ao conjunto $\{0, 1, 2, \ldots, n-1\}$ que têm determinante da forma $kn + 1$ para algum $k$ inteiro é dado por
 > $$n^3 \cdot \prod_{\substack{p \text{ primo} \\ p \mid n}} \left(1 - \frac{1}{p^2}\right).$$
@@ -93,7 +93,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count 2x2 integer matrices with determinant kn+1 mod n*
+*Conte o número de matrizes inteiras 2x2 com determinante kn+1 mod n*
 
 > Prove that, for every integer $n \ge 2$, the number of $2 \times 2$ matrices with integer entries belonging to the set $\{0, 1, 2, \ldots, n-1\}$ whose determinant has the form $kn + 1$ for some integer $k$ is equal to
 > $$n^3 \cdot \prod_{\substack{p \text{ prime} \\ p \mid n}} \left(1 - \frac{1}{p^2}\right).$$

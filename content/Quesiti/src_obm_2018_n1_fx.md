@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Square from four congruent rectangles; find side lengths*
+*Quadrado formado por quatro retângulos congruentes; determine os comprimentos dos lados*
 
 > Um quadrado é formado por quatro retângulos congruentes e um quadrado menor no seu interior, conforme a figura. Os retângulos, em cinza, têm perímetro de 24 cm cada um.
 >
@@ -53,7 +53,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Square from four congruent rectangles; find side lengths*
+*Quadrado formado por quatro retângulos congruentes; determine os comprimentos dos lados*
 
 > A square is formed by four congruent rectangles and a smaller square in its interior, as shown in the figure. The rectangles, in gray, each have a perimeter of 24 cm.
 > 
@@ -76,7 +76,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Integer sequences: each term is remainder mod 9 of product of two previous*
+*Sequências inteiras: cada termo é o resto da divisão por 9 do produto dos dois termos anteriores.*
 
 > Considere abaixo as sequências de números inteiros que possuem as duas propriedades a seguir:
 >
@@ -124,7 +124,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Integer sequences: each term is remainder mod 9 of product of two previous*
+*Sequências inteiras: cada termo é o resto da divisão por 9 do produto dos dois termos anteriores.*
 
 > Consider sequences of integers that have the following two properties:
 > 

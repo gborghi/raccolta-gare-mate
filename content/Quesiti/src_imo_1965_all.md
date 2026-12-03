@@ -153,7 +153,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Find four reals where each plus product of other three is 2*
+*Trovare quattro numeri reali tali che, per ciascuno, la somma del numero con il prodotto degli altri tre sia 2.*
 
 > Trovare tutti gli insiemi di quattro numeri reali $x_1, x_2, x_3, x_4$ tali che la somma di ciascuno di essi e il prodotto degli altri tre sia uguale a $2$.
 

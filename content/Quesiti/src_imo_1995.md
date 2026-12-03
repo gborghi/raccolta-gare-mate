@@ -197,7 +197,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Count p-element subsets of 1..2p with p-divisible sum*
+*Conteggio dei sottoinsiemi di p elementi di {1..2p} con somma divisibile per p*
 
 > Sia $p$ un numero primo dispari. Quanti sottoinsiemi $A$ di $p$ elementi di $\{1, 2, \ldots, 2p\}$ esistono tali che la somma degli elementi di $A$ sia divisibile per $p$?
 

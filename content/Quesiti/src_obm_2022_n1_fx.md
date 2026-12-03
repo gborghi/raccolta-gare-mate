@@ -218,7 +218,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Football tournament points: prove/find min victories and score constraints*
+*Pontos no torneio de futebol: prove/encontre as vitórias mínimas e as restrições de pontuação*
 
 > Oito times de futebol disputam um torneio em que cada time joga exatamente uma vez com cada um dos outros. Cada vitória vale $3$ pontos, uma derrota vale $0$ ponto e, em caso de empate, cada time ganha $1$ ponto.
 >
@@ -256,7 +256,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Football tournament points: prove/find min victories and score constraints*
+*Pontos no torneio de futebol: prove/encontre as vitórias mínimas e as restrições de pontuação*
 
 > Eight football teams play a tournament in which each team plays exactly once against each of the other teams. Each win is worth $3$ points, each loss is worth $0$ points, and in case of a draw, each team earns $1$ point.
 > 
@@ -279,7 +279,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*2022-partido numbers: split into halves whose product equals original*
+*Números do partido de 2022: divididos em metades cujo produto é igual ao original*
 
 > Um número inteiro positivo $N$ é dito 2022-partido quando tem as seguintes propriedades:
 >
@@ -329,7 +329,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*2022-partido numbers: split into halves whose product equals original*
+*Números do partido de 2022: divididos em metades cujo produto é igual ao original*
 
 > A positive integer $N$ is called *2022-partido* if it has the following properties:
 > 

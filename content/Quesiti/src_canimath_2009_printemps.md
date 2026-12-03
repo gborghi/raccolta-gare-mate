@@ -129,7 +129,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*At a party every guest shakes hands with exactly 7 others; prove even number of guests*
+*Lors d'une fête, chaque invité serre la main de exactement 7 autres personnes ; prouver que le nombre d'invités est pair.*
 
 > Lors de la soirée du nouvel an chez mes grands parents, chaque convive a serré la main d’exactement 7 autres, et a fait la bise à tous les autres. Montrer que le nombre de convives était pair.
 
@@ -156,7 +156,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*At a party every guest shakes hands with exactly 7 others; prove even number of guests*
+*Lors d'une fête, chaque invité serre la main de exactement 7 autres personnes ; prouver que le nombre d'invités est pair.*
 
 > At a New Year's Eve party at my grandparents' home, every guest shook hands with exactly 7 other guests, and kissed all the others on the cheek. Prove that the number of guests is even.
 

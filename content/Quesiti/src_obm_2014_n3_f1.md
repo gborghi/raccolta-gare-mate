@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest power-product integer with exactly 2014 positive divisors*
+*Menor número inteiro que é produto de potências e tem exatamente 2014 divisores positivos*
 
 > Para descobrir a quantidade de divisores positivos de um número inteiro positivo $n$, basta tomar sua fatoração em primos e calcular o produto dos expoentes dos primos adicionados de $1$. Por exemplo, $2800 = 2^4 \cdot 5^2 \cdot 7$ possui $(4+1)(2+1)(1+1) = 30$ divisores positivos. Qual é o menor inteiro positivo com $2014$ divisores positivos?
 >
@@ -46,7 +46,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Smallest power-product integer with exactly 2014 positive divisors*
+*Menor número inteiro que é produto de potências e tem exatamente 2014 divisores positivos*
 
 > To find the quantity of positive divisors of a positive integer $n$, it suffices to take its factorization into primes and compute the product of the exponents of the primes increased by $1$. For example, $2800 = 2^4 \cdot 5^2 \cdot 7$ has $(4+1)(2+1)(1+1) = 30$ positive divisors. What is the smallest positive integer with $2014$ positive divisors?
 > (A) $2^2 3^{19} 5^{53}$ (B) $2^{53} 3^{19} 5^2$ (C) $2^{52} 3^{18} 5$ (D) $2^{38} 3^{53}$ (E) $2^{37} 3^{52}$
@@ -128,7 +128,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Self-referential count of options whose word is longer than the correct one*
+*Contagem autorreferencial de opções cuja palavra é mais longa que a correta*
 
 > Quantas alternativas contêm uma palavra com mais letras que a palavra na alternativa correta?
 >
@@ -159,7 +159,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Self-referential count of options whose word is longer than the correct one*
+*Contagem autorreferencial de opções cuja palavra é mais longa que a correta*
 
 > How many alternatives contain a word with more letters than the word in the correct alternative?
 > (A) Duas (Two) (B) Tres (Three) (C) Quatro (Four) (D) Cinco (Five) (E) Seis (Six)
@@ -583,7 +583,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find real a where roots of x^2-ax+b are squares of roots of x^2-bx+a*
+*Encontre o valor real de a para o qual as raízes de x^2-ax+b são os quadrados das raízes de x^2-bx+a.*
 
 > As raízes da equação $x^2 - ax + b = 0$ são diferentes de zero e são os quadrados das raízes da equação $x^2 - bx + a = 0$. As raízes das equações não são necessariamente reais, mas $a$ e $b$ são reais. Então o valor de $a$ é:
 >
@@ -612,7 +612,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find real a where roots of x^2-ax+b are squares of roots of x^2-bx+a*
+*Encontre o valor real de a para o qual as raízes de x^2-ax+b são os quadrados das raízes de x^2-bx+a.*
 
 > The roots of the equation $x^2 - ax + b = 0$ are different from zero and are the squares of the roots of the equation $x^2 - bx + a = 0$. The roots of the equations are not necessarily real, but $a$ and $b$ are real. Then the value of $a$ is:
 > (A) $-\sqrt{2}$ (B) $\sqrt{2}$ (C) $\sqrt{3}$ (D) $\sqrt[3]{2}$ (E) $\sqrt[3]{3}$
@@ -1044,7 +1044,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Height of a cone whose base is the equator of a radius-1 sphere through generatrix midpoints*
+*Altura de um cone cuja base é o equador de uma esfera de raio 1, passando pelos pontos médios das geratrizes*
 
 > Uma esfera de raio $1$ tem como equador a base de um cone e passa pelos pontos médios de suas geratrizes. Qual é a altura do cone?
 >
@@ -1075,7 +1075,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Height of a cone whose base is the equator of a radius-1 sphere through generatrix midpoints*
+*Altura de um cone cuja base é o equador de uma esfera de raio 1, passando pelos pontos médios das geratrizes*
 
 > A sphere of radius $1$ has as its equator the base of a cone and passes through the midpoints of its generatrices. What is the height of the cone?
 > (A) $1$ (B) $\sqrt{1.5}$ (C) $\sqrt{2}$ (D) $\sqrt{3}$ (E) $2$
@@ -1093,7 +1093,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Product of denominators of the two fractions intimate with 2014/51 (Farey neighbors)*
+*Produto dos denominadores das duas frações íntimas com 2014/51 (vizinhos de Farey)*
 
 > Duas frações $\dfrac{a}{b}$ e $\dfrac{c}{d}$, com $a$, $b$, $c$, $d$ inteiros positivos, são íntimas quando $ad - bc = \pm 1$. Por exemplo, $\dfrac{1}{2}$ é íntima de $\dfrac{1}{3}$ e $\dfrac{2}{3}$ pois $1 \cdot 3 - 2 \cdot 1 = 1$ e $1 \cdot 3 - 2 \cdot 2 = -1$. Duas frações íntimas de $\dfrac{2014}{51}$ têm denominador menor do que $51$. Sendo $\dfrac{x}{y}$ e $\dfrac{z}{w}$ essas frações, quanto vale $y \cdot w$?
 >
@@ -1124,7 +1124,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Product of denominators of the two fractions intimate with 2014/51 (Farey neighbors)*
+*Produto dos denominadores das duas frações íntimas com 2014/51 (vizinhos de Farey)*
 
 > Two fractions $\frac{a}{b}$ and $\frac{c}{d}$, with $a,b,c,d$ positive integers, are intimate when $ad - bc = \pm 1$. For example, $\frac{1}{2}$ is intimate with $\frac{1}{3}$ and $\frac{2}{3}$ since $1 \cdot 3 - 2 \cdot 1 = 1$ and $1 \cdot 3 - 2 \cdot 2 = -1$. Two fractions intimate with $\frac{2014}{51}$ have denominator smaller than $51$. Being $\frac{x}{y}$ and $\frac{z}{w}$ these fractions, what is the value of $y \cdot w$?
 > (A) $58$ (B) $68$ (C) $78$ (D) $88$ (E) $98$
@@ -1142,7 +1142,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Fraction of fuel tank used with no leak, given consumption proportional to load*
+*Fração do tanque de combustível utilizada sem vazamento, dado que o consumo é proporcional à carga*
 
 > Um caminhão tanque estava cheio de água, mas começou a vazar. Suponha que o consumo de combustível do caminhão seja diretamente proporcional ao peso que carrega e que a vazão da água e a velocidade do caminhão sejam constantes. Após percorrer $200$ km, o caminhão estava com metade da capacidade de água e gastou meio tanque de combustível. Se estivesse vazio, o caminhão gastaria, se percorresse a mesma distância nas mesmas condições, um sexto de tanque. Que fração do tanque ele gastaria se não houvesse o vazamento? Despreze a influência do peso do tanque no consumo de gasolina.
 >
@@ -1171,7 +1171,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Fraction of fuel tank used with no leak, given consumption proportional to load*
+*Fração do tanque de combustível utilizada sem vazamento, dado que o consumo é proporcional à carga*
 
 > A tanker truck was full of water but began to leak. Suppose that the truck's fuel consumption is directly proportional to the weight it carries and that the water flow rate and the truck's speed are constant. After traveling $200$ km, the truck had half the water capacity and used half a tank of fuel. If it were empty, the truck would use, traveling the same distance under the same conditions, one sixth of a tank. What fraction of the tank would it use if there were no leak? Disregard the influence of the tank's weight on gasoline consumption.
 > (A) $\frac{11}{18}$ (B) $\frac{5}{9}$ (C) $\frac{2}{3}$ (D) $\frac{3}{4}$ (E) $\frac{4}{5}$

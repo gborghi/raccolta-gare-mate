@@ -120,7 +120,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find angle DSC in a square with interior equilateral triangle ABS*
+*Trouver l'angle DSC dans un carré contenant un triangle équilatéral ABS à l'intérieur.*
 
 > Soit $ABCD$ un carré et soit $S$ un point à l'intérieur du carré tel que le triangle $ABS$ soit équilatéral. Déterminer l'angle $\widehat{DSC}$.
 
@@ -149,7 +149,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find angle DSC in a square with interior equilateral triangle ABS*
+*Trouver l'angle DSC dans un carré contenant un triangle équilatéral ABS à l'intérieur.*
 
 > Let $ABCD$ be a square and $S$ a point inside the square such that triangle $ABS$ is equilateral. Determine the angle $\widehat{DSC}$.
 
@@ -209,7 +209,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Pair 0..13 into 7 pairs so the product of the pair-sums is a perfect square*
+*Regroupez 0..13 en 7 paires de sorte que le produit des sommes des paires soit un carré parfait.*
 
 > Rémi répartit les entiers $0, 1, \ldots, 13$ en sept paires d'entiers deux à deux disjointes. Pour chaque couple, il inscrit au tableau la somme de ses deux éléments. Démontrer que Rémi peut procéder de sorte que le produit des sept nombres écrits au tableau soit un carré parfait.
 >
@@ -240,7 +240,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Pair 0..13 into 7 pairs so the product of the pair-sums is a perfect square*
+*Regroupez 0..13 en 7 paires de sorte que le produit des sommes des paires soit un carré parfait.*
 
 > Rémi distributes the integers $0, 1, \ldots, 13$ into seven pairwise disjoint pairs of integers. For each pair, he writes on the board the sum of its two elements. Prove that Rémi can proceed in such a way that the product of the seven numbers written on the board is a perfect square.
 > 
@@ -303,7 +303,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Max length of a 0/1 sequence balanced in every 200 but unbalanced in every 202*
+*Longueur maximale d'une séquence 0/1 équilibrée tous les 200 mais déséquilibrée tous les 202*
 
 > Anna écrit une suite de $0$ et de $1$ au tableau. Anna remarque que dans chaque suite de $200$ chiffres consécutifs écrits au tableau, il y a autant de chiffres $0$ que de chiffres $1$. Elle remarque également que dans chaque suite de $202$ chiffres consécutifs écrits au tableau, le nombre de $0$ et de $1$ n'est pas égal. Quel est le nombre maximum de chiffres qu'Anna a pu écrire au tableau ?
 
@@ -330,7 +330,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Max length of a 0/1 sequence balanced in every 200 but unbalanced in every 202*
+*Longueur maximale d'une séquence 0/1 équilibrée tous les 200 mais déséquilibrée tous les 202*
 
 > Anna writes a sequence of $0$s and $1$s on the board. Anna notices that in every block of $200$ consecutive digits written on the board, there are as many digits $0$ as digits $1$. She also notices that in every block of $202$ consecutive digits written on the board, the number of $0$s and the number of $1$s are not equal. What is the maximum number of digits that Anna could have written on the board?
 
@@ -447,7 +447,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find angle DSC in a square with interior equilateral triangle ABS (lycee)*
+*Trouver l'angle DSC dans un carré contenant le triangle équilatéral ABS à l'intérieur (lycée)*
 
 > Soit $ABCD$ un carré et soit $S$ un point à l'intérieur du carré tel que le triangle $ABS$ soit équilatéral. Déterminer l'angle $\widehat{DSC}$.
 
@@ -474,7 +474,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find angle DSC in a square with interior equilateral triangle ABS (lycee)*
+*Trouver l'angle DSC dans un carré contenant le triangle équilatéral ABS à l'intérieur (lycée)*
 
 > Let $ABCD$ be a square and $S$ a point inside the square such that triangle $ABS$ is equilateral. Determine the angle $\widehat{DSC}$.
 
@@ -534,7 +534,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Count 3-colorings (blue/green/red) of 1..2021 with no two consecutive same color*
+*Compter les coloriages en 3 couleurs (bleu/vert/rouge) de 1..2021 tels qu'aucunes deux cases consécutives n'ont la même couleur.*
 
 > De combien de manières peut-on colorier les entiers de $1$ à $2021$ de sorte que chaque entier est colorié soit en bleu, soit en vert, soit en rouge et de sorte que deux entiers consécutifs ne soient jamais de la même couleur ?
 
@@ -563,7 +563,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count 3-colorings (blue/green/red) of 1..2021 with no two consecutive same color*
+*Compter les coloriages en 3 couleurs (bleu/vert/rouge) de 1..2021 tels qu'aucunes deux cases consécutives n'ont la même couleur.*
 
 > In how many ways can one color the integers from $1$ to $2021$ so that each integer is colored either blue, green, or red, and so that two consecutive integers are never of the same color?
 
@@ -581,7 +581,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*6000 students' grades; after a replacement the mean rises by 1/10; bound a count difference*
+*Notes de 6000 étudiants ; après un remplacement, la moyenne augmente de 1/10 ; borne d'une différence de comptage*
 
 > Six mille élèves ont passé un examen et ont tous obtenu une note qui est un entier compris entre $0$ et $8$ ($0$ et $8$ inclus). Vincent décide de remplacer toutes les notes égales à $1$, $2$ et $3$ par $0$ et toutes les notes égales à $5$, $6$ ou $7$ par $8$. Les autres notes sont inchangées. Après ce changement, la moyenne des scores a augmenté de $\frac{1}{10}$.
 >
@@ -612,7 +612,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*6000 students' grades; after a replacement the mean rises by 1/10; bound a count difference*
+*Notes de 6000 étudiants ; après un remplacement, la moyenne augmente de 1/10 ; borne d'une différence de comptage*
 
 > Six thousand students took an exam and all obtained a grade that is an integer between $0$ and $8$ ($0$ and $8$ included). Vincent decides to replace all the grades equal to $1$, $2$ and $3$ by $0$ and all the grades equal to $5$, $6$ or $7$ by $8$. The other grades are unchanged. After this change, the mean of the scores increased by $\frac{1}{10}$.
 > 

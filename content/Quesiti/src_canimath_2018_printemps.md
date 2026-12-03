@@ -157,7 +157,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find all real a such that floor expressions are integers*
+*Trouver tous les a réels tels que les expressions à partie entière soient des entiers.*
 
 > Trouver tous les nombres réels $a$ tels que $a + \dfrac{1}{2}$ et $\dfrac{1}{a} - \dfrac{3}{4}$ soient des entiers.
 
@@ -184,7 +184,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find all real a such that floor expressions are integers*
+*Trouver tous les a réels tels que les expressions à partie entière soient des entiers.*
 
 > Find all real numbers $a$ such that $a + \frac{1}{2}$ and $\frac{1}{a} - \frac{1}{2}$ are both integers.
 
@@ -246,7 +246,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find smallest N with 125 distinct elements satisfying two conditions*
+*Trouver le plus petit N ayant 125 éléments distincts satisfaisant deux conditions*
 
 > Déterminer le plus petit entier $N$ tel que l'on puisse trouver 125 entiers distincts $a_1$, $a_2$, $\ldots$, $a_{125}$ sur une ligne de sorte que :
 >
@@ -281,7 +281,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find smallest N with 125 distinct elements satisfying two conditions*
+*Trouver le plus petit N ayant 125 éléments distincts satisfaisant deux conditions*
 
 > Find the smallest positive integer $N$ such that one can find 125 distinct integers $a_1, a_2, \ldots, a_{125}$ on a single line sorted in some order such that:
 > (1) each of these integers is strictly positive, strictly less than, or equal to $N$;
@@ -344,7 +344,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Three bars cut into pieces; can Daphne guarantee a triangle of each color?*
+*Trois barres coupées en morceaux ; Daphne peut-elle garantir un triangle de chaque couleur ?*
 
 > Daphné et Loïs disposent de trois barres de longueur 1 mètre : une blanche, une bleue et une rouge. Daphné casse chacune des deux premières en trois morceaux, et Loïs casse la troisième en trois morceaux. Est-ce que Daphné peut faire en sorte qu'à la fin, quoi que fasse Loïs, elle soit sûre de pouvoir composer trois triangles (non aplatis) avec les neufs morceaux obtenus, de sorte que chaque triangle ait un côté de chaque couleur ?
 
@@ -371,7 +371,7 @@ Tre barre tagliate in pezzi; Daphne può garantire un triangolo di ogni colore?
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Three bars cut into pieces; can Daphne guarantee a triangle of each color?*
+*Trois barres coupées en morceaux ; Daphne peut-elle garantir un triangle de chaque couleur ?*
 
 > Daphné and Loïs have three bars of length 1 metre each: one white, one blue, and one red. Daphné cuts each of the first two bars into three pieces, and Loïs cuts the third bar into three pieces. Is it possible for Daphné to arrange things so that, regardless of what Loïs does, she is certain to be able to form three triangles (non-degenerate) with the nine pieces obtained, such that each triangle has one side of each colour?
 

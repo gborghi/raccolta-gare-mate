@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest positive integer leaving five distinct remainders when divided by 2,3,4,5,6*
+*Menor número inteiro positivo que deixa cinco restos distintos ao ser dividido por 2,3,4,5,6*
 
 > Qual é menor número inteiro positivo que deixa cinco restos diferentes quando dividido por $2$, $3$, $4$, $5$ e $6$?
 
@@ -43,7 +43,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Smallest positive integer leaving five distinct remainders when divided by 2,3,4,5,6*
+*Menor número inteiro positivo que deixa cinco restos distintos ao ser dividido por 2,3,4,5,6*
 
 > What is the smallest positive integer that leaves five different remainders when divided by $2$, $3$, $4$, $5$, and $6$?
 
@@ -60,7 +60,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of equiangular octagon with given side lengths*
+*Área de octógono equiangular com comprimentos de lado dados*
 
 > João cortou os quatro cantos de uma folha retangular e obteve o um octógono equiângulo $ABCDEFGH$, como mostra a figura abaixo. Sabendo que $AB = 2\sqrt{2}$, $BC = 7$, $CD = 3\sqrt{2}$, $DE = 3$, $EF = 4\sqrt{2}$ e $GH = 5\sqrt{2}$, determine a área desse octógono.
 
@@ -90,7 +90,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Area of equiangular octagon with given side lengths*
+*Área de octógono equiangular com comprimentos de lado dados*
 
 > João cut the four corners of a rectangular sheet and obtained an equiangular octagon $ABCDEFGH$, as shown in the figure. Given that $AB = 2\sqrt{2}$, $BC = 7$, $CD = 3\sqrt{2}$, $DE = 3$, $EF = 4\sqrt{2}$, and $GH = 5\sqrt{2}$, determine the area of this octagon.
 
@@ -109,7 +109,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find m+n for a linear equation with solution less than 60*
+*Encontre m+n para uma equação linear cuja solução seja menor que 60*
 
 > O professor Piraldo passou para Esmeralda uma equação da forma $ax = b$, sendo $a$ e $b$ reais. Esmeralda se enganou e resolveu a equação $bx = a$, obtendo uma solução que é igual à correta menos $60$. Se a solução correta é da forma $m + \sqrt{n}$ com $m$ e $n$ inteiros, qual é o valor de $m + n$?
 
@@ -137,7 +137,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find m+n for a linear equation with solution less than 60*
+*Encontre m+n para uma equação linear cuja solução seja menor que 60*
 
 > Professor Piraldo gave Esmeralda an equation of the form $ax = b$, where $a$ and $b$ are real numbers. Esmeralda made an error and solved the equation $bx = a$ instead, obtaining a solution that is exactly equal to the correct solution minus $60$. If the correct solution has the form $m + \sqrt{n}$ with $m$ and $n$ integers, what is the value of $m + n$?
 

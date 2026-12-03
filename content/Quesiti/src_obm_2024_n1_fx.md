@@ -157,7 +157,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Regular octagon with midpoints and intersections, find segment lengths and squares*
+*Octógono regular com pontos médios e interseções: determine os comprimentos dos segmentos e os quadrados.*
 
 > Na figura a seguir, $ABCDEFGH$ é um octógono regular de lado 6 cm e centro $O$. Os pontos $M$ e $N$ são os pontos médios de $AB$ e $CD$, respectivamente. O ponto $T$ é a interseção das retas $AB$ e $CD$. Deste modo, $OMTN$ é um quadrado. Além disso, os comprimentos de $BP$ e $CQ$ são iguais a 5 cm. Sabe-se que um octógono regular tem ângulos internos de medida $135^\circ$ e lados todos de mesma medida.
 >
@@ -203,7 +203,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Regular octagon with midpoints and intersections, find segment lengths and squares*
+*Octógono regular com pontos médios e interseções: determine os comprimentos dos segmentos e os quadrados.*
 
 > In the figure below, $ABCDEFGH$ is a regular octagon with side 6 cm. The points $M$ and $N$ are the midpoints of $AB$ and $CD$, respectively. The point $T$ is the intersection of lines $AB$ and $CD$. In this way, $OMTN$ is a square. Furthermore, the lengths of $BP$ and $CQ$ are both 5 cm. It is known that a regular octagon has interior angles of $135^\circ$ and all sides of equal length.
 > 

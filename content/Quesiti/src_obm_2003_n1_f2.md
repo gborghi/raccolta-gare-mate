@@ -174,7 +174,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Student marks X on digital clock showing 7 every minute; find half of total marks*
+*O aluno marca X no relógio digital que mostra 7 a cada minuto; encontre metade da pontuação total.*
 
 > Um estudante, com muito tempo livre e muita curiosidade, resolveu fazer o seguinte: a cada minuto, ao mudar o horário em seu relógio digital, marcava em seu caderno um $X$ para cada algarismo $7$ que aparecia no visor. Assim, se seu relógio mostrava $\mathbf{02{:}07}$ ele marcava $X$ e quando seu relógio mostrou $\mathbf{07{:}17}$ ele marcou $XX$. Começou a fazer isso quando seu relógio mostrava $\mathbf{01{:}00}$ e parou quase doze horas depois, quando o relógio mostrava $\mathbf{12{:}59}$. Calcule a metade da quantidade de $X$ que ele marcou em seu caderno.
 
@@ -209,7 +209,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Student marks X on digital clock showing 7 every minute; find half of total marks*
+*O aluno marca X no relógio digital que mostra 7 a cada minuto; encontre metade da pontuação total.*
 
 > A student with lots of free time and curiosity decided to do the following: every minute, when changing the hour on his digital clock, he would mark an $X$ in his notebook for each digit $7$ that appeared on the display. So if his clock showed $\mathbf{02{:}07}$ he marked $X$, and when it showed $\mathbf{07{:}17}$ he marked $XX$. He started doing this when the clock showed $\mathbf{01{:}00}$ and stopped almost twelve hours later, when the clock showed $\mathbf{12{:}59}$. Calculate half the number of $X$'s he marked in his notebook.
 
@@ -285,7 +285,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count leap years from 1889 to today*
+*Conte os anos bissextos de 1889 até hoje*
 
 > Anos bissextos são múltiplos de $4$, exceto aqueles que são múltiplos de $100$ mas não de $400$. Quantos anos bissextos houve desde a Proclamação da República, em $1889$, até hoje?
 
@@ -318,7 +318,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count leap years from 1889 to today*
+*Conte os anos bissextos de 1889 até hoje*
 
 > Leap years are multiples of $4$, except those that are multiples of $100$ but not of $400$. How many leap years have there been since the Proclamation of the Republic of Brazil in $1889$ until today (2003)?
 

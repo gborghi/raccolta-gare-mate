@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Superdado built from eight unit dice; opposite faces of each die sum to 7. Find the six-face sum of a given superdado and build one whose six-face sum is 106.*
+*Superdado construído a partir de oito dados unitários; as faces opostas de cada dado somam 7. Determine a soma das seis faces de um superdado dado e construa um cuja soma das seis faces seja 106.*
 
 > Um dado comum de jogo é um cubo em que as faces possuem os números de $1$ até $6$, no qual os números em faces opostas somam $7$. Colando-se oito dados, monta-se um superdado que é um cubo em que cada face é composta por quatro faces dos dados menores. Sabe-se também que duas faces dos dados menores que foram coladas para formar o superdado tem necessariamente o mesmo número. Observe que faces coladas não podem ser mais vistas e os números iguais em cada face podem estar invertidos ou deitados.
 >
@@ -57,7 +57,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Superdado built from eight unit dice; opposite faces of each die sum to 7. Find the six-face sum of a given superdado and build one whose six-face sum is 106.*
+*Superdado construído a partir de oito dados unitários; as faces opostas de cada dado somam 7. Determine a soma das seis faces de um superdado dado e construa um cuja soma das seis faces seja 106.*
 
 > An ordinary playing die is a cube whose faces carry the numbers from $1$ to $6$, in which the numbers on opposite faces sum to $7$. By gluing eight dice together, one assembles a *superdado* (super-die), which is a cube in which each face is composed of four faces of the smaller dice. It is also known that two faces of the smaller dice that were glued together to form the superdado necessarily carry the same number. Note that glued faces can no longer be seen, and that equal numbers on each face may be turned upside down or laid sideways.
 > 
@@ -82,7 +82,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*AB diameter of circle, CD chord perpendicular to it meeting AB at E; for any P on CD, lines AP and BP meet the circle again at F and G; O is circumcenter of EFG. Show area of OCD is constant.*
+*AB é o diâmetro do círculo; CD é uma corda perpendicular a AB, que a corta em E; para qualquer ponto P em CD, as retas AP e BP cortam o círculo novamente em F e G; O é o circuncentro de EFG. Mostre que a área de OCD é constante.*
 
 > Sejam $AB$ um diâmetro da circunferência $\Gamma$ e $CD$ uma corda perpendicular a tal diâmetro. Sejam ainda $E$ o ponto de interseção entre $CD$ e $AB$ e $P$ um ponto qualquer sobre a corda $CD$ diferente de $E$. As retas $AP$ e $BP$ intersectam $\Gamma$ novamente em $F$ e $G$, respectivamente. Se $O$ é o circuncírculo do triângulo $EFG$, mostre que a área do triângulo $OCD$ é sempre a mesma para qualquer que seja o ponto $P$ escolhido.
 
@@ -112,7 +112,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*AB diameter of circle, CD chord perpendicular to it meeting AB at E; for any P on CD, lines AP and BP meet the circle again at F and G; O is circumcenter of EFG. Show area of OCD is constant.*
+*AB é o diâmetro do círculo; CD é uma corda perpendicular a AB, que a corta em E; para qualquer ponto P em CD, as retas AP e BP cortam o círculo novamente em F e G; O é o circuncentro de EFG. Mostre que a área de OCD é constante.*
 
 > Let $AB$ be a diameter of a circle $\Gamma$ and let $CD$ be a chord perpendicular to that diameter. Let $E$ be the point of intersection of $CD$ and $AB$, and let $P$ be any point on the chord $CD$ different from $E$. The lines $AP$ and $BP$ meet $\Gamma$ again at $F$ and $G$, respectively. If $O$ is the circumcenter of triangle $EFG$, show that the area of triangle $OCD$ is always the same, whatever the chosen point $P$.
 
@@ -131,7 +131,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all integers n>1 such that for every k with 0<=k<n there is a multiple of n whose digit sum leaves remainder k upon division by n.*
+*Encontre todos os inteiros n>1 tais que, para todo k com 0<=k<n, exista um múltiplo de n cuja soma dos dígitos deixe resto k na divisão por n.*
 
 > Encontre todos os inteiros $n$, $n > 1$, com a seguinte propriedade: para todo $k$, $0 \le k < n$, existe um múltiplo de $n$ cuja soma dos algarismos, na base decimal, deixa resto $k$ na divisão por $n$.
 
@@ -159,7 +159,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find all integers n>1 such that for every k with 0<=k<n there is a multiple of n whose digit sum leaves remainder k upon division by n.*
+*Encontre todos os inteiros n>1 tais que, para todo k com 0<=k<n, exista um múltiplo de n cuja soma dos dígitos deixe resto k na divisão por n.*
 
 > Find all integers $n$, $n > 1$, with the following property: for every $k$ with $0 \le k < n$, there exists a multiple of $n$ whose sum of digits, in base ten, leaves remainder $k$ upon division by $n$.
 
@@ -270,7 +270,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*A 2m x 2n board with an integer in each cell; the move picks three cells forming an L-tromino and adds 1 to each. Find the necessary and sufficient condition, in terms of m, n and the initial numbers, to make all numbers equal.*
+*Um tabuleiro 2m x 2n, com um número inteiro em cada célula; a jogada escolhe três células que formam um tromino em L e soma 1 a cada uma delas. Encontre a condição necessária e suficiente, em termos de m, n e dos números iniciais, para que todos os números fiquem iguais.*
 
 > Em cada casa de um tabuleiro $2m \times 2n$ está escrito um inteiro. A operação permitida é escolher três casas formando uma figura congruente a um L-triminó, como indicado na figura abaixo, e somar $1$ ao inteiro em cada uma das três casas. Determine a condição necessária e suficiente, em função de $m$, $n$ e dos números iniciais, para que seja possível deixar todos os números iguais.
 
@@ -300,7 +300,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*A 2m x 2n board with an integer in each cell; the move picks three cells forming an L-tromino and adds 1 to each. Find the necessary and sufficient condition, in terms of m, n and the initial numbers, to make all numbers equal.*
+*Um tabuleiro 2m x 2n, com um número inteiro em cada célula; a jogada escolhe três células que formam um tromino em L e soma 1 a cada uma delas. Encontre a condição necessária e suficiente, em termos de m, n e dos números iniciais, para que todos os números fiquem iguais.*
 
 > In each cell of a $2m \times 2n$ board an integer is written. The allowed operation is to choose three cells forming a figure congruent to an L-tromino, as indicated in the figure below, and to add $1$ to each of these three cells. Determine the necessary and sufficient condition, in terms of $m$, $n$ and the initial numbers, for it to be possible to make all the numbers equal.
 
