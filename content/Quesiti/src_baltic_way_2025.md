@@ -15,7 +15,7 @@ level: Baltic Way
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Successione con esattamente 2025 coppie per ogni differenza*
+*A sequence with exactly 2025 pairs for each difference*
 
 > Does there exist a sequence of integers $a_1, a_2, \dots$ such that for each integer $d \neq 0$ there are exactly 2025 distinct pairs of indices $(i, j)$ for which $a_i - a_j = d$?
 
@@ -50,7 +50,7 @@ level: Baltic Way
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Parti intere e frazionarie in una successione*
+*Integer and fractional parts in a sequence*
 
 > Let $a_1, a_2, \dots$ be a sequence of real numbers such that
 > $$\{a_n\}\lfloor a_{n+1}\rfloor = \lfloor a_n\rfloor\{a_{n+1}\}$$
@@ -91,7 +91,7 @@ level: Baltic Way
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Funzione subadditiva sui razionali*
+*Subadditive function on the rationals*
 
 > Let $f \colon \mathbb{Q} \to \mathbb{Q}$ be a function that satisfies
 > $$f(x) + f(y) \ge f(x + y)$$
@@ -130,7 +130,7 @@ level: Baltic Way
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Equazione funzionale in quattro variabili*
+*Functional equation in four variables*
 
 > Find all functions $f \colon \mathbb{R} \to \mathbb{R}$ such that
 > $$\bigl(f(a - c) + f(b - d)\bigr)\bigl(f(a) + f(b)\bigr) = f(ad - bc) + f\bigl(f(a) + f(b) - ac - bd\bigr)$$
@@ -169,7 +169,7 @@ level: Baltic Way
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Disuguaglianza tra somme di potenze*
+*Inequality between sums of powers*
 
 > Let $n$ be a positive integer and let $x_1 \le x_2 \le \cdots \le x_n$ be positive real numbers satisfying
 > $$\frac{x_1^3 + x_2^3 + \cdots + x_n^3}{x_1 + x_2 + \cdots + x_n} = \frac{x_1^2 + x_n^2}{2}.$$
@@ -210,7 +210,7 @@ level: Baltic Way
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Palla prigioniera*
+*Prisoner ball*
 
 > Let $n \ge 3$ friends play dodgeball. Initially all players are free. When a free player $A$ knocks out another free player $B$, $A$ imprisons $B$ and frees all players currently imprisoned by $B$. Two knock-outs cannot happen at the same time.
 > Find the least number of knock-outs after which it is possible that among every two players at least one has freed the other one.
@@ -247,7 +247,7 @@ level: Baltic Way
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Aghi in un cubo n×n×n*
+*Needles in an n×n×n cube*
 
 > Let $n$ be an even positive integer. An $n \times n \times n$ cube is composed of $n^3$ unit cubes. A set of $n$ unit cubes that forms a $1 \times 1 \times n$ box is called a needle, which can have three orientations. Find the largest integer $K$, such that it is possible to select $3K$ needles, $K$ in each orientation, such that no two of them share a unit cube.
 
@@ -282,7 +282,7 @@ level: Baltic Way
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Successioni autodescrittive*
+*Self-describing sequences*
 
 > A sequence of non-negative integers $a_1, \ldots, a_n$ is called self-descriptive if
 > $$a_k = |\{i \mid a_i \ge k\}|$$
@@ -323,7 +323,7 @@ level: Baltic Way
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Poliamanti baltici*
+*Baltic polyiamonds*
 
 > A Baltic polyiamond is an $n$-gon with side lengths $n, n-1, \ldots, 2, 1$ in exactly this order, and all internal angles $120^\circ$ or $240^\circ$. Prove that for every Baltic polyiamond, $n$ is divisible by $6$.
 
@@ -358,7 +358,7 @@ level: Baltic Way
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Numeri «meravigliosi»*
+*“Wonderful” numbers*
 
 > A positive integer with 9 digits is called nice if it contains each digit from 1 to 9. A number is called wonderful if it is nice and for each $k = 1, \ldots, 9$, it holds that the $k$-th digit in the number is equal to the position of $k$ in the number. For example, 847296315 is wonderful:
 > - the first digit is 8, which is the position of 1 in the number,
@@ -403,7 +403,7 @@ level: Baltic Way
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Rapporto tra lunghezze di due «Baltic Way»*
+*Ratio of the lengths of two “Baltic Ways”*
 
 > Let $A_1, \ldots, A_n$ be a sequence of points on the Euclidean plane. Some of the points may coincide, but the sequence contains at least two distinct points. A Baltic Way is a route defined by a permutation $B_1, \ldots, B_n$ of the points $A_1, \ldots, A_n$. The length of a Baltic Way is
 > $$|B_1B_2| + |B_2B_3| + \cdots + |B_{n-1}B_n| + |B_nB_1|,$$
@@ -444,7 +444,7 @@ level: Baltic Way
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Incentro, parallela a BC e AI = DQ*
+*Incenter, parallel to BC and AI = DQ*
 
 > In an acute triangle $ABC$ with $AB < AC$, the incentre is $I$ and the circumcircle is $\omega$. The line $AI$ intersects the side $BC$ at $D$. Let $T$ be the point on $\omega$ such that $AT \parallel BC$. The line $TI$ intersects $\omega$ again at $P$ and the circumcircle of triangle $APD$ again at $Q$. Prove that $AI = DQ$.
 
@@ -479,7 +479,7 @@ level: Baltic Way
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Quadrilatero ciclico e PE ⊥ BC*
+*Cyclic quadrilateral and PE ⊥ BC*
 
 > In a cyclic quadrilateral $ABCD$, the lines $AB$ and $CD$ intersect at $E$. A point $P$ lies inside $ABCD$ and satisfies
 > $$\angle BAP = \angle PCB \quad \text{and} \quad \angle CBP = \angle PDC.$$
@@ -516,7 +516,7 @@ level: Baltic Way
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Ortocentro e angolo HPR*
+*Orthocenter and angle HPR*
 
 > In an acute triangle $ABC$ with $AB < AC$, the circumcircle is $\omega$ and the orthocentre is $H$. The point $P$ on major arc $BC$ of $\omega$ satisfies $\angle PCB + \angle ACB = 90^\circ$. The point $R$ on segment $AC$ satisfies $BR = CR$. Prove that $\angle HPR = \angle ACB$.
 
@@ -549,7 +549,7 @@ level: Baltic Way
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Assi dei lati e circocentri allineati*
+*Perpendicular bisectors of the sides and collinear circumcentres*
 
 > In an acute, scalene triangle $ABC$, the perpendicular bisector of $BC$ intersects $AC$ and $AB$ in $A_b$ and $A_c$, respectively. Define $B_c$, $B_a$, $C_a$ and $C_b$ similarly. Prove that the circumcentres of $ABC$, $A_bB_cC_a$, and $A_cB_aC_b$ are collinear.
 
@@ -584,7 +584,7 @@ level: Baltic Way
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Somme delle cifre e abc = 10^n − 1*
+*Digit sums and abc = 10^n − 1*
 
 > Let $a$, $b$, $c$, $n$ be positive integers satisfying $abc = 10^n - 1$. If $S(x)$ denotes the sum of digits of $x$ in decimal notation, prove that
 > $$S(a) + S(b^2) + S(c^4) \ge \sqrt[3]{243n}.$$
@@ -621,7 +621,7 @@ level: Baltic Way
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Numeri «brillanti»*
+*Brilliant numbers*
 
 > A positive integer is called brilliant if its positive divisors can be partitioned into two sets with an equal number of elements and an equal sum of elements.
 > Find all possible values of the number of positive divisors of a brilliant number.
@@ -658,7 +658,7 @@ level: Baltic Way
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Equazione funzionale con mcm*
+*Functional equation with lcm*
 
 > Find all functions $f\colon \mathbb{Z}_{>0} \longrightarrow \mathbb{Z}_{>0}$ such that $f(2) = 1$ and
 > $$\operatorname{lcm}(f(a + b), f(b)) \mid \operatorname{lcm}(a + f(b), b)$$
@@ -697,7 +697,7 @@ level: Baltic Way
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Il gioco di Anna con i divisori*
+*Anna's game with divisors*
 
 > There are 100 positive integers written on a blackboard. Anna plays a game. A move consists of choosing two integers $a$ and $b$ on the blackboard with the property that $a \mid b$, erasing them both and writing the integer $b/a$. She makes moves until there are no more valid moves, at which point the game ends.
 > Find the largest $N$ such that for some initial state Anna can both:
@@ -739,7 +739,7 @@ level: Baltic Way
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Permutazioni con i·aᵢ distinti modulo n*
+*Permutations with i·aᵢ distinct modulo n*
 
 > Determine all positive integers $n$ such that there exists a permutation $a_1, \ldots, a_n$ of $1, \ldots, n$, where the numbers $a_1, 2a_2, \ldots, na_n$ are all pairwise distinct modulo $n$.
 

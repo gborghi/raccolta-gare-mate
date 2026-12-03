@@ -133,7 +133,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Skew lines and transversals in space; a quadric surface S given by xy+yz+zx-(x+y+z)+1=0 containing three cube edges D1,D2,D3; lines meeting S in 0,1,2 points; transversals to four lines.*
+*Droites non coplanaires et transversales dans l'espace ; une quadrique S définie par xy+yz+zx-(x+y+z)+1=0, contenant trois arêtes de cube D1, D2, D3 ; droites coupant S en 0, 1 ou 2 points ; transversales à quatre droites.*
 
 > Problème 2 : Tiré à quatre épingles
 >
@@ -164,7 +164,7 @@ level: Concours Général
 
 *Rette sghembe e trasversali nello spazio; una quadrica S di equazione xy+yz+zx-(x+y+z)+1=0 contenente tre spigoli D1, D2, D3 di un cubo; rette che incontrano S in 0, 1 o 2 punti; trasversali a quattro rette.*
 
-> Problema 2: Tiré à quatre épingles
+> Problema 2: Tirato da quattro spilli
 >
 > **1.** Nello spazio, siano $D_1$, $D_2$ due rette sghembe e sia $M$ un punto che non appartiene né a $D_1$ né a $D_2$. Dimostrare che esiste al più una retta passante per $M$ e secante sia $D_1$ sia $D_2$. In quale caso non ne esiste alcuna?
 >
@@ -192,7 +192,7 @@ level: Concours Général
 
 *Skew lines and transversals in space; a quadric surface S given by xy+yz+zx-(x+y+z)+1=0 containing three cube edges D1,D2,D3; lines meeting S in 0,1,2 points; transversals to four lines.*
 
-> Problem 2: Tire a quatre epingles.
+> Problem 2: Pulled by four pins
 > 
 > **1.** In space, let $D_1, D_2$ be two non-coplanar (skew) lines and let $M$ be a point belonging neither to $D_1$ nor to $D_2$. Show that there exists at most one line passing through $M$ and cutting both $D_1$ and $D_2$. In which case does none exist?
 > 
