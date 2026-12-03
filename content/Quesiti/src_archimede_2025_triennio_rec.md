@@ -59,7 +59,7 @@ level: triennio
 <div class="qlang-switch" data-default="it"></div>
 
 
-*X+Y per somma di due decimali periodici come frazione*
+*X+Y come somma di due decimali periodici espressa come frazione*
 
 > Consideriamo questi due numeri periodici:
 > a = 0,123 = 0,123123123 . . .

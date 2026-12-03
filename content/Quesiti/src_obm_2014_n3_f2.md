@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ratio EG/GD in equilateral triangle with trisection points*
+*Razão EG/GD em triângulo equilátero com pontos de trisseção*
 
 > No desenho abaixo, o triângulo $ABC$ é equilátero e $BD = CE = AF = \dfrac{AB}{3}$. A razão $\dfrac{EG}{GD}$ pode ser escrita na forma $\dfrac{m}{n}$, com $\operatorname{mdc}(m,n) = 1$. Quanto vale $m + n$?
 
@@ -109,7 +109,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Integer closest to a_{2014} in a recursive sequence*
+*Inteiro mais próximo de a_{2014} numa sequência recursiva*
 
 > A sequência $a_1, a_2, a_3, \ldots$ satisfaz $a_1 = 1$ e $a_n = \left\lceil \sqrt{a_{n-1}^2 + n} \right\rceil$. Qual é o inteiro mais próximo de $a_{2014}$?
 
@@ -334,7 +334,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum points so every unit circle inside square 4x4 contains a point*
+*Pontos mínimos para que todo círculo unitário dentro do quadrado 4x4 contenha um ponto*
 
 > Seja $ABCD$ um quadrado de lado $4$. O conjunto $S$ de pontos no interior de $ABCD$ tem a seguinte propriedade: todo círculo de raio $1$ contido totalmente em $ABCD$ contém, em sua borda ou em seu interior, pelo menos um ponto de $S$. Qual é a quantidade mínima de pontos em $S$?
 
@@ -379,7 +379,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Length SU in quadrilateral with inscribed circle, given tangent lengths*
+*Comprimento SU no quadrilátero com círculo inscrito, dados os comprimentos das tangentes*
 
 > Um círculo tangencia os lados do quadrilátero $ABCD$. Os pontos de tangência são $R$ sobre $AB$, $S$ sobre $BC$, $T$ sobre $CD$ e $U$ sobre $DA$. Sabe-se que $AU = 1$, $DU = 2$, $BS = 2$ e $CS = 4$. Calcule o comprimento $SU$.
 

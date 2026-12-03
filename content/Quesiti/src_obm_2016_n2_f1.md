@@ -214,7 +214,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Valuta (x^3-1)/(1+x^2+(x+1)^2) per x=2015*
+*Evaluate (x^3-1)/(1+x^2+(x+1)^2) for x=2015*
 
 > Sia $x=2015$. The given expression can be rewritten as $$\frac{x^3-1^3}{1^2+x^2+(x+1)^2}=\frac{(x-1)(x^2+x+1)}{2(x^2+x+1)}=\frac{x-1}{2}.$$ Thus the value sought is $\frac{2015-1}{2}=1007$. What is the value of the expression? (Note: original multiple-choice options are not reproduced in the source gabarito.)
 
@@ -284,7 +284,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Quale delle affermazioni sulle medie dei voti di due classi è vera?*
+*Which of the statements about the average grades of two classes is true?*
 
 > The table shows the sum of the grades of the students of classes A and B on the Mathematics and Portuguese tests: Class A Mathematics $6\cdot 20=120$, Class B Mathematics $9\cdot 30=270$, Class A Portuguese $8\cdot 20=160$, Class B Portuguese $5\cdot 30=150$. Analysing the data shows items (a) and (b) are false; the joint Mathematics average of the two classes is $\frac{120+270}{50}$, so (c) is false; the averages of the two tests are $280/40=7$ and $420/60=7$, making (d) false; and (e) is true since the overall average is $$\frac{120+160+270+150}{20+20+30+30}=7.$$ Which statement is correct? (Note: original multiple-choice options are not reproduced in the source gabarito.)
 
@@ -611,7 +611,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Operazioni di fusione minime per rendere uguali i mucchi 1,2,...,9,11, la cui somma è 56*
+*Minimal merging operations to make piles 1,2,...,9,11 equal, whose sum is 56*
 
 > The total sum of the stones is $1+2+3+\dots+9+11=56$. For the piles to have a common value $k$, this must divide $56$; and since some piles already have $11$ stones, each final pile has at least $11$, so the possible values are $14$, $28$ or $56$. Obtaining piles of $28$ takes two operations, piles of $56$ fewer, and piles of $14$ take $6$ operations, which can be executed as $$(11+3),(9+5),(8+6),(7+4+2+1).$$ What is the minimum number of operations? (Note: original multiple-choice options are not reproduced in the source gabarito.)
 

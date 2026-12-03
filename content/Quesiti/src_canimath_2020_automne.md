@@ -257,7 +257,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Show 12 pebbles on an 8x8 board can be covered by coloring 4 rows and 4 columns red*
+*Montrer que 12 cailloux sur un plateau 8x8 peuvent être recouverts en coloriant 4 lignes et 4 colonnes en rouge.*
 
 > On pose $12$ cailloux sur un échiquier à $8$ lignes et $8$ colonnes. Chaque caillou a été posé sur une des $64$ cases de l'échiquier (avec au plus un caillou par case). Montrer qu'il est possible de colorier en rouge $4$ lignes et $4$ colonnes de façon à ce que chacun des $12$ cailloux soit sur une case rouge.
 
@@ -345,7 +345,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Maximum size of a subset of {1,...,200} whose pairwise differences are never prime*
+*Taille maximale d'un sous-ensemble de {1,...,200} dont les différences deux à deux ne sont jamais premières*
 
 > Soit $S$ un ensemble inclus dans $\{1, 2, 3, \ldots, 199, 200\}$. On dit que $S$ est joli si, pour tous les éléments $a$ et $b$ de $S$, le nombre $a - b$ n'est pas un nombre premier. Quel est le nombre maximal d'éléments d'un joli ensemble inclus dans $\{1, 2, 3, \ldots, 199, 200\}$ ?
 >
@@ -504,7 +504,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Determine il numero di pecore perfetto in quadrato di ciascun pastore dato il limite di somma e la parità (liceu)*
+*Determina il numero di pecore perfetto in quadrato di ciascun pastore dato il limite di somma e la parità (liceo)*
 
 > Noémie e Tristan sono pastori. Ognuno di essi possiede un numero di pecore che è un quadrato perfetto, cioè un intero che può essere scritto nella forma $n^2 = n \times n$ con $n$ un intero non negativo. Scriviamo così $a^2$ per il numero di pecore di Noémie e $b^2$ per quello di Tristan. Dopo un rapido conteggio del numero totale di pecore, si deduce che $97 \le a^2 + b^2 \le 108$. Determina il numero di pecore di ciascuna, sapendo che:
 > 
@@ -628,7 +628,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find integers n>=2 expressible as a^3+d^3 with a the smallest prime divisor and d a divisor*
+*Trouver les entiers n>=2 pouvant s'exprimer sous la forme a^3+d^3, où a est le plus petit diviseur premier et d est un diviseur.*
 
 > Trouver les entiers $n$ supérieurs ou égaux à $2$ tels que, si on note $a$ le plus petit diviseur premier de $n$, on peut trouver un diviseur positif de $n$ noté $d$ tel que $n = a^3 + d^3$.
 
@@ -670,7 +670,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Compute area of triangle MND in a unit-area parallelogram with M on BD, MD=3MB*
+*Calculez l'aire du triangle MND dans un parallélogramme d'aire unité, avec M sur BD et MD=3MB.*
 
 > Soit $ABCD$ un parallélogramme d’aire $1$ et $M$ un point appartenant au segment $[BD]$ tel que $MD = 3MB$. On note $N$ le point d’intersection des droites $(AM)$ et $(CB)$. Calculer l’aire du triangle $MND$.
 

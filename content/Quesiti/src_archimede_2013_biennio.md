@@ -479,7 +479,7 @@ level: biennio
 \end{document}
 ```
 
-> In un trapezio ABCD la base maggiore AB è tripla della base
+> Num trapézio ABCD, a base maior AB é tripla da base
 > minore CD. Indicato con E il punto medio della diagonale
 > BD, qual è il rapporto fra l’area del triangolo CDE e l’area
 > del trapezio?

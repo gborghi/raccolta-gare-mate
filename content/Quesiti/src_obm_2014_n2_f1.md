@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Which difference of two consecutive primes is impossible?*
+*Qual diferença entre dois primos consecutivos é impossível?*
 
 > Um número natural maior do que um é primo quando tem somente dois divisores naturais: 1 e o próprio número. Assim, são primos os números $2, 3, 5, 7, \ldots$ Qual dos números a seguir não pode ser igual à diferença entre dois números primos?
 >
@@ -137,7 +137,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Three workers paint walls at different rates; find total time*
+*Três trabalhadores pintam paredes com velocidades diferentes; determine o tempo total.*
 
 > Manuel, Antônio e Joaquim começam a pintar, no mesmo instante, três muros iguais de 60 metros de comprimento, um muro para cada um. Nos 10 primeiros minutos de trabalho, Manuel pinta 2 metros, Antônio 3 metros e Joaquim, 5 metros. Quem termina a sua parte, imediatamente passa a ajudar os outros, até que os três juntos terminem todo o trabalho. Quanto tempo levou para o trabalho ser feito?
 >
@@ -247,7 +247,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Four 20 cm square sheets folded in sequence; find area of figure 4*
+*Quatro folhas quadradas de 20 cm dobradas em sequência; determine a área da figura 4.*
 
 > Esmeralda tem quatro folhas quadradas iguais, de lado 20 cm. Ela cola uma folha sobre a outra, fazendo um vértice da folha de cima coincidir com o centro da folha de baixo, alinhando horizontalmente quatro vértices dessas folhas, conforme figuras 1 e 2. Ela continua fazendo isto, até colar as quatro folhas, de acordo com as figuras 3 e 4. Qual é a área da figura 4?
 >
@@ -357,7 +357,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Four messages about safe/unsafe cave doors; deduce which door is safe*
+*Quatro mensagens sobre portas de caverna seguras/inseguras; deduza qual porta é segura*
 
 > Roraima Jonas, um arqueólogo aventureiro, ao fugir de uma caverna se depara com quatro portas, numeradas de 1 até 4, e quatro mensagens. As mensagens dizem:
 >
@@ -431,7 +431,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Distribute 240 reais equally; reducing by 1 real per nephew allows exactly 2014 divisors*
+*Distribua 240 reais igualmente; reduzir em 1 real por sobrinho permite exatamente 2014 divisores*
 
 > Rosa resolveu distribuir 250 reais para seus sobrinhos, dando a mesma quantia inteira (sem centavos) para cada um e percebeu que sobrariam 10 reais. Então ela pensou em diminuir em 1 real a quantia de cada um e descobriu que sobrariam 22 reais. Por fim, ela resolveu distribuir apenas 240 reais. Quanto ganhou cada sobrinho?
 >
@@ -707,7 +707,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*What date is June 3, 2014 in the Julian calendar?*
+*Que data é 3 de junho de 2014 no calendário juliano?*
 
 > Em Portugal, o dia 4 de outubro de 1582 foi o último dia do calendário juliano, que foi substituído pelo calendário adotado atualmente, o calendário gregoriano. O dia seguinte foi definido como 15 de outubro de 1582, ou seja, não houve os dias 5 a 14 de outubro de 1582. A única diferença entre os calendários é que, no calendário juliano, todos os anos múltiplos de 4 eram bissextos; no calendário gregoriano, os anos que são múltiplos de 100, mas não de 400, não são bissextos. Assim, 1900 seria um ano bissexto no calendário juliano, mas não no calendário gregoriano. Que dia seria hoje, 3 de junho de 2014, se não tivéssemos mudado de calendário?
 >
@@ -1002,7 +1002,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Roots of two quadratics related; find value of a*
+*Raízes de duas quadráticas relacionadas; determine o valor de a*
 
 > As raízes da equação $x^2 - ax + b = 0$ são diferentes de zero e são os quadrados das raízes da equação $x^2 - bx + a = 0$. As raízes não são necessariamente reais, mas $a$ e $b$ são reais. Então o valor de $a$ é:
 >
@@ -1108,7 +1108,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Point on angle bisector; given area of one sub-triangle, find area of other*
+*Ponto sobre a bissetriz do ângulo; dada a área de um dos subtriângulos, determine a área do outro*
 
 > No triângulo $ABC$, $AB = 5$ e $AC = 6$. Seja $P$ um ponto sobre a bissetriz interna do ângulo $\widehat{BAC}$. Se a área de $APB$ é $\dfrac{5}{2}$, a área de $APC$ é:
 >
@@ -1161,7 +1161,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Square ABCD side 1; external triangles on each side; area of outer quadrilateral*
+*Quadrado ABCD, lado 1; triângulos externos em cada lado; área do quadrilátero externo*
 
 > Considere um quadrado $ABCD$ de lado 1. Externamente ao quadrado, são formados os triângulos equiláteros $ABE$, $BCF$, $CDG$ e $DAH$. Qual a área do quadrilátero $EFGH$?
 >
@@ -1379,7 +1379,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest difference between consecutive 4-distinct-digit numbers in sorted list*
+*Maior diferença entre números consecutivos de 4 dígitos distintos na lista ordenada*
 
 > Juca fez uma lista de todos os números inteiros positivos de quatro algarismos distintos, em ordem crescente. Em seguida, fez outra lista das diferenças positivas entre todos os pares de números vizinhos. Na segunda lista, qual foi o maior número que Juca escreveu?
 >

@@ -60,7 +60,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count distinct rectangular boxes built from 216 unit cubes*
+*Conte o número de caixas retangulares distintas construídas a partir de 216 cubos unitários*
 
 > De quantas maneiras diferentes podemos construir um paralelepípedo usando exatamente 216 blocos cúbicos de medidas $1 \times 1 \times 1$?
 >
@@ -221,7 +221,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find n and m after erasing m from {1,...,n} leaves average 134/11*
+*Encontre n e m, sabendo que, após apagar m de {1,...,n}, a média fica 134/11.*
 
 > Listamos os inteiros de $1$ a $n$. Desta lista apagamos o inteiro $m$. A média dos $n - 1$ números restantes é $\dfrac{134}{11}$. Determine $n$ e $m$.
 

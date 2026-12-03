@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sum of digits of a 101-digit number with 0s and 1s*
+*Soma dos dígitos de um número de 101 dígitos com 0s e 1s*
 
 > O número $N = 1010010100101\ldots$ contém somente os algarismos $0$ e $1$, de modo que o número de algarismos $0$ entre dois algarismos $1$ é um ou dois, alternadamente. O número $N$ tem exatamente $101$ algarismos. Qual é a soma de todos os algarismos do número $N$?
 
@@ -109,7 +109,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find A/223 from a telescoping sum pattern*
+*Encontre A/223 a partir de um padrão de soma telescópica*
 
 > Observe as igualdades a seguir:
 > $$1 + 2 + 1 = 4$$
@@ -274,7 +274,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find a^b after correcting one digit in a wrong addition*
+*Encontre a^b após corrigir um dígito numa adição errada*
 
 > A adição ao lado está incorreta. Entretanto, se substituirmos somente um certo algarismo $a$, toda vez que ele aparece, por um certo algarismo $b$, a conta fica correta. Qual é o valor de $a^b$?
 > $$\begin{array}{r} 742586 \\ +\;829430 \\ \hline 1212016 \end{array}$$
@@ -289,7 +289,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Trovare a^b dopo aver corretto una cifra in una somma errata*
+*Find a^b after correcting one digit in an incorrect sum.*
 
 > La seguente addizione è errata. Tuttavia, se sostituiamo con un altro digit $b$ soltanto un digit $a$ ovunque esso compaia, l'addizione diventa corretta. Qual è il valore di $a^b$?
 > $$\begin{array}{r} 742586 \\ +\;829430 \\ \hline 1212016 \end{array}$$
@@ -322,7 +322,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Areas of triangles ABF and ADF in square with midpoint and line*
+*Áreas dos triângulos ABF e ADF em um quadrado com ponto médio e reta*
 
 > A área do quadrado $ABCD$ é $300\,\text{cm}^2$. Na figura, $M$ é ponto médio de $CD$ e o ponto $F$ pertence à reta $BC$.
 >
@@ -383,7 +383,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum number of distinct total masses from six discs of 1–6 kg*
+*Número máximo de massas totais distintas a partir de seis discos de 1–6 kg*
 
 > Esmeralda comprou seis discos de ferro para usar num aparelho de ginástica. Esses discos têm massas $1, 2, 3, 4, 5$ e $6$ quilogramas, respectivamente. Esmeralda pode combiná-los e obter outras massas, como por exemplo:
 > $$1\text{ disco de }2\,\text{kg} + 1\text{ disco de }6\,\text{kg} = 8\,\text{kg}.$$
@@ -436,7 +436,7 @@ level: OBM Nível 1
 
 *Diagonal sums in a 10×10 grid; sum mod 100 for diagonal 2007*
 
-> Observe como o quadriculado ao lado é preenchido.
+> Observe como a grade ao lado é preenchida.
 >
 > a) Qual é a soma dos elementos da diagonal $9$?
 >

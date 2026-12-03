@@ -305,7 +305,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest n>1 to place n pieces on n×n board with no two in same row, column, or diagonal.*
+*Menor n>1 para colocar n peças em um tabuleiro n×n, de modo que nenhuma duas fiquem na mesma linha, coluna ou diagonal.*
 
 > Qual é o menor valor de $n > 1$ para o qual é possível colocar $n$ peças sobre um tabuleiro $n \times n$ de modo que não haja duas peças sobre a mesma linha, mesma coluna ou mesma diagonal? As figuras a seguir mostram pares de peças na mesma linha, na mesma coluna e na mesma diagonal em diversos tabuleiros.
 >
@@ -356,7 +356,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*In square ABCD of side 4 with K on AD, L on AB, M on BC and KLM an isosceles right triangle with right angle at L, find the area of quadrilateral CDKM.*
+*No quadrado ABCD, de lado 4, com K em AD, L em AB, M em BC e KLM sendo um triângulo isósceles retângulo com o ângulo reto em L, determine a área do quadrilátero CDKM.*
 
 > Na figura a seguir, $ABCD$ é um quadrado de lado $4$, $K$ pertence ao lado $AD$, $L$ pertence ao lado $AB$, $M$ pertence ao lado $BC$ e $KLM$ é um triângulo retângulo isósceles, sendo $L$ o ângulo reto. Então a área do quadrilátero $CDKM$ é igual a:
 >
@@ -564,7 +564,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Esmeralda's 5 books are re-shelved with exactly two in their original place and the rest displaced; count the ways.*
+*Os 5 livros de Esmeralda são recolocados nas prateleiras de modo que exatamente dois fiquem no lugar original e os demais sejam deslocados; conte as maneiras.*
 
 > Esmeralda tem cinco livros sobre heráldica em uma estante. No final de semana, ela limpou a estante e, ao recolocar os livros, colocou dois deles no lugar onde estavam antes e os demais em lugares diferentes de onde estavam. De quantas maneiras ela pode ter feito isso?
 >
@@ -631,7 +631,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Una prova di 6 domande per 18 studenti; ogni studente ha avuto esattamente 4 risposte corrette e ogni domanda ha avuto lo stesso numero m di risposte corrette; determina m.*
+*A test with 6 questions for 18 students; each student had exactly 4 correct answers, and each question had the same number m of correct answers; determine m.*
 
 > Professor Piraldo applied a test of $6$ questions to $18$ students. Each question is worth $0$ or $1$ point; there are no partial scores. After the test, Piraldo made a table like the one below to organize the grades, in which each row represents a student and each column represents a question. $$\begin{array}{c|cccccc} \text{Students} & 1 & 2 & 3 & 4 & 5 & 6 \\ \hline \text{Arnaldo} & 0 & 1 & 1 & 1 & 1 & 0 \\ \text{Bernaldo} & 1 & 1 & 1 & 0 & 0 & 1 \\ \text{Cernaldo} & 0 & 1 & 1 & 1 & 1 & 0 \\ \vdots & & & & & & \end{array}$$ Piraldo found that each student got exactly $4$ questions correct and that each question had the same number $m$ of correct answers. What is the value of $m$? (A) $8$ (B) $9$ (C) $10$ (D) $12$ (E) $14$
 
@@ -948,7 +948,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two externally tangent circles (radii 3 and 4) with common external tangents at P,Q and R,S and internal tangent meeting them at M,N; ratio of areas of quadrilaterals MNPQ and MNRS.*
+*Duas circunferências tangentes externamente (raios 3 e 4), com tangentes externas comuns em P,Q e R,S, e uma tangente interna que as encontra em M,N; razão entre as áreas dos quadriláteros MNPQ e MNRS.*
 
 > Os círculos $C_1$ e $C_2$, de raios $3$ e $4$, respectivamente, são tangentes externamente em $T$. As tangentes externas comuns tocam $C_1$ em $P$ e $Q$ e $C_2$ em $R$ e $S$. A tangente interna comum em $T$ corta as tangentes externas nos pontos $M$ e $N$, como mostra a figura. A razão entre as áreas dos quadriláteros $MNPQ$ e $MNRS$ é
 >
@@ -1043,7 +1043,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*N is a power tower of 2009 eights; repeatedly sum digits to a single digit (digital root); find it.*
+*N é uma torre de potências de 2009 oitos; some os dígitos repetidamente até obter um único dígito (raiz digital); determine esse dígito.*
 
 > Seja $N = 8^{8^{\cdot^{\cdot^{8}}}}$, em que aparecem $2009$ números $8$. Agilulfo ficou de castigo: ele deve escrever a soma dos dígitos de $N$, obtendo um número $M$; em seguida, deve calcular a soma dos dígitos de $M$; e deve repetir o procedimento até obter um número de um único dígito. Vamos ajudar Agilulfo: esse dígito é
 >

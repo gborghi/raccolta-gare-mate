@@ -239,7 +239,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Rafael chooses cards from an arithmetic set summing to 100*
+*Rafael escolhe cartas de um conjunto aritmético cuja soma é 100.*
 
 > Rafael tem $10$ cartões. Cada um tem escrito um dos números $3$, $8$, $13$, $18$, $23$, $28$, $33$, $48$, $53$, $68$, e todos os dez números aparecem. Qual o menor número de cartões que Rafael pode escolher de modo que a soma dos números nos cartões escolhidos seja exatamente $100$?
 >
@@ -294,7 +294,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Runners on a regular n-gon track meet at vertices; find n*
+*Corredores numa pista em forma de polígono regular de n lados se encontram nos vértices; determine n*
 
 > Em uma pista de corrida, cujo formato é de um polígono regular de $n$ vértices, numerados de $1$ até $n$ no sentido anti-horário, existem três pessoas: Nelly, Sônia e Penha, estando inicialmente todas em um mesmo vértice. Em um dado momento elas começam a caminhar pelos lados do polígono. Nelly caminha no sentido anti-horário, enquanto que Sônia e Penha caminham no sentido contrário. Nelly cruza com Sônia pela primeira vez em um vértice e com Penha dois vértices à frente. A velocidade de Nelly é o dobro da velocidade de Sônia e a velocidade de Sônia é o dobro da velocidade de Penha. Quantos vértices tem o polígono?
 >
@@ -449,7 +449,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ways to make R\$10.00 with 10-cent and 25-cent coins, at least one of each*
+*Maneiras de fazer R$ 10,00 com moedas de 10 centavos e 25 centavos, tendo pelo menos uma de cada*
 
 > De quantas maneiras podemos dividir R\$ $10{,}00$ em moedas de $10$ centavos e de $25$ centavos, se pelo menos uma moeda de cada valor tem que ser usada?
 >
@@ -653,7 +653,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of real solutions of the cyclic system a^2=b+2, b^2=c+2, c^2=a+2*
+*Número de soluções reais do sistema cíclico a^2=b+2, b^2=c+2, c^2=a+2*
 
 > O número de soluções reais do sistema
 > $$\begin{cases} a^2 = b + 2 \\ b^2 = c + 2 \\ c^2 = a + 2 \end{cases}$$
@@ -710,7 +710,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Probability Bernaldo has no spades given Arnaldo has none*
+*Probabilidade de Bernaldo não ter espadas, dado que Arnaldo não tem nenhuma*
 
 > Arnaldo, Bernaldo, Cernaldo e Dernaldo baralharam as $52$ cartas de um baralho e distribuíram $13$ cartas para cada um. Arnaldo ficou surpreso: “Que estranho, não tenho nenhuma carta de espadas.” Qual a probabilidade de Bernardo também não ter cartas de espadas?
 >
@@ -816,7 +816,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Quadrilateral ABCD with given angles; find angle DBC*
+*Quadrilátero ABCD com ângulos dados; determine o ângulo DBC*
 
 > Dado o quadrilátero $ABCD$ tal que $\angle CAD = 25°$, $\angle ACD = 45°$ e $\angle BAC = \angle BCA = 20°$, qual o valor do ângulo $\angle DBC$?
 >
@@ -867,7 +867,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Isosceles triangle PQR; tangent to circumcircle at Q meets extension of PR at X; find RX*
+*Triângulo isósceles PQR; a reta tangente à circunferência circunscrita em Q encontra a reta que prolonga PR em X; determine RX*
 
 > No triângulo $PQR$ isósceles, com $PQ = PR = 3$ e $QR = 2$, a tangente à sua circunferência circunscrita no ponto $Q$ encontra o prolongamento do lado $PR$ em $X$. O valor de $RX$ é:
 >

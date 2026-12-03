@@ -82,7 +82,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove sigma(n)=2n-1 iff n is a quasi-perfect number*
+*Prove que σ(n)=2n-1 se, e somente se, n for um número quase perfeito*
 
 > Seja $\sigma(n)$ a soma de todos os divisores positivos de $n$, onde $n$ é um inteiro positivo (por exemplo, $\sigma(6) = 12$ e $\sigma(11) = 12$). Dizemos que $n$ é quase perfeito se $\sigma(n) = 2n - 1$ (por exemplo, $4$ é quase perfeito, pois $\sigma(4) = 7$). Sejam $n \bmod k$ o resto da divisão de $n$ por $k$ e
 > $$s(n) = \sum_{k=1}^{n} (n \bmod k)$$
@@ -194,7 +194,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all speeds v so a car never stops at any traffic light*
+*Encontre todas as velocidades v tais que um carro nunca pare em nenhum semáforo.*
 
 > A avenida Providência tem infinitos semáforos igualmente espaçados e sincronizados. A distância entre dois semáforos consecutivos é de $1.500$ m. Os semáforos ficam abertos por $1$ min $30$ s, depois fechados por $1$ min, depois abertos por $1$ min $30$ s e assim sucessivamente. Suponha que um carro trafegue com velocidade constante igual a $v$, em m/s, pela avenida Providência.
 >
@@ -247,7 +247,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count distance-preserving functions on a sequence space*
+*Conte funções que preservam a distância num espaço de sequências*
 
 > Seja $X$ o conjunto de todas as seqüências $\underline{a} = (a_1, a_2, \ldots, a_{2000})$ tais que $a_i \in \{0,1,2\}$ se $1 \le i \le 1000$ e $a_i \in \{0,1\}$ se $1001 \le i \le 2000$. Dados $\underline{a}$ e $\underline{b}$ em $X$, definimos a distância $d(\underline{a}, \underline{b})$ entre $\underline{a}$ e $\underline{b}$ como sendo o número de valores de $i$, $1 \le i \le 2000$, tais que $a_i \ne b_i$. Determine o número de funções $f : X \to X$ que preservam distância, isto é, tais que $d(f(\underline{a}), f(\underline{b})) = d(\underline{a}, \underline{b})$, para quaisquer $\underline{a}$ e $\underline{b}$ em $X$.
 
@@ -294,7 +294,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*How many pieces does a cube split into by 28 perpendicular bisector planes?*
+*Em quantas peças um cubo é dividido por 28 planos mediadores perpendiculares?*
 
 > Seja $C$ um cubo de madeira. Para cada um dos $28$ pares de vértices de $C$ cortamos o cubo $C$ pelo plano mediador dos dois vértices do par. Em quantos pedaços fica dividido o cubo?
 >

@@ -546,7 +546,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two cyclists on opposite sides of a 45 km loop, find meeting time*
+*Dois ciclistas em lados opostos de um percurso circular de 45 km; determine o tempo de encontro.*
 
 > Ao redor de um grande lago existe uma ciclovia de 45 quilômetros de comprimento, na qual sempre se retorna ao ponto de partida se for percorrida num único sentido. Dois amigos partem de um mesmo ponto com velocidades constantes de 20 km por hora e 25 km por hora, respectivamente, em sentidos opostos. Quando se encontram pela primeira vez, o que estava correndo a 20 km por hora aumenta para 25 km por hora e o que estava a 25 km por hora diminui para 20 km por hora. Quanto tempo o amigo que chegar primeiro ao ponto de partida deverá esperar pelo outro?
 >
@@ -1147,7 +1147,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Tangram area of shaded region given total area 64 cm²*
+*Área do tangram da região sombreada, dada a área total de 64 cm²*
 
 > A figura a seguir representa um Tangram, quebra-cabeças chinês formado por 5 triângulos, 1 paralelogramo e 1 quadrado. Sabendo que a área do Tangram a seguir é $64\text{ cm}^2$, qual é a área, em $\text{cm}^2$, da região sombreada?
 >

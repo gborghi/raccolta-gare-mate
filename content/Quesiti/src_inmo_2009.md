@@ -61,9 +61,9 @@ level: INMO
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Sequenza di 0/1 in base alla parità del numero di divisori; razionale o irrazionale?*
+*0/1 sequence based on the parity of the number of divisors; rational or irrational?*
 
-> Definire una successione $(a_n)_{n \ge 1}$ nel modo seguente:
+> Define a sequence $(a_n)_{n \ge 1}$ as follows:
 > $$a_n = \begin{cases} 0, & \text{if the number of positive divisors of } n \text{ is odd,} \\ 1, & \text{if the number of positive divisors of } n \text{ is even.} \end{cases}$$
 > (I divisori positivi di $n$ includono $1$ nonché $n$.) Sia $x = 0.a_1 a_2 a_3 \ldots$ il numero reale la cui espansione decimale contiene $a_n$ alla $n$-esima cifra, $n \ge 1$. Determinare, con dimostrazione, se $x$ è razionale o irrazionale.
 

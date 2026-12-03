@@ -127,7 +127,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Distinct integers with all pairwise sums prime*
+*Entiers distincts dont toutes les sommes deux à deux sont premières*
 
 > Sur un tableau sont écrits $n\geqslant 2$ nombres entiers strictement positifs deux à deux distincts. Ceux-ci vérifient la propriété suivante : quels que soient les 2 nombres que l'on choisit parmi ces $n$ nombres, leur somme est un nombre premier.
 >
@@ -183,7 +183,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Three numbers with ab + bc + ca ≥ 0*
+*Trois nombres tels que ab + bc + ca ≥ 0*
 
 > Aline écrit au tableau $n\geqslant 3$ nombres réels deux à deux distincts.
 >
@@ -356,7 +356,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Three concurrent lines from reflections of A (middle school)*
+*Trois droites concourantes issues des réflexions de A (collège)*
 
 > Soit $ABC$ un triangle tel que $AB < BC$ et soit $D$ le symétrique de $A$ par rapport à $B$, et $E$ le symétrique de $A$ par rapport à $C$. Soit $P$ le point d’intersection des droites $(DC)$ et $(BE)$ et soit $Q$ le point d’intersection de la droite $(DC)$ et de la perpendiculaire à $(DC)$ passant par $E$. Soit $R$ le point de la droite $(BC)$ tel que le triangle $CQR$ soit isocèle en $R$.
 >
@@ -474,7 +474,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*White rectangle in a 4×4 grid with two black cells*
+*Rectangle blanc dans une grille 4×4 avec deux cellules noires*
 
 > Dans une grille $4 \times 4$, deux des seize cases sont coloriées en noir et les quatorze autres en blanc. Déterminer le plus grand nombre entier positif $k$ tel que, peu importe quelles cases sont coloriées en noir, on peut toujours trouver un rectangle, formé de $k$ cases entières, dont les côtés sont parallèles aux côtés de la grille et qui ne contienne aucune case noire.
 
@@ -524,7 +524,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Angle bisector in a circle with diameter AD: DX = DY*
+*Bissectrice d'un angle dans un cercle de diamètre AD : DX = DY*
 
 > Soient $A$ et $D$ deux points distincts, et $\Omega$ le cercle de diamètre $[AD]$. On note $B$ et $C$ deux points sur le cercle $\Omega$ tels que les points $A$, $B$, $C$ et $D$ sont distincts deux à deux et se trouvent dans cet ordre sur le cercle. On note $X$ et $Y$ les points d’intersection de la bissectrice de l’angle $\widehat{BAC}$ avec les droites $(BD)$ et $(CD)$ respectivement.
 >
@@ -648,7 +648,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Three concurrent lines from reflections of A (high school)*
+*Trois droites concourantes issues des réflexions de A (lycée)*
 
 > Soit $ABC$ un triangle tel que $AB < BC$ et soit $D$ le symétrique de $A$ par rapport à $B$, et $E$ le symétrique de $A$ par rapport à $C$. Soit $P$ le point d’intersection des droites $(DC)$ et $(BE)$ et soit $Q$ le point d’intersection de la droite $(DC)$ et de la perpendiculaire à $(DC)$ passant par $E$. Soit $R$ le point de la droite $(BC)$ tel que le triangle $CQR$ soit isocèle en $R$.
 >

@@ -129,7 +129,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Angle LRP with PQ tangent at N to circle through L,M,N and LM=LN*
+*Ângulo LRP, sendo PQ tangente ao círculo que passa por L, M, N no ponto N, e LM = LN*
 
 > Na figura, a reta $PQ$ toca em $N$ o círculo que passa por $L$, $M$ e $N$. A reta $LM$ corta a reta $PQ$ em $R$. Se $LM = LN$ e a medida do ângulo $P\hat{N}L$ é $\alpha$, $\alpha < 60^\circ$, quanto mede o ângulo $L\hat{R}P$?
 >
@@ -240,7 +240,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find digit n: a multiple of 7 flanked by 2004 and a number of 2005 digits*
+*Encontre o dígito n: um múltiplo de 7 ladeado por 2004 e por um número de 2005 dígitos*
 
 > Esmeralda digitou corretamente um múltiplo de $7$ muito grande, com $4010$ algarismos. Da esquerda para a direita, os seus algarismos são $2004$ algarismos $1$, um algarismo $n$ e $2005$ algarismos $2$. Qual é o valor de $n$?
 >
@@ -522,7 +522,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Shortest path through all 14 vertices of cube wire network with face diagonals*
+*Caminho mais curto através de todos os 14 vértices da rede de fios de um cubo com diagonais das faces*
 
 > A figura mostra um cubo de aresta $1$ no qual todas as doze diagonais de face foram desenhadas. Com isso, criou-se uma rede com $14$ vértices (os $8$ vértices do cubo e os $6$ centros de faces) e $36$ arestas (as $12$ arestas do cubo e mais $4$ sobre cada uma das $6$ faces). Qual é o comprimento do menor caminho que é formado por arestas da rede e que passa por todos os $14$ vértices?
 >
@@ -691,7 +691,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Length CD in triangle ABC with D on BC, AB=AD=2, BD=1, angle bisector condition*
+*Comprimento de CD no triângulo ABC, com D em BC, AB=AD=2, BD=1, condição da bissetriz do ângulo*
 
 > O ponto $D$ pertence ao lado $BC$ do triângulo $ABC$. Sabendo que $AB = AD = 2$, $BD = 1$ e os ângulos $BAD$ e $CAD$ são congruentes, então a medida do segmento $CD$ é:
 >
@@ -917,7 +917,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ratio a/b of two gray areas in a configuration of equal circles with centers at a square's vertices*
+*Razão a/b de duas áreas cinzentas numa configuração de círculos iguais cujos centros estão nos vértices de um quadrado*
 
 > Na figura, todas as circunferências menores têm o mesmo raio $r$ e os centros das circunferências que tocam a circunferência maior são vértices de um quadrado. Sejam $a$ e $b$ as áreas cinzas indicadas na figura. Então a razão $\dfrac{a}{b}$ é igual a:
 >
@@ -976,7 +976,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*How many of 13 nonzero reals are negative given 22 negative pairwise products and more positives*
+*Quantos dos 13 reais não nulos são negativos, sabendo que há 22 produtos dois a dois negativos e mais elementos positivos?*
 
 > Entre treze reais não nulos há mais números positivos do que negativos. Dentre os $\dfrac{13 \times 12}{2} = 78$ produtos de dois dos treze números, $22$ são negativos. Quantos números dentre os treze números dados são negativos?
 >
@@ -1193,7 +1193,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Bound total time over three road segments given average-speed ranges*
+*Limite do tempo total ao longo de três trechos de estrada, dadas faixas de velocidade média*
 
 > Um piloto percorreu três trechos de um rali, de extensões $240$ km, $300$ km e $400$ km, respectivamente. As velocidades médias nos três trechos foram $40$ km/h, $75$ km/h e $80$ km/h, mas não necessariamente nessa ordem. Podemos garantir que o tempo total em horas gasto pelo piloto nos três trechos é:
 >
@@ -1248,7 +1248,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Identify which pair is NOT 'primanos' (in a 3-term all-prime AP)*
+*Identifique qual par NÃO é 'primanos' (em uma PA de 3 termos, todos primos)*
 
 > Dois números inteiros são chamados de *primanos* quando pertencem a uma progressão aritmética de números primos com pelo menos três termos. Por exemplo, os números $41$ e $59$ são primanos pois pertencem à progressão aritmética $(41; 47; 53; 59)$ que contém somente números primos. Assinale a alternativa com dois números que não são primanos.
 >

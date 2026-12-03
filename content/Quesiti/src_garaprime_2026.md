@@ -108,7 +108,7 @@ level: Classi Prime
 
 *Lati del poligono con angolo interno 11 volte l'esterno*
 
-> In un poligono regolare l’angolo interno è undici volte quello esterno. Quanti lati ha il poligono?
+> In un poligono regolare l'angolo interno è undici volte quello esterno. Quanti lati ha il poligono?
 >
 > - **(A)** 11
 > - **(B)** 12

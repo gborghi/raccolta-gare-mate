@@ -65,7 +65,7 @@ level: RMO
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Divisibilità: abc divide (a+b+c)^31 data la divisibilità a catena*
+*Divisibilità: abc divide (a+b+c)^31 in virtù della divisibilità a catena*
 
 > Siano $a, b, c$ numeri interi positivi tali che $a$ divida $b^2$, $b$ divida $c^2$ e $c$ divida $a^2$. Dimostrare che $abc$ divide $(a + b + c)^{31}$.
 

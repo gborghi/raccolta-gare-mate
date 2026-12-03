@@ -168,7 +168,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum trials to guarantee radio works with unknown batteries*
+*Número mínimo de ensaios para garantir que o rádio funcione com baterias desconhecidas*
 
 > Temos quatro baterias carregadas, quatro baterias descarregadas e um rádio que necessita de duas baterias carregadas para funcionar.
 >
@@ -215,7 +215,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Euler lines of three sub-triangles at Fermat point are concurrent*
+*As retas de Euler dos três subtriângulos no ponto de Fermat são concorrentes.*
 
 > Sejam $ABC$ um triângulo acutângulo e $F$ o seu ponto de Fermat, isto é, o ponto interior ao triângulo $ABC$ tal que os três ângulos $\widehat{AFB}$, $\widehat{BFC}$ e $\widehat{CFA}$ medem $120$ graus. Para cada um dos triângulos $ABF$, $ACF$ e $BCF$ trace a sua reta de Euler, ou seja, a reta que liga o seu circuncentro e o seu baricentro.
 >
@@ -262,7 +262,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Existence of positive integer x with a^x + x ≡ b (mod c)*
+*Existência de um inteiro positivo x tal que a^x + x ≡ b (mod c)*
 
 > Dados $a$, $c$ inteiros positivos e $b$ inteiro, prove que existe $x$ inteiro positivo tal que
 > $$a^x + x \equiv b \pmod{c},$$

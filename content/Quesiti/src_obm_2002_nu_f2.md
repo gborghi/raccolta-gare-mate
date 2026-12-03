@@ -209,7 +209,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Iterated logarithm product defines a_n; determine convergence of sum 1/a_n*
+*O produto do logaritmo iterado define a_n; determine a convergência da soma 1/a_n*
 
 > Dado $x \in \mathbb{R}$, definimos $\ln_0(x) = x$ e, para cada $k \in \mathbb{N}$, se $\ln_k(x) > 0$, definimos $\ln_{k+1}(x) = \ln(\ln_k(x))$, onde $\ln$ é o logaritmo natural.
 >
@@ -271,7 +271,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two conics intersecting at 4 points; tangent lines yield a tangent ellipse or circle*
+*Duas cônicas que se interceptam em 4 pontos; as retas tangentes geram uma elipse ou um círculo tangente.*
 
 > Considere duas elipses no plano $\mathbb{R}^2$ que se intersectam em 4 pontos. Nestes 4 pontos trace as retas tangentes às duas elipses, obtendo assim 8 retas. Prove que existe uma elipse (ou circunferência) tangente a estas 8 retas.
 

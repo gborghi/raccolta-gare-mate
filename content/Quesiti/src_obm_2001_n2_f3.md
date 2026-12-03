@@ -145,7 +145,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove only finitely many integer-sided triangles have a given integer altitude h relative to side c*
+*Prove que apenas um número finito de triângulos de lados inteiros possuem uma altura inteira h, relativa ao lado c, dada.*
 
 > Dado um inteiro positivo $h$ demonstre que existe um número finito de triângulos de lados inteiros $a$, $b$, $c$ e altura relativa ao lado $c$ igual a $h$.
 
@@ -194,7 +194,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove no two integers a, b satisfy (a+b)(a^2+b^2)=2001*
+*Prove que nenhum par de inteiros a, b satisfaz (a+b)(a^2+b^2)=2001*
 
 > Mostre que não existem dois números inteiros $a$ e $b$ tais que $(a+b)(a^2+b^2)=2001$.
 

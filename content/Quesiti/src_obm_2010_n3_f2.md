@@ -111,7 +111,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Three mutually tangent circles and quadrilateral; find inscribed circle radius*
+*Três círculos mutuamente tangentes e um quadrilátero; determine o raio do círculo inscrito*
 
 > Na figura a seguir, as três circunferências em traço contínuo são tangentes às retas $r$ e $s$ e a circunferência tracejada passa pelos pontos $A$, $B$, $C$ e $D$. Além disso, a circunferência menor é tangente também a $AD$ e a circunferência maior é também tangente a $BC$. Se os raios das circunferências externas ao quadrilátero $ABCD$ são $8$ e $18$, calcule o raio $R$ da circunferência inscrita em $ABCD$.
 
@@ -253,7 +253,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Angle bisectors of triangle meet at I; find angle ABC given AI=BC and m(ICA)=2m(IAC)*
+*As bissetrizes dos ângulos do triângulo concorrem em I; determine o ângulo ABC, sabendo que AI=BC e m(ICA)=2m(IAC).*
 
 > As bissetrizes internas dos ângulos $\hat{A}$ e $\hat{C}$ do triângulo $ABC$ cortam-se no ponto $I$. Sabe-se que $AI = BC$ e que $m(I\hat{C}A) = 2\, m(I\hat{A}C)$. Determine a medida do ângulo $A\hat{B}C$.
 
@@ -343,7 +343,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Solve integer system x+y+z=77, xy+yz+2x+xyz=946 with x≤y≤z non-negative*
+*Resolva o sistema inteiro x+y+z=77, xy+yz+2x+xyz=946, com x≤y≤z não negativos.*
 
 > Resolva o sistema
 > $$\begin{cases} x + y + z = 77 \\ xy + yz + zx + xyz = 946 \end{cases}$$

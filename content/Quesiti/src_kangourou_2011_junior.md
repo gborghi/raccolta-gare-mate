@@ -17,7 +17,7 @@ level: kangourou
 
 *Minimo numero di interi consecutivi con somma data*
 
-> Qual è il più piccolo numero di interi consecutivi la cui somma vale
+> What is the smallest number of consecutive integers whose sum equals
 > 201120112011?
 > A) 2
 > B) 3

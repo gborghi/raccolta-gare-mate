@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Amoeba transformations: tube with 201 blue and 112 red amoebas*
+*Transformações de ameba: tubo com 201 amebas azuis e 112 amebas vermelhas*
 
 > Quando duas amebas vermelhas se juntam, se transformam em uma única ameba azul; quando uma ameba vermelha se junta com uma ameba azul, as duas se transformam em três amebas vermelhas; quando duas amebas azuis se juntam, elas se transformam em quatro amebas vermelhas. Um tubo de ensaio tem inicialmente $201$ amebas azuis e $112$ amebas vermelhas.
 >
@@ -162,7 +162,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find angle CMD: regular pentagon inscribed in equilateral triangle*
+*Encontre o ângulo CMD: pentágono regular inscrito em um triângulo equilátero*
 
 > A figura abaixo mostra um pentágono regular $ABCDE$ inscrito em um triângulo equilátero $MNP$. Determine a medida do ângulo $CMD$.
 
@@ -256,7 +256,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find m,n,d values allowing full marking of m×n chocolate bar*
+*Encontre os valores de m, n, d que permitem a marcação completa da barra de chocolate m×n*
 
 > Maria possui uma barra de chocolate $m \times n$ dividida em quadradinhos $1 \times 1$. Ela deseja marcar cada uma das casinhas usando o seguinte instrumento de marcação:
 >

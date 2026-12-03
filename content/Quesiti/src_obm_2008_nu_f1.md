@@ -15,7 +15,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all integer n so a cubic has three integer roots*
+*Encontre todos os inteiros n tais que um polinômio cúbico tenha três raízes inteiras.*
 
 > Determine todos os valores inteiros de $n$ para os quais a equação $x^3 - 13x + n = 0$ possua três raízes inteiras.
 
@@ -257,7 +257,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Compute limit of P_n P_{n+1}/n for a trigonometric sum sequence*
+*Calcule o limite de P_n P_{n+1}/n para uma sequência de somas trigonométricas*
 
 > Seja $P_n = \displaystyle\sum_{0 \le k \le n} \operatorname{sen}\left(\dfrac{\pi k}{n}\right)$. Calcule $\displaystyle\lim_{n \to \infty} \dfrac{P_n P_{n+1}}{n}$.
 

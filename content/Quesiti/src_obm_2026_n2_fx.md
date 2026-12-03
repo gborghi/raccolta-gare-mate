@@ -278,7 +278,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*√(12x+13) ≥ ax + a + 1 on [−1, 1]; then prove √(12x+13) + √(12y+13) − 1 ≥ (x+y+1)².*
+*√(12x+13) ≥ ax + a + 1 em [−1, 1]; então prove que √(12x+13) + √(12y+13) − 1 ≥ (x+y+1)².*
 
 > (a) Determine todos os números reais $a$ para os quais vale a desigualdade
 >

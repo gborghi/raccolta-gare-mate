@@ -64,7 +64,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*T-shirt discounts: 3 at 10% vs 2 at 5%, difference 12 reais; find discounted price*
+*Descontos em camisetas: 3 por 10% vs 2 por 5%, diferença de 12 reais; encontre o preço com desconto*
 
 > Júlia comprou $3$ camisetas iguais e pagou sua compra com desconto de $10\%$, enquanto que seu irmão comprou $2$ camisetas iguais às de Júlia com desconto de $5\%$. Júlia gastou $12$ reais a mais que seu irmão. Qual era, em reais, o preço sem desconto de cada camiseta?
 
@@ -265,7 +265,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Paint 12 vertices of 12 squares with 3 colors so each square has exactly 2 green and 2 yellow vertices*
+*Pinte 12 vértices de 12 quadrados com 3 cores de modo que cada quadrado tenha exatamente 2 vértices verdes e 2 vértices amarelos.*
 
 > Na figura ao lado há cinco quadrados. Marilu quer usar duas cores, verde e amarelo, para pintar os $12$ vértices desses quadrados, de modo que em cada quadrado haja dois vértices verdes e dois vértices amarelos. De quantas maneiras diferentes podem ser pintados esses vértices?
 
@@ -338,7 +338,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Numeri di 10 cifre in cui ogni nuova cifra è uguale alla somma di tutte le cifre precedenti (o all'ultima cifra di tale somma); trovare le cifre finali possibili, la più piccola e la più grande*
+*10-digit numbers in which each new digit equals the sum of all preceding digits (or the last digit of that sum); find the possible final digits, the smallest and the largest.*
 
 > A Janaina piace scrivere numeri di $10$ cifre nel seguente modo:
 >

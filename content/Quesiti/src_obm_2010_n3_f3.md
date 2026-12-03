@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all real functions satisfying f(a+b)=f(ab) for irrational a,b*
+*Encontre todas as funções reais que satisfazem f(a+b)=f(ab) para a,b irracionais*
 
 > Encontre todas as funções $f$ do conjunto dos reais nos conjuntos dos reais tais que
 > $$f(a+b)=f(ab)$$

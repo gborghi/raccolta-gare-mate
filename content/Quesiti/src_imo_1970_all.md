@@ -89,7 +89,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Prove bounds 0<=b_n<2 for telescoping sequence sum*
+*Dimostrare le stime 0<=b_n<2 per la somma di una successione telescopica*
 
 > I numeri reali $a_0, a_1, \ldots, a_n, \ldots$ soddisfano la condizione:
 > $$1 = a_0 \leq a_1 \leq a_2 \leq \cdots \leq a_n \leq \cdots.$$
@@ -161,7 +161,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Tetrahedron perimeter-squared inequality with equality case*
+*Disuguaglianza del quadrato del perimetro di un tetraedro con caso di uguaglianza*
 
 > Nel tetraedro $ABCD$, l'angolo $BDC$ è un angolo retto. Si supponga che il piede $H$ della perpendicolare da $D$ al piano $ABC$ sia l'intersezione delle altezze del triangolo $\triangle ABC$. Dimostrare che
 > $$(AB + BC + CA)^2 \leq 6(AD^2 + BD^2 + CD^2).$$
@@ -196,7 +196,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*At most 70% of triangles from 100 points are acute*
+*Al massimo il 70% dei triangoli formati da 100 punti è acuto.*
 
 > In un piano vi sono 100 punti, nessuno dei quali è collineare con altri due. Si considerino tutti i possibili triangoli aventi tali punti come vertici. Dimostrare che non più del $70\%$ di questi triangoli è acutangolo.
 

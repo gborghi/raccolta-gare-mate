@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*15 pairwise-coprime integers in (1,1998); show one is prime*
+*15 inteiros mutuamente primos dois a dois em (1,1998); mostre que um deles é primo*
 
 > São dados 15 números naturais maiores que 1 e menores que 1998 tais que dois quaisquer são primos entre si. Mostre que pelo menos um desses 15 números é primo.
 
@@ -60,7 +60,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triangle with D midpoint of AB, E on BC with BE=2EC, equal angles; find angle BAC*
+*Triângulo em que D é ponto médio de AB, E está em BC com BE=2EC, ângulos iguais; determine o ângulo BAC*
 
 > No triângulo $ABC$, $D$ é o ponto médio de $AB$ e $E$ o ponto do lado $BC$ tal que $BE = 2 \cdot EC$. Dado que os ângulos $\widehat{ADC}$ e $\widehat{BAE}$ são iguais, encontre o ângulo $\widehat{BAC}$.
 
@@ -207,7 +207,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all f: N->N with f(2f(x)) = x + 1998*
+*Encontre todas as funções f: N -> N tais que f(2f(x)) = x + 1998*
 
 > Determine todas as funções $f : \mathbb{N} \to \mathbb{N}$ que satisfazem $f(2f(x)) = x + 1998$ para todo $x \in \mathbb{N} = \{0, 1, 2, \ldots\}$.
 
@@ -252,7 +252,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Worst-case path length to reach a Berlin corner with unknown side and unknown distance*
+*Comprimento do caminho no pior caso para alcançar um canto de Berlim com lado desconhecido e distância desconhecida*
 
 > Dois matemáticos, perdidos em Berlim, chegam à esquina da rua Barbarossa com a rua Martin Luther, e precisam chegar à esquina da rua Meininger com a rua Martin Luther. Infelizmente eles não sabem para que lado fica a rua Meininger, nem a que distância ela está, e eles são obrigados portanto a ir e voltar ao longo da rua Martin Luther até chegaram à esquina desejada.
 >

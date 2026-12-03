@@ -15,7 +15,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find f(3) for differentiable function satisfying tangent midpoint condition*
+*Encontre f(3) para uma função diferenciável que satisfaz a condição do ponto médio da reta tangente*
 
 > A função derivável $f:\mathbb{R}\to\mathbb{R}$ tem as seguintes propriedades:
 >
@@ -78,7 +78,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove no subset of R^2 has finite columns and countable rows*
+*Prove que nenhum subconjunto de R^2 tem colunas finitas e linhas contáveis.*
 
 > Prove que não existe um conjunto $A\subseteq\mathbb{R}^{2}$ tal que:
 >
@@ -140,7 +140,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove sub-multiplicative inequality for matrix norm and dilation factor*
+*Prove a desigualdade submultiplicativa para a norma de matrizes e o fator de dilatação*
 
 > Seja $A$ uma matriz real inversível de ordem $n$ e $A^{t}$ a sua transposta. Sejam $\lambda_{1}\ge\lambda_{2}\ge\cdots\ge\lambda_{n}>0$ os autovalores de $A^{t}A$. Definimos a norma de $A$ por $\|A\|=\sqrt{\lambda_{1}}$ e o fator de dilatação de $A$ por $d(A)=\sqrt{\dfrac{\lambda_{1}}{\lambda_{n}}}$. Prove que, para quaisquer matrizes reais inversíveis $A$ e $B$,
 > $$d(AB)\ge\frac{\|AB\|}{\|A\|\cdot\|B\|}\cdot d(B).$$
@@ -309,7 +309,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove chord inequality for unit-speed simple closed curve*
+*Prove a desigualdade das cordas para curvas fechadas simples de velocidade unitária*
 
 > Seja $\gamma:[0,2\pi]\to\mathbb{R}^{2}$ uma função derivável, com derivada contínua, com $|\gamma'(t)|=1$ para todo $t$ e cuja imagem é uma curva simples fechada, isto é,
 > $$\gamma(t_{0})=\gamma(t_{1}),\quad t_{0}<t_{1}\iff t_{0}=0,\; t_{1}=2\pi.$$

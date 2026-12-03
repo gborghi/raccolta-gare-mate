@@ -206,7 +206,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two overlapping squares of area 100 with total perimeter 50; find common area*
+*Dois quadrados sobrepostos, cada um com área 100 e perímetro total 50; determine a área comum.*
 
 > A figura ao lado é formada por dois quadrados de área $100\text{ cm}^2$ cada um, parcialmente sobrepostos, de modo que o perímetro da figura (linha mais grossa) é igual $50$ cm. Qual é a área da região comum aos dois quadrados, em $\text{cm}^2$?
 >
@@ -441,7 +441,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Olympiad: 15% none, 25% partial, 156 solved all; find total participants*
+*Olimpíada: 15% nenhum, 25% parcial, 156 resolveram todos; determine o total de participantes*
 
 > Em uma prova de olimpíada, $15\%$ dos estudantes não resolveram nenhum problema, $25\%$ resolveram pelo menos um problema, mas cometeram algum erro, e os restantes, $156$ estudantes, resolveram todos os problemas corretamente. O número de estudantes que participaram da olimpíada foi:
 >
@@ -497,7 +497,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ratio men:women = 2:3, women:children = 4:1; find men:children*
+*Proporção homens:mulheres = 2:3, mulheres:crianças = 4:1; ache homens:crianças*
 
 > Em uma certa cidade, a razão entre o número de homens e mulheres é $2:3$ e entre o número de mulheres e crianças é $8:1$. A razão entre o número de adultos e crianças é:
 >
@@ -905,7 +905,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Grid of 1 cm2 squares; segments join midpoints to spell OBM; find shaded area*
+*Grade de quadrados de 1 cm²; segmentos ligam pontos médios para formar a palavra OBM; determine a área sombreada*
 
 > No quadriculado ao lado, cada quadradinho tem $1\text{ cm}^2$. Os segmentos inclinados ligam pontos médios dos lados dos quadradinhos ou um vértice ao centro de um quadradinho. Qual é a área ocupada pela sigla OBM, em $\text{cm}^2$?
 >
@@ -1023,7 +1023,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Trip 12 min at 80 km/h, then 15 min lost; find speed to still arrive on time*
+*Viagem de 12 min a 80 km/h, depois 15 min perdidos; determine a velocidade para ainda chegar a tempo*
 
 > Anita imaginou que levaria $12$ minutos para terminar a sua viagem, enquanto dirigia à velocidade constante de $80$ km/h, numa certa rodovia. Para sua surpresa, levou $15$ minutos. Com qual velocidade constante essa previsão teria se realizado?
 >
@@ -1077,7 +1077,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Bar chart: percent correct over 60 tests, 50 questions; find average wrong questions*
+*Gráfico de barras: porcentagem de acertos em 60 testes, 50 questões; encontre a média de questões erradas*
 
 > O gráfico ao lado mostra o percentual de acertos numa prova de $60$ testes de seis candidatos finalistas de um concurso. Qual foi o número médio de questões erradas por esses candidatos nessa prova?
 >

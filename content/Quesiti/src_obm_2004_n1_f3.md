@@ -182,7 +182,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Determine winning strategy in 2×n domino placement game*
+*Determine a estratégia vencedora no jogo de colocação de dominós 2×n*
 
 > Arnaldo e Bernaldo disputam um jogo num tabuleiro $2 \times n$:
 >

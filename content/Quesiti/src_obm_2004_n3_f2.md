@@ -207,7 +207,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all 4-digit sinister numbers (sum of primes equals sum of exponents)*
+*Encontre todos os números sinistros de 4 dígitos (a soma dos primos é igual à soma dos expoentes)*
 
 > Dizemos que um número inteiro positivo é sinistro quando a soma de seus fatores primos é igual à soma dos expoentes de sua decomposição em fatores primos. Encontre todos os números sinistros de quatro algarismos.
 
@@ -252,7 +252,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Determine angles of triangle given orthocenter, incenter, circumcenter collinearity condition*
+*Determine os ângulos do triângulo, dada a condição de colinearidade do ortocentro, do incentro e do circuncentro.*
 
 > Sejam $H$, $I$ e $O$ o ortocentro, o incentro e o circuncentro do triângulo $ABC$, respectivamente. A reta $CI$ corta o circuncírculo de $ABC$ no ponto $L$, distinto de $C$. Sabe-se que $AB = IL$ e $AH = OH$. Determine os ângulos do triângulo $ABC$.
 

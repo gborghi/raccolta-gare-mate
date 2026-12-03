@@ -160,7 +160,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Use digits 0–7 once each per side in a column addition; maximize sum*
+*Use os dígitos de 0 a 7, uma vez cada, em cada lado, numa adição em coluna; maximize a soma.*
 
 > Paulo quer usar uma única vez os algarismos $0$, $1$, $2$, $3$, $5$, $6$ e $7$, um para cada um dos quadradinhos ao lado, de modo que a conta esteja correta. Qual é o maior resultado que ele pode obter nessa conta?
 
@@ -192,7 +192,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Use digits 0–7 once each per side in a column addition; maximize sum*
+*Use each of the digits 0–7 once per side in a column addition; maximize the sum.*
 
 > Paulo wants to use each of the digits $0, 1, 2, 3, 4, 5, 6, 7$ exactly once on each side of a column addition (a three-digit number plus a three-digit number), so that the addition is correct. What is the largest result he can obtain in this sum?
 > 
@@ -213,7 +213,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*100 correct out of 128 questions; find minimum N consecutive correct*
+*100 respostas corretas em 128 questões; encontre o mínimo N de respostas corretas consecutivas*
 
 > Em uma prova de múltipla escolha, Júlia acertou $100$ das $128$ questões possíveis. Ela verificou que a maior quantidade de questões consecutivas que ela acertou é $N$. Qual é o valor mínimo para $N$?
 
@@ -372,7 +372,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Goldsmith cuts vertex cubes from 10cm cube; cost of gold-foil surface*
+*Goldsmith corta cubos vértice de um cubo de 10 cm; custo da superfície da folha de ouro*
 
 > O ourives Carlos tem um cubo de madeira de arestas de $10$ centímetros. Ele retira cubos de $2$ centímetros de aresta de cada vértice do cubo e cola sobre toda a superfície do sólido resultante uma folha fina de ouro ao preço de $8$ reais por centímetro quadrado. Sem desperdícios, qual é o custo em reais dessa cobertura?
 

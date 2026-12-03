@@ -82,7 +82,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sequence defined by last digit of sum of previous four terms*
+*Sequência definida pelo último dígito da soma dos quatro termos anteriores*
 
 > A seqüência de algarismos
 > $$1,\, 2,\, 3,\, 4,\, 0,\, 9,\, 6,\, 9,\, 4,\, 8,\, 7,\, \ldots$$

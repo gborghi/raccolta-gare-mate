@@ -103,7 +103,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Infinitely many n with f(n) = f(n-1)+1 for the false derivative*
+*Infinitos n com f(n) = f(n-1)+1 para a derivada falsa*
 
 > Dado um natural $n > 1$ e sua fatoração em primos $n = p_1^{\alpha_1} p_2^{\alpha_2} \cdots p_k^{\alpha_k}$, sua falsa derivada é definida por
 > $$f(n) = \alpha_1 p_1^{\alpha_1 - 1} \alpha_2 p_2^{\alpha_2 - 1} \cdots \alpha_k p_k^{\alpha_k - 1}.$$
@@ -265,7 +265,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Circumcircles of BXZ and CXY meet at P on circle with diameter through H and G*
+*As circunferências circunscritas a BXZ e CXY se encontram em P, sobre a circunferência de diâmetro que passa por H e G.*
 
 > Seja $ABC$ um triângulo escaleno e $X$, $Y$ e $Z$ pontos sobre as retas $BC$, $CA$, $AB$, respectivamente, tais que $\angle AXB = \angle BYC = \angle CZA$. Os circuncírculos de $BXZ$ e $CXY$ se cortam em $P \neq X$. Prove que $P$ está sobre a circunferência cujo diâmetro tem extremidades no ortocentro $H$ e no baricentro $G$ de $ABC$.
 

@@ -48,7 +48,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Tetrahedron with one edge over 1 has volume at most 1/8*
+*Un tetraedro con un spigolo di lunghezza superiore a 1 ha volume al più 1/8.*
 
 > Dimostrare che se uno e un solo spigolo di un tetraedro è maggiore di $1$, allora il suo volume è $\leq \dfrac{1}{8}$.
 
@@ -79,7 +79,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Prove product of differences divisible by product of c_i*
+*Dimostrare che il prodotto delle differenze è divisibile per il prodotto dei c_i*
 
 > Siano $k$, $m$, $n$ numeri naturali tali che $m + k + 1$ sia un numero primo maggiore di $n + 1$. Sia $c_s = s(s+1)$. Dimostrare che il prodotto
 > $$(c_{m+1} - c_k)(c_{m+2} - c_k) \cdots (c_{m+n} - c_k)$$
@@ -187,7 +187,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*find number of days and total medals*
+*Trova il numero di giorni e il totale delle medaglie*
 
 > In una gara sportiva, sono state assegnate $m$ medaglie in $n$ giorni consecutivi ($n > 1$). Il primo giorno è stata assegnata una medaglia e $\dfrac{1}{7}$ delle restanti $m-1$ medaglie. Il secondo giorno sono state assegnate due medaglie e $\dfrac{1}{7}$ delle medaglie ora rimanenti; e così via. L'$n$-esimo e ultimo giorno sono state assegnate le restanti $n$ medaglie. Quanti giorni è durata la gara e quante medaglie sono state assegnate in totale?
 

@@ -117,7 +117,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*'Chapa' numbers: all digits nonzero and sum of squares of digits is a perfect square; find largest 2-digit chapa and whether a 2011-digit chapa exists.*
+*Números 'Chapa': todos os dígitos são não nulos e a soma dos quadrados dos dígitos é um quadrado perfeito; determine o maior número 'Chapa' de 2 dígitos e se existe um número 'Chapa' de 2011 dígitos.*
 
 > Dizemos que um número inteiro positivo é chapa quando ele é formado apenas por algarismos não nulos e a soma dos quadrados de todos os seus algarismos é também um quadrado perfeito. Por exemplo:
 >
@@ -184,7 +184,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Square of area 64 with center O; OA=OC=2, AB=CD=4 and a chain of perpendicular segments; find areas of trapezoid ABCO and quadrilateral BCDE.*
+*Quadrado de área 64 com centro O; OA=OC=2, AB=CD=4 e uma cadeia de segmentos perpendiculares; determine as áreas do trapézio ABCO e do quadrilátero BCDE.*
 
 > Na figura, $O$ é o centro do quadrado, $OA = OC = 2$, $AB = CD = 4$, $CD$ é perpendicular a $OC$ que é perpendicular a $OA$, que é perpendicular a $AB$. A área do quadrado é $64$ cm$^2$.
 >

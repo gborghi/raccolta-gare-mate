@@ -60,7 +60,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Pentagon and triangle inscribed in circle; find angle α for similarity*
+*Pentágono e triângulo inscritos numa circunferência; determine o ângulo α para a semelhança*
 
 > Na figura a seguir, o pentágono regular $ABCDE$ e o triângulo $EFG$ estão inscritos na circunferência $C_o$, e $M$ é ponto médio de $BC$. Para qual valor de $\alpha$, em graus, os triângulos $EFG$ e $HIG$ são semelhantes?
 
@@ -203,7 +203,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Dice: probability of sum 2006 equals probability of sum S; find min S*
+*Dado: a probabilidade da soma ser 2006 é igual à probabilidade da soma ser S; determine o menor S*
 
 > Ao jogarmos uma certa quantidade de dados cúbicos com faces numeradas de 1 a 6, a probabilidade de obtermos soma dos pontos 2006 é igual à probabilidade de obtermos soma dos pontos $S$. Qual é o menor valor possível de $S$?
 
@@ -248,7 +248,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Distribute n+1 distinct toys to n children, each gets at least one*
+*Distribua n+1 brinquedos distintos entre n crianças, de modo que cada uma receba pelo menos um.*
 
 > Seja $n$ inteiro positivo. De quantas maneiras podemos distribuir $n + 1$ brinquedos distintos para $n$ crianças de modo que toda criança receba pelo menos um brinquedo?
 
@@ -293,7 +293,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all positive integer pairs (a,b) with (a+1)(b+1) divisible by ab+1*
+*Encontre todos os pares de números inteiros positivos (a,b) tais que (a+1)(b+1) seja divisível por ab+1.*
 
 > Encontre todos os pares de inteiros positivos $(a;b)$ tais que $(a + 1)(b + 1)$ é múltiplo de $ab + 1$.
 
@@ -383,7 +383,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Fibonacci sequence: find all positive integer pairs (m,n) with F_m·F_n=mn*
+*Sequência de Fibonacci: encontre todos os pares de números inteiros positivos (m,n) tais que F_m·F_n=mn*
 
 > A seqüência $F_n$ é definida por $F_1 = F_2 = 1$ e $F_n = F_{n-1} + F_{n-2}$ para $n \ge 3$. Encontre todos os pares de inteiros positivos $(m, n)$ tais que $F_m \cdot F_n = mn$.
 

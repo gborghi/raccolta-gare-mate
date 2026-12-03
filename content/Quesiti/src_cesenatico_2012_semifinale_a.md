@@ -131,9 +131,9 @@ level: nazionale
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Somma esponenti di 2 in n! per n=1..63*
+*Somma degli esponenti di 2 in n! per n=1..63*
 
-> The Matrix
+> La Matrice
 > In realtà il mondo come noi lo conosciamo è finito da un pezzo. Secondo gli archivi di Zion, nel vero anno 2004, molte
 > generazioni fa, una rete di computer chiamata Skynet divenne autocosciente e ridusse in schiavitù il genere umano. Skynet
 > era formata da 63 server, numerati da 1 a 63, su ciascuno dei quali giravano un numero di macchine virtuali pari al massimo

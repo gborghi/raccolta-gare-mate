@@ -187,7 +187,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Difference between a billion as a million-of-millions vs a thousand-of-millions*
+*Diferença entre um bilhão como um milhão de milhões e um milhar de milhões*
 
 > Perguntado, Arnaldo diz que $1$ bilhão é o mesmo que um milhão de milhões. Professor Piraldo o corrigiu e disse que $1$ bilhão é o mesmo que mil milhões. Qual é a diferença entre essas duas respostas?
 >
@@ -454,7 +454,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Thirteen nonzero reals, more positive than negative; 22 of the 78 pairwise products are negative; how many are negative*
+*Treze números reais não nulos, com mais positivos que negativos; 22 dos 78 produtos dois a dois são negativos; quantos são negativos?*
 
 > Entre treze reais não nulos há mais números positivos do que negativos. Dentre os $\dfrac{13\times 12}{2}=78$ produtos de dois dos treze números, $22$ são negativos. Quantos números dentre os treze números dados são negativos?
 >
@@ -505,7 +505,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Folded cardboard net forms a rectangular box; find its volume*
+*A rede de papelão dobrada forma uma caixa retangular; determine seu volume.*
 
 > O desenho ao lado mostra um pedaço de papelão que será dobrado e colado nas bordas para formar uma caixa retangular. Os ângulos nos cantos do papelão são todos retos. Qual será o volume da caixa em $\text{cm}^3$?
 >
@@ -618,7 +618,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Paulistas/Baianos cross-claims of origin; among all, 20% claim Paulista; find true % of Paulistas*
+*Reclamações cruzadas de origem entre paulistas/baianos; entre todos, 20% afirmam ser paulistas; determine o % real de paulistas*
 
 > Em certa cidade, acontece um fato interessante. Dez por cento dos Baianos dizem que são Paulistas e dez por cento dos Paulistas dizem que são Baianos. Todos os outros Paulistas e Baianos assumem a sua verdadeira origem. Dentre os Paulistas e Baianos, $20\%$ dizem que são Paulistas. Que percentual os realmente Paulistas representam dentre os Paulistas e Baianos?
 >
@@ -1091,7 +1091,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Clock makes a plim each time a hand overtakes another; count plins between 12h00m01s and 23h59m59s*
+*O relógio dá um plim toda vez que um ponteiro ultrapassa outro; conte os plims entre 12h00m01s e 23h59m59s.*
 
 > Um relógio, com ponteiros de horas, minutos e segundos, faz plim toda vez que um ponteiro ultrapassa outro no mostrador. O número de plins registrados em um certo dia, no período entre as $12$ horas e $1$ segundo e as $23$ horas, $59$ minutos e $59$ segundos é:
 > A) $732$ \quad B) $1438$ \quad C) $1440$ \quad D) $1446$ \quad E) $1452$
@@ -1141,7 +1141,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Line PQ tangent at N to circle through L,M,N; LM meets PQ at R; LM=LN, angle PNL=alpha<60; find angle LRP*
+*A reta PQ é tangente, em N, ao círculo que passa por L, M, N; LM encontra PQ em R; LM = LN, ângulo PNL = alfa < 60; determine o ângulo LRP*
 
 > Na figura, a reta $PQ$ toca em $N$ o círculo que passa por $L$, $M$ e $N$. A reta $LM$ corta a reta $PQ$ em $R$. Se $LM=LN$ e a medida do ângulo $PNL$ é $\alpha$, $\alpha<60^\circ$, quanto mede o ângulo $LRP$?
 > A) $3\alpha-180^\circ$ \quad B) $180^\circ-2\alpha$ \quad C) $180^\circ-\alpha$ \quad D) $90^\circ-\alpha/2$ \quad E) $\alpha$
@@ -1300,7 +1300,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*1x2x3 block rolled on an 8x8 board with faces X,Y,Z turned down in order; how many distinct cells touched*
+*Bloco 1x2x3 rolado em um tabuleiro 8x8, com as faces X, Y, Z viradas para baixo em ordem; quantas células distintas foram tocadas?*
 
 > Um bloco de dimensões $1\times 2\times 3$ é colocado sobre um tabuleiro $8\times 8$, como mostra a figura, com a face $X$, de dimensões $1\times 2$, virada para baixo. Giramos o bloco em torno de uma de suas arestas de modo que a face $Y$ fique virada para baixo. Em seguida, giramos novamente o bloco, mas desta vez de modo que a face $Z$ fique virada para baixo. Giramos o bloco mais três vezes, fazendo com que as faces $X$, $Y$ e $Z$ fiquem viradas para baixo, nessa ordem. Quantos quadradinhos diferentes do tabuleiro estiveram em contato com o bloco?
 >

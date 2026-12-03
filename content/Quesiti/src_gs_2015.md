@@ -776,11 +776,11 @@ level: squadre
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Being There*
+*Essere lì*
 
 ![[src_gs_2015__prob17.png]]
 
-> Being There (versione combinatoria)
+> Essere lì (versione combinatoria)
 > Una serra con 2601 vasi disposti su 51 file a formare un quadrato 51 × 51, ciascuno dei lati è
 > rivolto verso uno dei quattro punti cardinali. Un giardiniere pianta un seme nel vaso centrale.
 > Giardiniere (parlando ai vasi) Da domani, casualmente, pianterò un seme in ogni vaso vuoto

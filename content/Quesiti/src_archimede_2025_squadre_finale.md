@@ -392,7 +392,7 @@ level: squadre
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Probabilità monete tutte uguali con mosse inverti-monet*
+*Probabilità che tutte le monete siano uguali con mosse inverti-monet*
 
 > Inverti-monet-inator
 > Stanco dei suoi insuccessi, il Dr. DoofenSchwartz crea il potente inverti-monet-inator! Lo testa nel suo
@@ -777,7 +777,7 @@ level: squadre
 
 *Caselle reticolo toccate da circonferenza raggio 2025*
 
-> Il compasso più grande del mondo
+> The Largest Compass in the World
 > IsAbel torna a far visita a ϕ-neas e Ferbmat. IsAbel: «Ehi, ragazzi. Che state facendo?». ϕ-neas: «Stiamo
 > costruendo il compasso più grande del mondo!» (Ferbmat disegna per terra una griglia infinita con caselle
 > quadrate di lato 1m e poi ϕ-neas posiziona la punta fissa del compasso in un vertice della griglia). ϕ-neas:

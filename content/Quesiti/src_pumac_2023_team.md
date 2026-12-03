@@ -15,7 +15,7 @@ level: PUMaC Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Biiezioni con una sola «gobba»*
+*Bijections with a single "hump"*
 
 > Given $n \ge 1$, let $A_n$ denote the set of the first $n$ positive integers. We say that a bijection $f: A_n \to A_n$ has a hump at $m \in A_n \setminus \{1, n\}$ if $f(m) > f(m + 1)$ and $f(m) > f(m - 1)$. We say that $f$ has a hump at $1$ if $f(1) > f(2)$, and $f$ has a hump at $n$ if $f(n) > f(n - 1)$. Let $P_n$ be the probability that a bijection $f: A_n \to A_n$, when selected uniformly at random, has exactly one hump. For how many positive integers $n \le 2020$ is $P_n$ expressible as a unit fraction?
 
@@ -50,7 +50,7 @@ level: PUMaC Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Catena di cerchi tangenti a una retta*
+*Chain of circles tangent to a line*
 
 > Let $\Gamma_1$ and $\Gamma_2$ be externally tangent circles with radii $\frac{1}{2}$ and $\frac{1}{8}$, respectively. The line $\ell$ is a common external tangent to $\Gamma_1$ and $\Gamma_2$. For $n \ge 3$, we define $\Gamma_n$ as the smallest circle tangent to $\Gamma_{n-1}$, $\Gamma_{n-2}$, and $\ell$. The radius of $\Gamma_{10}$ can be expressed as $\frac{a}{b}$ where $a$, $b$ are relatively prime positive integers. Find $a + b$.
 
@@ -264,7 +264,7 @@ level: PUMaC Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Esagono di piedi delle altezze e punti medi*
+*Hexagon of feet of altitudes and midpoints*
 
 > Let $\triangle ABC$ be a triangle with sidelengths $AB = 5$, $BC = 7$, and $CA = 6$. Let $D$, $E$, $F$ be the feet of the altitudes from $A$, $B$, $C$, respectively. Let $L$, $M$, $N$ be the midpoints of sides $BC$, $CA$, $AB$, respectively. If the area of the convex hexagon with vertices at $D$, $E$, $F$, $L$, $M$, $N$ can be written as $\frac{x\sqrt{y}}{z}$ for positive integers $x$, $y$, $z$ with $\gcd(x, z) = 1$ and $y$ square-free, find $x + y + z$.
 
@@ -443,7 +443,7 @@ level: PUMaC Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Rapporto di aree in una configurazione con l'incentro*
+*Ratio of areas in a configuration with the incenter*
 
 > Let $\triangle TBD$ be a triangle with $TB=6$, $BD=8$, and $DT=7$. Let $I$ be the incenter of $\triangle TBD$, and let $TI$ intersect the circumcircle of $\triangle TBD$ at $M\ne T$. Let lines $TB$ and $MD$ intersect at $Y$, and let lines $TD$ and $MB$ intersect at $X$. Let the circumcircles of $\triangle YBM$ and $\triangle XDM$ intersect at $Z\ne M$. If the area of $\triangle YBZ$ is $x$ and the area of $\triangle XDZ$ is $y$, then the ratio $\frac{x}{y}$ can be expressed as $\frac{p}{q}$, where $p$ and $q$ are relatively prime positive integers. Find $p+q$.
 

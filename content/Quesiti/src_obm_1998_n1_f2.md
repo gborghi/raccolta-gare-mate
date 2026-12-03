@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Book page sum parity: show total pages cannot equal 1998*
+*Paridade da soma das páginas do livro: mostre que o total de páginas não pode ser igual a 1998*
 
 > João comprou um livro e reparou que ele tinha 200 páginas. Seu irmão mais novo arrancou ao acaso 25 folhas e somou os números das 50 páginas.
 > Explique porque o resultado desta soma não pode ser igual a 1998.
@@ -66,7 +66,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Remove fractions from sum so remaining sum equals 1*
+*Remova as frações da soma para que a soma restante seja igual a 1*
 
 > Que frações devem ser retiradas da soma
 > $$\frac{1}{2}+\frac{1}{4}+\frac{1}{6}+\frac{1}{8}+\frac{1}{10}+\frac{1}{12}$$

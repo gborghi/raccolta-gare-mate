@@ -325,7 +325,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ways to tile 4x4 board with one 2x2 square and four L-pieces*
+*Maneiras de ladrilhar um tabuleiro 4x4 com um quadrado 2x2 e quatro peças em L*
 
 > De quantas maneiras podemos cobrir um tabuleiro $4 \times 4$ com um quadrado de lado 2 e quatro peças idênticas no formato de L que ocupam três casinhas do tabuleiro? O tabuleiro não pode ser rotacionado, ou seja, as duas possibilidades a seguir devem ser consideradas distintas:
 >
@@ -533,7 +533,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Compute f(2012) from recursive base-3 functional equations*
+*Calcule f(2012) a partir de equações funcionais recursivas na base 3*
 
 > Seja $N = \{0, 1, 2, \ldots\}$ e considere a função $f \colon N \to N$ tal que $f(0) = 1$, $f(1) = 2$, $f(2) = 0$ e, para todo natural $n \ge 1$, satisfaz as seguintes condições:
 >
@@ -666,7 +666,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Birth year of someone born Feb 29 on a Sunday given Feb 29 2012 was Wednesday*
+*Ano de nascimento de alguém nascido em 29 de fevereiro num domingo, sabendo que 29 de fevereiro de 2012 foi uma quarta-feira*
 
 > Anos bissextos têm um dia a mais, 29 de fevereiro, que os demais anos e ocorrem a cada 4 anos. Esmeralda nasceu no dia 29 de fevereiro, em um domingo. Sabendo que 29 de fevereiro de 2012 caiu em uma quarta-feira, em qual ano Esmeralda pode ter nascido?
 >
@@ -717,7 +717,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Similarity ratio between two square-based pyramids sharing apex V*
+*Razão de semelhança entre duas pirâmides de base quadrada que compartilham o vértice V*
 
 > Considere uma pirâmide $VABCD$ de base quadrada. Seja $P$ o centro da base $ABCD$ e $X$, $Y$, $Z$ e $W$ pontos sobre as faces laterais tais que $PXYWZ$ é uma pirâmide semelhante a $VABCD$, com as diagonais da base $XZ$ e $YW$ paralelos a $BC$ e $CD$, respectivamente.
 >
@@ -1004,7 +1004,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count 3-element subsets of {1,...,25} containing two whose product is a perfect square*
+*Conte os subconjuntos de 3 elementos de {1,...,25} que contêm dois elementos cujo produto é um quadrado perfeito.*
 
 > Quantos elementos tem o maior subconjunto de $\{1, 2, 3, \ldots, 25\}$ que não contém dois números distintos cujo produto é um quadrado perfeito?
 >
@@ -1175,7 +1175,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Side of Morley triangle of isosceles right triangle with legs 2*
+*Lado do triângulo de Morley de um triângulo retângulo isósceles com catetos 2*
 
 > O teorema de Morley diz que, ao traçarmos as retas que dividem cada ângulo interno de um triângulo $ABC$ em três ângulos iguais, obtemos um triângulo equilátero chamado triângulo de Morley de $ABC$, como o que está destacado na figura a seguir.
 >
@@ -1238,7 +1238,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest attractive number below 2012 built from sums of 1,3,13,31*
+*Maior número atrativo abaixo de 2012, formado a partir de somas de 1, 3, 13, 31*
 
 > Para Mariazinha, existem somente quatro números que ela considera atraentes: 1, 3, 13 e 31. Um outro número será quase atraente somente se puder ser expresso como soma de pelo menos um de cada um dos quatro números atraentes. Por exemplo, $1 + 3 + 3 + 3 + 13 + 31 = 54$ é quase atraente. No mínimo, quantos números atraentes devem ser somados para mostrar que 2012 é um número quase atraente?
 >

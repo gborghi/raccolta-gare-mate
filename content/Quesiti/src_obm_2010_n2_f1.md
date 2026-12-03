@@ -342,7 +342,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Arithmetic mean of two distinct two-digit numbers is 98; find difference*
+*A média aritmética de dois números de dois algarismos distintos é 98; determine a diferença.*
 
 > Sônia calculou a média aritmética de dois diferentes números de dois dígitos e obteve $98$. Qual é a diferença entre esses números?
 >
@@ -407,7 +407,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Corner of conventional checkerboard with 17 white squares; find area*
+*Canto de um tabuleiro de damas convencional com 17 quadrados brancos; determine a área*
 
 > O desenho representa um canto de um tabuleiro retangular convencional, formado por quadradinhos de lado $1$ cm. Nesse tabuleiro, $17$ quadradinhos são brancos. Qual é a área do tabuleiro, em centímetros quadrados?
 >
@@ -541,7 +541,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triangle, angle BAC=140, midpoints M,N, P foot of perpendicular, find angle NMP*
+*Triângulo, ângulo BAC=140, pontos médios M,N, P pé da perpendicular, determine o ângulo NMP*
 
 > No triângulo $ABC$, $m(B\hat{A}C) = 140^\circ$. Sendo $M$ o ponto médio de $BC$, $N$ o ponto médio de $AB$ e $P$ o ponto sobre o lado $AC$ tal que $MP$ é perpendicular a $AC$, qual é a medida do ângulo $N\hat{M}P$?
 >
@@ -601,7 +601,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Max chips on 5x5 board, counts per row/column multiple of 3*
+*Máximo de fichas no tabuleiro 5x5; contagens por linha/coluna múltiplas de 3*
 
 > Qual é o maior número de fichas que podemos colocar em um tabuleiro $5 \times 5$, no máximo uma em cada casa, de modo que o número de fichas em cada linha e cada coluna seja múltiplo de $3$?
 >
@@ -787,7 +787,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Four friends, card claims, exactly one false; who made the false claim*
+*Quatro amigos, afirmações sobre cartas, exatamente uma falsa; quem fez a afirmação falsa*
 
 > Quatro amigos, Arnaldo, Bernaldo, Cernaldo e Dernaldo estão jogando cartas. São $20$ cartas diferentes, cada carta tem uma entre $4$ cores (azul, amarelo, verde, vermelho) e um número de $1$ a $5$. Cada amigo recebe cinco cartas, de modo que todas as cartas são distribuídas. Eles fazem as seguintes afirmações:
 >
@@ -1001,7 +1001,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ways to draw three-triangle figure without lifting pencil from P*
+*Maneiras de desenhar uma figura de três triângulos sem levantar o lápis de P*
 
 > De quantas maneiras é possível desenhar a figura a seguir sem tirar o lápis do papel (ou qualquer outro utensílio, se você preferir!) começando de $P$ e sem passar sobre o mesmo ponto mais de uma vez, com exceção do ponto comum aos três triângulos?
 >
@@ -1265,7 +1265,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Cross of unit squares inscribed in larger square; find area of larger square*
+*Cruz de quadrados unitários inscrita num quadrado maior; determine a área do quadrado maior*
 
 > Uma figura no formato de cruz, formada por quadrados de lado $1$, está inscrita em um quadrado maior, cujos lados são paralelos aos lados do quadrado tracejado, cujos vértices são vértices da cruz. Qual é a área do quadrado maior?
 >
@@ -1458,7 +1458,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Tetrahedral die faces 1-4 glued; which sum of visible faces is impossible*
+*As faces 1-4 do dado tetraédrico estão coladas; qual soma das faces visíveis é impossível?*
 
 > Um dado especial tem como faces triângulos equiláteros, numerados de $1$ a $4$, como no desenho. Colando dois dados, fazemos coincidir duas faces, com o mesmo número ou não. Qual dos números a seguir não pode ser a soma dos números das faces visíveis?
 >

@@ -162,7 +162,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Lattice path M_k with steps i or j; alignment of three or more points; Stern-Brocot / Farey-style tight fractions, naive mediants, principal intervals, and pigeonhole to force n aligned points*
+*Chemin du réseau M_k avec des pas de i ou j ; alignement de trois points ou plus ; fractions serrées de type Stern-Brocot / Farey, médiantes naïves, intervalles principaux, et principe des tiroirs pour forcer n points alignés*
 
 > Problème 2 : Garder le cap
 >

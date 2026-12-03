@@ -348,7 +348,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Difference p-q between same-flavor and different-flavor candy probabilities*
+*Diferença p-q entre as probabilidades de doces da mesma variedade e de doces de variedades diferentes*
 
 > Há 1002 balas de banana e 1002 balas de maçã numa caixa. Lara tira, sem olhar o sabor, duas balas da caixa. Seja $p$ a probabilidade de as duas balas serem do mesmo sabor e seja $q$ a probabilidade de as duas balas serem de sabores diferentes. Quanto vale a diferença entre $p$ e $q$?
 >
@@ -613,7 +613,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Total distance travelled by a light ray reflecting between two mirrors at 30 degrees*
+*Distância total percorrida por um raio de luz que reflete entre dois espelhos a 30 graus*
 
 > Dois espelhos formam um ângulo de $30^\circ$ no ponto $V$. Um raio de luz, vindo de uma fonte $S$, é emitido paralelamente a um dos espelhos e é refletido pelo outro espelho no ponto $A$, como mostra a figura. Depois de uma certa quantidade de reflexões, o raio retorna a $S$. Se $AS$ e $AV$ têm $1$ metro de comprimento, a distância percorrida pelo raio de luz, em metros, é
 >
@@ -888,7 +888,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Max border points of a 10 cm square at distance 6 from an interior point*
+*Número máximo de pontos da borda de um quadrado de 10 cm a uma distância de 6 de um ponto interior*
 
 > Um ponto $P$ pertence ao interior de um quadrado com 10 cm de lado. No máximo, quantos pontos da borda do quadrado podem estar a uma distância de 6 cm do ponto $P$?
 >
@@ -996,7 +996,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find PQ in right triangle where altitude PF gives QF=9, RF=5, PR=13*
+*Determine PQ no triângulo retângulo em que a altura PF resulta em QF=9, RF=5, PR=13.*
 
 > No triângulo $PQR$, a altura $PF$ divide o lado $QR$ em dois segmentos de medidas $QF = 9$ e $RF = 5$. Se $PR = 13$, qual é a medida de $PQ$?
 >
@@ -1118,7 +1118,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of highlighted region in square ABCD with two equilateral triangles*
+*Área da região destacada no quadrado ABCD com dois triângulos equiláteros*
 
 > No desenho ao lado, o quadrilátero $ABCD$ é um quadrado de lado 3 cm e os triângulos $ABF$ e $AED$ são ambos equiláteros. Qual é a área da região destacada?
 >
@@ -1228,7 +1228,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Percentage reduction in area of a square corral with 10% less fence*
+*Redução percentual da área de um curral quadrado com 10% a menos de cerca*
 
 > Eu planejava fazer um curral quadrado, com uma certa área, usando uma certa quantidade de cerca de arame farpado. Descobri, porém, que tenho $10\%$ a menos de cerca do que esperava. Por esta razão, a área cercada será:
 >

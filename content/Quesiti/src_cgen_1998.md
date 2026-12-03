@@ -15,7 +15,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Tetrahedron with two pairs of orthogonal edges; minimize a degree-6 expression*
+*Tétraèdre avec deux paires d'arêtes orthogonales ; minimiser une expression de degré 6*
 
 > Un tétraèdre $ABCD$ vérifie les conditions suivantes :
 >

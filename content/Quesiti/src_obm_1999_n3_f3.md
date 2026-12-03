@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of quadrilateral in regular pentagram with area 1*
+*Área do quadrilátero no pentagrama regular com área 1*
 
 > Seja $ABCDE$ um pentágono regular tal que a estrela $ACEBD$ tem área $1$. Sejam $P$ interseção entre $AC$ e $BE$ e $Q$ a interseção entre $BD$ e $CE$. Determine a área de $APQD$.
 
@@ -111,7 +111,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Max pieces on 10x10 board with no axis-parallel rectangle*
+*Máximo de peças em um tabuleiro 10x10 sem retângulo paralelo aos eixos*
 
 > Temos um tabuleiro quadrado $10 \times 10$. Desejamos colocar $n$ peças em casas do tabuleiro de tal forma que não existam $4$ peças formando um retângulo de lados paralelos aos lados do tabuleiro. Determine o maior valor de $n$ para o qual é possível fazer esta construção.
 
@@ -215,7 +215,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum Sundays for round-robin football championship with n teams*
+*Mínimo de domingos para campeonato de futebol no sistema de todos contra todos com n equipes*
 
 > Em Tumbólia existem $n$ times de futebol. Deseja-se organizar um campeonato em que cada time joga exatamente uma vez com cada um dos outros. Todos os jogos ocorrem aos domingos, e um time não pode jogar mais de uma vez no mesmo dia. Determine o menor inteiro positivo $m$ para o qual é possível realizar um tal campeonato em $m$ domingos.
 
@@ -262,7 +262,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Construct minimum-area inscribed triangle with prescribed angles using compass and straightedge*
+*Construa, com compasso e régua, um triângulo inscrito de área mínima com ângulos prescritos.*
 
 > Dado triângulo $ABC$ mostre como construir com régua e compasso um triângulo $A'B'C'$ de área mínima com $C' \in AC$, $A' \in AB$ e $B' \in BC$ tal que $\angle B'A'C' = \angle BAC$ e $\angle A'C'B' = \angle ACB$.
 

@@ -54,7 +54,7 @@ level: IMO
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Coppie (a,b) con gcd(a^n+b,b^n+a) costante*
+*Pairs (a,b) with constant gcd(a^n+b,b^n+a)*
 
 > Determine all pairs $(a, b)$ of positive integers for which there exist positive integers $g$ and $N$ such that
 > $$\gcd(a^n + b,\, b^n + a) = g$$
@@ -93,7 +93,7 @@ level: IMO
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Successione conta-occorrenze eventualmente periodica*
+*Sequentially counting-occurrences sequence, possibly periodic*
 
 > Let $a_1, a_2, a_3, \ldots$ be an infinite sequence of positive integers, and let $N$ be a positive integer. Suppose that, for each $n > N$, $a_n$ is equal to the number of times $a_{n-1}$ appears in the list $a_1, a_2, \ldots, a_{n-1}$.
 > 

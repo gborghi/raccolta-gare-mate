@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Isosceles trapezoid, diagonal 100 m, angle 30°, find S/sqrt(3)*
+*Trapézio isósceles, diagonal 100 m, ângulo 30°, ache S/sqrt(3)*
 
 > Um trapézio isósceles $ABCD$, com lados paralelos $AB$ e $CD$, é tal que a diagonal $BD$ mede $100\,\text{m}$ e o ângulo $\angle BDC$ mede $30^\circ$. Seja $S$ a área do trapézio em $\text{m}^2$. Determine $S/\sqrt{3}$.
 
@@ -399,7 +399,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimize product of 2008 entries of 2008×2008 matrix (i+j), one per row and column*
+*Minimize the product of 2008 entries of a 2008×2008 matrix (i+j), one per row and column*
 
 > Em uma matriz $2008 \times 2008$ o elemento na linha $i$ e coluna $j$ é o número $i + j$ (as linhas e colunas são numeradas de $1$ a $2008$). Escolhem-se $2008$ elementos desta matriz de modo que não haja dois elementos escolhidos numa mesma linha ou coluna. Os elementos são multiplicados. Qual o menor produto que se pode obter desta forma?
 

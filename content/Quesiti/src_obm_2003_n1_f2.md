@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*How many times does digit 9 appear in 10^100 minus 2003*
+*Quantas vezes o dígito 9 aparece em 10^100 menos 2003?*
 
 > Quantas vezes aparece o algarismo $9$ no resultado da operação $10^{100} - 2003$?
 
@@ -229,7 +229,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ferris wheel with 25 cabins; how many cabins total*
+*Roda-gigante com 25 cabines; quantas cabines no total?*
 
 > A grande atração do OBM Parque é uma roda gigante (a figura mostra uma roda gigante similar, porém com um número menor de cabines). As cabines são numeradas com $1, 2, 3, \ldots$, no sentido horário. Quando a cabine $25$ está na posição mais baixa da roda-gigante, a de número $8$ está na posição mais alta. Quantas cabines tem a roda-gigante?
 
@@ -507,7 +507,7 @@ $$\begin{array}{r} 45 \\ \times\; a3 \\ \hline 3bcd \end{array}$$
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Domino pieces partially covered by paper; find hidden dots total*
+*Peças de dominó parcialmente cobertas por papel; encontre o total de pontos ocultos*
 
 > Nove peças diferentes de dominó estão sobre uma mesa, parcialmente cobertos por um pedaço de papel. Os dominós se tocam de modo que $1$ ponto é vizinho a $1$ ponto, $2$ pontos são vizinhos a $2$ pontos, etc. Qual o total de pontos escondidos pelo papel?
 
@@ -665,7 +665,7 @@ $$\begin{array}{r} 45 \\ \times\; a3 \\ \hline 3bcd \end{array}$$
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all powerful numbers less than 100*
+*Encontre todos os números poderosos menores que 100*
 
 > Considere o produto de todos os divisores positivos de um número inteiro positivo, diferentes desse número. Dizemos que o número é poderoso se o produto desses divisores for igual ao quadrado do número. Por exemplo, o número $12$ é poderoso, pois seus divisores positivos menores do que ele são $1, 2, 3, 4$ e $6$ e $1 \cdot 2 \cdot 3 \cdot 4 \cdot 6 = 144 = 12^2$. Apresente todos os números poderosos menores do que $100$.
 

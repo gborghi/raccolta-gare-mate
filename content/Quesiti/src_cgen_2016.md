@@ -15,7 +15,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Sums of cubes: study of the sets S, S_d, S_i of integers expressible as sums of cubes of (distinct, distinct odd) positive integers, building arbitrarily long arithmetic progressions inside S.*
+*Sommes de cubes : étude des ensembles S, S_d, S_i d'entiers pouvant s'exprimer comme des sommes de cubes d'entiers positifs (distincts, distincts et impairs), construction, à l'intérieur de S, de progressions arithmétiques de longueur arbitraire.*
 
 > Si $n$ est un entier, on appelle cube de $n$ l'entier $n^3$.
 >

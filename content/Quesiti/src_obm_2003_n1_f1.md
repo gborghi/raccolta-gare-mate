@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum cubes to complete a solid cube from 11 glued cubes*
+*Número mínimo de cubos para completar um cubo sólido a partir de 11 cubos colados*
 
 > Onze cubinhos, todos de mesma aresta, foram colados conforme a figura a seguir. O menor número de cubinhos, iguais aos já utilizados, que devem ser agregados ao sólido formado pelos onze cubinhos para obtermos um cubo maciço é igual a:
 >
@@ -394,7 +394,7 @@ $$\begin{array}{|c|c|c|}
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum sum choosing 3 consecutive circles from 0–9 arranged anticlockwise*
+*Soma máxima ao escolher 3 círculos consecutivos de 0–9 dispostos no sentido anti-horário*
 
 > Escreva os números de 0 a 9 nos círculos ao lado, de forma que eles cresçam no sentido anti-horário. Em seguida, subtraia 1 dos números ímpares e some 1 aos números pares. Escolhendo três círculos consecutivos, qual é a maior soma que se pode obter?
 >
@@ -518,7 +518,7 @@ $$\begin{array}{|c|c|c|}
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Next term of oscillating sequence 1,2,3,4,5,4,3,2,1,2,3,4,5,...*
+*Próximo termo da sequência oscilante 1,2,3,4,5,4,3,2,1,2,3,4,5,...*
 
 > Considere a seqüência oscilante: $1, 2, 3, 4, 5, 4, 3, 2, 1, 2, 3, 4, 5, 4, 3, 2, 1, 2, 3, 4, \ldots$ O $2003^\text{o}$ termo desta seqüência é:
 >
@@ -576,7 +576,7 @@ $$\begin{array}{|c|c|c|}
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find Maria's initial amount given João's fraction offer*
+*Determine o valor inicial de Maria, dada a oferta de fração de João.*
 
 > João disse para Maria: “Se eu lhe der um quarto do que tenho, você ficará com metade do que vai me sobrar”. Maria acrescentou: “E eu lhe daria 5 reais, se lhe desse a metade do que tenho”. Juntos, os dois possuem:
 >
@@ -610,7 +610,7 @@ $$\begin{array}{|c|c|c|}
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find Maria's initial amount given João's fraction offer*
+*Determine o valor inicial de Maria, dada a oferta de fração de João.*
 
 > João said to Maria: "If you give me a quarter of what you have, I will have half of what you have." Maria replied: "I will give you 5 reais, and you give me half of what you have." Together, they have:
 > 
@@ -629,7 +629,7 @@ $$\begin{array}{|c|c|c|}
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Tables and chairs needed for a school refectory with 3 sectors*
+*Mesas e cadeiras necessárias para uma cantina escolar com 3 setores*
 
 > Uma escola precisa comprar mesas e cadeiras novas para seu refeitório, cada mesa com 4 cadeiras, que serão distribuídas nos 3 setores do refeitório. Em cada setor do refeitório cabem 8 fileiras de mesas e, em cada fileira, cabem 14 mesas. Quantas mesas e cadeiras deverão ser compradas?
 >
@@ -762,7 +762,7 @@ $$\begin{array}{|c|c|c|}
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of people at a feast given dish ratios*
+*Número de pessoas em um banquete, dadas as proporções dos pratos*
 
 > Numa festa típica, cada prato de arroz foi servido para duas pessoas, cada prato de maionese para três pessoas, cada prato de carne servia quatro pessoas e cada prato de doces dava exatamente para cinco pessoas. Foram utilizados 77 pratos e todas as pessoas se serviram de todos os pratos oferecidos. Quantas pessoas havia na festa?
 >
@@ -887,7 +887,7 @@ $$\begin{array}{|c|c|c|}
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum congruent squares removed from 5×5 grid via row, column, and diagonal*
+*Máximo de quadrados congruentes removidos de uma grade 5×5 por meio de linhas, colunas e diagonais*
 
 > Um quadrado de área 1 foi cortado em cinco filas de 5 quadradinhos cada. Todos os quadradinhos são congruentes.
 >
@@ -1128,7 +1128,7 @@ $$\begin{array}{|c|c|c|}
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Which sequence does NOT describe itself*
+*Qual sequência NÃO se descreve a si mesma?*
 
 > A seqüência “22” descreve a si mesma, pois ela é formada por exatamente dois 2. Analogamente, a seqüência “31 12 33 15” descreve a si mesma, pois é formada por exatamente três 1, um 2, três 3 e um 5. Qual das seguintes seqüências não descreve a si mesma?
 >

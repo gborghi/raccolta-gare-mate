@@ -15,7 +15,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find f(13) for a continuous differentiable functional equation*
+*Encontre f(13) para uma equação funcional contínua e diferenciável*
 
 > A função $f:(-1,+\infty)\to\mathbb{R}$ é contínua e derivável.
 > Sabe-se que $f(0)=0$, $f'(0)=a$ e que $f(x+1)=e^{f(x)}$ para todo $x>-1$.
@@ -65,7 +65,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find x,y making n×n matrix invertible and compute its inverse*
+*Encontre x, y de modo que a matriz n×n seja invertível e calcule sua inversa.*
 
 > Seja $A$ a matriz real $n\times n$
 > $$A=\begin{pmatrix} x+y & x & \cdots & x \\ x & x+y & \cdots & x \\ \vdots & \vdots & \ddots & \vdots \\ x & x & \cdots & x+y \end{pmatrix}.$$
@@ -172,7 +172,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find positive integers m so polynomial is divisible by given polynomial*
+*Encontre inteiros positivos m tal que o polinômio seja divisível pelo polinômio dado.*
 
 > Determine todos os valores inteiros positivos de $m$ para os quais o polinômio $(x+1)^{m}+x^{m}+1$ é divisível por $(x^{2}+x+1)^{2}$.
 
@@ -269,7 +269,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Tangent lines to a curve and periodicity of intersection points*
+*Retas tangentes a uma curva e periodicidade dos pontos de interseção*
 
 > Considere a curva $C=\{(x,y)\in\mathbb{R}^{2}\mid y^{2}=x^{3}-43x+166\}$.
 >

@@ -17,7 +17,7 @@ level: kangourou
 
 *Quanto costa l'articolo piu caro (3 prezzi interi, totale 7)*
 
-> Rita paga 7 euro per comperare tre articoli di cartoleria, di prezzi tutti diversi fra 
+> Rita paga 7 euro per comprare tre articoli di cartoleria, di prezzi tutti diversi fra 
 > loro. Il prezzo in euro di ogni articolo è un numero intero. Quanti euro costa il più caro?
 > A) 2	
 > 	

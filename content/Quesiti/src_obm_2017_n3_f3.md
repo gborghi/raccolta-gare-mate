@@ -72,7 +72,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Set of n positive integers whose pairwise GCDs form a set of exactly k elements*
+*Conjunto de n inteiros positivos cujos MDCs dois a dois formam um conjunto com exatamente k elementos*
 
 > Seja $n \ge 3$ um inteiro. Prove que, para todo $k$ inteiro com $1 \le k \le \binom{n}{2}$, existe um conjunto $A$ com $n$ elementos inteiros positivos distintos tais que o conjunto
 > $$B = \{\operatorname{mdc}(x,y) : x, y \in A,\; x \ne y\}$$
@@ -168,7 +168,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Phone unlock pattern on a 3x3 grid: find smallest n so any n-subset of digits admits a valid path*
+*Padrão de desbloqueio de telefone em uma grade 3x3: encontre o menor n tal que qualquer subconjunto de n dígitos admita um caminho válido*
 
 > Vemos, nas figuras 1 e 2 a seguir, exemplos de bloqueio de tela de um telefone celular que só funciona com uma senha que não é digitada, mas desenhada com segmentos de reta. Esses segmentos formam uma linha poligonal com vértices em um reticulado. Ao desenhar o padrão correspondente à senha, o dedo deve permanecer todo o tempo tocando a tela. Toda a linha poligonal corresponde a uma sequência de algarismos e essa sequência é que é, de fato, a senha. O traçado das poligonais obedece às regras a seguir:
 >
@@ -253,7 +253,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Lines through midpoints perpendicular to internal bisectors; circumcenter of resulting triangle is midpoint of HI*
+*Retas que passam pelos pontos médios e são perpendiculares às bissetrizes internas; o circuncentro do triângulo resultante é o ponto médio de HI*
 
 > No triângulo $ABC$, seja $r_A$ a reta que passa pelo ponto médio de $BC$ e é perpendicular à bissetriz interna de $\angle BAC$. Defina $r_B$ e $r_C$ da mesma forma. Sejam $H$ e $I$ o ortocentro e o incentro de $ABC$, respectivamente. Suponha que as três retas $r_A$, $r_B$, $r_C$ definam um triângulo. Prove que o circuncentro desse triângulo é o ponto médio de $HI$.
 

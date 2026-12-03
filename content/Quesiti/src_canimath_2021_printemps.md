@@ -347,7 +347,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*n ants on the edges of a unit cube: two at geodesic distance at most 1, for n=13 and n=9*
+*n fourmis sur les arêtes d'un cube unité : deux à une distance géodésique au plus égale à 1, pour n=13 et n=9*
 
 > On a placé $n$ fourmis sur les arêtes d'un cube dont la longueur des arêtes vaut $1$. Pour tout réel positif $d$, on dit que deux fourmis sont à distance $d$ si la première fourmi doit parcourir une distance d'au moins $d$ pour rejoindre la deuxième fourmi uniquement en se déplaçant le long des arêtes du cube.
 >
@@ -683,7 +683,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Smallest n with reals in (-1,1) summing to 0 and squares summing to 2020*
+*Plus petit n pour lequel des nombres réels dans (-1,1) ont une somme égale à 0 et une somme de leurs carrés égale à 2020*
 
 > Déterminer le plus petit entier $n$ tel qu'il existe $n$ réels $x_1, \ldots, x_n$ appartenant tous à l'intervalle $\left]-1, 1\right[$ et pour lesquels $x_1 + \ldots + x_n = 0$ et $x_1^2 + \ldots + x_n^2 = 2020$.
 
@@ -778,7 +778,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*8 ants on the edges of a unit cube: two at geodesic distance at most 1 (lycee)*
+*8 fourmis sur les arêtes d'un cube unité : deux à une distance géodésique au plus égale à 1 (lycée)*
 
 > On a placé $8$ fourmis sur les arêtes d’un cube dont la longueur des arêtes vaut $1$. Pour tout réel positif $d$, on dit que deux fourmis sont à distance $d$ si la première fourmi doit parcourir une distance d’au moins $d$ pour rejoindre la deuxième fourmi uniquement en se déplaçant le long des arêtes du cube. Démontrer qu’il existe deux fourmis à distance inférieure ou égale à $1$.
 

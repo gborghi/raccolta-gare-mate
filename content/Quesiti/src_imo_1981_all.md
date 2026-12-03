@@ -83,7 +83,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Max m^3+n^3 with (n^2-mn-m^2)^2=1 up to 1981*
+*Massimo di m^3+n^3 con (n^2-mn-m^2)^2=1 fino a 1981*
 
 > Determinare il valore massimo di $m^3 + n^3$, dove $m$ e $n$ sono interi con $m, n \in \{1, 2, \ldots, 1981\}$ e $(n^2 - mn - m^2)^2 = 1$.
 

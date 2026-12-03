@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Bus route distance from terminal to terminal*
+*Distância da rota de ônibus de terminal a terminal*
 
 > Áurea faz de moto, com velocidade constante, o trajeto que liga o terminal de ônibus A ao terminal B, seguindo a linha regular de ônibus que liga os dois terminais. Ela partiu do terminal A em direção ao outro e percebeu que a cada 3 minutos passava por um ponto de ônibus. Ela levou 45 minutos para chegar no terminal B. Sabe-se que a distância entre o terminal e o ponto de ônibus mais próximo a ele ou entre dois pontos consecutivos é 2 km. Qual é a distância entre os dois terminais?
 
@@ -109,7 +109,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of equilateral triangle with same perimeter as regular hexagon of area 240*
+*Área do triângulo equilátero com o mesmo perímetro que o hexágono regular de área 240*
 
 > Um triângulo equilátero tem o mesmo perímetro que um hexágono regular, cuja área é $240 \text{ cm}^2$. Qual é a área do triângulo, em $\text{cm}^2$?
 
@@ -386,7 +386,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area and perimeter of figures made of unit-square diamonds in a sequence*
+*Área e perímetro de figuras compostas por losangos quadrados unitários em uma sequência*
 
 > Rubinho constrói uma sequência de $10$ figuras, cada uma delas formadas por quadradinhos de $1$ cm de lado, conforme indicado ao lado. A figura 2, por exemplo, tem área igual a $5 \text{ cm}^2$ e perímetro igual a $12$ cm.
 >

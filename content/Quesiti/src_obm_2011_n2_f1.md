@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum toll on one-way road map from A to B*
+*Pedágio mínimo em um mapa de estradas de sentido único de A a B*
 
 > A figura ao lado representa um mapa de estradas. Os números escritos nas setas indicam quanto de pedágio um viajante deve pagar ao passar pela estrada. Todas as estradas são de mão única, como indicam as setas. Qual o valor mínimo de pedágio pago por um viajante que sai da cidade $A$ e chega na cidade $B$?
 >
@@ -388,7 +388,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of ways to give 37 centavos change with 1,5,10,25 coins*
+*Número de maneiras de dar 37 centavos de troco com moedas de 1, 5, 10, 25*
 
 > Luca comprou um gibi por R\$4,63 e pagou com uma nota de R\$5,00. De quantas maneiras ele pode receber seu troco de $37$ centavos, com moedas de $1$, $5$, $10$ e $25$ centavos? Suponha que há muitas moedas de cada tipo.
 >
@@ -640,7 +640,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Hypotenuse XY of right triangle from the two medians to the legs*
+*Hipotenusa XY do triângulo retângulo a partir das duas medianas relativas aos catetos*
 
 > Seja $XOY$ um triângulo retângulo com $X\hat{O}Y = 90$. Sejam $M$ e $N$ os pontos médios de $OX$ e $OY$, respectivamente. Dado que $XN = 19$ e $YM = 22$, determine a medida do segmento $XY$.
 >
@@ -742,7 +742,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest subset of {1..20} with no element double of another*
+*Maior subconjunto de {1..20} sem nenhum elemento que seja o dobro de outro*
 
 > Qual é a maior quantidade de números do conjunto $\{1, 2, 3, \ldots, 20\}$ que podemos escolher de modo que nenhum deles seja o dobro do outro?
 >
@@ -793,7 +793,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Identify the figure not drawable in one stroke without retracing*
+*Identifique a figura que não pode ser desenhada em um único traço sem retraçar.*
 
 > Topázio desenhou cada figura a seguir, exceto uma, tirando o lápis do papel exatamente uma vez e nunca passando pela mesma linha duas vezes. Qual das figuras abaixo ela não desenhou?
 >
@@ -844,7 +844,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Angle BAC given D,E on BC with BD=BA, CE=CA and angle DAE=40*
+*Ângulo BAC, com D e E em BC, BD=BA, CE=CA e ângulo DAE=40*
 
 > No triângulo $ABC$, os pontos $D$ e $E$ pertencem ao lado $BC$ e são tais que $BD = BA$ e $CE = CA$. Dado que $m(D\hat{A}E) = 40^\circ$, quanto mede, em graus, o ângulo $B\hat{A}C$?
 >
@@ -1001,7 +1001,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count 3-colorings of a house-shaped figure with adjacent-different rule*
+*Conte o número de colorações com 3 cores de uma figura em forma de casa, com a regra de cores diferentes em células adjacentes.*
 
 > Renan quer pintar os quadradinhos da figura ao lado, usando até três cores diferentes, de modo que quadradinhos que compartilham um lado em comum possuam cores diferentes. Quantas pinturas distintas Renan poderá fazer?
 >

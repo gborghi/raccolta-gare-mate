@@ -97,7 +97,7 @@ level: Olimpiade Polacca Round 3
 
 *Scegli l'intero iniziale $k$ per massimizzare la probabilità di ottenere esattamente 100*
 
-> Sia $k$ un numero intero nell'intervallo $[1, 99]$. Si lancerà una moneta equa 100 volte. Sia
+> Let $k$ be an integer in the interval $[1, 99]$. A fair coin will be tossed 100 times. Let
 > $$\varepsilon_j = \begin{cases} 1, & \text{if the } j\text{-th flip is a head,} \\ 2, & \text{if the } j\text{-th flip is a tail.} \end{cases}$$
 > Sia $M_k$ la probabilità che esista un numero $i$ tale che $k + \varepsilon_1 + \varepsilon_2 + \cdots + \varepsilon_i = 100$. Come si deve scegliere $k$ per massimizzare la probabilità $M_k$?
 

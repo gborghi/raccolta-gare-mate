@@ -118,7 +118,7 @@ level: JJMO Yosen
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Count markings of star points with two marked per line*
+*Count the markings of star points, with two marked per line.*
 
 > As shown below, $10$ points are arranged, and among them $5$ mutually distinct points are marked. Concerning the $5$ straight lines, each passing through $4$ of these $10$ points (the lines actually drawn as solid lines in the figure), it turned out that, for each line, the number of marked points among the $4$ points lying on it was exactly $2$. In total, how many such ways of marking are there? Note that markings coinciding under rotation or reflection are also counted as distinct.
 

@@ -147,7 +147,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triangle with incenter and circumcircle; four concyclic points*
+*Triângulo com incentro e circunferência circunscrita; quatro pontos concíclicos*
 
 > Seja $ABC$ um triângulo com incentro $I$ e seja $\Gamma$ sua circunferência circunscrita. Sejam $M$ o ponto médio de $BC$, $K$ o ponto médio do arco $BC$ que não contém $A$, $L$ o ponto médio do arco $BC$ que contém $A$ e $J$ a reflexão de $I$ pela reta $KL$. A reta $LJ$ intersecta $\Gamma$ novamente no ponto $T \neq L$. A reta $TM$ intersecta $\Gamma$ novamente no ponto $S \neq T$. Prove que $S$, $I$, $M$ e $K$ estão sobre uma mesma circunferência.
 
@@ -192,7 +192,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Parallel tangent line and inscribed circle in triangle; find perimeter given AQ=1*
+*Reta tangente paralela e círculo inscrito no triângulo; determine o perímetro sabendo que AQ=1*
 
 > Na figura, $PQ$ e $BC$ são paralelos, $AB = BC$ e $MB = MC$. Além disso, $\angle CQM = \angle MQP$ e $PQ$ é tangente à circunferência inscrita ao triângulo $ABC$. Dado que $AQ = 1$, calcule o perímetro do triângulo $ABC$.
 
@@ -286,7 +286,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest k so k subsets of size 1011 of {1,...,2023} can be 2-colored with intersecting pairs*
+*Maior k tal que k subconjuntos de tamanho 1011 de {1,...,2023} possam ser 2-coloridos com pares que se interseccionam*
 
 > Determine o maior inteiro positivo $k$ para o qual a seguinte afirmação é verdadeira: dados $k$ subconjuntos distintos do conjunto $\{1, 2, 3, \ldots, 2023\}$, cada um com $1011$ elementos, é possível particionar os subconjuntos em duas coleções de forma que quaisquer dois subconjuntos em uma mesma coleção possuem algum elemento em comum.
 

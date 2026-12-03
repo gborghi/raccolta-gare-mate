@@ -132,7 +132,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Il consueto découpage: tagliare figura in due parti uguali*
+*Il consueto découpage: tagliare la figura in due parti uguali*
 
 > **Evidenziate alcune delle linee tratteggiate in modo da suddividere la figura in due parti uguali.**
 > 

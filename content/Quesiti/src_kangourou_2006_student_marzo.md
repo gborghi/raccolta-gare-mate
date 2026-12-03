@@ -868,7 +868,7 @@ level: kangourou
 
 ![[src_kangourou_2006_student_marzo__prob20.png]]
 
-> In figura è rappresentato un parallelepipedo
+> Nella figura è rappresentato un parallelepipedo
 > rettangolo. Le misure, in centimetri, dei lati del
 > triangolo XYZ sono 8, 9 e       . Quanto misura, in centimetri, la diagonale XA?
 > A)            B) 10         C)            D) 11          E)   

@@ -136,7 +136,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Round-robin football tournament of 2026 teams, all with equal points P; decisive games and range of P.*
+*Torneio de futebol no formato de todos contra todos com 2026 equipes, todas com pontos iguais P; partidas decisivas e intervalo de P.*
 
 > Em um campeonato de futebol com 2026 times, cada time joga exatamente uma vez contra cada um dos outros. Em cada partida, o vencedor ganha 3 pontos e o perdedor não ganha pontos; em caso de empate, cada um dos dois times ganha 1 ponto. Ao final do campeonato, todos os times terminaram com a mesma pontuação $P$.
 >

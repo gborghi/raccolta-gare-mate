@@ -195,7 +195,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum probability of winning a car in Toto Bola; find m+n*
+*Probabilidade máxima de ganhar um carro no Toto Bola; ache m+n*
 
 > No programa de auditório Toto Bola, o apresentador Ciço Magallanes dispõe de duas caixas idênticas. Um voluntário da platéia é chamado a participar da seguinte brincadeira: ele recebe dez bolas verdes e dez bolas vermelhas e as distribui nas duas caixas, sem que o apresentador veja, e de modo que em cada caixa haja pelo menos uma bola. Em seguida, o apresentador escolhe uma das caixas e retira uma bola. Se a bola for VERDE, o voluntário ganha um carro. Se for VERMELHA, ele ganha uma banana. A máxima probabilidade que o voluntário tem de ganhar um carro é igual a $\dfrac{m}{n}$, em que $m$ e $n$ são inteiros positivos primos entre si. Determine o valor de $m + n$.
 
@@ -209,7 +209,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Probabilità massima di vincere un'auto a Toto Bola; trova m+n*
+*Probabilidade máxima de ganhar um carro no Toto Bola; ache m+n*
 
 > Nel game show *Toto Bola*, il conduttore Ciço Magalhães ha due scatole identiche. Un volontario tra il pubblico viene invitato a partecipare al seguente gioco: riceve dieci palline verdi e due palline rosse e le distribuisce tra le due scatole (senza che il conduttore veda), in modo che ciascuna scatola contenga almeno una pallina. Poi il conduttore sceglie una delle scatole ed estrae una pallina. Se la pallina è ROSSA, il volontario vince un'auto. Se è VERDE, il volontario vince una banana. La probabilità massima di vincere un'auto è uguale a $\dfrac{m}{n}$, dove $m$ e $n$ sono interi positivi tali che $\gcd(m, n) = 1$. Determinare il valore di $m + n$.
 
@@ -447,7 +447,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Distance between midpoints of BC and KL in triangle with incircle and diameter circle*
+*Distância entre os pontos médios de BC e KL num triângulo com incírculo e círculo de diâmetro*
 
 > No triângulo $ABC$, temos $\angle A = 120°$ e $BC = 12$ cm. A circunferência inscrita em $ABC$ tangencia os lados $AB$ e $AC$, respectivamente, nos pontos $D$ e $E$. Sejam $K$ e $L$ os pontos onde a reta $DE$ intersecta a circunferência de diâmetro $BC$. Determine a distância entre os pontos médios dos segmentos $BC$ e $KL$.
 

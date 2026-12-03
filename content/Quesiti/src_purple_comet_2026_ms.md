@@ -258,7 +258,7 @@ level: Purple Comet Middle School
 <div class="qlang-switch" data-default="en"></div>
 
 
-*La portabandiera della banda*
+*The band's flag bearer*
 
 > A marching band 100 meters long is marching forward down the street at a constant speed of 2 kilometers per hour. The band’s color guard carrying a flag at the back of the band starts to walk toward the front of the band at a constant speed of 4 kilometers per hour. When she reaches the front of the band, she turns around and walks back at the same constant speed toward the back of the band. By the time the color guard reaches the back of the band, she has walked a total of $\frac{m}{n}$ meters, where $m$ and $n$ are relatively prime positive integers. Find $m+n$.
 
@@ -394,7 +394,7 @@ level: Purple Comet Middle School
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Massimo di una somma di parabole*
+*Maximum of a sum of parabolas*
 
 > Find the maximum value of $a(1 - a) + b(3 - b) + c(5 - c) + d(7 - d)$, where $a$, $b$, $c$, and $d$ are real numbers.
 
@@ -464,7 +464,7 @@ level: Purple Comet Middle School
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Successione con radice cubica*
+*Sequence with cube root*
 
 > Let $a_1 = -2$, $a_2 = -1$, and $a_{n+1} = \sqrt[3]{n(a_n^2 + 1) + 2a_{n-1}}$, for all $n \ge 2$. Find $a_{2026}$.
 
@@ -480,7 +480,7 @@ level: Purple Comet Middle School
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Successione con radice cubica*
+*Sequence with cube root*
 
 > Siano $a_1=-2$, $a_2=-1$ e $a_{n+1}=\sqrt[3]{n(a_n^2+1)+2a_{n-1}}$ per ogni $n\ge2$. Determinare $a_{2026}$.
 

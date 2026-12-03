@@ -205,7 +205,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Circumcircles of OBC, OAC, OAB yield six points; three joining lines are concurrent*
+*As circunferências circunscritas a OBC, OAC e OAB geram seis pontos; três retas de junção são concorrentes.*
 
 > Seja $ABC$ um triângulo e $O$ seu circuncentro. As retas $AB$ e $AC$ cortam o circuncírculo de $OBC$ novamente em $B_1 \neq B$ e $C_1 \neq C$, respectivamente, as retas $BA$ e $BC$ cortam o circuncírculo de $OAC$ em $A_2 \neq A$ e $C_2 \neq C$, respectivamente, e as retas $CA$ e $CB$ cortam o circuncírculo de $OAB$ em $A_3 \neq A$ e $B_3 \neq B$, respectivamente. Prove que as retas $A_2A_3$, $B_1B_3$ e $C_1C_2$ passam por um mesmo ponto.
 

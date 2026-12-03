@@ -239,7 +239,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Two equilateral triangles OAB, OAC of side 1; build equilateral OBD, OCE; points P, Q at unit distances; prove B, P, Q collinear*
+*Deux triangles équilatéraux OAB, OAC de côté 1 ; construire les triangles équilatéraux OBD, OCE ; points P, Q à des distances égales à 1 ; prouver que B, P, Q sont colinéaires.*
 
 > Soient $A$, $B$, $C$ et $O$ quatre points distincts tels que les triangles $OAB$ et $OAC$ sont équilatéraux de côté $1$. Soient $D$ et $E$ deux points distincts et différents de $A$ tels que les triangles $OBD$ et $OCE$ sont équilatéraux. Soit $P$ le point sur le segment $[AD]$ tel que $DP = 1$. Soit $Q$ le point sur le segment $[AE]$ tel que $AQ = 1$. Montrer que les points $B$, $P$ et $Q$ sont alignés.
 

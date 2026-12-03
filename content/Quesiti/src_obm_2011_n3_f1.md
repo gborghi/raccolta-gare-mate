@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum total toll paid travelling on a one-way road map from A to B*
+*Pedágio total mínimo pago ao percorrer um mapa rodoviário de sentido único de A a B*
 
 > A figura ao lado representa um mapa de estradas. Os números escritos nas setas indicam quanto de pedágio um viajante deve pagar ao passar pela estrada. Todas as estradas são de mão única, como indicam as setas. Qual o valor mínimo de pedágio pago por um viajante que sai da cidade $A$ e chega na cidade $B$?
 >
@@ -137,7 +137,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Most economical way to buy 1.2 kg of CHOCOBM powder from cans of various sizes*
+*Maneira mais econômica de comprar 1,2 kg de pó de CHOCOBM a partir de latas de tamanhos variados*
 
 > Numa padaria, uma lata de $200$ g de achocolatado em pó CHOCOBM custa R\$3,00, uma lata de $400$ g custa R\$5,00 e a de $800$ g custa R\$9,00. Lara precisa de $1{,}2$ kg de CHOCOBM para fazer um enorme bolo. Qual das opções a seguir é a maneira mais econômica de comprar $1{,}2$ kg de CHOCOBM nessa padaria?
 >
@@ -263,7 +263,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of boys in a class of 36 with distinct heights and a stepped comparison rule*
+*Número de meninos em uma turma de 36 alunos com alturas distintas e uma regra de comparação em degraus*
 
 > Numa classe de $36$ alunos, todos têm alturas diferentes. O mais baixo dos meninos é mais alto do que cinco meninas, o segundo menino mais baixo é mais alto do que seis meninas, o terceiro menino mais baixo é mais alto do que sete meninas e assim por diante, observando-se que o mais alto dos meninos é mais alto do que todas as meninas. Quantas meninas há nessa classe?
 >
@@ -320,7 +320,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Product of number of vowels and number of consonants in the correct alternative*
+*Produto do número de vogais e do número de consoantes na alternativa correta*
 
 > Qual é o produto da quantidade de vogais pela quantidade de consoantes na alternativa correta? (Não considere as letras A, B, C, D, E das alternativas na contagem.)
 >
@@ -434,7 +434,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Percentage of total flights cancelled given volcano (10%) then rain (20% of rest)*
+*Porcentagem do total de voos cancelados, dado o vulcão (10%), depois a chuva (20% do restante)*
 
 > Por conta de uma erupção de um vulcão, $10\%$ dos voos de um aeroporto foram cancelados. Dos voos restantes, $20\%$ foram cancelados pela chuva. Que porcentagem do total de voos deste aeroporto foram cancelados?
 >
@@ -720,7 +720,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum number of banknotes exchanged so three girls end with equal amounts of money*
+*Número mínimo de notas trocadas para que três meninas fiquem com quantias iguais de dinheiro*
 
 > Esmeralda tem 11 notas de dois reais, Rosa tem 7 notas de cinco reais e Nelly tem 3 notas de dez reais. Qual é o menor número possível do total de notas que devem mudar de mãos de forma que todas as moças fiquem com a mesma quantia?
 >
@@ -834,7 +834,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Logic puzzle: maximum number of ET-nerds Bruberson spoke with among four speakers*
+*Quebra-cabeça lógico: número máximo de nerds de ET com quem Bruberson conversou entre quatro oradores*
 
 > No Planeta Nérdia, existem três espécies de nerds: ET-nerds, UFO-nerds e OVNI-nerds. A primeira mente quando chove e diz a verdade quando não chove; a segunda sempre mente; a terceira sempre diz a verdade. Certo dia Bruberson, um nerd muito camarada, se encontra com quatro nerds. E eles falam:
 >
@@ -1084,7 +1084,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of integers n>1 such that 2011 is a sum of n distinct positive integers*
+*Número de inteiros n>1 tais que 2011 é uma soma de n inteiros positivos distintos*
 
 > Existem 3 valores inteiros positivos de $n > 1$ tais que $10$ pode ser escrito como soma de $n$ inteiros positivos e distintos:
 >
@@ -1216,7 +1216,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of triangle AMN in a triangle ABC of area 60 with cevians and midpoint*
+*Área do triângulo AMN num triângulo ABC de área 60, com cevianas e ponto médio*
 
 > Seja $ABC$ um triângulo retângulo em $A$. O ponto $D$ pertence ao lado $AC$ e é tal que $BD = CD$. Sejam $M$ o ponto médio de $BC$ e $N$ a interseção de $AM$ e $BD$. Sendo $N$ o ponto médio de $AM$, qual a medida, em graus, do ângulo $\widehat{BCA}$?
 >
@@ -1334,7 +1334,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest a with a<=b<=c positive integers and 1/a+1/b+1/c = 1/2011*
+*Menor a, com a<=b<=c inteiros positivos e 1/a+1/b+1/c = 1/2011*
 
 > Se $a$, $b$ e $c$ são inteiros positivos tais que $a \le b \le c$ e $\dfrac{1}{a} + \dfrac{1}{b} + \dfrac{1}{c} = \dfrac{1}{2011}$, qual é o menor valor possível de $a$?
 >

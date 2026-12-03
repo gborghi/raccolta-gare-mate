@@ -249,7 +249,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of triangle with vertices at midpoints of square sides*
+*Área do triângulo cujos vértices estão nos pontos médios dos lados do quadrado*
 
 > O quadrilátero $ABCD$ é um quadrado de área $4\,\mathrm{m}^2$. Os pontos $M$ e $N$ estão no meio dos lados a que pertencem. Podemos afirmar que a área do triângulo em destaque é, em $\mathrm{m}^2$,
 >
@@ -513,7 +513,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find length AB in trapezoid with given angles and sides*
+*Encontre o comprimento AB no trapézio com ângulos e lados dados*
 
 > No trapézio abaixo, têm-se: $AB$ paralelo a $CD$, $AD = 10\,\mathrm{cm}$ e $CD = 15\,\mathrm{cm}$. O ângulo $C$ mede 75º e o ângulo $D$, 30º. Quanto mede o lado $AB$, em centímetros?
 >
@@ -582,7 +582,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find missing number X in a magic square*
+*Encontre o número faltante X em um quadrado mágico*
 
 > No quadrado mágico abaixo, a soma dos números em cada linha, coluna e diagonal é sempre a mesma. Por isso, no lugar do $X$ devemos colocar o número:
 >
@@ -911,7 +911,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count boxes used given two types with fixed quantities*
+*Conte as caixas utilizadas, dados dois tipos com quantidades fixas*
 
 > Um fabricante de brinquedos embala bolas de pingue-pongue em dois tipos de caixas. Num dos tipos ele coloca 10 bolas e no outro coloca 24 bolas. Num certo dia foram embaladas 198 bolas e usadas mais de 10 caixas. Quantas caixas foram feitas nesse dia?
 >

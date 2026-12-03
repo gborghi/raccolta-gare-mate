@@ -89,7 +89,7 @@ level: Olimpiade Polacca Round 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Funzione di complemento a bit su interi binari; l'ingresso AP produce un'uscita non crescente*
+*Bitwise complement function on binary integers; the AP input yields a non-increasing output.*
 
 > Consider the set $A = \{0, 1, 2, \ldots, 2^n - 1\}$. A function $f: A \to A$ is given by $$f(x_0 + 2x_1 + 2^2 x_2 + \cdots + 2^{n-1} x_{n-1}) = (1 - x_0) + 2(1 - x_1) + 2^2(1 - x_2) + \cdots + 2^{n-1}(1 - x_{n-1})$$ for every $0$-$1$ sequence $(x_0, x_1, \ldots, x_{n-1})$. Dimostrare che if $a_1, a_2, \ldots, a_m$ are consecutive terms of an arithmetic progression, then the sequence $f(a_1), f(a_2), \ldots, f(a_m)$ is not increasing.
 

@@ -231,7 +231,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all functions Z to Z satisfying two functional conditions*
+*Encontre todas as funções Z → Z que satisfazem duas condições funcionais*
 
 > Ache todas as funções $f:\mathbb{Z}\to\mathbb{Z}$ que satisfazem:
 >
@@ -267,7 +267,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find all functions Z to Z satisfying two functional conditions*
+*Encontre todas as funções Z → Z que satisfazem duas condições funcionais*
 
 > Find all functions $f:\mathbb{Z}\to\mathbb{Z}$ satisfying:
 > 

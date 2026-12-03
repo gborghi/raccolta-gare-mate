@@ -149,7 +149,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*3D solid made of unit cubes; count cubes per direction in larger similar solid*
+*Sólido 3D feito de cubos unitários; conte os cubos por direção num sólido semelhante maior*
 
 > Dado um sólido formado por cubos de $1\text{ cm}$ de aresta, como mostra a figura 1, podemos indicar a quantidade de cubos em cada direção, como mostra a figura 2.
 >
@@ -277,7 +277,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Interi positivi adiacenti: conta i numeri adiacenti di quattro cifre*
+*Adjacent positive integers: count the adjacent four-digit numbers*
 
 > Diciamo che un numero intero positivo $n$ è *abutted* (abestado) se, leggendolo da destra a sinistra, si ottiene un numero intero maggiore di $n$. Ad esempio, $2009$ è abutted perché $9002 > 2009$; d'altra parte, $2010$ non è abutted perché, leggendolo da destra a sinistra, si ottiene $0102 = 102$, che non è maggiore di $2010$; e $3443$ non è abutted perché, letto da destra a sinistra, dà esattamente $3443$, che è uguale al numero originale.
 >
@@ -312,7 +312,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Existence of integers ≤1000 or ≤11000 with many divisors*
+*Existência de inteiros ≤1000 ou ≤11000 com muitos divisores*
 
 > a) Exiba um número inteiro positivo menor ou igual a $1000$ com pelo menos $20$ divisores positivos.
 >

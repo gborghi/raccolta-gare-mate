@@ -289,7 +289,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*n×n×n cube of unit cubes: red spreading daily from vertex; numbering*
+*Cubo n×n×n formado por cubos unitários: vermelho se espalhando diariamente a partir do vértice; numeração*
 
 > Um cubo $n \times n \times n$ é formado por cubinhos unitários e tem, inicialmente, um cubinho vermelho em somente um de seus vértices. Numeramos esse cubinho com o número 1. A cada dia a partir do dia 2, os cubinhos vizinhos (cubinhos com faces comuns) a cubinhos vermelhos também ficam vermelhos e são numerados com o número do dia.
 >

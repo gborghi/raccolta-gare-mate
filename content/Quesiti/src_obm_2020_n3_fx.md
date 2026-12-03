@@ -63,7 +63,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Fibonacci-like integer sequence: infinitely many integers are non-fibonacciano*
+*Sequência inteira semelhante à de Fibonacci: infinitos inteiros são não-fibonaccianos*
 
 > Para $a$ inteiro positivo, defina $F_1(a) = 1$, $F_2(a) = a$ e, para $n > 2$, $F_n(a) = F_{n-1}(a) + F_{n-2}(a)$. Um inteiro positivo é fibonático quando é igual a $F_n(a)$ para algum $a$ inteiro positivo e algum $n > 3$. Prove que existem infinitos números inteiros que não são fibonáticos.
 

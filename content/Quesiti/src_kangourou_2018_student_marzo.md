@@ -1169,7 +1169,7 @@ level: kangourou
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Chi e il piu alto se uno solo dei fratelli mente*
+*Chi è il più alto se uno solo dei fratelli mente?*
 
 > 26. Quattro fratelli, indicati con A, B, C e D, hanno altezze tutte diverse. Fanno le seguenti affermazioni: - A: Io non sono né il più alto né il più basso; - B: Io non sono il più basso; - C: Io sono il più alto; - D: Io sono il più basso. Se uno e uno solo di loro mente, chi è il più alto? A) A B) B C) C D) D E) Le informazioni non sono sufficienti per rispondere.
 

@@ -553,7 +553,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Length CF: tangent from C to semicircle of diameter AB in square ABCD of side 4*
+*Comprimento de CF: tangente traçada de C à semicircunferência de diâmetro AB no quadrado ABCD de lado 4*
 
 > No desenho abaixo, o segmento $CF$ é tangente ao semicírculo de diâmetro $AB$. Se $ABCD$ é um quadrado de lado 4, determine o comprimento de $CF$.
 >
@@ -720,7 +720,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Max subset of dodecahedron edges that are pairwise skew*
+*Máximo subconjunto de arestas de dodecaedro que são mutuamente oblíquas*
 
 > Duas retas ou segmentos de retas no espaço são reversas quando não existe um plano que contém ambas. Um dodecaedro regular é um poliedro com doze faces pentagonais, todas regulares.
 >
@@ -893,7 +893,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Min radius r so every circle of radius 1 centered at a lattice point is cut by a radius-r circle*
+*Raio mínimo r tal que todo círculo de raio 1 centrado num ponto da rede seja cortado por um círculo de raio r*
 
 > Em cada ponto do plano cartesiano com ambas as coordenadas inteiras, construímos círculos de raio $r$. O menor valor de $r$ para o qual qualquer circunferência de raio $1$ (com centro de coordenadas reais quaisquer) corte algum dos círculos de raio $r$ é:
 >
@@ -963,7 +963,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Quante cifre ha il più piccolo m tale che la funzione somma delle cifre f(m) sia uguale a 2015?*
+*How many digits does the smallest m have such that the digit-sum function f(m) equals 2015?*
 
 > The floor function $\lfloor x \rfloor$ denotes the largest intero less than or equal to $x$. For example, $\lfloor 3.45 \rfloor = 3$ and $\lfloor 41 \rfloor = 41$. Si consideri la funzione $f$ defined on non-negative interi by $f(0) = 0$ and $$f(n) = f\!\left(\left\lfloor \frac{n}{10} \right\rfloor\right) + n - 10\left\lfloor \frac{n}{10} \right\rfloor$$ for all positive interi $n$. How many digits does the smallest positive intero $m$ with $f(m) = 2015$ have?
 >
@@ -999,7 +999,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count non-empty subsets C of A∪B with equal intersection sizes*
+*Conte os subconjuntos não vazios C de A∪B com tamanhos de interseção iguais*
 
 > Sejam $A$ e $B$ dois conjuntos disjuntos tais que $n(A) = 5$ e $n(B) = 7$, em que $n(X)$ é a quantidade de elementos do conjunto $X$. Quantos subconjuntos não-vazios $C$ de $A \cup B$ são tais que $n(A \cap C) = n(B \cap C)$?
 >
@@ -1105,7 +1105,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Max number of distinct rational roots of integer-coefficient polynomial with P(0)=2015*
+*Número máximo de raízes racionais distintas de um polinômio com coeficientes inteiros tal que P(0)=2015*
 
 > O polinômio não constante $P(x)$ tem coeficientes inteiros e é tal que $P(0) = 2015$. No máximo quantas raízes inteiras distintas tem $P(x)$?
 >
@@ -1281,7 +1281,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Minimo di x+y per gli interi positivi che soddisfano una data equazione razionale*
+*Minimum of x+y for positive integers satisfying a given rational equation*
 
 > The positive interi $x$ and $y$ satisfy $$\frac{1}{x} - \frac{1}{2015} = \frac{1}{y} - \frac{1}{x}.$$ What is the minimum possible value of $x + y$?
 >
@@ -1317,7 +1317,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Evaluate sum of 1/[n²(n+1)²] using the Basel series identity*
+*Avalie a soma de 1/[n²(n+1)²] usando a identidade da série de Basileia*
 
 > Sabendo que
 > $$\sum_{n\geq 1}\frac{1}{n^2}=\frac{1}{1^2}+\frac{1}{2^2}+\frac{1}{3^2}+\cdots=\frac{\pi^2}{6},$$
@@ -1338,7 +1338,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Valuta la somma di 1/[n²(n+1)²] utilizzando l'identità della serie di Basilea*
+*Evaluate the sum of 1/[n²(n+1)²] using the identity for the Basel series.*
 
 > Knowing that $$\sum_{n=1}^{\infty} \frac{1}{n^2} = \frac{1}{1^2} + \frac{1}{2^2} + \frac{1}{3^2} + \cdots = \frac{\pi^2}{6},$$ the value of $$\sum_{n=1}^{\infty} \frac{1}{n^2(n+1)^2} = \frac{1}{1^2 \cdot 2^2} + \frac{1}{2^2 \cdot 3^2} + \frac{1}{3^2 \cdot 4^2} + \cdots$$ is equal to:
 >

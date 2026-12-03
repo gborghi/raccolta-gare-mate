@@ -111,7 +111,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Billiard on elliptic table: prove ball returns to B after A-B-C-A path*
+*Bilhar em mesa elíptica: prove que a bola retorna a B após o percurso A-B-C-A*
 
 > Uma mesa de bilhar tem o formato de elipse e não tem caçapas. Quando uma bola bate em um ponto $P$ na borda da mesa, ela segue uma direção simétrica em relação à reta normal à elipse em $P$. Prove que se uma bola parte de um ponto $A$ da elipse e, após bater na mesa nos pontos $B$ e $C$, retorna a $A$, então ela baterá novamente em $B$.
 

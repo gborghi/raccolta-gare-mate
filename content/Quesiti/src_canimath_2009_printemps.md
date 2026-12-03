@@ -79,7 +79,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Two-digit numbers: always choose two with distinct units and tens digits*
+*Nombres à deux chiffres : choisissez toujours deux nombres dont les chiffres des unités et des dizaines sont distincts.*
 
 > a) On considère 11 nombres distincts à deux chiffres. Prouver qu’on peut toujours en choisir deux d’entre eux qui aient des chiffres des unités distincts, et des chiffres des dizaines distincts.
 >
@@ -173,7 +173,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Four coins touching in sequence; prove angle ABC + angle CDA = 180 degrees*
+*Quatre pièces se touchant en séquence ; démontrer que l'angle ABC + l'angle CDA = 180 degrés*
 
 > Quatre pièces de monnaie, à savoir $2\,\text{€}$, $1\,\text{€}$, $2\,\text{centimes}$ et $1\,\text{centime}$ sont sur une table sans chevauchement. La pièce de $2\,\text{€}$ touche la pièce de $1\,\text{€}$ en $A$, la pièce de $1\,\text{€}$ touche la pièce de $2\,\text{centimes}$ en $B$, la pièce de $2\,\text{centimes}$ touche la pièce de $1\,\text{centime}$ en $C$ et la pièce de $1\,\text{centime}$ touche la pièce de $2\,\text{€}$ en $D$.
 >
@@ -223,7 +223,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Prove chain of inequalities among four classical means of two positive reals*
+*Démontrer une chaîne d'inégalités entre les quatre moyennes classiques de deux réels positifs.*
 
 > Soient $x$ et $y$ des nombres réels strictement positifs, avec $0 < x < y$. On pose :
 > $$H = \frac{2xy}{x+y}, \quad G = \sqrt{xy}, \quad A = \frac{x+y}{2}, \quad Q = \sqrt{\frac{x^2+y^2}{2}}.$$
@@ -247,7 +247,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Prove catena di disuguaglianze tra quattro mezzi classici di due valori positivi*
+*Dimostra una catena di disuguaglianze tra quattro medie classiche di due valori positivi*
 
 > $x$ e $y$ siano numeri reali strettamente positivi con $0 < x < y$. Definire: $$H = \frac{2xy}{x+y}, \quad G = \sqrt{xy}, \quad A = \frac{x+y}{2}, \quad Q = \sqrt{\frac{x^2+y^2}{2}}.$$ Dimostrare che: a) $0 < G - H$ b) $Q \ge G < 2A$ (cioè\ $G \le Q$ e $G < 2A$) c) $G - H < Q - A$
 > 

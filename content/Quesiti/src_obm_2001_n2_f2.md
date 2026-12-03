@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Tangram parallelogram area given unit square*
+*Área do paralelogramo do tangram, dado o quadrado unitário*
 
 > As peças de um jogo chamado Tangram são construídas cortando-se um quadrado em sete partes, como mostra o desenho: dois triângulos retângulos grandes, um triângulo retângulo médio, dois triângulos retângulos pequenos, um quadrado e um paralelogramo. Se a área do quadrado grande é $1$, qual é a área do paralelogramo?
 
@@ -66,7 +66,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Grid path numbering; find coordinates of point 2001*
+*Numeração dos caminhos na grade; encontre as coordenadas do ponto 2001*
 
 > Os pontos da rede quadriculada abaixo são numerados a partir do vértice inferior esquerdo seguindo o caminho poligonal sugerido no desenho. Considere o ponto correspondente ao número $2001$. Quais são os números dos pontos situados imediatamente abaixo e imediatamente à esquerda dele?
 
@@ -115,7 +115,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all super-Olympic years for OBM divisibility condition*
+*Encontre todos os anos superolímpicos para a condição de divisibilidade da OBM*
 
 > Se a $n$-ésima OBM é realizada em um ano que é divisível por $n$, dizemos que esse ano é super-olímpico. Por exemplo, o ano $2001$, em que está sendo realizada a $23^{\text{a}}$ OBM, é super-olímpico pois $2001 = 87 \times 23$ é divisível por $23$. Determine todos os anos super-olímpicos, sabendo que a OBM nunca deixou de ser realizada desde sua primeira edição, em $1979$, e supondo que continuará sendo realizada todo ano.
 
@@ -205,7 +205,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Interchangeable sets of 4 distinct nonzero digits; find all*
+*Conjuntos permutáveis de 4 dígitos distintos e não nulos; encontre todos*
 
 > Dizemos que um conjunto $A$ formado por $4$ algarismos distintos e não nulos é intercambiável se podemos formar dois pares de números, cada um com $2$ algarismos de $A$, de modo que o produto dos números de cada par seja o mesmo e que, em cada par, todos os dígitos de $A$ sejam utilizados. Por exemplo, o conjunto $\{1;2;3;6\}$ é intercambiável pois $21 \cdot 36 = 12 \cdot 63$.
 >

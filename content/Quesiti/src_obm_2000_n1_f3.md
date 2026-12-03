@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Three touching dice on table: find sum of three hidden faces*
+*Três dados em contato sobre a mesa: encontre a soma das três faces ocultas.*
 
 > Paulo tem três dados comuns idênticos nos quais a soma dos números em duas faces opostas é sempre igual a $7$. Ele cola os dados, de modo que cada par de faces coladas tenha o mesmo número, e depois os coloca sobre uma mesa não transparente, conforme indica a figura. A soma dos números em todas as onze faces visíveis é $36$. Qual é a soma dos números das três faces que estão em contato com a mesa?
 
@@ -64,7 +64,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Show equilateral triangle can be cut into 20 smaller equilateral triangles*
+*Mostre que um triângulo equilátero pode ser cortado em 20 triângulos equiláteros menores*
 
 > Um triângulo equilátero pode ser recortado em triângulos equiláteros menores. A figura abaixo mostra como recortar um triângulo equilátero em $7$ triângulos equiláteros. Mostre como recortar um triângulo equilátero em $20$ triângulos equiláteros menores.
 

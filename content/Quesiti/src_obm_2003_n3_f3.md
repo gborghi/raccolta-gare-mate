@@ -111,7 +111,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Lines EH and FG parallel in rhombus with tangent lines*
+*Retas EH e FG paralelas em um losango com retas tangentes*
 
 > Seja $ABCD$ um losango. Sejam $E$, $F$, $G$ e $H$ pontos sobre os lados $AB$, $BC$, $CD$ e $DA$, respectivamente, e tais que as retas $EF$ e $GH$ são tangentes à circunferência inscrita no losango. Prove que as retas $EH$ e $FG$ são paralelas.
 

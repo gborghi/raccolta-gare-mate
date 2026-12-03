@@ -452,7 +452,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Logaritmo discreto modulo a primo: radici primitive, definizione e esistenza del registro discreto, un algoritmo elementare e il metodo di calcolo dell'indice di Adleman con un'analisi di complessità probabilistica.*
+*Logaritmo discreto modulo un numero primo: radici primitive, definizione ed esistenza del registro discreto, un algoritmo elementare e il metodo di calcolo dell'indice di Adleman con un'analisi di complessità probabilistica.*
 
 > Se $m_1$ e $m_2$ sono due interi tali da $m_1\leq m_2$, indichiamo con $[m_1;m_2]$ l'insieme di interi $k$ tali da $m_1\leq k\leq m_2$.
 > 

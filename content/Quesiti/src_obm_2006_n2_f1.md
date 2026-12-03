@@ -561,7 +561,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Logic puzzle: six friends, two per transport, deduce who rides what*
+*Quebra-cabeça lógico: seis amigos, dois por meio de transporte, deduzem quem anda em quê.*
 
 > Seis amigos planejam viajar e decidem fazê-lo em duplas, cada uma utilizando um meio de transporte diferente, dentre os seguintes: avião, trem e carro. Alexandre acompanha Bento. André viaja de avião. Carlos não acompanha Dário nem faz uso do avião. Tomás não anda de trem. Qual das afirmações a seguir é correta?
 >
@@ -1196,7 +1196,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ludmilson pages a book with 4-digit numbers using only 1 and 2*
+*Ludmilson numera as páginas de um livro com números de 4 dígitos, usando apenas 1 e 2.*
 
 > Ludmilson percebeu que para numerar as páginas de um livro, consecutivamente, a partir da página $2$, foram usados $2006$ algarismos. O número de páginas do livro de Ludmilson é:
 >
@@ -1249,7 +1249,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Real numbers x+y+z=0; find value of expression*
+*Números reais x+y+z=0; encontre o valor da expressão*
 
 > Sejam $x$, $y$, $z$ números reais não nulos tais que $x + y + z = 0$. O valor de
 > $$\left(x^2y^2z^2\right)\left(\frac{1}{x^3y^3}+\frac{1}{x^3z^3}+\frac{1}{y^3z^3}\right)$$

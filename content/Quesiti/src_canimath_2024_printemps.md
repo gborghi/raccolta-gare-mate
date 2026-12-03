@@ -15,7 +15,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Three numbers sum to 96 with ratio and difference conditions*
+*Trois nombres ont une somme de 96, avec des conditions sur le rapport et la différence.*
 
 > La somme de trois nombres vaut 96. Le premier d’entre eux vaut 6 fois le troisième, et le troisième vaut 40 de moins que le deuxième. Quelle est la valeur du premier nombre ?
 >
@@ -65,7 +65,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Parallelogram with equal segments, angle bisector perpendicular to KL*
+*Parallélogramme avec des segments égaux, bissectrice de l'angle perpendiculaire à KL*
 
 > Soit $ABCD$ un parallélogramme. Soit $K$ un point du segment $[BC]$ et soit $L$ un point du segment $[CD]$ tels que $CK = CL$. Montrer que la bissectrice de $\widehat{DAB}$ et la droite $(KL)$ sont perpendiculaires.
 
@@ -154,7 +154,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Color n positive reals blue/green/red so each color's sum is less than sum of others*
+*Colorez n nombres réels positifs en bleu/vert/rouge de sorte que la somme de chaque couleur soit inférieure à la somme des autres.*
 
 > Baptiste écrit $n$ réels strictement positifs au tableau (non nécessairement distincts). Il remarque ensuite que chaque réel écrit au tableau est strictement inférieur à la somme des $n - 1$ autres réels. Baptiste voudrait alors colorier chaque réel en bleu, en vert ou en rouge, de sorte que, la somme des réels d’une même couleur est strictement inférieure à la somme des autres réels. Baptiste peut-il réaliser son souhait :
 >
@@ -311,7 +311,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Isosceles triangle geometry: show BH bisects angle GBA*
+*Géométrie du triangle isocèle : montrer que BH bissecte l'angle GBA*
 
 > Soit $ABC$ un triangle isocèle en $A$. Soit $D$ le milieu du segment $[AC]$ et $G$ le centre de gravité du triangle $ABC$. La droite $(BD)$ coupe le cercle de diamètre $[AC]$ au point $E$, de sorte que $E$ et $B$ sont de part et d’autre de $[AC]$. La médiatrice du segment $[EC]$ recoupe la droite $(AG)$ au point $H$.
 >
@@ -361,7 +361,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Compute a simple expression with powers of 3*
+*Calculez une expression simple impliquant des puissances de 3.*
 
 > Calculer
 > $$\frac{3^3 + 3^5}{54}.$$
@@ -602,7 +602,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Minimum operations to checkerboard-color a 100x100 grid by recoloring 99 cells per row/column*
+*Nombre minimal d'opérations pour colorier en damier une grille 100x100 en recoloriant 99 cellules par ligne/colonne*
 
 > On considère une grille $100 \times 100$ dont toutes les cases sont soit blanches soit noires. Une opération consiste à choisir une ligne ou une colonne de la grille, et changer la couleur de $99$ des cases de cette ligne ou de cette colonne. Quel est le plus petit nombre d’opérations qu’il faut effectuer pour passer de la configuration d’une grille dont toutes les cases sont blanches à une grille où les cases sont coloriées selon un coloriage en échiquier ?
 >
@@ -722,7 +722,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Trova il più grande c in modo che la somma di 1/z_i < c garantisca che Theo possa dare a ogni studente un regalo*
+*Trouve le plus grand c tel que la somme de 1/z_i < c garantisse que Theo puisse donner un cadeau à chaque élève.*
 
 > Nel campo di Animath ci sono $n$ studenti, numerati da $1$ a $n$, dove $n \ge 2$ è un numero naturale. Théo ha infiniti doni diversi, ognuno esistente in una sola copia. Inoltre, al numero di studenti $i$ piace un numero finito $z_i > 0$ dei regali proposti da Théo.
 > 

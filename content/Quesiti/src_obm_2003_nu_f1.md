@@ -247,7 +247,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Limits involving log log of a recursive sequence a_{n+1}=a_n^2-2*
+*Limites envolvendo log log de uma sequência recursiva a_{n+1}=a_n^2-2*
 
 > Defina $a_1 = 3$, $a_{n+1} = a_n^2 - 2$. Prove que $\displaystyle\lim_{n \to \infty} \frac{\log \log a_n}{n} = \log 2$ e calcule $\displaystyle\lim_{n \to \infty} (\log \log a_n - n \log 2)$. (Observação: os logaritmos estão todos na base $e$).
 

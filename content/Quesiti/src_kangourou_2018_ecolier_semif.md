@@ -58,7 +58,7 @@ level: kangourou
 
 *Eta di Roberta oggi data condizione su somma futura*
 
-> (Punti 3) Fra un anno la somma delle età di Ambrogio, Chiara e Roberta sarà di 8 anni superiore 
+> (Punti 3) Tra un anno la somma delle età di Ambrogio, Chiara e Roberta sarà di 8 anni superiore 
 > alla somma delle età che hanno oggi Ambrogio e Chiara. Quanti anni ha oggi Roberta?
 > A) 5	
 > 	

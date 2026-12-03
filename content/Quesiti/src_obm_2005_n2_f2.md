@@ -64,7 +64,7 @@ level: OBM Nível 2
 
 *Four equal triangular pieces form two squares; find side of third square*
 
-> Quatro peças iguais, em forma de triângulo retângulo, foram dispostas de dois modos diferentes, como mostram as figuras abaixo.
+> Quatro peças iguais, em forma de triângulo retângulo, foram dispostas de duas maneiras diferentes, como mostram as figuras abaixo.
 >
 > Os quadrados $ABCD$ e $EFGH$ têm lados respectivamente iguais a $3\,\text{cm}$ e $9\,\text{cm}$. Determine a medida do lado do quadrado $IJKL$.
 
@@ -166,7 +166,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Terreno quadrilateral dividido em quatro lotes; determine a área do quarto lote*
+*Terreno quadrilátero dividido em quatro lotes; determine a área do quarto lote*
 
 > Um terreno quadrangular foi dividido em quatro lotes menores por duas cercas retas unindo os pontos médios dos lados do terreno. As áreas de três dos lotes estão indicadas em metros quadrados no mapa a seguir.
 >
@@ -267,7 +267,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find total percentage of correct answers on a three-subject exam*
+*Encontre a porcentagem total de respostas corretas em um exame com três disciplinas.*
 
 > Gabriel resolveu uma prova de matemática com questões de álgebra, geometria e lógica. Após checar o resultado da prova Gabriel observou que respondeu corretamente $50\%$ das questões de álgebra, $70\%$ das questões de geometria e $80\%$ das questões de lógica. Gabriel observou, também, que respondeu corretamente $62\%$ das questões de álgebra e lógica e $74\%$ das questões de geometria e lógica. Qual a porcentagem de questões corretas da prova de Gabriel?
 

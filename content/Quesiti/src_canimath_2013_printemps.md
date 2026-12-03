@@ -59,7 +59,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Smallest denominator of sum of two irreducible fractions with denominators 600 and 700*
+*Plus petit dénominateur de la somme de deux fractions irréductibles de dénominateurs 600 et 700*
 
 > Les dénominateurs de deux fractions irréductibles sont $600$ et $700$. Quelle est la plus petite valeur possible du dénominateur de leur somme (lorsqu’on l’écrit comme fraction irréductible) ?
 
@@ -106,7 +106,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*(m,n)-grasshopper on grid colored in (2,1)-pattern: find m,n so it always changes color*
+*Sauterelle (m,n) sur une grille colorée selon un motif (2,1) : trouver m,n tels que la sauterelle change toujours de couleur*
 
 > Soient $m$, $n$ des entiers strictement positifs. Un pion appelé $(m, n)$-condylure se déplace sur un tableau comportant une infinité de lignes (une infinité vers la gauche ainsi que vers la droite) et de colonnes (une infinité vers le haut ainsi que vers le bas). À chaque coup, le condylure se déplace de $m$ cases dans une direction (horizontale ou verticale) et de $n$ cases dans la direction perpendiculaire. Le cheval du jeu d’échecs est donc un $(2, 1)$-condylure.
 >
@@ -156,7 +156,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*7-digit safe combination: open in at most 6 tries; find minimum tries*
+*Combinaison de coffre-fort à 7 chiffres : s'ouvre en au plus 6 tentatives ; trouver le nombre minimal de tentatives*
 
 > Le code secret du coffre fort d’Animath est composé de $7$ chiffres tous différents. Le coffre fort s’ouvre lorsqu’on compose une suite de $7$ chiffres si les deux conditions suivantes sont respectées :
 > - les $7$ chiffres sont tous différents,

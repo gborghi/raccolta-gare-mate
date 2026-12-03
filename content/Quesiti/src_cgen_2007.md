@@ -83,7 +83,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*3x3 array filled with 1..9: products of rows and columns, bounds 72 and 90*
+*Tableau 3x3 rempli avec 1..9 : produits des lignes et des colonnes, bornes 72 et 90*
 
 > On considère dans cet exercice tous les tableaux carrés à $9$ cases dans lesquelles sont placés dans un certain ordre tous les entiers de $1$ à $9$. Par exemple :
 > $$\begin{array}{|c|c|c|}\hline 1 & 8 & 7 \\ \hline 9 & 2 & 4 \\ \hline 6 & 5 & 3 \\ \hline \end{array}$$

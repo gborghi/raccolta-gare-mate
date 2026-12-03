@@ -657,7 +657,7 @@ level: kangourou
 
 ![[src_kangourou_2021_ecolier__prob13.png]]
 
-> Guarda la figura: in ciascuno dei 5 gettoni c’è un numero sormontato da una 
+> Look at the figure: on each of the 5 tokens, there is a number surmounted by a 
 > freccia. 
 > Se le frecce in due gettoni adiacenti hanno verso opposto, sostituiamo a questi due 
 > gettoni un nuovo gettone in cui il numero è la somma dei due numeri e la freccia è 

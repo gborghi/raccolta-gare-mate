@@ -486,7 +486,7 @@ level: squadre
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Velocita per arrivare in orario tra ritardo e anticipo*
+*Velocità per arrivare in orario tra ritardo e anticipo*
 
 > In perfetto orario      
 >        A Franco piace muoversi in bicicletta, anche se deve compiere lunghi tragitti. Partendo in un 

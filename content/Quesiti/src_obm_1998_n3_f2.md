@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Max times cards can be removed from a box under a rule*
+*Máximo de cartas que podem ser removidas de uma caixa sob uma regra*
 
 > Cinco cartões numerados com $3, 4, 5, 6$ e $7$, respectivamente, são colocados em uma caixa. Os cartões são retirados da caixa, um de cada vez e colocados sobre a mesa. Se o número de um cartão retirado é menor do que o número do cartão imediatamente anterior, então este cartão imediatamente anterior é colocado de volta na caixa. O procedimento continua até que todos os cartões estejam sobre a mesa. Qual é o número máximo de vezes que retiramos cartões da caixa?
 
@@ -152,7 +152,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Semicircles on legs of acute triangle; altitude lines meet them at equal segments*
+*Semicírculos sobre os lados de um triângulo acutângulo; as retas das alturas encontram-nos em segmentos iguais*
 
 > Sobre os lados $AB$ e $AC$ de um triângulo acutângulo $ABC$ são construídos, exteriormente ao triângulo, semicírculos tendo estes lados como diâmetros. As retas contendo as alturas relativas aos lados $AB$ e $AC$ cortam esses semicírculos nos pontos $P$ e $Q$. Prove que $AP = AQ$.
 
@@ -250,7 +250,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest multiple of 1998 with only digits 0 and 3*
+*Menor múltiplo de 1998 com apenas os dígitos 0 e 3*
 
 > O menor múltiplo de $1998$ que possui apenas os algarismos $0$ e $9$ é $9990$. Qual é o menor múltiplo de $1998$ que possui apenas os algarismos $0$ e $3$?
 

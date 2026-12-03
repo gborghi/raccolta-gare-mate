@@ -439,7 +439,7 @@ level: TFJM²
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Identify counterfeit chocolate coins (different mass) with a two-pan balance; minimum weighings in worst case under various information*
+*Identifier les pièces de chocolat contrefaites (de masse différente) à l'aide d'une balance à deux plateaux ; nombre minimal de pesées dans le pire des cas selon diverses informations*
 
 > 4. Chocolaterie de haut vol
 >

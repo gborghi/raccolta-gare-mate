@@ -15,7 +15,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Side of large square with inscribed square and equilateral triangles*
+*Côté du grand carré avec carré inscrit et triangles équilatéraux*
 
 > Dans cette question, et uniquement cette question, on demande une réponse sans justification.
 >
@@ -279,7 +279,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Max circles at equal distance from four non-concyclic points*
+*Nombre maximal de cercles à égale distance de quatre points non concycliques*
 
 > Étant donnés un point $P$ et un cercle $\mathcal{C}$ du plan, on appelle distance de $P$ à $\mathcal{C}$ la longueur minimale $PM$ entre $P$ et un point $M$ du cercle $\mathcal{C}$. Par exemple, si $P$ appartient au cercle alors la distance de $P$ à $\mathcal{C}$ est nulle, et si $P$ est le centre du cercle alors la distance de $P$ à $\mathcal{C}$ est égale au rayon de $\mathcal{C}$.
 >

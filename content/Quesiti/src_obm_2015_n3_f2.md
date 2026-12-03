@@ -336,7 +336,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Parallelogram ABCD (AB=8, BC=4); circle through A,C, midpoint M of BC, tangent to AD, meets CD at P; find MP*
+*Paralelogramo ABCD (AB=8, BC=4); circunferência que passa por A, C e pelo ponto médio M de BC, tangente a AD, que corta CD em P; determine MP*
 
 > Seja $ABCD$ um paralelogramo com $AB = 8$ e $BC = 4$. O círculo $\Gamma$ passa por $A$, $C$ e pelo ponto médio $M$ de $BC$, e corta o lado $CD$ no ponto $P \neq C$. Sabe-se que $AD$ é tangente a $\Gamma$. Calcule a medida do segmento $MP$.
 

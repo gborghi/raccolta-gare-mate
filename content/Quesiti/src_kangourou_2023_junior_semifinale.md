@@ -447,7 +447,7 @@ level: kangourou
 \end{document}
 ```
 
-> (Punti 5) In ognuno dei cinque settori numerati nei quali è ripartito il cerchio in figu­
+> (Punti 5) In ciascuno dei cinque settori numerati in cui è suddiviso il cerchio in figu­
 > ra, va inserita una delle lettere A, B, C, D, E (lettere diverse per settori diversi), in modo 
 > che le lettere A e B non si trovino in settori adiacenti. In quanti diversi modi si può effet­
 > tuare l’inserimento?

@@ -15,7 +15,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*A family of equal mutually tangent circles aligned along a half-line; tangent line cuts the circles, chord lengths and a collinearity*
+*Une famille de cercles égaux mutuellement tangents, alignés le long d'une demi-droite ; une tangente coupe les cercles, longueurs des cordes et colinéarité*
 
 > Une famille de cercles tangents
 >
@@ -365,7 +365,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Which primes are sums of two squares: a finite set S of triplets, an iterative descent procedure, a fixed point, and an explicit decomposition algorithm*
+*Quels nombres premiers sont sommes de deux carrés : un ensemble fini S de triplets, une procédure de descente itérative, un point fixe et un algorithme de décomposition explicite*
 
 > Nombre premier somme de deux carrés
 >

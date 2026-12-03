@@ -211,7 +211,7 @@ level: squadre
 
 *Distanza AE in trapezio isoscele con traiettoria perpendicolare*
 
-> A CACCIA DELLA FURIA BUIA  
+> In Pursuit of the Dark Fury  
 > (Santina de Monte) 
 > Hiccup è certo di quello che ha visto. Il drago, colpito, è precipitato. Sul suo taccuino traccia la zona della battaglia rappresentando il 
 > tutto mediante un trapezio isoscele ABCD  di basi 

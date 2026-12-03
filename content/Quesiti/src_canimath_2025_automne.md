@@ -68,7 +68,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Maximum candies from 2-coloring 9 connected circles*
+*Nombre maximal de bonbons pour un coloriage en 2 couleurs de 9 cercles connectés*
 
 > Sur la figure suivante se trouvent $9$ cercles. On dit que deux de ces cercles sont connectés s’ils sont reliés par un segment ne passant par aucun autre cercle. Eva colorie chacun des cercles soit en vert, soit en rouge. Une fois tous les cercles coloriés, elle gagne un bonbon pour chaque paire de deux cercles de couleurs différentes étant connectés. Déterminer le nombre maximal de bonbons qu’Eva peut obtenir ainsi.
 
@@ -292,7 +292,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Grid with equal row/column sums at nonzero cells implies m=n*
+*Une grille dont les sommes des lignes et des colonnes sont égales aux cellules non nulles implique que m=n*
 
 > Aurélien remplit une grille à $m$ lignes et $n$ colonnes avec des nombres réels positifs ou nuls, de sorte que chaque ligne et chaque colonne contienne au moins un élément non nul. Il veut aussi que pour toute case contenant un élément non nul, les sommes des éléments de sa ligne et de sa colonne soient identiques. Montrer que s’il a réussi à remplir sa grille en respectant ces contraintes, alors $m = n$.
 
@@ -614,7 +614,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Show triangle DYZ is isosceles in a midpoint/semicircle configuration*
+*Montrer que le triangle DYZ est isocèle dans une configuration de point milieu/demi-cercle.*
 
 > Soit $ABC$ un triangle qui n’est pas isocèle en $A$. Soient $D$, $E$ et $F$ les milieux des côtés $[BC]$, $[AC]$ et $[AB]$ respectivement. Le cercle de diamètre $[BC]$ coupe les demi-droites $[DE)$ et $[DF)$ en $P$ et $Q$ respectivement. Les droites $(BP)$ et $(CQ)$ se coupent en $X$. La droite $(AX)$ coupe les droites $(DE)$ et $(DF)$ en $Y$ et $Z$ respectivement. Montrer que le triangle $DYZ$ est isocèle.
 

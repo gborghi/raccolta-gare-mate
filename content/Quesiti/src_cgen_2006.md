@@ -271,7 +271,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Plane sections of a cube through its center: a projected-area formula, then bounding the area of triangular/quadrilateral/hexagonal cross-sections*
+*Sections planes d'un cube passant par son centre : une formule pour l'aire projetée, puis majoration de l'aire des sections transversales triangulaires, quadrilatérales et hexagonales*
 
 > Le but de cet exercice est d'étudier les intersections d'un cube avec des plans passant par son centre, et d'encadrer l'aire des sections planes ainsi obtenues.
 >

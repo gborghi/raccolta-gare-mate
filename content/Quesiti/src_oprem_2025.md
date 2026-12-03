@@ -251,7 +251,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Group dinner with minimum takings and a subsidy: price per person, optimum group size*
+*Dîner de groupe avec recettes minimales et subvention : prix par personne, taille optimale du groupe*
 
 > **Exercice 1 (tous les candidats)**
 >
@@ -369,7 +369,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*de Gua's theorem: square of oblique-face area equals sum of squares of the three right-angle faces*
+*Théorème de de Gua : le carré de l'aire de la face oblique est égal à la somme des carrés des trois faces perpendiculaires.*
 
 > **Exercice 1 (tous les candidats)**
 >
@@ -424,7 +424,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 2 intro and examples: show 6 is balanced (balance 2), 7 is not, 204 has balance 84*
+*Introduction et exemples de l'exercice 2 : montrer que 6 est équilibré (équilibre 2), que 7 ne l'est pas, et que 204 a pour équilibre 84.*
 
 > **Exercice 2 (candidats de la voie générale suivant la « spé maths »)**
 >
@@ -538,7 +538,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Show n^2-n=2bn+b^2 and b=(-(2n+1)+sqrt(8n^2+1))/2; conclude n balanced iff 8n^2+1 is a perfect square*
+*Montrer que n^2-n=2bn+b^2 et que b=(-(2n+1)+sqrt(8n^2+1))/2 ; en déduire que n est équilibré si et seulement si 8n^2+1 est un carré parfait.*
 
 > **Exercice 2 (candidats de la voie générale suivant la « spé maths »)**
 >
@@ -804,7 +804,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Python: write liste_equilibres(n) returning the list of balanced numbers <= n*
+*Python : écrire liste_equilibres(n) qui renvoie la liste des nombres équilibrés ≤ n*
 
 > **5. Générer en langage Python des nombres équilibrés.** Écrire une fonction liste_equilibres(n) prenant en argument un entier $n$ au moins égal à 2 et renvoyant la liste des entiers équilibrés strictement inférieurs à $n$. On rappelle que [] est la liste vide et que, étant donnés une liste L et un entier i, la commande L.append(i) ajoute l’élément i à la liste L en le plaçant à la fin.
 
@@ -988,7 +988,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Show n^2-n=2bn+b^2 and 8n^2+1=(2n+2b+1)^2; e=sqrt(8n^2+1) odd; conclude n balanced iff 8n^2+1 a perfect square*
+*Montrer que n^2-n=2bn+b^2 et 8n^2+1=(2n+2b+1)^2 ; e=sqrt(8n^2+1) est impair ; en conclure que n est équilibré ssi 8n^2+1 est un carré parfait*
 
 > **4. Lien entre nombres équilibrés et carrés parfaits.** On rappelle qu’un entier naturel $c$ est un carré parfait s’il existe un entier $e$ tel que $c = e^2$. Ainsi, $16 = 4^2$ et $36 = 6^2$ en sont, mais pas 17 ni 18.
 >
@@ -1059,7 +1059,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Generating function f(x)=3x+sqrt(8x^2+1); verify identity; f(n) balanced if n is; sequence u_1=6 strictly increasing*
+*Fonction génératrice f(x)=3x+sqrt(8x^2+1) ; vérifier l'identité ; f(n) est équilibrée si n est ; suite u_1=6 strictement croissante*
 
 > **5. Une fonction génératrice.** On considère la fonction $f$ définie sur $\mathbb{R}$ par
 > $$f(x) = 3x + \sqrt{8x^2 + 1}.$$
@@ -1135,7 +1135,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Python: write liste_equilibres(n) returning the list of balanced numbers <= n, using sqrt()*
+*Python : écrire liste_equilibres(n) qui renvoie la liste des nombres équilibrés ≤ n, en utilisant sqrt()*
 
 > **6. Générer en langage Python des nombres équilibrés.** Écrire une fonction `liste_equilibres(n)` prenant en argument un entier $n$ au moins égal à 2 et renvoyant la liste $[u_1, u_2, \ldots, u_n]$. On rappelle que `[]` est la liste vide et que, étant donnés une liste `L` et un entier `i`, la commande `L.append(i)` ajoute l’élément `i` à la liste `L` en le plaçant à la fin. On utilisera l’instruction `sqrt()` pour coder la fonction racine carrée.
 

@@ -164,7 +164,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Tetrahedra: centroid and medians, circumscribed sphere, concurrency of altitudes and the orthocentric condition expressed via dot products of line direction vectors.*
+*Tétraèdres : centre de gravité et médianes, sphère circonscrite, concours des hauteurs et condition orthocentrique exprimée au moyen des produits scalaires des vecteurs directeurs des arêtes.*
 
 > Problème 2 : Tétraèdres
 >

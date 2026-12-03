@@ -347,7 +347,7 @@ level: triennio
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Valore di H per somma telescopica di radici razionalizzate*
+*Value of H for the telescoping sum of rationalized roots*
 
 > Si consideri il numero
 > H =

@@ -15,7 +15,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Midpoints from equilateral triangles form regular dodecagon*
+*I punti medi dei triangoli equilateri formano un dodecagono regolare.*
 
 > I triangoli equilateri $ABK$, $BCL$, $CDM$, $DAN$ sono costruiti all'interno del quadrato $ABCD$. Dimostrare che i punti medi dei quattro segmenti $KL$, $LM$, $MN$, $NK$ e i punti medi degli otto segmenti $AK$, $BK$, $BL$, $CL$, $CM$, $DM$, $DN$, $AN$ sono i dodici vertici di un dodecagono regolare.
 

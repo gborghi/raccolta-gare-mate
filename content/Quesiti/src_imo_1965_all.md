@@ -121,7 +121,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Volume ratio of tetrahedron cut by plane parallel to skew edges*
+*Rapporto di volume del tetraedro tagliato da un piano parallelo agli spigoli sghembi*
 
 > Dato il tetraedro $ABCD$ i cui spigoli $AB$ e $CD$ hanno lunghezze rispettivamente $a$ e $b$. La distanza tra le rette sghembe $AB$ e $CD$ è $d$, e l'angolo tra esse è $\omega$. Il tetraedro $ABCD$ è diviso in due solidi dal piano $\varepsilon$, parallelo alle rette $AB$ e $CD$. Il rapporto delle distanze di $\varepsilon$ da $AB$ e da $CD$ è uguale a $k$. Calcolare il rapporto dei volumi dei due solidi ottenuti.
 
@@ -214,7 +214,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Prove number of diameters of n-point set is at most n*
+*Dimostra che il numero di diametri di un insieme di n punti è al più n*
 
 > In un piano è dato un insieme di $n$ punti ($n \geq 3$). Ogni coppia di punti è collegata da un segmento. Sia $d$ la lunghezza del più lungo di questi segmenti. Si definisce diametro dell'insieme qualsiasi segmento di collegamento di lunghezza $d$. Dimostrare che il numero dei diametri dell'insieme dato è al più $n$.
 

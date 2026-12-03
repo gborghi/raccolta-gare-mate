@@ -778,7 +778,7 @@ level: kangourou
 
 *prima vera incontrata*
 
-> Se uno legge le cinque affermazioni seguenti nell’ordine dato, cioè iniziando dalla 
+> Se si leggono le cinque affermazioni seguenti nell’ordine dato, cioè iniziando dalla 
 > A), qual è la prima affermazione vera che incontra? 
 > A) “C) è vera”	
 > 	

@@ -80,7 +80,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two rugs cover 81 m² floor; rug B area double rug A; find uncovered floor area*
+*Dois tapetes cobrem um piso de 81 m²; a área do tapete B é o dobro da área do tapete A; determine a área do piso não coberta.*
 
 > Uma sala quadrada com $81 \text{ m}^2$ de área tem o seu piso inteiramente coberto por dois tapetes retangulares A e B, que não se superpõem, conforme mostrado na figura (1) abaixo. Em certo momento, o tapete B é deslocado, o tapete A é girado de $90^\circ$ e colocado sobre o tapete B, conforme indicado na figura (2).
 >
@@ -135,7 +135,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Three face-down cards with distinct positive integers summing to 13 increasing left to right; deduce middle card*
+*Três cartas viradas para baixo, com inteiros positivos distintos cuja soma é 13, em ordem crescente da esquerda para a direita; deduza a carta do meio.*
 
 > Em uma face de cada um de três cartões foi escrito um número inteiro positivo. Em seguida, os cartões foram colocados lado a lado sobre uma mesa, com a face numerada para baixo.
 >

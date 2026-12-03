@@ -121,7 +121,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Right triangle with incenter I and midpoint O of hypotenuse; given angle AOI find angle ACB*
+*Triângulo retângulo com incentro I e ponto médio O da hipotenusa; dado o ângulo AOI, determine o ângulo ACB*
 
 > O triângulo $ABC$ é retângulo em $B$. Sejam $I$ o centro da circunferência inscrita em $ABC$ e $O$ o ponto médio do lado $AC$. Se $\angle AOI = 45°$, quanto mede, em graus, o ângulo $\angle ACB$?
 

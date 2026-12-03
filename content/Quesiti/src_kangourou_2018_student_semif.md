@@ -421,7 +421,7 @@ level: kangourou
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Probabilita di segnare il primo rigore dato p>=uno=0,999*
+*Probabilità di segnare il primo rigore dato p>=uno=0,999*
 
 > (Punti 5) Marco deve tirare tre calci di rigore. Conoscendosi, sa che la probabilità di segnare è 
 > la stessa in tutti e tre e che quella di segnare in almeno uno dei tre è 0,999. Qual è la probabilità che 

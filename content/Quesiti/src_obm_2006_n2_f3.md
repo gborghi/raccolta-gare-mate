@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Min steps to rewrite sequence 1..n in order*
+*Mínimo de passos para reescrever a sequência 1..n em ordem*
 
 > Escrevemos, em fila, os números $1, 2, 3, \ldots, n$. A cada passo, tomamos os dois últimos números da fila anterior, escrevemos primeiramente o último, depois o penúltimo e, enfim, os outros $n - 2$, na ordem em que aparecem. Por exemplo, para $n = 12$ obtemos
 > $$1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 \to 12, 11, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10$$
@@ -190,7 +190,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count 3-element subsets {a,b,c} of {1..100} with b arithmetic mean of a and c*
+*Conte os subconjuntos de 3 elementos {a,b,c} de {1..100} tais que b seja a média aritmética de a e c*
 
 > Quantos subconjuntos $\{a, b, c\}$ de três elementos distintos de $\{1, 2, 3, \ldots, 100\}$ são tais que $b$ é a média aritmética de $a$ e $c$ ($a < b < c$)?
 
@@ -235,7 +235,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find angle MNR in acute triangle given orthocenter and midpoints*
+*Determine o ângulo MNR em um triângulo acutângulo, dado o ortocentro e os pontos médios.*
 
 > Seja $ABC$ um triângulo acutângulo e $H$ o seu ortocentro. Sejam $M$, $N$ e $R$ os pontos médios de $AB$, $BC$ e $AH$, respectivamente. Determine a medida do ângulo $M\hat{N}R$ se o ângulo $A\hat{B}C$ mede $70^\circ$.
 

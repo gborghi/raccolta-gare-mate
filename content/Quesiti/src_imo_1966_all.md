@@ -113,7 +113,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Prove telescoping cosecant sum equals cot x minus cot 2^n x*
+*Dimostrare che la somma telescopica della cosecante è uguale a cot x meno cot 2^n x*
 
 > Dimostrare che per ogni numero naturale $n$ e per ogni numero reale $x \neq \dfrac{k\pi}{2^t}$ ($k$ intero qualsiasi, $t = 0, 1, \ldots, n$):
 > $$\frac{1}{\sin 2x} + \frac{1}{\sin 4x} + \cdots + \frac{1}{\sin 2^n x} = \cot x - \cot 2^n x.$$

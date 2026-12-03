@@ -60,7 +60,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find angle BAC given midpoints and equal-angle conditions in triangle*
+*Determine o ângulo BAC, dados os pontos médios e as condições de ângulos iguais no triângulo.*
 
 > No triângulo $ABC$, $D$ é o ponto médio de $AB$ e $E$ o ponto do lado $BC$ tal que $BE = 2 \cdot EC$. Dado que os ângulos $ADC$ e $BAE$ são iguais, encontre o ângulo $BAC$.
 

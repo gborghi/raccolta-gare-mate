@@ -33,7 +33,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="it"></div>
 
 
-*La bolletta del cellulare è suddivisa tra chiamate, internet e messaggistica*
+*The mobile phone bill is split between calls, internet, and messaging.*
 
 > A maggio, l'importo totale della bolletta del cellulare di Esmeralda era di R$$119.76, without taxes. This amount corresponds to the following items: calls, internet access, and message sending. She spent R\$29,90 per l'accesso a Internet e di R$15,50 per il servizio di invio di messaggi. Quanto ha speso per le chiamate?
 >
@@ -98,7 +98,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Il modo più economico per acquistare 1,2 kg di CHOCOBM*
+*A forma mais econômica de comprar 1,2 kg de CHOCOBM*
 
 > In una panetteria, una lattina da 200 g di cacao in polvere CHOCOBM costa R\$3.00, a 400 g can costs R\$5.00, e una lattina da 800 g costa R\$9.00. Lara needs $1.2$ kg of CHOCOBM to make a cake. Among the options below, which is the most economical way to buy $1.2$ al kg di CHOCOBM in quella panetteria?
 >
@@ -525,7 +525,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of girls in a class given height-ranking pattern*
+*Número de meninas em uma turma, dado o padrão de classificação por altura*
 
 > Numa classe de 36 alunos, todos têm alturas diferentes. O mais baixo dos meninos é mais alto do que cinco meninas, o segundo menino mais baixo é mais alto do que seis meninas, o terceiro menino mais baixo é mais alto do que sete meninas e assim por diante, observando-se que o mais alto dos meninos é mais alto do que todas as meninas. Quantas meninas há nessa classe?
 >
@@ -1118,7 +1118,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Units digit of the sum 1!+2!+...+2010!+2011!*
+*Algarismo das unidades da soma 1!+2!+...+2010!+2011!*
 
 > Representamos por $n!$ o produto de todos os inteiros positivos de $1$ a $n$. Por exemplo, $5! = 1 \times 2 \times 3 \times 4 \times 5$. Calculando a soma $1! + 2! + 3! + 4! + \cdots + 2010! + 2011!$, qual é o algarismo das unidades do resultado obtido?
 >

@@ -945,7 +945,7 @@ level: kangourou
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Minimo numero di alberi per bilanciare i tre sentieri*
+*Numero minimo di alberi per bilanciare i tre sentieri*
 
 ![[src_kangourou_2022_junior_gara__prob19.png]]
 

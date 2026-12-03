@@ -66,7 +66,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Monic degree-2 polynomial whose roots are Gauss periods of a primitive 7th root of unity; compute p(3)*
+*Polinômio mônico de grau 2 cujas raízes são períodos de Gauss de uma raiz primitiva da 7ª unidade; calcule p(3)*
 
 > Seja $\zeta\in\mathbb{C}$ uma raiz de $x^7-1$, com $\zeta\neq 1$. Existe um polinômio mônico $p$ de grau $2$ com coeficientes inteiros cujas raízes são os números $z_1=\zeta+\zeta^2+\zeta^4$ e $z_2=\zeta^3+\zeta^5+\zeta^6$. Calcule $p(3)$.
 
@@ -111,7 +111,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Frog random walk on equilateral triangle: limit of return probability and existence of p with P_n=1/pi*
+*Caminhada aleatória da rã em um triângulo equilátero: limite da probabilidade de retorno e existência de p tal que P_n=1/pi*
 
 > A rã Dõ descansa sobre o vértice $A$ de um triângulo equilátero $ABC$. A cada minuto a rã salta do vértice em que está para um vértice adjacente, com probabilidade $p$ de o salto ser no sentido horário e $1-p$ de ser no sentido anti-horário, onde $p\in(0,1)$ é uma constante. Seja $P_n$ a probabilidade de, após $n$ saltos, Dõ estar novamente no vértice $A$.
 >

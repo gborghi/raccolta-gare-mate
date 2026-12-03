@@ -85,7 +85,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Decreasing sequence sums of squared ratios bounded near 4*
+*Somme delle sequenze decrescenti dei rapporti al quadrato, limitate vicino a 4*
 
 > Si consideri la successione infinita $\{x_n\}$ di numeri reali positivi con le seguenti proprietà:
 > $$x_0 = 1, \quad \text{e per ogni } i \geq 0,\ x_{i+1} \leq x_i.$$
@@ -169,7 +169,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Find ratio r making B, M, N collinear in hexagon*
+*Trova il rapporto r che rende B, M, N allineati nell'esagono*
 
 > Le diagonali $AC$ e $CE$ dell'esagono regolare $ABCDEF$ sono divise dai punti interni $M$ e $N$, rispettivamente, in modo che
 > $$\frac{AM}{AC} = \frac{CN}{CE} = r.$$

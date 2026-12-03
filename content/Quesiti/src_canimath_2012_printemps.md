@@ -59,7 +59,7 @@ Dividere sette formaggi in modo che due persone ottengano tre interi e condivida
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Who is right about the 'additivity of fractions' identity a/b+c/d=(a+c)/(b+d)*
+*Qui a raison au sujet de l'identité d'« additivité des fractions » a/b+c/d=(a+c)/(b+d) ?*
 
 > Soient $b$ et $d$ des nombres réels non nuls tels que $b+d$ soit lui aussi non nul. Mathias affirme que l'identité $\dfrac{a}{b}+\dfrac{c}{d}=\dfrac{a+c}{b+d}$ est vraie pour tous les nombres réels $a$ et $c$ : elle s'appelle "additivité des fractions". Mathilde pense que cette additivité des fractions est correcte si et seulement s'il existe un nombre réel $m$ tel que $a = mb^2$ et $c = -md^2$. Leur professeur rappelle que l'on peut additionner des fractions comme Mathias le propose si et seulement si elles ont le même dénominateur, c'est-à-dire $b = d$. Un inspecteur affirme que cette "additivité des fractions" est toujours fausse. Qui a raison : Mathias, Mathilde, le professeur, l'inspecteur, ou aucun des quatre ? Justifiez soigneusement votre réponse.
 

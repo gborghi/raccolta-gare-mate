@@ -133,7 +133,7 @@ level: nazionale
 
 *Altra radice di x^2-bx+c=0 (b dispari, b|c)*
 
-> The Matrix
+> La Matrice
 > In realtà il mondo come noi lo conosciamo è finito da un pezzo. Secondo gli archivi di Zion, nel vero anno 2004, molte
 > generazioni fa, una rete di computer chiamata Skynet divenne autocosciente e ridusse in schiavitù il genere umano. Skynet
 > era formata da 63 server, numerati da 1 a 63, su ciascuno dei quali giravano un numero di macchine virtuali pari al massimo

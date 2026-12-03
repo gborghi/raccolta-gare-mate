@@ -291,7 +291,7 @@ level: kangourou
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Primo anno per riusare il calendario del 2009*
+*Primo anno per riutilizzare il calendario del 2009*
 
 > Se conservi il calendario del 2009, qual è il primo anno in cui lo potrai riutilizzare (nel senso che ogni mese inizierà con lo stesso giorno della settimana
 > con cui inizia nel 2009)? 

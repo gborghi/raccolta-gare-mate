@@ -59,7 +59,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Fencing a square field with two perimeter constraints*
+*Clôturer un champ carré avec deux contraintes sur le périmètre*
 
 > Un paysan possède un pré carré de $33$ m de côté, clôturé sur tout son périmètre. Il désire le partager en trois parcelles de même aire. Un tel partage est-il possible avec :
 >
@@ -155,7 +155,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Quadratic with small-coefficient perturbation and root gap exceeding 10000*
+*Quadratique avec perturbation des petits coefficients et écart entre les racines supérieur à 10000*
 
 > Soient $p$ et $q$ deux nombres réels tels que l'équation du second degré : $x^2 + px + q = 0$ admette deux racines réelles distinctes $u$ et $v$ ($u > v$). On modifie légèrement les coefficients $p$ et $q$, de moins de $0{,}01$, et on suppose que l'équation modifiée : $x^2 + p'x + q' = 0$ (où : $|p' - p| < 0{,}01$ et $|q' - q| < 0{,}01$) admet elle aussi deux racines réelles distinctes, $u'$ et $v'$ ($u' > v'$). Existe-t-il de telles valeurs de $p$, $q$, $p'$, $q'$ pour lesquelles $|u' - u| > 10\,000$ ?
 

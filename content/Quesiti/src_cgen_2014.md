@@ -15,7 +15,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Geometric stability: a sequence with bounded increments x_{n+1}-q x_n in [0,epsilon], expressed via telescoping, then approximated by geometric sequences for q<1 and q>1.*
+*Stabilité géométrique : une suite dont les accroissements x_{n+1}-q x_n sont bornés et appartiennent à [0,epsilon], exprimée au moyen d'une sommation télescopique, puis approchée par des suites géométriques pour q<1 et q>1.*
 
 > Dans tout le problème, $\varepsilon$ et $q$ sont deux réels strictement positifs. On considère une suite $(x_n)$ de réels telle que $x_0 > 0$ et, pour tout entier naturel $n$,
 > $$0 \le x_{n+1} - q\, x_n \le \varepsilon.$$

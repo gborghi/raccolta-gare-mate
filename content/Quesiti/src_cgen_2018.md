@@ -354,7 +354,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Golden-number (base-phi) representations: equivalence rule 011<->100, every natural number is golden, pure golden representations (no two consecutive 1s), golden content, bounds, existence/uniqueness, and an algorithm applied to 2018.*
+*Représentations en nombre doré (base phi) : règle d'équivalence 011<->100, tout nombre naturel est doré, représentations dorées pures (pas deux 1 consécutifs), contenu doré, bornes, existence/unicité, et un algorithme appliqué à 2018.*
 
 > Problème 3 : Les nombres en or
 >

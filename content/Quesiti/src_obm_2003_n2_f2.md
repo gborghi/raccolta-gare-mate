@@ -235,7 +235,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Functional equation f(x)-f(xy)=x/y+y/x: find f(1) and a formula for f(x)*
+*Equação funcional f(x)-f(xy)=x/y+y/x: encontre f(1) e uma fórmula para f(x)*
 
 > Seja $f : \mathbb{R}_+^* \to \mathbb{R}_+^*$ uma função tal que $f(x)\,f(y) - f(xy) = \dfrac{x}{y} + \dfrac{y}{x}$, quaisquer que sejam os reais não nulos $x$ e $y$.
 >

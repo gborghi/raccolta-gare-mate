@@ -15,7 +15,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Logic: who broke the window among four children*
+*Logique : qui a cassé la fenêtre parmi quatre enfants ?*
 
 > Alice, Bernard, Cédric et Diane jouaient au tennis dans la cour. Soudain, la balle brisa la fenêtre du voisin. Furieux, celui-ci s’approcha des quatre enfants.
 >
@@ -172,7 +172,7 @@ La logica: chi ha rotto la finestra tra quattro bambini
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Two externally tangent circles; common tangent meets circles; show T,X,Z collinear*
+*Deux cercles tangents extérieurement ; la tangente commune coupe les cercles ; montrer que T, X, Z sont colinéaires*
 
 > Deux cercles $C_1$ et $C_2$ sont tangents extérieurement en un point $X$. Une tangente commune aux deux cercles rencontre $C_1$ en $Y$ et $C_2$ en $Z$ (avec $Y \neq Z$). Soit $T$ tel que $[YT]$ est un diamètre de $C_1$. Montrer que $T$, $X$, $Z$ sont alignés.
 

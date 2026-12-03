@@ -71,7 +71,7 @@ level: OBM Nível Universitário
 
 *Properties of f(x)=(e^x−1)^(1/x) for x>0*
 
-> Considere a função dada por $f(x) = \left(e^x - 1\right)^{1/x}$, definida para $x > 0$.
+> Consider the function given by $f(x) = \left(e^x - 1\right)^{1/x}$, defined for $x > 0$.
 >
 > **a)** Mostre que $f(x)$ é estritamente crescente.
 >
@@ -261,7 +261,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Values of a for which parabola-sequence region has infinite area*
+*Valores de a para os quais a região da sequência de parábolas tem área infinita*
 
 > Considere a parábola formada pelos pontos $(x, x^2)$, $x \in \mathbb{R}$ e a sequência $(x_n)_{n \ge 0}$ dada por $x_n = n^\alpha$, onde $\alpha > 0$ é uma constante real. Considere a região formada pelos pontos que estão à direita do eixo vertical ($x = 0$), abaixo da parábola e acima das retas tangentes à parábola nos pontos $(x_n, x_n^2)$, $n \ge 0$. Para que valores de $\alpha$ essa região tem área infinita?
 

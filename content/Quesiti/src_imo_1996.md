@@ -196,7 +196,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Lattice-path tuple has two indices with equal values*
+*La tupla dei cammini reticolari ha due indici con valori uguali*
 
 > Siano $p, q, n$ tre numeri interi positivi con $p + q < n$. Sia $(x_0, x_1, \ldots, x_n)$ una $(n+1)$-upla di interi che soddisfa le seguenti condizioni:
 > 

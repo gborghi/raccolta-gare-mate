@@ -466,7 +466,7 @@ level: squadre
 
 ![[src_squadre_2015_recupero__prob12.png]]
 
-> W la cioccolata. Il libro di ricette di Gusteau dal titolo “Chiunque può cucinare” è molto
+> Viva il cioccolato. Il libro di ricette di Gusteau intitolato “Chiunque può cucinare” è molto
 > originale. Addirittura per poter leggere alcune ricette occorre anche “saper di matematica”.
 > In una sua famosa ricetta Gusteau suggerisce il modo di preparare una squisita cioccolata
 > e riporta le dosi per 100 porzioni. Tutto è molto chiaro ma al momento di indicare quanti

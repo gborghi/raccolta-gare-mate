@@ -66,7 +66,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Convex quadrilateral with perpendiculars; concyclic points and tangent circle*
+*Quadrilátero convexo com perpendiculares; pontos concíclicos e círculo tangente*
 
 > Seja $ABCD$ um quadrilátero convexo. As retas $AB$ e $CD$ cortam-se em $E$ e as retas $BC$ e $AD$ cortam-se em $F$. Sejam $P$ e $Q$ os pés das perpendiculares de $E$ sobre as retas $AD$ e $BC$, respectivamente, e sejam $R$ e $S$ os pés das perpendiculares de $F$ sobre as retas $AB$ e $CD$, respectivamente. As retas $ER$ e $FS$ se cortam em $T$.
 >
@@ -303,7 +303,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Scalene triangle with internal bisectors; compute angle BCA*
+*Triângulo escaleno com bissetrizes internas; calcule o ângulo BCA*
 
 > Seja $ABC$ um triângulo escaleno e $AD$, $BE$ e $CF$ as bissetrizes internas, com $D$ sobre $BC$, $E$ sobre $AC$ e $F$ sobre $AB$. É dado que $\angle AFE = \angle ADC$. Calcule a medida do ângulo $\angle BCA$.
 

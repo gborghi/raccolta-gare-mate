@@ -78,7 +78,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all C² functions satisfying f(t)²=f(t√2) for all real t*
+*Encontre todas as funções C² que satisfazem f(t)² = f(t√2) para todo t real*
 
 > Determine todas as funções $f : \mathbb{R} \to \mathbb{R}$ de classe $C^2$ (ou seja, $f$ é duas vezes derivável com derivada segunda contínua) tais que
 > $$f(t)^2 = f(t\sqrt{2})$$
@@ -268,7 +268,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Recursively defined bacana word pairs; prove (α,β) bacana iff αβ is palindrome*
+*Pares de palavras bacana definidos recursivamente; prove que (α,β) é bacana se, e somente se, αβ for palíndromo*
 
 > Definimos recursivamente pares bacanas de palavras $(\alpha, \beta)$ nas letras $a$, $b$ da seguinte forma: $(a, b)$ é um par bacana, e $(\alpha, \beta) \neq (a, b)$ é um par bacana se, e só se, existe um par bacana $(u, v)$ tal que $(\alpha, \beta) = (u, uv)$ ou $(\alpha, \beta) = (uv, v)$.
 >

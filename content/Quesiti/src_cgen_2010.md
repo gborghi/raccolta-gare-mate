@@ -15,7 +15,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Geometric configuration: circles of diameter [AC] and [BC] tangent at C, homotheties between three circles, collinearity and radius relation*
+*Configuration géométrique : cercles de diamètres [AC] et [BC] tangents en C, homothéties entre trois cercles, colinéarité et relation entre les rayons*
 
 > Dans le plan, soient $A$, $B$, $C$ trois points distincts tels que $B$ ne soit pas sur le segment $[AC]$. Soit $\Gamma$ le cercle de diamètre $[AC]$, $\gamma$ le cercle de diamètre $[BC]$, et $\Delta$ la tangente en $B$ à $\gamma$.
 >

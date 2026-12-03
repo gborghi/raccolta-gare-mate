@@ -248,7 +248,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Effect on class averages after transferring last student from Class A to Class B*
+*Efeito nas médias das turmas após a transferência do último aluno da Turma A para a Turma B*
 
 > Os $61$ aprovados em um concurso, cujas notas foram todas distintas, foram distribuídos em duas turmas, de acordo com a nota obtida no concurso: os $31$ primeiros foram colocados na Turma A e os $30$ seguintes na Turma B. As médias das duas turmas no concurso foram calculadas. Depois, no entanto, decidiu-se passar o último colocado da Turma A para a Turma B. Com isso:
 >
@@ -317,7 +317,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find angle A in triangle ABC given angle C and bisector-altitude angle*
+*Determine o ângulo A no triângulo ABC, dado o ângulo C e o ângulo da bissetriz-altura.*
 
 > No triângulo $ABC$ representado ao lado, a medida do ângulo $\hat{C}$ é $60^\circ$ e a bissetriz do ângulo $\hat{B}$ forma $70^\circ$ com a altura relativa ao vértice $A$. A medida do ângulo $\hat{A}$ é:
 >
@@ -864,7 +864,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Nim game: first player's winning move with 1000 sticks, draw 1-5 each turn*
+*Jogo de Nim: jogada vencedora do primeiro jogador com 1000 palitos, retirar 1-5 a cada turno*
 
 > Em um jogo de duas pessoas, os jogadores tiram, alternadamente, $1$, $2$, $3$, $4$ ou $5$ palitos de uma pilha que inicialmente tem $1000$ palitos. Ganha o jogador que tirar o último palito da pilha. Quantos palitos o jogador que começa deve tirar na sua jogada inicial de modo a assegurar sua vitória?
 >
@@ -974,7 +974,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of children of Emir Abdel Aziz given twin/triple constraints*
+*Número de filhos de Emir Abdel Aziz, dadas as restrições de gêmeos/trigêmeos*
 
 > O emir Abdel Azir ficou famoso por vários motivos. Ele teve mais de $39$ filhos, incluindo muitos gêmeos. De fato, o historiador Ahmed Aab afirma, num de seus escritos, que todos os filhos do emir eram gêmeos duplos, exceto $39$; todos eram gêmeos triplos, exceto $39$; todos eram gêmeos quádruplos, exceto $39$. O número de filhos do emir é:
 >
@@ -1080,7 +1080,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*2000th number in sequence filling white cells of growing-row table*
+*2000º número na sequência que preenche as células brancas da tabela de linhas crescentes*
 
 > Colocamos em ordem crescente os números escritos nas casas brancas do tabuleiro a seguir (estamos mostrando apenas as suas quatro primeiras linhas). Assim, por exemplo, o nono número da nossa lista é $14$. Qual é o $2000^{\mathrm{o}}$ número da nossa lista?
 >

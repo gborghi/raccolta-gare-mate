@@ -228,7 +228,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Matrix sequence with A^12=I or (A^2-I)^2=O, trace on diagonal*
+*Sequência de matrizes com A^12=I ou (A^2-I)^2=O, traço na diagonal*
 
 > Seja $A$ uma matriz $2 \times 2$ com entradas inteiras e $\det A \ne 0$. Se a sequência $\operatorname{tr}(A^n)$, $n = 1, 2, 3, \ldots$, é limitada, mostre que
 > $$A^{12} = I \quad \text{ou} \quad (A^2 - I)^2 = O.$$
@@ -279,7 +279,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Irreducible fractions in [0,1] with denominator ≤ n; limit of ratio*
+*Frações irredutíveis em [0,1] com denominador ≤ n; limite da razão*
 
 > Para cada inteiro positivo $n$, enumere em ordem crescente todas as frações irredutíveis do intervalo $[0, 1]$ que têm denominador positivo e menor ou igual a $n$:
 > $$\frac{0}{1} = \frac{p_0}{q_0} < \frac{p_1}{q_1} < \cdots < \frac{p_{M(n)}}{q_{M(n)}} = \frac{1}{1}.$$

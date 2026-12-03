@@ -843,9 +843,9 @@ level: IOQM
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Coppie ordinate (a,b): ab=406+11·mcm(a,b)+7·mcd(a,b); trovare il minimo di a+b*
+*Ordered pairs (a,b): ab=406+11·lcm(a,b)+7·gcd(a,b); find the minimum of a+b*
 
-> Si consideri la collezione $M$ di tutte le coppie ordinate $(a, b)$ di interi positivi $a$ e $b$ che soddisfano
+> Consider the collection $M$ of all ordered pairs $(a, b)$ of positive integers $a$ and $b$ that satisfy
 > $$ab = 406 + 11 \cdot \text{lcm}(a, b) + 7 \cdot \gcd(a, b).$$
 > Qual è il valore minimo possibile di $a + b$?
 

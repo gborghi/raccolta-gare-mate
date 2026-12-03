@@ -240,7 +240,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Troisieme partie: area under the hyperbola branch y=sqrt(x^2-1) via a Fermat-style trapezoid decomposition, and a limiting area ratio.*
+*Troisième partie : aire sous la branche de l'hyperbole y=sqrt(x^2-1) au moyen d'une décomposition en trapèzes de type Fermat, et un rapport d'aires limite.*
 
 > ## 3 Troisième partie
 >

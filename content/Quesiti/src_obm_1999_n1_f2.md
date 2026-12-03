@@ -119,7 +119,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Equilateral triangles ABC and EFG sharing vertices; find shaded area perimeter and fraction*
+*Triângulos equiláteros ABC e EFG compartilhando vértices; encontre o perímetro da área sombreada e a fração*
 
 > Na figura, os triângulos $ABC$ e $EGF$ são equiláteros. O perímetro do triângulo $ABC$ é $132\,\text{cm}$ e, além disso,
 > $$AE = EC,\quad BD = DC,\quad EF = FC,\quad DG = GE.$$
@@ -183,7 +183,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Distribute coins in boxes so any amount 1–127 reais can be paid with exact boxes*
+*Distribua moedas em caixas de modo que qualquer valor de 1 a 127 reais possa ser pago usando caixas exatas.*
 
 > Pedro distribuiu $127$ moedas de $1$ real em sete caixas e colocou em cada uma delas uma etiqueta dizendo o número de moedas da caixa. Essa distribuição foi feita de forma que qualquer quantia de R$1,00 a R$127,00 pudesse ser paga entregando-se apenas caixas fechadas. De que maneira Pedro fez essa distribuição?
 
@@ -230,7 +230,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Building with 1000 floors: find floors served by all four elevators, and by exactly four*
+*Edifício com 1000 andares: encontre os andares atendidos por todos os quatro elevadores e os atendidos por exatamente quatro elevadores.*
 
 > Um edifício muito alto possui $1000$ andares, excluindo-se o térreo. Do andar térreo partem $5$ elevadores:
 >
@@ -309,7 +309,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find smallest square table tileable by an L-tromino-like piece*
+*Encontre o menor quadrado que pode ser ladrilhado por uma peça semelhante a um tromino em L.*
 
 > Encontre o menor tabuleiro quadrado que pode ser ladrilhado usando peças com o seguinte formato:
 >

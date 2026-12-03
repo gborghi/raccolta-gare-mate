@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Real a,b are roots of x²+ax+b=0; find a−b*
+*Os números reais a, b são raízes de x²+ax+b=0; determine a−b*
 
 > Sejam $a$ e $b$ números reais não nulos tais que a equação $x^2 + ax + b = 0$ possui soluções $a$ e $b$. Determine $a - b$.
 
@@ -105,7 +105,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Right triangle; angle bisectors meet BC; find AB given AD,AE*
+*Triângulo retângulo; as bissetrizes dos ângulos encontram BC; determine AB conhecidos AD e AE*
 
 > O triângulo $ABC$ é retângulo em $B$. As bissetrizes interna e externa do ângulo $\hat{BAC}$ cortam a reta $BC$ em $D$ e $E$, respectivamente. Dado que $AD = 360$ e $AE = 480$, determine a medida do lado $AB$.
 
@@ -195,7 +195,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Equilateral triangle ABC with point D; given angles, find angle BAD*
+*Triângulo equilátero ABC com o ponto D; ângulos dados, determine o ângulo BAD*
 
 > Na figura a seguir, o triângulo $ABC$ é equilátero, o ângulo $\widehat{BDC}$ mede 30º e o ângulo $\widehat{ACD}$ mede 70º. Determine, em graus, a medida do ângulo $\widehat{BAD}$.
 
@@ -398,7 +398,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Quadrilateral ABCD; trisection points form XYZT; show area is constant, find it*
+*Quadrilátero ABCD; os pontos de trisseção formam XYZT; mostre que a área é constante e determine-a*
 
 > No quadrilátero convexo $ABCD$, os pontos $X$ e $Y$ dividem o lado $AB$ em três segmentos iguais enquanto que os pontos $Z$ e $T$ dividem o lado $DC$ em três segmentos iguais (veja a figura abaixo). Se a área do quadrilátero $ABCD$ é $60$, mostre que a área do quadrilátero $XYZT$ não depende do formato do quadrilátero $ABCD$ e calcule tal área.
 

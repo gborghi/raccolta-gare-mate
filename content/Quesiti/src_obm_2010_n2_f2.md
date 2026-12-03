@@ -60,7 +60,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Right triangles ABC and ABD share hypotenuse AB; find area of triangle ABE*
+*Os triângulos retângulos ABC e ABD compartilham a hipotenusa AB; determine a área do triângulo ABE.*
 
 > Na figura seguinte, os triângulos $ABC$ e $ABD$ são retângulos em $A$ e $D$, respectivamente. Sabendo que $AC = 15$ cm, $AD = 16$ cm e $BD = 12$ cm, determine, em $\text{cm}^2$, a área do triângulo $ABE$.
 
@@ -109,7 +109,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Real p,q satisfy two quadratics with pq≠1; find (pq+p+1)/q*
+*Números reais p,q satisfazem duas equações quadráticas com pq≠1; determine (pq+p+1)/q*
 
 > Sejam $p$, $q$ números reais satisfazendo as relações $2p^2 - 3p - 1 = 0$, $q^2 + 3q - 2 = 0$ e $pq \neq 1$. Ache o valor de $\dfrac{pq + p + 1}{q}$.
 
@@ -305,7 +305,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all prime pairs m<n with 2m+n, m+2n, m+n−18 all prime*
+*Encontre todos os pares de números primos m<n tais que 2m+n, m+2n e m+n−18 sejam todos primos.*
 
 > Determine todos os números primos $m$ e $n$ tais que $0 < m < n$ e os três números
 > $$2m + n, \quad m + 2n, \quad m + n - 18$$
@@ -401,7 +401,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triangle ABC with angle bisectors meeting at I; AI=BC and angle ICA=2·angle IAC; find angle ABC*
+*Triângulo ABC, com as bissetrizes dos ângulos concorrendo em I; AI=BC e ângulo ICA=2·ângulo IAC; determine o ângulo ABC*
 
 > As bissetrizes internas dos ângulos $\hat{A}$ e $\hat{C}$ do triângulo $ABC$ cortam-se no ponto $I$. Sabe-se que $AI = BC$ e que $m(\hat{ICA}) = 2\,m(\hat{IAC})$. Determine a medida do ângulo $\hat{ABC}$.
 

@@ -232,7 +232,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ana descends and Beatriz climbs a staircase; find remaining fractions on crossing/finishing.*
+*Ana desce e Beatriz sobe uma escada; encontre as frações restantes ao cruzar/ao terminar.*
 
 > Ana começou a descer uma escada no mesmo instante em que Beatriz começou a subi-la. Ana tinha descido $\frac{3}{4}$ da escada quando cruzou com Beatriz. No momento em que Ana terminar de descer, que fração da escada Beatriz ainda terá que subir?
 >
@@ -298,7 +298,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Square PQRS, T midpoint of QR, U foot of perpendicular from Q onto line PT; find TU.*
+*Quadrado PQRS, T ponto médio de QR, U pé da perpendicular de Q à reta PT; determine TU.*
 
 > Um quadrado $PQRS$ tem lados medindo $x$. $T$ é o ponto médio de $QR$ e $U$ é o pé da perpendicular a $QS$ que passa por $T$. Qual é a medida de $TU$?
 >
@@ -373,7 +373,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Distinct x and y satisfy x - 1/x = y - 1/y; find xy.*
+*x e y distintos satisfazem x - 1/x = y - 1/y; determine xy.*
 
 > Os números $x$ e $y$ são distintos e satisfazem $x-\frac{1}{x}=y-\frac{1}{y}$. Então $xy$ é igual a
 >
@@ -883,7 +883,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triangle ABC with angle BAC=140; M midpoint of BC, P on AC with MP perpendicular to AC; find an angle.*
+*Triângulo ABC com ângulo BAC = 140°; M é o ponto médio de BC, P está em AC e MP é perpendicular a AC; determine um ângulo.*
 
 > No triângulo $ABC$, $m(B\hat{A}C)=140º$. Sendo $M$ o ponto médio de $BC$, $N$ o ponto médio de $AB$ e $P$ o ponto sobre o lado $AC$ tal que $MP$ é perpendicular a $AC$, qual é a medida do ângulo $N\hat{M}P$?
 >
@@ -1312,7 +1312,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triangle ABC with X,Y,Z on sides at ratio 2; ratio of area XYZ to triangle of medians.*
+*Triângulo ABC, com X, Y, Z nos lados na razão 2; razão entre a área de XYZ e a do triângulo das medianas.*
 
 > Seja $ABC$ um triângulo e $X$, $Y$ e $Z$ pontos sobre os lados $BC$, $CA$, $AB$ tais que $\frac{CX}{XB} = \frac{AY}{YC} = \frac{BZ}{ZA} = 2$. A razão entre as áreas do triângulo $XYZ$ e do triângulo cujos lados são congruentes às medianas de $ABC$ é
 >
@@ -1527,7 +1527,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest largest element among distinct positive integers with a divisibility/difference condition.*
+*Menor maior elemento entre inteiros positivos distintos com uma condição de divisibilidade/diferença.*
 
 > Quatro números inteiros positivos $a < b < c < d$ são tais que o mdc entre quaisquer dois deles é maior do que $1$, mas $\operatorname{mdc}(a, b, c, d) = 1$. Qual é o menor valor possível para $d$?
 >

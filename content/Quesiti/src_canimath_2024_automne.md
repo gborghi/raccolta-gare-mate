@@ -165,7 +165,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Octagon with blue integers on sides; can vertex products be 1,2,...,8 in some order?*
+*Octogone dont les côtés portent des entiers bleus ; les produits des sommets peuvent-ils être 1, 2, ..., 8 dans un certain ordre ?*
 
 > Sur chaque sommet d'un octogone, Anna écrit en bleu un entier strictement positif (les 8 entiers ainsi écrits ne sont pas forcément distincts). Puis, sur chaque arête de l'octogone, Anna écrit en rouge le produit des deux entiers bleus écrits aux extrémités de cette arête. Anna peut-elle choisir les entiers bleus de sorte que les entiers rouges soient exactement $1$, $2$, $3$, $4$, $5$, $6$, $7$ et $8$ (pas forcément dans cet ordre) ?
 
@@ -207,7 +207,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*2024×2024 grid, k colors; min k so any coloring has 3 cells with distinct colors in L-shape*
+*Grille 2024×2024, k couleurs ; valeur minimale de k telle que toute coloration comporte 3 cellules de couleurs distinctes disposées en forme de L*
 
 > On considère une grille $2024\times 2024$. Quentin dispose de $k$ couleurs et colorie chacune des $2024^2$ cases de la grille avec l'une de ces $k$ couleurs, de sorte que chaque couleur est utilisée au moins une fois. Déterminer le plus petit entier $k$ vérifiant la propriété suivante :
 >
@@ -257,7 +257,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Square ABCD, equilateral triangles ABE and DAF exterior; midpoint H of EF, G = (BF)∩(CE); show GH=GC*
+*Carré ABCD, triangles équilatéraux ABE et DAF placés à l'extérieur ; H milieu de EF, G = (BF)∩(CE) ; montrer que GH = GC*
 
 > Soit $ABCD$ un carré, et soient $E$ et $F$ les points à l'extérieur de $ABCD$ tels que $ABE$ et $DAF$ sont équilatéraux. On note $H$ le milieu de $[EF]$ et $G$ le point d'intersection des droites $(BF)$ et $(CE)$. Montrer que $GH=GC$.
 
@@ -349,7 +349,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Compute 1/x + 1/y given x+y = 2024xy*
+*Calculez 1/x + 1/y sachant que x+y = 2024xy.*
 
 > Soient $x$ et $y$ des réels non nuls tels que $x+y=2024xy$. Calculer
 > $$\frac{1}{x}+\frac{1}{y}.$$
@@ -641,7 +641,7 @@ Sequenza di numeri interi infiniti: k+l ∙ a_k+a_l; mostrare k−l ∙ a_k−a_
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*100 reals on circle, each ≤ sum of two neighbors; max number of strictly positive ones*
+*100 nombres réels sur un cercle, chacun ≤ somme de ses deux voisins ; nombre maximal de ceux qui sont strictement positifs*
 
 > Cent nombres réels sont placés autour d'un cercle, de sorte que chaque nombre est strictement plus grand que la somme des deux nombres qui le suivent (dans le sens des aiguilles d'une montre). Déterminer le nombre maximal de réels strictement positifs sur ce cercle.
 

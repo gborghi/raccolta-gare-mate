@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sequence formed by repeated prime-factorization operation; three sub-parts*
+*Sequência formada pela operação de fatoração em primos repetida; três subpartes*
 
 > Considere uma sequência cujo primeiro termo é um inteiro positivo dado $N > 1$. Considere a fatoração de $N$ em primos. Se $N$ é uma potência de $2$, a sequência é formada por um único termo: $N$. Caso contrário, o segundo termo da sequência é obtido trocando o maior fator primo $p$ de $N$ por $p + 1$ na fatoração em primos. Se o novo número não é uma potência de $2$, repetimos o mesmo procedimento com ele, lembrando de fatorá-lo novamente em primos. Caso contrário, a sequência numérica termina. E assim sucessivamente.
 >
@@ -125,7 +125,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Longest guaranteed increasing path in 10×10 grid with 1–100*
+*Caminho crescente garantido mais longo em grade 10×10 com 1–100*
 
 > Os números de $1$ a $100$ são colocados sem repetição em cada casinha de um tabuleiro $10 \times 10$. Um caminho crescente de tamanho $k$ nesse tabuleiro é uma sequência de casinhas $c_1, c_2, \ldots, c_k$ tal que, para cada $i = 2, 3, \ldots, k$, as seguintes propriedades são satisfeitas:
 >
@@ -287,7 +287,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Perpendicularity result in isosceles triangle with special cevian configuration*
+*Perpendicularidade resultante em triângulo isósceles com configuração especial de cevianas*
 
 > Seja $ABC$ um triângulo isósceles com $AB = BC$. Seja $D$ um ponto sobre o segmento $AB$, $E$ um ponto sobre o segmento $BC$ e $P$ um ponto sobre o segmento $DE$, tal que $AD = DP$ e $CE = PE$. Seja $M$ o ponto médio de $DE$. A reta paralela a $AB$ por $M$ intersecta $AC$ em $X$ e a reta paralela a $BC$ por $M$ intersecta $AC$ em $Y$. As retas $DX$ e $EY$ intersectam-se em $F$. Prove que $FP$ é perpendicular a $DE$.
 

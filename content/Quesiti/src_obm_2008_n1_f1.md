@@ -313,7 +313,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Camera above table with four solids; identify correct overhead view*
+*Câmera acima da mesa com quatro sólidos; identifique a vista superior correta*
 
 > Sobre uma mesa retangular de uma sala foram colocados quatro sólidos, mostrados no desenho. Uma câmera no teto da sala, bem acima da mesa, fotografou o conjunto. Qual dos esboços a seguir representa melhor essa fotografia?
 
@@ -365,7 +365,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Class of 22 boys and 18 girls; 60% do community work; minimum from boys*
+*Turma com 22 meninos e 18 meninas; 60% fazem trabalho comunitário; mínimo entre os meninos*
 
 > Uma classe tem 22 alunos e 18 alunas. Durante as férias, $60\%$ de todos os alunos dessa classe foram prestar trabalho comunitário. No mínimo, quantas alunas participaram desse trabalho?
 >
@@ -792,7 +792,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Digit-replacement multiplication by 7 gives 6157; find sum of replaced digits*
+*A multiplicação por 7 com substituição de dígitos resulta em 6157; encontre a soma dos dígitos substituídos.*
 
 > Na multiplicação ao lado, alguns algarismos, não necessariamente iguais, foram substituídos pelo sinal $*$. Qual é a soma dos valores desses algarismos?
 >
@@ -904,7 +904,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two right-triangle cards (5,12,13 cm) placed side by side; find perimeter*
+*Duas cartas em forma de triângulo retângulo (5,12,13 cm) colocadas lado a lado; determine o perímetro.*
 
 > Dois cartões iguais têm a forma de um triângulo retângulo de lados $5\,\text{cm}$, $12\,\text{cm}$ e $13\,\text{cm}$. Esmeralda juntou os dois cartões sobre uma folha de papel e, contornando as beiradas com um lápis, obteve uma figura como a ao lado, que está fora de escala. Qual é o perímetro dessa figura?
 >
@@ -958,7 +958,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Erase minimum digits from repeated-2008 number so digit sum equals 2008*
+*Apague o mínimo de dígitos do número repetido-2008 para que a soma dos dígitos seja igual a 2008*
 
 > Qual é o maior número de algarismos que devem ser apagados do número de $1000$ algarismos $20082008\cdots2008$, de modo que a soma dos algarismos restantes seja $2008$?
 >
@@ -1068,7 +1068,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Three cars at constant speeds; given relative positions when A overtakes B; find A–C distance*
+*Três carros com velocidades constantes; dadas as posições relativas quando A ultrapassa B; determine a distância A–C*
 
 > Três carros com velocidades constantes cada um, na mesma estrada, passam no mesmo momento por Brasilópolis. Ao viajar $100$ quilômetros, o carro A passa por Americanópolis, $20$ quilômetros à frente do carro B e $50$ quilômetros à frente do carro C. Quando o carro B passar por Americanópolis, quantos quilômetros estará à frente do carro C?
 >

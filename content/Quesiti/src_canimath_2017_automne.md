@@ -165,7 +165,7 @@ Gioco da portiere per tre giocatori: contare le fasi totali e trovare chi ha seg
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*n^2 with last two digits removed is again a perfect square*
+*n^2 dont on a retiré les deux derniers chiffres est de nouveau un carré parfait.*
 
 > a) Trouver un entier $n$ strictement positif tel que si on écrit $n^2$ et on en retire les deux derniers chiffres, le nombre obtenu est encore le carré d'un nombre entier.
 >
@@ -212,7 +212,7 @@ Gioco da portiere per tre giocatori: contare le fasi totali e trovare chi ha seg
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Isosceles triangle, line (d) perpendicular to (BC) through C, parallelogram AEDB; prove M is midpoint of [AE]*
+*Triangle isocèle, droite (d) perpendiculaire à (BC) passant par C, parallélogramme AEDB ; prouver que M est le milieu de [AE]*
 
 > On construit la figure suivante : on trace un triangle $ABC$ isocèle en $A$, puis la droite $(d)$ perpendiculaire à $(BC)$ passant par $C$. On choisit un point $D$ sur $(d)$. On place $E$ de sorte que $AEDB$ soit un parallélogramme. Enfin, $M$ est le point d'intersection de $(AE)$ et $(d)$. Prouver que $M$ est le milieu de $[AE]$.
 
@@ -298,7 +298,7 @@ Gioco da portiere per tre giocatori: contare le fasi totali e trovare chi ha seg
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*2012 numbers (±1) on a circle, no 10 consecutive sum to 0; find possible values of total sum S*
+*2012 nombres (±1) disposés sur un cercle, aucune suite de 10 nombres consécutifs ne donne une somme égale à 0 ; déterminer les valeurs possibles de la somme totale S*
 
 > Sur un cercle, on écrit $2012$ nombres. Chacun d'entre eux vaut $1$ ou $-1$. Soit $S$ leur somme. On suppose qu'il n'existe pas $10$ nombres consécutifs sur le cercle tels que leur somme fasse $0$. Quelles sont les valeurs que peut prendre $S$ à cette condition ?
 

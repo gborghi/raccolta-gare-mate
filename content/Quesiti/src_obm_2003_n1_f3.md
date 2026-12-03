@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count positive integers below 1000 whose digit sum is 7*
+*Conte os números inteiros positivos menores que 1000 cuja soma dos dígitos é 7.*
 
 > Quantos inteiros positivos menores que $1000$ têm a soma de seus algarismos igual a $7$?
 

@@ -66,7 +66,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find common prime divisors of all terms of sequence a·2017^n + b·2016^n*
+*Encontre os divisores primos comuns de todos os termos da sequência a·2017^n + b·2016^n*
 
 > Fixados os inteiros positivos $a$ e $b$, mostre que o conjunto dos divisores primos dos termos da sequência
 > $$a_n = a \cdot 2017^n + b \cdot 2016^n$$
@@ -184,7 +184,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Strictly positive sequence with controlled differences converging to 0 satisfies a_n ≥ d/n*
+*Uma sequência estritamente positiva, com diferenças controladas convergentes para 0, satisfaz a_n ≥ d/n.*
 
 > Seja $(a_n)_{n \ge 1}$ uma sequência de termos (estritamente) positivos com $\lim a_n = 0$ tal que, para um certo $c > 0$ e para todo $n \ge 1$, $|a_{n+1} - a_n| \le c \cdot a_n^2$. Prove que existe $d > 0$ com $n \cdot a_n \ge d$, $\forall n \ge 1$.
 

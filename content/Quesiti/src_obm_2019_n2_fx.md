@@ -145,7 +145,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Circumscribed circle intersection: show XD and AQ meet on circle*
+*Interseção do círculo circunscrito: mostre que XD e AQ se encontram sobre o círculo*
 
 > Seja $ABC$ um triângulo acutângulo inscrito em um círculo $\Gamma$ de centro $O$. Seja $D$ o pé da altura relativa ao vértice $A$. Sejam $E$ e $F$ pontos sobre $\Gamma$ tais que $AE = AD = AF$. Sejam $P$ e $Q$ os pontos de interseção da reta $EF$ com os lados $AB$ e $AC$, respectivamente. Seja $X$ o segundo ponto de interseção de $\Gamma$ com o círculo circunscrito ao triângulo $APQ$. Mostre que as retas $XD$ e $AO$ encontram-se em um ponto que está sobre $\Gamma$.
 

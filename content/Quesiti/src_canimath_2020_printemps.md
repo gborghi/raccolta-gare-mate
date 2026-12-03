@@ -15,7 +15,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Compute the alternating sum 0-1+2-3+...-49+50*
+*Calculez la somme alternée 0-1+2-3+...-49+50*
 
 > Donner la valeur de $0 - 1 + 2 - 3 + 4 - 5 + \ldots - 49 + 50$.
 >
@@ -666,7 +666,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Square ABCD with exterior equilateral triangle BCS; N,H,P midpoints; compute angles BPN and NHC*
+*Carré ABCD avec triangle équilatéral extérieur BCS ; N, H, P sont les milieux ; calculer les angles BPN et NHC*
 
 > Soit $ABCD$ un carré et soit $S$ un point à l'extérieur du carré $ABCD$ tel que le triangle $BCS$ soit équilatéral. On note $N$ le milieu du segment $[AS]$ et $H$ le milieu du segment $[CD]$. Soit $P$ le milieu du segment $[BS]$.
 >
@@ -760,7 +760,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Smallest n to place black cells in an n x n grid, k per row and column, no two sharing a side or corner*
+*Plus petit n pour placer des cellules noires dans une grille n × n, k par ligne et par colonne, sans que deux cellules noires n'aient de côté ou de coin en commun*
 
 > Soit $k > 1$ un entier positif. Déterminer le plus petit entier $n$ tel pour lequel on peut colorier certaines cases d’un tableau $n \times n$ en noir de telle sorte que deux cases noires n’aient pas de côté ou de sommet en commun et chaque ligne et chaque colonne possède exactement $k$ cases noires.
 
@@ -787,7 +787,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Smallest n to place black cells in an n x n grid, k per row and column, no two sharing a side or corner*
+*Smallest n for placing black cells in an n x n grid, k per row and column, with no two sharing a side or a corner*
 
 > Let $k > 1$ be a positive integer. Determine the smallest integer $n$ for which one can colour certain cells of an $n \times n$ board black in such a way that no two black cells share a side or a corner, and each row and each column contains exactly $k$ black cells.
 

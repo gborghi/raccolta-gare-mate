@@ -131,7 +131,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Maximum x0 for cyclic positive-real recurrence sequence*
+*Massimo x0 per successione ricorrente ciclica a valori reali positivi*
 
 > Trova il valore massimo di $x_0$ per cui esiste una sequenza $x_0, x_1, \ldots, x_{1995}$ di numeri reali positivi con $x_0 = x_{1995}$, tale che per $i = 1, \ldots, 1995$:
 > $$x_{i-1} + \frac{2}{x_{i-1}} = 2x_i + \frac{1}{x_i}.$$

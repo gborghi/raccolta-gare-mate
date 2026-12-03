@@ -105,7 +105,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all f:R->R satisfying functional equation*
+*Encontre todas as f:R->R que satisfazem a equação funcional*
 
 > Determine todas as funções $f : \mathbb{R} \to \mathbb{R}$ tais que $$f\bigl(x f(y) + f(x)\bigr) = 2f(x) + xy$$ para todos $x, y$ reais.
 
@@ -119,7 +119,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Trovare tutte le funzioni f:R->R che soddisfano l'equazione funzionale*
+*Find all functions f:R->R that satisfy the functional equation*
 
 > Determine all functions $f : \mathbb{R} \to \mathbb{R}$ tale che $$f\bigl(x f(y) + f(x)\bigr) = 2f(x) + xy$$ for all real $x, y$.
 
@@ -164,7 +164,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Trovare il più piccolo intero positivo che viene 'lanciato' (arranjado)*
+*Encontrar o menor inteiro positivo que é 'lançado' (arranjado)*
 
 > Un numero intero positivo è detto \emph{gettato} (arrojado) quando ha 8 divisori positivi la cui somma è 3240. Ad esempio, 2006 è gettato perché i suoi 8 divisori positivi sono $1, 2, 17, 34, 59, 118, 1003, 2006$, e la loro somma è 3240. Trovare il più piccolo numero intero positivo gettato.
 

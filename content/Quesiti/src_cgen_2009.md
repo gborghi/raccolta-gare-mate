@@ -85,7 +85,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Four 20-sided dice; score the face value if a face appears at least twice; compute probabilities, expected gain, and reroll strategies.*
+*Quatre dés à 20 faces ; on marque la valeur inscrite sur la face si celle-ci apparaît au moins deux fois ; calculer les probabilités, le gain espéré et les stratégies de relance.*
 
 > Je joue avec 4 dés à 20 faces. Chacun de ces dés, dont la forme est un icosaèdre, a ses faces numérotées de 1 à 20. Lorsqu'on le lance, chaque face apparaît sur le dessus avec la même probabilité $\frac{1}{20}$.
 >

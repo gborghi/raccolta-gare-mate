@@ -62,7 +62,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Arithmetic sequence: find the 2005th term*
+*Sequência aritmética: encontre o 2005º termo*
 
 > Na seqüência de números $1, a, 2, b, c, d, \ldots$ dizemos que o primeiro termo é $1$, o segundo termo é $a$, o terceiro termo é $2$, o quarto termo é $b$, e assim por diante.
 >
@@ -109,7 +109,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Natasha crosses out 1 and 3 from diary pages up to 200*
+*Natasha risca 1 e 3 das páginas do diário até a 200.*
 
 > Natasha é supersticiosa e, ao numerar as 200 páginas de seu diário, começou do 1 mas pulou todos os números nos quais os algarismos 1 e 3 aparecem juntos, em qualquer ordem. Por exemplo, os números 31 e 137 não aparecem no diário, porém 103 aparece.
 >
@@ -271,7 +271,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Volume of open wooden box from rectangular planks*
+*Volume da caixa de madeira aberta feita de tábuas retangulares*
 
 > Um carpinteiro fabrica caixas de madeira abertas na parte de cima, pregando duas placas retangulares de $600\,\text{cm}^2$ cada uma, duas placas retangulares de $1200\,\text{cm}^2$ cada uma e uma placa retangular de $800\,\text{cm}^2$, conforme representado no desenho.
 >
@@ -322,7 +322,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Areas of squares IJKL and MNOP from right-triangle arrangement*
+*Áreas dos quadrados IJKL e MNOP a partir da disposição em triângulo retângulo*
 
 > Quatro peças iguais, em forma de triângulo retângulo, foram dispostas de dois modos diferentes, como mostram as figuras.
 >
@@ -418,7 +418,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Domino chain alignment and impossibility with 1–4 tiles*
+*Alinhamento da cadeia de dominós e impossibilidade com peças de 1–4*
 
 > Cada peça de um jogo de dominó possui duas casas numeradas. Considere as 6 peças formadas apenas pelos números 1, 2 e 3.
 >

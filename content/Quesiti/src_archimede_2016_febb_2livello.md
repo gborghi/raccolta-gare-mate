@@ -691,7 +691,7 @@ level: 2 livello
 <div class="qlang-split" data-lang="en"></div>
 
 
-*esiste un quadrato perfetto*
+*There exists a perfect square.*
 
 > PROOF EXERCISE
 > Let a1, a2, . . . , an, . . . be a sequence of positive integers such that ai+1 is the number of positive divisors of ai for every i ≥ 1. Suppose that a2 ≠ 2. Prove that there exists an index m such that am is a perfect square.

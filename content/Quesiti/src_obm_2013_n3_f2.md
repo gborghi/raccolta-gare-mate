@@ -109,7 +109,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Evaluate sum involving 1/(n(n+1)) to find A+B*
+*Avalie a soma envolvendo 1/(n(n+1)) para encontrar A+B*
 
 > Observe que
 > $$\frac{1}{n(n+1)} = \frac{1}{n} - \frac{1}{n+1}.$$
@@ -307,7 +307,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of ways to tile a 1x112 board with 1x7 and 1x8 tiles*
+*Número de maneiras de ladrilhar um tabuleiro 1x112 com ladrilhos 1x7 e 1x8*
 
 > Para cobrir um tabuleiro de dimensões $1 \times 112$, podemos utilizar heptaminós amarelos, de dimensões $1 \times 7$, e octaminós vermelhos, de dimensões $1 \times 8$. De quantos modos podemos cobrir completamente o tabuleiro?
 

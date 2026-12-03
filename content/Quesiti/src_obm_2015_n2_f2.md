@@ -413,7 +413,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Measure of angle EOF in right triangle ABC with altitudes and circumcenter*
+*Medida do ângulo EOF no triângulo retângulo ABC, com alturas e circuncentro*
 
 > No triângulo acutângulo $ABC$, o ângulo $\hat{A}$ mede $45^\circ$. Sejam $BE$ e $CF$ alturas com $E$ sobre $AC$ e $F$ sobre $AB$, e $O$ o circuncentro de $ABC$, ou seja, o centro do círculo que passa por $A$, $B$ e $C$. Calcule a medida do ângulo $\widehat{EOF}$.
 

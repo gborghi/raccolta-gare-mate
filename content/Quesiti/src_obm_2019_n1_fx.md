@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find integers O, B, M as exponents summing to 24*
+*Encontre os inteiros O, B, M como expoentes cuja soma seja 24*
 
 > As letras $O$, $B$ e $M$ representam números inteiros positivos nas potências a seguir, tais que
 > $$2^O + 2^B + 2^M = 24.$$
@@ -158,7 +158,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Spiral-filled large grid; find last number of third layer and triangle distances*
+*Grade grande preenchida por espirais; encontre o último número da terceira camada e as distâncias dos triângulos*
 
 > A figura a seguir representa um tabuleiro muito grande, formado por quadradinhos de lado $1\,\text{cm}$, em que os números inteiros positivos são preenchidos em ordem crescente, começando pelo $1$ e formando “camadas” em torno do $1$, conforme mostrado na figura abaixo. A primeira camada é formada apenas pelo número $1$, a segunda camada é formada pelos números de $2$ até $9$ e, imediatamente após completar a segunda camada, começa a terceira camada com o número $10$ no quadradinho à esquerda do $9$.
 >

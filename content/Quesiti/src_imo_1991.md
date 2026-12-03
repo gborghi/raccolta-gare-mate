@@ -124,7 +124,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Label graph edges so each vertex has gcd 1*
+*Etichetta gli archi del grafo in modo che ogni vertice abbia mcd 1*
 
 > Sia $G$ un grafo connesso con $k$ spigoli. Dimostrare che è possibile etichettare gli spigoli con i numeri $1, 2, \ldots, k$ in modo tale che, per ogni vertice appartenente a due o più spigoli, il massimo comune divisore dei numeri con cui sono etichettati tali spigoli sia uguale a $1$.
 > 
@@ -190,7 +190,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Construct bounded sequence with separation condition for a>1*
+*Costruire una successione limitata con condizione di separazione per a>1*
 
 > Una successione infinita $x_0, x_1, x_2, \ldots$ di numeri reali si dice limitata se esiste una costante $C$ tale che $|x_i| \leq C$ per ogni $i \geq 0$. Dato un numero reale $a > 1$, costruire una successione infinita limitata $x_0, x_1, x_2, \ldots$ tale che
 > $$|x_i - x_j| \cdot |i - j|^a \geq 1$$

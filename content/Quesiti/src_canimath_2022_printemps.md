@@ -213,7 +213,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Ten students each pick one of ten consecutive integers; maximize perfect-square gift winners*
+*Dix élèves choisissent chacun un des dix entiers consécutifs ; maximiser le nombre de gagnants d'un cadeau qui est un carré parfait.*
 
 > Dans une salle il y a dix élèves. Aline écrit dix entiers relatifs consécutifs au tableau. Chaque élève choisit un des dix entiers écrits au tableau, de sorte que deux élèves choisissent toujours deux entiers différents. Chaque élève calcule ensuite la somme des neuf entiers choisis par les neuf autres élèves. Chaque élève dont le résultat est un carré parfait reçoit alors un cadeau.
 >
@@ -506,7 +506,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Ten students each pick one of ten consecutive integers; maximize perfect-square gift winners (lycee)*
+*Dix élèves choisissent chacun un des dix entiers consécutifs ; maximiser le nombre de gagnants d'un cadeau qui est un carré parfait (lycée)*
 
 > Dans une salle il y a dix élèves. Aline écrit dix entiers relatifs consécutifs au tableau. Chaque élève choisit un des dix entiers écrits au tableau, de sorte que deux élèves choisissent toujours deux entiers différents. Chaque élève calcule ensuite la somme des neuf entiers choisis par les neuf autres élèves. Chaque élève dont le résultat est un carré parfait reçoit alors un cadeau.
 >
@@ -700,7 +700,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Power-sum dominance for two exponents; prove inequality persists and a refined bound*
+*Domination par la somme des puissances pour deux exposants ; prouver que l'inégalité persiste et qu'une borne raffinée existe*
 
 > Soit $n$ un entier strictement positif, $x_1, \ldots, x_{n+1}$ des réels strictement positifs et $p < q$ deux entiers strictement positifs. On suppose que
 > $$x_{n+1}^p > x_1^p + \ldots + x_n^p.$$

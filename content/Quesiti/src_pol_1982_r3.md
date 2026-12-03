@@ -113,7 +113,7 @@ level: Olimpiade Polacca Round 3
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Cover finite plane point set by open squares with bounded points-per-area ratio*
+*Cover a finite planar point set with open squares having a bounded points-per-area ratio*
 
 > On a plane is given a finite set of points. Prove that the points can be covered by open squares $Q_1, Q_2, \ldots, Q_n$ such that
 > $$1 \le \frac{N_j}{S_j} \le 4 \quad \text{for } j = 1, \ldots, n,$$

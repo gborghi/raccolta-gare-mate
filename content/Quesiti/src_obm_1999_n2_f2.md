@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Three consecutive months in a non-leap year each with exactly four Sundays; prove one of them is February.*
+*Três meses consecutivos, num ano comum, cada um com exatamente quatro domingos; prove que um deles é fevereiro.*
 
 > Três meses consecutivos de um determinado ano, não bissexto, possuem exatamente quatro domingos cada um. Prove que um destes meses é fevereiro.
 
@@ -60,7 +60,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Três inteiros em um quadro; cada movimento apaga dois e escreve a soma deles menos um; partindo de 2,2,2 ou 3,3,3, é possível obter 17,75,91?*
+*Três inteiros num quadro; cada movimento apaga dois e escreve a soma deles menos um; partindo de 2,2,2 ou 3,3,3, é possível obter 17,75,91?*
 
 > Num quadro-negro são escritos três inteiros. Começa-se, então, uma sequência de movimentos onde, em cada passo, apaga-se um deles e escreve-se em seu lugar a soma dos outros dois diminuída de uma unidade. Após vários movimentos, estão escritos no quadro os números $17$, $75$ e $91$. É possível que no início estejam escritos no quadro:
 >
@@ -117,7 +117,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Square ABCD with points M,N,P,Q on the sides so the circumcircles of triangles MBN and PDQ are externally tangent; prove MN + PQ >= AC.*
+*Quadrado ABCD, com os pontos M, N, P, Q nos lados, de modo que as circunferências circunscritas aos triângulos MBN e PDQ sejam tangentes externamente; prove que MN + PQ >= AC.*
 
 > Seja $ABCD$ um quadrado. Escolhemos pontos $M$, $N$, $P$, $Q$ respectivamente sobre $AB$, $BC$, $CD$ e $DA$, de modo que as circunferências circunscritas aos triângulos $MBN$ e $PDQ$ sejam tangentes exteriormente. Mostre que $MN + PQ \ge AC$.
 
@@ -252,7 +252,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all positive integers n for which a 9x10 rectangle can be tiled using 1xn pieces.*
+*Encontre todos os inteiros positivos n para os quais um retângulo 9x10 pode ser ladrilhado usando peças 1xn.*
 
 > Determine todos os inteiros positivos $n$ para os quais é possível montarmos um retângulo $9 \times 10$ usando peças $1 \times n$.
 

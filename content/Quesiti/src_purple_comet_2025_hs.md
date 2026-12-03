@@ -416,7 +416,7 @@ level: Purple Comet High School
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Caselle segnate in una griglia 4×4*
+*Cells marked in a 4×4 grid*
 
 > Find the number of ways to mark a subset of the sixteen $1\times 1$ squares in a $4\times 4$ grid of squares in such a way that each $2\times 2$ grid within the $4\times 4$ grid contains the same number of marked squares, as in the example below, where each $2\times 2$ grid contains one marked square.
 
@@ -932,7 +932,7 @@ level: Purple Comet High School
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Una cubica in due variabili*
+*A cubic in two variables*
 
 > Let $a$ and $b$ be distinct real numbers such that $2a^3+(1+\sqrt{3})ab+2b^3=\frac{5+3\sqrt{3}}{54}$. Find $(6a+6b-1)^6$.
 

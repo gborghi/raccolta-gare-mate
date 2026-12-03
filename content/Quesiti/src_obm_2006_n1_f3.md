@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two digit-shifting sequences: find terms, last term, period*
+*Duas sequências de deslocamento de dígitos: encontre os termos, o último termo e o período*
 
 > Considere as seguintes seqüências:
 >
@@ -212,7 +212,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum collinear vertices of a 12-gon; prove optimality*
+*Vértices colineares máximos de um dodecágono; prove a otimalidade*
 
 > Dentre os polígonos de $5$ lados, o maior número possível de vértices alinhados, isto é, pertencentes a uma única reta, é três, como mostrado a seguir.
 >

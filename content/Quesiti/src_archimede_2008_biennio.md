@@ -61,7 +61,7 @@ level: biennio
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Velocita necessaria per record dopo ritardo iniziale*
+*Velocità necessaria per il record dopo un ritardo iniziale*
 
 > Un pilota vuole stabilire un nuovo record su un percorso di 50 km: percorrerlo alla
 > velocità media di 100 km/h. A causa di alcuni problemi tecnici impiega 40 minuti

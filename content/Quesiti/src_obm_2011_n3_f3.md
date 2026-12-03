@@ -112,7 +112,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Convex pentagon area-1: triangles from consecutive vertices satisfy area inequality*
+*Área do pentágono convexo-1: os triângulos formados por vértices consecutivos satisfazem a desigualdade de áreas*
 
 > Mostre que, para todo pentágono convexo $P_1P_2P_3P_4P_5$ de área 1, existem dois triângulos $P_iP_{i+1}P_{i+2}$ e $P_jP_{j+1}P_{j+2}$ (em que $P_6 = P_1$ e $P_7 = P_2$), formados por três vértices consecutivos do pentágono, tais que
 > $$

@@ -125,7 +125,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Numbers written in diagonal pattern on a 100x100 board starting at line 1 column 50; find n and position of 2005*
+*Números escritos em padrão diagonal em um tabuleiro 100x100, começando na linha 1, coluna 50; encontre n e a posição de 2005*
 
 > A partir da casa localizada na linha $1$ e na coluna $50$ de um tabuleiro $100 \times 100$, serão escritos os números $1, 2, 3, 4, \ldots, n$, como na figura a seguir, que apresenta uma parte do tabuleiro e mostra como os números deverão ser colocados. O número $n$ ocupará a casa da linha $1$, coluna $100$.
 >
@@ -260,7 +260,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Property P (perfect number) defined as sum of positive divisors equal to 2n; prove no perfect square has property P*
+*A propriedade P (número perfeito) é definida como a soma dos divisores positivos igual a 2n; prove que nenhum quadrado perfeito tem a propriedade P.*
 
 > Um número inteiro positivo $n$ tem a propriedade P se a soma de seus divisores positivos é igual a $2n$. Por exemplo: $6$ tem a propriedade P, pois $1 + 2 + 3 + 6 = 2 \cdot 6$, porém $10$ não tem a propriedade P, pois $1 + 2 + 5 + 10 \neq 2 \cdot 10$.
 >

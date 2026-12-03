@@ -127,7 +127,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Self-referential sequence: find smallest M making it M-self-referential in 2022*
+*Sequência autorreferencial: encontre o menor M que a torna M-autorreferencial em 2022*
 
 > Seja $(a_n)_{n \ge 0}$ uma sequência de números inteiros. Defina $\Delta^1 a_n = a_{n+1} - a_n$, para $n$ inteiro não negativo, $\Delta^2 a_n = \Delta^1(\Delta^1 a_n) = \Delta^1 a_{n+1} - \Delta^1 a_n$, e assim por diante, ou seja, $\Delta^M a_n = \Delta^1(\Delta^{M-1} a_n) = \Delta^{M-1} a_{n+1} - \Delta^{M-1} a_n$.
 >
@@ -178,7 +178,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Esmeralda erases and writes on board; find largest composite she cannot write*
+*Esmeralda apaga e escreve no quadro; encontre o maior número composto que ela não consegue escrever.*
 
 > Inicialmente um número está escrito no quadro. Então, a cada minuto, Esmeralda escolhe um divisor $d > 1$ do número $n$ escrito na lousa, apaga $n$ e escreve $n + d$. Se o número inicial é $2022$, qual é o maior número composto que Esmeralda nunca poderá escrever no quadro?
 

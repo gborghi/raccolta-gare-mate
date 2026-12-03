@@ -446,7 +446,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Time for sand in upper cone to reach a given height fraction in a double-cone hourglass.*
+*Tempo para que a areia no cone superior atinja uma fração de altura determinada num relógio de areia de cone duplo.*
 
 > Uma ampulheta é formada por dois cones idênticos. Inicialmente, o cone superior está cheio de areia e o cone inferior está vazio. A areia flui do cone superior para o inferior com vazão constante. O cone superior se esvazia em exatamente uma hora e meia. Quanto tempo demora até que a altura da areia no cone inferior seja metade da altura da areia no cone superior?
 >
@@ -564,7 +564,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of digit-sets {a,b,c} whose six two-digit numbers sum to 484.*
+*Número de conjuntos de dígitos {a,b,c} cujos seis números de dois dígitos somam 484.*
 
 > Com três algarismos distintos $a$, $b$ e $c$, é possível formar 6 números de dois algarismos distintos. Quantos conjuntos $\{a, b, c\}$ são tais que a soma dos 6 números formados é 484?
 >
@@ -621,7 +621,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of yellow faces on five two-colour cubes given probability 1/2 of exactly two yellow tops.*
+*Número de faces amarelas em cinco cubos bicolores, dada a probabilidade 1/2 de haver exatamente duas faces superiores amarelas.*
 
 > Dois cubos têm faces pintadas de ocre ou magenta. O primeiro cubo tem cinco faces ocres e uma face magenta. Quando os dois cubos são lançados, a probabilidade de as faces viradas para cima dos dois cubos serem da mesma cor (sim, ocre e magenta são cores!) é $1/2$. Quantas faces ocres tem o segundo cubo?
 >
@@ -741,7 +741,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Total path length of a light ray reflecting between two mirrors at 30 degrees.*
+*Comprimento total do percurso de um raio de luz que se reflete entre dois espelhos com ângulo de 30 graus.*
 
 > Dois espelhos formam um ângulo de $30^\circ$ no ponto $V$. Um raio de luz, vindo de uma fonte $S$, é emitido paralelamente a um dos espelhos e é refletido pelo outro espelho no ponto $A$, como mostra a figura. Depois de uma certa quantidade de reflexões, o raio retorna a $S$. Se $AS$ e $AV$ têm 1 metro de comprimento, a distância percorrida pelo raio de luz, em metros, é
 >
@@ -1033,7 +1033,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Height of a stack of cruzado banknotes equal to a 640-real salary, given a conversion rate.*
+*Altura de uma pilha de notas de cruzado equivalente a um salário de 640 reais, dada uma taxa de conversão.*
 
 > Entre 1986 e 1989, a moeda do país era o cruzado (Cz\$). Com a imensa inflação que tivemos, a moeda foi mudada algumas vezes: tivemos o cruzado novo, o cruzeiro, o cruzeiro real e, finalmente, o real. A conversão entre o cruzado e o real é:
 >
@@ -1366,7 +1366,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two-digit perfect square N whose digits doubled give a four-digit perfect square; sum of digits of N.*
+*Quadrado perfeito de dois algarismos N, cujos algarismos, quando dobrados, resultam em um quadrado perfeito de quatro algarismos; soma dos algarismos de N.*
 
 > Esmeralda, a digitadora, queria digitar um número $N$ de dois algarismos que é quadrado perfeito, mas se enganou, trocando cada algarismo pelo seu sucessor (afinal, as teclas são vizinhas!). Por uma grande coincidência, o número digitado também é quadrado perfeito! Qual é a soma dos algarismos de $N$?
 >

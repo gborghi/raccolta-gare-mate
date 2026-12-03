@@ -68,7 +68,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find Lucia's reais given pairwise sums*
+*Encontre os reais de Lucia a partir das somas pareadas*
 
 > Ana, Esmeralda e Lúcia têm, juntas, $33$ reais. Ana e Esmeralda, juntas, têm $19$ reais e Esmeralda e Lúcia, juntas, têm $21$ reais. Quantos reais tem Esmeralda?
 >
@@ -168,7 +168,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Max tokens in 5x5 grid with row and column counts multiples of 3*
+*Máximo de tokens em uma grade 5x5, com contagens de linhas e colunas múltiplas de 3*
 
 > Qual é o maior número de fichas que podemos colocar em um tabuleiro $5 \times 5$, no máximo uma em cada casa, de modo que o número de fichas em cada linha e cada coluna seja múltiplo de $3$?
 >
@@ -379,7 +379,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Which total cannot be a sum of visible faces of two tetrahedral dice joined at one face?*
+*Qual total não pode ser a soma das faces visíveis de dois dados tetraédricos unidos por uma face?*
 
 > As quatro faces de um dado são triângulos equiláteros, numerados de $1$ a $4$, como no desenho. Colando-se dois dados iguais, fazemos coincidir duas faces, com o mesmo número ou não. Qual dos números a seguir não pode ser a soma dos números das faces visíveis?
 >
@@ -543,7 +543,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Days for a clock losing 5 min/hour to show correct time again*
+*Dias para um relógio que perde 5 min/h voltar a mostrar a hora correta*
 
 > O horário indicado pelo relógio ao lado está correto. A partir desse momento, porém, o relógio começa a atrasar exatamente $5$ minutos a cada hora real. Depois de quantos dias o relógio voltará a apresentar um horário correto?
 >
@@ -774,7 +774,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest number in a set with sum 83 and product 1024*
+*Menor número em um conjunto com soma 83 e produto 1024*
 
 > Alguns números inteiros positivos, não necessariamente distintos, estão escritos na lousa. A soma deles é $83$ e o produto é $1024$. O menor número é igual a:
 >
@@ -880,7 +880,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of rectangular tiling with 17 white unit squares in corner pattern*
+*Área do ladrilhamento retangular com 17 quadrados unitários brancos em padrão de canto*
 
 > O desenho representa um canto de um tabuleiro retangular convencional, formado por quadradinhos de lado $1\,\text{cm}$. Nesse tabuleiro, $17$ quadradinhos são brancos. Qual é a área do tabuleiro, em centímetros quadrados?
 >
@@ -1010,7 +1010,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Identify who made the false statement in a card game*
+*Identifique quem fez a afirmação falsa em um jogo de cartas*
 
 > Quatro amigos, Arnaldo, Bernaldo, Cernaldo e Dernaldo estão jogando cartas. São $20$ cartas diferentes, cada carta tem uma entre $4$ cores (azul, amarelo, verde, vermelho) e um número de $1$ a $5$. Cada amigo recebe cinco cartas, de modo que todas as cartas são distribuídas. Eles fazem as seguintes afirmações:
 >

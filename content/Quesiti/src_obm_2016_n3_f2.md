@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Position 10000 in sequence built by concatenating 1..2^k blocks*
+*Posição 10000 na sequência construída pela concatenação de blocos 1..2^k*
 
 > Considere a sequência de números $1, 1, 2, 1, 2, 3, 4, 5, 6, 1, 2, \ldots$ em que escrevemos os números de $1$ até $1!$, de $1$ até $2!$, de $1$ até $3!$ e assim por diante. Veja que cada posição dessa sequência é ocupada por um número. Por exemplo, na primeira vez que o número $5$ aparece na sequência ele ocupa a posição $8$. Determine qual número ocupa a posição $10000$.
 
@@ -105,7 +105,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find p^q in semicircle geometry with given chord lengths and coprime ratio*
+*Encontre p^q na geometria do semicírculo, com comprimentos de cordas dados e razão coprima*
 
 > Na figura abaixo, $AB = 4$, $BD = 8$, $CB = BE = 2$ e $AGD$ é um semicírculo de diâmetro $AD$. Sendo $AG/GD = p/q$, com $p$ e $q$ inteiros positivos primos entre si, calcule $p^q$.
 
@@ -244,7 +244,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Tiling m x n board with 4-square and 3-square pieces; minimize m×n*
+*Ladrilhamento de tabuleiro m x n com peças de 4 quadrados e peças de 3 quadrados; minimizar m×n*
 
 > A figura a seguir apresenta peças de dois tipos: o Tipo 1, com $4$ quadradinhos, e o Tipo 2, com $3$ quadradinhos. Um tabuleiro com $m$ linhas e $n$ colunas foi coberto, sem sobreposição, com peças do Tipo 1 com a exceção de $3$ quadradinhos. Então, o mesmo tabuleiro foi coberto, também sem sobreposição, com peças do Tipo 2 com exceção de $2$ quadradinhos. As peças podem ser giradas, mas não podem sair do tabuleiro. Qual é o menor valor possível para o produto $m \cdot n$?
 
@@ -383,7 +383,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Trailing zeros of the q-binomial coefficient C(2016,38)_q as a polynomial in q*
+*Zeros finais do coeficiente q-binomial C(2016,38)_q como polinômio em q*
 
 > Em Combinatória, existem os $q$-análogos de contas combinatórias; basicamente, trocamos $n$ por $[n]_q = 1 + q + q^2 + \cdots + q^{n-1}$. Por exemplo, o $q$-fatorial é $$[n]_q! = [1]_q \cdot [2]_q \cdots [n]_q = 1\cdot(1+q)\cdots(1+q+q^2+\cdots+q^{n-1}).$$ Sendo $\dbinom{n}{k}_q = \dfrac{[n]_q!}{[k]_q!\,[n-k]_q!}$, com quantos zeros termina o $q$-binomial $\dbinom{2016}{38}_q$?
 

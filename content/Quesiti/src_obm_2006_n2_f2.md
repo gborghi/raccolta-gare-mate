@@ -17,7 +17,7 @@ level: OBM Nível 2
 
 *Position of 2006 in a pyramid arrangement of naturals*
 
-> Esmeralda posicionou todos os números naturais de 1 a 2006 no seguinte arranjo em forma de pirâmide:
+> Esmeralda ha disposto tutti i numeri naturali da 1 a 2006 nel seguente allestimento a forma di piramide:
 >
 > $$\begin{array}{ccccccccc}
 >  & & & & 21 & & & & \\
@@ -237,7 +237,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sum of three terms of sequence after 2006 steps starting from (1,1,1)*
+*Soma de três termos da sequência após 2006 passos, partindo de (1,1,1)*
 
 > A partir de uma terna ordenada $(a, b, c)$, obtemos uma seqüência de ternas através de sucessivas transformações do tipo:
 >
@@ -353,7 +353,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find angle alpha in isosceles triangle where bisectors meet at I and H*
+*Encontre o ângulo alfa no triângulo isósceles em que as bissetrizes se encontram em I e H*
 
 > No triângulo $ABC$ isósceles abaixo, $I$ é o encontro das bissetrizes e $H$ é o encontro das alturas. Sabe-se que $\angle HAI = \angle HBC = \alpha$. Determine o ângulo $\alpha$.
 

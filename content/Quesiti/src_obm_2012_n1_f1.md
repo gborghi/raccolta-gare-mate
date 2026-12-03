@@ -328,7 +328,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Difference in perimeters of two pieces cut from grid paper*
+*Diferença entre os perímetros de duas peças cortadas de papel quadriculado*
 
 > Juliana cortou a folha quadriculada, representada ao lado, ao longo da linha mais grossa. Ela obteve dois pedaços com diferentes perímetros. Qual é a diferença entre esses perímetros?
 >
@@ -385,7 +385,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Total lap length given distances to half and one-third marks*
+*Comprimento total da volta, dadas as distâncias até as marcas da metade e de um terço*
 
 > Esmeralda está caminhando numa pista ao redor de um lago. Faltam 300 metros para chegar à metade do comprimento da pista e 200 metros atrás ela havia andado um terço do comprimento da pista. Cada volta nessa pista corresponde a quantos quilômetros?
 >
@@ -498,7 +498,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find length FP after repositioning dividing line to equalize areas*
+*Encontre o comprimento FP após reposicionar a linha de divisão para igualar as áreas.*
 
 > João e Maria herdaram um terreno, representado pelo polígono $ABCDEF$. Havia uma cerca reta separando o terreno em duas partes, mas como as áreas eram diferentes, João e Maria resolveram deslocá-la, mantendo-a reta, de forma que a extremidade em $F$ fosse para o ponto $P$. Com isso, as duas áreas tornaram-se iguais. Supondo que os ângulos em $A$, $B$, $D$, $E$ e $F$ são retos, de quantos metros foi o deslocamento $FP$?
 >
@@ -550,7 +550,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Weight of Juquinha's purchase given three system-of-equations clues*
+*Peso da compra de Juquinha, dadas três pistas de um sistema de equações*
 
 > Numa loja de ferragens, vários produtos são vendidos pelo peso. Um prego, três parafusos e dois ganchos pesam 24 g. Dois pregos, cinco parafusos e quatro ganchos pesam 44 g. Juquinha comprou 12 pregos, 32 parafusos e 24 ganchos. Quanto pesou sua compra?
 >
@@ -600,7 +600,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Max pieces of rectangular cake with 7 straight cuts parallel to sides*
+*Máximo de pedaços de bolo retangular com 7 cortes retos paralelos aos lados*
 
 > Suzana fez um bolo na forma de um retângulo e o repartiu em pedaços menores, fazendo 7 cortes retos paralelos aos lados do retângulo. Somente depois dos cortes ela separou os pedaços, um para ela e um para cada um de seus amigos. No máximo, quantos amigos ganharam um pedaço do bolo?
 >
@@ -653,7 +653,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Percentage of 55+ internet users who use LinkedIn, given table and pie chart*
+*Porcentagem de usuários da internet com 55 anos ou mais que utilizam o LinkedIn, dada a tabela e o gráfico de setores*
 
 > Usuários da Internet com 18 anos de idade ou mais foram entrevistados sobre a utilização de 4 redes sociais. Eles foram divididos em grupos de faixa etária e a porcentagem de utilização de cada rede social dentro de cada grupo pode ser vista na tabela a seguir:
 >
@@ -743,7 +743,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximise fraction M×A×T×E×M / (A×T×E×C×A) with distinct digit letters*
+*Maximizar a fração M×A×T×E×M / (A×T×E×C×A) com letras de dígitos distintas*
 
 > Na expressão $\dfrac{M \times A \times T \times E \times M}{A \times T \times I \times C \times A}$, letras diferentes representam dígitos diferentes e letras iguais representam dígitos iguais. Qual é o maior valor possível desta expressão?
 >
@@ -902,7 +902,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Rows of strawberries and jabuticabas eaten alternately (≤5 each)*
+*Fileiras de morangos e jabuticabas comidas alternadamente (≤5 de cada)*
 
 > Rosinha ganhou vários morangos e jabuticabas, pelo menos 5 de cada tipo. Ela quer comer 5 dessas frutas, uma de cada vez, sem comer duas jabuticabas seguidamente. Ela forma uma fileira com as frutas, antes de comê-las. Quantas fileiras diferentes ela pode fazer?
 >
@@ -919,7 +919,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="it"></div>
 
 
-*File di fragole e jabuticabas mangiate a turno (non più di 5 di ciascuna)*
+*Filas de morangos e jabuticabas comidas por vez (não mais de 5 de cada)*
 
 > Rosinha ha raccolto diverse fragole e jabuticabas, al massimo 5 di ciascun tipo. Vuole mangiare 5 fragole e 5 jabuticabas, mangiandole in sequenze alternate, partendo dalle fragole e finendo con le jabuticabas (per esempio: 3 fragole, poi 2 jabuticabas, poi 2 fragole, poi 3 jabuticabas). Prima di mangiarle in ordine, dispone i frutti in una riga. Quante righe diverse di questo tipo può formare?
 >
@@ -955,7 +955,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest marked number on line given exactly three are multiples of 4*
+*Maior número marcado na linha, dado que exatamente três são múltiplos de 4*
 
 > Na reta numerada abaixo, os pontos indicados com balõezinhos representam números inteiros maiores do que 93 e menores do que 112. Exatamente três dos números marcados são múltiplos de 4. Qual é o maior dos números indicados?
 >

@@ -68,7 +68,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count ways to shade one cell per row and column in 4x4 grid*
+*Count the ways to shade one cell per row and column in a 4x4 grid.*
 
 > De quantos modos podemos sombrear quatro casas do tabuleiro $4 \times 4$ abaixo de modo que em cada linha e em cada coluna exista uma única casa sombreada?
 
@@ -96,7 +96,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count ways to shade one cell per row and column in 4x4 grid*
+*Conte o número de maneiras de sombrear uma célula por linha e por coluna em uma grade 4x4*
 
 > In how many ways can we shade four cells of a $4 \times 4$ grid so that each row and each column contains exactly one shaded cell?
 
@@ -113,7 +113,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find digit sum of a nested radical expression*
+*Encontre a soma dos dígitos de uma expressão radical aninhada*
 
 > Qual é a soma dos algarismos do número $\sqrt{2004 \times 2002 \times 1998 \times 1996 + 36}$?
 
@@ -158,7 +158,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find x so staircase polygon area equals right triangle area*
+*Encontre x de modo que a área do polígono em forma de escada seja igual à área do triângulo retângulo.*
 
 > No desenho ao lado, o triângulo $ABC$ é retângulo e os lados do polígono (região escura) são paralelos ou coincidem com algum dos catetos do triângulo. Calcule $x$ de modo que a área do polígono seja igual à do triângulo.
 
@@ -381,7 +381,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Paper folding: find segment AB' and side AD*
+*Dobra de papel: encontre o segmento AB' e o lado AD*
 
 > PROBLEMA 3
 >

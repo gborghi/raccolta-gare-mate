@@ -85,7 +85,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Il triangolo CDE è ottenuto dalla rotazione di \1° del triangolo ABC attorno a C; determina l'angolo alfa*
+*Il triangolo CDE si ottiene dalla rotazione di \1° del triangolo ABC attorno a C; determina l'angolo alfa*
 
 > Il triangolo $CDE$ si può ottenere ruotando il triangolo $ABC$ di $90^\circ$ in senso antiorario attorno a $C$, come mostrato nel disegno sottostante. Possiamo affermare che $\alpha$ è uguale a:
 >
@@ -228,7 +228,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Concatenated sequence 123...9991000; how many times does the group 89 appear?*
+*Sequência concatenada 123...9991000; quantas vezes o grupo 89 aparece?*
 
 > Os números inteiros positivos de 1 a 1000 são escritos lado a lado, em ordem crescente, formando a seqüência $123456789101112131415\ldots 9991000$. Nesta seqüência, quantas vezes aparece o grupo “89” ?
 >
@@ -281,7 +281,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*10 pieces of 3 links each; form a 30-link chain in minimum time*
+*10 peças de 3 elos cada; forme uma corrente de 30 elos no menor tempo possível*
 
 > Um serralheiro tem 10 pedaços de 3 elos de ferro cada um, mostrados abaixo. Ele quer fazer uma única corrente de 30 elos. Para abrir e depois soldar um elo o serralheiro leva 5 minutos. Quantos minutos no mínimo ele levará para fazer a corrente?
 >
@@ -444,7 +444,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Regular pentagon ABCDE with interior equilateral triangle ABF; find angle FCD*
+*Pentágono regular ABCDE com triângulo equilátero interno ABF; determine o ângulo FCD*
 
 > $ABCDE$ é um pentágono regular e $ABF$ é um triângulo equilátero interior. O ângulo $FCD$ mede:
 >
@@ -767,7 +767,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sum of integers 1 to 999 in which digit 1 appears exactly twice*
+*Soma dos inteiros de 1 a 999 nos quais o dígito 1 aparece exatamente duas vezes*
 
 > São escritos todos os números de 1 a 999 nos quais o algarismo 1 aparece exatamente 2 vezes (tais como, 11, 121, 411, etc). A soma de todos estes números é:
 >
@@ -1040,7 +1040,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Right trapezoid ABCD with right angles A,B; M,N midpoints of AB,CD; compare angles ANB and CMD*
+*Trapézio retângulo ABCD, com ângulos retos em A e B; M e N são os pontos médios de AB e CD; compare os ângulos ANB e CMD*
 
 > Seja $ABCD$ um trapézio retângulo cujos únicos ângulos retos são $\hat{A}$ e $\hat{B}$. $M$ e $N$ são os pontos médios de $AB$ e $CD$, respectivamente. A respeito dos ângulos $\alpha = A\hat{N}B$ e $\beta = C\hat{M}D$, podemos dizer que:
 >
@@ -1207,7 +1207,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*f:Z to Z, f(x)=x/10 if 10 divides x else x+1; a0=2001, smallest n with a_n=1*
+*f:Z → Z, f(x)=x/10 se 10 divide x, senão x+1; a0=2001, menor n tal que a_n=1*
 
 > Seja $f$ uma função de $\mathbb{Z}$ em $\mathbb{Z}$ definida como $f(x) = x/10$ se $x$ é divisível por 10 e $f(x) = x + 1$ caso contrário. Se $a_0 = 2001$ e $a_{n+1} = f(a_n)$, qual é o menor valor de $n$ para o qual $a_n = 1$?
 >

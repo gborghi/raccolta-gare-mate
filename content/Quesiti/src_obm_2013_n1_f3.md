@@ -222,7 +222,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sequence by concatenating consecutive integers; units digit of 10th term and first appearance of 2013*
+*Sequência obtida pela concatenação de inteiros consecutivos; algarismo das unidades do 10º termo e primeira aparição de 2013*
 
 > Considere a sequência $1,\ 23,\ 456,\ 78910,\ 1112131415,\ \ldots$, construída com os algarismos que obtemos ao escrever os inteiros a partir do um. O primeiro termo é o primeiro inteiro positivo, o segundo termo tem os algarismos dos dois inteiros seguintes, o terceiro termo tem os algarismos dos três inteiros seguintes, e assim por diante.
 >

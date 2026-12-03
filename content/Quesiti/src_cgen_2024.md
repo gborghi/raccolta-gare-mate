@@ -162,7 +162,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Probability game with opaque boxes hiding candies; Monty-Hall-style choices, optimal strategies for Sophie and Germain over n-1 rounds*
+*Jeu de probabilités avec des boîtes opaques renfermant des bonbons ; choix de type Monty Hall, stratégies optimales pour Sophie et Germain sur n-1 tours*
 
 > ## Problème 2 : bonbons cachés
 >

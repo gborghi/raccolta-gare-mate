@@ -198,7 +198,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Overlapping squares ABCD and EFGH side 48; find highlighted intersection area*
+*Quadrados sobrepostos ABCD e EFGH, com lado 48; determine a área da interseção destacada*
 
 > Na figura abaixo, $ABCD$ e $EFGH$ são quadrados de lado $48\,\text{cm}$. Sabendo que $A$ é o ponto médio de $EF$ e $G$ é o ponto médio de $DC$, determine a área destacada em $\text{cm}^2$.
 

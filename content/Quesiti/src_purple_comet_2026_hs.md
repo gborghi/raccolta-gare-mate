@@ -122,7 +122,7 @@ level: Purple Comet High School
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Media degli ultimi quattro*
+*Average of the last four*
 
 > The mean of a list of 21 numbers is 21. The mean of the first 17 numbers in the list is 17. Find the mean of the last 4 numbers in the list.
 
@@ -330,7 +330,7 @@ level: Purple Comet High School
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Risparmi per l'auto usata*
+*Savings on used cars*
 
 > Jacob had 25% more in savings than his son Sawyer, and when they pooled their savings, they were 25% short of having the money they needed to purchase the used car they wanted. After working hard for a week, Jacob saved an additional amount, and Sawyer saved an additional amount that was 25% more than the additional amount Jacob saved. Now when they pooled their savings, they had just enough money to purchase the car. The portion of the purchase price of the car that Jacob contributed was $\frac{m}{n}$, where $m$ and $n$ are relatively prime positive integers. Find $m+n$.
 
@@ -472,7 +472,7 @@ level: Purple Comet High School
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Regione tra due cerchi e una tangente*
+*Region between two circles and a tangent*
 
 > Circles with radii 6 and 18 are externally tangent. The region bounded by the two circles and one of their common external tangents has area $m\sqrt{p}-n\pi$, where $m$, $n$, and $p$ are positive integers, and $p$ is not divisible by the square of any prime. Find $m+n+p$.
 
@@ -577,7 +577,7 @@ level: Purple Comet High School
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Tre rubinetti per la piscina*
+*Three taps for the swimming pool*
 
 > A swimming pool can be filled using any of three faucets $A$, $B$, and $C$, which when opened individually can fill the pool in 2, 3, and 6 hours, respectively. Suppose that starting when the pool is empty, faucets $A$ and $B$ are opened simultaneously, and after $k$ minutes, when the pool is partially filled, faucet $C$ is opened resulting in the pool being filled in a total of 1 hour and 3 minutes. Find $k$.
 
@@ -682,7 +682,7 @@ level: Purple Comet High School
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Più vicino al lato più lungo*
+*Closer to the longer side*
 
 > A point is randomly selected from the inside of a triangle with side lengths 17, 19, and 22. The probability that the point is closer to the longest side of the triangle than to either of the other two sides is $\frac{m}{n}$, where $m$ and $n$ are relatively prime positive integers. Find $m+n$.
 
@@ -750,7 +750,7 @@ level: Purple Comet High School
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Colorare una griglia 2×4*
+*Coloring a 2×4 grid*
 
 > Each cell of a $2\times 4$ grid is colored either red, white, blue, or yellow. Find the number of ways the cells can be colored so that no two cells that share a side have the same color, and each of the four colors is used on at least one cell, such as in the example shown below.
 
@@ -787,7 +787,7 @@ level: Purple Comet High School
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Radice complessa di una quartica*
+*Complex root of a quartic*
 
 > The equation $x^4-56x+15=0$ has a complex solution of the form $-a+i\sqrt{b}$, where $a$ and $b$ are positive integers and $i=\sqrt{-1}$. Find $a+10b$.
 
@@ -1038,7 +1038,7 @@ level: Purple Comet High School
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Cubo e sfere in una sfera*
+*Cube and spheres inside a sphere*
 
 > Inside a sphere with radius 9 is a cube with edge length 8. The four vertices of the bottom face of the cube rest against the sphere. Two smaller congruent spheres are externally tangent to each other, are both externally tangent to the top face of the cube, and are internally tangent to the larger sphere. The greatest possible radius of the smaller spheres can be written as $\sqrt{m} - n$, where $m$ and $n$ are positive integers. Find $m + n$.
 

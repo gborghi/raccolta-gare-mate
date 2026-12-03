@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Merchant sells two cars; total purchase R\$27000, gain R\$750; find individual prices*
+*O comerciante vende dois carros; custo total de aquisição R\$27000, lucro R\$750; determine os preços individuais.*
 
 > Um comerciante comprou dois carros por um total de R$ $27.000{,}00$. Vendeu o primeiro com lucro de $10\%$ e o segundo com prejuízo de $5\%$. No total ganhou R$ $750{,}00$. Os preços de compra foram, respectivamente,
 >
@@ -36,7 +36,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Il commerciante vende due auto; il costo totale d'acquisto è R\$27000, gain R\$750; determina i prezzi individuali*
+*Il commerciante vende due auto; il costo totale d'acquisto è R\$27000, guadagno R\$750; determina i prezzi individuali*
 
 > Un commerciante acquista due auto per un totale di R$\$27{,}000.00$. He sold the first one at a discount of $10\%$ and the second one at a markup of $5\%$. The overall gain was R$\$750.00$. I prezzi d'acquisto delle due auto erano rispettivamente:
 >
@@ -596,7 +596,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Square divided into 4 congruent trapezoids rearranged into square with central hole; fraction of area removed*
+*Quadrado dividido em 4 trapézios congruentes, rearranjados em um quadrado com furo central; fração da área removida*
 
 > Traçando segmentos, podemos dividir um quadrado em dois quadradinhos congruentes, quatro trapézios congruentes e dois triângulos congruentes, conforme indica o desenho abaixo, à esquerda. Eliminando algumas dessas partes, podemos montar o octógono representado à direita. Que fração da área do quadrado foi eliminada?
 >
@@ -665,7 +665,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Bar chart of company revenues; identify the true statement*
+*Gráfico de barras das receitas da empresa; identifique a afirmação verdadeira*
 
 > O gráfico abaixo mostra o faturamento mensal das empresas $A$ e $B$ no segundo semestre de $2001$.
 >
@@ -873,7 +873,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Square divided into 4 congruent trapezoids; rearranged into square with central hole; area of hole*
+*Quadrado dividido em 4 trapézios congruentes; reordenado em um quadrado com um furo central; área do furo*
 
 > Um quadrado de área $1$ foi dividido em $4$ retângulos congruentes, conforme indicado no desenho à esquerda. Em seguida, os quatro retângulos foram reagrupados de maneira a formar um quadrado, com um buraco quadrado no centro, conforme indica o desenho à direita. A área do buraco é igual a:
 >
@@ -1007,7 +1007,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triangle with angles 80° and 40°; find acute angle between bisectors of A and B*
+*Triângulo com ângulos de 80° e 40°; determine o ângulo agudo entre as bissetrizes de A e B*
 
 > Dado um triângulo $ABC$ onde $\widehat{A} = 80^\circ$ e $\widehat{C} = 40^\circ$, a medida do ângulo agudo formado pelas bissetrizes dos ângulos $\widehat{A}$ e $\widehat{B}$ é:
 >
@@ -1337,7 +1337,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*School trip to zoo; two bus companies; find minimum number of children N to prefer company 2*
+*Excursão escolar ao zoológico; duas empresas de ônibus; determine o número mínimo de crianças N que preferem a empresa 2*
 
 > Uma escola vai organizar um passeio ao zoológico. Há duas opções de transporte. A primeira opção é alugar “vans”: cada van pode levar até $6$ crianças e seu aluguel custa R$$60,00$. A segunda opção é contratar uma empresa para fazer o serviço: a empresa utiliza ônibus com capacidade para $48$ crianças e cobra R$$237,00$ mais R$$120,00$ por ônibus utilizado. A escola deve preferir a empresa que utiliza ônibus se forem ao passeio pelo menos $N$ crianças. O valor de $N$ é:
 >

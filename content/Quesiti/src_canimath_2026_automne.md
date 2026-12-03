@@ -133,7 +133,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Square from sticks of lengths 1 to n (middle school)*
+*Carré construit avec des bâtonnets de longueurs de 1 à n (collège)*
 
 > Soit $n$ un nombre entier vérifiant $n \geqslant 4$. Aline a $n$ bâtons dont les longueurs sont exactement les nombres entiers de $1$ à $n$, $1$ et $n$ inclus. Elle souhaite faire un carré, de sorte que chaque côté soit composé d'un ou plusieurs bâtons mis bout à bout, et que chaque bâton soit utilisé pour former le carré.
 >
@@ -469,7 +469,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Square from sticks of lengths 1 to n (high school)*
+*Carré construit à partir de bâtonnets de longueurs de 1 à n (lycée)*
 
 > Soit $n$ un nombre entier vérifiant $n \geqslant 4$. Aline a $n$ bâtons dont les longueurs sont exactement les nombres entiers de 1 à $n$, 1 et $n$ inclus. Elle souhaite faire un carré, de sorte que chaque côté soit composé d’un ou plusieurs bâtons mis bout à bout, et que chaque bâton soit utilisé pour former le carré.
 >
@@ -575,7 +575,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Quadrilateral with two right angles and AD + DC = 1*
+*Quadrilatère ayant deux angles droits et AD + DC = 1*
 
 > Soit $ABCD$ un quadrilatère tel que les points $D$ et $B$ ne sont pas du même côté de la droite $(AC)$ et tel que $\widehat{ADC} = \widehat{ABC} = 90^\circ$. On suppose de plus que $AB = BC$ et $AD + DC = 1$.
 >

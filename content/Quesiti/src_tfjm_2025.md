@@ -15,7 +15,7 @@ level: TFJM²
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Propagation of good mood among leprechauns on a friendship graph; a number j is realizable if good mood can spread to all leprechauns starting from one.*
+*Propagation de la bonne humeur parmi les leprechauns sur un graphe d'amitié ; un nombre j est réalisable si la bonne humeur peut se propager à tous les leprechauns à partir d'un seul.*
 
 > 1. Une bonne humeur contagieuse
 >
@@ -489,7 +489,7 @@ level: TFJM²
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Butterfly wingspans transform by halving or scaling (median/maximal selection, branching duplication); study whether sizes stay bounded or grow, and inferring the random scaling law.*
+*Les envergures des ailes de papillon se transforment par division par deux ou par mise à l'échelle (sélection médiane/maximale, duplication ramifiée) ; étudier si les tailles restent bornées ou croissent, et inférer la loi d'échelle aléatoire.*
 
 > 4. Transformation de papillons
 >
@@ -993,7 +993,7 @@ level: TFJM²
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Two-player game coloring 2n points on a circle (orange/blue); winner forms the longest monochromatic arc. Study strategies and winning probabilities versus random and skilled opponents.*
+*Jeu à deux joueurs consistant à colorier 2n points sur un cercle (orange/bleu) ; le gagnant forme l'arc monochromatique le plus long. Étudier les stratégies et les probabilités de victoire face à des adversaires aléatoires et expérimentés.*
 
 > 8. Points colorés sur un cercle
 >

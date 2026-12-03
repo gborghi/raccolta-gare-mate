@@ -46,7 +46,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Two-colored set with coprime conditions all same color*
+*Insieme bicolore con condizioni di coprimalità: tutti dello stesso colore*
 
 > Siano $n$ e $k$ numeri naturali relativamente primi dati, con $k < n$. Ogni numero nell'insieme $M = \{1, 2, \ldots, n-1\}$ è colorato di blu o di bianco. È dato che:
 > 
@@ -154,7 +154,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Prove angle OMB is right in two-circle configuration*
+*Dimostrare che l'angolo OMB è retto nella configurazione a due cerchi*
 
 > Un cerchio con centro $O$ passa per i vertici $A$ e $C$ del triangolo $ABC$ e interseca i segmenti $AB$ e $BC$ nuovamente in punti distinti $K$ e $N$, rispettivamente. I cerchi circoscritti ai triangoli $ABC$ e $KBN$ si intersecano in esattamente due punti distinti $B$ e $M$. Dimostrare che l'angolo $\angle OMB$ è un angolo retto.
 
@@ -185,7 +185,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Unique starting value keeping recurrence sequence in (0,1)*
+*Valore iniziale unico che mantiene la successione ricorrente in (0,1)*
 
 > Per ogni numero reale $x_1$, si costruisce la successione $x_1, x_2, \ldots$ ponendo
 > 

@@ -66,7 +66,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Isosceles triangle, midpoint symmetric image, find angle MDC in terms of x*
+*Triangle isocèle, image symétrique par rapport au milieu, déterminer l'angle MDC en fonction de x*
 
 > Soit $ABC$ un triangle isocèle en $A$. Soit $M$ le milieu du segment $[BC]$. Soit $D$ le symétrique du point $M$ par rapport au segment $[AC]$. On note $x$ l'angle $\widehat{BAC}$. Déterminer, en fonction de $x$, la valeur de l'angle $\widehat{MDC}$.
 
@@ -152,7 +152,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*8×8 chessboard, infernal rooks attack same-color in row and other-color in column; find maximum non-attacking placement*
+*Échiquier 8×8, les tours infernales attaquent les pièces de même couleur dans la rangée et celles de couleur opposée dans la colonne ; trouver le placement maximal sans attaque mutuelle*
 
 > On considère un échiquier de taille $8\times 8$ dont les cases sont alternativement coloriées en blanc et en noir. Une tour infernale est une pièce qui peut attaquer les cases de sa couleur situées sur sa ligne, ainsi que les cases de l'autre couleur situées sur sa colonne. Quel est le nombre maximum de tours infernales que l'on peut placer sur l'échiquier de telle sorte que deux tours infernales ne puissent jamais s'attaquer entre elles ?
 
@@ -196,7 +196,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*n has divisors a<b with n=a³+b; show n has a divisor d with a<d<b*
+*n admet des diviseurs a<b tels que n=a³+b ; montrer que n admet un diviseur d avec a<d<b*
 
 > Un entier positif $n > 8$ possède deux diviseurs positifs distincts $a$ et $b$ de telle sorte que $a < b$ et $n = a^2 + b$. Montrer que $n$ possède au moins un diviseur $d$ tel que $a < d < b$.
 
@@ -282,7 +282,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Maena writes 2021 integers per line iterating a counting rule; show she eventually repeats a line*
+*Maena écrit 2021 entiers par ligne en itérant une règle de comptage ; montrez qu'elle finit par répéter une ligne.*
 
 > Au tableau, Maena a écrit 2021 nombres entiers sur une ligne. Puis, à chaque minute, en-dessous de la dernière ligne $\ell$ qu'elle a écrite, elle écrit une nouvelle ligne $\ell'$ de 2021 nombres en respectant la règle suivante : juste en-dessous de chaque entier de la ligne $\ell$, elle écrit le nombre de fois que cet entier est présent dans la ligne $\ell$. Montrer que Maena finira nécessairement par écrire la même ligne deux fois d'affilée.
 

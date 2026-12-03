@@ -60,7 +60,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest n: any n integer-coordinate points have two with squared distance divisible by 2016*
+*Menor n: quaisquer n pontos de coordenadas inteiras têm dois cuja distância ao quadrado é divisível por 2016*
 
 > Encontre o menor $n$ tal que qualquer conjunto de $n$ pontos do plano cartesiano, todos com coordenadas inteiras, contém dois cujo quadrado da distância é um múltiplo de $2016$.
 
@@ -156,7 +156,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Max subset of {1,...,2016} with no two elements differing by 1, 2, or 6*
+*Subconjunto máximo de {1,...,2016} sem dois elementos cuja diferença seja 1, 2 ou 6*
 
 > Qual é a maior quantidade de inteiros positivos menores ou iguais a $2016$ que podemos escolher de modo que não haja dois números cuja diferença é $1$, $2$ ou $6$?
 

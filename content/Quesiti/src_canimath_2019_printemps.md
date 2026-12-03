@@ -159,7 +159,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Frogs on 10x10 grid; visible sums hit 10^1,...,10^10; find largest k*
+*Grenouilles sur une grille 10x10 ; les sommes visibles atteignent 10^1,...,10^10 ; trouver le plus grand k*
 
 > On considère une grande grille carrée de côté $10$, découpée en petits carrés de côté $1$. Deux petits carrés sont dits voisins si ils ont un côté commun. Sur chacun des petits carrés est inscrit un nombre réel positif. De plus, $5$ grenouilles se déplacent sur la grille, et peuvent recouvrir chacune un petit carré. Deux grenouilles ne recouvrent jamais le même carré. Entre deux instants, chaque grenouille saute du carré où elle se trouve vers un carré voisin.
 >
@@ -209,7 +209,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*If floor(x^2)=floor(x)^2, show floor(x^2),floor(x^3),floor(x^4) are perfect squares*
+*Si floor(x^2)=floor(x)^2, montrer que floor(x^2), floor(x^3), floor(x^4) sont des carrés parfaits.*
 
 > On rappelle (voir Exercice 1) que la partie entière $\lfloor x \rfloor$ d’un nombre réel $x$ est le plus grand entier inférieur ou égal à $x$.
 >
@@ -259,7 +259,7 @@ Se il pavimento x^2) = pavimento x^2, mostrare il pavimento x^2), il pavimento x
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Parallelogram; CP=CB; midpoints M of AP, N of CD; show BP perpendicular to MN*
+*Parallélogramme ; CP=CB ; milieux M de AP, N de CD ; montrer que BP est perpendiculaire à MN*
 
 > Soit $ABCD$ un parallélogramme, et $P$ un point à l’intérieur de $ABCD$ tel que $CP = CB$. On note $M$ et $N$ les milieux de $[AP]$ et $[CD]$. Montrer que les droites $(BP)$ et $(MN)$ sont perpendiculaires.
 
@@ -373,7 +373,7 @@ Se il pavimento x^2) = pavimento x^2, mostrare il pavimento x^2), il pavimento x
 <div class="qlang-split" data-lang="it"></div>
 
 
-*m x n griglia blu/rosso; massimizzare le righe con maggioranza blu più le colonne con maggioranza rossa*
+*griglia blu/rosso m x n; massimizzare le righe con maggioranza blu più le colonne con maggioranza rossa*
 
 > $m$ e $n$ siano interi con $m \geq 3$. In una griglia $m \times n$, ogni quadrato unitario è di colore blu o rosso. $A$ è il numero di righe in cui i quadrati blu sono in maggioranza, e $B$ il numero di colonne in cui i quadrati rossi sono in maggioranza.
 > 

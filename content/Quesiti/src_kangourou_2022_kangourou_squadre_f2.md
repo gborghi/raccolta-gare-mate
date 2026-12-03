@@ -364,7 +364,7 @@ level: squadre
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Massimo numero 4 cifre per 17 quadrato perfetto*
+*Massimo numero di 4 cifre per 17 quadrato perfetto*
 
 > Quadrato perfetto 
 > Qual è il più grande numero di quattro cifre che, moltiplicato per 17, dà come 

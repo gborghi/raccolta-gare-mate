@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest possible difference between two 3-distinct-digit naturals: larger all-even digits, smaller all-odd digits*
+*Menor diferença possível entre dois números naturais de 3 algarismos distintos: o maior tem todos os algarismos pares, o menor tem todos os algarismos ímpares*
 
 > Considere dois números naturais, cada um deles com três algarismos diferentes. O maior deles só tem algarismos pares e o menor só tem algarismos ímpares. O menor valor possível para a diferença entre eles é:
 >
@@ -125,7 +125,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*First three-digit number in the sequence 1, 6, 11, … (step 5)*
+*Primeiro número de três algarismos na sequência 1, 6, 11, … (passo 5)*
 
 > Joana escreve a seqüência de números naturais $1, 6, 11, \ldots$, onde cada número, com exceção do primeiro, é igual ao anterior mais cinco. Joana pára quando encontra o primeiro número de três algarismos. Esse número é:
 >
@@ -284,7 +284,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Litres of water evaporated dehydrating 100 kg of pears from 90% to 60% water*
+*Litros de água evaporados na desidratação de 100 kg de peras, reduzindo o teor de água de 90% para 60%*
 
 > Uma pera tem cerca de $90\%$ de água e $10\%$ de matéria sólida. Um produtor coloca $100$ quilogramas de pera para desidratar até o ponto em que a água represente $60\%$ da massa total. Quantos litros de água serão evaporados? (lembre-se: $1$ litro de água tem massa de $1$ quilograma).
 >
@@ -394,7 +394,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Occurrences of the group '89' in the string of integers 1..1000 written consecutively*
+*Ocorrências do grupo '89' na sequência de inteiros de 1 a 1000 escrita consecutivamente*
 
 > Os números inteiros positivos de $1$ a $1000$ são escritos lado a lado, em ordem crescente, formando a seqüência $123456789101112131415\ldots9991000$. Nesta seqüência, quantas vezes aparece o grupo “$89$”?
 >
@@ -447,7 +447,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum minutes for a locksmith to form a 30-link chain from ten 3-link pieces*
+*Mínimo de minutos para um serralheiro formar uma corrente de 30 elos a partir de dez peças de 3 elos cada*
 
 > Um serralheiro tem $10$ pedaços de $3$ elos de ferro cada um, mostrados abaixo. Ele quer fazer uma única corrente de $30$ elos. Para abrir e depois soldar um elo o serralheiro leva $5$ minutos. Quantos minutos no mínimo ele levará para fazer a corrente?
 >
@@ -567,7 +567,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Express the price of a dozen oranges plus a dozen bananas in watermelons*
+*Expresse o preço de uma dúzia de laranjas mais uma dúzia de bananas em melancias.*
 
 > $2$ melancias custam o mesmo que $9$ laranjas mais $6$ bananas; além disso, meia dúzia de bananas custa a metade de uma melancia. Portanto, o preço pago por uma dúzia de laranjas e uma dúzia de bananas é igual ao preço de:
 >
@@ -932,7 +932,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sum of all numbers from 1 to 999 in which the digit 1 appears exactly twice*
+*Soma de todos os números de 1 a 999 nos quais o dígito 1 aparece exatamente duas vezes*
 
 > São escritos todos os números de $1$ a $999$ nos quais o algarismo $1$ aparece exatamente $2$ vezes (tais como, $11$, $121$, $411$, etc). A soma de todos estes números é:
 >
@@ -1038,7 +1038,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*White tiles needed for a square-mosaic sequence using 80 black surrounding tiles*
+*Ladrilhos brancos necessários para uma sequência de mosaico quadrado usando 80 ladrilhos pretos de contorno*
 
 > Com azulejos quadrados brancos e pretos todos do mesmo tamanho, construímos os seguintes mosaicos. A regra para se construir estes mosaicos é a seguinte: inicialmente formamos um quadrado com $1$ azulejo branco cercado por azulejos pretos; e em seguida, outro quadrado, este com $4$ azulejos brancos, também cercado por azulejos pretos; e assim sucessivamente. Com $80$ azulejos pretos, quantos azulejos brancos serão necessários para se fazer uma seqüência de mosaicos como esta?
 >

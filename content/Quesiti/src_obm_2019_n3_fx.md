@@ -105,7 +105,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all functions on positive reals satisfying f(xy+f(x))=f(f(x)f(y))+x*
+*Encontre todas as funções definidas nos reais positivos que satisfazem f(xy+f(x))=f(f(x)f(y))+x*
 
 > Seja $\mathbb{R}_{>0}$ o conjunto dos números reais positivos. Determine todas as funções $f : \mathbb{R}_{>0} \to \mathbb{R}_{>0}$ tais que
 > $$f(xy + f(x)) = f(f(x)f(y)) + x$$
@@ -261,7 +261,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Star pentagon circumcircle intersections yield five concurrent lines*
+*As interseções da circunferência circunscrita do pentágono estrelado geram cinco retas concorrentes.*
 
 > Seja $A_1A_2A_3A_4A_5$ um pentágono convexo inscritível com $\angle A_i + \angle A_{i+1} > 180^\circ$ para $i = 1, 2, 3, 4, 5$, (índices módulo 5 em todo o problema). Defina $B_i$ como a interseção das retas $A_{i-1}A_i$ e $A_{i+1}A_{i+2}$, formando uma estrela. Os circuncírculos dos triângulos $A_{i-1}B_{i-1}A_i$ e $A_iB_iA_{i+1}$ se cortam novamente em $C_i \neq A_i$, e os circuncírculos dos triângulos $B_{i-1}A_iB_i$ e $B_iA_{i+1}B_{i+1}$ se cortam novamente em $D_i \neq B_i$. Prove que as dez retas $A_iC_i$, $B_iD_i$, $i = 1, 2, 3, 4, 5$, têm um ponto em comum.
 

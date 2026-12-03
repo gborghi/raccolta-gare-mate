@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Cards needed to build a 5-tier house of cards given tiers 1,2,3 use 2,7,15 cards*
+*Cartas necessárias para construir uma casa de cartas de 5 andares, sabendo que os andares 1, 2 e 3 usam 2, 7 e 15 cartas.*
 
 > A figura ao lado mostra castelos de cartas de $1$, $2$ e $3$ andares. Para montar esses castelos, foram usadas $2$, $7$ e $15$ cartas, respectivamente. Quantas cartas serão necessárias para montar um castelo de $5$ andares?
 
@@ -64,7 +64,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*6th grade class: of every 11 students 4 are girls and there are 15 more boys than girls; total students*
+*Turma do 6º ano: a cada 11 alunos, 4 são meninas, e há 15 meninos a mais que meninas; total de alunos*
 
 > Numa classe do 6º ano, de cada $11$ estudantes, $4$ são meninas. Se há $15$ meninos a mais que meninas, quantos alunos há na classe?
 
@@ -127,9 +127,9 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Partendo da una tabella delle presenze su 5 giorni, in cui ogni studente ha saltato esattamente 2 giorni, determina quale percentuale del totale delle assenze è caduta nel giorno con la minore affluenza*
+*Starting from an attendance table spanning 5 days, in which each student missed exactly 2 days, determine what percentage of the total number of absences occurred on the day with the lowest attendance.*
 
-> In un corso della durata di cinque giorni, la presenza degli studenti è stata registrata nella tabella sottostante:
+> In a five-day course, student attendance was recorded in the table below:
 >
 > | Day of class | 1st day | 2nd day | 3rd day | 4th day | 5th day |
 > |---|---|---|---|---|---|
@@ -373,7 +373,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Three-digit A times two-digit B; reversing B's digits gives a result 2034 larger; find A when B's digits are consecutive / non-consecutive*
+*A, um número de três algarismos, vezes B, um número de dois algarismos; ao inverter os algarismos de B, obtém-se um resultado 2034 maior; determine A quando os algarismos de B são consecutivos / não consecutivos*
 
 > Esmeralda ia multiplicar um número $A$ de três algarismos por outro número $B$ de dois algarismos, mas na hora de multiplicar inverteu a ordem dos dígitos de $B$ e obteve um resultado $2034$ unidades maior.
 >

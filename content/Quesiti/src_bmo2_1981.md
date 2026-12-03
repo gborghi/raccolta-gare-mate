@@ -178,7 +178,7 @@ level: BMO Round 2
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Ciascun $u_n$ è un intero*
+*Ogni $u_n$ è un numero intero*
 
 > La successione $\{u_n\}$ di numeri reali è definita per $n \ge 0$ da
 > $$u_0 = 2, \quad u_1 = 5$$

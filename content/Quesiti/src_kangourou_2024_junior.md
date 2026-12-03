@@ -1218,7 +1218,7 @@ level: kangourou
 
 *Quale affermazione Carlo non puo aver fatto (verita a giorni alterni)*
 
-> A giorni alterni, Carlo dice la verità o mente per l’intera giornata. In un certo gior­
+> A giorni alterni, Carlo dice la verità o mente per l’intera giornata. In un certo gior-
 > no, Carlo ha fatto esattamente quattro delle seguenti affermazioni. 
 > Quale non può avere fatto in quel giorno?
 > 	

@@ -61,7 +61,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Eight-team round-robin: prove a chain A>B,C,D; B>C,D; C>D exists; ask about seven teams*
+*Tournoi toutes rondes à huit équipes : prouver qu'il existe une chaîne A>B,C,D ; B>C,D ; C>D ; poser la question pour sept équipes*
 
 > Huit équipes participent à un tournoi. Chaque équipe joue une et une seule fois contre chacune des autres équipes, et il n'y a pas de match nul.
 >
@@ -173,7 +173,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Equilateral triangular billiard table: ball from A toward P returns to hole A after seven reflections*
+*Table de billard triangulaire équilatérale : la bille, partant de A en direction de P, revient dans la trou A après sept réflexions.*
 
 > Soit $ABC$ une table de billard triangulaire, munie de rebords élastiques* et de trous aux sommets $A$, $B$, $C$ du triangle, dont les dimensions vérifient : $AB = BC = CA = 200$ cm. Soit $P$ le point du côté $BC$ tel que $BP = 160$ cm, $PC = 40$ cm. Un joueur fait rouler une boule de $A$ vers $P$. Démontrer qu'après sept réflexions sur les côtés du triangle, la boule tombe dans le trou $A$.
 >

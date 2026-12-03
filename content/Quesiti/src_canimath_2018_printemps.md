@@ -201,7 +201,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Two points on semicircle of diameter AD with AB=BC=1, find CD*
+*Deux points sur un demi-cercle de diamètre AD, avec AB=BC=1, trouver CD*
 
 > Sur un demi-cercle de diamètre $[AD]$, on place deux points $B$ et $C$ tels que $AB = BC = 1$. On suppose que $AD = 3$. Calculer la longueur $CD$.
 
@@ -302,7 +302,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Trapezoid ABCD, diagonals meet at E, line through E parallel to AB meets AD at F, show angle BFC=90*
+*Trapèze ABCD, les diagonales se coupent en E, la droite passant par E et parallèle à AB coupe AD en F, montrer que l'angle BFC = 90°*
 
 > Soit $ABCD$ un trapèze avec $(AB)$ et $(CD)$ parallèles, tel que $AB + CD = AD$. Les diagonales $(AC)$ et $(BD)$ se coupent en un point $E$. La droite passant par $E$ et parallèle à $(AB)$ coupe $(AD)$ en un point $F$. Montrer que $\widehat{BFC} = 90^\circ$.
 

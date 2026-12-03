@@ -288,7 +288,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*New coating reflects 1/10 of light reflected by black paint; find % absorbed*
+*O novo revestimento reflete 1/10 da luz refletida pela tinta preta; determine o % absorvido.*
 
 > Tintas pretas opacas absorvem 97% da luz, refletindo o restante. Cientistas desenvolveram uma nova cobertura superpreta que é “dez vezes mais preta” que tintas pretas opacas, querendo dizer que ela reflete $1/10$ da luz refletida pelas tintas pretas opacas. Que porcentagem de luz a nova cobertura absorve?
 >
@@ -693,7 +693,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*System with integer and fractional parts; find x-y+z*
+*Sistema com partes inteira e fracionária; ache x-y+z*
 
 > Todo número real $a$ pode ser escrito de forma única como $a = \lfloor a \rfloor + \{a\}$, em que $\lfloor a \rfloor$ é inteiro e $0 \le \{a\} < 1$. Chamamos $\lfloor a \rfloor$ a parte inteira de $a$ e $\{a\}$ a parte fracionária de $a$.
 >
@@ -864,7 +864,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triangle ABC with altitude AD, AB=DC=1; maximum area*
+*Triângulo ABC com altura AD, AB=DC=1; área máxima*
 
 > No triângulo $ABC$, $AD$ é a altura relativa ao lado $BC$. Se $AB = DC = 1$, assinale a alternativa que corresponde à área máxima do triângulo $ABC$.
 >
@@ -976,7 +976,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*System a^2-ab=1, b^2-bc=1, c^2-ca=1; find abc(a+b+c)*
+*Sistema a^2-ab=1, b^2-bc=1, c^2-ca=1; determine abc(a+b+c)*
 
 > Sejam $a$, $b$ e $c$ números tais que
 > $$a^2 - ab = 1$$
@@ -1261,7 +1261,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ball on 3x6 table bounces twice and falls in S; distance from P on side PQ*
+*A bola, numa mesa 3x6, quica duas vezes e cai em S; distância a partir de P no lado PQ*
 
 > Uma mesa de bilhar tem dimensões de $3$ metros por $6$ metros e tem caçapas nos seus quatro cantos $P$, $Q$, $R$ e $S$. Quando uma bola bate na borda da mesa, sua trajetória forma um ângulo igual ao que a trajetória anterior formava.
 >
@@ -1324,7 +1324,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Three-digit numbers abc with b=a^2+c^2; difference of largest and smallest*
+*Números de três algarismos abc com b=a^2+c^2; diferença entre o maior e o menor*
 
 > Considere todos os números $abc$ de três algarismos onde $b = a^2 + c^2$ e $a \neq 0$. A diferença entre o maior e o menor destes números é um número:
 >
@@ -1377,7 +1377,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Recurrence a_{n+1}=2×digitsum(a_n)+1, a_1=1; find a_31+...+a_35*
+*Recorrência a_{n+1}=2×digitsum(a_n)+1, a_1=1; encontre a_31+...+a_35*
 
 > Seja $\{a_n\}$ uma seqüência na qual cada termo é definido como o dobro da soma dos algarismos do termo anterior, mais uma unidade. Por exemplo, se $a_n = 234$, então $a_{n+1} = 2(2 + 3 + 4) + 1$.
 >

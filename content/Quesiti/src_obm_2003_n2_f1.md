@@ -191,7 +191,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Calculator keys A (2x+1) and B (3x-1) from 5; largest two-digit number*
+*Teclas da calculadora A (2x+1) e B (3x-1) a partir de 5; maior número de dois algarismos*
 
 > Uma certa máquina tem um visor, onde aparece um número inteiro $x$, e duas teclas A e B. Quando se aperta a tecla A o número do visor é substituído por $2x + 1$. Quando se aperta a tecla B o número do visor é substituído por $3x - 1$.
 >
@@ -458,7 +458,7 @@ $$\begin{array}{|c|c|c|}\hline & 14 & x \\ \hline 26 & & 13 \\ \hline & & \\\hli
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find x: multiply by 2, add 1, multiply by 3, subtract 5 gives 220*
+*Encontre x: multiplique por 2, some 1, multiplique por 3, subtraia 5, resulta em 220*
 
 > Considere um número inteiro $x$ e faça com ele as seguintes operações sucessivas: multiplique por $2$, some $1$, multiplique por $3$ e subtraia $5$. Se o resultado foi $220$, o valor de $x$ é:
 >
@@ -588,7 +588,7 @@ $$\begin{array}{|c|c|c|}\hline & 14 & x \\ \hline 26 & & 13 \\ \hline & & \\\hli
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Oscillating sequence 1,2,3,4,5,3,2 with period 7; term 2003*
+*Sequência oscilante 1,2,3,4,5,3,2 com período 7; termo 2003*
 
 > Considere a seqüência oscilante: $1, 2, 3, 4, 5, 4, 3, 2, 1, 2, 3, 4, 5, 4, 3, 2, 1, 2, 3, 4, \ldots$
 >
@@ -718,7 +718,7 @@ $$\begin{array}{|c|c|c|}\hline & 14 & x \\ \hline 26 & & 13 \\ \hline & & \\\hli
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Self-describing sequence: which candidate fails*
+*Sequência autodescritiva: qual candidato falha*
 
 > A seqüência “22” descreve a si mesma, pois ela é formada por exatamente dois 2. Analogamente, a seqüência “31 12 33 15” descreve a si mesma, pois é formada por exatamente três 1, um 2, três 3 e um 5. Qual das seguintes seqüências não descreve a si mesma?
 >
@@ -776,7 +776,7 @@ $$\begin{array}{|c|c|c|}\hline & 14 & x \\ \hline 26 & & 13 \\ \hline & & \\\hli
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Domino set 0–8: how many pieces contain the most common face value*
+*Conjunto de dominós 0–8: quantas peças contêm o valor da face mais comum?*
 
 > O dominó mais conhecido tem como maior peça o duplo 6. Neste dominó são empregadas 28 peças diferentes. Quantas peças tem o dominó cuja maior peça é o duplo 8?
 >
@@ -834,7 +834,7 @@ $$\begin{array}{|c|c|c|}\hline & 14 & x \\ \hline 26 & & 13 \\ \hline & & \\\hli
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sequence a_n = (n+2)^2 - (n+3); find index of first non-prime term*
+*Sequência a_n = (n+2)^2 - (n+3); encontre o índice do primeiro termo não primo*
 
 > Os quadrados dos números naturais maiores do que 2, subtraídos de seus sucessores, formam a seqüência 5, 11, 19, ... . O primeiro elemento dessa seqüência que não é um número primo é o:
 >
@@ -1438,7 +1438,7 @@ $$\begin{array}{|c|c|c|c|}\hline 1 & 2 & 1 & 1 \\\hline 0 & 2 & 1 & 2 \\\hline 2
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Si cerca il massimo numero di domande a metà intervallo per trovare un dispari sotto 100*
+*Procura-se o número máximo de perguntas no meio do intervalo para encontrar um ímpar menor que 100.*
 
 > Carlinhos pensa un intero positivo dispari minore di 100. Pedrinho indovina così: a ogni passo sceglie il valore di mezzo dell'intervallo rimasto e chiede se il numero di Carlinhos è maggiore o minore di quel valore. Pedrinho sceglie sempre il mezzo tra i dispari rimasti. Qual è il massimo numero di domande che gli servono per essere sicuro di trovare il numero?
 >
@@ -1478,7 +1478,7 @@ $$\begin{array}{|c|c|c|c|}\hline 1 & 2 & 1 & 1 \\\hline 0 & 2 & 1 & 2 \\\hline 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of triangle BFG formed inside equilateral triangle ABC with side 1*
+*Área do triângulo BFG formado no interior do triângulo equilátero ABC, de lado 1*
 
 > A figura a seguir mostra um quadrado $ABCD$ e um triângulo eqüilátero $BEF$, ambos com lado de medida $1$ cm. Os pontos $A$, $B$ e $E$ são colineares, assim como os pontos $A$, $G$ e $F$.
 >
@@ -1542,7 +1542,7 @@ $$\begin{array}{|c|c|c|c|}\hline 1 & 2 & 1 & 1 \\\hline 0 & 2 & 1 & 2 \\\hline 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Right triangle ABC; BD=8, EC=9; find angle DAE*
+*Triângulo retângulo ABC; BD=8, EC=9; determine o ângulo DAE*
 
 > No triângulo $ABC$, $AB = 20$, $AC = 21$ e $BC = 29$. Os pontos $D$ e $E$ sobre o lado $BC$ são tais que $BD = 8$ e $EC = 9$. A medida do ângulo $D\hat{A}E$, em graus, é igual a:
 >

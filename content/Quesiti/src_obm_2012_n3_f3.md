@@ -252,7 +252,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all surjective functions f: R+ → R+ satisfying a functional equation*
+*Encontre todas as funções sobrejetivas f: R+ → R+ que satisfazem uma equação funcional*
 
 > Encontre todas as funções sobrejetoras $f$ dos reais positivos nos reais positivos tais que
 > $$2x \cdot f(f(x)) = (f(f(x)) + x) \cdot f(x)$$

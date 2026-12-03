@@ -218,7 +218,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triângulo inscrito numa circunferência; perpendiculares traçadas de P, sobre o arco AB, a BO e AO; prove um triângulo isósceles e uma relação de produto*
+*Triângulo inscrito numa circunferência; perpendiculares traçadas a partir de P, sobre o arco AB, a BO e AO; prove um triângulo isósceles e uma relação de produto*
 
 > Seja $ABC$ um triângulo inscrito em uma circunferência de centro $O$ e $P$ um ponto sobre o arco $AB$ que não contém $C$. A perpendicular traçada por $P$ à reta $BO$ intersecta $AB$ em $S$ e $BC$ em $T$. A perpendicular traçada por $P$ a $AO$ intersecta $AB$ em $Q$ e $AC$ em $R$.
 >

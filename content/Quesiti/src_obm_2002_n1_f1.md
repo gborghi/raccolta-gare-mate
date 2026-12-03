@@ -137,7 +137,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Balance scale with lead balls and light bags of small balls*
+*Balança de pratos com esferas de chumbo e sacos leves de esferas pequenas*
 
 > Na balança a seguir temos pesadas bolas de chumbo, todas iguais, e leves saquinhos de plástico, todos com a mesma quantidade de bolinhas, iguais às que estão fora dos mesmos. Quantas bolinhas há em cada saquinho?
 >
@@ -322,7 +322,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Monthly production from sales split among three shops*
+*Produção mensal proveniente das vendas, dividida entre três lojas*
 
 > Toda a produção mensal de latas de refrigerante de uma certa fábrica foi vendida a três lojas. Para a loja A, foi vendida metade da produção; para a loja B, foram vendidos $\dfrac{2}{5}$ da produção e para a loja C, foram vendidas $2500$ unidades. Qual foi a produção mensal dessa fábrica?
 >
@@ -510,7 +510,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Nature of the difference of squares of two consecutive integers*
+*Natureza da diferença dos quadrados de dois inteiros consecutivos*
 
 > A diferença entre os quadrados de dois números inteiros positivos consecutivos é sempre:
 >
@@ -746,7 +746,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Confronta il costo del viaggio in auto (benzina più pedaggi) con quello dell'autobus*
+*Compare the cost of the car trip (gasoline plus tolls) with that of the bus.*
 
 > Patricia lives in Sao Paulo and wants to visit Rio de Janeiro on a prolonged holiday. The trip there and back, by car, is $800$ km, and Patricia is sure that with the car she will spend on fuel, doing $12$ kilometers with one litre of gasoline. The litre of gasoline costs, on average, R\$$1{,}60$. She figures the car will run about $900$ kilometers and she will pay $48$ reais of toll. Going by car she will spend on these expenses; but as friends who already went by car for the same trip told her of their expenses, this way, going by car instead of by bus, Patricia will:
 >
@@ -792,7 +792,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum number of children to prefer the bus company option*
+*Número mínimo de crianças que devem preferir a opção da empresa de ônibus*
 
 > Uma escola vai organizar um passeio ao zoológico. Há duas opções de transporte. A primeira opção é alugar "vans": cada van pode levar até $6$ crianças e seu aluguel custa R\$$60{,}00$. A segunda opção é contratar uma empresa para fazer o serviço: a empresa usa ônibus com capacidade para $48$ crianças e cobra R\$$237{,}00$, mais R\$$120{,}00$ por ônibus utilizado. A escola deve preferir a empresa de ônibus se forem ao passeio pelo menos $N$ crianças. O valor de $N$ é:
 >
@@ -811,7 +811,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Numero minimo di bambini per preferire l'opzione dell'azienda di autobus*
+*Minimum number of children to prefer the bus company option*
 
 > A school is going to organize an excursion to the zoo. There are two options of transport. The first option is to rent "vans": each van can carry $8$ children and its rental costs R\$$60{,}00$. The second option is to contract a company that does the service: the company hires buses with capacity for $48$ children and charges R\$$237{,}00$, plus R\$$120{,}00$ per bus used. The school is going to prefer the bus company if there are at least $N$ children. The value of $N$ is:
 >
@@ -851,7 +851,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum possible sum of a million naturals whose product is one million*
+*Soma máxima possível de um milhão de números naturais cujo produto é um milhão*
 
 > O produto de um milhão de números naturais, não necessariamente distintos, é igual a um milhão. Qual é o maior valor possível para a soma desses números?
 >
@@ -910,7 +910,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ball bouncing on a 5x7 rectangular billiard table along the bisector*
+*Bola quicando em uma mesa de bilhar retangular 5x7 ao longo da bissetriz*
 
 > Se você tiver uma mesa de bilhar retangular cuja razão entre a largura e o comprimento seja $5/7$ e bater em uma bola que está em um canto, de modo que ela saia na direção da bissetriz do ângulo desse canto, quantas vezes ela baterá nos lados antes de bater em um dos cantos?
 >
@@ -969,7 +969,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Fraction of larger circle's area covered by the black region*
+*Fração da área do círculo maior coberta pela região preta*
 
 > Na malha quadriculada a seguir, todas as circunferências têm centro em $M$. Então pode-se concluir que a área preta é:
 >

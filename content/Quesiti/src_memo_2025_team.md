@@ -183,7 +183,7 @@ level: MEMO gara a squadre
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Parallelogramma e simmetrico rispetto a una tangente*
+*The parallelogram is symmetric with respect to a tangent.*
 
 > Let $ABC$ be an acute triangle with $AB<AC$. Denote by $D$ the foot of the perpendicular from $A$ to $BC$. Let $E$ be the point such that $ABEC$ is a parallelogram. Let $M$ be a point inside triangle $ABC$ such that $MB=MC$. Let $F$ be the reflection of point $D$ across the tangent to the circumcircle of triangle $ADM$ at point $M$. Prove that $AF=DE$.
 
@@ -218,7 +218,7 @@ level: MEMO gara a squadre
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Rette RF e SE che si incontrano su ω*
+*Correct RF and SE that meet on ω*
 
 > Let $ABC$ be an acute triangle with an interior point $D$ such that $\angle BDC=180°-\angle BAC$. The lines $BD$ and $AC$ intersect at the point $E$, and the lines $CD$ and $AB$ intersect at the point $F$. The points $P\ne E$ and $Q\ne F$ lie on the line $EF$ so that $BP=BE$ and $CQ=CF$. Assume that the segments $AP$ and $AQ$ intersect the circumcircle $\omega$ of $ABC$ at the points $R\ne A$ and $S\ne A$, respectively. Prove that the lines $RF$ and $SE$ intersect on $\omega$.
 

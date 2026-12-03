@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Order of cars arriving in a race from clues*
+*Ordem dos carros que chegam numa corrida a partir de pistas*
 
 > Juquinha e seus amigos organizaram uma corrida com seus carrinhos. O carrinho branco (B) chegou antes do vermelho (V) e do marrom (M). O carrinho azul (A) chegou depois do marrom e antes do vermelho. Qual foi a ordem de chegada dos carrinhos?
 >
@@ -206,7 +206,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Possible date of Marta's birthday given Mother's Day constraint*
+*Data possível do aniversário da Marta, dada a restrição do Dia das Mães*
 
 > João é um homem muito esperto e decidiu comemorar de uma só vez o dia das mães e o aniversário da sua esposa Marta. Sabendo que em certo ano as datas coincidiram e que o dia das mães é comemorado no segundo domingo do mês de maio, qual das opções representa um possível dia para o aniversário de Marta?
 >
@@ -381,7 +381,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Election runoff winner from vote-transfer percentages in a table*
+*Vencedor do segundo turno eleitoral a partir das porcentagens de transferência de votos em uma tabela*
 
 > Na tabela abaixo, vemos uma parte dos resultados das eleições num certo país, na qual os porcentuais se referem ao número total de eleitores.
 >
@@ -467,7 +467,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sum of squares of vowel and consonant counts in the correct answer*
+*Soma dos quadrados dos números de vogais e consoantes na resposta correta*
 
 > Qual é a soma dos quadrados das quantidades de vogais e consoantes da resposta correta? Não conte as letras A, B, C, D, E das alternativas.
 >
@@ -524,7 +524,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Length GC in figure with equilateral triangle and trisected segment*
+*Comprimento GC na figura com triângulo equilátero e segmento trissecionado*
 
 > Na figura ao lado, as retas $CD$ e $AB$ são paralelas. Se $ABC$ é um triângulo equilátero, $DG=GF=FE$ e $AB=12$, determine o comprimento de $GC$.
 >
@@ -757,7 +757,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Price of cinema entrance from a shared-payment situation*
+*Preço da entrada no cinema em uma situação de pagamento compartilhado*
 
 > Carlos e seus dois amigos, Danilo e Edson, foram ao cinema. Carlos pagou a entrada de todos, Danilo pagou a pipoca e o suco para todos e Edson pagou o estacionamento do carro. Para acertar as contas de forma que cada um tenha pago o mesmo, Danilo e Edson pagaram R$ 8,00 e R$ 14,00, respectivamente, para Carlos, pois a despesa total de cada um foi de R$ 32,00. Qual era o preço da entrada no cinema?
 >
@@ -929,7 +929,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find x = CP making two gray regions equal in a two-squares figure*
+*Encontre x = CP de modo que duas regiões cinzentas fiquem iguais numa figura de dois quadrados*
 
 > Na figura, os quadrados $ABGH$ e $CDEF$ têm lados de medidas 4 e 6 cm, respectivamente. O ponto $P$ pertence à reta contendo os pontos $B$, $C$, $G$, e $F$, sendo $C$ o ponto médio do lado $BG$. A semirreta $AP$ divide a figura formada pelos dois quadrados em duas regiões, uma branca e uma cinza. Para que essas duas regiões tenham áreas iguais, qual deve ser o valor de $x=CP$?
 >
@@ -1397,7 +1397,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Time for Jade to walk from secretariat to Botanical Garden*
+*É hora de Jade caminhar da secretaria até o Jardim Botânico*
 
 > Esmeralda e Jade saíram da secretaria da OBM e foram para o Jardim Botânico. As duas saíram ao mesmo tempo, Esmeralda de bicicleta e Jade caminhando. A velocidade de Esmeralda é o quádruplo da velocidade de Jade, e as duas velocidades são constantes. Esmeralda chegou ao Jardim Botânico, esperou 5 minutos e depois voltou pelo mesmo caminho, encontrando Jade indo, bem na metade do caminho. Quanto tempo demora a caminhada de Jade da secretaria até o Jardim Botânico?
 >

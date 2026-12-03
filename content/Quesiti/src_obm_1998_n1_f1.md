@@ -145,7 +145,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Recover input number from a sequence of operations*
+*Recupere o número de entrada a partir de uma sequência de operações*
 
 > Renata digitou um número em sua calculadora, multiplicou-o por $3$, somou $12$, dividiu o resultado por $7$ e obteve o número $15$. O número digitado foi:
 >
@@ -616,7 +616,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area per family after dividing a rectangular farm among 200 families*
+*Área por família após a divisão de uma fazenda retangular entre 200 famílias*
 
 > Uma fazenda retangular que possui $10\,\text{km}$ de largura por $20\,\text{km}$ de comprimento foi desapropriada para reforma agrária. Se a fazenda deve ser dividida para $200$ famílias de modo que todas as famílias recebam a mesma área, então cada família deve receber:
 >
@@ -678,7 +678,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Compute parking fee for a given time interval*
+*Calcule a taxa de estacionamento para um intervalo de tempo dado*
 
 > Um estacionamento para carros cobra $1$ real pela primeira hora e $75$ centavos a cada hora ou fração de hora seguinte. André estacionou seu carro às 11h 20min e saiu às 15h 40min. Quantos reais ele deve pagar pelo estacionamento?
 >
@@ -1069,7 +1069,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find minimum remainder after distributing marbles to 10 children in arithmetic sequence*
+*Encontre o resto mínimo após distribuir bolinhas de gude para 10 crianças em progressão aritmética*
 
 > João quer desfazer-se de sua coleção de $1.000$ bolinhas. Para tanto escolhe dez garotos da rua onde mora. Dá ao primeiro garoto $x$ bolinhas, ao segundo $x + 1$ bolinhas. Assim faz até chegar ao décimo garoto. Sempre dá uma bolinha a mais para o próximo garoto. No final, João ainda fica com um resto de bolinhas. Sendo $x$ o número que deixa João com o menor resto possível, $x$ é igual a:
 >
@@ -1134,7 +1134,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Deduce maximum number of cars from total legs and wheels on planet Z*
+*Deduza o número máximo de carros a partir do total de pernas e rodas no planeta Z*
 
 > No planeta Z todos os habitantes possuem $3$ pernas e cada carro possui $5$ rodas. Em uma pequena cidade desse planeta, existem ao todo $97$ pernas e rodas. Então podemos afirmar:
 >

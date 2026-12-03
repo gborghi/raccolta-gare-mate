@@ -275,7 +275,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Probability each colored urn receives exactly its own colored balls*
+*Probabilidade de cada urna colorida receber exatamente as suas próprias bolas coloridas*
 
 > Cada uma de $2014$ bolas é pintada de azul, verde ou amarelo e é colocada aleatoriamente em uma de três urnas, uma azul, outra verde e a terceira amarela. Qual é a probabilidade de que cada urna contenha exatamente as bolas com a sua respectiva cor?
 >
@@ -324,7 +324,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Five-digit number xy26z divisible by 8, 9 and 11; find x*
+*Número de cinco algarismos xy26z divisível por 8, 9 e 11; determine x*
 
 > O número de $5$ dígitos $\overline{xy26z}$, em que cada uma das letras representa um dígito, é divisível por $8$, $9$ e $11$. Qual o valor de $x$?
 >
@@ -479,7 +479,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Date today under Julian calendar given Gregorian reform of October 1582*
+*Data de hoje no calendário juliano, dada a reforma gregoriana de outubro de 1582*
 
 > Em Portugal, o dia $4$ de outubro de $1582$ foi o último dia do calendário juliano, que foi substituído pelo calendário adotado atualmente, o calendário gregoriano. O dia seguinte foi definido como $15$ de outubro de $1582$, ou seja, não houve os dias $5$ a $14$ de outubro de $1582$. A única diferença entre os calendários é que, no calendário juliano, todos os anos múltiplos de $4$ eram bissextos; no calendário gregoriano, os anos que são múltiplos de $100$, mas não de $400$, não são bissextos. Assim, $1900$ seria um ano bissexto no calendário juliano, mas não no calendário gregoriano. Que dia seria hoje, $3$ de junho de $2014$, se não tivéssemos mudado de calendário?
 >
@@ -528,7 +528,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count triangular trimino pieces with non-decreasing clockwise vertex labels 0-5*
+*Conte as peças de trimino triangular com rótulos dos vértices 0-5 em ordem não decrescente no sentido horário*
 
 > O jogo de triminó simplificado é composto por peças na forma de triângulo em que cada um dos vértices possui um número de $0$ a $5$. Sabe-se que para qualquer peça do triminó simplificado quando se coloca o menor dos números no vértice superior os números estão em ordem crescente no sentido horário, ou seja, a peça faz parte do triminó simplificado quando $X \le Y \le Z$. Por exemplo, das quatro peças a seguir, três primeiras peças fazem parte do jogo, mas a quarta não. Existem quantas peças em um jogo de triminó simplificado?
 >
@@ -630,7 +630,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Angle x in a circle figure with two isosceles triangles and parallel chords*
+*Ângulo x em uma figura circular com dois triângulos isósceles e cordas paralelas*
 
 > Considere a figura ao lado, onde os pontos de $A$ até $I$ estão sobre uma circunferência. Sabe-se que os triângulos $ABC$ e $GHI$ são isósceles, que $AB$, $CD$, $EF$ e $GH$ são segmentos paralelos e que $BC$, $DE$, $FG$ e $HI$ são segmentos paralelos. Qual a medida do ângulo $x$ em graus?
 >
@@ -789,7 +789,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of APC given area of APB and P on internal bisector from A*
+*Área de APC, dada a área de APB e P na bissetriz interna a partir de A*
 
 > No triângulo $ABC$, $AC = 5$ e $AB = 6$. Seja $P$ um ponto sobre a bissetriz interna do ângulo $B\hat{A}C$. Se a área de $APB$ é $\dfrac{3}{2}$, a área de $APC$ é:
 >
@@ -1188,7 +1188,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Length of AD for two isosceles right triangles whose hypotenuse-lines cross at 30 degrees*
+*Comprimento de AD para dois triângulos isósceles retângulos cujas hipotenusas se cruzam em 30 graus*
 
 > Na figura, $ABC$ e $DEF$ são triângulos retângulos isósceles com hipotenusas $BC$ e $EF$ medindo $15$, $D$ está sobre a reta $BC$ e $A$ está sobre a reta $EF$. O ângulo agudo entre as retas $BC$ e $EF$ é $30^\circ$. O segmento $AD$ mede:
 >

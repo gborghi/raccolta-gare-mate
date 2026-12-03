@@ -64,7 +64,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Swimming contest points; find number of rounds and total scores*
+*Pontos da competição de natação; determine o número de rodadas e as pontuações totais*
 
 > Emanuela, Marta e Isabel são três nadadoras que gostam de competir e por isso resolveram organizar um desafio de natação entre elas. Ficou combinado o total de pontos para o primeiro, o segundo e o terceiro lugares em cada prova. A pontuação para primeiro lugar é maior que a para o segundo e esta é maior que a pontuação para o terceiro. As pontuações são números inteiros positivos. O desafio consistiu de várias provas e ao final observou-se que Emanuela fez $20$ pontos, Marta $9$ pontos e Isabel $10$. A primeira prova foi vencida por Isabel.
 >
@@ -121,7 +121,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Citizen exiled between cities; can he return to city A?*
+*Cidadão exilado entre cidades; ele pode retornar à cidade A?*
 
 > Um reino é formado por dez cidades. Um cidadão muito chato foi exilado da cidade $A$ para cidade $B$, que é a cidade do reino mais longe de $A$. Após um tempo, ele foi expulso da cidade $B$ para a cidade $C$ do reino mais longe de $B$. Sabe-se que a cidade $C$ não é a mesma cidade $A$. Se ele continuar sendo exilado dessa maneira, é possível que ele retorne à cidade $A$?
 >

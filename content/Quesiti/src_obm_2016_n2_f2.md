@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Angle AEG in regular pentagon with adjacent equilateral triangle*
+*Ângulo AEG no pentágono regular com triângulo equilátero adjacente*
 
 > Na figura abaixo, $ABCDE$ é um pentágono regular e $EFG$ é um triângulo equilátero. Determine a medida, em graus, do ângulo $A\widehat{E}G$.
 
@@ -247,7 +247,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Min interior points of 4x4 square hit by every inscribed unit disk*
+*Pontos interiores mínimos do quadrado 4x4 atingidos por todos os discos unitários inscritos*
 
 > Seja $ABCD$ um quadrado de lado $4$. O conjunto $S$ de pontos no interior de $ABCD$ tem a seguinte propriedade: todo círculo de raio $1$ contido totalmente em $ABCD$ contém, em sua borda ou em seu interior, pelo menos um ponto de $S$. Qual é a quantidade mínima de pontos de $S$?
 
@@ -361,7 +361,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ratio EG/GD in equilateral triangle with side trisection points*
+*Razão EG/GD em triângulo equilátero com pontos de trisseção dos lados*
 
 > No desenho abaixo, o triângulo $ABC$ é equilátero e $BD = CE = AF = \frac{AB}{3}$. Determine a razão $\dfrac{EG}{GD}$.
 

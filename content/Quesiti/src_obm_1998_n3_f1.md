@@ -359,7 +359,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum number of sides of a convex polygon whose interior angles are all smaller than 160 degrees (and cannot equal 160).*
+*Número máximo de lados de um polígono convexo cujos ângulos internos são todos menores que 160 graus (e não podem ser iguais a 160).*
 
 > Todos os ângulos internos de um polígono convexo são menores que (não podendo ser iguais a) $160^\circ$. O número de lados desse polígono é, no máximo, igual a:
 >
@@ -708,7 +708,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*In a set of points in space where any two distinct points are at distance 1, find the maximum number of points.*
+*Num conjunto de pontos no espaço em que quaisquer dois pontos distintos estão a distância 1, determine o número máximo de pontos.*
 
 > Em um conjunto de pontos do espaço, a distância entre dois pontos diferentes quaisquer é igual a $1$. O número máximo de pontos que pode haver nesse conjunto é:
 >
@@ -883,7 +883,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Il prezzo della pizza è proporzionale all'area; una pizza con diametro di 20 cm costa R$ 3,60. Determinare il prezzo di una pizza con diametro di 30 cm.*
+*The price of a pizza is proportional to its area; a pizza with a diameter of 20 cm costs R$ 3.60. Determine the price of a pizza with a diameter of 30 cm.*
 
 > Entri in un ristorante per mangiare la pizza e ti aspetti di pagare un importo proporzionale alla quantità di cibo ordinata. Se una pizza di diametro $20\,\text{cm}$ costa R\$ $3{,}60$, how much should you expect to pay for another one of the same flavor with $30\,\text{cm}$ di diametro?
 >

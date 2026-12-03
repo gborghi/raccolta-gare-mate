@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Set of positive integers with 2002 elements, no element is a perfect power*
+*Conjunto de inteiros positivos com 2002 elementos, nenhum elemento é uma potência perfeita*
 
 > Mostre que existe um conjunto $A$ formado por inteiros positivos tendo as seguintes propriedades:
 >
@@ -80,7 +80,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Convex cyclic quadrilateral ABCD with point M on CD; triangles ADM and ABCM have equal area and perimeter*
+*Quadrilátero cíclico convexo ABCD, com o ponto M em CD; os triângulos ADM e ABCM têm área e perímetro iguais.*
 
 > $ABCD$ é um quadrilátero convexo e inscritível e $M$ é um ponto sobre o lado $CD$, tal que o triângulo $ADM$ e o quadrilátero $ABCM$ têm a mesma área e o mesmo perímetro. Prove que $ABCD$ tem dois lados de comprimentos iguais.
 
@@ -225,7 +225,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Finite set of unit squares with area 4; rearrange to cover a unit square*
+*Conjunto finito de quadrados unitários com área 4; reorganize-os para cobrir um quadrado unitário*
 
 > Temos um número finito de quadrados, de área total $4$. Prove que é possível arranjá-los de modo a cobrir um quadrado de lado $1$.
 >

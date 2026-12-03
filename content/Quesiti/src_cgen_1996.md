@@ -79,7 +79,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Periodic real sequence defined by piecewise recurrence*
+*Suite réelle périodique définie par une récurrence par morceaux*
 
 > Soient $a$ un entier naturel impair et $b$ un entier strictement positif. On considère la suite réelle $(u_n)_{n \in \mathbb{N}}$ ainsi définie :
 > $$\begin{cases} u_0 = b \text{ et pour tout entier naturel } n : \\ u_{n+1} = \dfrac{1}{2} u_n & \text{si } u_n \text{ est un entier pair,} \\ u_{n+1} = a + u_n & \text{sinon.} \end{cases}$$

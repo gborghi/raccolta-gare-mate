@@ -135,7 +135,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Rodada todos contra todos com 2021 equipes, pontuação 3/1/0; as duas melhores disputam a final, a OBM tem a vantagem no desempate e venceu sua primeira partida. Encontre a pontuação mínima na final que dê uma chance de chegar à final.*
+*Fase todos contra todos com 2021 equipes, pontuação 3/1/0; as duas melhores disputam a final, a OBM tem a vantagem no desempate e venceu sua primeira partida. Encontre a pontuação mínima na final que dê uma chance de chegar à final.*
 
 > Em um campeonato de futebol com $2021$ times, todos jogam contra todos exatamente uma vez. Ao final de cada partida, em caso de empate, cada time ganha $1$ ponto e, caso contrário, o vencedor da partida ganha $3$ pontos e o perdedor não ganha e nem perde ponto. Ao final do campeonato, os dois times com as maiores pontuações disputam uma final. O OBM Futebol Clube venceu a sua primeira partida e sabe-se que, por terem vencido o campeonato anterior, eles levam vantagem em qualquer caso de empate na soma de pontos final. Qual é a pontuação final mínima para que o OBM Futebol Clube tenha alguma chance de ir para a final?
 

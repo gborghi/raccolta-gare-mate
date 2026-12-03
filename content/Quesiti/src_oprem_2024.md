@@ -156,7 +156,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 2 (general track, maths speciality): STD sets (all subset sums distinct) — examples/counterexamples, a recursive sequence shown to be geometric, and lower bounds for STD sequences using a probabilistic (variance) argument.*
+*Exercice 2 (filière générale, spécialité mathématiques) : ensembles STD (toutes les sommes des sous-ensembles distinctes) — exemples/contre-exemples, une suite récursive dont on démontre qu'elle est géométrique, et des minorations pour les suites STD à l'aide d'un argument probabiliste (variance).*
 
 > Exercice 2 (candidats de la voie générale suivant la « spé maths »)
 >
@@ -327,7 +327,7 @@ level: Olympiades Première
 
 *Exercise 2 (general track, maths speciality): STD sets (all subset sums distinct) — examples/counterexamples, a recursive sequence shown to be geometric, and lower bounds for STD sequences using a probabilistic (variance) argument.*
 
-> **Exercise 2 (candidates of the general track following the « spé maths » option)**
+> **Exercice 2 (candidats de la filière générale suivant l'option « spé maths »)**
 > 
 > *We sum all distinct numbers (Nous sommes toutes distinctes).*
 > 
@@ -529,7 +529,7 @@ level: Olympiades Première
 
 *Exercice 3 (filière générale sans spécialité mathématiques, et toute la filière technologique) : Pyramides de Pascal des différences absolues — construction, comptage des termes, pyramides parfaites, et détermination de l’emplacement où doit se trouver le plus grand terme au moyen d’un argument fondé sur un chemin des plus grands voisins.*
 
-> **Exercise 3 (candidates of the general track NOT following the « spé maths » option AND ALL candidates of the technological track)**
+> **Exercice 3 (candidats de la filière générale NE suivant PAS l'option « spé maths » ET TOUS les candidats de la filière technologique)**
 > 
 > *Pascal Pyramids (Pyramides de Pascal)*
 > 

@@ -149,7 +149,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Dice stacked as pillar; faces in contact and rigid cube with equal face-sums*
+*Dados empilhados em forma de pilar; faces em contato e cubo rígido com somas das faces iguais*
 
 > Geraldo possui vários dados iguais comuns, nos quais a soma dos pontos em faces opostas é 7. Você sabe que é possível enxergar apenas três faces desses dados de cada vez.
 >

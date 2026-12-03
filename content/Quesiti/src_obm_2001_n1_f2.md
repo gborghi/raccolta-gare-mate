@@ -224,7 +224,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*All positive integers less than 1000 with exactly three divisors*
+*Todos os inteiros positivos menores que 1000 com exatamente três divisores*
 
 > Apresente todos os números inteiros positivos menores do que 1000 que têm exatamente três divisores positivos. Por exemplo: o número 4 tem exatamente três divisores positivos: 1, 2 e 4.
 

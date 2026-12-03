@@ -699,7 +699,7 @@ level: squadre
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Quanti coefficienti binomiali C(37,k) divisibili per 5*
+*Quanti coefficienti binomiali C(37,k) sono divisibili per 5?*
 
 > Il lotto di Franquvia
 > Per rimpinguare le casse del regno, il Gran Ciambellano ha deciso di lanciare un nuovo tipo di lotto.

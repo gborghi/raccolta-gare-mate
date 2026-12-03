@@ -301,7 +301,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Möbius maps on (-1,1) via tanh; find minimum contraction factor*
+*Aplicações de Möbius em (-1,1) via tanh; determine o fator mínimo de contração*
 
 > (a) Seja $g : \mathbb{R} \to (-1, 1)$ a bijeção dada por
 > $$g(x) = \tanh(x) = \frac{e^{2x} - 1}{e^{2x} + 1}.$$

@@ -105,7 +105,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find tangent line to a curve at two distinct points*
+*Encontre a reta tangente a uma curva em dois pontos distintos*
 
 > Determine a equação da reta que tangencia a curva de equação $y = 3x^{4} - 4x^{3}$ em dois pontos distintos.
 

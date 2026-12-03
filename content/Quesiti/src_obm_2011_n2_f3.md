@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Magic-sum 3x3 grid with multiples of 3*
+*Grade 3x3 de soma mágica com múltiplos de 3*
 
 > Num tabuleiro $3 \times 3$ escrevemos os números de $1$ a $9$, um em cada casa. Em seguida, achamos a soma dos números de cada linha, de cada coluna e de cada diagonal e contamos o número de somas que são múltiplos de três. Por exemplo, no tabuleiro ao lado as $8$ somas (as três linhas, as três colunas e as duas diagonais) são números múltiplos de $3$.
 >

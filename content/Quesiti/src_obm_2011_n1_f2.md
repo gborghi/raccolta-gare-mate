@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of inner rectangle with vertices on sides of outer rectangle*
+*Área do retângulo interno cujos vértices estão nos lados do retângulo externo*
 
 > Na figura, os vértices do retângulo $PQRS$ pertencem aos lados do retângulo $ABCD$. Sendo $AP = 3$ cm, $AS = 4$ cm, $SC = 6$ cm e $CR = 8$ cm, qual é a área do retângulo $PQRS$, em cm$^2$?
 
@@ -64,7 +64,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find face-sum opposite to face-sum 8 on a labeled cube*
+*Encontre a soma das faces oposta à soma das faces 8 em um cubo rotulado*
 
 > Em cada vértice de um cubo foi escrito um número. Esmeralda calcula a soma dos números escritos nos vértices de cada face e encontra os números $8$, $10$, $11$, $12$, $13$ e $x$. Se a face de soma $8$ é oposta à face de soma $x$, qual é o valor de $x$?
 
@@ -289,7 +289,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Units digit of partial sums of squares; find units digit for n=2011*
+*Algarismo das unidades das somas parciais de quadrados; determine o algarismo das unidades para n=2011*
 
 > A sequência $1, 5, 4, 0, 5, \ldots$ é formada pelos algarismos das unidades das somas a seguir
 > $$1^2 = 1$$
@@ -429,7 +429,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum squares on geoplane with one continuous string (4x4 and 5x5)*
+*Máximo de quadrados em geoplano com uma corda contínua (4x4 e 5x5)*
 
 > Amarrando um pedaço de barbante em um dos pregos do seu geoplano, Diamantino consegue formar quadrados, sem passar o barbante duas vezes pelo mesmo lado desses quadrados. A figura ao lado mostra um quadrado obtido desta maneira.
 >

@@ -15,7 +15,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*f(λx) = λf(x) with |λ| ≠ 0, 1 and finite limit f(x)/x at 0 imply f linear.*
+*f(λx) = λf(x), com |λ| ≠ 0, 1, e o limite finito de f(x)/x em 0 implicam que f é linear.*
 
 > Sejam $\lambda\in\mathbb R$ com $\lambda\ne 0$ e $|\lambda|\ne 1$, e $f:\mathbb R\to\mathbb R$ uma função tal que
 >
@@ -82,9 +82,9 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Riemann-integrable f on [0,1] with ∫₀ˣ f = f(x)^k + f(x), k odd.*
+*f integrable según Riemann en [0,1], con ∫₀ˣ f = f(x)^k + f(x), k impar.*
 
-> Seja $k$ um inteiro ímpar positivo. Determine todas as funções $f:[0,1]\to\mathbb R$, integráveis (a Riemann), tais que
+> Sea $k$ un entero impar positivo. Determine todas las funciones $f:[0,1]\to\mathbb R$, integrables (según Riemann), tales que
 >
 > $$\int_0^x f(t)\,dt=f(x)^k+f(x),\quad\text{para todo }x\in[0,1].$$
 
@@ -116,7 +116,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Riemann-integrable f on [0,1] with ∫₀ˣ f = f(x)^k + f(x), k odd.*
+*f integrable según Riemann en [0,1], con ∫₀ˣ f = f(x)^k + f(x), k impar.*
 
 > Let $k$ be a positive odd integer. Determine all Riemann-integrable functions $f:[0,1]\to\mathbb R$ such that
 >

@@ -62,7 +62,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Square ABCD with four circumscribed circles: angle and length conditions*
+*Quadrado ABCD com quatro circunferências circunscritas: condições de ângulo e comprimento*
 
 > Seja $ABCD$ um quadrado. Escolhemos pontos $M$, $N$, $P$, $Q$ respectivamente sobre $AB$, $BC$, $CD$ e $DA$, de modo que as circunferências circunscritas aos triângulos $MBN$ e $PDQ$ sejam tangentes exteriormente. Mostre que $MN + PQ \ge AC$.
 
@@ -160,7 +160,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Positive integers n for which a 9×10 rectangle can be tiled by 1×n pieces*
+*Números inteiros positivos n para os quais um retângulo 9×10 pode ser ladrilhado com peças 1×n*
 
 > Determine todos os inteiros positivos $n$ para os quais é possível montarmos um retângulo $9 \times 10$ usando peças $1 \times n$.
 
@@ -205,7 +205,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Probability of using magenta glasses on August 31 given a daily random choice*
+*Probabilidade de usar óculos magenta em 31 de agosto, dada uma escolha aleatória diária*
 
 > José tem três pares de óculos, um magenta, um amarelo e um ciano. Todo dia de manhã ele escolhe um ao acaso, tendo apenas o cuidado de nunca usar o mesmo que usou no dia anterior. Se dia primeiro de agosto ele usou o magenta, qual a probabilidade de que dia $31$ de agosto ele volte a usar o magenta?
 
@@ -250,7 +250,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all integer solutions of x^3 - y^3 = 999*
+*Encontre todas as soluções inteiras de x^3 - y^3 = 999*
 
 > Encontre as soluções inteiras de $x^{3} - y^{3} = 999$.
 

@@ -548,7 +548,7 @@ level: TFJM²
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Peeling polygonal labels by removing triangles with a unit ruler*
+*Décoller des étiquettes polygonales en retirant des triangles à l'aide d'une règle d'unité*
 
 > 5. Prêt à décoller ?
 >

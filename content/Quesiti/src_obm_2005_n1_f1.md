@@ -72,7 +72,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Deducing color of removed marbles from a box*
+*Deduzindo a cor das bolinhas de gude retiradas de uma caixa*
 
 > Numa caixa havia 3 meias vermelhas, 2 brancas e 1 preta. Professor Piraldo retirou 3 meias da caixa. Sabendo-se que nenhuma delas era preta, podemos afirmar sobre as 3 meias retiradas que:
 >
@@ -344,7 +344,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Population sum three years ago given current growth data*
+*Soma da população há três anos, dados os dados atuais de crescimento*
 
 > Três anos atrás, a população de Pirajussaraí era igual à população que Tucupira tem hoje. De lá para cá, a população de Pirajussaraí não mudou mas a população de Tucupira cresceu 50%. Atualmente, as duas cidades somam 9000 habitantes. Há três anos, qual era a soma das duas populações?
 >
@@ -394,7 +394,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Loss value from a fraction of total crop revenue*
+*Valor da perda proveniente de uma fração da receita total da lavoura*
 
 > Um agricultor esperava receber cerca de 100 mil reais pela venda de sua safra. Entretanto, a falta de chuva provocou uma perda da safra avaliada entre $\frac{1}{5}$ e $\frac{1}{4}$ do total previsto. Qual dos valores a seguir pode representar a perda do agricultor?
 >
@@ -839,7 +839,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sum of numbers in white circles with adjacency and square constraints*
+*Soma dos números nos círculos brancos com restrições de adjacência e de quadrados*
 
 > Dentre os números $1, 2, 3, 4, 5, 6, 7, 8, 9$ e $10$, escolha alguns e coloque-os nos círculos brancos de tal forma que a soma dos números em dois círculos vizinhos seja sempre um quadrado perfeito. Atenção: o $2$ já foi colocado em um dos círculos e não é permitido colocar números repetidos; além disso, círculos separados pelo retângulo preto não são vizinhos.
 >
@@ -1065,7 +1065,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum colors to paint 3x3 grid with no row/column/diagonal repeat*
+*Número mínimo de cores para pintar uma grade 3x3 sem repetição em linhas, colunas ou diagonais*
 
 > As nove casas de um tabuleiro $3 \times 3$ devem ser pintadas de foram que cada coluna, cada linha e cada uma das duas diagonais não tenham duas casas de mesma cor. Qual é o menor número de cores necessárias para isso?
 >

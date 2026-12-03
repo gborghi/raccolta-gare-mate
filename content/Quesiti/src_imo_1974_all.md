@@ -118,7 +118,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Max rectangles partitioning chessboard with balanced colors*
+*Massimo numero di rettangoli che partizionano la scacchiera con colori bilanciati*
 
 > Si considerino le decomposizioni di una scacchiera $8 \times 8$ in $p$ rettangoli non sovrapposti soggetti alle seguenti condizioni:
 > 
@@ -161,7 +161,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Determine all values of cyclic four-fraction sum S*
+*Determinare tutti i valori della somma ciclica delle quattro frazioni S*
 
 > Determinare tutti i possibili valori di
 > $$S = \frac{a}{a+b+d} + \frac{b}{a+b+c} + \frac{c}{b+c+d} + \frac{d}{a+c+d}$$

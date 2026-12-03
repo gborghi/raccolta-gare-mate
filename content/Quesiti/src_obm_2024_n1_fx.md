@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Special numbers: digit-sum supera condition, find smallest exceeding 2024*
+*Números especiais: a soma dos dígitos supera a condição; encontre o menor número que excede 2024*
 
 > Uma potência de 2 é um número da forma $2^k$ em que $k$ é um inteiro não negativo. Por exemplo, as três menores potências de 2 são $2^0 = 1$, $2^1 = 2$ e $2^2 = 4$. Um número é chamado especial quando a soma dos seus algarismos é uma potência de 2. Por exemplo, 2024 é especial, pois $2 + 0 + 2 + 4 = 8 = 2^3$. Dizemos que um número supera outro quando o primeiro é maior que o segundo e a soma dos algarismos do primeiro é maior que a soma dos algarismos do segundo. Por exemplo, 2029 supera 2024, pois $2029 > 2024$ e $2 + 0 + 2 + 9 > 2 + 0 + 2 + 4$.
 >
@@ -230,7 +230,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sequence built by repeatedly replacing largest prime factor; properties and initial term*
+*Sequência construída por substituição repetida do maior fator primo; propriedades e termo inicial*
 
 > Considere uma sequência cujo primeiro termo é um inteiro positivo dado $N > 1$. Considere a fatoração de $N$ em primos. Se $N$ é uma potência de 2, a sequência é formada por um único termo: $N$. Caso contrário, o segundo termo da sequência é obtido trocando o maior fator primo $p$ de $N$ por $p + 1$ na fatoração em primos. Se o novo número não é uma potência de 2, repetimos o mesmo procedimento com ele, lembrando de fatorá-lo novamente em primos. Caso contrário, a sequência numérica termina. E assim sucessivamente.
 >
@@ -299,7 +299,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Six-team football championship, find minimum possible highest score*
+*Campeonato de futebol com seis equipes: determine a menor pontuação máxima possível*
 
 > Um campeonato é realizado entre seis times de futebol, em que cada um joga com cada um dos outros exatamente uma vez. Em uma partida de futebol, o vencedor ganha três pontos e o perdedor, zero ponto; caso a partida termine empatada, os dois times ganham um ponto. Sabe-se que, no final do campeonato, os seis times tiveram pontuações diferentes. Qual é o menor valor possível da quantidade de pontos do time que fez mais pontos?
 

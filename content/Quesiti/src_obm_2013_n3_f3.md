@@ -156,7 +156,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest n with sequence of nonzero digits satisfying divisibility condition*
+*Maior n com sequência de dígitos não nulos satisfazendo a condição de divisibilidade*
 
 > Encontrar o maior valor de $n$ para o qual existe uma sequência $(a_0,a_1,a_2,\ldots,a_n)$ de algarismos não nulos (ou seja, $a_i\in\{1,2,3,4,5,6,7,8,9\}$) tal que, para todo $k$, $1\le k\le n$, o número de $k$ dígitos $(a_{k-1}a_{k-2}\ldots a_0)=a_{k-1}\cdot 10^{k-1}+a_{k-2}\cdot 10^{k-2}+\cdots+a_0$ divide o número de $k+1$ algarismos $(a_ka_{k-1}a_{k-2}\ldots a_0)$.
 

@@ -87,7 +87,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*prove angle QRP=90 and QR=RP*
+*Dimostra che l'angolo QRP è uguale a 90 e che QR è uguale a RP*
 
 > Sui lati di un triangolo arbitrario $ABC$ vengono costruiti esternamente i triangoli $ABR$, $BCP$, $CAQ$ con $\angle CBP = \angle CAQ = 45^\circ$, $\angle BCP = \angle ACQ = 30^\circ$, $\angle ABR = \angle BAR = 15^\circ$. Dimostrare che $\angle QRP = 90^\circ$ e $QR = RP$.
 
@@ -148,7 +148,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*1975 points on unit circle with rational pairwise distances*
+*1975 punti sul cerchio unitario con distanze a due a due razionali*
 
 > Determinare, con dimostrazione, se è possibile o meno trovare 1975 punti sulla circonferenza di un cerchio di raggio unitario tali che la distanza tra due qualsiasi di essi sia un numero razionale.
 

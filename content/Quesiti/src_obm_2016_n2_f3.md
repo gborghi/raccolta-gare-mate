@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Football championship scoring with wins, draws and losses*
+*Pontuação no campeonato de futebol com vitórias, empates e derrotas*
 
 > Quatro times de futebol irão disputar um campeonato no qual cada time joga uma única vez com todos os demais times. Cada vitória vale $3$ pontos e cada empate vale $1$ ponto e as derrotas não pontuam. Nesse campeonato,
 >

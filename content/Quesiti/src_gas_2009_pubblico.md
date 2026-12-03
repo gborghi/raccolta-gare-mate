@@ -605,7 +605,7 @@ level: squadre
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Numero passi di discesa scale dimezzando e per divisore*
+*Numero di passi di discesa delle scale dimezzando e per divisore*
 
 > Gli scalini di Banach Dˆur
 > [55]

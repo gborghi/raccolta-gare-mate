@@ -122,7 +122,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Evaluate the square root of 12 to the 12th power*
+*Calcule a raiz quadrada de 12 elevado à 12ª potência.*
 
 > $\sqrt{12^{12}}$ é igual a:
 >
@@ -273,7 +273,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sum of all numbers given means of 5 largest and 5 smallest*
+*Soma de todos os números, dado o valor médio dos 5 maiores e dos 5 menores*
 
 > Nove números são escritos em ordem crescente. O número do meio é a média aritmética dos nove números. A média aritmética dos $5$ maiores é $68$ e a média aritmética dos $5$ menores é $44$. A soma de todos os números é:
 >
@@ -421,7 +421,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Digits a,b,c with prime two-digit numbers summing to aaa*
+*Dígitos a, b, c, com números de dois dígitos primos cuja soma é aaa*
 
 > Os algarismos $a$, $b$ e $c$ são tais que os números de dois algarismos $\overline{aa}$, $\overline{bc}$ e $\overline{cb}$ são números primos e $\overline{aa}+\overline{bc}+\overline{cb}=\overline{aa}^{2}$. Se $b<c$, então $\overline{bc}$ é igual a:
 >
@@ -537,7 +537,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Length MN from feet of perpendiculars, orthic triangle perimeter 10*
+*Comprimento MN a partir dos pés das perpendiculares, perímetro do triângulo ortico 10*
 
 > Em um triângulo $ABC$ foi traçada a altura $AH$. Sejam $M$ e $N$ pontos sobre os lados $AB$ e $AC$, respectivamente, tais que $HM$ é perpendicular a $AB$ e $HN$ é perpendicular a $AC$. Achar $MN$, sabendo que o perímetro do triângulo órtico do triângulo $ABC$ é igual a $10$.
 >
@@ -690,7 +690,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ways to make R\$10.00 with 10c and 25c coins, at least one each*
+*Maneiras de formar R$ 10,00 com moedas de 10c e 25c, tendo pelo menos uma de cada*
 
 > De quantas maneiras podemos dividir R\$ $10{,}00$ em moedas de $10$ centavos e de $25$ centavos, se pelo menos uma moeda de cada valor tem que ser usada?
 >
@@ -788,7 +788,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Magic sum of an order-7 magic square with numbers 1 to 49*
+*Soma mágica de um quadrado mágico de ordem 7 com os números de 1 a 49*
 
 > A figura abaixo é um exemplo de um quadrado mágico de ordem $4$. A soma dos $4$ números em cada linha, coluna e diagonal é $34$. Então dizemos que a soma mágica deste quadrado mágico é $34$. Suponha que exista um quadrado mágico de ordem $7$, formado pelos números inteiros de $1$ a $49$. Determine sua soma mágica.
 >
@@ -955,7 +955,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of distinct cube colorings with 5 colors up to rotation*
+*Número de colorações distintas de cubos com 5 cores, a menos de rotação*
 
 > Soninha tem muitos cartões, todos com o mesmo desenho em uma das faces. Ela vai usar cinco cores diferentes (verde, amarelo, azul, vermelho e laranja) para pintar cada uma das cinco partes do desenho, cada parte com uma cor diferente, de modo que não haja dois cartões pintados da mesma forma. Na figura abaixo, por exemplo, os cartões são iguais, pois um deles pode ser girado para se obter o outro. Quantos cartões diferentes Soninha conseguirá produzir?
 > (A) $16$   (B) $25$   (C) $30$   (D) $60$   (E) $120$
@@ -1007,7 +1007,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Angle IAO between incenter and circumcenter directions*
+*Ângulo IAO entre as direções do incentro e do circuncentro*
 
 > Em um triângulo $ABC$, $\angle A=20^\circ$ e $\angle B=110^\circ$. Se $I$ é o incentro (centro da circunferência inscrita) e $O$ o circuncentro (centro da circunferência circunscrita) do triângulo $ABC$, qual a medida do ângulo $\angle IAO$?
 > (A) $20^\circ$   (B) $25^\circ$   (C) $30^\circ$   (D) $40^\circ$   (E) $35^\circ$
@@ -1100,7 +1100,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Relation among three triangle areas between two parallel lines*
+*Relação entre três áreas de triângulos entre duas retas paralelas*
 
 > Na figura abaixo os pontos $A$, $B$, $C$ são colineares, assim como os pontos $D$, $E$, $F$. As duas retas $ABC$ e $DEF$ são paralelas. Sendo $A_1$, $A_2$ e $A_3$ as áreas das regiões destacadas na figura, podemos afirmar que:
 > (A) $A_2=2A_1=2A_3$   (B) $A_2=A_1+A_3$   (C) $A_2>A_1+A_3$
@@ -1226,7 +1226,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Multiplicative magic square, find sum A+B+C+D*
+*Quadrado mágico multiplicativo, encontre a soma A+B+C+D*
 
 > Abaixo temos um quadrado mágico multiplicativo, onde o produto dos números em cada linha, coluna e diagonal é o mesmo e igual ao número de quatro dígitos $\overline{ABCD}$, onde cada letra representa um dígito e cada casa contém um número inteiro. Se $\overline{AC}$ representa o número de dois dígitos no centro do quadrado, a soma $A+B+C+D$ vale:
 >

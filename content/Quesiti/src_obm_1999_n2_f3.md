@@ -115,7 +115,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*How many times did Adriano and Bruno face each other in ping-pong?*
+*Quantas vezes Adriano e Bruno se enfrentaram no pingue-pongue?*
 
 > Adriano, Bruno e Carlos disputaram uma série de partidas de tênis de mesa. Cada vez que um jogador perdia, era substituído pelo que estava a esperar. A primeira partida foi disputada por Adriano e Bruno. Sabe-se que Adriano venceu 12 partidas e Bruno 21. Quantas vezes Adriano e Bruno se enfrentaram?
 

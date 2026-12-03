@@ -15,7 +15,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Parabola tangent and perpendicular lines trace a hyperbola*
+*A parábola, as retas tangentes e as retas perpendiculares traçam uma hipérbole*
 
 > São dados uma parábola e um ponto $A$ fora dela. Para cada ponto $P$ da parábola, seja $t$ a tangente à parábola por $P$ e $r$ a reta paralela ao eixo da parábola por $P$. A reta perpendicular a $t$ por $A$ corta $r$ em $Q$. Prove que, ao variar $P$, o ponto $Q$ percorre uma hipérbole equilátera.
 
@@ -119,7 +119,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Conte as matrizes de ordem 4 sobre Z/(p) cuo quadrado é a matriz identidade*
+*Conte as matrizes de ordem 4 sobre Z/(p) cujo quadrado é a matriz identidade*
 
 > Seja $p > 2$ um número primo. Seja $X_p$ o conjunto de todas as matrizes quadradas $A$ com coeficientes em $\mathbb{Z}/(p)$ e de ordem $4$ para as quais $A^2 = I$:
 > $$X_p = \left\{ A \in \bigl(\mathbb{Z}/(p)\bigr)^{4 \times 4} \mid A^2 = I \right\}.$$
@@ -290,7 +290,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Lower bound on trace of A^k for matrix with entries in [0,1]*
+*Limite inferior do traço de A^k para matriz com entradas em [0,1]*
 
 > Seja $A = (a_{ij})_{1 \le i, j \le n}$ uma matriz tal que $a_{ij} \in \{0,1\}$, para quaisquer $i$, $j$ e
 > $$\bigl|\{(i,j) \mid a_{ij} = 1\}\bigr| \ge \frac{99}{100} \cdot n^2.$$

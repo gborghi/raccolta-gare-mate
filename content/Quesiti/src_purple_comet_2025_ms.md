@@ -15,7 +15,7 @@ level: Purple Comet Middle School
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Successione avanti e indietro tra 1 e 7*
+*Forward-and-backward sequence between 1 and 7*
 
 > The first 20 terms of a sequence are $1, 2, 3, 4, 5, 6, 7, 6, 5, 4, 3, 2, 1, 2, 3, 4, 5, 6, 7, 6$, where the terms keep going back and forth between 1 and 7. Find the 2025th term of the sequence.
 
@@ -50,7 +50,7 @@ level: Purple Comet Middle School
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Diagonali grigie in una griglia 5×5*
+*Gray diagonals in a 5×5 grid*
 
 > The $5\times5$ grid of squares shown below has its diagonal squares shaded grey. The total area of the shaded squares is 18. Find the total area of the white squares that are not shaded.
 
@@ -87,7 +87,7 @@ level: Purple Comet Middle School
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Due cifre 2 e una cifra 5*
+*Two digits 2 and one digit 5*
 
 > Find the number of positive integers less than 10,000 that contain exactly two digits equal to 2 and exactly one digit equal to 5, such as 2025.
 
@@ -122,7 +122,7 @@ level: Purple Comet Middle School
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Rettangoli in una griglia 4×4 di punti*
+*Rectangles in a 4×4 grid of points*
 
 > Find the number of rectangles (including squares) whose four vertices are four distinct points in the following $4\times4$ grid.
 
@@ -192,7 +192,7 @@ level: Purple Comet Middle School
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Prodotto delle cifre uguale a 10!*
+*Product of the digits equals 10!*
 
 > Find the least ten-digit positive integer such that the product of its digits is $10!$.
 
@@ -478,7 +478,7 @@ level: Purple Comet Middle School
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Divisibilità tra polinomi in n*
+*Divisibility among polynomials in n*
 
 > Find the greatest positive integer $n$ such that $(n^2-n+1)^2+n(n-1)^2$ divides $n^5-2100$.
 
@@ -587,7 +587,7 @@ level: Purple Comet Middle School
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Punti con una sola coordinata intera*
+*Points with a single integer coordinate*
 
 > In 3-dimensional coordinate space let $A=(0,0,0)$ and $B=(18,24,30)$. Find the number of points on the line segment $\overline{AB}$ with the property that exactly 1 of the 3 coordinates of the point is integer valued, such as $(0.75, 1, 1.25)$.
 

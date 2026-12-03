@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triangle with angle A = 60°, AB < AC; B, C, O, I concyclic and BC, OI, AT concurrent (T orthocentre of BIC).*
+*Triângulo com ângulo A = 60°, AB < AC; B, C, O, I concíclicos e BC, OI, AT concorrentes (T é o ortocentro de BIC).*
 
 > Seja $ABC$ um triângulo tal que $\angle BAC=60^\circ$ e $AB<AC$. Sejam $O$ e $I$ o circuncentro e o incentro do triângulo $ABC$, respectivamente, e seja $T$ o ortocentro do triângulo $BIC$.
 >
@@ -204,7 +204,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*f(n) = ⌊√((n+1)³)⌋ − ⌊√(n³)⌋; infinitely many n with f(n+1) < f(n).*
+*f(n) = ⌊√((n+1)³)⌋ − ⌊√(n³)⌋; infinitos n tais que f(n+1) < f(n).*
 
 > Para $n$ inteiro positivo, defina
 >

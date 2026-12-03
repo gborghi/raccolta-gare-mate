@@ -305,7 +305,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Numero originale di persone che condividevano una spesa totale di 6000, quando 3 si sono ritirati e ciascuno dei restanti ha pagato 100 in più*
+*Número original de pessoas que compartilhavam uma despesa total de 6000, quando 3 se retiraram e cada um dos restantes pagou 100 a mais*
 
 > Un costo totale di $6000$ reais sarà ripartito equamente tra i partecipanti, ciascuno pagherà $\frac{6000}{x}$ reais. Poi $3$ persone si ritirano e ciascuna delle restanti paga $100$ reais in più, ossia $\frac{6000}{x-3}$ reais. Pertanto $\frac{6000}{x}+100=\frac{6000}{x-3}$, che si semplifica in $60x(x-3)=60\cdot 6000$, dà $x^2-3x-180=0$. Determinare il numero originale $x$ di persone. [Il valore della chiave di risposta corrisponde all'opzione B.]
 
@@ -713,7 +713,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum size of a set in {1,...,2016} whose elements satisfy a_i | a_j+1 / coprimality property*
+*Tamanho máximo de um conjunto em {1,...,2016} cujos elementos satisfazem a propriedade a_i | a_j+1 / coprimalidade*
 
 > Seja $X$ um subconjunto de $\{1,2,\ldots,2016\}$ com a seguinte propriedade: se $a,b\in X$ e $a<b$, então $a$ divide $b+1$. Qual é o número máximo de elementos que $X$ pode ter?
 >
@@ -779,7 +779,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Conteggio dei numeri 'sagaz' abcd tali che il numero meno la somma delle sue cifre sia al più 999*
+*Contagem dos números 'sagaz' abcd tais que o número menos a soma de suas cifras seja no máximo 999*
 
 > Si consideri un numero di al massimo quattro cifre $\overline{abcd}$ e si noti $\overline{abcd}-(a+b+c+d)=999a+99b+9c$. Se $a\geq 1$, il risultato è almeno $1000$, e qualsiasi numero con $5$ o più cifre dà una differenza di almeno $1000$. Dunque un numero 'sagaz' deve soddisfare $a=0$, il che fornisce $10$ opzioni per $b$, ecc.; l'analisi mostra che il termine minore è $b=c=0$, con il prodotto inferiore a $1000$, e, contando con attenzione, ci sono $99+1=100$ numeri sagaz minori di $1000$. Quanti numeri sagaz ci sono? [Valore della chiave di risposta: $100$.]
 

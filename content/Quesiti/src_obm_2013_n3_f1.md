@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Next year after 2013 whose digits are again 0,1,2,3 in some order*
+*O próximo ano após 2013 cujos dígitos são novamente 0,1,2,3 em alguma ordem*
 
 > Os algarismos desse ano, 2013 são $0$, $1$, $2$ e $3$, obviamente não nessa ordem. Daqui a quantos anos ocorrerá o próximo ano cujos algarismos serão $0$, $1$, $2$ e $3$ novamente?
 >
@@ -84,7 +84,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Acquistare un computer oggi rispetto all'acquisto dopo un aumento del 5% e uno sconto del 5%*
+*Comprar um computador hoje em comparação com a compra após um aumento de 5% e um desconto de 5%*
 
 > Se oggi Joana compra un computer il cui prezzo è di $2000$ reais, otterrà uno sconto di $5\%$. Se aspetta fino a domani, otterrà lo stesso sconto di $5\%$, ma il prezzo del computer sarà aumentato di $5\%$. Quindi, se aspetta, cosa succederà?
 >
@@ -220,7 +220,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Boustrophedon column filling of 1..2013; column 2 holds 50, column 4 holds 100, find column of 1000*
+*Preenchimento de colunas em boustrophedon de 1..2013; a coluna 2 contém 50, a coluna 4 contém 100, determine a coluna de 1000*
 
 > Joana preenche completamente um quadriculado retangular escrevendo os números de $1$ a $2013$, sendo um número para cada quadrado. Ela começa no canto superior esquerdo e preenche a primeira coluna, depois preenche a segunda coluna, de cima para baixo e continua, da mesma forma, preenchendo a terceira coluna, a quarta, etc., até chegar à última coluna e terminar no canto inferior direito. Se o número $50$ está na segunda coluna e o número $100$ na quarta coluna, em qual coluna estará escrito o número $1000$?
 >
@@ -324,7 +324,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Right triangle at A; D midpoint of AC; BD=3DC, AC=2; find hypotenuse*
+*Triângulo retângulo em A; D é o ponto médio de AC; BD=3DC, AC=2; determine a hipotenusa*
 
 > Seja $ABC$ um triângulo retângulo em $A$. Seja $D$ o ponto médio de $AC$. Sabendo que $BD = 3DC$ e que $AC = 2$, a hipotenusa do triângulo é:
 >
@@ -377,7 +377,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triangle of odd integers in rows of increasing length; which row contains 2013*
+*Triângulo de inteiros ímpares em linhas de comprimento crescente; qual linha contém 2013?*
 
 > O triângulo aritmético de Fibonacci é formado pelos números ímpares inteiros positivos a partir do $1$ dispostos em linhas com ordem crescente em cada linha e pulando para a linha seguinte. A linha $n$ possui exatamente $n$ números. Veja as quatro primeiras linhas.
 >
@@ -608,7 +608,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Circle through A..E, diameter AB perpendicular to chord CD, angle BCE=35; find angle DAE*
+*Círculo passando por A..E, diâmetro AB perpendicular à corda CD, ângulo BCE=35; determine o ângulo DAE*
 
 > Na figura abaixo o ponto $O$ é o centro da circunferência que passa pelos pontos $A$, $B$, $C$, $D$ e $E$. Sabendo que o diâmetro $AB$ e a corda $CD$ são perpendiculares e que $\angle BCE = 35º$, o valor em graus do ângulo $\angle DAE$ é:
 >
@@ -720,7 +720,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Least n so the n-fold composition of f equals identity on S={1..9}*
+*Menor n tal que a composição n-vezes de f seja a identidade em S={1..9}*
 
 > Seja $S = \{1, 2, 3, 4, 5, 6, 7, 8, 9\}$. Considere uma função $f : S \to S$ definida pela tabela a seguir.
 >
@@ -836,7 +836,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Zigzag chain of equal segments between two lines through A; angle B1AB2=1 degree, max n*
+*Cadeia em zigue-zague de segmentos iguais entre duas retas que passam por A; ângulo B1AB2 = 1 grau, n máx*
 
 > Na figura a seguir, $AB_1 = B_1 B_2 = B_2 B_3 = \cdots = B_{n-1} B_n$. Os pontos $B_1, B_3, B_5, \ldots$ pertencem a uma reta e os pontos $B_2, B_4, B_6, \ldots$ pertencem a outra reta. Todos os pontos $B_1, B_2, B_3, \ldots, B_n$ são distintos. Sabendo que o ângulo $\angle B_1 A B_2$ mede $1^\circ$, qual é o maior valor possível de $n$?
 >
@@ -1097,7 +1097,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Trapezoid ABCD, AB||CD, angle BAD=82, ABC=74, P on CD with AD+DP=PC+CB=AB; find angle APB*
+*Trapézio ABCD, AB||CD, ângulo BAD=82, ABC=74, P em CD tal que AD+DP=PC+CB=AB; determine o ângulo APB*
 
 > No trapézio $ABCD$, com $AB$ paralelo a $CD$, o ângulo $\angle BAD$ mede $82^\circ$ e o ângulo $\angle ABC$ mede $74^\circ$. Suponha que exista um ponto $P$ sobre o lado $CD$ tal que $AD + DP = PC + CB = AB$. Quanto mede o ângulo $\angle APB$?
 >
@@ -1257,7 +1257,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Max real solutions of p(x)=k for an even polynomial with non-negative coefficients*
+*Máximo de soluções reais de p(x)=k para um polinômio par com coeficientes não negativos*
 
 > Um polinômio $p(x)$ é par quando $p(-x) = p(x)$, para todo $x$ real. Qual é o número máximo de soluções reais da equação $p(x) = k$, sendo $p$ um polinômio par não constante com coeficientes não negativos e $k$ um real fixado?
 >

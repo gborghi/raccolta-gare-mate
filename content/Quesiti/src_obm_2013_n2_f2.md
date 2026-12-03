@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Min integers from {1..18} so 3 consecutive are chosen*
+*Mínimo de inteiros de {1..18}, de modo que 3 consecutivos sejam escolhidos*
 
 > Dado o conjunto $\{1, 2, 3, \ldots, 18\}$, qual a menor quantidade de números distintos que devemos escolher para termos certeza de que há pelo menos 3 números consecutivos entre os escolhidos?
 
@@ -60,7 +60,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find smallest safe combination satisfying three clues*
+*Encontre a menor combinação segura que satisfaz três pistas*
 
 > Abel guardou suas economias num cofre. Para não esquecer a senha do cofre, ele resolve guardar as seguintes pistas:
 >
@@ -268,7 +268,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Pattern in two-column table: find 10th row and sum on row 21*
+*Padrão em tabela de duas colunas: encontre a 10ª linha e a soma na linha 21*
 
 > Na tabela ao lado, a partir da segunda linha, o número escrito na coluna $X$ é igual ao produto dos números da linha anterior e o número escrito na coluna $Y$ é igual ao quociente da divisão do número escrito na coluna $X$ da linha anterior pelo número da coluna $Y$ da linha anterior.
 >
@@ -404,7 +404,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Min boxes to guarantee opening all 10 padlocks with 2 keys per box*
+*Número mínimo de caixas para garantir a abertura de todos os 10 cadeados com 2 chaves por caixa*
 
 > Led, um famoso herói de jogos, tem um novo desafio: abrir o portal do dragão. O portal possui $10$ cadeados distintos. Para o portal ser aberto, o herói deve possuir pelo menos uma chave para cada cadeado. Para conseguir as chaves dos cadeados, Led deve abrir caixas espalhadas pelo jogo. Existem $45$ caixas em tal jogo e cada uma delas contém duas chaves distintas. Além disso, cada chave abre exatamente um dos $10$ cadeados, duas chaves de uma mesma caixa abrem cadeados diferentes e não existem duas caixas tais que suas chaves abrem exatamente os mesmos dois cadeados. Qual o número mínimo de caixas que Led deve abrir para garantir a posse de $10$ chaves distintas e assim abrir o portal?
 
@@ -432,7 +432,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Min boxes to guarantee opening all 10 padlocks with 2 keys per box*
+*Minimum number of boxes to guarantee opening all 10 padlocks with 2 keys per box*
 
 > Led, a famous game hero, has a new challenge: to open the dragon's portal. The portal has $10$ distinct padlocks. To open the portal, Led must have at least one key for each padlock. There are $45$ boxes in the game, and each box contains exactly $2$ distinct keys, with keys in the same box opening the same padlock. Moreover, the $10$ padlocks all have different keys, and there are no two boxes with the same pair of keys. What is the minimum number of boxes that Led must carry in order to guarantee opening the portal?
 
@@ -449,7 +449,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find largest angle of triangle given midpoint and angle conditions*
+*Encontre o maior ângulo do triângulo, dadas as condições de ponto médio e de ângulo*
 
 > Seja $M$ o ponto médio do segmento $AC$ do triângulo $ABC$. Se $\angle ABM = 2 \cdot \angle BAM$ e $BC = 2 \cdot BM$, determine a medida, em graus, do maior ângulo do triângulo $ABC$.
 

@@ -1116,7 +1116,7 @@ level: kangourou
 
 ![[src_kangourou_2001_benjamin__prob25.png]]
 
-> In un comune dado la somma dei punti sulle facce opposte dà sempre
+> In un dado comune, la somma dei punti sulle facce opposte dà sempre
 > sette. Cecilia costruisce una torre con sei dadi comuni uguali, incollando
 > le facce come mostrato nella figura. Qual è il massimo numero di punti
 > che Cecilia può ottenere sommando i valori ottenuti sulla superficie della

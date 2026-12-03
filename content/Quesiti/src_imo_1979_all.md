@@ -15,7 +15,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Prove numerator p of alternating harmonic sum divisible by 1979*
+*Dimostrare che il numeratore p della somma armonica alternata è divisibile per 1979*
 
 > Siano $p$ e $q$ numeri naturali tali che
 > $$\frac{p}{q} = 1 - \frac{1}{2} + \frac{1}{3} - \frac{1}{4} + \cdots - \frac{1}{1318} + \frac{1}{1319}.$$
@@ -84,7 +84,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Fixed point equidistant from two points moving on circles*
+*Punto fisso equidistante da due punti che si muovono su cerchi*
 
 > Due circonferenze in un piano si intersecano. Sia $A$ uno dei punti di intersezione. Partendo simultaneamente da $A$, due punti si muovono con velocità costanti, ciascuno lungo la propria circonferenza nello stesso verso. I due punti ritornano in $A$ simultaneamente dopo un giro completo. Dimostrare che esiste un punto fisso $P$ nel piano tale che, in qualsiasi istante, le distanze da $P$ ai due punti in movimento sono uguali.
 
@@ -115,7 +115,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Find points R maximizing ratio (QP+PA)/QR in plane*
+*Trovare i punti R che massimizzano il rapporto (QP+PA)/QR nel piano*
 
 > Data una retta (piano) $\pi$, un punto $P$ in questo piano e un punto $Q$ non in $\pi$, trovare tutti i punti $R$ in $\pi$ tali che il rapporto $\dfrac{QP + PA}{QR}$ sia massimo.
 

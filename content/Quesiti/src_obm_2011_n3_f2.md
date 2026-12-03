@@ -260,7 +260,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triangle ABC with angle A=45°; circle on diameter BC meets AB, AC at D, E; distance from midpoint of BC to line DE*
+*Triângulo ABC com ângulo A=45°; a circunferência cujo diâmetro é BC intercepta AB e AC em D e E; distância do ponto médio de BC à reta DE*
 
 > No triângulo $ABC$, o ângulo $B\hat{A}C$ mede 45º. O círculo de diâmetro $BC$ corta os lados $AB$ e $AC$ em $D$ e $E$, respectivamente. Dado que $DE = 10$, encontre a distância do ponto médio $M$ de $BC$ à reta $DE$.
 

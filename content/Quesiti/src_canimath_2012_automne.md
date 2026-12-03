@@ -59,7 +59,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Cooking steaks optimally with one pan holding two*
+*Cuire les steaks de manière optimale avec une seule poêle pouvant en contenir deux*
 
 > Pour préparer un steak, il faut le cuire une minute sur chaque côté. On ne dispose que d’une seule poêle, dans laquelle on peut mettre deux steaks.
 >
@@ -121,7 +121,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find width of a diagonal ribbon on a rectangular box*
+*Trouver la largeur d'un ruban diagonal sur une boîte rectangulaire*
 
 > Sur une boîte rectangulaire de dimension $6\,\text{cm} \times 4\,\text{cm}$, on a placé un ruban en diagonale comme le montre la figure ci-dessous (le ruban est représenté en gris sur la figure). On a mesuré $AB = 1\,\text{cm}$ et $BC = 5\,\text{cm}$. Calculer la largeur du ruban.
 
@@ -169,7 +169,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Round table: prove equal numbers of tall and short among 2013*
+*Table ronde : prouver que le nombre de grands et le nombre de petits sont égaux parmi 2013*
 
 > Autour d’une même table sont assises $2013$ personnes qui ont toutes des tailles différentes. On dit qu’une personne est grande si elle est plus grande que ses deux voisins, et qu’elle est petite si elle est plus petite que ses deux voisins. Prouver que, quelle que soit la répartition choisie autour de la table, il y a autant de personnes grandes que de petites.
 
@@ -255,7 +255,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find angle x in a regular five-pointed star*
+*Trouver l'angle x dans une étoile à cinq branches régulière*
 
 > On considère une étoile régulière à cinq branches (cf. figure). Déterminer l’angle $x$ indiqué sur la figure.
 
@@ -348,7 +348,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find angle x in a regular five-pointed star*
+*Trouver l'angle x dans une étoile à cinq branches régulière*
 
 > On considère une étoile régulière à cinq branches (cf. figure). Déterminer l’angle $x$ indiqué sur la figure.
 
@@ -399,7 +399,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find all prime pairs (p,q) making three expressions all prime*
+*Trouver toutes les paires de nombres premiers (p,q) pour lesquelles les trois expressions sont toutes premières.*
 
 > Trouver tous les couples $(p, q)$ de nombres premiers pour lesquels les nombres $2p + q$, $p + 2q$ et $p + q - 18$ sont tous les trois des nombres premiers.
 >

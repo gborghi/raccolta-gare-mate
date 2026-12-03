@@ -231,7 +231,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Scalene triangle, median AM, circle of diameter AM meets AB and AC; find angle BAC*
+*Triângulo escaleno, mediana AM, a circunferência de diâmetro AM intercepta AB e AC; determine o ângulo BAC*
 
 > Seja $ABC$ um triângulo escaleno e $AM$ a mediana relativa ao lado $BC$. A circunferência de diâmetro $AM$ intersecta pela segunda vez os lados $AB$ e $AC$ nos pontos $P$ e $Q$, respectivamente, ambos diferentes de $A$. Supondo que $PQ$ é paralelo a $BC$, determine a medida do ângulo $\angle BAC$.
 

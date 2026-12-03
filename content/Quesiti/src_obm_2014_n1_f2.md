@@ -105,7 +105,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Fill 5x5 grid with distinct positive integers; minimize sum of marked cells*
+*Preencha uma grade 5x5 com números inteiros positivos distintos; minimize a soma das células marcadas.*
 
 > Preencha a tabela ao lado com nove números inteiros diferentes, maiores do que zero, de modo que para cada um dos quadradinhos cinzentos, a soma dos números da linha e da coluna em que se encontram é a mesma. Note que a soma de uma linha não precisa ser igual à soma de outra linha. Sendo assim, qual é a menor soma possível dos números que podem ser escritos nos três quadradinhos cinzentos?
 
@@ -154,7 +154,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Rectangle ABCD cut parallel to AD; rotated piece fits; find area*
+*Retângulo ABCD cortado paralelamente a AD; a peça rotacionada se encaixa; determine a área*
 
 > Carla fez um corte $MN$ paralelo ao lado $AD$ no retângulo $ABCD$ ao lado. Em seguida, girou o retângulo $AMND$ e juntou-o ao retângulo $MBCN$, pois é possível fazer coincidir os lados $CN$ e $AD$, conforme a ilustração. Sabendo que no retângulo $AMND$ temos $AD = 8$ cm e $AM = 4$ cm, qual é a área do retângulo $ABCD$, em $\mathrm{cm}^2$?
 

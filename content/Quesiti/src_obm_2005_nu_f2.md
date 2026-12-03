@@ -61,7 +61,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove a sequence of integrals is increasing and divergent*
+*Prove que uma sequência de integrais é crescente e divergente*
 
 > Sejam $f$ e $g$ funções contínuas distintas de $[0, 1]$ em $(0, +\infty)$ tais que $\int_0^1 f(x)\,dx = \int_0^1 g(x)\,dx$. Para $n \ge 0$, seja $$y_n = \int_0^1 \frac{f(x)^{n+1}}{g(x)^n}\,dx.$$ Prove que $(y_n)_{n \ge 0}$ é uma seqüência crescente e divergente.
 
@@ -106,7 +106,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find permutation bounding all partial vector sums by sqrt(5)*
+*Encontre uma permutação que limite todas as somas parciais de vetores a sqrt(5)*
 
 > Sejam $v_1, v_2, \ldots, v_n$ vetores em $\mathbb{R}^2$ tais que $|v_i| \le 1$ para $1 \le i \le n$ e $\sum_{i=1}^n v_i = 0$. Prove que existe uma permutação $\sigma$ de $\{1, 2, \ldots, n\}$ tal que $$\left|\sum_{j=1}^k v_{\sigma(j)}\right| \le \sqrt{5}$$ para qualquer $k$ com $1 \le k \le n$.
 >
@@ -153,7 +153,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove convergence of series involving a recursively defined sequence*
+*Prove a convergência de séries que envolvem uma sequência definida recursivamente*
 
 > Considere a seqüência $(a_n)_{n \ge 1}$ dada por $a_1 = 1$, $a_{n+1} = a_n + \dfrac{1}{a_n^{2005}}$, $\forall\, n \ge 1$. Prove que a série $\displaystyle\sum_{n=1}^{\infty} \dfrac{1}{n \cdot a_n}$ converge.
 

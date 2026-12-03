@@ -121,7 +121,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Reducing 1 to 100 by iterated operations; find last remaining number*
+*Reduzindo de 1 a 100 por operações iteradas; encontre o último número restante*
 
 > Zoroastro escreveu os números $1, 2, \ldots, 100$ em um quadro negro. Ele irá executar algumas operações que reduzirão a quantidade de números até que reste apenas um único número no quadro. A primeira operação consiste em escolher dois números quaisquer $a$ e $b$ e trocá-los por $a + b - 1$. A segunda operação consiste em novamente escolher dois números quaisquer $a$ e $b$ e trocá-los por $a + b - 2$. Em geral, depois de executar $k$ operações, a nova operação será escolher dois números quaisquer $a$ e $b$ e substituí-los por $a + b - (k + 1)$. Determine qual o número que restará no final.
 
@@ -303,7 +303,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of triangle AEC given rectangle ABCD and external equilateral triangle CED*
+*Área do triângulo AEC, dado o retângulo ABCD e o triângulo equilátero externo CED*
 
 > Seja $ABCD$ um retângulo tal que $AD = 6$ e $DC = 8$. Construa um triângulo equilátero $CED$ tal que $E$, $A$ e $B$ estão no mesmo semi-plano determinado pela reta $CD$. Determine a área do triângulo $AEC$.
 

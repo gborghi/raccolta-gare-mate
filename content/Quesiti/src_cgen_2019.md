@@ -387,7 +387,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*More than one chance in two for everyone: non-transitive dice and urns; compute and compare winning probabilities, analyze a choosing game, use the Fibonacci sequence and prove a non-transitive distribution exists for every n by induction.*
+*Plus d'une chance sur deux pour tout le monde : dés et urnes non transitifs ; calculez et comparez les probabilités de victoire, analysez un jeu de choix, utilisez la suite de Fibonacci et prouvez par récurrence qu'une distribution non transitive existe pour tout n.*
 
 > **3.1 Des urnes et des dés**
 >

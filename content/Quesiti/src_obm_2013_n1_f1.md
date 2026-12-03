@@ -118,7 +118,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Liters of juice extractable from two 5 kg bags of oranges*
+*Litros de suco extraíveis de dois sacos de 5 kg de laranjas*
 
 > Um mercado vende laranjas apenas em sacos com $5$ kg cada. De cada quilo de laranja, $55\%$ é suco. Além disso, $1$ kg de suco corresponde a $900$ ml de suco. Sendo assim, quantos litros de suco podemos extrair de dois sacos de laranja?
 >
@@ -221,7 +221,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*With at least 11 multiples of 5 and at most 9 of 6 in 1..n, max multiples of 7*
+*Com pelo menos 11 múltiplos de 5 e no máximo 9 de 6 em 1..n, máx. múltiplos de 7*
 
 > Entre os números naturais de $1$ até $n$, pelo menos $11$ são divisíveis por $5$ e no máximo $9$ são divisíveis por $6$. No máximo, quantos desses números são divisíveis por $7$?
 >
@@ -324,7 +324,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ant walking around a pentagon; position at the 2013th second*
+*Formiga caminhando ao redor de um pentágono; posição no 2013º segundo*
 
 > No pentágono $ABCDE$ ao lado, $AB = BC = CD = 2$ metros e $DE = EA = 3$ metros. Uma formiguinha parte do vértice $A$ e caminha com velocidade constante de um metro por segundo ao longo de seus lados, sempre no mesmo sentido. Em que ponto estará no $2013$º segundo?
 >
@@ -434,7 +434,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*2013th term of a sequence of 3-digit numbers with nonzero digits*
+*2013º termo de uma sequência de números de 3 dígitos com dígitos não nulos*
 
 > Rita escreve a sequência formada por números de três algarismos não nulos a seguir: $123, 234, 345, \ldots, 789, 891, 912, 123, 234, \ldots$. Qual é o $2013º$ termo dessa sequência?
 >
@@ -536,7 +536,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Which statement about prime numbers is true*
+*Qual afirmação sobre números primos é verdadeira?*
 
 > Todo número primo é um número inteiro que tem exatamente dois divisores positivos: o número $1$ e o próprio número. Por exemplo, $2$ e $5$ são primos, mas $1$ (tem somente o $1$ como divisor positivo) e $4$ (veja que $1$, $2$ e $4$ são os seus divisores positivos) não são primos. Qual das afirmações a seguir é verdadeira?
 >
@@ -659,7 +659,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum number of paying adults at a stadium given total takings*
+*Número mínimo de adultos pagantes em um estádio, dada a receita total*
 
 > Os preços para a entrada num estádio de futebol são de R\$$7{,}50$ para os adultos e R\$$2{,}50$ para as crianças. No último jogo de domingo, o estádio arrecadou R\$$3.000{,}00$ para um público de menos de $600$ pagantes. Pelo menos quantos adultos pagantes havia no estádio?
 >
@@ -675,7 +675,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Numero minimo di adulti paganti in uno stadio, dato l'incasso totale*
+*Minimum number of paying adults in a stadium, given the total revenue*
 
 > The prices for entrance to a soccer stadium are R\$$7.50$ for adults and R\$$2.50$ for children. In the last Sunday's game, the stadium collected R\$$3000.00$ from an audience of fewer than $600$ paying spectators. At least how many paying adults were there in the stadium?
 >
@@ -710,7 +710,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Real area of a bedroom from a 1:45 scale drawing*
+*Área real de um quarto a partir de um desenho em escala 1:45*
 
 > As medidas indicadas na figura referem-se ao desenho que representa um dormitório retangular, incluindo um banheiro, de uma casa. Se a escala do desenho é de $1{:}45$, qual é a área real desse cômodo?
 >
@@ -762,7 +762,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum class size given winner had 10 votes and others distinct*
+*Tamanho mínimo da turma, dado que o vencedor teve 10 votos e os demais são distintos*
 
 > A professora Marli propôs uma eleição para representante da sala do sexto ano. Cinco alunos se apresentaram como candidatos. Todos os alunos votaram e quem venceu foi Pedrinho, com $10$ votos. Os outros quatro candidatos tiveram diferentes números de votos cada um. No mínimo, quantos são os alunos dessa sala?
 >
@@ -813,7 +813,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Which of four friends was born in March from relative birth months*
+*Qual dos quatro amigos nasceu em março, com base nos meses de nascimento relativos?*
 
 > As amigas Ana, Beatriz, Cristina e Dalva nasceram no mesmo ano e no mesmo dia, porém em meses diferentes. Dalva é dois meses mais nova do que Ana e quatro meses mais velha do que Cristina. Beatriz é oito meses mais nova do que Dalva. Qual delas nasceu em março?
 >
@@ -966,7 +966,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum number of 6th-grade students from a sports bar chart*
+*Número mínimo de alunos do 6º ano a partir de um gráfico de barras esportivo*
 
 > O gráfico ao lado refere-se à prática esportiva dos alunos do 6º ano de uma escola. Nenhum dos meninos que jogam futebol ou vôlei joga basquete e nenhuma menina que joga basquete ou vôlei joga futebol. Há cinco meninos e três meninas que não praticam nenhum dos três esportes. Pelo menos quantos alunos há no 6º ano?
 >
@@ -1021,7 +1021,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of ways to tile a 24-cell grid with six identical 4-cell pieces*
+*Número de maneiras de preencher uma grade de 24 células com seis peças idênticas de 4 células*
 
 > Luísa tem seis peças iguais formadas por $4$ quadradinhos de área $1$. Ela quer encaixar todas essas peças no quadriculado formado por $24$ quadradinhos de área $1$ e já colocou uma dessas peças, em destaque na figura ao lado, e as peças podem ser colocadas em qualquer orientação. De quantas maneiras diferentes ela pode terminar seu trabalho?
 >

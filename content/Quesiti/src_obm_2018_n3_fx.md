@@ -88,7 +88,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all 'dobralho' quadruples (A,B,C,D) satisfying divisibility conditions*
+*Encontre todas as quádruplas 'dobralho' (A,B,C,D) que satisfazem as condições de divisibilidade.*
 
 > Uma quádrupla $(A, B, C, D)$ é dita dobarulho quando $A$, $B$ e $C$ são algarismos não nulos e $D$ é um inteiro positivo tais que:
 >
@@ -163,7 +163,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Acute triangle, circles through A and H tangent to circumcircle, reflections of O over sides; prove three lines concurrent*
+*Triângulo acutângulo, círculos passando por A e H e tangentes à circunferência circunscrita, reflexões de O em relação aos lados; prove que as três retas são concorrentes*
 
 > Seja $ABC$ um triângulo acutângulo de circuncentro $O$ e ortocentro $H$. A circunferência de centro $X_A$ passa pelos pontos $A$ e $H$ e tangencia o circuncírculo do triângulo $ABC$. Defina de maneira análoga os pontos $X_B$ e $X_C$. Sejam $O_A$, $O_B$ e $O_C$ os simétricos de $O$ em relação aos lados $BC$, $CA$ e $AB$, respectivamente. Prove que as retas $O_A X_A$, $O_B X_B$ e $O_C X_C$ são concorrentes.
 

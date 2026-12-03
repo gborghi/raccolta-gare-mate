@@ -15,7 +15,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Compute an arithmetic fraction with triple products*
+*Calculez une fraction arithmétique avec des produits triples.*
 
 > Calculer
 > $$\frac{1 \times 2 \times 4 + 2 \times 4 \times 8 + 3 \times 6 \times 12 + 4 \times 8 \times 16}{1 \times 3 \times 9 + 2 \times 6 \times 18 + 3 \times 9 \times 27 + 4 \times 12 \times 36}$$
@@ -510,7 +510,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Odd n; odd number of divisors of 2n up to k; find odd divisor in (k, 2k]*
+*n impair ; nombre impair de diviseurs de 2n jusqu'à k ; trouver un diviseur impair dans (k, 2k]*
 
 > Soit $n$ un entier positif impair et $k$ un entier strictement positif. On suppose que le nombre de diviseurs positifs de $2n$ qui sont inférieurs ou égaux à $k$ est impair. Montrer qu’il existe un diviseur $d$ de $2n$ pour lequel $k < d \leqslant 2k$.
 

@@ -577,7 +577,7 @@ level: 2 livello
 
 *a1211b divisibile per 88, trovare le cifre*
 
-> Il ricco Creso compra 88 vasi identici. Il prezzo di ognuno di essi, espresso in dracme, è un
+> Il ricco Creso compra 88 vasi identici. Il prezzo di ciascuno di essi, espresso in dracme, è un
 > numero intero (lo stesso per tutti gli 88 vasi). Sappiamo che Creso paga un totale di a1211b
 > dracme, dove a, b sono cifre da determinare (e che possono essere distinte o meno). Quante
 > dracme costa un singolo vaso?

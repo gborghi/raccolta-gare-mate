@@ -93,7 +93,7 @@ level: Olimpiade Polacca Round 3
 
 *Successione mod p definita per ricorrenza; trovare il resto della divisione di a_n per p*
 
-> Sia $p > 3$ un numero primo e sia $q = p^2$. La successione $(a_n)$ è definita da
+> Let $p > 3$ be a prime number and let $q = p^2$. The sequence $(a_n)$ is defined by
 > $$a_n = \begin{cases} n & \text{for } n = 0, 1, 2, \ldots, p-1; \\ a_{n-1} + a_{n-p} & \text{for } n \ge p. \end{cases}$$
 > Determinare il resto della divisione di $a_q$ per $p$.
 

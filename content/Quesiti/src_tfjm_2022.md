@@ -155,7 +155,7 @@ level: TFJM²
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Swallows on electric wires sing musical themes determined by a reflection-type recurrence on their positions; study which themes appear, periodicity, sharpest themes, and generalized bird species.*
+*Les hirondelles sur les fils électriques chantent des thèmes musicaux déterminés par une récurrence de type réflexion portant sur leurs positions ; étudier quels thèmes apparaissent, la périodicité, les thèmes les plus aigus et les espèces d'oiseaux généralisées.*
 
 > La musicienne Elaïa donne à manger à des hirondelles posées sur des fils électriques devant sa fenêtre.
 >

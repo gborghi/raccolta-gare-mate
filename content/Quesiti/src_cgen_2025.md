@@ -15,7 +15,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Addition on a parabola: an operation defined geometrically via secants/tangents to y=x^2 meeting the line y=-1; associativity, then a sequence of points and its convergence via heights of rationals.*
+*Addition sur une parabole : une opération définie géométriquement au moyen de sécantes/tangentes à y=x^2 rencontrant la droite y=-1 ; associativité, puis une suite de points et sa convergence via les hauteurs des nombres rationnels.*
 
 > Exercice 1 : Addition sur une parabole
 >

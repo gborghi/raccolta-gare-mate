@@ -15,7 +15,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Isosceles triangle, point on minor arc, circumcircle of BDE gives parallel lines*
+*Triangle isocèle, point sur l'arc mineur, le cercle circonscrit à BDE donne des droites parallèles*
 
 > Soit $ABC$ un triangle isocèle dans lequel $AB = AC$. Sur le cercle circonscrit à ce triangle on prend un point $D$ appartenant au plus petit arc joignant $A$ à $B$ ; enfin on prend un point $E$ appartenant à la droite $(AD)$, extérieur au segment $[AD]$ et tel que les points $A$ et $E$ soient dans le même demi plan limité par la droite $(BC)$. Le cercle circonscrit au triangle $BDE$ recoupe la droite $(AB)$ en $F$ ; montrer que les droites $(EF)$ et $(BC)$ sont parallèles.
 
@@ -100,7 +100,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Twelve candidates each announcing cumulative number of lies, determine total lies*
+*Douze candidats annonçant chacun le nombre cumulé de mensonges, déterminer le nombre total de mensonges.*
 
 > Douze candidats au poste de maire participent à un débat télévisé. Au bout d’un moment, l’un d’eux déclare « jusque là, on a menti une seule fois ». Un deuxième dit alors « Maintenant, cela fait deux fois ». Un troisième s’exclame alors « Trois fois, maintenant » et ainsi de suite jusqu’au douzième qui affirme qu’avant lui on a menti douze fois. Le présentateur arrête alors la discussion.
 >
@@ -325,7 +325,7 @@ Ballo: nessun ragazzo ha ballato con tutte le ragazze; trova un paio di ragazzi 
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*x,y,z in [0,1] with (1-x)(1-y)(1-z)=xyz; one of three products >=1/4 and one <=1/4*
+*x,y,z dans [0,1] avec (1-x)(1-y)(1-z)=xyz ; l'un des trois produits est >=1/4 et l'un est <=1/4*
 
 > Soit $x$, $y$, $z$ trois réels appartenant à l’intervalle $[0, 1]$ vérifiant
 > $$(1 - x)(1 - y)(1 - z) = xyz.$$

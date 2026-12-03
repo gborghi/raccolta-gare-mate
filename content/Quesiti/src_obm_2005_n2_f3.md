@@ -119,7 +119,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Given product ratio equals 1/11, find cyclic sum of a/(a+b)*
+*Dado que a razão do produto é igual a 1/11, determine a soma cíclica de a/(a+b).*
 
 > Dado que $$\frac{(a-b)(b-c)(c-a)}{(a+b)(b+c)(c+a)} = \frac{1}{11},$$ qual é o valor de $$\frac{a}{a+b} + \frac{b}{b+c} + \frac{c}{c+a}\,?$$
 
@@ -133,7 +133,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Dato che il rapporto dei prodotti è pari a 1/11, determina la somma ciclica di a/(a+b)*
+*Since the ratio of the products equals 1/11, determine the cyclic sum of a/(a+b).*
 
 > Given that $$\frac{(a-b)(b-c)(c-a)}{(a+b)(b+c)(c+a)} = \frac{1}{11},$$ what is the value of $$\frac{a}{a+b} + \frac{b}{b+c} + \frac{c}{c+a}\,?$$
 
@@ -164,7 +164,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Swimmer and log problem: time for log to travel from A to B*
+*Problema do nadador e do tronco: tempo para o tronco percorrer de A a B*
 
 > Em seu treino diário de natação, Esmeraldinho percorre várias vezes, com um ritmo constante de braçadas, o trajeto entre dois pontos $A$ e $B$ situados na mesma margem de um rio. O nado de $A$ para $B$ é a favor da corrente e o nado em sentido contrário é contra a corrente. Um tronco arrastado pela corrente passa por $A$ no exato instante em que Esmeraldinho sai de $A$. Esmeraldinho chega a $B$ e imediatamente regressa a $A$. No trajeto de regresso, cruza com o tronco 6 minutos depois de sair de $A$. A seguir, Esmeraldinho chega a $A$ e imediatamente sai em direção a $B$, alcançando o tronco 5 minutos depois da primeira vez que cruzou com ele ao ir de $B$ para $A$. Quantos minutos o tronco leva para ir de $A$ até $B$?
 
@@ -254,7 +254,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Angle bisectors and external bisector: prove angle APM = 30 degrees*
+*Bissetrizes de ângulos e bissetriz externa: prove que o ângulo APM = 30 graus*
 
 > A medida do ângulo $B$ de um triângulo $ABC$ é $120^\circ$. Sejam $M$ um ponto sobre o lado $AC$ e $K$ um ponto sobre o prolongamento do lado $AB$, tais que $BM$ é a bissetriz interna do ângulo $\angle ABC$ e $CK$ é a bissetriz externa correspondente ao ângulo $\angle ACB$. O segmento $MK$ intersecta $BC$ no ponto $P$. Prove que $\angle APM = 30^\circ$.
 

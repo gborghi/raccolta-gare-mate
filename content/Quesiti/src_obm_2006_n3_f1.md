@@ -187,7 +187,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Three squares glued by their vertices to one another and to two vertical sticks; find angle x.*
+*Três quadrados colados, pelos vértices, uns aos outros e a dois bastões verticais; determine o ângulo x.*
 
 > Três quadrados são colados pelos seus vértices entre si e a dois bastões verticais, como mostra a figura.
 >
@@ -858,7 +858,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*ABC arbitrary triangle, ACD and AEB equilateral; F,G midpoints of EA and AC; find ratio BD/FG.*
+*ABC é um triângulo arbitrário; ACD e AEB são equiláteros; F e G são os pontos médios de EA e AC; determine a razão BD/FG.*
 
 > Na figura a seguir, $ABC$ é um triângulo qualquer e $ACD$ e $AEB$ são triângulos eqüiláteros. Se $F$ e $G$ são os pontos médios de $EA$ e $AC$, respectivamente, a razão $\dfrac{BD}{FG}$ é:
 >
@@ -978,7 +978,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two semicircles, diameter PS (measure 1) and QR parallel to PS; smaller semicircle tangent to PS at O; find shaded area.*
+*Dois semicírculos, diâmetro PS (medida 1) e QR paralelo a PS; o semicírculo menor é tangente a PS em O; determine a área sombreada.*
 
 > Na figura temos dois semicírculos de diâmetros $PS$, de medida 4, e $QR$, paralelo a $PS$. Além disso, o semicírculo menor é tangente a $PS$ em $O$. Qual é a área destacada?
 >
@@ -1180,7 +1180,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Altino (1.5 m tall) against a wall at night, lamp atop 4 m post 10 m from wall; choose graph of wall shadow height f(x) versus distance x.*
+*Altino (1,5 m de altura) de frente para uma parede à noite; uma lâmpada no topo de um poste de 4 m, a 10 m da parede; escolha o gráfico da altura f(x) da sombra na parede em função da distância x.*
 
 > Altino está encostado num muro bem alto, durante a noite. A rua onde Altino está é iluminada por uma lâmpada no topo de um poste de 4 metros de altura, a 10 metros de distância do muro. Altino, um rapaz de 2 metros de altura, anda em direção ao muro. Seja $f(x)$ a altura, em metros, da sombra de Altino produzida pela lâmpada no muro quando Altino está a uma distância de $x$ metros do muro. Qual alternativa representa melhor o gráfico de $f(x)$?
 >
@@ -1420,7 +1420,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find minimum over reals x,y,z of sqrt(x^2+1)+sqrt((y-x)^2+4)+sqrt((z-y)^2+1)+sqrt((10-z)^2+9).*
+*Encontre o mínimo, sobre os reais x,y,z, de sqrt(x^2+1)+sqrt((y-x)^2+4)+sqrt((z-y)^2+1)+sqrt((10-z)^2+9).*
 
 > Qual é o menor valor que a expressão $\sqrt{x^2 + 1} + \sqrt{(y - x)^2 + 4} + \sqrt{(z - y)^2 + 1} + \sqrt{(10 - z)^2 + 9}$ pode assumir, sendo $x$, $y$ e $z$ reais?
 >

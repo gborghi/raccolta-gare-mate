@@ -196,7 +196,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Litres of water evaporated reducing pear water content from 90% to 60%*
+*Litros de água evaporados, reduzindo o teor de água da pera de 90% para 60%*
 
 > Uma pera tem cerca de $90\%$ de água e $10\%$ de matéria sólida. Um produtor coloca $100$ quilogramas de pera para desidratar até o ponto em que a água represente $60\%$ da massa total. Quantos litros de água serão evaporados? (lembre-se: $1$ litro de água tem massa de $1$ quilograma).
 >
@@ -252,7 +252,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*How many times the group 89 appears writing the integers 1 to 1000 in a row*
+*Quantas vezes o grupo 89 aparece ao escrever os inteiros de 1 a 1000 em sequência*
 
 > Os números inteiros positivos de $1$ a $1000$ são escritos lado a lado, em ordem crescente, formando a seqüência $123456789101112131415\ldots 9991000$. Nesta seqüência, quantas vezes aparece o grupo “$89$”?
 >
@@ -737,7 +737,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Angle FCD in a regular pentagon with interior equilateral triangle ABF*
+*Ângulo FCD em um pentágono regular com triângulo equilátero interno ABF*
 
 > $ABCDE$ é um pentágono regular e $ABF$ é um triângulo equilátero interior. O ângulo $FCD$ mede:
 >
@@ -793,7 +793,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of boys in a class given division remainders and 15 girls*
+*Número de meninos numa turma, dados os restos da divisão e 15 meninas*
 
 > Contando-se os alunos de uma classe de $4$ em $4$ sobram $2$, e contando-se de $5$ em $5$ sobra $1$. Sabendo-se que $15$ alunos são meninas e que nesta classe o número de meninas é maior que o número de meninos, o número de meninos nesta classe é:
 >
@@ -911,7 +911,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Difference in initial amounts of Paulo and Cezar ending both with R\$18*
+*Diferença entre os valores iniciais de Paulo e Cezar, terminando ambos com R\$18*
 
 > Paulo e Cezar têm algum dinheiro. Paulo dá a Cezar R\$$5{,}00$ e, em seguida, Cezar dá a Paulo $\frac{1}{3}$ do que possui. Assim, ambos ficam com R\$$18{,}00$. A diferença entre as quantias que cada um tinha inicialmente é:
 >
@@ -930,7 +930,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Differenza negli importi iniziali di Paulo e Cezar, con entrambi che finiscono con R$ 18*
+*Difference in the initial amounts of Paulo and Cezar, with both ending up with R$ 18*
 
 > Paulo and Cezar have some money. Paulo gives Cezar R\$$55{,}00$ and, next, Cezar gives Paulo $\frac{1}{3}$ of what he has. Thus, both end up with R\$$18{,}00$. The difference between the amounts each one had initially is:
 >
@@ -1026,7 +1026,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sum of all numbers from 1 to 999 in which the digit 1 appears exactly twice*
+*Soma de todos os números de 1 a 999 nos quais o dígito 1 aparece exatamente duas vezes*
 
 > São escritos todos os números de $1$ a $999$ nos quais o algarismo $1$ aparece exatamente $2$ vezes (tais como, $11$, $121$, $411$, etc). A soma de todos estes números é:
 >
@@ -1268,7 +1268,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Bound on average race speed of Papa-Leguas given first-lap speed 200 km/h*
+*Limite da velocidade média de corrida do Papa-Leguas, dada a velocidade na primeira volta de 200 km/h*
 
 > Papa-Léguas participou de uma corrida (junto com o Ligeirinho e o Flash), que consistia em dar $100$ voltas em um circuito. Como sempre, o Coiote queria pegar o Papa-Léguas e colocou um monte de alpiste no meio da pista. É claro que o Coiote não conseguiu pegar o Papa-Léguas, mas ele fez com que a velocidade média dele na primeira volta fosse de apenas $200$ km/h. Sabendo disso, a velocidade média do Papa-Léguas na corrida:
 >

@@ -134,7 +134,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Folded paper strip yields pentagon; find a+b in terms of side AB=1*
+*A tira de papel dobrada resulta em um pentágono; determine a+b em função do lado AB=1*
 
 > Uma tira retangular de papel $ABCD$ é dobrada ao longo das linhas $EF$ e $HG$ de forma tal que os vértices $A$ e $B$ são levados para um mesmo ponto $A'$ da mediatriz do segmento $AB$ e o ângulo $\angle HA'E$ é reto. Obtém-se assim o pentágono $A'EFGH$.
 >
@@ -239,7 +239,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Min cyclic quadrilaterals from 40 points on two intersecting circles*
+*Mínimos quadriláteros cíclicos a partir de 40 pontos em dois círculos que se interceptam*
 
 > Dois círculos se cortam em dois pontos $A$ e $B$. Seja $X$ um ponto sobre o segmento $AB$. Dez retas, todas passando por $X$, cortam os círculos em um total de quarenta pontos, quatro para cada reta. Qual é a quantidade mínima de quadriláteros cíclicos cujos quatro vértices estão entre esses quarenta pontos?
 >
@@ -343,7 +343,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Non-congruent triangles in ABC with altitude AD and given ratio*
+*Triângulos não congruentes em ABC, com altura AD e razão dada*
 
 > No triângulo $ABC$, seja $AD$ a altura relativa a $BC$. Quantos triângulos não congruentes satisfazem
 > $$\frac{1}{AB^2}+\frac{1}{AC^2}=\frac{1}{AD^2}$$
@@ -398,7 +398,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Acute angle between BF and GH in square with equilateral triangles*
+*Ângulo agudo entre BF e GH em um quadrado com triângulos equiláteros*
 
 > Sejam $ABCD$ um quadrado, $E$ o ponto médio do lado $BC$, $F$ o ponto médio do lado $CD$. Constroem-se os triângulos equiláteros $ABG$ e $BEH$ de forma que $G$ está no interior do quadrado, e $H$ no seu exterior. Determine o ângulo agudo entre as retas $BF$ e $GH$.
 
@@ -446,7 +446,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Esmeralda wins Destroy the Triangles game on a sphere*
+*Esmeralda vence o jogo Destrua os Triângulos em uma esfera*
 
 > Esmeralda e Jade, secretárias da OBM, jogam Destrua os triângulos. Esse jogo é disputado da seguinte forma: tem-se uma esfera e $2012$ pontos sobre a esfera. Em princípio todos os pares de pontos estão ligados por um segmento. Esmeralda e Jade apagam, alternadamente, um segmento. A secretária que eliminar o último triângulo da esfera vence o jogo. Note que podem sobrar segmentos no final do jogo; eles só não formam triângulo.
 >

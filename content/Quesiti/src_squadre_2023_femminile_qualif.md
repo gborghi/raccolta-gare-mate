@@ -321,7 +321,7 @@ level: squadre
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triangles ABC and CAD (Carlo Càssola)*
+*Triangoli ABC e CAD (Carlo Càssola)*
 
 ![[src_squadre_2023_femminile_qualif__prob7.png]]
 

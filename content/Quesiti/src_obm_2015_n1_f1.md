@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Order of toy cars arriving from clue constraints*
+*Ordem dos carros de brinquedo que chegam a partir das restrições das pistas*
 
 > Juquinha e seus amigos organizaram uma corrida com seus carrinhos. O carrinho branco (B) chegou antes do vermelho (V) e do marrom (M). O carrinho azul (A) chegou depois do marrom e antes do vermelho. Qual foi a ordem de chegada dos carrinhos?
 >
@@ -790,7 +790,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*How many of 1-9 can occupy the centre square of an X*
+*Quantos dos números de 1 a 9 podem ocupar o quadrado central de um X?*
 
 > Julieta fez um X com nove quadradinhos, conforme a figura. Ela quer escrever os números de 1 a 9 nesses quadradinhos, sem repeti-los, de forma que as somas dos dois números em cada uma das quatro “perninhas” do X seja a mesma. Quantos dos números de 1 a 9 podem ocupar a casa central (em cinza) do X?
 >
@@ -1189,7 +1189,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Volume of a box from areas of its three pairs of faces*
+*Volume de uma caixa a partir das áreas de seus três pares de faces*
 
 > Juliana fez a planificação de uma caixa de papelão com duas faces brancas, duas pretas e duas cinzentas. As faces brancas têm área de $35\,\text{cm}^2$ cada uma, as faces pretas têm área de $21\,\text{cm}^2$ cada uma e as cinzentas, $15\,\text{cm}^2$. Qual é o volume da caixa?
 >
@@ -1264,7 +1264,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest n with 2n a perfect square and 3n a perfect cube*
+*Menor n tal que 2n seja um quadrado perfeito e 3n seja um cubo perfeito*
 
 > O número $5^2 = 25$ é um quadrado perfeito e o número $4^3 = 64$ é um cubo perfeito. Qual é o menor número inteiro positivo $n$ cujo dobro é um quadrado perfeito e cujo triplo é um cubo perfeito?
 >

@@ -165,7 +165,7 @@ level: BMO Round 1
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Identità di somma di coefficienti binomiali con parametri reali*
+*Identity for the sum of binomial coefficients with real parameters*
 
 > Dimostrare che
 > $$\sum_{t=0}^{r-1} \binom{n-1}{t} \binom{m}{t+1} \left[\binom{n+m-2t}{r-2t}\right] = \sum_{t=0}^{r-1} \binom{n-1}{t} \binom{m}{t+1} \left[\binom{n+m-2t}{r-2t-2}\right],$$

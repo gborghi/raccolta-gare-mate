@@ -106,7 +106,7 @@ Distribuire i pezzi 2018 nelle scatole b in n case; la scatola contiene almeno n
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*9-digit number 30x070y03 divisible by 37, find digit pairs (x,y)*
+*Nombre à 9 chiffres 30x070y03 divisible par 37 ; trouver les paires de chiffres (x,y)*
 
 > On considère un nombre $N$ qui s'écrit sous la forme $\overline{30x070y03}$, avec $x$, $y$ des chiffres entre $0$ et $9$. Pour quelles valeurs de $(x, y)$ l'entier $N$ est-il divisible par $37$ ?
 
@@ -150,7 +150,7 @@ Distribuire i pezzi 2018 nelle scatole b in n case; la scatola contiene almeno n
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Rabbits in circle; white give moustaches to brown, grey to white; prove a brown rabbit has two white neighbours*
+*Lapins en cercle ; les blancs donnent des moustaches aux bruns, les gris aux blancs ; prouver qu'un lapin brun a deux voisins blancs*
 
 > Des lapins gris, blancs et bruns sont assis en cercle. Alice demande à tous les lapins blancs qui ont au moins un voisin brun de remuer leurs moustaches : $20$ lapins remuent leurs moustaches. Elle demande ensuite à tous les lapins gris qui ont au moins un voisin brun de remuer leurs moustaches : $25$ lapins remuent leurs moustaches. Montrer que l'un des lapins ayant remué ses moustaches a en fait deux voisins bruns.
 
@@ -194,7 +194,7 @@ Distribuire i pezzi 2018 nelle scatole b in n case; la scatola contiene almeno n
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Convex quadrilateral ABCD, specific angles, MD=NB; find angle MNB*
+*Quadrilatère convexe ABCD, angles spécifiques, MD=NB ; trouver l'angle MNB*
 
 > Soit $ABCD$ un quadrilatère convexe, avec $\widehat{ABC} = 90^\circ$, $\widehat{BAD} = \widehat{ADC} = 80^\circ$. Soient $M$ et $N$ des points de $[AD]$ et $[BC]$ tels que $\widehat{CDN} = \widehat{ABM} = 20^\circ$. Supposons enfin $MD = AB$. Que vaut $\widehat{MNB}$ ?
 
@@ -238,7 +238,7 @@ Distribuire i pezzi 2018 nelle scatole b in n case; la scatola contiene almeno n
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Prime p divides product of (k^3+1); prove p ≤ n+1*
+*Le nombre premier p divise le produit de (k^3+1) ; démontrer que p ≤ n+1*
 
 > Soit $n$ un entier strictement positif. Soit $p$ un nombre premier tel que :
 > $$p \text{ divise } (1^3 + 1)(2^3 + 1) \cdots ((n - 1)^3 + 1)(n^3 + 1).$$
@@ -340,7 +340,7 @@ Distribuire i pezzi 2018 nelle scatole b in n case; la scatola contiene almeno n
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find all functions f: R∗→R satisfying af(x/y)+af(x/z)−f(x)f((y+z)/2)≥a²*
+*Trouver toutes les fonctions f: R∗→R satisfaisant af(x/y)+af(x/z)−f(x)f((y+z)/2)≥a²*
 
 > Soit $a \in \mathbb{R}$. Quelles sont les fonctions $f : \mathbb{R}^* \to \mathbb{R}$ telles que, pour tous $x, y, z \in \mathbb{R}^*$, on a :
 > $$af\!\left(\frac{x}{y}\right) + af\!\left(\frac{x}{z}\right) - f(x)\,f\!\left(\frac{y + z}{2}\right) \geqslant a^2\,?$$

@@ -78,7 +78,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Equilateral convex pentagon: two angles summing to 180° implies it tiles the plane*
+*Pentágono convexo equilátero: dois ângulos cuja soma é 180° implicam que ele ladrilha o plano*
 
 > Seja $P$ um pentágono convexo com todos os lados iguais. Prove que se dois dos ângulos de $P$ somam $180$ graus, então é possível cobrir o plano com cópias de $P$, sem sobreposições.
 
@@ -123,7 +123,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove infinitely many positive integers n make (5^(n-2)-1)/n an integer*
+*Prove que infinitos números inteiros positivos n fazem com que (5^(n-2)-1)/n seja um número inteiro.*
 
 > Prove que existem infinitos inteiros positivos $n$ tais que
 > $$\frac{5^{n-2}-1}{n}$$
@@ -270,7 +270,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Finite set A with |S(A)|≤10^97 and |D(A)|≥10^100*
+*Conjunto finito A com |S(A)|≤10^97 e |D(A)|≥10^100*
 
 > Sendo $A$ um conjunto de números inteiros, definimos $S(A)$ como o conjunto formado pelas somas de dois elementos, não necessariamente distintos e $D(A)$ como o conjunto formado pelas diferenças de dois elementos, não necessariamente distintos. Por exemplo, se $A = \{1, 2, 3, 10\}$ então $S(A) = \{2, 3, 4, 5, 6, 11, 12, 13, 20\}$ e $D(A) = \{-9, -8, -7, -2, -1, 0, 1, 2, 7, 8, 9\}$.
 >

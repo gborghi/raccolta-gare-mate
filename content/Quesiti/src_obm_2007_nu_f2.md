@@ -15,7 +15,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Iterated composition f∘f∘…∘f=0 has real solution given ac<0*
+*A composição iterada f∘f∘…∘f=0 tem solução real desde que ac<0*
 
 > Considere a função $f:\mathbb{R}\to\mathbb{R}$ dada por $f(x)=ax^2+bx+c$, com $a,b,c\in\mathbb{R}$ e $ac<0$. Prove que, para todo inteiro positivo $n$, a equação
 > $$\underbrace{f(f(\cdots(f(x))\cdots))}_{n\ \text{vezes}}=0$$
@@ -181,7 +181,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Continuous f with f∘f=exp grows faster than any polynomial*
+*Uma função contínua f, com f∘f=exp, cresce mais rápido que qualquer polinômio.*
 
 > Seja $f:\mathbb{R}\to\mathbb{R}$ uma função contínua tal que $f(f(x))=e^x$ para todo $x\in\mathbb{R}$. Prove que, para todo inteiro positivo $n$,
 > $$\lim_{x\to+\infty}\frac{f(x)}{x^n}=+\infty.$$

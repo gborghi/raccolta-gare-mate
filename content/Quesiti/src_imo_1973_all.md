@@ -50,7 +50,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Finite non-coplanar set with parallel-pairs property exists?*
+*Esiste un insieme finito non complanare con la proprietà delle coppie parallele?*
 
 > Determinare se esiste o meno un insieme finito $M$ di punti nello spazio, non giacenti nello stesso piano, tale che per qualsiasi coppia di punti $A$ e $B$ di $M$ si possano scegliere altri due punti $C$ e $D$ di $M$ in modo che le rette $AB$ e $CD$ siano parallele e non coincidenti.
 
@@ -81,7 +81,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Minimize a^2+b^2 for quartic with a real root*
+*Minimizza a^2+b^2 per un polinomio di quarto grado con una radice reale*
 
 > Siano $a$ e $b$ numeri reali per cui l'equazione
 > $$x^4 + ax^3 + bx^2 + ax + 1 = 0$$
@@ -199,7 +199,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Construct b_k bounding a_k with ratio and sum conditions*
+*Costruire b_k che delimita a_k con condizioni sul rapporto e sulla somma*
 
 > Siano $a_1, a_2, \ldots, a_n$ $n$ numeri positivi e sia $q$ un numero reale dato con $0 < q < 1$. Trovare $n$ numeri $b_1, b_2, \ldots, b_n$ tali che:
 > 

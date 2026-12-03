@@ -229,7 +229,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Max numbers kept so none is the difference of two others*
+*Números máximos mantidos de modo que nenhum seja a diferença de dois outros*
 
 > Escrevemos uma lista com todos os números inteiros de 1 a 30, inclusive. Em seguida, eliminamos alguns destes números de forma que não sobrem dois números tais que um seja o dobro do outro. Qual é a quantidade máxima de inteiros que podem permanecer na lista?
 >
@@ -300,7 +300,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Comparison of (a+1)/(b+1) with a/b when a/b<1*
+*Comparação de (a+1)/(b+1) com a/b quando a/b<1*
 
 > Sejam $a$ e $b$ números reais positivos tais que $\dfrac{a}{b}<1$. Então $\dfrac{a+1}{b+1}$
 >
@@ -371,7 +371,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Functional equation f(x+y)=x+f(y), find f(2000)*
+*Equação funcional f(x+y)=x+f(y), determine f(2000)*
 
 > Seja $f$ uma função real que tem as seguintes propriedades:
 >
@@ -534,7 +534,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Nim-style game removing 1-5 sticks from 1000, last takes wins*
+*Jogo no estilo Nim: remove-se de 1 a 5 palitos de um total de 1000; quem pega o último vence.*
 
 > Em um jogo de duas pessoas, os jogadores tiram, alternadamente, 1, 2, 3, 4 ou 5 palitos de uma pilha que inicialmente tem 1000 palitos. Ganha o jogador que tirar o último palito da pilha. Quantos palitos o jogador que começa deve tirar na sua jogada inicial de modo a assegurar sua vitória?
 >
@@ -605,7 +605,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Min cards drawn from 100-999 to guarantee three equal digit sums*
+*Mínimo de cartas sorteadas de 100-999 para garantir três somas de dígitos iguais*
 
 > Uma caixa contém 900 cartões, numerados de 100 a 999. Retiram-se ao acaso (sem reposição) cartões da caixa e anotamos a soma dos seus algarismos. Qual é a menor quantidade de cartões que devem ser retirados da caixa, para garantirmos que pelo menos três destas somas sejam iguais?
 >
@@ -747,7 +747,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triangular reading of odd numbers in white cells; find 2000th term*
+*Leitura triangular dos números ímpares nas células brancas; encontre o 2000º termo*
 
 > Colocamos em ordem crescente os números escritos nas casas brancas do tabuleiro a seguir (estamos mostrando apenas as suas quatro primeiras linhas). Assim, por exemplo, o nono número da nossa lista é 14. Qual é o 2000º número da nossa lista?
 >
@@ -832,7 +832,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Averages of two classes after moving the last of class A to class B*
+*Médias de duas turmas após transferir o último aluno da turma A para a turma B*
 
 > Os 61 aprovados em um concurso, cujas notas foram todas distintas, foram distribuídos em duas turmas, de acordo com a nota obtida no concurso: os 31 primeiros foram colocados na Turma A e os 30 seguintes na Turma B. As médias das duas turmas no concurso foram calculadas. Depois, no entanto, decidiu-se passar o último colocado da Turma A para a Turma B. Com isso:
 >
@@ -1403,7 +1403,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Position of glued flag on the rightmost gear in a meshing chain*
+*Posição da bandeira colada na engrenagem mais à direita de uma cadeia de engrenagens em engrenamento*
 
 > Juliano colou uma bandeirinha cinza em cada engrenagem, como mostra a figura abaixo. As engrenagens são iguais e quando a engrenagem da esquerda girou um pouco, a sua bandeirinha ficou na posição indicada com a bandeirinha branca pontilhada. Nesta condição, podemos afirmar que a posição da bandeirinha na engrenagem da direita é:
 >
@@ -1543,7 +1543,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count emir's children given nested 'except 39' twin/triplet conditions*
+*Conte os filhos de Emir dadas as condições aninhadas de gêmeo/trigêmeo "exceto 39"*
 
 > O emir Abdel Azir ficou famoso por vários motivos. Ele teve mais de 39 filhos, incluindo muitos gêmeos. De fato, o historiador Ahmed Aab afirma, num de seus escritos, que todos os filhos do emir eram gêmeos duplos, exceto 39; todos eram gêmeos triplos, exceto 39; todos eram gêmeos quádruplos, exceto 39. O número de filhos do emir é:
 >
@@ -1614,7 +1614,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Average speed over a 60 km trip with a slow traffic-jam stretch*
+*Velocidade média em uma viagem de 60 km com um trecho lento de engarrafamento*
 
 > De Itacimirim a Salvador, pela estrada do Coco, são 60 km. Às 11 horas, a 15 km de Salvador, dá-se um acidente que provoca um engarrafamento, que cresce à velocidade de 4 km/h, no sentido de Itacimirim. A que horas, aproximadamente, devemos sair de Itacimirim para chegar a Salvador ao meio-dia, sabendo que viajamos a 60 km/h, exceto na zona de engarrafamento, onde a velocidade é 6 km/h?
 >

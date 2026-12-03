@@ -434,7 +434,7 @@ level: biennio
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Semplificare radice 10 per radice di 15 piu radice 54*
+*Semplificare radice 10 per radice di 15 più radice 54*
 
 > Il numero
 > √

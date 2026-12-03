@@ -246,7 +246,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Max tokens on 8x8 board with at most 4 per row/column; then also at most 4 per large diagonal*
+*Nombre maximal de jetons sur un plateau 8x8 avec au plus 4 par ligne/colonne ; puis aussi au plus 4 par grande diagonale*
 
 > Martin joue à un jeu. Son but est de placer des jetons sur un échiquier 8 par 8 de telle sorte qu’il y ait au plus un jeton par case, et que chaque colonne et chaque ligne contienne au plus 4 jetons.
 >
@@ -452,7 +452,7 @@ L'ordinamento rigoroso delle frazioni implica l'ordinamento dei loro medianti?
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Minimum socks drawn to guarantee two of different colours from 6 blue and 6 red*
+*Nombre minimal de chaussettes tirées pour garantir deux chaussettes de couleurs différentes parmi 6 bleues et 6 rouges*
 
 > J'ai des chaussettes de deux couleurs différentes : 6 chaussettes bleues et 6 chaussettes rouges. Je prends plusieurs chaussettes au hasard. Combien dois-je en prendre, au minimum, pour être sûr d'avoir deux chaussettes de couleurs différentes ?
 
@@ -649,7 +649,7 @@ L'ordinamento rigoroso delle frazioni implica l'ordinamento dei loro medianti?
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Ball-splitting game: prove Paul wins for N=2019 and loses for N=2020*
+*Jeu de division de la balle : prouver que Paul gagne pour N=2019 et perd pour N=2020*
 
 > Paul joue à un jeu avec $N$ billes et un sac, les billes formant un tas. Au premier tour, Paul retire une bille du tas pour la mettre dans son sac et sépare le tas restant en deux tas non vides. Plus généralement, à chaque tour, Paul choisit un tas d'au moins 4 billes, en prend une qu'il met dans son sac, et sépare le tas restant en deux tas non vides, le jeu s'arrêtant quand plus aucun tour n'est possible. Paul gagne s'il arrive à une situation où tous les tas sont constitués de 3 billes, et perd sinon.
 >
@@ -803,7 +803,7 @@ Gioco di divisione: dimostra che Paul vince per N=2019 e perde per N=2020
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Existence of sequence of strictly positive integers satisfying a_{n+2} = a_{n+1} + sqrt(a_n + a_{n+1})*
+*Existence d'une suite d'entiers strictement positifs satisfaisant a_{n+2} = a_{n+1} + sqrt(a_n + a_{n+1})*
 
 > Existe-t-il une suite d’entiers strictement positifs $a_0, a_1, \ldots$ tels que
 > $$a_{n+2} = a_{n+1} + \sqrt{a_n + a_{n+1}}$$

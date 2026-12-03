@@ -202,7 +202,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Volume of a cube made from a rectangular paper sheet net*
+*Volume de um cubo feito a partir de uma rede de uma folha de papel retangular*
 
 > Com a parte destacada da folha retangular ao lado, pode-se montar um cubo. Se a área da folha é $300\,\text{cm}^{2}$, qual é o volume desse cubo, em $\text{cm}^{3}$?
 
@@ -356,7 +356,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area and perimeter of gray squares in grid; maximize area with fixed perimeter*
+*Área e perímetro dos quadrados cinza na grade; maximizar a área com perímetro fixo*
 
 > No quadriculado a seguir, cada quadradinho tem $1\,\text{cm}^{2}$ de área.
 >

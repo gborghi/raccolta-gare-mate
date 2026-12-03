@@ -15,7 +15,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find area of triangle formed by tangent lines to cubic*
+*Encontre a área do triângulo formado pelas retas tangentes à cúbica.*
 
 > Seja $f : \mathbb{R} \to \mathbb{R}$ definida por $f(x) = x^3 + ax^2 + bx + c$, sendo $a$, $b$ e $c$ inteiros. Sabe-se que $f(1) = f(-1) = 0$.
 >
@@ -209,7 +209,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all alpha making a cosine matrix have zero determinant*
+*Encontre todos os alfas que fazem um determinante de matriz cosseno ser zero.*
 
 > Determine todos os valores reais de $\alpha$ para os quais a matriz $A = (a_{ij})_{n \times n}$ definida por
 > $$a_{ij} = \cos((i-1)\cdot j\alpha),$$

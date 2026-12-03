@@ -109,7 +109,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Trapezoid ABCD with AB∥CD; find angle DAB given angle sum condition*
+*Trapézio ABCD com AB∥CD; determine o ângulo DAB dada a condição da soma dos ângulos*
 
 > O trapézio $ABCD$ tem bases $AB$ e $CD$. O lado $DA$ mede $x$ e o lado $BC$ mede $2x$. A soma dos ângulos $\angle DAB$ e $\angle ABC$ é $120^\circ$. Determine o ângulo $\angle DAB$.
 
@@ -158,7 +158,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Venusiano football championship; find minimum points for Vulcano FC to guarantee final*
+*Campeonato de futebol venusiano; determine o número mínimo de pontos para o Vulcano FC garantir a final*
 
 > O campeonato Venusiano de futebol é disputado por 10 times, em dois turnos. Em cada turno cada equipe joga uma vez contra cada uma das outras. Suponha que o Vulcano FC vença todas as partidas do $1^\circ$ turno. Caso não vença o $2^\circ$ turno, o Vulcano FC jogará uma final contra o vencedor do $2^\circ$ turno, na qual terá vantagem caso faça mais pontos que o adversário durante todo o campeonato (vitória vale 3 pontos, empate vale 1 ponto e derrota 0 pontos).
 >
@@ -266,7 +266,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Circle elimination procedure on n students; find chosen student position*
+*Procedimento de eliminação em círculo com n alunos; determine a posição do aluno escolhido*
 
 > Para efetuar um sorteio entre os $n$ alunos de uma escola ($n > 1$) se adota o seguinte procedimento. Os alunos são colocados em roda e inicia-se uma contagem da forma "um, DOIS, um, DOIS, $\ldots$". Cada vez que se diz DOIS o aluno correspondente é eliminado e sai da roda. A contagem prossegue até que sobre um único aluno, que é o escolhido.
 >

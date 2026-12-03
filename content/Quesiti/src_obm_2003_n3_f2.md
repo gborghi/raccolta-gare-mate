@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of sub-triangle in triangle with angle bisector and median*
+*Área do subtriângulo no triângulo com bissetriz de ângulo e mediana*
 
 > No triângulo $ABC$, $M$ é o ponto médio do lado $AC$, $D$ é um ponto sobre o lado $BC$ tal que $AD$ é bissetriz do ângulo $\widehat{BAC}$ e $P$ é o ponto de interseção de $AD$ e $BM$. Sabendo que a área de $ABC$ é $100$, $AB = 10$ e $AC = 30$, calcule a área do triângulo $APB$.
 
@@ -111,7 +111,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum value of largest among 15 reals with no triangle triple*
+*Valor máximo do maior entre 15 números reais sem tripla triangular*
 
 > Entre $15$ números reais distintos, o menor deles igual a $1$, não há três que podem ser lados de um triângulo. Quais valores o maior dos $15$ números pode assumir?
 

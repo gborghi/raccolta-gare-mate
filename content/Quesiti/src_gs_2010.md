@@ -143,7 +143,7 @@ level: squadre
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Somma da spartire tra musicisti per eta e parti uguali*
+*Somma da spartire tra musicisti per età e parti uguali*
 
 > La paga dei musicisti
 > (punti 20)

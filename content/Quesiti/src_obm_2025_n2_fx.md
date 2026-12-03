@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum digit-sum of a power of 2 with at least two digits*
+*Soma mínima dos dígitos de uma potência de 2 com pelo menos dois dígitos*
 
 > Determine o menor valor possível para a soma dos dígitos de uma potência de $2$ que tenha pelo menos dois dígitos e justifique por que não é possível encontrar uma potência de $2$ com soma dos dígitos menor que a resposta encontrada.
 
@@ -60,7 +60,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Winning strategy in 5x5 board game for which positive integers m*
+*Estratégia vencedora no jogo de tabuleiro 5x5 para o qual os inteiros positivos m*
 
 > Seja $m$ um inteiro positivo. Ana e Banana jogam o seguinte jogo em um tabuleiro $5 \times 5$, inicialmente com $0$ em todas as casas. Alternadamente, elas escolhem uma casa do tabuleiro e somam ao número escrito nela um inteiro do conjunto $\{1, 2, 3, 4, 5\}$, de forma que o número escrito na casa não ultrapasse o número $m$. Ganha quem fizer uma jogada que complete as cinco casas de uma linha, uma coluna ou uma das duas diagonais com o número $m$ em todas as casas. Para quais inteiros positivos $m$, Ana, a primeira a jogar, possui uma estratégia vencedora?
 

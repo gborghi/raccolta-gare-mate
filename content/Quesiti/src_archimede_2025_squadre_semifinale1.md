@@ -228,7 +228,7 @@ level: squadre
 <div class="qlang-split" data-lang="en"></div>
 
 
-*2025th integer with digit sum divisible by 10*
+*2025-esimo intero con somma delle cifre divisibile per 10*
 
 > Auto scattanti
 > L’agente segreto Bound, si sa, ha una predilezione per le Aston Martin Gardner. Ora guida l’ultimo modello, la cui

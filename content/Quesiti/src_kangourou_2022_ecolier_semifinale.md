@@ -350,7 +350,7 @@ level: kangourou
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Ettogrammi in piu per aiuola da 5 a 6 metri*
+*Ettogrammi in più per aiuola da 5 a 6 metri*
 
 > (5 punti) Per concimare un’aiuola quadrata di 5 metri di lato occorrono 50 ettogrammi (cioè 
 > 5 chilogrammi) di fertilizzante. Quali dei seguenti numeri esprime quanti ettogrammi di fertilizzante 

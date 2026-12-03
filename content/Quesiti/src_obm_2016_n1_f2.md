@@ -303,7 +303,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Color 7×7 table red/blue/brown so blue dominates each row and column; min red and min brown cells*
+*Pinte uma tabela 7×7 de vermelho/azul/marrom de modo que o azul domine cada linha e cada coluna; células vermelhas mínimas e células marrons mínimas*
 
 > Janaína quer pintar as casas de um tabuleiro $7 \times 7$ de vermelho, de azul ou de marrom, da seguinte maneira: em cada linha, o número de casas vermelhas não pode ser menor que o número de casas com cada uma das outras cores e, em cada coluna, o número de casas azuis não pode ser menor que o número de casas com cada uma das outras cores. Todas as linhas e colunas devem conter casas das três cores.
 > (a) Pelo menos quantas casas serão pintadas de vermelho?
@@ -367,7 +367,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Quoziente tra segmenti perimetrali e segmenti interni per una griglia n×n; questioni sui pattern e sugli estremi*
+*Quotient of perimeter segments to interior segments for an n×n grid; issues concerning patterns and extremes*
 
 > [Part B] We associate to each $n \times n$ square (divided into unit squares) the quotient of the number of unit segments on its perimeter by the number of unit segments strictly in its interior. The first three values are:\n$$\frac{8}{4} = 2, \qquad \frac{12}{12} = 1, \qquad \frac{16}{24} = \frac{2}{3}.$$\n(a) What is the quotient associated to the $5 \times 5$ square?\n(b) How many values of $n$ give a quotient equal to $\dfrac{1}{2}$?\n(c) The absolute difference between the quotients of two consecutive squares in the sequence is always $\dfrac{1}{k}$ for some fixed value of $k$. What is $k$? How many unit segments are on the perimeter of the smallest square whose associated quotient is less than $\dfrac{1}{10}$?
 

@@ -121,7 +121,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 1, Q3: voting with four fractions, who wins, number of voters*
+*Exercice 1, Q3 : vote avec quatre fractions, qui gagne, nombre d'électeurs*
 
 > 3. Intelligence Administrative. 4 personnes se présentent à l’élection d’un conseil. Tous les votes sont valides et exprimés. Voici les résultats obtenus : Johanna obtient $\frac{1}{4}$ des voix, Jason obtient $\frac{4}{15}$ des voix, Jasmine obtient $\frac{3}{20}$ des voix, et Julie obtient $\frac{1}{3}$ des voix. Qui l’emporte et combien pouvait-il y avoir de votants ?
 
@@ -233,7 +233,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 1, Q5: triominoes tiling 2^n x 2^n grids, with cells removed*
+*Exercice 1, Q5 : pavage de grilles 2^n × 2^n par des triominos, avec des cellules retirées*
 
 > 5. Triominos. Les polygones suivants, formés de trois carrés, sont appelés triominos.
 >
@@ -479,7 +479,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 2, Q3: pi(p)=pi(q) iff no prime strictly between p and q*
+*Exercice 2, Q3 : pi(p)=pi(q) ssi aucun nombre premier n'est strictement compris entre p et q*
 
 > Démontrer que si $p$ et $q$ sont deux nombres premiers tels que $p < q$, alors $\pi_p < \pi_q$.
 
@@ -581,7 +581,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 2, Q5: sequence of iterates m, pi(m), pi(pi(m)),... for m=5 and m=11*
+*Exercice 2, Q5 : suite des itérés m, pi(m), pi(pi(m)),... pour m=5 et m=11*
 
 > Suite des itérés de $m$ par $\pi$
 >
@@ -636,7 +636,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 2, Q6: iterate sequence is decreasing and eventually constant*
+*Exercice 2, Q6 : la suite itérée est décroissante et devient constante à partir d'un certain rang*
 
 > Démontrer que, de manière générale, la suite des itérées d’un entier naturel $m$ est toujours décroissante, et devient nulle à partir d’un certain rang.
 
@@ -742,7 +742,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 2, Q8: super primes form increasing sequence, prove pi(s_n)=s_n*
+*Exercice 2, Q8 : les supernombres premiers forment une suite croissante ; démontrer que pi(s_n)=s_n*
 
 > 8. Soit $n$ un entier naturel non nul. Supposons avoir construit les $n$ plus petits entiers super premiers $s_1 < \cdots < s_n$. Montrer que le super premier suivant est le nombre premier $p$ tel que $\pi(p) = s_n$.
 
@@ -793,7 +793,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 2, Q9: give the fifth smallest super prime*
+*Exercice 2, Q9 : donner le cinquième plus petit super nombre premier*
 
 > 9. Donner le cinquième plus petit nombre super premier.
 
@@ -844,7 +844,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 2, Q10: inequality on product of primes between sqrt(N) and N*
+*Exercice 2, Q10 : inégalité sur le produit des nombres premiers compris entre sqrt(N) et N*
 
 > Comportement asymptotique de la suite des super premiers.
 >
@@ -958,7 +958,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 2, Q12: show N/pi(N) >= M for N large enough*
+*Exercice 2, Q12 : montrer que N/pi(N) >= M pour N suffisamment grand*
 
 > 12. Montrer enfin que pour $N$ suffisamment grand, $\frac{N}{\pi(N)} \ge M$.
 
@@ -1123,7 +1123,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 3, Q2: ab divisible by 3 if pavable; find pavable a x a grids*
+*Exercice 3, Q2 : ab divisible par 3 si pavable ; trouver les grilles a × a pavables*
 
 > 2. a. On suppose que l’on peut paver une grille de taille $a \times b$ (on la dit alors « pavable »). Montrer que l’entier $ab$ est divisible par $3$.
 >

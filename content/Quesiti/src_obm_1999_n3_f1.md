@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Truck capacity: bricks given sand sacks count*
+*Capacidade do caminhão: tijolos, dado o número de sacos de areia*
 
 > Um pequeno caminhão pode carregar 50 sacos de areia ou 400 tijolos. Se foram colocados no caminhão 32 sacos de areia, quantos tijolos pode ainda ele carregar?
 >
@@ -118,7 +118,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Grasshopper jumping along a line, reach point 5m from A*
+*O gafanhoto salta ao longo de uma reta e alcança o ponto a 5 m de A*
 
 > Um gafanhoto pula exatamente 1 metro. Ele está em um ponto $A$ de uma reta, só pula sobre ela, e deseja atingir um ponto $B$ dessa mesma reta que está a 5 metros de distância de $A$ com exatamente 9 pulos. De quantas maneiras ele pode fazer isso?
 >
@@ -493,7 +493,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Pedro's spending in four shops, find initial amount*
+*Gastos de Pedro em quatro lojas: determine o valor inicial*
 
 > Pedro saiu de casa e fez compras em quatro lojas, cada uma num bairro diferente. Em cada uma gastou a metade do que possuía e a seguir, ainda pagou R$ 2,00 de estacionamento. Se no final ainda tinha R$ 8,00, que quantia tinha Pedro ao sair de casa?
 >
@@ -1029,7 +1029,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Fish tank disease kills yellow fish; find percentage dying*
+*A doença do aquário mata os peixes amarelos; determine a porcentagem que morre*
 
 > Em um aquário há peixes amarelos e vermelhos: $90\%$ são amarelos e $10\%$ são vermelhos. Uma misteriosa doença matou muitos peixes amarelos, mas nenhum vermelho. Depois que a doença foi controlada verificou-se que no aquário, $75\%$ dos peixes vivos eram amarelos. Aproximadamente, que porcentagem dos peixes amarelos morreram?
 >
@@ -1079,7 +1079,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find Maria's current age given age relationship in 1996 and 2002*
+*Determine a idade atual de Maria, dada a relação entre as idades em 1996 e 2002.*
 
 > Hoje, 12/6/1999, Pedro e Maria fazem aniversário. No mesmo dia em 1996, a idade de Pedro era $\frac{3}{4}$ da idade de Maria. No mesmo dia em 2002, a idade de Pedro será igual à de Maria quando ele tinha 20 anos. Quantos anos Maria está fazendo hoje?
 >
@@ -1182,7 +1182,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Right triangle land divided by parallel wall, find BM length*
+*Terreno em forma de triângulo retângulo dividido por uma parede paralela; determine o comprimento de BM.*
 
 > Dois irmãos herdaram o terreno $ABC$ com a forma de um triângulo retângulo em $A$, e com o cateto $AB$ de $84\,\text{m}$ de comprimento. Eles resolveram dividir o terreno em duas partes de mesma área, por um muro $MN$ paralelo a $AC$ como mostra a figura abaixo. Assinale a opção que contém o valor mais aproximado do segmento $BM$.
 >

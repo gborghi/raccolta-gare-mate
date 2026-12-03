@@ -210,7 +210,7 @@ level: IMO
 <div class="qlang-split" data-lang="it"></div>
 
 
-*100 punti in posizione generale; al massimo il 70% dei triangoli è acuto*
+*100 punti nella posizione generale; al massimo il 70% dei triangoli è acuto*
 
 > In un piano ci sono 100 punti, nessun tre dei quali sono allineati. Si considerino tutti i triangoli possibili aventi questi punti come vertici. Dimostrare che al più $70\%$ di questi triangoli sono acutangoli.
 

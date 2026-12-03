@@ -15,7 +15,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Compute a simple arithmetic expression with fractions*
+*Calculez une expression arithmétique simple avec des fractions.*
 
 > Calculer
 > $$\frac{13}{6} + \frac{7}{10} + \frac{2}{15}.$$
@@ -64,7 +64,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find angle PXQ in rectangle using two angle conditions*
+*Trouver l'angle PXQ dans un rectangle en utilisant deux conditions angulaires*
 
 > Soit $ABCD$ un rectangle tel que $AB > AD$, soit $P$ le point de la demi-droite $[DA)$ tel que $\widehat{DCP} = 30^\circ$ et soit $Q$ le point du segment $[CD]$ tel que $\widehat{DAQ} = 45^\circ$. Soit $X$ le point d'intersection de la bissectrice de l'angle $\widehat{AQC}$ et de la droite $(CP)$.
 >
@@ -160,7 +160,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Show a product of pairwise differences under permutation is even*
+*Montrer qu'un produit de différences deux à deux est pair sous une permutation*
 
 > Soit $a_1$, $a_2$, $a_3$, $a_4$ et $a_5$ cinq entiers positifs distincts. Soit $b_1$, $b_2$, $b_3$, $b_4$ et $b_5$ les mêmes entiers, écrits dans un ordre quelconque (soit le même ordre, soit un autre ordre).
 >
@@ -214,7 +214,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Prove PY = QX using incenter and equal-radius circles*
+*Démontrer que PY = QX en utilisant le centre du cercle inscrit et des cercles de rayon égal.*
 
 > Soit $ABC$ un triangle et $I$ le centre de son cercle inscrit. La droite parallèle à $(BI)$ passant par $C$ coupe la droite $(AB)$ en $P$ et la droite parallèle à $(CI)$ passant par $B$ coupe la droite $(AC)$ en $Q$. Le segment $[PQ]$ coupe le cercle de centre $P$ passant par $B$ en $X$ et le cercle de centre $Q$ passant par $C$ en $Y$.
 >
@@ -458,7 +458,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Max number of people in room with friendship/enmity constraint*
+*Nombre maximal de personnes dans une pièce avec contrainte d'amitié/inimitié*
 
 > Dans une pièce, certaines personnes sont amies. Une personne n’est jamais amie avec elle-même, et si une personne $A$ est amie avec une personne $B$, alors la personne $B$ est amie avec $A$. On remarque que « l’ennemi de mon ami est mon ami », autrement dit pour tout choix de trois personnes distinctes $A$, $B$ et $C$ dans la pièce, si $A$ et $B$ sont amies et $B$ et $C$ ne sont pas amies, alors $A$ et $C$ sont amies. Chaque personne dans la pièce a $4$ amis.
 >
@@ -508,7 +508,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Prove PM bisects angle NPB in isosceles triangle ABC*
+*Démontrer que PM bissecte l'angle NPB dans le triangle isocèle ABC.*
 
 > Soit $ABC$ un triangle isocèle en $A$. Soient $M$ et $N$ les milieux des segments $[BC]$ et $[AC]$ respectivement, et soit $P$ le pied de la hauteur issue de $C$ dans $ABC$.
 >
@@ -618,7 +618,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Maximi valori distinti a bordo in base alla condizione di divisibilità 2023-2025*
+*Valori massimi distinti al bordo in base alla condizione di divisibilità 2023-2025*
 
 > Su una lavagna sono scritti 2025 numeri interi strettamente positivi, non necessariamente distinti. Qualunque numero 2023 si scelga tra questi numeri 2025, ciascuno dei due numeri rimanenti divide la somma dei numeri scelti 2023.
 > 

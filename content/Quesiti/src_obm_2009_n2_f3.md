@@ -105,7 +105,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Chess-knight game on m×n board; determine winner*
+*Jogo do cavalo de xadrez em tabuleiro m×n; determine o vencedor*
 
 > Arnaldo e Bernaldo participam do seguinte jogo em um tabuleiro $m \times n$, $m, n \ge 2$. Arnaldo começa escolhendo uma casinha e colocando um cavalo na casinha escolhida; em seguida, Bernaldo e Arnaldo movem alternadamente o cavalo, começando por Bernaldo, com a restrição de que o cavalo não pode cair em casinhas que já foram visitadas. Perde quem não poder mover o cavalo. Determinar, em função de $m$ e $n$, qual jogador tem uma estratégia para ganhar o jogo, não importando os movimentos do outro jogador e mostrar como ele deve jogar para ganhar.
 >

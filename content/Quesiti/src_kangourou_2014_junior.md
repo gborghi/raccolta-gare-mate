@@ -1154,7 +1154,7 @@ level: kangourou
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Minimo segmenti perché ogni circoletto abbia stesso grado*
+*Numero minimo di segmenti affinché ogni piccolo cerchio abbia lo stesso grado*
 
 ![[src_kangourou_2014_junior__prob22.png]]
 

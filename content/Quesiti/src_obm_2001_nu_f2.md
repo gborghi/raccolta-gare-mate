@@ -15,7 +15,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Perpendiculars from points on a line envelop a parabola*
+*As perpendiculares traçadas a partir de pontos sobre uma reta envolvem uma parábola.*
 
 > São dados um ponto $O$ e uma reta $r$ no plano. Para cada ponto $P$ de $r$, seja $r_P$ a reta perpendicular a $OP$ passando por $P$. Prove que o conjunto $\{r_P \mid P \in r\}$ é o conjunto de todas as retas tangentes a uma parábola.
 

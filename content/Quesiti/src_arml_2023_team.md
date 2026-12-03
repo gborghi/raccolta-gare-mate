@@ -50,7 +50,7 @@ level: ARML Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Prodotto delle cifre*
+*Product of the digits*
 
 > For each positive integer $N$, let $P(N)$ denote the product of the digits of $N$. For example, $P(8)=8$, $P(451)=20$, and $P(2023)=0$. Compute the least positive integer $n$ such that $P(n+23)=P(n)+23$.
 
@@ -85,7 +85,7 @@ level: ARML Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Minimo intero di una funzione razionale*
+*Minimum integer value of a rational function*
 
 > Compute the least integer value of the function
 > $$f(x)=\frac{x^4-6x^3+2x^2-6x+2}{x^2+1},$$
@@ -229,7 +229,7 @@ level: ARML Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Diametro di una circonferenza circoscritta*
+*Diameter of a circumscribed circle*
 
 > In quadrilateral $ABCD$, $m\angle B+m\angle D=270^\circ$. The circumcircle of $\triangle ABD$ intersects $CD$ at point $E$, distinct from $D$. Given that $BC=4$, $CE=5$, and $DE=7$, compute the diameter of the circumcircle of $\triangle ABD$.
 

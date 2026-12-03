@@ -1101,7 +1101,7 @@ level: kangourou
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Minimo numero di pezzi per formare un quadrato pieno*
+*Numero minimo di pezzi per formare un quadrato pieno*
 
 > Cristina ha molti pezzi identici a quello in figura e 
 > vuole accostarne alcuni, senza sovrapporli, in modo da ottenere un quadrato pieno. Qual è il più piccolo numeri di 

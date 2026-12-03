@@ -193,7 +193,7 @@ level: IMO
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Somme limitate di successione con k+ak distinti*
+*Finite sums of a sequence with k+ak distinct*
 
 > The sequence $a_1, a_2, \ldots$ of integers satisfies the conditions:
 > 

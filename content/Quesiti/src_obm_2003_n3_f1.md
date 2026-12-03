@@ -73,7 +73,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find 2003rd term of oscillating sequence 1,2,3,4,5,4,3,2,1,2,...*
+*Encontre o 2003º termo da sequência oscilante 1,2,3,4,5,4,3,2,1,2,...*
 
 > Considere a seqüência oscilante: $1, 2, 3, 4, 5, 4, 3, 2, 1, 2, 3, 4, 5, 4, 3, 2, 1, 2, 3, 4, \ldots$ O $2003^{\text{o}}$ termo desta seqüência é:
 >
@@ -524,7 +524,7 @@ $$S = \frac{1}{2} + \frac{1}{4} + \frac{2}{8} + \frac{3}{16} + \frac{5}{32} + \f
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find radius of circle C3 tangent to two parallel lines and two circles C1,C2*
+*Encontre o raio do círculo C3 tangente a duas retas paralelas e a dois círculos C1, C2*
 
 > A figura abaixo mostra duas retas paralelas $r$ e $s$. A reta $r$ é tangente às circunferências $C_1$ e $C_3$, a reta $s$ é tangente às circunferências $C_2$ e $C_3$ e as circunferências tocam-se como também mostra a figura.
 >
@@ -591,7 +591,7 @@ $$S = \frac{1}{2} + \frac{1}{4} + \frac{2}{8} + \frac{3}{16} + \frac{5}{32} + \f
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Identify which sequence does NOT describe itself autologically*
+*Identifique qual sequência NÃO descreve a si mesma autologicamente*
 
 > A seqüência “22” descreve a si mesma, pois ela é formada por exatamente dois 2. Analogamente, a seqüência “31 12 33 15” descreve a si mesma, pois é formada por exatamente três 1, um 2, três 3 e um 5. Qual das seguintes seqüências não descreve a si mesma?
 >
@@ -785,7 +785,7 @@ $$f(x;\, x) = x, \quad f(x;\, y) = f(y;\, x), \quad (x + y)\,f(x;\, y) = (2x + y
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Logic puzzle about truth-telling in foreign language with 'KAB'/'BAK' meaning yes/no*
+*Quebra-cabeça lógico sobre dizer a verdade em língua estrangeira, com 'KAB'/'BAK' significando sim/não*
 
 > Você está em um país estrangeiro, a LUCIÂNIA, e não conhece o idioma, o LUCIANÊS, mas sabe que as palavras “BAK” e “KAB” significam sim e não, porém não sabe qual é qual. Você encontra uma pessoa que entende português e pergunta: "KAB significa sim?" A pessoa responde "KAB". Pode-se deduzir que:
 >
@@ -1113,7 +1113,7 @@ $$f(x;\, x) = x, \quad f(x;\, y) = f(y;\, x), \quad (x + y)\,f(x;\, y) = (2x + y
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum yes/no questions to find odd number chosen by Carlinha up to 100*
+*Número mínimo de perguntas sim/não para encontrar o número ímpar escolhido por Carlinha até 100*
 
 > Carlinhos pensa num número ímpar positivo menor do que $100$. Pedrinho se dispõe a descobrir que número é esse fazendo a seguinte pergunta, quantas vezes forem necessárias: “O número que você pensou é maior, menor ou igual a $x$?”. Note que $x$ é um número que Pedrinho escolhe. Quantas perguntas desse tipo Pedrinho poderá ter que fazer até descobrir o número pensado por Carlinhos?
 >
@@ -1228,7 +1228,7 @@ $$f(x;\, x) = x, \quad f(x;\, y) = f(y;\, x), \quad (x + y)\,f(x;\, y) = (2x + y
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find digit sum of N expressible as 9 consecutive integers and as 11 consecutive integers*
+*Encontre a soma dos dígitos de N, que pode ser expresso como 9 inteiros consecutivos e como 11 inteiros consecutivos.*
 
 > Seja $N$ o menor inteiro positivo que pode ser escrito como a soma de $9$, $10$ e $11$ inteiros positivos consecutivos. A soma dos algarismos de $N$ é igual a:
 >
@@ -1305,7 +1305,7 @@ $$N = (n_2 - 5) + (n_2 - 4) + \cdots + (n_2 + 5)$$
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find floor of (3^2001+2^2001)/(3^2000+2^2000)*
+*Encontre a parte inteira de (3^2001+2^2001)/(3^2000+2^2000)*
 
 > O maior inteiro que não supera
 > $$\frac{3^{2003}+2^{2003}}{3^{2001}+2^{2001}}$$
@@ -1574,7 +1574,7 @@ $$\frac{3^{2001} + 2^{2001}}{3^{2000} + 2^{2000}}$$
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find angle DAE in triangle ABC with AB=20,AC=21,BC=29 and D,E on BC*
+*Determine o ângulo DAE no triângulo ABC, com AB=20, AC=21, BC=29 e D, E em BC.*
 
 > No triângulo $ABC$, $AB = 20$, $AC = 21$ e $BC = 29$. Os pontos $D$ e $E$ sobre o lado $BC$ são tais que $BD = 8$ e $EC = 9$. A medida do ângulo $\widehat{DAE}$, em graus, é igual a:
 >

@@ -293,7 +293,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Simple polygons and straight lines cutting their sides without passing through vertices: constructions and a parity argument*
+*Polígonos simples e retas que cortam seus lados sem passar pelos vértices: construções e um argumento de paridade*
 
 > Um polígono simples é determinado pela união de segmentos de reta conectando pontos consecutivos de uma sequência de pontos no plano considerando que o último ponto e o primeiro são consecutivos. Os pontos são chamados de vértices do polígono e os segmentos são chamados de lados. Essa sequência de pontos não pode possuir três pontos consecutivos alinhados e os segmentos de reta não podem possuir pontos de interseção além dos vértices entre segmentos consecutivos. A seguir temos dois exemplos de polígonos simples e um exemplo que não é um polígono simples.
 >

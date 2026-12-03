@@ -274,7 +274,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum buses needed so each bus carries equal students*
+*Número mínimo de ônibus necessário para que cada ônibus transporte o mesmo número de alunos*
 
 > Os alunos de uma escola participaram de uma excursão, para a qual dois ônibus foram contratados. Quando os ônibus chegaram, $57$ alunos entraram no primeiro ônibus e apenas $31$ no segundo. Quantos alunos devem passar do primeiro para o segundo ônibus para que a mesma quantidade de alunos seja transportada nos dois ônibus?
 >
@@ -324,7 +324,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum marbles so every student gets same number*
+*Número mínimo de bolinhas de modo que cada aluno receba o mesmo número*
 
 > Uma professora tem $237$ balas para dar a seus $31$ alunos. Qual é o número mínimo de balas a mais que ela precisa conseguir para que todos os alunos recebam a mesma quantidade de balas, sem sobrar nenhuma para ela?
 >
@@ -434,7 +434,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Taxi fare: find maximum ride distance with given money*
+*Tarifa de táxi: encontre a distância máxima da corrida com o dinheiro disponível*
 
 > O preço de uma corrida de táxi é igual a R\$2,50 ("bandeirada"), mais R\$0,10 por cada $100$ metros rodados. Tenho apenas R\$10,00 no bolso. Logo tenho dinheiro para uma corrida de até:
 >
@@ -541,7 +541,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Groups of 5th and 6th graders visiting a cave, find group size*
+*Grupos de alunos do 5º e do 6º anos visitando uma caverna; determine o tamanho do grupo.*
 
 > $108$ crianças da $5^{\text{a}}$ e $6^{\text{a}}$ séries vão fazer um passeio numa caverna. São formados grupos iguais com mais de $5$ porém menos de $20$ alunos. Com relação ao número de estudantes por grupo, de quantas formas diferentes eles podem ser feitos?
 >
@@ -920,7 +920,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Which 3D shape is formed by folding and joining paper pieces?*
+*Que forma 3D é formada ao dobrar e unir pedaços de papel?*
 
 > Um cubo pode ser construído, a partir dos dois pedaços de papelão apresentados em uma das alternativas a seguir, bastando apenas dobrar nas linhas tracejadas e unir nas linhas contínuas. Esses dois pedaços são:
 >

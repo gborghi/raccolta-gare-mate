@@ -17,7 +17,7 @@ level: IMO
 
 *Radici reali di sqrt(x^2-p)+2 sqrt(x^2-1)=x*
 
-> Find all real roots of the equation
+> Trova tutte le radici reali dell'equazione
 > $$\sqrt{x^2 - p + 2\sqrt{x^2 - 1}} = x,$$
 > dove $p$ è un parametro reale.
 
@@ -50,7 +50,7 @@ level: IMO
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Luogo di vertici di angoli retti con un lato per A*
+*Locus of vertices of right angles having one side through A*
 
 > 1963/6.
 > Five students, A, B, C, D, E, took part in a contest. One prediction was that

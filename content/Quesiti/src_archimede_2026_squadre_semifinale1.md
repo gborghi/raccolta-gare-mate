@@ -306,7 +306,7 @@ level: squadre
 
 *Somma numeri nei quadratini di quadrati annidati*
 
-> Punizioni che contano
+> Penalties That Matter
 > Giuseppe Mascellani
 > Anche questa volta Ron deve scontare la punizione inflitta dalla prof.ssa Dolores Unboundrige. Ron prende
 > pazientemente il suo quaderno di pergamene quadrettate e inizia a disegnare su ogni pergamena un quadrato diverso.
@@ -415,7 +415,7 @@ level: squadre
 
 *Somma n con K_n=729 in successione ricorsiva geometrica*
 
-> Prova di lealtà
+> Test of Loyalty
 > Giuseppe Mascellani
 > Il matemago più cattivo di sempre, Colui-che-non-può-essere-dimostrato, testa la lealtà dei suoi seguaci proponendo
 > il seguente quesito. Dato un intero positivo a, definisce K0 = 1 e, per ogni n ≥0, Kn+1 = Kn +aKn−1 +...+anK0.
@@ -551,7 +551,7 @@ level: squadre
 
 *Interi differenza somma di due quadrati in [-256,256]*
 
-> Stanza delle Condizioni Necessarie
+> Section on Necessary Conditions
 > Gaia Fuselli
 > Nella Stanza delle Condizioni Necessarie c’è tutto ciò che serve a un matemago. Luna Lovegödel stava cercando
 > gli interi n compresi tra −256 e 256, estremi inclusi, che si possano scrivere come differenza tra la somma di due

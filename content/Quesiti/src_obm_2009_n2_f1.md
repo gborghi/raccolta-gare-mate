@@ -395,7 +395,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Chocolate bar divided 2/5, 1/4, remainder 70g; find total weight*
+*Barra de chocolate dividida em 2/5, 1/4, restante 70 g; determine o peso total*
 
 > Uma barra de chocolate é dividida entre Nelly, Penha e Sônia. Sabendo que Nelly ganha $\dfrac{2}{5}$ da barra, Penha ganha $\dfrac{1}{4}$ e Sônia ganha $70$ gramas, o peso da barra, em gramas, é:
 >
@@ -665,7 +665,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Queue of 49 fans (25 Corinthians, 14 Flamengo, 10 Grêmio): no two same team consecutive*
+*Fila de 49 torcedores (25 do Corinthians, 14 do Flamengo, 10 do Grêmio): nenhum par de torcedores da mesma equipe consecutivos*
 
 > Numa fila para compra de ingressos para um jogo da seleção brasileira, havia $49$ pessoas: $25$ corintianos, $14$ flamenguistas e $10$ gremistas. Sabendo que cada pessoa da fila torce para um único time, dois torcedores do mesmo time não estão em posições consecutivas, podemos concluir que:
 >
@@ -734,7 +734,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Point P on CD; shaded region 1/3 of rectangle; find PC*
+*Ponto P em CD; região sombreada é 1/3 do retângulo; determine PC*
 
 > Na figura, $P$ é um ponto da reta $CD$. A região cinza é comum ao retângulo $ABCD$ e ao triângulo $ADP$.
 >
@@ -797,7 +797,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Represent 126 as sum of two primes; maximize the difference*
+*Represente 126 como soma de dois números primos; maximize a diferença*
 
 > A famosa Conjectura de Goldbach diz que todo número inteiro par maior que $2$ pode ser escrito como a soma de dois números primos. Por exemplo, $18$ pode ser representado por $5 + 13$ ou, ainda, por $7 + 11$. Considerando todas as possíveis representações de $126$, qual a maior diferença entre os dois primos que a formam?
 >
@@ -850,7 +850,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Midpoints and altitude foot in triangle ABC; area of pentagon AERSF with area ABC=252*
+*Pontos médios e pé da altura no triângulo ABC; área do pentágono AERSF, sendo a área de ABC = 252*
 
 > Na figura ao lado, $E$ é o ponto médio de $AB$, $F$ é o ponto médio de $AC$ e $BR = RS = SC$. Se a área do triângulo $ABC$ é $252$, qual é a área do pentágono $AERSF$?
 >
@@ -1254,7 +1254,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Rectangle 24×36 cm; each point colored by nearest side; area of yellow region*
+*Retângulo 24×36 cm; cada ponto colorido conforme o lado mais próximo; área da região amarela*
 
 > Uma folha de caderno de Carlos é um retângulo com dois lados (bordas) amarelos de $24\,\mathrm{cm}$ e dois lados (bordas) vermelhos de $36\,\mathrm{cm}$. Carlos pinta cada ponto do retângulo na mesma cor do lado mais próximo desse ponto. Qual é a área da região pintada de amarelo?
 >

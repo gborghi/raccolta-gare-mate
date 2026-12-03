@@ -295,7 +295,7 @@ level: kangourou
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Minimo triangoli da aggiungere per formare un esagono*
+*Numero minimo di triangoli da aggiungere per formare un esagono*
 
 ![[src_kangourou_2020_cadet_marzo__prob6.png]]
 

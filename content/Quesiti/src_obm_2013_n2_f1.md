@@ -122,7 +122,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ways to cover a 24-square grid with 4-square L-pieces*
+*Maneiras de cobrir uma grade de 24 quadrados com peças em L de 4 quadrados*
 
 > Luísa tem seis peças iguais formadas por quatro quadradinhos de área 1. Ela quer encaixar todas essas peças no quadriculado formado por 24 quadradinhos de área 1 e já colocou uma dessas peças, em destaque na figura ao lado. De quantas maneiras diferentes ela pode terminar de cobrir o quadriculado?
 >
@@ -179,7 +179,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Real area of bedroom from scale 1:45 drawing*
+*Área real do quarto a partir de desenho em escala 1:45*
 
 > As medidas indicadas na figura referem-se ao desenho que representa um dormitório retangular, incluindo um banheiro, de uma casa. Se a escala do desenho é de $1{:}45$, qual é a área real desse cômodo?
 >
@@ -521,7 +521,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triangle of consecutive odd numbers: which row contains 2013?*
+*Triângulo de números ímpares consecutivos: qual linha contém 2013?*
 
 > O triângulo aritmético de Fibonacci é formado pelos números ímpares inteiros positivos a partir do 1 dispostos em linhas com ordem crescente em cada linha e pulando para a linha seguinte. A linha $n$ possui exatamente $n$ números. Veja as quatro primeiras linhas.
 >
@@ -596,7 +596,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Right triangle, midpoint D of AC, BD=3DC, find hypotenuse*
+*Triângulo retângulo, ponto médio D de AC, BD=3DC, determine a hipotenusa*
 
 > Seja $ABC$ um triângulo retângulo em $A$. Seja $D$ o ponto médio de $AC$. Sabendo que $BD = 3\,DC$ e que $AC = 2$, a hipotenusa do triângulo é:
 >
@@ -728,7 +728,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest quantity of chocolates not exactly purchasable from boxes of 8,9,10*
+*Maior quantidade de chocolates que não pode ser adquirida exatamente a partir de caixas com 8, 9 e 10 unidades*
 
 > Em uma loja de chocolates, existem caixas com 8, 9 e 10 chocolates. Observe que algumas quantidades de chocolates não podem ser compradas exatamente, como por exemplo 12 chocolates. Qual é a maior quantidade de unidades de chocolates que não podemos comprar exatamente nessa loja?
 >
@@ -1277,7 +1277,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*4-digit numbers using digits 1-4 once each, first two digit sum equals last two*
+*Números de 4 dígitos usando os dígitos 1-4, cada um uma única vez, a soma dos dois primeiros dígitos é igual à dos dois últimos*
 
 > João escreveu todos os números de 4 dígitos contendo cada um dos algarismos de 1 até 4 exatamente uma vez. Em quantos desses números a soma dos dois últimos dígitos é maior que a soma dos dois primeiros?
 >

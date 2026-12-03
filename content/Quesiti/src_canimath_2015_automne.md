@@ -362,7 +362,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Sequence a_1=1, a_2=7, a_{n+2}=(a_{n+1}^2-1)/a_n; prove 9 a_n a_{n+1}+1 is a perfect square for all n>=1.*
+*Suite : a_1=1, a_2=7, a_{n+2}=(a_{n+1}^2-1)/a_n ; prouver que 9 a_n a_{n+1}+1 est un carré parfait pour tout n>=1.*
 
 > On considère une suite de nombres réels $a_1, a_2, a_3, \ldots$ tels que $a_1 = 1$, $a_2 = 7$ et
 > $$a_{n+2} = \frac{a_{n+1}^2 - 1}{a_n} \quad \text{pour tout } n \ge 1.$$

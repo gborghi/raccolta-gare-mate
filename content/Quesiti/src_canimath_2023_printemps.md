@@ -15,7 +15,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Compute the value of 4^8/8^4.*
+*Calculez la valeur de 4^8/8^4.*
 
 > Calculer le nombre
 > $$\frac{4^{8}}{8^{4}}.$$

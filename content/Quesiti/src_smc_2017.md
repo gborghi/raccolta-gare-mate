@@ -266,7 +266,7 @@ level: Senior Mathematical Challenge
 
 *Cerchi in un diagramma collegati da segmenti; determina il numero minimo di colori necessari affinché nessun paio di cerchi adiacenti abbia lo stesso colore.*
 
-> I cerchi nel diagramma devono essere colorati in modo che due qualsiasi cerchi collegati da un segmento di retta abbiano colori diversi.
+> The circles in the diagram must be colored so that any two circles connected by a line segment have different colors.
 >
 > Qual è il numero minimo di colori necessari?
 >

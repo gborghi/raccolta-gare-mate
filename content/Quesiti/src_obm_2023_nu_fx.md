@@ -15,7 +15,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Existence of N with p(n)>2 for all n>N, potency function*
+*Existência de N tal que p(n)>2 para todo n>N, função de potência*
 
 > Seja $p$ a função potencioral, dos inteiros positivos nos inteiros positivos, definida por $p(1) = 1$ e $p(n + 1) = p(n)$, se $n + 1$ não é uma potência perfeita e $p(n + 1) = (n + 1) \cdot p(n)$, caso contrário. Existe $N$ inteiro positivo tal que, para todo $n > N$, $p(n) > 2^n$?
 >
@@ -272,7 +272,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all pairs (c,d) in R^2 such that a sequence with given recurrence of positive reals exists*
+*Encontre todos os pares (c,d) em R^2 tais que exista uma sequência de reais positivos com a recorrência dada.*
 
 > Determine todos os pares $(c, d) \in \mathbb{R}^2$ de constantes reais tais que existe uma sequência $(a_n)_{n\ge 1}$ de reais positivos tal que, para todo $n \ge 1$,
 > $$a_n \ge c \cdot a_{n+1} + d \cdot \sum_{1 \le j < n} a_j.$$

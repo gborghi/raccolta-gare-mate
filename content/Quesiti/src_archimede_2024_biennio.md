@@ -60,7 +60,7 @@ level: biennio
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Cifre necessarie per scrivere 100^200+738*
+*Digits needed to write 100^200+738*
 
 > Carlo, con molta pazienza, sta scrivendo per esteso il numero
 > 100200 + 738.

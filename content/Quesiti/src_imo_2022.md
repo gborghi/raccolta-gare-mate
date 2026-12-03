@@ -15,7 +15,7 @@ level: IMO
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Coppie (n,k) monete con n a sinistra dello stesso tipo*
+*Pairs (n,k) of coins with n on the left, of the same type*
 
 > The Bank of Oslo issues two types of coin: aluminium (denoted A) and bronze (denoted B). Marianne has $n$ aluminium coins and $n$ bronze coins, arranged in a row in some arbitrary initial order. A **chain** is any subsequence of consecutive coins of the same type. Given a fixed positive integer $k \leqslant 2n$, Marianne repeatedly performs the following operation: she identifies the longest chain containing the $k$-th coin from the left, and moves all coins in that chain to the left end of the row. For example, if $n = 4$ and $k = 4$, the process starting from the ordering AABBBABA would be
 > $$\text{AABBBABA} \to \text{BBBAAABA} \to \text{AAABBBBA} \to \text{BBBBAAAA} \to \text{BBBBAAAA} \to \cdots$$

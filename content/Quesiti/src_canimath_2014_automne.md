@@ -15,7 +15,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Smallest number of main dishes so every dinner in 2014 is distinct*
+*Nombre minimal de plats principaux pour que chaque dîner en 2014 soit différent*
 
 > Un restaurant propose trois desserts, et exactement deux fois plus d'entrées que de plats principaux. Un dîner consiste en une entrée, un plat et un dessert. Quel est le plus petit nombre de plats principaux que le restaurant doit proposer afin qu'un client puisse manger un dîner différent chaque soir de l'année 2014 ?
 
@@ -66,7 +66,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Square ABCD, E on AD and F on BC with BE=EF=FD=1; find the area*
+*Carré ABCD, E sur AD et F sur BC, avec BE=EF=FD=1 ; trouver l'aire.*
 
 > Soit $ABCD$ un carré. On suppose qu'il existe un point $E$ sur le segment $[AD]$ et un point $F$ sur le segment $[BC]$ tels que $BE = EF = FD = 1$. Combien vaut l'aire du carré ?
 
@@ -219,7 +219,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*10 villages, one-way non-crossing roads with no return possible; graph results*
+*10 villages, chemins à sens unique sans croisement et sans possibilité de retour ; résultats graphiques*
 
 > Dans un pays se trouvent $10$ villes. Deux villes quelconques sont toujours reliées directement par exactement une route à sens unique. Les routes ne se croisent jamais, certaines passant au besoin au-dessus des autres à l'aide de ponts.
 >
@@ -287,7 +287,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Equilateral triangle of same perimeter as a square; compare the areas*
+*Triangle équilatéral de même périmètre qu'un carré ; comparer les aires*
 
 > Sur un cercle de périmètre $p$, on marque les trois sommets d'un triangle équilatéral ainsi que les quatres sommets d'un carré. Ces sept points divisent le cercle en $7$ arcs.
 >
@@ -337,7 +337,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Digit-rule sequence; can a_0 be chosen so the sequence is infinite?*
+*Suite de la règle des chiffres ; peut-on choisir a_0 de sorte que la suite soit infinie ?*
 
 > Soit $a_0$ un entier strictement positif. On construit une suite d'entiers $a_1, a_2, \cdots$ selon la procédure suivante :
 >
@@ -405,7 +405,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Triangle, M,N on BC with angle BAM = angle NAC; O1, O2, A are collinear*
+*Triangle, M, N sur BC avec l'angle BAM = l'angle NAC ; O1, O2, A sont colinéaires*
 
 > Soit $ABC$ un triangle. Soient $M$, $N$ deux points sur $[BC]$ tels que les angles $\widehat{BAM}$ et $\widehat{NAC}$ soient égaux. Soient $O_1$ le centre du cercle circonscrit au triangle $ABC$ et $O_2$ le centre du cercle circonscrit au triangle $AMN$. Montrer que les points $O_1$, $O_2$ et $A$ sont alignés.
 
@@ -453,7 +453,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*25 distinct positive numbers; pick two whose sum/difference equals no other*
+*25 nombres positifs distincts ; choisir deux nombres dont la somme ou la différence ne soit égale à celle d'aucun autre couple.*
 
 > Étant donnés $25$ nombres strictement positifs distincts, montrer qu’on peut en choisir deux tels qu’aucun des $23$ autres nombres n’est égal à la somme ou à la différence des deux nombres choisis.
 

@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Cups needed to finish filling a jar from 1/4 full to 1/3 full*
+*Xícaras necessárias para terminar de encher um pote, de 1/4 cheio para 1/3 cheio*
 
 > Uma jarra contém $\frac{1}{4}$ de sua capacidade em água. Despejando um copo cheio de água na jarra, o volume de água atinge $\frac{1}{3}$ da sua capacidade. Quantos copos cheios mais ainda serão necessários para acabar de encher a jarra?
 
@@ -213,7 +213,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of balls in a box given divisibility condition on Mariazinha's picks*
+*Número de bolas em uma caixa, dada a condição de divisibilidade nas escolhas de Mariazinha*
 
 > Carlinhos escreve números inteiros positivos diferentes e menores do que $1000$ em várias bolas e coloca-as numa caixa, de modo que Mariazinha possa pegar ao acaso duas dessas bolas. Quantas bolas no máximo Carlinhos irá colocar na caixa se os números das duas bolas deverão ter um divisor comum maior do que $1$?
 
@@ -307,7 +307,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of gray square in 4th and 5th figures in a sequence of five 27cm squares*
+*Área do quadrado cinza nas 4ª e 5ª figuras de uma sequência de cinco quadrados de 27 cm*
 
 > Com cinco quadrados com lados de $27\,\text{cm}$, formamos uma sequência de figuras, das quais as quatro primeiras são
 >

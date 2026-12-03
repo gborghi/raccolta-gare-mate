@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Angle in regular pentagon with internal equilateral triangle point*
+*Ângulo no pentágono regular com ponto do triângulo equilátero interno*
 
 > Na figura, $ABCDE$ é um pentágono regular e $AEF$ é um triângulo eqüilátero. Seja $P$ um ponto sobre o segmento $BF$, no interior de $ABCDE$, e tal que o ângulo $\widehat{PEA}$ mede $12º$, como mostra a figura abaixo. Calcule a medida, em graus, do ângulo $\widehat{PAC}$.
 
@@ -158,7 +158,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Functional equation f(x+f(y))=x+f(f(y)), find f(2005)*
+*Equação funcional f(x+f(y))=x+f(f(y)), determine f(2005)*
 
 > A função $f:\mathbb{R}\to\mathbb{R}$ satisfaz $f(x+f(y))=x+f(f(y))$ para todos os números reais $x$ e $y$. Sabendo que $f(2)=8$, calcule $f(2005)$.
 
@@ -293,7 +293,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Cross-section of right prism with equilateral triangle base cut by plane*
+*Seção transversal de prisma reto com base triangular equilátera, cortado por um plano*
 
 > Um prisma é reto e tem como base um triângulo equilátero. Um plano corta o prisma mas não corta nenhuma de suas bases, determinando uma secção triangular de lados $a$, $b$ e $c$. Calcule o lado da base do prisma em função de $a$, $b$ e $c$.
 
@@ -338,7 +338,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ordered sequences of Flamengo results with 20 points, no defeat*
+*Sequências ordenadas de resultados do Flamengo com 20 pontos, sem derrota*
 
 > No campeonato tumboliano de futebol, cada vitória vale três pontos, cada empate vale um ponto e cada derrota vale zero ponto. Um resultado é uma vitória, empate ou derrota. Sabe-se que o Flameiras não sofreu nenhuma derrota e tem $20$ pontos, mas não se sabe quantas partidas esse time jogou. Quantas seqüências ordenadas de resultados o Flameiras pode ter obtido? Representando vitória por $V$, empate por $E$ e derrota por $D$, duas possibilidades, por exemplo, são $(V, E, E, V, E, V, V, V, E, E)$ e $(E, V, V, V, V, V, E, V)$.
 
@@ -383,7 +383,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest possible maximum term of AP with six distinct prime terms*
+*Menor valor máximo possível do termo de uma PA com seis termos primos distintos*
 
 > Determine o menor valor possível do maior termo de uma progressão aritmética com todos os seus sete termos $a_1,\,a_2,\,a_3,\,a_4,\,a_5,\,a_6,\,a_7$ primos positivos distintos.
 >

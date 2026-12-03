@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Extend multiplication pattern to find missing multiplier*
+*Estenda o padrão de multiplicação para encontrar o multiplicador faltante*
 
 > Observe as multiplicações a seguir:
 > $$12\,345\,679 \times 18 = 222\,222\,222$$
@@ -80,7 +80,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Salary with overtime: find base pay*
+*Salário com hora extra: encontre o salário base*
 
 > Outro dia ganhei $250$ reais, incluindo o pagamento de horas extras. O salário (sem horas extras) excede em $200$ reais o que recebi pelas horas extras. Qual é o meu salário sem horas extras?
 >
@@ -402,7 +402,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Cost of alcohol to drive 600 km at 25 km per 3 litres*
+*Custo do álcool para percorrer 600 km a 25 km a cada 3 litros*
 
 > $1$ litro de álcool custa $R\$0{,}75$. O carro de Henrique percorre $25$ km com $3$ litros de álcool. Quantos reais serão gastos em álcool para percorrer $600$ km?
 >
@@ -623,7 +623,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ages of father and son given past and future conditions*
+*Idades do pai e do filho, dadas condições passadas e futuras*
 
 > Há $18$ anos Hélio tinha precisamente três vezes a idade de seu filho. Agora tem o dobro da idade desse filho. Quantos anos têm Hélio e seu filho?
 >
@@ -882,7 +882,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Game of sticks: winning first move from 1000*
+*Jogo dos palitos: jogada inicial vencedora a partir de 1000*
 
 > Em um jogo de duas pessoas, os jogadores tiram, alternadamente, $1$, $2$, $3$, $4$ ou $5$ palitos de uma pilha que inicialmente tem $1000$ palitos. Ganha o jogador que tirar o último palito da pilha. Quantos palitos o jogador que começa deve tirar na sua jogada inicial de modo a assegurar sua vitória?
 >
@@ -1049,7 +1049,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*100th term of sequence: multiples of 7 or 8 in order*
+*100º termo da sequência: múltiplos de 7 ou 8 em ordem*
 
 > Escrevem-se, em ordem crescente, os números inteiros e positivos que sejam múltiplos de $7$ ou de $8$ (ou de ambos), obtendo-se $7$, $8$, $14$, $16$, $\ldots$. O $100^\circ$ número escrito é:
 >

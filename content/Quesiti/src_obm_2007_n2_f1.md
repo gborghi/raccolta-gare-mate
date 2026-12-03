@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sum of digits of 101 times a repunit with 2007 ones*
+*Soma dos dígitos de 101 vezes um repunit com 2007 uns*
 
 > Observe as multiplicações a seguir:
 > $$101 \times 11 = 1111$$
@@ -140,7 +140,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Equilateral triangle and square with parallel sides, find angle x*
+*Triângulo equilátero e quadrado com lados paralelos, determine o ângulo x*
 
 > Na figura, o lado $\overline{AB}$ do triângulo eqüilátero $ABC$ é paralelo ao lado $\overline{DG}$ do quadrado $DEFG$. Qual é o valor do ângulo $x$?
 >
@@ -194,7 +194,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ratio of adults to children given men:women and women:children*
+*Razão entre adultos e crianças, dado homem:mulher e mulher:criança*
 
 > Em uma certa cidade, a razão entre o número de homens e mulheres é $2:3$ e entre o número de mulheres e crianças é $8:1$. A razão entre o número de adultos e crianças é:
 >
@@ -244,7 +244,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Total students given percentages and 156 who solved everything*
+*Total de alunos com percentuais e 156 que resolveram tudo*
 
 > Em uma prova de olimpíada, $15\%$ dos estudantes não resolveram nenhum problema, $25\%$ resolveram pelo menos um problema, mas cometeram algum erro, e os restantes, $156$ estudantes, resolveram todos os problemas corretamente. O número de estudantes que participaram da olimpíada foi:
 >
@@ -347,7 +347,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Square garden made of five equal-area squares, find total area*
+*Jardim quadrado formado por cinco quadrados de área igual; determine a área total.*
 
 > O jardim da casa de Maria é formado por cinco quadrados de igual área e tem a forma da figura abaixo. Se $AB = 10$ m, então a área do jardim em metros quadrados é:
 >
@@ -560,7 +560,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two quadratics with a common root, product of the two non-common roots*
+*Duas quadráticas com uma raiz comum, produto das duas raízes não comuns*
 
 > As equações do 2º grau $2007x^2 + 2008x + 1 = 0$ e $x^2 + 2008x + 2007 = 0$ têm uma raiz comum. Qual é o valor do produto das duas raízes que não são comuns?
 >
@@ -942,7 +942,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Die with opposite faces summing to 7, direction of face 1 after moves*
+*Dado com faces opostas cuja soma é 7, direção da face 1 após os movimentos*
 
 > O desenho abaixo mostra um dado comum cujas somas das pontuações em faces opostas é sempre igual a $7$. Ele é colocado em uma mesa horizontal com a face “1” voltada para Leste. O dado é, então, movido quatro vezes.
 >
@@ -1281,7 +1281,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*3-digit numbers abc with b=a^2+c^2, a≠0: difference max minus min*
+*Números de 3 dígitos abc com b=a^2+c^2, a≠0: diferença entre o máximo e o mínimo*
 
 > Considere todos os números $\overline{abc}$ de três algarismos onde $b = a^2 + c^2$ e $a \ne 0$. A diferença entre o maior e o menor destes números é um número:
 >
@@ -1332,7 +1332,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sequence a_{n+1}=2×(digit sum of a_n)+1, sum of terms 31 to 35*
+*Sequência a_{n+1}=2×(soma dos dígitos de a_n)+1, soma dos termos de 31 a 35*
 
 > Seja $\{a_n\}$ uma seqüência na qual cada termo é definido como o dobro da soma dos algarismos do termo anterior, mais uma unidade. Por exemplo, se $a_n = 234$, então $a_{n+1} = 2(2 + 3 + 4) + 1$. Se $a_1 = 1$, o valor de $a_{31} + a_{32} + a_{33} + a_{34} + a_{35}$ é igual a:
 >

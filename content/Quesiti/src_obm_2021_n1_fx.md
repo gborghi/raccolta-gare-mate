@@ -72,7 +72,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count triples of positive integers with divisibility conditions*
+*Conte triplas de inteiros positivos com condições de divisibilidade*
 
 > Existem quantas triplas de inteiros positivos $(a, b, c)$ com $a < b < c$ tais que $a$ é um divisor de $b$, $b$ é um divisor de $c$ e $a + b + c \le 20$?
 
@@ -253,7 +253,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Code lock with n buttons: minimum presses to guarantee opening*
+*Tranca de código com n botões: número mínimo de pressionamentos para garantir a abertura*
 
 > Certa loja vende modelos de cofres com fechaduras de código que têm $n$ botões numerados de 1 até $n$ e um botão $C$ para começar.
 >

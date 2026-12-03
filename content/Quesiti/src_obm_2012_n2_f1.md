@@ -71,7 +71,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Self-referential: how many vowels are the correct answer*
+*Auto-referencial: quantas vogais há na resposta correta?*
 
 > Quantas vogais têm a resposta correta desse problema? Não conte a letra A ou E das alternativas A e E.
 >
@@ -298,7 +298,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Painted fraction of figure with six side-2 equilateral triangles and a side-1 hexagon*
+*Fração pintada da figura com seis triângulos equiláteros de lado 2 e um hexágono de lado 1*
 
 > A figura mostra seis triângulos equiláteros com lados de comprimento $2$ e um hexágono regular de lados de comprimento $1$. Qual é a fração da área total que está pintada?
 >
@@ -418,7 +418,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Holiday date from last digit of 2016^2014 and remainder of 2014^2014 mod 11*
+*Data do feriado a partir do último dígito de 2016^2014 e do resto de 2014^2014 mod 11*
 
 > Para homenagear a Copa do Mundo e as Olimpíadas no Brasil, Esmeralda, a prefeita da cidade Gugulândia, decidiu que seria feriado em sua cidade no dia $x$ do mês de número $y$, onde $x$ é o último algarismo do número $2016^{2014}$ e $y$ é o resto de $2014^{2016}$ na divisão por $11$. Assim, esse feriado será no dia:
 >
@@ -481,7 +481,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*How many times digit 7 repeats in a sequence to form smallest multiple of 77*
+*Quantas vezes o dígito 7 se repete numa sequência para formar o menor múltiplo de 77?*
 
 > Fernando escreveu uma sequência de números $123456123456123456\ldots$ Quantas vezes no mínimo ele deve repetir o $123456$ de modo que o número se torne múltiplo de $77$?
 >
@@ -538,7 +538,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ways to tile a 4x4 board with one 2x2 square and four L-trominoes*
+*Maneiras de ladrilhar um tabuleiro 4x4 com um quadrado 2x2 e quatro trominós em L*
 
 > De quantas maneiras podemos cobrir um tabuleiro $4 \times 4$ com um quadrado de lado $2$ e quatro peças idênticas no formato de L que ocupam três casinhas do tabuleiro? O tabuleiro não pode ser rotacionado, ou seja, as duas possibilidades a seguir devem ser consideradas distintas:
 >
@@ -828,7 +828,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of distinct distances between points in a 4x4 grid*
+*Número de distâncias distintas entre pontos em uma grade 4x4*
 
 > Quantas são as possíveis distâncias entre dois pontos distintos do reticulado $4 \times 4$ a seguir? Os pontinhos estão distribuidos em linhas e colunas igualmente espaçadas entre si por uma unidade.
 >
@@ -1066,7 +1066,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sum of values of m so roots of x^2-mx+m+5=0 are legs of a right triangle with hypotenuse 5*
+*Soma dos valores de m tais que as raízes de x^2-mx+m+5=0 sejam os catetos de um triângulo retângulo com hipotenusa 5*
 
 > Ao calcular as raízes da equação do segundo grau $x^2 - mx + m + 5 = 0$, Samuca percebeu que elas eram os catetos de um triângulo retângulo com hipotenusa de comprimento $5$. A soma dos possíveis valores de $m$ é:
 >
@@ -1355,7 +1355,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Measure of angle PBQ given right angle ABC and angle AFD=40 degrees*
+*Medida do ângulo PBQ, dado o ângulo reto ABC e o ângulo AFD = 40 graus*
 
 > Na figura a seguir, o ângulo $A\hat{B}C$ é reto; a reta $r$ corta os segmentos $AB$ e $BC$ em $D$ e $E$, respectivamente; as retas $CD$ e $AE$ se cortam em $F$; $P$ e $Q$ são as projeções ortogonais de $A$ e $C$ sobre a reta $r$, respectivamente. Sendo o ângulo entre as retas $CD$ e $AE$ igual a $m(A\hat{F}D) = 40^\circ$, a medida de $P\hat{B}Q$, em graus, é
 >
@@ -1416,7 +1416,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest subset of {1..25} with no two elements whose product is a perfect square*
+*Maior subconjunto de {1..25} sem dois elementos cujo produto seja um quadrado perfeito*
 
 > Quantos elementos tem o maior subconjunto de $\{1, 2, 3, \ldots, 25\}$ que não contém dois números distintos cujo produto é um quadrado perfeito?
 >

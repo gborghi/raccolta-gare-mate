@@ -233,7 +233,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ant turning 60 degrees each step: return after 2008 or 2009 steps?*
+*A formiga gira 60 graus a cada passo: retorna após 2008 ou 2009 passos?*
 
 > Uma formiga caminha no plano da seguinte maneira: inicialmente, ela anda $1\,\text{cm}$ em qualquer direção. Após, em cada passo, ela muda a direção da trajetória em $60^{\circ}$ para a esquerda ou direita e anda $1\,\text{cm}$ nessa direção. É possível que ela retorne ao ponto de onde partiu em
 >
@@ -290,7 +290,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Circumcenter O, secondary intersections, three lines concurrent*
+*Circuncentro O, interseções secundárias, três retas concorrentes*
 
 > Seja $ABC$ um triângulo e $O$ seu circuncentro. As retas $AB$ e $AC$ cortam o circuncírculo de $OBC$ novamente em $B_{1} \neq B$ e $C_{1} \neq C$, respectivamente, as retas $BA$ e $BC$ cortam o circuncírculo de $OAC$ em $A_{2} \neq A$ e $C_{2} \neq C$, respectivamente, e as retas $CA$ e $CB$ cortam o circuncírculo de $OAB$ em $A_{3} \neq A$ e $B_{3} \neq B$, respectivamente. Prove que as retas $A_{2}A_{3}$, $B_{1}B_{3}$ e $C_{1}C_{2}$ passam por um mesmo ponto.
 

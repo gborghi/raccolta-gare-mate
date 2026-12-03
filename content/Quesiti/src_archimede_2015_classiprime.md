@@ -777,7 +777,7 @@ level: Classi Prime
 
 *Student with the greatest probability given a chosen page and the sum of its digits*
 
-> In a school on the island of Kenoncè, to choose who to question among her 21 students, Professor Bocciotutti does this:
+> Dans une école située sur l'île de Kenoncè, pour choisir qui interroger parmi ses 21 élèves, le professeur Bocciotutti procède ainsi :
 > (a) She opens a book of 288 pages at random (numbered from 1 to 288), chooses at random one of the two pages it is open to, and checks its number N.
 > (b) If N ≤ 21 she takes from the register list the student marked with number N; otherwise she replaces N with the sum of its digits and repeats operation (b).
 > What is the number of the student who has the greatest probability of being chosen?

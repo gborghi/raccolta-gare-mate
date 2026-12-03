@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count 2x2 grids with integers 1–9 under ordering constraints*
+*Conte grades 2x2 com inteiros de 1 a 9 sob restrições de ordenação*
 
 > Num tabuleiro $2 \times 2$, como o mostrado a seguir, escreveremos números inteiros de $1$ a $9$ obedecendo à seguinte regra: $A > B$, $C > D$, $A > C$ e $B > D$.
 >
@@ -86,7 +86,7 @@ $$\begin{array}{|c|c|}\hline A & B \\ \hline C & D \\ \hline\end{array}$$
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find smallest prime dividing $x^2+5x+23$ for some integer $x$*
+*Encontre o menor número primo que divide $x^2+5x+23$ para algum inteiro $x$*
 
 > Determine o menor número primo positivo que divide $x^2 + 5x + 23$ para algum inteiro $x$.
 
@@ -135,7 +135,7 @@ $$\begin{array}{|c|c|}\hline A & B \\ \hline C & D \\ \hline\end{array}$$
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove BX=CX iff PQ is diameter of circumscribed circle*
+*Prove que BX=CX se, e somente se, PQ for diâmetro da circunferência circunscrita*
 
 > O triângulo $ABC$ está inscrito na circunferência $S$ e $AB < AC$. A reta que contém $A$ e é perpendicular a $BC$ encontra $S$ em $P$ ($P \neq A$). O ponto $X$ situa-se sobre o segmento $AC$ e a reta $BX$ intersecta $S$ em $Q$ ($Q \neq B$).
 >

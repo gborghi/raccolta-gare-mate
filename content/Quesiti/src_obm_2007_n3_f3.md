@@ -60,7 +60,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count integers c in [-2007,2007] for which x^2+c is a multiple of 2^2007 for some integer x*
+*Conte os inteiros c em [-2007,2007] para os quais x^2+c é múltiplo de 2^2007 para algum inteiro x*
 
 > Para quantos números inteiros $c$, $-2007 \le c \le 2007$, existe um inteiro $x$ tal que $x^2 + c$ é múltiplo de $2^{2007}$?
 

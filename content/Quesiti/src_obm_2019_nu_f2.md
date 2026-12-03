@@ -72,7 +72,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Existence of a continuous increasing function squeezed between consecutive iterated-exponential growth scales*
+*Existência de uma função contínua e crescente comprimida entre escalas de crescimento exponencial iterado consecutivas*
 
 > Seja $\exp^{[0]} : \mathbb{R} \to \mathbb{R}$ dada por $\exp^{[0]}(x) = x$, $\forall x \in \mathbb{R}$, e defina recursivamente, para cada inteiro positivo $n$, as funções $\exp^{[n]} : \mathbb{R} \to \mathbb{R}$ por
 > $$\exp^{[n]}(x) = e^{\exp^{[n-1]}(x)}, \quad \forall x \in \mathbb{R},$$

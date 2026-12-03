@@ -251,7 +251,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Mixtilinear incircles tangent lines form triangle: incentre-circumcentre collinearity*
+*As retas tangentes às incírculos mixtilíneos formam um triângulo: colinearidade entre incentro e circuncentro*
 
 > Seja $ABC$ um triângulo com incentro $I$ e incírculo $\omega$. O círculo $\omega_A$ tangencia externamente $\omega$ e toca os lados $AB$ e $AC$ em $A_1$ e $A_2$, respectivamente. Seja $r_A$ a reta $A_1 A_2$. Defina $r_B$ e $r_C$ de modo análogo. As retas $r_A$, $r_B$ e $r_C$ determinam um triângulo $XYZ$. Prove que o incentro de $XYZ$, o circuncentro de $XYZ$ e $I$ são colineares.
 

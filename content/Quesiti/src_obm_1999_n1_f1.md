@@ -65,7 +65,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Calculator keys D (duplicate units digit) and T (erase units digit); find result for 1999.*
+*Teclas da calculadora D (duplicar algarismo das unidades) e T (apagar algarismo das unidades); encontre o resultado para 1999.*
 
 > A calculadora de Juliana é bem diferente. Ela tem uma tecla $\mathbf{D}$, que duplica o número escrito no visor e a tecla $\mathbf{T}$, que apaga o algarismo das unidades do número escrito no visor. Assim, por exemplo, se estiver escrito 123 no visor e apertarmos $\mathbf{D}$, teremos 246; depois, apertando $\mathbf{T}$, teremos 24. Suponha que esteja escrito 1999. Se apertamos $\mathbf{D}$ depois $\mathbf{T}$, em seguida $\mathbf{D}$, depois $\mathbf{T}$, teremos o número:
 >
@@ -186,7 +186,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Linha de metrô com 12 estações equally-spaced; determine o comprimento total.*
+*Linha de metrô com 12 estações igualmente espaçadas; determine o comprimento total.*
 
 > Numa certa cidade, o metrô tem todas suas 12 estações em linha reta. A distância entre duas estações vizinhas é sempre a mesma. Sabe-se que a distância entre a terceira e a sexta estações é igual a $3\,300$ metros. Qual é o comprimento dessa linha?
 >
@@ -395,7 +395,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Marbles redistributed to boys and girls; find percentage of boys.*
+*Bolinhas de gude redistribuídas entre meninos e meninas; determine a porcentagem de meninos.*
 
 > Dona Zizi comprou 2 balas para cada aluno de uma 5ª série. Mas como os meninos andavam meio barulhentos, ela resolveu redistribuir essas balas, dando 5 para cada menina e apenas 1 para cada menino. Podemos concluir que na 5ª série
 >
@@ -673,7 +673,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Letícia sells all CDs at same price to three friends; find minimum number of CDs.*
+*Letícia vende todos os CDs pelo mesmo preço para três amigos; determine o número mínimo de CDs.*
 
 > Letícia vendeu todos seus CDs de videogames para três amigos, que lhe pagaram, respectivamente, R$\,240{,}00, R$\,180{,}00 e R$\,320{,}00. Todos os CDs tinham o mesmo preço. Quantos CDs tinha Letícia no mínimo?
 >
@@ -726,7 +726,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Cards on a table; mean of all is 5, mean of Y's neighbours is 3; find X.*
+*Cartas sobre uma mesa; a média de todas é 5, a média dos vizinhos de Y é 3; ache X.*
 
 > 6 cartões com números somente numa das faces são colocados sobre uma mesa conforme a ilustração. Os cartões $X$ e $Y$ estão com a face numerada voltada para baixo. A média aritmética dos números de todos os cartões é 5. A média aritmética dos números do cartão $Y$ e seus três vizinhos é 3. Qual é o número escrito no cartão $X$?
 >
@@ -782,7 +782,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Three ages related by fractions; find their sum.*
+*Três idades relacionadas por frações; encontre a soma delas.*
 
 > Rafael tem $\dfrac{2}{3}$ da idade de Roberto e é 2 anos mais jovem que Reinaldo. A idade de Roberto representa $\dfrac{4}{3}$ da idade de Reinaldo. Em anos, a soma das idades dos três é:
 >
@@ -886,7 +886,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two right triangles and a rectangle assembled into a square; find side length.*
+*Dois triângulos retângulos e um retângulo montados formando um quadrado; determine o comprimento do lado.*
 
 > No desenho ao lado estão representados quatro triângulos retângulos e um retângulo, bem como suas medidas. Juntando todas essas figuras, podemos construir um quadrado. O lado desse quadrado irá medir:
 >

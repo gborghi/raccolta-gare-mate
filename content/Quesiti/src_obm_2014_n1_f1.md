@@ -191,7 +191,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Class composition / ratio problem with multiple-choice ratios*
+*Problema de composição de turma / razão com razões de múltipla escolha*
 
 > Numa classe do sexto ano, a professora sabe que todo grupo que montar com 13 alunos terá pelo menos uma menina e todo grupo que formar com 21 alunos terá pelo menos um menino. Sendo o número de alunos desta classe o maior possível, qual é a razão entre o número de meninos e o número de meninas desta classe?
 >
@@ -248,7 +248,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Four equal 20 cm squares stacked corner-to-center; area of the resulting figure*
+*Quatro quadrados iguais de 20 cm empilhados de canto a centro; área da figura resultante*
 
 > Esmeralda tem quatro folhas quadradas iguais, de lado $20$ cm. Ela cola uma folha sobre a outra, fazendo um vértice da folha de cima coincidir com o centro da folha de baixo, de modo que os lados da folha de cima sejam paralelos aos lados da folha de baixo, conforme figuras $1$ e $2$. Ela continua fazendo isto, até colar as quatro folhas, conforme figuras $3$ e $4$. Qual é a área da figura $4$?
 >
@@ -309,7 +309,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Cards 1 to 2014 colored yellow/green/black cyclically; which statements are true*
+*Cartas de 1 a 2014 coloridas em amarelo/verde/preto ciclicamente; quais afirmações são verdadeiras?*
 
 > Ana enfileira $2014$ cartões e os numera de $1$ até $2014$. Em seguida, ela os pinta, a partir do primeiro, com as cores amarela, verde e preta, um de cada cor, sempre nessa ordem. Considere as seguintes afirmações:
 >
@@ -503,7 +503,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Table of directed fares between five cities; minimum cost to visit all*
+*Tabela de tarifas direcionadas entre cinco cidades; custo mínimo para visitar todas*
 
 > A tabela ao lado mostra o preço em reais das passagens para viagens entre duas das cidades $A$, $B$, $C$, $D$ e $E$. Note que o preço de ida e o preço de volta entre duas mesmas cidades podem ser diferentes. Pablo quer sair de uma dessas cidades e visitar todas as demais gastando o mínimo possível. Quanto Pablo irá gastar?
 >
@@ -570,7 +570,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Buying 20 pens and 20 pencils at two shops with promotions; how much can be saved*
+*Comprando 20 canetas e 20 lápis em duas lojas com promoções; quanto se pode economizar?*
 
 > Joana foi comprar $20$ canetas e comparou os preços em duas lojas: na loja A, cada caneta custa $3$ reais, mas há uma promoção de $5$ canetas pelo preço de $4$, e na loja B, cada caneta custa $4$ reais, mas a cada $5$ canetas compradas, como brinde ela pode levar até mais duas de graça. Tentando fazer a melhor escolha entre comprar somente na loja A ou somente na loja B, quanto ela pode economizar?
 >
@@ -685,7 +685,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Three painters paint three 60 m walls at different rates, helping each other; total time*
+*Três pintores pintam três paredes de 60 m a ritmos diferentes, ajudando-se mutuamente; tempo total*
 
 > Manuel, Antônio e Joaquim começam a pintar, no mesmo instante, três muros iguais de $60$ metros de comprimento, um muro para cada um. Nos $10$ primeiros minutos de trabalho, Manuel pinta $2$ metros, Antônio $3$ metros e Joaquim, $5$ metros. Quem termina a sua parte, imediatamente passa a ajudar os outros, até que os três juntos terminem todo o trabalho, cada um mantendo o seu ritmo até o final. Quanto tempo levou para o trabalho ser feito?
 >
@@ -703,7 +703,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Tre pittori dipingono tre pareti di 60 m ciascuna a velocità diverse, aiutandosi a vicenda; tempo totale*
+*Três pintores pintam três paredes de 60 m cada, a velocidades diferentes, ajudando-se mutuamente; tempo total*
 
 > Manuel, Antonio e Joaquim iniziano a dipingere, nello stesso istante, tre pareti uguali di $60$ metri di lunghezza, una parete ciascuno. Nei primi $10$ minuti di lavoro, Manuel dipinge $2$ metri, Antonio $3$ metri e Joaquim $5$ metri. Non appena ciascuno finisce la propria parte, va subito ad aiutare gli altri, finché tutti e tre insieme non completano tutto il lavoro, mantenendo lo stesso ritmo fino alla fine. Quanto tempo hanno impiegato per finire il lavoro?
 >
@@ -799,7 +799,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Rosa distributes among nephews; 10 left over, then 22, finally distributes 240; amount each got*
+*Rosa distribui entre os sobrinhos; sobram 10, depois 22, por fim distribui 240; quantia que cada um recebeu*
 
 > Rosa resolveu distribuir $250$ reais para seus sobrinhos, dando a mesma quantia inteira (sem centavos) para cada um e percebeu que sobrariam $10$ reais. Então ela pensou em diminuir em $1$ real a quantia de cada um e descobriu que sobrariam $22$ reais. Por fim, ela resolveu distribuir apenas $240$ reais. Quanto ganhou cada sobrinho?
 >
@@ -1089,7 +1089,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*All four-distinct-digit numbers sorted; largest positive difference between neighbors*
+*Todos os números de quatro dígitos distintos estão ordenados; maior diferença positiva entre vizinhos*
 
 > Juca fez uma lista de todos os números inteiros positivos de quatro algarismos distintos, em ordem crescente. Em seguida, fez outra lista das diferenças positivas entre todos os pares de números vizinhos. Na segunda lista, qual foi o maior número que Juca escreveu?
 >

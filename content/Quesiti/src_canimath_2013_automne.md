@@ -289,7 +289,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Four collinear points: every circle through A,B meets circle through C,D*
+*Quatre points colinéaires : tout cercle passant par A et B coupe le cercle passant par C et D.*
 
 > Soit $A$, $B$, $C$ et $D$ quatre points distincts dans le plan. Il se trouve que tout cercle qui passe par $A$ et $B$ rencontre tout cercle qui passe par $C$ et $D$.
 >
@@ -388,7 +388,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Positive integer a with 5 times more positive divisors than a itself*
+*Entier positif a ayant 5 fois plus de diviseurs positifs que a lui-même*
 
 > Soit $a$ un entier strictement positif, tel que $a^3$ possède $5$ fois plus de diviseurs positifs que $a$.
 >

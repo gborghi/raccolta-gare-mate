@@ -82,7 +82,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Nine cards 1–9 stacked; three people draw two each; analyse remaining sums*
+*Nove cartas de 1 a 9 empilhadas; três pessoas tiram duas cada; analise as somas restantes*
 
 > Nove cartões numerados de $1$ a $9$ em uma de suas faces foram misturados e empilhados. Ana, Beto e Célio pegaram dois cartões cada um, deixando três cartões na pilha.
 >
@@ -281,7 +281,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triangle areas with midpoint, squares built on sides, and nested squares figure*
+*Áreas de triângulos com ponto médio, quadrados construídos sobre os lados e figura de quadrados aninhados*
 
 > a) O ponto $M$ pertence ao lado $BC$ do triângulo $ABC$ ao lado de modo que $BM = MC$. Se a área do triângulo $AMC$ é igual a $5\text{ cm}^2$, qual é a área do triângulo $ABC$?
 >

@@ -15,7 +15,7 @@ level: PUMaC Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Primi che dividono una somma di potenze*
+*Primes dividing a sum of powers*
 
 > Find the sum of all primes $p$ such that $p$ divides $2^p + 4^p + \cdots + 510^p$.
 
@@ -225,7 +225,7 @@ level: PUMaC Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Somme massime di radici dell'unità*
+*Maximum sums of roots of unity*
 
 > For each positive integer $n$, let $\zeta_{n0},\zeta_{n1},\ldots,\zeta_{n(n-1)}$ denote the $n$ distinct complex solutions to $z^n=1$. Compute
 > $$\lim_{n\to\infty}\max_{T\subseteq\{0,1,\ldots,n-1\}}\frac{1}{n}\left|\sum_{i\in T}\zeta_{ni}\right|.$$
@@ -262,7 +262,7 @@ level: PUMaC Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*MCD più mcm uguale alla somma*
+*GCD plus LCM equals the sum*
 
 > Compute the number of ordered pairs $(a,b)$ of positive integers satisfying $ab\le 100$ and $\gcd(a,b)+\operatorname{lcm}(a,b)=a+b$.
 
@@ -400,7 +400,7 @@ level: PUMaC Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Il gioco delle carte con sottoinsiemi*
+*The Card Game with Subsets*
 
 > In a game, each of $6$ players get a card on which is printed a nonempty subset of $\{1,2,3,4,5\}$. Each round, an integer from $1$ through $5$ is selected at random, and any player who has this number on their card circles it. The player who first circles all numbers on their card wins. It is known that every player has a nonzero chance of winning, and there is no possibility of a tie. It is also known that three of the cards are $\{1,2,3\}$, $\{2,3,4\}$, and $\{3,4,5\}$. If each player multiplies the numbers on their card together, what is the sum of these $6$ products?
 
@@ -513,7 +513,7 @@ level: PUMaC Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Parte intera di una soluzione con radici annidate*
+*Integer part of a solution involving nested radicals*
 
 > Let $x$ be the unique real number which satisfies
 > $$x=\frac{\sqrt{2}}{\sqrt{\sqrt{x+1}+\sqrt{x}}-\sqrt{\sqrt{x}+\sqrt{x-1}}}.$$
@@ -531,7 +531,7 @@ level: PUMaC Team Round
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Parte intera di una soluzione con radici annidate*
+*Integer part of a solution involving nested radicals*
 
 > Sia $x$ l'unico numero reale che soddisfa
 > $$x=\frac{\sqrt2}{\sqrt{\sqrt{x+1}+\sqrt x}-\sqrt{\sqrt x+\sqrt{x-1}}}.$$

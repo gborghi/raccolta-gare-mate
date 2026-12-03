@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count rectangular parallelepipeds from 24 unit cubes*
+*Conte os paralelepípedos retangulares formados a partir de 24 cubos unitários*
 
 > De quantas maneiras diferentes podemos construir um paralelepípedo usando exatamente 24 blocos cúbicos de medidas $1 \times 1 \times 1$?
 >
@@ -68,7 +68,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find side length of square I in rectangle divided into 9 squares*
+*Encontre o comprimento do lado do quadrado I no retângulo dividido em 9 quadrados.*
 
 > O retângulo ao lado está dividido em $9$ quadrados, $A$, $B$, $C$, $D$, $E$, $F$, $G$, $H$ e $I$. O quadrado $A$ tem lado $1$ e o quadrado $B$ tem lado $9$.
 >
@@ -125,7 +125,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Red/blue 100 points on a line; determine colour of rightmost point*
+*Vermelho/azul: 100 pontos em uma reta; determine a cor do ponto mais à direita*
 
 > Pintamos de vermelho ou azul $100$ pontos em uma reta. Se dois pontos vizinhos são vermelhos, pintamos o segmento que os une de vermelho. Se dois pontos vizinhos são azuis, pintamos o segmento de azul. Finalmente, se dois pontos vizinhos têm cores distintas, pintamos o segmento de verde. Feito isto, existem exatamente $20$ segmentos verdes.
 >
@@ -180,7 +180,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Place integers 1–10 in star; each row of 4 in increasing or decreasing order*
+*Coloque os inteiros de 1 a 10 na estrela; cada linha de 4 deve estar em ordem crescente ou decrescente.*
 
 > Desejamos escrever os inteiros de $1$ a $10$ nas casas do desenho ao lado de tal forma que quaisquer quatro números alinhados aparecem em ordem crescente ou decrescente.
 >

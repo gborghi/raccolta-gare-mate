@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Reading a bar chart of monthly billing of companies A and B in the second half of 2001*
+*Lendo um gráfico de barras da faturação mensal das empresas A e B no segundo semestre de 2001*
 
 > O gráfico abaixo mostra o faturamento mensal das empresas A e B no segundo semestre de 2001.
 >
@@ -149,7 +149,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*A merchant sells two articles and computes total gain given percentage profit and loss*
+*Um comerciante vende dois artigos e calcula o ganho total, dado o percentual de lucro e de prejuízo.*
 
 > Um comerciante comprou dois carros por um total de R$ 27.000,00. Vendeu o primeiro com lucro de $10\%$ e o segundo com prejuízo de $5\%$. No total ganhou R$ 750,00. Os preços de compra foram, respectivamente,
 >
@@ -285,7 +285,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Choosing cheapest transport for a school trip: rented vans vs hired buses, find minimum N children*
+*Escolhendo o transporte mais barato para uma excursão escolar: vans alugadas vs. ônibus contratados; determine o número mínimo N de crianças*
 
 > Uma escola vai organizar um passeio ao zoológico. Há duas opções de transporte. A primeira opção é alugar “vans”: cada van pode levar até 6 crianças e seu aluguel custa R$60,00. A segunda opção é contratar uma empresa para fazer o serviço: a empresa utiliza ônibus com capacidade para 48 crianças e cobra R$237,00 mais R$120,00 por ônibus utilizado. A escola deve preferir a empresa que utiliza ônibus se forem ao passeio pelo menos N crianças. O valor de N é:
 >
@@ -342,7 +342,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Alice undergoes four successive percentage height changes; find net effect*
+*Alice passa por quatro variações percentuais sucessivas na altura; determine o efeito líquido.*
 
 > Durante sua viagem ao país das Maravilhas a altura de Alice sofreu quatro mudanças sucessivas da seguinte forma: primeiro ela tomou um gole de um líquido que estava numa garrafa em cujo rótulo se lia: "beba-me e fique 25% mais alta". A seguir, comeu um pedaço de uma torta onde estava escrito: "prove-me e fique 10% mais baixa"; logo após tomou um gole do líquido de outra garrafa cujo rótulo estampava a mensagem: "beba-me e fique 10% mais alta". Finalmente, comeu um pedaço de outra torta na qual estava escrito:"prove-me e fique 20% mais baixa". Após a viagem de Alice, podemos afirmar que ela:
 >
@@ -535,7 +535,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*A square is cut into two squares, four trapezoids and two triangles; an octagon is reassembled, find fraction of area eliminated*
+*Um quadrado é cortado em dois quadrados, quatro trapézios e dois triângulos; um octógono é remontado; determine a fração da área eliminada.*
 
 > Traçando segmentos, podemos dividir um quadrado em dois quadradinhos congruentes, quatro trapézios congruentes e dois triângulos congruentes, conforme indica o desenho abaixo, à esquerda. Eliminando algumas dessas partes, podemos montar o octógono representado à direita. Que fração da área do quadrado foi eliminada?
 >
@@ -722,7 +722,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*System of three reciprocal-sum equations; find value of x+3y+2z*
+*Sistema de três equações de soma de recíprocos; determine o valor de x+3y+2z*
 
 > Os valores de $x$, $y$ e $z$ que satisfazem às equações $x+\dfrac{1}{y}=5$, $y+\dfrac{1}{z}=1$ e $z+\dfrac{1}{x}=2$ são tais que $x+3y+2z$ é igual a:
 >
@@ -1042,7 +1042,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Functional equation f(x)+2 f(2002/x)=3x for x>0; find f(2)*
+*Equação funcional f(x)+2 f(2002/x)=3x para x>0; determine f(2)*
 
 > Seja $f$ uma função real de variável real que satisfaz a condição:
 >
@@ -1518,7 +1518,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triangle ABC, angle A=60, angle B=50, M midpoint of AB, P on BC with AC+CP=BP; find angle MPC*
+*Triângulo ABC, ângulo A=60, ângulo B=50, M ponto médio de AB, P em BC tal que AC+CP=BP; determine o ângulo MPC*
 
 > No triângulo $ABC$, o ângulo $\hat{A}$ mede $60^\circ$ e o ângulo $B$ mede $50^\circ$. Sejam $M$ o ponto médio do lado $AB$ e $P$ o ponto sobre o lado $BC$ tal que $AC+CP=BP$. Qual a medida do ângulo $MPC$?
 >

@@ -256,7 +256,7 @@ level: 2 livello
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Minimo i>0 per cui a_i multiplo di 19 nella ricorrenza*
+*Minimo i>0 tale che a_i sia multiplo di 19 nella ricorrenza*
 
 > Siano a0, a1, a2, . . . numeri interi tali che a0 = 19, a1 = 25, e per ogni n ≥0 valga an+2 = 2an+1−an.
 > Qual è il più piccolo i > 0 per cui ai è multiplo di 19?
@@ -653,7 +653,7 @@ level: 2 livello
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Più grande primo di due cifre con varie condizioni di primalità*
+*Primo più grande a due cifre con varie condizioni di primalità*
 
 > Determinare il più grande numero di due cifre tale che:
 > a) sia un numero primo;
@@ -767,7 +767,7 @@ level: 2 livello
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Q punto medio di AP è ortocentro di ADE*
+*Q, punto medio di AP, è l'ortocentro di ADE*
 
 > ESERCIZIO DIMOSTRATIVO
 > Sia AB una corda di una circonferenza e P un punto interno ad AB tale che AP = 2PB. Sia
