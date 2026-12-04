@@ -18,6 +18,8 @@ import navbarScript from "../../components/scripts/navbar.inline"
 import qlangScript from "../../components/scripts/qlang.inline"
 // @ts-ignore
 import atomRouterScript from "../../components/scripts/atomRouter.inline"
+// @ts-ignore
+import statisticheScript from "../../components/scripts/statistiche.inline"
 import styles from "../../styles/custom.scss"
 import popoverStyle from "../../components/styles/popover.scss"
 import { BuildCtx } from "../../util/ctx"
@@ -284,6 +286,8 @@ function addGlobalPageResources(ctx: BuildCtx, componentResources: ComponentReso
   // SPA reader: must run AFTER qlang so qlang's "nav"/"atomrender" listeners are
   // registered before atomRouter fires "atomrender" on its first render.
   componentResources.afterDOMLoaded.push(atomRouterScript)
+  // /statistiche: the loader only runs if this file is emitted into postscript.js.
+  componentResources.afterDOMLoaded.push(statisticheScript)
 
   if (cfg.enableSPA) {
     componentResources.afterDOMLoaded.push(spaRouterScript)
