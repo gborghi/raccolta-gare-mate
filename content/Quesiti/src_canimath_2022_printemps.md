@@ -560,7 +560,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Isosceles triangle, two angle bisectors, prove an angle equality*
+*Triangle isocèle, deux bissectrices; démontrer une égalité d'angles*
 
 > Soit $ABC$ un triangle isocèle en $B$. Soit $D$ le point d'intersection de la bissectrice de l'angle $\widehat{BAC}$ avec le segment $[BC]$. Soit $E$ le point du segment $[AC]$ distinct de $C$ tel que $DE = DC$. Soit $F$ le point d'intersection de la bissectrice de l'angle $\widehat{AED}$ avec le côté $[AB]$. Montrer que $\widehat{AFE} = \widehat{EFD}$.
 

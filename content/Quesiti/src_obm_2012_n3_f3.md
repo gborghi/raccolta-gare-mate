@@ -156,7 +156,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Existence of positive integers with n^2 as sum of prime-power terms*
+*Existência de inteiros positivos tais que n² seja soma de potências de primos*
 
 > Determine se existem inteiros positivos $n$, $a_1$, $a_2$, $\ldots$, $a_{2012}$, todos maiores ou iguais a $2$, tais que
 > $$n^2 = a_1^2 + a_2^3 + a_3^5 + \cdots + a_i^{p_i} + \cdots + a_{2012}^{p_{2012}},$$

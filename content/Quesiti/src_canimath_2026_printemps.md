@@ -239,7 +239,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Grid with constant sums under an L-tromino and a domino*
+*Grille dont les sommes sous un tromino en L et un domino sont constantes*
 
 > Maxime écrit des nombres entiers non nécessairement distincts dans chacune des 64 cases d'une grille $8\times 8$. Maxime possède une pièce spéciale, qu'il peut tourner autant qu'il le souhaite, et il a le droit de la poser comme il le veut sur la grille tant que celle-ci ne déborde pas de la grille, et recouvre chaque case soit entièrement, soit pas du tout. Il remarque que chaque fois qu'il fait cela, la somme des nombres inscrits sur les cases qu'il recouvre est la même.
 >

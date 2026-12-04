@@ -254,7 +254,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Board m×n covered by T-tetromino (leaving 3) and L-tromino (leaving 2); find minimum m·n*
+*Tabuleiro m×n coberto por peças de tipo 1 (sobram 3 casas) e tipo 2 (sobram 2); achar o mínimo de m·n*
 
 > A figura a seguir apresenta peças de dois tipos: o Tipo 1, com $4$ quadradinhos, e o Tipo 2, com $3$ quadradinhos. Um tabuleiro com $m$ linhas e $n$ colunas foi coberto, sem sobreposição, com peças do Tipo 1 com a exceção de $3$ quadradinhos. Então, o mesmo tabuleiro foi coberto, também sem sobreposição, com peças do Tipo 2 com exceção de $2$ quadradinhos. As peças podem ser giradas, mas não podem sair do tabuleiro. Qual é o menor valor possível para o produto $m \cdot n$?
 

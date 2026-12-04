@@ -66,7 +66,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximize value of cryptarithm fraction with distinct digits*
+*Maximizar o valor de uma fração criptarítmica com dígitos distintos*
 
 > Na expressão $\dfrac{M \times A \times T \times E \times M}{A \times T \times I \times C \times A}$, letras diferentes representam dígitos diferentes e letras iguais representam dígitos iguais. Qual é o maior valor possível desta expressão?
 >

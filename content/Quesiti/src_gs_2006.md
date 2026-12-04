@@ -200,11 +200,11 @@ level: squadre
 <div class="qlang-switch" data-default="it"></div>
 
 
-*The guardian La fiaccola olimpica arde in un piazzale*
+*La fiaccola olimpica arde in un piazzale*
 
 ![[src_gs_2006__prob5.png]]
 
-> The guardian La fiaccola olimpica arde in un piazzale
+> La fiaccola olimpica arde in un piazzale
 > a forma di triangolo rettangolo isoscele, i cui lati minori sono
 > lunghi 80 metri. Un ferocissimo cane è incaricato della sorveglianza. Per permettere agli spettatori di guardare la fiaccola
 > più da vicino, gli organizzatori hanno pensato di limitare i

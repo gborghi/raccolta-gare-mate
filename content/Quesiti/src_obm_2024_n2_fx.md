@@ -80,7 +80,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Cyclic concyclicity result in triangle with circumscribed circles and midpoints*
+*Provar que K, L, X e Y estão sobre uma mesma circunferência*
 
 > Seja $ABC$ um triângulo escaleno. Sejam $E$ e $F$ os pontos médios dos lados $AC$ e $AB$, respectivamente, e seja $D$ um ponto qualquer no segmento $BC$. As circunferências circunscritas aos triângulos $BDF$ e $CDE$ intersectam a reta $EF$ em $K \neq F$ e $L \neq E$, respectivamente, e intersectam-se em $X \neq D$. O ponto $Y$ está sobre a reta $DX$ de modo que $AY$ é paralelo a $BC$. Prove que os pontos $K$, $L$, $X$ e $Y$ estão sobre uma mesma circunferência.
 

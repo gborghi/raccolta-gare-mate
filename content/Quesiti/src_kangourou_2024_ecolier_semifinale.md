@@ -136,7 +136,7 @@ level: kangourou
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Massima somma di cifre di un numero di 3 cifre divisibile per 4*
+*Massima somma delle cifre di un numero di 3 cifre divisibile per 4*
 
 > (Punti 4) Tra i numeri interi che hanno tre cifre e sono divisibili per 4, trova quello tale che la 
 > somma delle sue cifre è la più alta possibile. Quanto vale tale somma? 

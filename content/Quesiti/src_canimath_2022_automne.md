@@ -152,7 +152,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Rectangle ABCD; midpoints M, N; show angle MAN equals angle BPN*
+*Rectangle ABCD, milieux M et N; montrer que l'angle MAN égale l'angle BPN*
 
 > Soit $ABCD$ un rectangle. Soient $M$ le milieu du segment $[BC]$ et $N$ le milieu du segment $[CD]$. Soit $P$ le point d'intersection des droites $(BN)$ et $(DM)$. Montrer que $\widehat{MAN} = \widehat{BPN}$.
 
@@ -282,7 +282,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Cyclic sum of n positive reals strictly between 1 and n-1*
+*Montrer que la somme cyclique de n réels positifs est strictement comprise entre 1 et n−1*
 
 > Soit $n \geqslant 3$ un entier strictement positif. Montrer que pour tous réels $x_1, \ldots, x_n$ strictement positifs, on a l'inégalité suivante :
 > $$1 < \frac{x_1}{x_1 + x_2} + \frac{x_2}{x_2 + x_3} + \cdots + \frac{x_{n-1}}{x_{n-1} + x_n} + \frac{x_n}{x_n + x_1} < n - 1$$

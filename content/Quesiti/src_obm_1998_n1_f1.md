@@ -740,7 +740,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum rolls made from limited ingredient quantities*
+*Número máximo de bolinhos com quantidades limitadas de ingredientes*
 
 > Para fazer $12$ bolinhos, preciso exatamente de $100\,\text{g}$ de açúcar, $50\,\text{g}$ de manteiga, meio litro de leite e $400\,\text{g}$ de farinha. A maior quantidade desses bolinhos que serei capaz de fazer com $500\,\text{g}$ de açúcar, $300\,\text{g}$ de manteiga, $4$ litros de leite e $5$ quilogramas de farinha é:
 >

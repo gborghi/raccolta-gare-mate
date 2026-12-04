@@ -283,7 +283,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Max tokens on 8x8 board with at most 4 per row/column; then also at most 4 per large diagonal*
+*Maximum number of tokens on an 8×8 board with at most 4 per row and per column, then also per long diagonal*
 
 > Martin is playing a game. He places tokens on an $8 \times 8$ chessboard so that there is at most one token per square, and each column and each row contains at most 4 tokens.
 > 

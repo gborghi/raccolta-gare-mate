@@ -140,7 +140,7 @@ level: BMO Round 2
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Un numero limitato di blocchi di cifre distinti implica la razionalità*
+*Un numero limitato di blocchi distinti di cifre implica la razionalità*
 
 > Il numero reale $x$ compreso tra $0$ e $1$ ha rappresentazione decimale
 > $$0.a_1 a_2 a_3 a_4 \ldots$$

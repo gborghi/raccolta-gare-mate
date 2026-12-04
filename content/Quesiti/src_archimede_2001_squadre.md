@@ -757,7 +757,7 @@ level: squadre
 
 *area of Innaig's field*
 
-> **Solidarietà imese** (10 points)
+> **Sharing the ploughing** (10 points)
 >
 > Olean and Ardna, after inheriting their field of 10000 imotavole$^2$, decide to plough it by dividing the work in half. They plan to spend 8 hours each working both. Since they would like to spend less time, they ask for help from Innaig, who is also the owner of a field to be ploughed, works at the same speed as them and is willing to help them provided that the help is exactly repaid by both of them. In this way, each of them works 6 hours to plough all the fields. How many imotavole$^2$ is Innaig's field?
 

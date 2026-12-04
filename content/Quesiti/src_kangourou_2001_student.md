@@ -17,7 +17,7 @@ level: kangourou
 
 *Massimo topolini grigi con vincolo gruppi*
 
-> Giuseppe ha 100 topolini ognuno dei quali è o bianco o grigio. Comunque si
+> Giuseppe ha 100 topolini, ognuno dei quali è bianco o grigio. Comunque si
 > scelga un gruppo di sette topolini, almeno quattro sono bianchi. Qual è il massimo
 > numero di topolini grigi che Giuseppe può avere?
 >

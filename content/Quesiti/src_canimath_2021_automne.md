@@ -240,7 +240,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Acute triangle, constructed circle intersections, show Z on perpendicular bisector of BC*
+*Triangle acutangle, intersections de cercles; montrer que Z est sur la médiatrice de BC*
 
 > Soit $ABC$ un triangle aux angles aigus et tel que $AB > BC$ et $AC > BC$. Soit $X$ le point de la demi-droite $[BC)$ tel que $AB = BX$. Soit $Y$ le point de la demi-droite $[CB)$ tel que $AC = CY$. Soit $P$ le point distinct de $A$ de la demi-droite $[AX)$ tel que $CP = CA$. Soit $Q$ le point distinct de $A$ de la demi-droite $[AY)$ tel que $BQ = BA$. On suppose que les droites $(BQ)$ et $(CP)$ se recoupent au point $Z$. Montrer que le point $Z$ appartient à la médiatrice du segment $[BC]$.
 
@@ -507,7 +507,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Acute isosceles triangle, constructed points S,T,D,E; show CE bisects angle DCB*
+*Triangle isocèle acutangle, points S, T, D, E; montrer que CE bissecte l'angle DCB*
 
 > Soit $ABC$ un triangle aux angles aigus et tel que $AB = BC$. Soit $S$ le point sur la demi-droite $[BC)$ tel que $AS = BS$. Soit $T$ le point sur la demi-droite $[BA)$ tel que $BT = CT$. Soit $D$ le point d’intersection des droites $(AS)$ et $(CT)$. Soit $E$ le point sur le segment $[BA]$ tel que $BE = CD$. Montrer que la droite $(CE)$ est la bissectrice de l’angle $\widehat{DCB}$.
 

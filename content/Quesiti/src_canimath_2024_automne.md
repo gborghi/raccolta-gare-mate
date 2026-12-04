@@ -450,7 +450,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Existence of 5 points with quadrilateral and equal-length conditions*
+*Existe-t-il cinq points distincts avec un quadrilatère non croisé et AP = AB, BP = BC, CP = CD, DP = DA ?*
 
 > Déterminer s'il existe cinq points du plan $A$, $B$, $C$, $D$ et $P$ tous distincts et vérifiant les conditions suivantes :
 >

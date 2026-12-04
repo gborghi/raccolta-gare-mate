@@ -132,7 +132,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Least square value with 15a+16b and 16a-15b both squares*
+*Minimo valore possibile del minore tra i quadrati 15a+16b e 16a−15b*
 
 > I numeri interi positivi $a$ e $b$ sono tali che i numeri $15a + 16b$ e $16a - 15b$ siano entrambi quadrati di numeri interi positivi. Qual è il minimo valore possibile che può assumere il minore di questi due quadrati?
 

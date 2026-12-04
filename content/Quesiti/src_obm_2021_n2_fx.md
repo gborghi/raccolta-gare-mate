@@ -78,7 +78,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triângulo acutângulo; A_1 é o ponto médio do arco maior BC; A_2 e A_3 são os pés das perpendiculares a AB e AC, respectivamente; prove que A_2A_3 bissetora de BC e que as três retas análogas são concorrentes.*
+*Triângulo acutângulo; A_1 é o ponto médio do arco maior BC; A_2 e A_3 são os pés das perpendiculares a AB e AC; demonstrar que A_2A_3 bissecta BC e que as três retas análogas concorrem*
 
 > Seja $ABC$ um triângulo acutângulo. Defina $A_1$ como o ponto médio do maior arco $BC$ do circuncírculo de $ABC$. Sejam $A_2$ e $A_3$ os pés das perperdiculares de $A_1$ até as retas $AB$ e $AC$, respectivamente. Defina $B_2$, $B_3$, $C_2$ e $C_3$ de modo análogo.
 >

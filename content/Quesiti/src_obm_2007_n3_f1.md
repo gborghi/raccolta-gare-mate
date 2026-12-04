@@ -1037,7 +1037,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*100 buildings, floors = digit sum; which statement is true*
+*100 prédios, andares iguais à soma dos dígitos; qual afirmação é verdadeira*
 
 > Uma avenida possui $100$ prédios numerados de $1$ a $100$, onde prédios com numeração par se situam do lado direito da rua e prédios com numeração ímpar se situam no lado esquerdo. A quantidade de andares de cada prédio é igual à soma dos algarismos do número correspondente ao prédio. Assim, podemos afirmar que:
 >

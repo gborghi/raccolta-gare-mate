@@ -15,7 +15,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Floor times fractional part equals 2019x; find all x*
+*Partie entière fois partie fractionnaire égale à 2019x; trouver tous les x*
 
 > Pour tout nombre réel $x$, on note $\lfloor x \rfloor$ la partie entière de $x$, c’est-à-dire le plus grand entier inférieur ou égal à $x$. On note $\{x\}$ sa partie décimale, c’est-à-dire $\{x\} = x - \lfloor x \rfloor$. Par exemple, on a $\lfloor 3.1 \rfloor = 3$ et $\{3.1\} = 3.1 - 3 = 0.1$. On a aussi $\lfloor -2.7 \rfloor = -3$ et $\{-2.7\} = -2.7 - (-3) = 0.3$.
 >
@@ -307,7 +307,7 @@ Se il pavimento x^2) = pavimento x^2, mostrare il pavimento x^2), il pavimento x
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Sequence u_{n+1}=u_n plus its largest proper divisor; show 3^2019 divides u_n eventually*
+*Suite u_{n+1} = u_n plus son plus grand diviseur propre; montrer que 3^{2019} divise u_n à partir d'un certain rang*
 
 > Soit $(u_n)$ une suite d’entiers telle que $u_1 > 0$ et, pour tout $n \geqslant 0$, le nombre $u_{n+1}$ est la somme de $u_n$ et de son plus grand diviseur excepté lui-même. Par exemple, si $u_n = 12$, alors $u_{n+1} = 12 + 6 = 18$.
 >

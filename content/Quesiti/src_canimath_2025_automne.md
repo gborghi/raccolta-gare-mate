@@ -386,7 +386,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Right-triangle area equals sum of two lune-like regions between semicircles*
+*L'aire du triangle rectangle égale la somme de deux régions entre des demi-cercles*
 
 > Soient $B$, $C$ deux points du plan, $K_1$ un demi-cercle de diamètre $[BC]$ et $A$ un point sur $K_1$. Soient respectivement $K_2$ le demi-cercle de diamètre $[CA]$ et $K_3$ le demi-cercle de diamètre $[AB]$, situés à l’extérieur du triangle $ABC$.
 >

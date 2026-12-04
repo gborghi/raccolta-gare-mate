@@ -577,7 +577,7 @@ level: TFJM²
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Laser reflecting inside an equilateral (then right-isosceles, then general) triangle with mirrored sides and open vertices; counting rebounds n(t)*
+*Laser qui se réfléchit dans un triangle équilatéral, puis rectangle isocèle, puis quelconque, à côtés miroir et sommets ouverts; compter les rebonds n(t)*
 
 > Miroirs et lasers
 >

@@ -262,7 +262,7 @@ level: HMMT February Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Mosse di Marin su una permutazione*
+*Marin's moves on a permutation*
 
 > [50] Let $n\ge 2$ be a positive integer and let $(a_1,\dots,a_n)$ be a permutation of the numbers $1, 2, \dots, n$. Marin makes a single move on this permutation by performing the following steps:
 >

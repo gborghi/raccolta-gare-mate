@@ -554,7 +554,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Trovare il costo minimo per visitare tutte e cinque le città, data la tabella dei prezzi*
+*Costo minimo per visitare le cinque città, data la tabella dei prezzi*
 
 > La tabella sottostante mostra il prezzo in reais dei viaggi tra due delle cinque città $A$, $B$, $C$, $D$ e $E$. Le righe indicano la città di partenza e le colonne la città di arrivo. Ad esempio, andare da $A$ a $B$ costa 1 reale, mentre andare da $B$ a $A$ costa 2 reais. Pablo vuole visitare tutte e cinque le città spendendo il meno possibile (si noti che è incluso anche il prezzo del viaggio di ritorno verso la città di partenza). Quanto deve spendere Pablo?
 >

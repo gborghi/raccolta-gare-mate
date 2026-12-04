@@ -74,7 +74,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two rectangular strips of paper overlapping, find perimeter of figure*
+*Duas tiras retangulares de papel sobrepostas; determinar o perímetro da figura*
 
 > São dadas duas tiras retangulares de papel com $20\,\text{cm}$ de comprimento, uma com $5\,\text{cm}$ de largura e outra com $11\,\text{cm}$ de largura. Uma delas foi colada sobre a outra, perpendicularmente, de modo a formar a figura ilustrada ao lado. O perímetro dessa figura, em centímetros é:
 >

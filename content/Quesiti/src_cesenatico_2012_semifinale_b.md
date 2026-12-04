@@ -576,7 +576,7 @@ level: nazionale
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Somma esponenti di 2 in n! per n=1..127*
+*Somma degli esponenti di 2 in n! per n da 1 a 127*
 
 > Skynet
 > In realtà il mondo come noi lo conosciamo è finito da un pezzo. Secondo gli archivi di Zion, nel vero anno 2004, molte

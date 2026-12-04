@@ -947,7 +947,7 @@ level: kangourou
 
 ![[src_kangourou_2004_junior__prob20.png]]
 
-> Un mosaico quadrato di lato 2003 è ottenuto
+> Un mosaico quadrato di lato 2003 si ottiene
 > accostando piastrelle bianche e piastrelle grigie di
 > lato 1. Le piastrelle grigie sono tutte e sole quelle
 > centrate sulle diagonali (come nella figura, dove la

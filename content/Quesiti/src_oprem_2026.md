@@ -687,7 +687,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 2, Q7: which of 2,3,5,7,11 are super primes*
+*Exercice 2, question 7: lesquels de 2, 3, 5, 7, 11 sont super premiers*
 
 > Entiers super premiers
 >

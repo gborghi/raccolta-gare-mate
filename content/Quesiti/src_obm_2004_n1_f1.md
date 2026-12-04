@@ -171,7 +171,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find 20% of 40*
+*Quanto é 20% de 40*
 
 > $20\%$ de $40$ é igual a
 >

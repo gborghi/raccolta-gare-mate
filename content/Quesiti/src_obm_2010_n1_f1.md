@@ -219,7 +219,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Height of column built from 2010 rectangular blocks*
+*Altura da coluna feita com 2010 blocos retangulares*
 
 > Carlos tem $2010$ blocos iguais de $10$ cm de largura por $20$ cm de comprimento e $1{,}5$ cm de espessura e resolveu empilhá-los formando uma coluna de $20$ cm de largura por $40$ cm de comprimento, como na figura. Qual dos valores a seguir, em metros, é o mais próximo da altura dessa coluna?
 >

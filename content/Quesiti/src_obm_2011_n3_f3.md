@@ -212,7 +212,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Acute triangle with orthocenter: angle bisectors of BFC and BHC meet on BC*
+*Provar que as bissetrizes internas dos ângulos BFC e BHC se cortam num ponto sobre o segmento BC*
 
 > Seja $ABC$ um triângulo acutângulo e $H$ seu ortocentro. As retas $BH$ e $CH$ cortam $AC$ e $AB$ em $D$ e $E$, respectivamente. O circuncírculo de $ADE$ corta o circuncírculo de $ABC$ em $F \neq A$. Provar que as bissetrizes internas de $\angle BFC$ e $\angle BHC$ se cortam em um ponto sobre o segmento $BC$.
 

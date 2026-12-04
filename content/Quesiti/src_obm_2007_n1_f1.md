@@ -152,7 +152,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Square (two unit squares give perimeter 18) then 144 in a row; find perimeter*
+*Dois retângulos iguais justapostos formam um quadrado de área 144 ou um retângulo; determine o perímetro*
 
 > Juntando dois retângulos iguais lado a lado, sem sobreposição, podemos formar dois tipos de figura: um quadrado de área igual a $144\text{ cm}^2$ ou um retângulo de largura diferente do comprimento. Qual é o perímetro deste último retângulo, em cm?
 >

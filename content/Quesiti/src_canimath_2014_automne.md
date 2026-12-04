@@ -168,7 +168,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Sequence a_n=a_{n-1}/a_{n-2}, a_1=2, a_2=3; find a_{2014}*
+*Suite a_n = a_{n-1}/a_{n-2}, a_1 = 2, a_2 = 3; trouver a_{2014}*
 
 > Soit $a_1, a_2, a_3, \ldots$ une suite de nombres telle que $a_1 = 2$, $a_2 = 3$, et $a_n = \dfrac{a_{n-1}}{a_{n-2}}$ pour tout entier $n \geqslant 3$. Par exemple, $a_3 = a_2/a_1 = 3/2$. Déterminer la valeur de $a_{2014}$.
 

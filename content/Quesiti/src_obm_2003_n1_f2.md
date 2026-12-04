@@ -456,7 +456,7 @@ $$\begin{array}{r} 45 \\ \times\; a3 \\ \hline 3bcd \end{array}$$
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Five different positive integers with mean 11; maximize the largest*
+*Cinco inteiros positivos distintos de média 11; maximizar o maior*
 
 > A média de cinco inteiros positivos diferentes é $11$. Determine o maior valor possível para o maior dos cinco inteiros.
 

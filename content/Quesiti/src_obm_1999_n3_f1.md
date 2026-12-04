@@ -1289,7 +1289,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Min draws from box to guarantee 10 balls of same color*
+*Menor número de bolas a tirar para garantir 10 da mesma cor*
 
 > Uma caixa contém 100 bolas de cores distintas. Destas, 30 são vermelhas, 30 são verdes, 30 são azuis e entre as 10 restantes, algumas são brancas e outras são pretas. O menor número de bolas que devemos tirar da caixa, sem lhes ver a cor, para termos a certeza de haver pelo menos 10 bolas da mesma cor é:
 >

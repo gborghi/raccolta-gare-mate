@@ -799,7 +799,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Compare a/b and (a+1)/(b+1) given 0 < a/b < 1*
+*Comparar a/b e (a+1)/(b+1), sabendo que 0 < a/b < 1*
 
 > Sejam $a$ e $b$ números reais positivos tais que $\dfrac{a}{b} < 1$. Então $\dfrac{a+1}{b+1}$:
 >

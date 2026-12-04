@@ -1050,7 +1050,7 @@ level: kangourou
 
 ![[src_kangourou_2021_student_gara__prob20.png]]
 
-> Un rotolo di carta asciugante è infilato in un apposito supporto. Un cucciolo di­
+> Un rotolo di carta asciugante è infilato in un apposito supporto. Un cucciolo di-
 > spettoso ne addenta un’estremità e si allontana. Quale dei grafici seguenti meglio 
 > rappresenta lo spessore residuo y del rotolo in funzione della lunghezza x della striscia 
 > di carta già srotolata?

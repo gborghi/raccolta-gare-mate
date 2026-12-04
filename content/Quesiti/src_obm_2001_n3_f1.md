@@ -547,7 +547,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Papa-Leguas (Road Runner) 100-lap race; first lap at 200 km/h; bound the average speed*
+*Papa-Léguas numa corrida de 100 voltas, primeira volta a 200 km/h; limitar a velocidade média*
 
 > Papa-Léguas participou de uma corrida (junto com o Ligeirinho e o Flash), que consistia em dar 100 voltas em um circuito. Como sempre, o Coiote queria pegar o Papa-Léguas e colocou um monte de alpiste no meio da pista. É claro que o Coiote não conseguiu pegar o Papa-Léguas, mas ele fez com que a velocidade média dele na primeira volta fosse de apenas 200 km/h. Sabendo disso, a velocidade média do Papa-Léguas na corrida:
 >

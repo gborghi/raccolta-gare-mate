@@ -501,7 +501,7 @@ level: triennio
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Area gialla in rettangolo colorato per lato piu vicino*
+*Area gialla del rettangolo colorato secondo il lato più vicino*
 
 > Su un foglio del quaderno di Carlo c’è un rettangolo con due lati gialli di 24 cm e
 > due lati rossi di 36 cm. Carlo colora ogni punto del rettangolo dello stesso colore

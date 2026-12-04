@@ -15,7 +15,7 @@ level: 2 livello
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Combinazioni di cassaforte a 5 cifre con vincoli di parità*
+*Combinazioni di una cassaforte a 5 cifre con vincoli di parità*
 
 > Una banda di ladri vuole aprire la cassaforte di una banca. Un basista ha fatto ubriacare il direttore
 > della banca ed è riuscito a sapere che:

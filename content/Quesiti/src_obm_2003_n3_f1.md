@@ -723,7 +723,7 @@ $$f(x;\, x) = x, \quad f(x;\, y) = f(y;\, x), \quad (x + y)\,f(x;\, y) = (2x + y
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find position of first non-prime in sequence of numbers 2 less than two largest successors*
+*Posição do primeiro termo não primo na sequência dos quadrados menos o sucessor*
 
 > Os quadrados dos números naturais maiores do que 2, subtraídos de seus sucessores, formam a seqüência $5, 11, 19, \ldots$. O primeiro elemento dessa seqüência que não é um número primo é o:
 >

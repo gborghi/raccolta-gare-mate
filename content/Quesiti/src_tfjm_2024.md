@@ -271,7 +271,7 @@ level: TFJM²
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Ping-pong tournament: 2n players on n numbered tables, winners climb a table and losers descend; study stable configurations, reachability, and which words of wins/losses are inscriptible.*
+*Tournoi de ping-pong: 2n joueuses sur n tables numérotées; les gagnantes montent, les perdantes descendent; configurations stables et accessibilité*
 
 > Soit $n \geqslant 2$ un entier. Dans un club de ping-pong, il y a $2n$ joueuses numérotées de $1$ à $2n$. On suppose que les joueuses sont classées de la plus forte à la moins forte, de sorte que quand les joueuses $i$ et $j$ s'affrontent en match, si $i < j$, alors la joueuse $i$ gagne toujours contre la joueuse $j$. Les matchs ont lieu sur $n$ tables numérotées de $1$ à $n$. On appelle configuration une manière de répartir les $2n$ joueuses sur les $n$ tables de sorte qu'il y ait exactement $2$ joueuses à chaque table.
 >

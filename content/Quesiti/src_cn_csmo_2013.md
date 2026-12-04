@@ -67,7 +67,7 @@ level: China Southeastern Mathematical Olympiad
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Configurazione di cerchio inscritto e retta tangente; dimostrare l'uguaglianza di un angolo.*
+*Cerchio inscritto e retta tangente; dimostrare l'uguaglianza di un angolo*
 
 > Sia $\odot I$ l'incircoscritta di $\triangle ABC$ con $AB > AC$. $\odot I$ è tangente a $BC$ e a $AD$ rispettivamente in $D$ e in $E$. La retta tangente $EP$ di $\odot I$ interseca la retta prolungata di $BC$ in $P$. Il segmento $CF$ è parallelo a $PE$ e interseca $AD$ nel punto $F$. La retta $BF$ interseca $\odot I$ nei punti $M$ e $N$ in modo che $M$ si trovi sul segmento $BF$. Il segmento $PM$ interseca $\odot I$ nell'altro punto $Q$. Dimostrare che $\angle ENP = \angle ENQ$.
 

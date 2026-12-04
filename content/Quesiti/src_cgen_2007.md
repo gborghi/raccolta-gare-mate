@@ -15,7 +15,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Type-T_n trinomial functions on [-1,1]: show a piecewise function is of some type T_N*
+*Fonctions de type T_n sur [−1,1]: montrer qu'une fonction définie par morceaux est d'un certain type T_N*
 
 > On appelle fonctions de type $T_0$ les fonctions « trinômes » sur $[-1, 1]$, définies par :
 > $$t : [-1, 1] \to \mathbb{R}, \quad x \mapsto t(x) = ax^2 + bx + c$$

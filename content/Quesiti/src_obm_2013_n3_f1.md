@@ -451,7 +451,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of ways to choose three pairwise-skew edges of a cube*
+*Número de maneiras de escolher três arestas de um cubo, duas a duas reversas*
 
 > Dizemos que duas retas ou segmentos de retas são reversas quando não existe um plano que contém ambas as retas ou segmentos de retas. De quantas maneiras podemos escolher três arestas de um cubo de modo que quaisquer duas dessas arestas são reversas?
 >

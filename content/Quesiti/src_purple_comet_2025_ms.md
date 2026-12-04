@@ -371,7 +371,7 @@ level: Purple Comet Middle School
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Fattoriale non divisibile per 7^72*
+*Greatest n such that n! is not divisible by 7^72*
 
 > Find the greatest positive integer $n$ such that $n!$ is not divisible by $7^{72}$.
 

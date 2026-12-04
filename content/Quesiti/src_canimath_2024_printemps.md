@@ -33,7 +33,7 @@ level: Coupe Animath Printemps
 
 *Tre numeri sommano 96 con condizioni di rapporto e di differenza*
 
-> La somma di tre numeri è 96. La prima è 6 volte la terza, e la terza è 40 meno della seconda. Qual è il valore del primo numero?
+> La somma di tre numeri è 96. Il primo è 6 volte il terzo, e il terzo è 40 meno del secondo. Qual è il valore del primo numero?
 > 
 > *Solo una risposta numerica è prevista.*
 
@@ -474,7 +474,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Triangolo con incentro: angolo di mostra BID è di almeno \1°*
+*Triangolo con incentro: dimostrare che l'angolo BID è almeno 90°*
 
 > Lasciate che $ABC$ sia un triangolo non piatto. $I$ sia il centro del suo cerchio inscritto e $D$ il punto di intersezione del bisettrice di angolo $\widehat{BAC}$ con il segmento $[BC]$. Mostra che $\widehat{BID} \ge 90^\circ$.
 

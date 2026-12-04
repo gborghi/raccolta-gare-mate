@@ -52,7 +52,7 @@ level: squadre
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Minimo numeri a 4 cifre per avere 2026 cifre uguali*
+*Numero minimo di numeri di 4 cifre per avere 2026 cifre uguali*
 
 > HICCUP  
 > (Simone Bertone) 

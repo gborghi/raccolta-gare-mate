@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of gold medals given 1:2:3 ratio and 90% medalists*
+*Número de medalhas de prata, proporção 1:2:3 e 60% de medalhistas*
 
 > Na fase final da OBM, participaram $600$ alunos de todo o Brasil. Seguindo a tradição das olimpíadas internacionais, na premiação são distribuidas medalhas de ouro, prata e bronze na proporção $1{:}2{:}3$, respectivamente. Sabe-se que $60\%$ do total de estudantes ganhou alguma das 3 medalhas. Quantos alunos ganharam medalha de prata?
 >

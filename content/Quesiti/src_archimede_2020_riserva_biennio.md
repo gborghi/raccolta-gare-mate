@@ -289,7 +289,7 @@ level: biennio
 
 *Area quadrilatero EMDN da trisezione e punti medi*
 
-> L’area di un triangolo ABC è di 648 m2. Preso un punto F sul lato AB, siano D, E i punti she suddividono il
+> L'area di un triangolo ABC è di 648 m². Preso un punto F sul lato AB, siano D ed E i punti che suddividono il
 > segmento CF in tre parti uguali CD = DE = EF. Se M e N sono i punti medi dei lati AC e BC, quanti m2 misura
 > l’area del quadrilatero EMDN?
 >

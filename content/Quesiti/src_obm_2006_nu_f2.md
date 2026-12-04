@@ -154,7 +154,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Irreducible polynomial over Q with product-1 roots has even degree*
+*Polinômio irredutível sobre Q com duas raízes de produto 1 tem grau par*
 
 > Seja $p$ um polinômio irredutível em $\mathbb{Q}[x]$ de coeficientes racionais e grau maior do que $1$. Prove que se $p$ admite duas raízes $r$ e $s$ cujo produto é $1$ então o grau de $p$ é par.
 

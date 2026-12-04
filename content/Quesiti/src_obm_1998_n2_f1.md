@@ -1051,7 +1051,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Generalise Pythagorean triple pattern to find x+y*
+*Generalizar o padrão das ternas pitagóricas para achar x+y*
 
 > Observe as igualdades a seguir:
 > $$3^2 + 4^2 = 5^2$$

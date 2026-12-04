@@ -1077,7 +1077,7 @@ level: kangourou
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Minimo carte per circuito chiuso piu grande*
+*Minimo di carte per il circuito chiuso più grande*
 
 > Anna dispone di una grande quantità di carte di forma quadrata come quella a fianco. Accostando opportunamente quattro di queste carte può costruire un circuito chiuso (in bianco
 > nella seconda figura). Anna vuole costruire un circuito più grande: qual è il minimo numero di carte che le consente di attuare

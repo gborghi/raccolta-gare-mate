@@ -176,7 +176,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Point on segment between two lines through O; minimize area then perimeter*
+*Point d'un segment entre deux droites passant par O; minimiser l'aire, puis le périmètre*
 
 > On considère deux droites $D_1$ et $D_2$ sécantes en $O$, et un point $M$ n'appartenant à aucune de ces deux droites. On considère deux points variables, $A$ sur $D_1$ et $B$ sur $D_2$, tels que le point $M$ appartienne au segment $[A, B]$.
 >

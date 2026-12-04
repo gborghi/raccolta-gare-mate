@@ -854,7 +854,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*A subset of {1,...,20} is 'superpar' when any two of its elements have an even product; find the maximum number of elements.*
+*Subconjunto superpar de {1,...,20}: o produto de dois elementos é sempre par; achar o máximo de elementos*
 
 > Um subconjunto de $\{1, 2, 3, \dots, 20\}$ é superpar quando quaisquer dois de seus elementos têm produto par. A maior quantidade de elementos de um subconjunto superpar é:
 >

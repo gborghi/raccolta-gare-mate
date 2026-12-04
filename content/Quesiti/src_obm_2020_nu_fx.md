@@ -159,7 +159,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove/disprove every real 2x2 and 3x3 matrix is sum of two squares*
+*Provar ou refutar que toda matriz real 2×2 é soma de dois quadrados, e o mesmo para as matrizes 3×3*
 
 > Em cada item, prove ou dê contraexemplo:
 >

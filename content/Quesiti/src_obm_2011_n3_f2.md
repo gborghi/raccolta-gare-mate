@@ -107,7 +107,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Acute triangle, foot of altitude from A; distances to B and orthocenter equal 10; approximate area*
+*Triângulo acutângulo, pé da altura a partir de A; distâncias a B e ao ortocentro iguais a 10; área aproximada*
 
 > O ângulo interno do vértice $A$ de um triângulo acutângulo $ABC$ mede 75 graus. A altura relativa ao vértice $A$ toca o lado $BC$ no ponto $D$. As distâncias de $D$ ao vértice $B$ e ao ortocentro do triângulo são ambas iguais a 10 cm. Qual é a área do triângulo $ABC$, aproximada para o inteiro mais próximo? Se necessário, use $\sqrt{3} \approx 1{,}732$.
 

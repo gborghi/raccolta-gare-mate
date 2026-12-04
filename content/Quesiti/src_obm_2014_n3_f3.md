@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Convex quadrilateral with equal incircle radii implies rhombus*
+*Quadrilátero convexo com raios dos círculos inscritos iguais implica losango*
 
 > Seja $ABCD$ um quadrilátero convexo e seja $P$ a interseção das diagonais $AC$ e $BD$. Os raios dos círculos inscritos nos triângulos $ABP$, $BCP$, $CDP$ e $DAP$ são iguais. Prove que $ABCD$ é um losango.
 

@@ -268,7 +268,7 @@ level: Concours Général
 
 *Gioco di Sisifo con un dado equilibrato su 106 caselle: si vince raggiungendo o superando la casella 100, si perde fermandosi su una casella di indice primo minore di 100. Probabilità p_n, variabile aleatoria di posizione X, algoritmo per P(X=k), stima della probabilità di vittoria mediante probabilità condizionate α_p tra primi consecutivi.*
 
-> Problema 3: Il faut passer les premiers
+> Problema 3: Bisogna superare i primi
 >
 > Per questo problema si dà l'elenco dei venticinque numeri primi minori di $100$:
 > $$2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97$$

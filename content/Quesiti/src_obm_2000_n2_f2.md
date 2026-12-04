@@ -266,7 +266,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Football championship: find minimum second-round points guaranteeing Vulcano FC a final*
+*Campeonato de futebol: mínimo de pontos no segundo turno que garanta o Vulcano FC na final*
 
 > O campeonato Venusiano de futebol é disputado por 10 times, em dois turnos. Em cada turno cada equipe joga uma vez contra cada uma das outras. Suponha que o Vulcano FC vença todas as partidas do 1º turno. Caso não vença o 2º turno, o Vulcano FC jogará uma final contra o vencedor do 2º turno, na qual terá vantagem caso faça mais pontos que o adversário durante todo o campeonato (vitória vale 3 pontos, empate vale 1 ponto e derrota 0 pontos).
 >

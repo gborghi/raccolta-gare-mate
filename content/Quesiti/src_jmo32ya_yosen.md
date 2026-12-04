@@ -360,7 +360,7 @@ level: JMO Yosen
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Massimo intero non negativo che divide un valore, ed è dato che lo divide*
+*Massimo intero non negativo m tale che 5^m divide S; è dato che S è diverso da zero*
 
 > Per ogni intero positivo $n$, si definisca
 > $$f(n) = \begin{cases} n^{100} & \text{if the sum of the digits of } n \text{ is even,} \\ -n^{100} & \text{if the sum of the digits of } n \text{ is odd.} \end{cases}$$

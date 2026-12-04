@@ -125,7 +125,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove a specific large number is composite*
+*Mostrar que um certo número grande é composto*
 
 > Dizemos que um número natural é composto quando pode ser escrito como produto de dois números naturais maiores que $1$. Assim, por exemplo, $91$ é composto porque podemos escrever $91 = 7 \times 13$.
 >
