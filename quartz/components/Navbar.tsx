@@ -45,6 +45,7 @@ const Navbar: QuartzComponent = ({ cfg, displayClass, fileData }: QuartzComponen
           {LINKS.map(([label, slug]) => (
             <a href={`${bp}/${slug}/`}>{label}</a>
           ))}
+          <a href={`${bp}/statistiche`}>Statistiche</a>
           <a class="navbar-cta" href={`${bp}/cerca`}>
             Cerca
           </a>
