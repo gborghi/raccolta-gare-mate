@@ -48,7 +48,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trouver l'angle central AOC à partir des deux angles donnés OBA et OBC sur un cercle.*
+*Find central angle AOC from two given angles OBA and OBC on a circle*
 
 > Let $A$, $B$ and $C$ be three points on a circle with center $O$, placed so that $A$, $O$ and $C$ are not aligned, so that $B$ lies on the minor arc $AC$, and respecting the following angle equalities: $\widehat{OBA} = 77^\circ$ and $\widehat{OBC} = 33^\circ$. What is the measure of the angle $\widehat{AOC}$?
 > 
@@ -143,7 +143,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Montrer que D, E, F, X sont concycliques dans un triangle avec des points réfléchis*
+*Show D, E, F, X are concyclic in a triangle with reflected points*
 
 > Let $ABC$ be a triangle whose smallest side is $[BC]$, and let $D$ be a point on the segment $[BC]$. Let $E$ be on the segment $[AC]$ such that $CD = CE$, and $F$ on the segment $[AB]$ such that $BD = BF$. Let further $P$ be the symmetric point of $D$ with respect to $B$, and $Q$ the symmetric point of $D$ with respect to $C$. Let $X$ be the intersection point of the lines $(QE)$ and $(PF)$. Show that the points $D$, $E$, $F$ and $X$ lie on the same circle.
 
@@ -187,7 +187,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trouver tous les b tels que les restes soient 2 et 4 dans deux divisions euclidiennes.*
+*Find all b given remainders 2 and 4 in two Euclidean divisions*
 
 > Hadriel has chosen two strictly positive integers $a$ and $b$. When he does the Euclidean division of $a$ by $b$, the remainder is $2$. When he does the Euclidean division of $b$ by $a$, the remainder is $4$. Determine all the possible values that $b$ can take.
 
@@ -231,7 +231,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Parmi quatre nombres réels positifs, la différence de deux d'entre eux est inférieure au tiers de la somme des deux autres.*
+*Among four positive reals, a pair's difference is less than a third of the sum of the other two*
 
 > Show that among four strictly positive real numbers, there always exist two of them whose difference (that is to say the larger of the two minus the smaller) is strictly less than one third of the sum of the other two.
 
@@ -479,6 +479,22 @@ level: Coupe Animath Automne
 
 
 
+<span class="atom-split" id="q10 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q10 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 10" data-tags="topic_algebra,topic_aritmetica,method_fattorizzazione,skill_manipolazione_algebrica,skill_lettura_attenta"></span>
+
+*Three distinct integers making x+n, x+m, x+l a geometric progression forces x rational*
+
+> Hadriel has chosen a real number $x$. He found three pairwise distinct positive integers $n$, $m$ and $l$ such that the numbers $x+n$, $x+m$ and $x+l$ are in geometric progression. Show that $x$ is a rational number, that is to say that it is written in the form $\frac{a}{b}$ where $a$ and $b$ are integers with $b \neq 0$.
+> 
+> *We say that real numbers $a$, $b$, $c$ are in geometric progression if there exists a non-zero real number $k$ such that $c = kb = k^2 a$.*
+
+**Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
+**Metodo:** [[method_fattorizzazione|Fattorizzazione]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]]
+**Area:** [[Algebra e Analisi]], [[Aritmetica e Teoria dei Numeri]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1AZenaJZqX78ODBfvmJ021SAV2IVlYOsG/view)
+
+
+
 <span class="atom-split" id="q11" data-atom="q11" data-title="Quesito 11" data-tags="topic_combinatoria,topic_combinatoria,method_grafi,method_doppio_conteggio,method_estremalita,skill_conteggio_sistematico,skill_stima,skill_modellizzazione"></span>
 
 <div class="qlang-switch" data-default="fr"></div>
@@ -511,7 +527,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Montrer qu'un graphe à 20 îles avec 172 arêtes de ferry a un diamètre au plus égal à 2.*
+*Show a 20-island graph with 172 ferry edges has diameter at most 2*
 
 > There are $20$ islands in Animathland; some are connected to each other by ferry routes that go in both directions. Each pair of islands is connected by at most one route, and there are in total $172$ routes. Show that it is possible to travel from any island to any other one by changing ferry at most once (that is to say, passing through at most one other island).
 
@@ -555,7 +571,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Montrer que Marie n'écrit jamais 5 dans le processus itéré produit-plus-un, plus-grand-diviseur-premier*
+*Show Marie never writes 5 in the iterated product-plus-one, largest-prime-divisor process*
 
 > Marie writes the number $2$ on a board. Then, each minute, she computes the product of all the numbers written on the board and adds $1$. If $n$ is the result of this operation, Marie then writes on the board the largest prime divisor of $n$. Marie never erases any of the numbers from the board. Show that Marie will never write the number $5$ on the board.
 
@@ -687,7 +703,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Plus grande et plus petite valeur de a-b pour des réels positifs dont les moyennes glissantes sont comprises entre 0 et 1*
+*Largest and smallest a-b for positive reals with running averages between 0 and 1*
 
 > Let $n \ge 2$ be a fixed integer. Gaëtan chooses real numbers $x_1, x_2, \ldots, x_n$ such that among the $n$ numbers $$\frac{x_1}{1},\ \frac{x_1 + x_2}{2},\ \frac{x_1 + x_2 + x_3}{3},\ \ldots,\ \frac{x_1 + \cdots + x_n}{n},$$ the largest value taken is $1$ and the smallest value taken is $0$. Among the numbers $x_1, x_2, \ldots, x_n$, we denote by $a$ the largest and by $b$ the smallest. Gaëtan computes $a - b$ and writes this difference on the board. What is the largest number that Gaëtan can write on the board? What is the smallest?
 

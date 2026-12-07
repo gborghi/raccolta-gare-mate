@@ -276,7 +276,7 @@ level: TFJM²
 <div class="qlang-split" data-lang="en"></div>
 
 
-*L'eau s'écoule vers le bas dans un réseau triangulaire de tubes-toboggans (types I, X, Z), où elle se divise et se rejoint ; déterminez quelles distributions d'entrées/sorties sont réalisables.*
+*Water flows down a triangular network of toboggan pipes (types I, X, Z) splitting and merging; determine which inflow/outflow distributions are achievable.*
 
 > Problem 2 - Funny toboggans.
 > 
@@ -440,7 +440,7 @@ level: TFJM²
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Différentes familles de schémas de marquage graduent une assiette ronde à tarte de manière à ce qu’on puisse la découper en morceaux convexes de taille égale ; comparez le nombre de graduations nécessaires.*
+*Different families of marking schemes graduate a circular pie plate so that it can be cut into convex pieces of equal size; compare numbers of graduations needed.*
 
 > Problem 3 - Graduated pie plates.
 > 
@@ -682,7 +682,7 @@ level: TFJM²
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Gerrymandering : déplacer chaque année les chefs-lieux de circonscription à l'intérieur de leur cellule de Voronoï ; caractériser quelles configurations de chefs-lieux sont atteignables sur un disque, dans le plan et en dimensions supérieures.*
+*Gerrymandering: moving district capitals within their Voronoi cell each year; characterize which capital configurations are reachable on a disk, plane, and higher dimensions.*
 
 > Problem 5 - Gerrymandering.
 > 
@@ -818,7 +818,7 @@ level: TFJM²
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Optimisation de l'espacement entre les arrêts de bus sur une ligne où la vitesse des bus diminue avec le nombre de passagers V_k = V_0/(1+ln(k+1)) ; minimiser le regroupement des bus et le temps de trajet au moyen de stratégies de maintien en station et de desserte par sauts d'arrêts.*
+*Optimizing bus stop spacing on a line where bus speed decreases with passenger count V_k = V_0/(1+ln(k+1)); minimize bunching and travel time with holding/skip-stop strategies.*
 
 > Problem 6 - The nightmare of the 20-25 line.
 > 
@@ -950,7 +950,7 @@ level: TFJM²
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Péages routiers entre n villes numérotées de 1 à n ; le péage sur une route est égal au max des étiquettes de ses extrémités ; optimiser le coût total sur divers graphes de réseau, plus un jeu de numérotation entre le roi et ASMR.*
+*Road tolls between n cities labeled 1..n; toll on a road equals max of its endpoint labels; optimize total cost over various network graphs, plus a numbering game between king and ASMR.*
 
 > Problem 7 - Road taxes.
 > 

@@ -43,6 +43,7 @@ level: OBM Nível Universitário
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
 **Area:** [[Algebra e Analisi]]
+**Risposta:** **ae^{e+1}** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -56,6 +57,7 @@ level: OBM Nível Universitário
 **Metodo:** [[method_ricorsione|Recursion]], [[method_induzione|Induction]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]], [[skill_riconoscimento_pattern|Pattern recognition]]
 **Area:** [[Algebra e Analisi|Algebra and analysis]]
+**Answer:** **ae^{e+1}** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1HLUTInDZ42I9MmtTTIYbLXM9186py65T/view)
 
 
@@ -149,6 +151,7 @@ level: OBM Nível Universitário
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Algebra e Analisi]]
+**Risposta:** **0** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -163,6 +166,7 @@ level: OBM Nível Universitário
 **Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Algebra e Analisi|Algebra and analysis]]
+**Answer:** **0** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1HLUTInDZ42I9MmtTTIYbLXM9186py65T/view)
 
 
@@ -246,6 +250,7 @@ level: OBM Nível Universitário
 
 **Abilità:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
+**Risposta:** **21307/15116544** · *risposta dedotta, non ufficiale*
 
 
 
@@ -260,6 +265,7 @@ level: OBM Nível Universitário
 **Metodo:** [[method_inclusione_esclusione|Inclusione-esclusione]], [[method_conteggio|Conteggio]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
+**Answer:** **21307/15116544** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1HLUTInDZ42I9MmtTTIYbLXM9186py65T/view)
 
 

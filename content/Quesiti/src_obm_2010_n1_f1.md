@@ -149,7 +149,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Aumento de 2% de um inteiro é igual ao sucessor; encontre a soma deles*
+*2% increase of integer equals successor; find their sum*
 
 > Increasing a positive integer by $2\%$ of itself yields its successor (the next integer). What is the sum of these two numbers?
 > 
@@ -700,7 +700,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre os gols sofridos pelo Esmeralda FC a partir da tabela do campeonato incompleta.*
+*Find goals suffered by Esmeralda FC from incomplete championship table*
 
 > A newspaper published the standings of a football championship with four teams, showing goals scored and goals suffered by each team. Due to a printing error, some entries are missing (shown as $***$):
 > 
@@ -984,7 +984,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Qual primeira quebra garante que Fabio receba o quadrado de amêndoa?*
+*Which first break guarantees Fabio gets the almond square*
 
 > The figure represents a chocolate bar that has a single chocolate-covered almond in one square. Neither Elias nor F\'{a}bio likes almonds. They decide to share the chocolate by breaking it along the vertical or horizontal lines, one piece at a time, taking turns; by lottery, Elias goes first, and it is forbidden to take more than half the chocolate. Which choice guarantees that F\'{a}bio will end up with the almond chocolate square?
 >
@@ -1119,7 +1119,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre o número da face faltante na rede de um icosaedro*
+*Find the missing face number on an icosahedron net*
 
 > The figure below is a net (plan) of an icosahedron (a solid all of whose faces are equilateral triangles). The faces are numbered $1$ to $5$ in such a way that around each vertex of the solid the numbers $1$ to $5$ all appear. What number is on the face marked with ``?''?
 > 

@@ -75,6 +75,7 @@ level: China Western Mathematical Olympiad
 **Metodo:** [[method_disuguaglianze|Disuguaglianze]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_stima|Stima]], [[skill_modellizzazione|Modellizzazione / traduzione del testo]]
 **Area:** [[Algebra e Analisi]]
+**Risposta:** **\sqrt{\dfrac{n(2n^{2}+1)}{3}}** · *risposta dedotta, non ufficiale*
 
 
 

@@ -231,6 +231,21 @@ level: China Mathematical Competition (First Round)
 
 
 
+<span class="atom-split" id="q07 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q07 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 7" data-tags="topic_geometria_piana,topic_algebra,method_coordinate,method_simmetria,skill_ragionamento_geometrico,skill_manipolazione_algebrica"></span>
+
+*Convex quadrilateral with vector condition on point P, find area ratio*
+
+> (Paper B, Part I Q7) In convex quadrilateral $ABCD$, $\overrightarrow{BC} = 2\overrightarrow{AD}$. Point $P$ is on the plane of quadrilateral $ABCD$, satisfying $\overrightarrow{PA} + 2020\overrightarrow{PB} + \overrightarrow{PC} + 2020\overrightarrow{PD} = \overrightarrow{0}$. Let $s$ and $t$ be the areas of quadrilateral $ABCD$ and $\triangle PAB$, respectively. Then the value of $\dfrac{t}{s}$ is $\underline{\qquad}$.
+
+**Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
+**Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
+**Area:** [[Geometria]], [[Algebra e Analisi]]
+**Risposta:** $\frac{1}{2021}$
+**Fonte:** [apri libro PDF](https://drive.google.com/file/d/1OFC5fmTEMyWQSx2doV1_Jplo27sQCZ_A/view)
+
+
+
 <span class="atom-split" id="q08" data-atom="q08" data-title="Quesito 8" data-tags="topic_combinatoria,method_casework,method_conteggio,method_grafi,skill_casework_accurato,skill_conteggio_sistematico,skill_modellizzazione"></span>
 
 <div class="qlang-switch" data-default="en"></div>

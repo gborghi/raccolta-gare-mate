@@ -43,7 +43,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Menor N cujo produto por 3 tem todos os dígitos iguais a 7; determine a soma dos dígitos de N*
+*Smallest N whose product by 3 has all digits 7; find digit sum of N*
 
 > Let $N$ be the smallest positive integer such that multiplying $N$ by $3$ gives a number whose digits are all equal to $7$. Determine the sum of the digits of $N$.
 
@@ -92,7 +92,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Quadrática inteira com parâmetros r, s; conte os valores possíveis de |r-s|*
+*Integer quadratic with parameters r,s; count possible values of |r-s|*
 
 > Let $r$ and $s$ be integers. Suppose that the equation of the second degree
 > $$x^2 - (r+s)x + rs + 2010 = 0$$
@@ -188,7 +188,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Grade 2×4 pintada com 3 cores; conte as pinturas com exatamente uma coluna cortada*
+*2×4 grid painted with 3 colors; count paintings with exactly one cut column*
 
 > Each of the eight cells of a $2$-row, $4$-column rectangle is painted with one of three colors. A column is called a \emph{cut} if its two cells are the same color. In how many ways is it possible to paint the rectangle so that there is exactly one cut?
 

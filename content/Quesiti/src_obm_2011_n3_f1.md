@@ -114,7 +114,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Razão entre a área pintada de vermelho e a área branca não pintada quando um cubo pintado é cortado em 27 cubos*
+*Ratio of red painted area to unpainted white area when a painted cube is cut into 27 cubes*
 
 > A wooden cube, painted red, was sawn into $27$ equal smaller cubes, whose faces that were inside are still not painted (the inner faces stay white). What is the ratio between the total painted (red) area and the area of the unpainted (white) surface?
 > 
@@ -242,7 +242,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Maior N possível tal que o produto de quaisquer dois dos números 30, 72, N seja divisível pelo terceiro*
+*Largest possible N such that any two of 30, 72, N have product divisible by the third*
 
 > The positive integers $30$, $72$ and $N$ have the property that the product of any two of them is divisible by the third. What is the largest possible value of $N$?
 > 
@@ -699,7 +699,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Medida do ângulo ADE num triângulo onde ângulo B - ângulo C = 50 graus, com bissetriz e um ângulo reto*
+*Measure of angle ADE in a triangle where angle B - angle C = 50 deg, with bisector and a right angle*
 
 > In a triangle $ABC$, $m(\widehat{ABC}) - m(\widehat{ACB}) = 50^\circ$, and the bisector from $A$ intersects the side $BC$ at point $D$. If $E$ is the point of side $AC$ such that $m(\widehat{CDE}) = 90^\circ$, the measure of angle $\widehat{ADE}$ is:
 > 
@@ -1484,7 +1484,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Comprimento BE, sendo E a interseção das diagonais de um quadrilátero cíclico*
+*Length BE for E the intersection of the diagonals of a cyclic quadrilateral*
 
 > Let $ABCD$ be an inscribed quadrilateral (whose vertices belong to a circumference) with $AB = 4$, $BC = 8\sqrt{3}$, $AC = 4\sqrt{13}$ and $AD = 2\sqrt{13}$. Being $E$ the intersection of the diagonals $AC$ and $BD$, the length of the segment $BE$ is:
 > 

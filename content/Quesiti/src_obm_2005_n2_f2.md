@@ -202,7 +202,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Terreno quadrilateral dividido em quatro lotes; determine a área do quarto lote*
+*Quadrilateral land divided into four lots; find area of fourth lot*
 
 > A quadrilateral plot of land was divided into four smaller lots by two straight lines connecting the midpoints of opposite sides. The areas of three of the four lots are indicated in the map below (in square meters): $200$, $210$, and $250$. What is the area of the fourth lot (represented by the dark region on the map)?
 
@@ -244,6 +244,7 @@ level: OBM Nível 2
 **Metodo:** [[method_congruenze|Congruenze]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]], [[skill_conteggio_sistematico|Conteggio sistematico]]
 **Area:** [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** **1730** · *risposta dedotta, non ufficiale*
 
 
 
@@ -258,6 +259,7 @@ level: OBM Nível 2
 **Metodo:** [[method_congruenze|Congruenze]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]], [[skill_conteggio_sistematico|Conteggio sistematico]]
 **Area:** [[Aritmetica e Teoria dei Numeri]]
+**Answer:** **1730** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1VdFN5q0gijqkii9miw8ameJ6ubvEtjNX/view)
 
 
@@ -348,7 +350,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triângulo recortado de um quadrado de papelão; determine a soma dos dois ângulos marcados*
+*Triangle cut from square cardboard; find sum of two marked angles*
 
 > A right triangle is cut from a square piece of cardboard. The sum of the lengths of the two legs of the cut triangle equals the side length of the square. Find the value of the sum of the angles $\alpha + \beta$ marked in the figure, where the triangle has a $27^\circ$ angle and $\alpha$, $\beta$ are angles formed between the sides of the triangle and the sides of the remaining cardboard.
 
@@ -458,7 +460,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sequências de dominós com casas 1-3: conte as disposições, explique a impossibilidade para 1-4*
+*Domino sequences with houses 1-3: count arrangements, explain impossibility for 1-4*
 
 > Each piece of a domino game has two numbered houses. Consider the $6$ pieces formed using only the numbers $1$, $2$, and $3$:
 > 

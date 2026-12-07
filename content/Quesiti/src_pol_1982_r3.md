@@ -143,6 +143,22 @@ level: Olimpiade Polacca Round 3
 
 
 
+<span class="atom-split" id="q04 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q04 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 4" data-tags="topic_combinatoria,topic_geometria_piana,method_estremalita,method_casework,skill_modellizzazione,skill_ragionamento_geometrico,skill_conteggio_sistematico"></span>
+
+*Cover a finite planar point set with open squares having a bounded points-per-area ratio*
+
+> On a plane is given a finite set of points. Prove that the points can be covered by open squares $Q_1, Q_2, \ldots, Q_n$ such that
+> $$1 \le \frac{N_j}{S_j} \le 4 \quad \text{for } j = 1, \ldots, n,$$
+> where $N_j$ is the number of points from the set inside square $Q_j$ and $S_j$ is the area of $Q_j$.
+
+**Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
+**Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]]
+**Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_conteggio_sistematico|Conteggio sistematico]]
+**Area:** [[Combinatoria, Logica e Probabilita]], [[Geometria]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1qBPh1W7EiylRWktVfDLoEOsdrnYFDxsy/view)
+
+
+
 <span class="atom-split" id="q05" data-atom="q05" data-title="Quesito 5" data-tags="topic_aritmetica,topic_algebra,topic_combinatoria,method_invarianti,method_congruenze,method_casework,method_colorazione,skill_manipolazione_algebrica,skill_casework_accurato,skill_lettura_attenta"></span>
 
 <div class="qlang-switch" data-default="en"></div>

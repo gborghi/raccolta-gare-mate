@@ -183,7 +183,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Nombres pointés : un entier n ≥ 2 est pointé s’il existe n entiers consécutifs dont chacun possède un facteur premier p > n ; existence, grands nombres pointés, comptage au moyen des coefficients binomiaux et estimations logarithmiques.*
+*Pointed numbers: an integer n>=2 is pointed if there exist n consecutive integers each having a prime factor p>n; existence, large pointed numbers, counting via binomial coefficients and logarithmic estimates.*
 
 > Problem 1: Pointed numbers (Nombres pointus).
 > 
@@ -423,7 +423,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Un nombre explosif : la suite x_{n+1}=(1+1/x_n)^n avec x_1=a ; la fonction f_n(x)=(1+1/x)^n ; un critère d'explosivité ; la démonstration de l'existence d'un unique nombre explosif au moyen d'un argument de contraction.*
+*An explosive number: the sequence x_{n+1}=(1+1/x_n)^n with x_1=a; the function f_n(x)=(1+1/x)^n; an explosivity criterion; proving there is a unique explosive number via a contraction argument.*
 
 > Problem 2: An explosive number (Un nombre explosif).
 > 

@@ -116,7 +116,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*f integrable según Riemann en [0,1], con ∫₀ˣ f = f(x)^k + f(x), k impar.*
+*Riemann-integrable f on [0,1] with ∫₀ˣ f = f(x)^k + f(x), k odd.*
 
 > Let $k$ be a positive odd integer. Determine all Riemann-integrable functions $f:[0,1]\to\mathbb R$ such that
 >
@@ -179,7 +179,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Pontos racionais com valores de polinômios racionais de altura limitada: contagem ≤ c·n^(3/k).*
+*Rational points with rational polynomial values of bounded height: count ≤ c·n^(3/k).*
 
 > For a rational number $x=\frac pq$, with $p, q$ integers, $q>0$ and $\gcd(p,q)=1$, define $\operatorname{den}(x)=q$.
 >
@@ -396,7 +396,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Aplicação linear contraente T(x,y) = (λx, Uy) e um conjunto X invariante por T próximo da origem; prove que |y| ≤ C|x|^α.*
+*Contracting linear map T(x,y) = (λx, Uy) and a T-invariant set X near the origin; prove |y| ≤ C|x|^α.*
 
 > Let $k\ge2$ be an integer and $0<\lambda<1$. We identify $\mathbb R^k=\mathbb R\times\mathbb R^{k-1}$ and consider on $\mathbb R^k$ the Euclidean norm $|\cdot|$. For $s>0$, let $B[s]=\{z\in\mathbb R^k:\ |z|\le s\}$.
 >

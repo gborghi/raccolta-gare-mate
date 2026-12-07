@@ -184,7 +184,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trouver tous les a réels tels que les expressions à partie entière soient des entiers.*
+*Find all real a such that floor expressions are integers*
 
 > Find all real numbers $a$ such that $a + \frac{1}{2}$ and $\frac{1}{a} - \frac{1}{2}$ are both integers.
 
@@ -224,6 +224,7 @@ level: Coupe Animath Printemps
 **Metodo:** [[method_coordinate|Metodo delle coordinate]], [[method_trigonometria|Tecniche trigonometriche]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria]]
+**Risposta:** **7/3** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -237,6 +238,7 @@ level: Coupe Animath Printemps
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria]]
+**Answer:** **7/3** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1YqDAuS3Ood85eEE-bNaBOuHdba8oLqm-/view)
 
 
@@ -281,7 +283,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trouver le plus petit N ayant 125 éléments distincts satisfaisant deux conditions*
+*Find smallest N with 125 distinct elements satisfying two conditions*
 
 > Find the smallest positive integer $N$ such that one can find 125 distinct integers $a_1, a_2, \ldots, a_{125}$ on a single line sorted in some order such that:
 > (1) each of these integers is strictly positive, strictly less than, or equal to $N$;
@@ -371,7 +373,7 @@ Tre barre tagliate in pezzi; Daphne può garantire un triangolo di ogni colore?
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trois barres coupées en morceaux ; Daphne peut-elle garantir un triangle de chaque couleur ?*
+*Three bars cut into pieces; can Daphne guarantee a triangle of each color?*
 
 > Daphné and Loïs have three bars of length 1 metre each: one white, one blue, and one red. Daphné cuts each of the first two bars into three pieces, and Loïs cuts the third bar into three pieces. Is it possible for Daphné to arrange things so that, regardless of what Loïs does, she is certain to be able to form three triangles (non-degenerate) with the nine pieces obtained, such that each triangle has one side of each colour?
 

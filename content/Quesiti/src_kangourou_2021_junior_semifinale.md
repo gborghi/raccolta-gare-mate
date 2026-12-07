@@ -561,7 +561,7 @@ level: kangourou
 
 ![[src_kangourou_2021_junior_semifinale__prob11.png]]
 
-> (5 points) A rectangular strip of paper is folded so as to obtain the hexagonal shape in the picture, which borders an equilateral triangle of side 8 cm (lying against it); the short sides of the strip meet at the point shown. The short side of the strip measures √3 cm. How many centimetres long is the strip?
+> (5 points) A rectangular strip of paper is folded so as to obtain the hexagonal shape in the picture, which borders an equilateral triangle of side 8 cm (lying against it); the short sides of the strip meet at the point shown. The short side of the strip measures $\sqrt{3}$ cm. How many centimetres long is the strip?
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_trigonometria|Trigonometric techniques]]

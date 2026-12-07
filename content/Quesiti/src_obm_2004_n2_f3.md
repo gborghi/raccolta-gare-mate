@@ -57,7 +57,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triângulos isósceles com lados iguais; determine o ângulo, o comprimento e o segmento*
+*Isosceles triangles with equal sides; find angle, length, segment*
 
 > In the figure, $ABC$ and $DAE$ are isosceles triangles with $AB = AC = AD = DE$ and the angles $\angle BAC$ and $\angle ADE$ both equal $36^\circ$.
 > 
@@ -336,7 +336,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Tabela 10×10 com os dígitos de 0 a 9, cada um aparecendo 10 vezes; maior número garantido de dígitos distintos numa linha*
+*10×10 table with digits 0–9 each 10 times; largest guaranteed distinct digits in a line*
 
 > Consider all ways of filling the cells of a $10 \times 10$ table with exactly ten of each of the digits $0, 1, 2, \ldots, 9$ (so each digit appears exactly $10$ times in the entire table).
 > 

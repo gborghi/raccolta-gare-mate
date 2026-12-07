@@ -432,6 +432,7 @@ level: PRMO
 **Metodo:** [[method_simmetria|Simmetria]], [[method_casework|Analisi per casi]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_astrazione|Astrazione]]
 **Area:** [[Algebra e Analisi]]
+**Risposta:** **1/2** · *risposta dedotta, non ufficiale*
 
 
 
@@ -601,6 +602,7 @@ level: PRMO
 **Metodo:** [[method_casework|Analisi per casi]]
 **Abilita:** [[skill_casework_accurato|Analisi accurata dei casi]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Algebra e Analisi]], [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** **92** · *risposta dedotta, non ufficiale*
 
 
 

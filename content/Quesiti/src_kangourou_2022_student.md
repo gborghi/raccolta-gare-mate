@@ -667,11 +667,11 @@ level: kangourou
 <div class="qlang-split" data-lang="en"></div>
 
 
-*What is the greatest common divisor of 22021 + 22022 and 32021 + 32022?*
+*What is the greatest common divisor of $2^{2021}+2^{2022}$ and $3^{2021}+3^{2022}$?*
 
-> What is the greatest common divisor of 22021 + 22022 and 32021 + 32022?
+> What is the greatest common divisor of $2^{2021}+2^{2022}$ and $3^{2021}+3^{2022}$?
 >
-> A) 22021
+> A) $2^{2021}$
 > B) 1
 > C) 2
 > D) 6

@@ -42,6 +42,7 @@ level: OBM Nível 1
 **Metodo:** [[method_conteggio|Conteggio]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Geometria]]
+**Risposta:** **98** · *risposta dedotta, non ufficiale*
 
 
 
@@ -58,6 +59,7 @@ level: OBM Nível 1
 **Metodo:** [[method_conteggio|Conteggio]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Geometria]]
+**Answer:** **98** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1rXvMl_8euzqRpkl9LTmc656w0mM0pHYd/view)
 
 
@@ -98,13 +100,14 @@ level: OBM Nível 1
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_casework_accurato|Casework accurato]]
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Geometria]]
+**Risposta:** **400** · *risposta dedotta, non ufficiale*
 
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os triângulos retângulos com catetos paralelos às arestas da grade em um tabuleiro 5x5*
+*Count right triangles with legs parallel to grid edges on a 5x5 board*
 
 > On a square board $5 \times 5$, three identical buttons will be placed, each one in the center of a cell, determining a triangle.
 > 
@@ -116,6 +119,7 @@ level: OBM Nível 1
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_casework_accurato|Casework accurato]]
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Geometria]]
+**Answer:** **400** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1rXvMl_8euzqRpkl9LTmc656w0mM0pHYd/view)
 
 
@@ -239,7 +243,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Retângulo ABCD com diagonais; triângulo BME com ME=MB e BE=BA; determine sua área e prove que BD é paralelo a EC*
+*Rectangle ABCD with diagonals; triangle BME with ME=MB and BE=BA; find its area and prove BD parallel EC*
 
 > In the rectangle $ABCD$, with diagonals $AC$ and $BD$, the sides $AB$ and $BC$ measure, respectively, $13$ cm and $14$ cm. Let $M$ be the intersection of the diagonals; consider the triangle $BME$, such that $ME = MB$ and $BE = BA$, with $E \neq A$.
 > 

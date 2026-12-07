@@ -33,8 +33,8 @@ level: nazionale
 
 *a is a power of 54*
 
-> Let a and b be positive integers such that 54a = ab.
-> Prove that a is a power of 54, that is, there exists a positive integer c such that a = 54c.
+> Let a and b be positive integers such that $54^{a}=a^{b}$.
+> Prove that a is a power of 54, that is, there exists a positive integer c such that $a=54^{c}$.
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]
 **Method:** [[method_fattorizzazione|Factorisation / algebraic manipulation]]

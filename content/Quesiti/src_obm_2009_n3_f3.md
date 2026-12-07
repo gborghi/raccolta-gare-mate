@@ -139,7 +139,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Disparo de fichas em rede inteira com 2009 pedras; prove a terminação e a confluência*
+*Chip-firing on integer lattice with 2009 stones; prove termination and confluence*
 
 > 2009 stones are placed at some points $(x, y)$ with integer coordinates in the Cartesian plane. An operation consists of choosing a point $(a, b)$ that has four or more stones, removing four stones from $(a, b)$, and placing one stone at each of the four points
 > $$(a-1,\,b),\quad (a,\,b+1),\quad (a-1,\,b),\quad (a+1,\,b).$$
@@ -188,7 +188,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Prove que existe n₀ tal que um cubo pode ser dissecado em n cubos menores para todo n≥n₀.*
+*Prove there exists n₀ such that a cube can be dissected into n smaller cubes for all n≥n₀*
 
 > Show that there exists a positive integer $n_0$ with the following property: for any integer $n \ge n_0$, it is possible to partition a cube into $n$ smaller (not necessarily equal) cubes.
 

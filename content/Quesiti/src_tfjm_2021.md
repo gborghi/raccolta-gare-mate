@@ -1006,7 +1006,7 @@ level: TFJM²
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Jeu combinatoire de la grenouille et du nénuphar sur un graphe : Antoine protège un nénuphar et Benoit en fait couler un à chaque tour (à l'infini) ; Antoine gagne si la grenouille peut atteindre une infinité de nénuphars survivants ; analysez qui gagne sur divers étangs.*
+*Frog/water-lily combinatorial game on a graph: Antoine protects a lily and Benoit sinks one each turn (infinitely); Antoine wins if the frog can reach infinitely many surviving lilies; analyze who wins on various ponds*
 
 > Long live the free frogs!
 > 
@@ -1162,7 +1162,7 @@ level: TFJM²
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Télé-réalité truquée : les participants ont des classements de préférence qui déterminent des éliminations séquentielles ; un objectif (X,Y) signifie que Y gagne lorsque X est éliminé en premier ; déterminer quand une liste d'objectifs est réalisable, avec des structures de cycle*
+*Rigged reality TV: participants have preference rankings determining sequential eliminations; an objective (X,Y) means Y wins when X is eliminated first; determine when a list of objectives is realizable, with cycle structures*
 
 > Rigged TV.
 > 

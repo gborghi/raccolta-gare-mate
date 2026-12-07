@@ -141,7 +141,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Dois corredores numa pista circular; determine o comprimento da pista a partir de duas interseções.*
+*Two runners on circular track, find track length from two crossings*
 
 > Esmeralda and Jade run in opposite directions on a circular track, starting from diametrically opposite points. The first crossing between them occurs after Esmeralda has run 200 meters. The second crossing occurs after Jade has run 350 meters from the first crossing point. The speeds of the girls are constant. What is the length of the track, in meters?
 
@@ -366,7 +366,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triângulo ABC com AB=4, AC=3, ângulo BAC=60°; distância entre os ortocentros*
+*Triangle ABC with AB=4, AC=3, angle BAC=60°; distance between orthocenters*
 
 > In triangle $ABC$ we have $AB = 4$, $AC = 3$, and the angle $\widehat{BAC} = 60^\circ$. Let $D$ be the intersection point of the line perpendicular to $AB$ passing through $B$ and the line perpendicular to $AC$ passing through $C$. Determine the distance between the orthocenters of triangles $ABC$ and $BCD$.
 

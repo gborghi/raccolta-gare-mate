@@ -43,7 +43,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Prove que a n-ésima iterada da equação quadrática fixa igual a zero tem uma solução real para todo n.*
+*Prove the n-fold iterate of a fixed quadratic equals zero has a real solution for every n*
 
 > Let $f(x) = x^2 + 2007x + 1$. Prove that, for every positive integer $n$, the equation $\underbrace{f(f(\ldots(f(x))\ldots))}_{n \text{ times}} = 0$ has at least one real solution.
 
@@ -137,7 +137,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Prove que o conjunto dos comprimentos dos lados e das diagonais de um n-gono convexo tem pelo menos floor(n/2) valores distintos.*
+*Prove the set of side and diagonal lengths of a convex n-gon has at least floor(n/2) distinct values*
 
 > $n$ points are given in the plane, which are the vertices of a convex polygon. Prove that the set of measures of the sides and diagonals of the polygon has at least $\lfloor n/2 \rfloor$ distinct elements.
 > 
@@ -280,7 +280,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Números reais em que cada valor ocorre no máximo duas vezes entre as diferenças dois a dois; prove que pelo menos floor(n/2) diferenças ocorrem exatamente uma vez*
+*Reals where each value occurs at most twice among pairwise differences; prove at least floor(n/2) differences occur exactly once*
 
 > Given real numbers $x_1 \le x_2 \le \ldots \le x_n$, suppose that every number occurs at most twice among the differences $x_j - x_i$, $1 \le i < j \le n$. Prove that there are at least $\lfloor n/2 \rfloor$ real numbers that occur exactly once among such differences.
 > 

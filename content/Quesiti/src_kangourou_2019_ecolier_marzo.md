@@ -55,6 +55,27 @@ level: kangourou
 
 
 
+<span class="atom-split" id="q01 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q01 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 1" data-tags="topic_aritmetica,skill_riconoscimento_pattern"></span>
+
+*Quale figura vale 17 (pallini e barre)*
+
+![[src_kangourou_2019_ecolier_marzo__prob1.png]]
+
+> Nelle figure che vedi ogni pallino vale 1 e ogni barra vale 5: quindi, 
+> ad esempio, la figura a lato vale 8. Quale delle seguenti figure vale 17?
+> A)                        B) 	
+>             C) 	
+>           D)	
+>        E)
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
+**Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
+**Area:** [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** D
+**Fonte:** [apri PDF p.1](https://drive.google.com/file/d/1huFrvJXyfJn28o0AQcuuR0EJwmgkj2P9/view)
+
+
+
 <span class="atom-split" id="q02" data-atom="q02" data-title="Quesito 2" data-tags="topic_logica,method_backward,skill_ragionamento_geometrico"></span>
 
 <div class="qlang-switch" data-default="it"></div>

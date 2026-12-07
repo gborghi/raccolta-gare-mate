@@ -105,6 +105,7 @@ level: China Western Mathematical Olympiad
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
+**Risposta:** **16** · *risposta dedotta, non ufficiale*
 
 
 
@@ -267,3 +268,18 @@ level: China Western Mathematical Olympiad
 **Metodo:** [[method_estremalita|Estremalità]], [[method_grafi|Grafi]], [[method_casework|Casework]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]], [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_modellizzazione|Modellizzazione / traduzione del testo]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
+
+
+
+<span class="atom-split" id="q08 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q08 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 8" data-tags="topic_combinatoria,method_estremalita,method_grafi,method_casework,skill_conteggio_sistematico,skill_lettura_attenta,skill_ragionamento_geometrico"></span>
+
+*Maximum number of students with given pair-knowing conditions*
+
+> There are $n$ new students. Suppose that there are two students who know each other in every three students and there are two students who do not know each other in every four students. Find the maximum value of $n$.
+
+**Topic:** [[topic_combinatoria|Combinatoria]]
+**Metodo:** [[method_estremalita|Estremalità]], [[method_grafi|Grafi]], [[method_casework|Casework]]
+**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
+**Area:** [[Combinatoria, Logica e Probabilita]]
+**Risposta:** 8
+**Fonte:** [apri libro PDF](https://drive.google.com/file/d/1Bie5BlTQQyjdGifDyOeZ-kZzNFzUwbxT/view)

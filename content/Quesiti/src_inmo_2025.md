@@ -152,6 +152,7 @@ level: INMO
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]], [[method_simmetria|Sfruttamento della simmetria]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_stima|Stima]], [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_casework_accurato|Casework accurato]]
 **Area:** [[Algebra e Analisi]]
+**Risposta:** **(1-(-1)^n)/n** · *risposta dedotta, non ufficiale*
 
 
 

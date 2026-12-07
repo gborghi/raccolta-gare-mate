@@ -117,6 +117,23 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 **Metodo:** [[method_conteggio|Combinatorial counting]]
 **Abilita:** [[skill_manipolazione_algebrica|Algebraic manipulation]], [[skill_lettura_attenta|Careful reading of the text]], [[skill_modellizzazione|Modelling / translating the text]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Answer:** **1449** · *deduced answer, not official*
+
+
+
+<span class="atom-split" id="q03 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q03 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 3" data-tags="topic_aritmetica,method_conteggio,skill_manipolazione_algebrica,skill_lettura_attenta"></span>
+
+*Quanti bottoni mancano alla commande*
+
+> La mamma di Mathine è una mercante. Mathine ama guardare le scatole di bottoni di tutti i colori. In una scatola di bottoni ce ne sono $12$, e in un cartone, ci sono $12$ scatole di bottoni. La mamma di Mathine viene a ricevere la sua commande di $24$ cartoni di bottoni. Mathine ha contato $2007$ bottoni.
+> 
+> **Quanti bottoni mancano alla commande?**
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
+**Metodo:** [[method_conteggio|Conteggio]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]]
+**Area:** [[Aritmetica e Teoria dei Numeri]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1Ql9xQ-e5xytGlZTTveTqhm66M4i7szXQ/view)
 
 
 

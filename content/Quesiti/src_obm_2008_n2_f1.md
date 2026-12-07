@@ -48,7 +48,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre a razão entre dois ângulos em uma figura com segmentos iguais*
+*Find ratio of two angles in a figure with equal segments*
 
 > In the drawing we have $AE = BE = CE = CD$. Moreover, $\alpha$ and $\beta$ are measures of angles. What is the value of the ratio $\dfrac{\alpha}{\beta}$?
 > 
@@ -1200,7 +1200,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Determine o resultado de Áustria x Dinamarca com base na classificação do grupo.*
+*Determine result of Austria vs Denmark from group standings*
 
 > Group A of the last Football World Cup ended with the following results:
 > 
@@ -1314,7 +1314,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Cubos pequenos com faces vermelha e azul, provenientes de um cubo cortado*
+*Small cubes with both a red and a blue face from a cut cube*
 
 > I have a wooden cube with three red faces and three blue faces. It is cut into $3\times 3\times 3=27$ smaller cubes. How many of these smaller cubes have at least one red face and at least one blue face?
 > (A) $6$ \quad (B) $12$ \quad (C) $14$ \quad (D) $16$ \quad (E) It depends on the arrangement of the red faces and the blue faces.

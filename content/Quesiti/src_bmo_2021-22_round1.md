@@ -219,3 +219,25 @@ level: BMO Round 1
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_ricorsione|Ricorsione]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
+
+
+
+<span class="atom-split" id="q06 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q06 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 6" data-tags="topic_combinatoria,topic_aritmetica,method_casework,method_conteggio,method_ricorsione,skill_conteggio_sistematico,skill_riconoscimento_pattern,skill_manipolazione_algebrica"></span>
+
+*Count lists of 71 integers summing to 999,999 with given recurrence*
+
+> Marvin has been tasked with writing down every list of integers with the following properties:
+> 
+> (i) The list contains 71 terms.
+> 
+> (ii) The first term is $1$.
+> 
+> (iii) Every term after the first is equal to either the previous term, or the sum of all previous terms.
+> 
+> When Marvin is finished, how many of the lists will have a sum equal to $999{,}999$?
+
+**Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
+**Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_ricorsione|Ricorsione]]
+**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
+**Area:** [[Combinatoria, Logica e Probabilita]], [[Aritmetica e Teoria dei Numeri]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1ldnNBiWXMyvCmwHuX6A7qXhF4AqgZKYU/view)

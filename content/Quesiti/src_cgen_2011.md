@@ -116,7 +116,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Capacité d'une bourse à pièces : plus grand M tel que tout montant de 1 à M puisse être payé, d'abord sans monnaie, puis avec monnaie ; optimiser les valeurs faciales.*
+*Capacity of a coin purse: largest M such that every amount from 1 to M can be paid, first without change then with change; optimize the denominations.*
 
 > **Problem 2: Give the change!**
 > 
@@ -230,7 +230,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sur les racines m-ièmes de l'unité U_m, étudier l'existence de f: U_{2n} -> U_{2n} telle que f(f(z))=z^2 ; analyser les cas en fonction de n et construire des solutions pour n impair.*
+*On the m-th roots of unity U_m, study existence of f: U_{2n} -> U_{2n} with f(f(z))=z^2; analyze cases by n and construct solutions for odd n.*
 
 > **Problem 3: The root of the square.**
 > 

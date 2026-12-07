@@ -68,7 +68,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Qual das letras O, B, M pode ocupar uma célula (cinza) dada de uma grade 3x3?*
+*Which of the letters O, B, M can occupy a given (gray) cell of a 3x3 grid*
 
 > In a $3\times 3$ grid one fills the cells with the letters O, B, M (subject to the rules of the problem). The examples below show that any one of the letters may appear in the highlighted (gray) cell. Which letters can occupy that cell? [Reconstructed from the answer key; the original option list is not reproduced in the source. Answer key indicates: O, B and M.]
 
@@ -115,7 +115,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*A posição de Josias numa fila, sendo que o número à frente é um quarto do número atrás.*
+*Josias's position in a line, with the number ahead one quarter of the number behind*
 
 > Josias is standing in a line. Let $x$ be his position, so $x-1$ people arrived before him and the people who arrived after him number $2016-x$. They satisfy $x-1=\frac{2016-x}{4}$, equivalently $4(x-1)=2016-x$. What is Josias's position $x$ in the line? [Answer key value: $x=404$.]
 
@@ -161,7 +161,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Lado de um quadrado cuja área é igual à de um retângulo de dimensões inteiras, com perímetro 58 e produto dos lados quadrado*
+*Side of a square equal in area to a rectangle of integer dimensions with perimeter 58 and square product*
 
 > Let $x$ and $y$ be the integer dimensions of a rectangle whose perimeter is $58$, so $x+y=29$. The possible pairs are $(1,28),(2,27),(3,26),\dots,(14,15)$. Exactly one such pair has product $x\cdot y$ equal to a perfect square, namely $4\cdot 25=100$. Find the side $n$ of a square having the same area as that rectangle, i.e. $n=\sqrt{4\cdot 25}=\sqrt{100}=10$. [Answer key value: $n=10$.]
 
@@ -793,7 +793,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Contando os números 'sagaz' abcd, nos quais o número menos a soma de seus dígitos é no máximo 999*
+*Counting 'sagaz' numbers abcd where the number minus its digit sum is at most 999*
 
 > Consider a number of up to four digits $\overline{abcd}$ and note $\overline{abcd}-(a+b+c+d)=999a+99b+9c$. If $a\geq 1$ the result is at least $1000$, and any number with $5$ or more digits gives a difference at least $1000$. So a 'sagaz' number must satisfy $a=0$, giving $10$ options for $b$ etc.; the analysis shows the smaller term is $b=c=0$ with the product less than $1000$, and counting carefully there are $99+1=100$ sagaz numbers less than $1000$. How many sagaz numbers are there? [Answer key value: $100$.]
 

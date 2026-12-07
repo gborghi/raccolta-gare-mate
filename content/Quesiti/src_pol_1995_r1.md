@@ -355,6 +355,7 @@ level: Olimpiade Polacca Round 1
 **Metodo:** [[method_conteggio|Conteggio]], [[method_doppio_conteggio|Doppio conteggio]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_modellizzazione|Modellizzazione]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
+**Risposta:** **\dfrac{(m-1)(n+1)}{m+1}** · *risposta dedotta, non ufficiale*
 
 
 

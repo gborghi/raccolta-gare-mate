@@ -745,8 +745,7 @@ level: kangourou
 
 > (7 points) What is the last decimal digit other than 0 of the number
 >
-> 1
-> 52022 ?
+> $\frac{1}{5^{2022}}$ ?
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_congruenze|Modular arithmetic / congruences]]
@@ -781,7 +780,7 @@ level: kangourou
 
 *What is the least possible value of s(P) as P varies in the set P?*
 
-> (7 points) Denote by P the set of polynomials with integer coefficients that have among their roots the number 1 + √2 and whose degree is as low as possible. For a polynomial P, denote by s(P) the sum of the absolute values of the coefficients of P. What is the least possible value of s(P) as P varies in the set P?
+> (7 points) Denote by P the set of polynomials with integer coefficients that have among their roots the number $1+\sqrt{2}$ and whose degree is as low as possible. For a polynomial P, denote by s(P) the sum of the absolute values of the coefficients of P. What is the least possible value of s(P) as P varies in the set P?
 
 **Topic:** [[topic_algebra|Algebra]]
 **Method:** [[method_fattorizzazione|Factorisation / algebraic manipulation]]

@@ -99,7 +99,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trouver le nombre d'étages de deux bâtiments à partir du nombre total de salles de bains et de chambres à coucher.*
+*Find the number of floors of two buildings given total bathrooms and bedrooms*
 
 > Alexie and Baptiste each own a building. Each floor of Alexie's building has $3$ bathrooms and $2$ bedrooms. Baptiste, as for him, has $4$ bathrooms and $3$ bedrooms per floor. There are in total (that is, in the two buildings) $25$ bathrooms and $18$ bedrooms. Find the number of floors of Alexie's and Baptiste's buildings.
 > 
@@ -142,7 +142,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trouver l'angle FEA dans un carré où E se trouve sur la diagonale BD tel que EB=AB et où F se trouve sur la droite AD.*
+*Find angle FEA in a square with E on diagonal BD such that EB=AB and F on line AD*
 
 > Let $ABCD$ be a square and $E$ the point of the segment $[BD]$ such that $EB = AB$. We define the point $F$ as the point of intersection of the lines $(CE)$ and $(AD)$. Find the value of the angle $\widehat{FEA}$.
 
@@ -192,7 +192,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Déterminez le nombre de moutons, qui est un carré parfait, de chaque berger, étant donnés les bornes de la somme et la parité.*
+*Determine each shepherd's perfect-square sheep count given sum bounds and parity*
 
 > Noémie and Tristan are shepherds. Each of them owns a number of sheep that is a perfect square, that is to say an integer that can be written in the form $n^2 = n \times n$ with $n$ a non-negative integer. We thus write $a^2$ for the number of Noémie's sheep and $b^2$ for that of Tristan. After a quick count of the total number of sheep, they deduce that $97 \le a^2 + b^2 \le 108$. Determine the number of sheep of each one, knowing that:
 > 
@@ -240,7 +240,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Démontrer que les triangles ADE et BCE ont la même aire dans un trapèze où E est l'intersection des diagonales.*
+*Prove triangles ADE and BCE have equal area in a trapezoid with E the diagonal intersection*
 
 > Let $ABCD$ be a trapezoid (non self-crossing) such that the lines $(AB)$ and $(CD)$ are parallel. We write $E$ for the point of intersection of the diagonals $[AC]$ and $[BD]$. Show that the area of the triangle $ADE$ equals the area of the triangle $BCE$.
 
@@ -328,7 +328,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Compter les triplets d'entiers dont la somme est nulle et dont la somme des valeurs absolues est égale à 2k*
+*Count integer triples summing to zero with absolute-value sum equal to 2k*
 
 > Let $k$ be a strictly positive integer. For every real number $x$, the number $|x|$ is the absolute value of $x$, which equals $x$ if $x$ is positive and $-x$ if $x$ is negative. Find the number of triples $(x, y, z)$ where $x, y, z$ are integers such that $x + y + z = 0$ and $|x| + |y| + |z| = 2k$.
 
@@ -424,7 +424,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trouver le nombre d'étages de deux bâtiments à partir du nombre total de salles de bains et de chambres à coucher (lycée)*
+*Find the number of floors of two buildings given total bathrooms and bedrooms (lycée)*
 
 > Alexie and Baptiste each own a building. Each floor of Alexie's building has $3$ bathrooms and $2$ bedrooms. Baptiste, as for him, has $4$ bathrooms and $3$ bedrooms per floor. There are in total $25$ bathrooms and $18$ bedrooms. Find the number of floors of Alexie's and Baptiste's buildings.
 > 
@@ -469,7 +469,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trouver l'angle FEA dans un carré où E se trouve sur la diagonale BD tel que EB=AB (lycée)*
+*Find angle FEA in a square with E on diagonal BD such that EB=AB (lycée)*
 
 > Let $ABCD$ be a square and $E$ the point of the segment $[BD]$ such that $EB = AB$. We define the point $F$ as the point of intersection of the lines $(CE)$ and $(AD)$. Find the value of the angle $\widehat{FEA}$.
 
@@ -519,7 +519,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Déterminer, pour chaque berger, le nombre de moutons qui est un carré parfait, étant donnés les bornes de la somme et la parité (lycée)*
+*Determine each shepherd's perfect-square sheep count given sum bounds and parity (lycée)*
 
 > Noémie and Tristan are shepherds. Each of them owns a number of sheep that is a perfect square, that is to say an integer that can be written in the form $n^2 = n \times n$ with $n$ a non-negative integer. We thus write $a^2$ for the number of Noémie's sheep and $b^2$ for that of Tristan. After a quick count of the total number of sheep, they deduce that $97 \le a^2 + b^2 \le 108$. Determine the number of sheep of each one, knowing that:
 > 
@@ -567,7 +567,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Compter le nombre possible d'entrées paires dans une grille 3x3 dont toutes les sommes des lignes et des colonnes sont impaires.*
+*Count possible numbers of even entries in a 3x3 grid with all row and column sums odd*
 
 > We place $9$ integers in the cells of a $3 \times 3$ grid in such a way that the sum of the numbers of a column or of a row is always odd. What values can the number of even cells of such a configuration take?
 
@@ -611,7 +611,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Compter les réels x dans [1,10] tels que (fractional-part(x))² soit égal à fractional-part(x²).*
+*Count reals x in [1,10] with fractional-part(x) squared equal to fractional-part(x squared)*
 
 > For every real number $x$, we write $\lfloor x \rfloor$ for the greatest integer less than or equal to $x$, then we call *fractional part* of $x$ the number $\langle x \rangle$ defined by $\langle x \rangle = x - \lfloor x \rfloor$. How many real numbers $x$ are there verifying $1 \le x \le 10$ and $\langle x \rangle^2 = \langle x^2 \rangle$?
 
@@ -693,6 +693,7 @@ level: Coupe Animath Automne
 **Metodo:** [[method_coordinate|Metodo delle coordinate]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria]]
+**Risposta:** **1/8** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -706,6 +707,7 @@ level: Coupe Animath Automne
 **Metodo:** [[method_coordinate|Coordinate]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria]]
+**Answer:** **1/8** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1rGw5zrDambCYc5_oxsC76MvGBpET1fNn/view)
 
 
@@ -742,7 +744,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trouver toutes les valeurs C qui sont des produits d'entiers diffèrents de 5 et aussi de 8.*
+*Find all values C that are products of integers differing by 5 and also by 8*
 
 > Suzanne multiplies two integers whose difference equals $5$ and Martin multiplies two integers whose difference equals $8$. They obtain the same result, that we write $C$. What are the possible values of $C$?
 

@@ -215,7 +215,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Auto-referencial: conte vogais e consoantes na resposta correta*
+*Self-referential: count vowels and consonants in the correct answer*
 
 > What is the number of vowels and consonants in the correct answer? The answers are not the letter labels (A, B, C, D, E) but the option texts themselves.
 > 
@@ -268,7 +268,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Ano seguinte após 2015, com calendário idêntico (mesmo dia da semana para cada data)*
+*Next year after 2015 with identical calendar (same day-of-week for every date)*
 
 > We say that two years have the same calendar if they have the same number of days and the days of the week coincide on every date. The year 2015 coincides with 2009. Knowing that years that are multiples of 4 in the 21st century (with the exception of 2100) are leap years with 366 days, and all others have 365 days, what is the next year after 2015 that has the same calendar as 2015?
 > 
@@ -321,7 +321,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triângulo com lados inteiros distintos, maior lado 2015, minimizar a área*
+*Triangle with distinct integer sides, largest side 2015, minimize area*
 
 > A triangle has all sides with distinct integer lengths, the largest of which is 2015. What are the lengths of the other two sides that make the area of the triangle as small as possible?
 > 
@@ -374,7 +374,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*A ciclista Esmeralda encontra o caminhante Jade no caminho de volta; determine o tempo total de caminhada.*
+*Cyclist Esmeralda meets walker Jade on the way back; find total walk time*
 
 > Esmeralda and Jade left the secretary's office of the Botanical Garden at the same time. Esmeralda went by bicycle and Jade on foot. Esmeralda's speed is four times Jade's speed, and both speeds are constant. Esmeralda arrived at the garden 5 minutes early and waited for Jade. When Jade was at the halfway point of the path, Esmeralda began walking back and met Jade. How long does Jade's entire walk from the secretary's office to the Botanical Garden take?
 > 
@@ -427,7 +427,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Identifique qual número é raiz de uma quadrática com coeficientes inteiros ímpares.*
+*Identify which number is a root of a quadratic with odd integer coefficients*
 
 > A number is called \emph{impar-quadratic} (irrational-odd) if it is a root of a quadratic equation with odd integer coefficients. For example, $\dfrac{1+\sqrt{2}}{2}$ is impar-quadratic, since it is a root of $x^2 - x - 1 = 0$. Which of the following numbers is impar-quadratic?
 > 
@@ -645,7 +645,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Relação angular no triângulo ABC, com M sendo o ponto médio de AB e comprimentos dos lados dados*
+*Angle relation in triangle ABC with midpoint M of AB and given side lengths*
 
 > In triangle $ABC$, $AB = 2$ and $BC = \sqrt{2}$. Let $M$ be the midpoint of side $AB$. Set $\alpha = m(\widehat{BAC})$, $\beta = m(\widehat{MBC})$, and $\gamma = m(\widehat{BMC})$. Then:
 > 
@@ -873,7 +873,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Menor n tal que n! termina com exatamente 2016 zeros à direita*
+*Smallest n such that n! ends in exactly 2016 trailing zeros*
 
 > For a positive integer $n$, the factorial is $n! = 1 \cdot 2 \cdot 3 \cdots n$. There is no $n$ for which $n!$ ends in exactly 2015 trailing zeros. Find the smallest $n$ such that $n!$ ends in exactly 2016 trailing zeros.
 > 
@@ -979,7 +979,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Quantos dígitos tem o menor m cuja função soma-dos-dígitos é f(m)=2015?*
+*How many digits does the smallest m with digit-sum function f(m)=2015 have*
 
 > The floor function $\lfloor x \rfloor$ denotes the largest integer less than or equal to $x$. For example, $\lfloor 3.45 \rfloor = 3$ and $\lfloor 41 \rfloor = 41$. Consider the function $f$ defined on non-negative integers by $f(0) = 0$ and $$f(n) = f\!\left(\left\lfloor \frac{n}{10} \right\rfloor\right) + n - 10\left\lfloor \frac{n}{10} \right\rfloor$$ for all positive integers $n$. How many digits does the smallest positive integer $m$ with $f(m) = 2015$ have?
 > 
@@ -1085,7 +1085,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os múltiplos de 99 de quatro dígitos com todos os dígitos distintos.*
+*Count four-digit multiples of 99 with all distinct digits*
 
 > How many multiples of 99 have exactly four distinct digits? (Four-digit numbers cannot start with zero; for example, $0123 = 123$ has only three digits.)
 > 

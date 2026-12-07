@@ -52,7 +52,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Expressão com potências de 2, contar dígitos*
+*Expression with powers of 2, count digits*
 
 > Performing the operations indicated in the expression
 > $$\frac{2^{2005}+2^{2005}}{2^{2006}+2^{2005}}\times 2006$$
@@ -430,7 +430,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Três quadrados compartilhando vértices com duas bases verticais; determine o ângulo x.*
+*Three squares sharing vertices with two vertical bases, find angle x*
 
 > Three squares share vertices with each other and with two vertical bases, as shown in the figure. The angles shown are $30^\circ$, $126^\circ$, and $75^\circ$. The measure of angle $x$ is:
 > 
@@ -539,7 +539,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte o número de quadrados construíveis a partir de uma grade de pontos*
+*Count squares constructible from dot grid*
 
 > The number of squares that can be constructed with vertices on the points of the figure below (a $4\times 4$ array of dots arranged so that each row has 4 dots and there are 4 rows):
 > 
@@ -821,7 +821,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Tangram com 5 triângulos e 1 quadrado, encontre a área sombreada*
+*Tangram with 5 triangles and 1 square, find shaded area*
 
 > The figure below represents a Tangram (a Chinese puzzle) formed by $5$ triangles, $1$ parallelogram, and $1$ square. Given that the area of the Tangram is $64\,\text{cm}^2$, what is the area, in $\text{cm}^2$, of the shaded region?
 > 
@@ -945,7 +945,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triângulo com lados a, b, c cuja soma é 1; determine qual desigualdade vale*
+*Triangle with sides a, b, c summing to 1; determine which inequality holds*
 
 > Let $a$, $b$, $c$ be positive real numbers with $a + b + c = 1$. If $a$, $b$, $c$ are the side lengths of a triangle, we can conclude that:
 > 
@@ -1009,7 +1009,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte o número de soluções em números inteiros positivos para o sistema a+b=c^2, a+b+c=30*
+*Count positive integer solutions to system a+b=c^2, a+b+c=30*
 
 > The number of positive integer solutions of the system
 > $$\begin{cases} a + b = c^2 \\ a + b + c = 30 \end{cases}$$
@@ -1396,7 +1396,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triângulo ABC com triângulos equiláteros ACD e AEB; determine a razão BD/FG*
+*Triangle ABC with equilateral triangles ACD and AEB; find BD/FG ratio*
 
 > In the figure, $ABC$ is an arbitrary triangle, and $ACD$ and $AEB$ are equilateral triangles. $F$ and $G$ are the midpoints of $EA$ and $AC$ respectively. The ratio $\dfrac{BD}{FG}$ is:
 > 

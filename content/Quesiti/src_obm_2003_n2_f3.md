@@ -113,6 +113,7 @@ $$\begin{array}{|c|c|}\hline A & B \\ \hline C & D \\ \hline\end{array}$$
 **Metodo:** [[method_congruenze|Congruenze]], [[method_casework|Analisi per casi]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
+**Risposta:** **17** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -126,6 +127,7 @@ $$\begin{array}{|c|c|}\hline A & B \\ \hline C & D \\ \hline\end{array}$$
 **Metodo:** [[method_congruenze|Congruenze]], [[method_casework|Casework]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Algebra e Analisi|Algebra and analysis]]
+**Answer:** **17** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1uhVXECvta8Ycz4kch8C6GF4_k1qhNTYm/view)
 
 
@@ -266,7 +268,7 @@ $$\begin{array}{|c|c|}\hline A & B \\ \hline C & D \\ \hline\end{array}$$
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre pontos na circunferência que maximizem a área do quadrilátero, dado um ponto interior*
+*Find points on circle maximising quadrilateral area given interior point*
 
 > Given a circle $K$ and a fixed interior point $A$ distinct from the centre, determine the points $B$, $C$, and $D$ on $K$ such that the area of quadrilateral $ABCD$ is as large as possible.
 
@@ -322,7 +324,7 @@ $$\begin{array}{|c|c|}\hline A & B \\ \hline C & D \\ \hline\end{array}$$
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Prove a existência de um ciclo hamiltoniano no grafo Tumbolia com no máximo uma mudança de modo de transporte.*
+*Prove Hamiltonian cycle in Tumbolia graph with at most one transport-mode change*
 
 > There are $N$ cities in Tumbolia. Each pair of cities is connected by either a road or a railway, with no pair connected by both.
 > 

@@ -49,7 +49,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Dois caminhantes partem simultaneamente um em direção ao outro; determine o tempo de percurso de cada um.*
+*Two walkers leave simultaneously toward each other; find each travel time*
 
 > Geraldinho and Magrão left their houses at the same instant, walking toward each other along the same path. Geraldinho was thinking about an olympiad problem and Magrão was reflecting on philosophical ideas; they did not notice each other when they crossed. Ten minutes later, Geraldinho arrived at Magrão's house, and Magrão arrived at Geraldinho's house half an hour later still. How long did each of them walk?
 > 
@@ -100,7 +100,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Painel em formato de quarto de círculo com 4 cores; qual cor cobre a maior área?*
+*Quarter-circle panel in 4 colors; which color covers the largest area?*
 
 > A large panel in the shape of a quarter circle was composed of $4$ colors, as indicated in the figure alongside, where the segment divides the sector into two equal parts and the inner arc is a semicircle. What is the color that covers the largest area?
 
@@ -142,13 +142,14 @@ level: OBM Nível 2
 **Metodo:** [[method_colorazione|Colorazione]], [[method_invarianti|Invarianti]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_astrazione|Astrazione]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
+**Risposta:** **160** · *risposta dedotta, non ufficiale*
 
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Tabela 8×8 com diferença entre vizinhos igual a 1, contendo os valores 17 e 3; determine a soma das diagonais principais.*
+*8×8 table with neighbor-difference 1, entries 17 and 3 present; find sum of main diagonals*
 
 > In the cells of an $8 \times 8$ table, positive integers are written such that the difference between numbers written in neighboring cells (cells that share a common side) is $1$. It is known that in one of the cells the number $17$ is written, and in another cell the number $3$ is written. Calculate the sum of all numbers written on the two main diagonals of the table.
 
@@ -156,6 +157,7 @@ level: OBM Nível 2
 **Metodo:** [[method_colorazione|Colorazione]], [[method_invarianti|Invarianti]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_astrazione|Astrazione]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
+**Answer:** **160** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1hobYlhoFVZTotsIFSKBIwO6vG-Cn58HI/view)
 
 
@@ -194,13 +196,14 @@ level: OBM Nível 2
 **Metodo:** [[method_coordinate|Coordinate]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_modellizzazione|Modellizzazione]]
 **Area:** [[Geometria]]
+**Risposta:** **8√2 m** · *risposta dedotta, non ufficiale*
 
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Quatro aves equidistantes do posto de observação; determine a distância, sabendo que BD=16 e o ângulo BAD=45°.*
+*Four birds equidistant from observer post; find distance given BD=16 and angle BAD=45°*
 
 > Professor Pardal is studying the behavior of a family of a certain bird species. Points $A$, $B$, $C$, and $D$ in the figure alongside represent the positions of four baby birds. The professor built an observation post equidistant from the four baby birds.
 > 
@@ -212,6 +215,7 @@ level: OBM Nível 2
 **Metodo:** [[method_coordinate|Coordinate]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_modellizzazione|Modellizzazione]]
 **Area:** [[Geometria]]
+**Answer:** **8√2 m** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1hobYlhoFVZTotsIFSKBIwO6vG-Cn58HI/view)
 
 
@@ -245,12 +249,13 @@ level: OBM Nível 2
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_congruenze|Aritmetica modulare / congruenze]]
 **Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
+**Risposta:** **11** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sequência que começa em 7; cada termo seguinte é a soma dos dígitos do termo anterior elevada ao quadrado, mais 1; encontre o 2002º elemento.*
+*Sequence starting at 7; each next term is the digit sum of the previous term squared, plus 1; find the 2002nd element*
 
 > The first number of a sequence is $7$. The next one is obtained in the following way: we compute the square of the previous number, $7^2 = 49$, and then we take the sum of its digits and add $1$, that is, the second number is $4 + 9 + 1 = 14$. We repeat this process, obtaining $14^2 = 196$ and the third number of the sequence is $1 + 9 + 6 + 1 = 17$, and so on successively. What is the $2002^\circ$ element of this sequence?
 
@@ -258,6 +263,7 @@ level: OBM Nível 2
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_congruenze|Modular arithmetic / congruences]]
 **Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Algebra e Analisi|Algebra and analysis]]
+**Answer:** **11** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1hobYlhoFVZTotsIFSKBIwO6vG-Cn58HI/view)
 
 

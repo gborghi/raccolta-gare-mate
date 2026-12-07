@@ -123,7 +123,13 @@ level: kangourou
 
 *The value of log base 10 of 2, given log base 2 of 10*
 
-> If log 2 10 = a then log 10 2 equals
+> If $\log_2 10 = a$ then $\log_{10} 2$ equals
+>
+> - **(A)** $2a$
+> - **(B)** $\dfrac{a}{2}$
+> - **(C)** $5a$
+> - **(D)** $\dfrac{a}{5}$
+> - **(E)** $\dfrac{1}{a}$
 
 **Topic:** [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]]
@@ -617,13 +623,13 @@ level: kangourou
 
 *The next term after 10 8 in the sequence of squares*
 
-> Let 1, 4, 9, 16, … be the sequence of the squares of the natural numbers. The number 10 8 is a term of this sequence. Which of the following numbers is the next term of the sequence?
+> Let 1, 4, 9, 16, … be the sequence of the squares of the natural numbers. The number $10^{8}$ is a term of this sequence. Which of the following numbers is the next term of the sequence?
 >
-> - **(A)** (10 4 + 1)²
-> - **(B)** (10 8 + 1)²
-> - **(C)** (10 5 )²
-> - **(D)** (10 8 )²
-> - **(E)** (10 4 )² + 1.
+> - **(A)** $(10^{4}+1)^{2}$
+> - **(B)** $(10^{8}+1)^{2}$
+> - **(C)** $(10^{5})^{2}$
+> - **(D)** $(10^{8})^{2}$
+> - **(E)** $(10^{4})^{2}+1$.
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]]

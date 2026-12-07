@@ -55,7 +55,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os quadrados pintados em padrão de grade; encontre uma grade com 199 quadrados pintados*
+*Count painted squares in grid pattern; find grid with 199 painted squares*
 
 > Some squares of a grid with the same number of rows (horizontal lines) and columns (vertical lines) are painted black, following the pattern shown in the figure on page 1. The pattern is illustrated for a grid with 14 columns and 14 rows.
 > 
@@ -284,7 +284,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Construa tabelas de números naturais cujas somas das linhas e das colunas sejam exatamente de 1 a n; determine a viabilidade*
+*Construct tables of natural numbers whose row and column sums are exactly 1 through n; determine feasibility*
 
 > Consider the following table with four rows (horizontal lines) and four columns (vertical lines), filled with natural numbers, where repetitions are allowed:
 > 

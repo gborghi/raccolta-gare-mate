@@ -51,6 +51,7 @@ level: nazionale
 **Metodo:** [[method_estremalita|Extremal principle]], [[method_simmetria|Using symmetry]]
 **Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]]
 **Area:** [[Geometria|Geometry]]
+**Answer:** 4,5 cm²
 
 
 
@@ -186,6 +187,7 @@ level: nazionale
 **Metodo:** [[method_coordinate|Coordinate method]]
 **Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]]
 **Area:** [[Geometria|Geometry]]
+**Answer:** aS/3
 
 
 
@@ -230,6 +232,7 @@ level: nazionale
 **Metodo:** [[method_congruenze|Modular arithmetic / congruences]], [[method_estremalita|Extremal principle]]
 **Abilita:** [[skill_conteggio_sistematico|Systematic counting]], [[skill_manipolazione_algebrica|Algebraic manipulation]], [[skill_riconoscimento_pattern|Pattern recognition]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Answer:** 81
 
 
 

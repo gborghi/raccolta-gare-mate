@@ -527,10 +527,10 @@ level: triennio
 
 > Triangle ABC in the figure is equilateral and has side 5 m. Given that AP = 4 m, BQ = 4 m and CR = 3 m, find the ratio of the area of triangle PQR to the area of triangle ABC.
 >
-> - **(A)** 2 5,
-> - **(B)** 9 25,
-> - **(C)** 11 20,
-> - **(D)** 3 7,
+> - **(A)** $\frac{2}{5}$,
+> - **(B)** $\frac{9}{25}$,
+> - **(C)** $\frac{11}{20}$,
+> - **(D)** $\frac{3}{7}$,
 > - **(E)** none of the above.
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]

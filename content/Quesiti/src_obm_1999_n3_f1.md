@@ -202,7 +202,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Raízes de equação quadrática: determine a-b a partir das condições de produto e soma*
+*Roots of quadratic: find a-b given product and sum conditions*
 
 > Given $a \neq b$, $b \neq 0$, and knowing that the roots of the equation $x^2 + ax + b = 0$ are exactly $a$ and $b$, then $a - b$ equals:
 > 
@@ -259,7 +259,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Retângulo ABCD dividido em quatro retângulos menores; determine a área.*
+*Rectangle ABCD divided into four smaller rectangles, find area*
 
 > A rectangle $ABCD$ is divided into four smaller rectangles as shown in the figure. The areas of three of them are shown. What is the area of rectangle $ABCD$?
 > 
@@ -314,7 +314,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Bola de futebol: conte as costuras a partir dos pentágonos e hexágonos*
+*Soccer ball: count seams from pentagons and hexagons*
 
 > A soccer ball is made with 32 leather pieces. 12 of them are regular pentagons and the other 20 are regular hexagons. The sides of the pentagons are equal to the sides of the hexagons, and each piece is sewn to the others along shared sides. Each seam joins two sides of two pieces. How many seams are made in the manufacture of a soccer ball?
 > 
@@ -420,7 +420,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Valores inteiros de x para os quais (x+99)/(x+19) é um número inteiro*
+*Integer values of x making (x+99)/(x+19) an integer*
 
 > How many integer values of $x$ are there such that $\dfrac{x+99}{x+19}$ is an integer?
 > 
@@ -583,7 +583,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Equação f(f(f(n)))=16 com f por partes, conte o número de soluções*
+*Equation f(f(f(n)))=16 with piecewise f, count solutions*
 
 > For every natural number $n$ we define the function $f$ by:
 > $$f(n) = \begin{cases} \dfrac{n}{2} & \text{if } n \text{ is even,} \\ 3n+1 & \text{if } n \text{ is odd.} \end{cases}$$
@@ -956,7 +956,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte o número de pares de inteiros positivos (x,y) tais que 2x+3y=101*
+*Count positive integer pairs (x,y) with 2x+3y=101*
 
 > How many pairs $(x, y)$ of positive integers satisfy the equation $2x + 3y = 101$?
 > 
@@ -1009,7 +1009,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os inteiros de 10 a 1000 com dígitos estritamente crescentes*
+*Count integers 10-1000 with strictly increasing digits*
 
 > How many integers between 10 and 1000 have their digits in strictly increasing order? (For example, 47 and 126 are of this type; 52 and 566 are not.)
 > 

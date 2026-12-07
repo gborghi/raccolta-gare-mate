@@ -38,6 +38,7 @@ level: IMO
 **Method:** [[method_congruenze|Modular arithmetic / congruences]]
 **Skill:** [[skill_manipolazione_algebrica|Algebraic manipulation]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Answer:** **153846** · *deduced answer, not official*
 
 
 

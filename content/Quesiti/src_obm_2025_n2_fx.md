@@ -133,7 +133,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Prove que o quadrilátero KDMR é cíclico num triângulo acutângulo com ortocentro.*
+*Prove quadrilateral KDMR is cyclic in acute triangle with orthocenter*
 
 > Let $ABC$ be an acute triangle with $AB < AC$. Let $D$, $E$, $F$ be the feet of the altitudes from $A$, $B$, $C$ respectively, and let $M$ be the midpoint of $BC$. Let $H$ be the orthocenter of $ABC$. Let $P$ be the intersection of lines $EF$ and $BC$. The line $PH$ meets the circle with diameter $AH$ again at point $J$. Let $R$ be the reflection of $A$ over $BC$. The lines $JD$ and $PR$ meet at $K$. Prove that the quadrilateral $KDMR$ is cyclic.
 
@@ -255,7 +255,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Quadrática com coeficientes inteiros e raiz real positiva menor que 1/2*
+*Integer-coefficient quadratic with positive real root less than 1/2*
 
 > The equation $ax^2 + bx + c = 0$, with $a$, $b$, $c$ non-zero integers, has a positive real solution less than $\dfrac{1}{2}$.
 > 

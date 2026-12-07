@@ -106,7 +106,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Fazenda dividida em lotes triangulares; determine a área original sabendo que o menor lote tem 40 alqueires.*
+*Farm divided into triangular lots; find original area given smallest lot is 40 alqueires*
 
 > A farmer decided to divide his farm among his five children. The drawing (not to scale) represents the farm and the dividing borders, which are triangular, such that
 > $$BD = \frac{BC}{4}, \quad AE = \frac{AC}{3}, \quad DF = \frac{DC}{4}, \quad \text{and} \quad EG = GC.$$
@@ -155,7 +155,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*A partir de 2002, alcance 13 repetidamente dobrando ou removendo a casa das unidades.*
+*Starting from 2002, reach 13 by repeatedly doubling or removing the units digit*
 
 > Given a number, you can write its double or remove (suppress) its units digit. Present a sequence starting with 2002 and ending with 13, using only these two operations.
 
@@ -200,7 +200,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Três amigos com vestidos e sapatos em três cores; deduza a cor do vestido de cada amigo*
+*Three friends with dresses and shoes in three colors; deduce each friend's dress color*
 
 > Three friends went to a party wearing dresses of blue, black, and white (one color each), respectively. Their pairs of shoes also came in the same three colors, but each friend wore shoes of a different color from her dress. Ana wore white shoes. Neither J\'{u}lia's dress nor J\'{u}lia's shoes were white. Marisa wore blue shoes. Determine the color of the dress of each of the three girls.
 
@@ -245,7 +245,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Palitos: obtenha exatamente 40 pontos; conte os números distintos de palitos que são suficientes*
+*Pick-up sticks: score exactly 40 points; count distinct numbers of sticks that suffice*
 
 > In the game of pega-varetas (pick-up sticks), green sticks are worth 5 points each, blue sticks are worth 10 points, yellow sticks are worth 15 points, and red sticks are worth 20 points. There are 5 sticks of each color. Carlinhos managed to score 40 points in one round. Considering only the number of sticks of each color, in how many different ways could he have achieved this score, assuming it was always possible to pick sticks of any color?
 
@@ -290,7 +290,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Preencha uma grade 8×8 com números inteiros positivos distintos, de modo que células adjacentes difiram em 1; encontre a soma diagonal.*
+*Fill 8×8 grid with distinct positive integers where adjacent cells differ by 1; find diagonal sum*
 
 > In the cells of an $8 \times 8$ table, distinct positive integers are written such that the difference between integers written in neighboring cells (cells sharing a side) is always 1. In one cell the number 17 is written, and in another the number 3 is written. Fill in the $8 \times 8$ table following these rules and calculate the sum of the numbers written in the two main diagonals of the table.
 

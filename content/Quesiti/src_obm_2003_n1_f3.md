@@ -40,6 +40,7 @@ level: OBM Nível 1
 
 **Abilità:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_casework_accurato|Analisi accurata dei casi]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
+**Risposta:** **36** · *risposta dedotta, non ufficiale*
 
 
 
@@ -54,6 +55,7 @@ level: OBM Nível 1
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_casework_accurato|Casework accurato]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
+**Answer:** **36** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1Fq2BnouPlZNYB4q3xeQVFACfj-3dDnnn/view)
 
 
@@ -102,7 +104,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sequência mais longa que termina em 103, na qual cada termo somado à sua soma dos dígitos resulta no termo seguinte*
+*Longest sequence ending in 103 where each term plus its digit sum gives the next term*
 
 > Consider the sequences of positive integers such that each term plus the sum of its digits is equal to the following term. For example: $6, 12, 15, 21, 24, 30, 33, 39$ is a sequence under these conditions.
 > 
@@ -162,7 +164,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Divida um quadrado de lado 2003 em 6364 quadrados cujos lados são potências de 2.*
+*Divide a square of side 2003 into 6364 squares whose sides are powers of 2*
 
 > The numbers $1, 2, 4, 8, 16, 32, 64, \ldots$ are powers of $2$.
 > 
@@ -284,7 +286,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Construindo o perímetro de um retângulo a partir de 2003 hastes de comprimento inteiro, quebrando algumas: uma quebra nem sempre basta; duas quebras sempre são suficientes.*
+*Building a rectangle's perimeter from 2003 integer-length rods by breaking some: one break not always enough, two breaks always suffice*
 
 > We want to construct the perimeter of a rectangle using $2003$ rods whose measures are positive integers. To do this we will sometimes have to break some of them, but all rods and pieces of rods must be used in the construction of the rectangle.
 > 

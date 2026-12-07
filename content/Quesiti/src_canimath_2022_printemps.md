@@ -94,7 +94,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triangle isocèle, point symétrique et pied de la hauteur, trouver les trois angles*
+*Isosceles triangle, symmetric point and altitude foot, find the three angles*
 
 > Let $AMC$ be a triangle isosceles at $M$ and such that the angle $\widehat{AMC}$ is acute. Let $B$ be the symmetric of point $A$ with respect to point $M$, and let $H$ be the foot of the altitude from vertex $C$ in triangle $ABC$. Suppose that $AH = HM$. Calculate the values of the three angles of triangle $ABC$.
 
@@ -195,7 +195,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triangle avec deux points de même longueur sur le côté le plus long, démontrer une identité angulaire*
+*Triangle with two equal-length points on the longest side, prove an angle identity*
 
 > Let $ABC$ be a triangle in which $BC > AB$ and $BC > AC$. Let $P$ be the point of segment $[BC]$ such that $AB = BP$, and let $Q$ be the point of segment $[BC]$ such that $AC = CQ$. Show that
 > $$\widehat{BAC} + 2\widehat{PAQ} = 180^\circ.$$
@@ -342,7 +342,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Plan trichromatique avec toutes les couleurs présentes ; prouver l'existence d'un triangle rectangle dont les sommets sont de trois couleurs différentes*
+*Three-colored plane with all colors present; prove a right triangle with three different-colored vertices*
 
 > Each point of the plane is colored with one of the three colors blue, green or red. For each color, suppose that there exists at least one point of the plane colored with that color. Show that there exists a right triangle whose three vertices are of pairwise different colors.
 
@@ -386,12 +386,13 @@ level: Coupe Animath Printemps
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]], [[method_casework|Analisi per casi]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_modellizzazione|Modellizzazione / traduzione del testo]], [[skill_lettura_attenta|Lettura attenta del testo]]
 **Area:** [[Algebra e Analisi]], [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** **2000000** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Le trésor de diamants et de cristaux est partagé en deux ; trouvez la valeur totale initiale des diamants.*
+*Diamonds and crystals treasure split in half; find the initial total diamond value*
 
 > The price (in euros) of a diamond corresponds to its mass (in grams) raised to the square and then multiplied by $100$. The price (in euros) of a crystal corresponds to three times its mass (in grams). Martin and Theodore unearth a treasure made up of precious stones which are either diamonds or crystals and whose total value is $5\,000\,000\,\text{\euro}$. They cut each precious stone in two, and each takes one half of every stone. The total value of Martin's stones is worth $2\,000\,000\,\text{\euro}$. In euros, what was the initial total value of the diamonds contained in the treasure?
 > 
@@ -401,6 +402,7 @@ level: Coupe Animath Printemps
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_casework|Casework]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_modellizzazione|Modellizzazione]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Algebra e Analisi]], [[Aritmetica e Teoria dei Numeri]]
+**Answer:** **2000000** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1JCUYNveC9eDz1N6KGxj-7IG8GknR0feV/view)
 
 
@@ -435,7 +437,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triangle isocèle, point symétrique et pied de la hauteur, trouver les trois angles (lycée)*
+*Isosceles triangle, symmetric point and altitude foot, find the three angles (lycee)*
 
 > Let $AMC$ be a triangle isosceles at $M$ and such that the angle $\widehat{AMC}$ is acute. Let $B$ be the symmetric of point $A$ with respect to point $M$, and let $H$ be the foot of the altitude from vertex $C$ in triangle $ABC$. Suppose that $AH = HM$. Calculate the values of the three angles of triangle $ABC$.
 
@@ -627,7 +629,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Plan trichromatique avec toutes les couleurs présentes ; prouver l'existence d'un triangle rectangle dont les sommets sont de trois couleurs différentes (lycée)*
+*Three-colored plane with all colors present; prove a right triangle with three different-colored vertices (lycee)*
 
 > Each point of the plane is colored with one of the three colors blue, green or red. For each color, suppose that there exists at least one point of the plane colored with that color. Show that there exists a right triangle whose three vertices are of pairwise different colors.
 
@@ -679,7 +681,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Entiers positifs croissants avec une hypothèse de divisibilité ; prouver deux inégalités*
+*Increasing positive integers with a divisibility hypothesis; prove two inequalities*
 
 > Let $a_1 < \ldots < a_n$ be strictly positive integers. Suppose that for every pair of integers $(i, j)$ verifying $1 \le i < j \le n$, the number $\dfrac{a_i}{a_j - a_i}$ is an integer.
 > 

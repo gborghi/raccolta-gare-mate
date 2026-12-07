@@ -81,7 +81,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Ilhas, com cada ilha em exatamente duas rotas; troca de rotas para conectá-las; número de ciclos e meses mínimos.*
+*Islands with each island on exactly two routes; swapping routes to connect them; number of cycles and minimum months.*
 
 ![[src_obm_2026_n2_fx__Q01.png]]
 
@@ -149,7 +149,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triângulo acutângulo com ortocentro H, ângulo PHQ = 90°, BX ∥ PH, CX ∥ QH; prove que HX ⊥ PQ.*
+*Acute triangle with orthocentre H, angle PHQ = 90°, BX ∥ PH, CX ∥ QH; prove HX ⊥ PQ.*
 
 > Let $ABC$ be an acute triangle with orthocentre $H$. Let $P$ and $Q$ be points in the interiors of sides $AB$ and $AC$, respectively, such that $\angle PHQ=90^\circ$. Let $X$ be a point such that $BX$ is parallel to $PH$ and $CX$ is parallel to $QH$. Show that $HX$ and $PQ$ are perpendicular.
 
@@ -206,7 +206,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Menor c tal que floor(x√n) > floor(x√(n−1)) > … > floor(x√1) para todo x ≥ c.*
+*Smallest c such that floor(x√n) > floor(x√(n−1)) > … > floor(x√1) for all x ≥ c.*
 
 > Let $n$ be a positive integer. Determine, as a function of $n$, the smallest real number $c$ such that, for every real number $x\ge c$,
 >
@@ -401,7 +401,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Tabuleiro 100 × 100 com 50 células diagonais numeradas; número máximo de células adicionais preenchidas sem números distintos adjacentes.*
+*100 × 100 board with 50 numbered diagonal cells; maximum number of extra cells filled with no adjacent distinct numbers.*
 
 ![[src_obm_2026_n2_fx__Q06.png]]
 

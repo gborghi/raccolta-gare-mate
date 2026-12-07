@@ -41,12 +41,13 @@ level: OBM Nível Universitário
 **Metodo:** [[method_coordinate|Coordinate]], [[method_casework|Analisi per casi]], [[method_simmetria|Sfruttamento della simmetria]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_modellizzazione|Modellizzazione]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria]], [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** **20/3** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Volume do poliedro convexo com vértices inteiros sobre uma esfera de raio sqrt(2)*
+*Volume of convex polyhedron with integer vertices on sphere radius sqrt(2)*
 
 > Let $X \subseteq \mathbb{R}^3$ be the convex polyhedron whose vertices are all points $(x, y, z) \in \mathbb{Z}^3$ with $x^2 + y^2 + z^2 = 2$. Calculate the volume of $X$.
 
@@ -56,6 +57,7 @@ level: OBM Nível Universitário
 **Metodo:** [[method_coordinate|Coordinate]], [[method_casework|Case analysis]], [[method_simmetria|Using symmetry]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_modellizzazione|Modellizzazione]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria|Geometry]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Answer:** **20/3** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1UkHYs-oRGCC1ZYJ_cT5E1wAW1AqoZ7ND/view)
 
 
@@ -93,7 +95,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte o número de maneiras de agendar dias de descanso sem três dias de treino consecutivos.*
+*Count ways to schedule rest days with no three consecutive training days*
 
 > A tennis player has 30 days to prepare for a tournament. If he trains 3 consecutive days, the following days he suffers muscle fatigue. He decides that during those 30 days he will train exactly 20 days, never train 3 consecutive days in a row, and rest the remaining 10 days. In how many different ways can he choose the 10 rest days?
 

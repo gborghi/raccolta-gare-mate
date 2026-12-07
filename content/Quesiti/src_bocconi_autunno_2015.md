@@ -521,6 +521,23 @@ level: Giochi d'Autunno
 
 
 
+<span class="atom-split" id="q15 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q15 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 15" data-tags="topic_aritmetica,topic_logica,method_casework,method_simmetria,skill_casework_accurato,skill_ragionamento_geometrico"></span>
+
+*Vertice opposto del cubo con somma minima*
+
+> Un cubo magico. Nei vertici "liberi" del cubo vanno scritti dei numeri primi diversi tra loro, in modo che la somma dei numeri posti nei vertici di una stessa faccia sia sempre uguale e la più piccola possibile. Quale numero si deve scrivere nel vertice opposto a quello dove figura il numero 1?
+
+![[src_bocconi_autunno_2015__Q15.png]]
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
+**Metodo:** [[method_casework|Casework]], [[method_simmetria|Simmetria]]
+**Abilita:** [[skill_casework_accurato|Casework accurato]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
+**Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
+**Risposta:** 3
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1eK88JMTv896JXMMmFL1S8lYcD_i95Nzi/view)
+
+
+
 <span class="atom-split" id="q16" data-atom="q16" data-title="Quesito 16" data-tags="topic_geometria_piana,method_coordinate,method_simmetria,skill_ragionamento_geometrico,skill_manipolazione_algebrica"></span>
 
 <div class="qlang-switch" data-default="it"></div>

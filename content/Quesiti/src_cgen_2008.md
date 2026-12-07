@@ -73,7 +73,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Étude de la parabole $y=x^2/3-3/2$ et des cercles tangents à celle-ci : nature de la courbe, fonction de la distance au carré et ses dérivées, caractérisation de la tangence par $g'_U(a)=0$, comptage des cercles tangents, et cercles bitangents.*
+*Study of the parabola $y=x^2/3-3/2$ and circles tangent to it: nature of the curve, the squared-distance function and its derivatives, characterising tangency by $g'_U(a)=0$, counting tangent circles, and bitangent circles.*
 
 > We work in the Euclidean affine plane $\mathscr{P}$ with an orthonormal frame $(O,\vec{i},\vec{j})$. Let $S$ be the curve of equation:
 > $$y=\frac{x^2}{3}-\frac{3}{2}.$$
@@ -141,7 +141,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Minimisation par rapport aux droites : existence et unicité de la droite qui minimise la somme des longueurs des segments verticaux $AA'+BB'+CC'$, ainsi que de la droite qui minimise la somme des distances aux trois sommets d'un triangle.*
+*Minimising over lines: existence and uniqueness of the line minimising the sum of vertical segment lengths $AA'+BB'+CC'$, and the line minimising the sum of distances from the three vertices of a triangle.*
 
 > 1. The plane is referred to an orthonormal frame $(O;\vec{i},\vec{j})$. We consider a triangle $ABC$ no side of which is parallel to the axis of ordinates $Oy$. To every line $\mathscr{D}$ not parallel to $Oy$ we associate the points $A'$, $B'$ and $C'$, intersections of $\mathscr{D}$ with the parallels to $Oy$ drawn through $A$, $B$ and $C$ respectively.
 > Show that there exists a unique line $\mathscr{D}$ for which the sum $s$ of the lengths $AA'+BB'+CC'$ is minimal, and characterise it.
@@ -203,7 +203,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Le boucher qui arrondit chaque prix à l'euro entier le plus proche : à partir de deux reçus trouvés dont les totaux sont arrondis, trouver tous les prix au kilo des côtelettes et du rôti, arrondis à l'euro entier, et expliquer pourquoi l'ensemble des reçus de la journée ne permet pas de déterminer les prix exacts.*
+*The butcher who rounds every price to the nearest whole euro: from two found receipts with rounded totals, find all possible whole-euro-rounded prices per kilo of chops and roast, and explain why all the day's receipts cannot determine the exact prices.*
 
 > Problem 3: The "round" accounts.
 > 

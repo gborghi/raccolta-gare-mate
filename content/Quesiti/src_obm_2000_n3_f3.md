@@ -174,7 +174,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre o menor n tal que f(1)+...+f(n) >= 123456*
+*Find smallest n such that f(1)+...+f(n) >= 123456*
 
 > Let $f$ be a function defined on the positive integers of the following form: given $n$, write $n = 2^a(2b+1)$ with $a$ and $b$ non-negative integers, and define $f(n) = a^2 + a + 1$.
 > 

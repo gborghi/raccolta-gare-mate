@@ -97,7 +97,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Compter les siestes de l'après-midi selon les contraintes sur une période d'observation de 15 jours*
+*Count afternoon naps given constraints over 15-day observation*
 
 > During a certain number of days, it was observed that each day on which it rained in the morning it also rained in the afternoon, and that each day on which it rained in the afternoon it had been fine in the morning. During the observation period, it rained on $15$ days, there were $8$ fine mornings, and $13$ fine afternoons.
 > 
@@ -156,6 +156,7 @@ level: Coupe Animath Automne
 **Metodo:** [[method_invarianti|Invarianti / monovarianti]], [[method_casework|Analisi per casi]], [[method_conteggio|Conteggio combinatorio]], [[method_congruenze|Aritmetica modulare / congruenze]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta del testo]], [[skill_casework_accurato|Casework accurato]]
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** **34** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -177,6 +178,7 @@ level: Coupe Animath Automne
 **Metodo:** [[method_invarianti|Invarianti]], [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_congruenze|Modular arithmetic / congruences]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]], [[skill_casework_accurato|Careful case analysis]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Answer:** **34** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/15K1dwRsP5HXOp9yAKRfdhb1O8mzo_ZCa/view)
 
 
@@ -215,7 +217,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Quatre cercles concentriques tangents, de rayon égal ; trouver r/R*
+*Four concentric circles with equal-radius tangent circles; find r/R*
 
 > Four circles $C_1, C_2, C_3, C_4$ with identical radii $r$ are each inscribed inside a circle of radius $R$. We set $C_5 = C_1$. We suppose that for each $i = 1, 2, 3, 4$, the circles $C_i$ and $C_{i+1}$ are tangent to each other. Determine the value of the ratio $r/R$.
 
@@ -415,6 +417,7 @@ level: Coupe Animath Automne
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]], [[method_casework|Analisi per casi]], [[method_conteggio|Conteggio combinatorio]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_casework_accurato|Casework accurato]]
 **Area:** [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** **8** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -430,4 +433,5 @@ level: Coupe Animath Automne
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_casework|Casework]], [[method_conteggio|Conteggio]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_casework_accurato|Careful case analysis]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Answer:** **8** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/15K1dwRsP5HXOp9yAKRfdhb1O8mzo_ZCa/view)

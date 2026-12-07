@@ -145,6 +145,7 @@ level: IMO
 **Metodo:** [[method_coordinate|Coordinate method]]
 **Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
 **Area:** [[Geometria|Geometry]]
+**Answer:** **k^2(k+3)/(3k+1)** · *deduced answer, not official*
 
 
 

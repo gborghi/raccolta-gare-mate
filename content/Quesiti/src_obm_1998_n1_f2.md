@@ -148,7 +148,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre dois números de 3 algarismos com algarismos de 1 a 6, minimizando a diferença entre eles.*
+*Find two 3-digit numbers with digits 1–6 minimising their difference*
 
 > Find two three-digit numbers, each using each of the digits $1, 2, 3, 4, 5, 6$ exactly once (one digit per number per position, six digits total across both numbers), such that their difference is as small as possible (the larger minus the smaller). What is that minimum difference?
 
@@ -242,7 +242,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Jogo com 20 bolas na mesa: qual jogador vence?*
+*Game with 20 balls on table: which player wins?*
 
 > There are 20 balls on a table and two children take turns eating them, one child at a time. In each turn, a child must eat at least one ball but is forbidden to eat more than half the balls currently on the table. In this game, the child who is forced to eat the last ball loses. Determine which child wins — the first or the second — and describe a winning strategy.
 
@@ -297,7 +297,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Cubo de madeira de 10 cm, pintado, cortado em cubos de 1 cm³: conte pelos faces pintadas*
+*Wooden cube 10 cm painted, cut into 1 cm³ cubes: count by painted faces*
 
 > The faces of a wooden cube whose edges measure 10 centimetres are painted black. The cube is then divided into 1000 small cubes, each with edges measuring 1 centimetre. Determine:
 > a) the number of small cubes that have no painted face;

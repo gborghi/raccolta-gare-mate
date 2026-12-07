@@ -1210,7 +1210,7 @@ level: kangourou
 
 *What is the value of (a + b) times (b + c) times (c + a)?*
 
-> The numbers a, b and c are such that a + b + c = 0 and a × b × c = 78. What is the value of (a + b) × (b + c) × (c + a)?
+> The numbers $a$, $b$ and $c$ are such that $a+b+c=0$ and $a\times b\times c=78$. What is the value of $(a+b)\times(b+c)\times(c+a)$?
 >
 > A) –156
 > B) –39

@@ -55,7 +55,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Forme dois números de 4 algarismos usando os algarismos de 1 a 8, cada um uma única vez; maximize a diferença (encontre a soma deles) e minimize a soma (encontre a menor diferença possível).*
+*Form two 4-digit numbers using digits 1 to 8 once each; maximize the difference (find their sum) and minimize the sum (find the smallest possible difference).*
 
 > Elaine uses each of the digits from $1$ to $8$ to write two four-digit numbers, using each digit once.
 > 
@@ -118,7 +118,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Dois hexágonos distintos, ambos com todos os ângulos internos iguais a 120 graus; determine o perímetro de ABCDEF e o valor de ST+PU a partir dos comprimentos dos lados fornecidos.*
+*Two different hexagons with all interior angles 120 degrees; find the perimeter of ABCDEF and the value of ST+PU from given side lengths.*
 
 > Ana drew two different hexagons with interior angles of $120^\circ$ each. One of them is the hexagon $ABCDEF$ and the other is the hexagon $PQRSTU$.
 > 
@@ -181,7 +181,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*De um monte de 25 cartas, Doroti pega algumas e devolve o restante a Cristina; usando fatos sobre divisibilidade/coprimalidade/paridade relativos às duas contagens, determine os números.*
+*From a pile of 25 cards Doroti takes some and returns the rest to Cristina; using divisibility/coprimality/parity facts about the two counts, find the numbers.*
 
 > Cristina shows Doroti a pile of $25$ cards and asks her friend Doroti to choose some of them and return the rest to Cristina. Cristina then notes down the numbers of cards Doroti has and the numbers of cards she herself has. Below are the situations.
 > 
@@ -246,7 +246,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Um cubo de madeira com aresta de 7 cm é serrado em quatro blocos retangulares por cortes paralelos às suas faces; sendo 136, 46 e 94 as áreas superficiais totais de três blocos, determine a área superficial do cubo e a área superficial do quarto bloco.*
+*A wooden cube of edge 7 cm is sawn into four rectangular blocks by cuts parallel to its faces; given total surface areas 136, 46, 94 of three blocks, find the cube's surface area and the fourth block's surface area.*
 
 > Beto sawed a wooden cube of edge $7$ cm into four rectangular blocks by means of cuts parallel to its faces. The numbers in the figure indicate, in cm$^2$, the total surface area of three of the blocks ($136$, $46$ and $94$).
 > 
@@ -311,7 +311,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*As amebas se fundem em pares (vermelha+vermelha→1 azul, vermelha+azul→2 vermelhas, azul+azul→2 vermelhas); partindo de 19 azuis e 95 vermelhas, determine o tamanho máximo da próxima geração e o número de amebas azuis quando o total for 100.*
+*Amoebas fuse in pairs (red+red->1 blue, red+blue->2 red, blue+blue->2 red); from 19 blue and 95 red, find the maximum size of the next generation and the number of blue amoebas when the total is 100.*
 
 > When two red amoebas join together, they transform into a single blue amoeba; when one red amoeba joins with one blue amoeba, the two transform into two red amoebas; and when two blue amoebas join together, they transform into two red amoebas. Fernando observes a test tube that initially contains $19$ blue amoebas and $95$ red amoebas.
 > 

@@ -447,14 +447,13 @@ level: biennio
 
 ![[src_archimede_2006_biennio__prob9.png]]
 
-> In the figure alongside, the segment DE is parallel to AB. Given that the area of DEC is 3
-> 4 of the area of ABC and that AC measures 1 m, what is the length of DC?
+> In the figure alongside, the segment $DE$ is parallel to $AB$. Given that the area of $DEC$ is $\frac{3}{4}$ of the area of $ABC$ and that $AC$ measures $1$ m, what is the length of $DC$?
 >
-> - **(A)** 2 − √ 3 2 m,
-> - **(B)** (2 − √ 3) m,
-> - **(C)** √ 3 3 m,
-> - **(D)** 3 4 m,
-> - **(E)** √ 3 2 m.
+> - **(A)** $\frac{2-\sqrt{3}}{2}$ m,
+> - **(B)** $(2-\sqrt{3})$ m,
+> - **(C)** $\frac{\sqrt{3}}{3}$ m,
+> - **(D)** $\frac{3}{4}$ m,
+> - **(E)** $\frac{\sqrt{3}}{2}$ m.
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -849,11 +848,11 @@ level: biennio
 
 > In the figure alongside, triangle ABC is equilateral with side 1 m, and DEFG is a square. What is the length of the side DE?
 >
-> - **(A)** 1 3 m,
-> - **(B)** (2 √ 3 −3) m,
-> - **(C)** 1 2 m,
-> - **(D)** 1 + √ 3 4 m,
-> - **(E)** ( √ 3 −1) m.
+> - **(A)** $\frac{1}{3}$ m,
+> - **(B)** $(2\sqrt{3}-3)$ m,
+> - **(C)** $\frac{1}{2}$ m,
+> - **(D)** $\frac{1+\sqrt{3}}{4}$ m,
+> - **(E)** $(\sqrt{3}-1)$ m.
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]

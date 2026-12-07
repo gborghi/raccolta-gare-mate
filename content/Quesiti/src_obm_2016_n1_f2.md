@@ -43,7 +43,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os inteiros menores que 2016 cujo cubo tem menos de 10 dígitos.*
+*Count integers less than 2016 whose cube has fewer than 10 digits*
 
 > Raising the number $2016$ to the cube gives the $10$-digit number $8{,}193{,}540{,}096$. How many positive integers less than $2016$ have a cube with fewer than ten digits?
 
@@ -84,6 +84,7 @@ level: OBM Nível 1
 **Metodo:** [[method_casework|Casework]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
 **Abilita:** [[skill_lettura_attenta|Lettura attenta]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_modellizzazione|Modellizzazione]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
+**Risposta:** **1000** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -97,6 +98,7 @@ level: OBM Nível 1
 **Metodo:** [[method_casework|Casework]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]
 **Abilita:** [[skill_lettura_attenta|Lettura attenta]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_modellizzazione|Modellizzazione]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Algebra e Analisi|Algebra and analysis]]
+**Answer:** **1000** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1b8_uFIZH692vxS16wUGrL0gIsEvkT2d4/view)
 
 
@@ -136,7 +138,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*O quadrado ABCD está dividido em dois retângulos congruentes e dois quadrados de áreas 64 e 121; determine a área de ABCD.*
+*Square ABCD split into two congruent rectangles and two squares of areas 64 and 121; find area of ABCD*
 
 > The square $ABCD$ is divided into two congruent rectangles and two squares whose areas, in square metres, are indicated in the figure ($64$ and $121$). What is the area of square $ABCD$ in square metres?
 
@@ -186,7 +188,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Multiplicação longa AAB × CC com os dígitos 2,3,5,7 como A,B,C,D; encontre ABCD*
+*Long multiplication AAB × CC with digits 2,3,5,7 as A,B,C,D; find ABCD*
 
 > In the multiplication below, the prime digits $2, 3, 5, 7$ are represented by the letters $A$, $B$, $C$, $D$ (not necessarily in that order). What is the number $ABCD$?\n$$\begin{array}{r} A\;A\;B \\ \times\quad C\;C \\ \hline D\;C\;D\;B \\ D\;B\;A\;B\;\phantom{0} \\ \hline D\;B\;A\;B\;\phantom{00} \end{array}$$
 
@@ -235,7 +237,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Dois quadrados cinza compartilham um vértice; o quadrado branco tem um vértice em cada lado; encontre o ângulo X*
+*Two gray squares share a vertex; white square has a vertex on each side; find angle X*
 
 > In the figure, the two gray squares share a common vertex, and the white square has one vertex on each side of those gray squares. The measures of some angles (in degrees) are shown in the figure: $47^\circ$, $122^\circ$, and $X^\circ$. What is the value of $X$?
 

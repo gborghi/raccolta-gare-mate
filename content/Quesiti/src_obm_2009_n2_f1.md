@@ -46,7 +46,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*A fração de um número é igual a 1/5; encontre 4/5 do número.*
+*Fraction of a number equals 1/5; find 4/5 of the number*
 
 > If $\frac{1}{8}$ of a number is $\frac{1}{5}$, how much is $\frac{4}{5}$ of that number?
 > 
@@ -102,7 +102,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Hexágono regular feito com palitos; quantos palitos são necessários para um hexágono com área 4x?*
+*Regular hexagon from toothpicks; hexagon with 4x area needs how many toothpicks*
 
 > Using toothpicks as matches, one can build a regular hexagon formed by six equilateral triangles, as shown in the figure. Wishing to build another regular hexagon whose area is four times the area of the first hexagon, also formed by unit equilateral triangles, how many toothpicks will be needed?
 > 
@@ -267,7 +267,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Mapa do bairro: conte as casas alcançáveis percorrendo cada rua no máximo uma vez*
+*Neighborhood map: count houses reachable traversing each street at most once*
 
 > The figure shows a neighborhood map; points $A$, $B$, $C$, $D$ are houses and the segments are streets. How many houses is it possible to start from and pass through each street at most once?
 > 
@@ -375,7 +375,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os números de 3 algarismos em que cada algarismo é maior que o algarismo correspondente de 314.*
+*Count 3-digit numbers each of whose digits exceeds corresponding digit of 314*
 
 > A natural number $A$ with three digits *detonates* a natural number $B$ with three digits if each digit of $A$ is strictly greater than the corresponding digit of $B$. For example, $876$ detonates $345$; $876$ does not detonate $651$, nor does any number with fewer than three digits. How many three-digit numbers detonate $314$?
 > 
@@ -1010,7 +1010,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*18 alunos, 6 perguntas; cada um acerta 4; cada pergunta é acertada o mesmo número de vezes; ache m*
+*18 students, 6 questions; each gets 4 right; each question correct same times; find m*
 
 > Professor Piraldo gave a test of $6$ questions worth $0$ or $1$ point each, with no partial credit, to $18$ students. After the test, Piraldo made a table where each row represents a student and each column represents a question. The table (showing 3 of the 18 students) is:
 > 
@@ -1179,7 +1179,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Dois círculos desenhados numa grade de quadrados de 2 cm; determine a distância mínima entre eles.*
+*Two circles drawn on grid of 2cm squares; find minimum distance between them*
 
 > On a sheet of squared paper where each square has side $2$ cm, two circles are drawn as shown in the figure. The minimum distance between the two circles is:
 > 
@@ -1340,7 +1340,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Inteiros 0≤x≤y≤z≤u≤v≤t com w=2(x+y+z), t=u+v+2, w=9; ache t*
+*Integers 0≤x≤y≤z≤u≤v≤t with w=2(x+y+z), t=u+v+2, w=9; find t*
 
 > The integers $0 \le x \le y \le z \le u \le v \le t$ satisfy $w = 2(x + y + z)$ and $t = u + v + 2$. If $w = 9$, then $t$ equals:
 > 
@@ -1395,7 +1395,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Cubos empilhados: identifique qual vista frontal é impossível, dadas as vistas lateral esquerda e frontal*
+*Stacked cubes: identify which front view is impossible given left and front views*
 
 > Some cubes are stacked to form a block. The figures on the left show the view from the left side and the view from the front. Which of the following figures **cannot** be the view from the front?
 > 

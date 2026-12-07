@@ -866,6 +866,30 @@ level: kangourou
 
 
 
+<span class="atom-split" id="q17 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q17 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 17" data-tags="topic_geometria_analitica,topic_algebra,skill_manipolazione_algebrica"></span>
+
+*Quale affermazione sulla parabola puo essere falsa*
+
+![[src_kangourou_2011_student__prob17.png]]
+
+> Nel piano con l’abituale sistema di riferimento cartesiano ortogonale Oxy, è stato segnato sulla parabola di
+> equazione y = ax2 + bx + c il punto A≡(1, -10); gli assi e
+> gran parte del grafico della parabola sono poi stati cancellati, ed è rimasto ciò che si vede in figura. Quale delle
+> affermazioni seguenti può essere falsa?
+> A) a > 0
+> B) b < 0
+> C) a+b+c < 0
+> D) b2 > 4ac
+> E) c < 0
+
+**Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_algebra|Algebra]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]]
+**Area:** [[Algebra e Analisi]], [[Geometria]]
+**Risposta:** E
+**Fonte:** [apri PDF p.4](https://drive.google.com/file/d/1dfPDy8EOXQs_jE6pjoxfvXUQZAzO_fB0/view)
+
+
+
 <span class="atom-split" id="q18" data-atom="q18" data-title="Quesito 18" data-tags="topic_aritmetica,topic_algebra,method_estremalita,method_casework,skill_manipolazione_algebrica,skill_casework_accurato"></span>
 
 <div class="qlang-switch" data-default="it"></div>

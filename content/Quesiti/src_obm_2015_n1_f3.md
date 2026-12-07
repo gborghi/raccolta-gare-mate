@@ -57,7 +57,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte cubos em estruturas cúbicas (esqueletos); encontre o tamanho especial da estrutura*
+*Count cubes in cubic frames (skeletons); find special frame size*
 
 > Zuleica glues equal polystyrene cubes to build \"skeletons\" of cubes (cubic frames), as in the example shown in the figure.
 > 
@@ -256,7 +256,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Expressão de criptaritmética com 8 dígitos distintos e não nulos; prove e resolva*
+*Cryptarithmetic expression with 8 distinct nonzero digits; prove and solve*
 
 > In the expression below, each letter represents a nonzero digit and two different letters represent different digits:
 > $$( F + E + L + Z ) \times ( A + N + O ) \times ( N + O + V + O )$$

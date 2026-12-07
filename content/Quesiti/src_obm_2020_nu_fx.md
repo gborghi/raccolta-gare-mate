@@ -244,7 +244,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Jogo na nave espacial: mostre que 2n pessoas podem ser divididas em n pares amigáveis*
+*Game on spaceship: show 2n people can be split into n friendly pairs*
 
 > Let $n$ be a positive integer. On a space ship there are $2n$ people, and any two of them are either friends or enemies (the relation is symmetric). Two aliens play the following game: alternately, each player chooses one person per turn, such that the person chosen each turn is a friend of the person chosen on the immediately preceding turn (in the first turn, the first player may choose anyone). Whoever cannot play loses (a person may only be chosen once). Prove that the second player has a winning strategy if and only if the $2n$ people can be partitioned into $n$ pairs such that both members of each pair are friends.
 

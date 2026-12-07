@@ -52,7 +52,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Quadrado de lado 12 dividido em 7 retângulos; identifique e calcule a área do quadrado destacado*
+*Square of side 12 split into 7 rectangles; identify and find area of highlighted square*
 
 > A square of side 12 was divided into seven non-overlapping rectangular regions, as shown in the figure. One of them has vertex $C$, whose area is half the area of each of the two neighbouring rectangles; another is a square with vertex $A$, whose area is half the area of each of the two neighbouring rectangles.
 > 
@@ -115,7 +115,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Operação que substitui cada dígito pelo seu sucessor módulo 9, eliminando zeros à esquerda; análise de sequência e de ponto fixo*
+*Operation replacing each digit with its successor mod 9, eliminating leading zeros; sequence and fixed-point analysis*
 
 > Esmeralda chooses any positive integer and applies the following operation to it: each of its digits is replaced by its successor, except the digit 9, which is replaced by 0. Afterwards, any zeros that appear on the left are eliminated. For example, applying the operation to the number 990003953 gives 1114064 (note that the two zeros on the left, produced by the first two digits 9, are eliminated).
 > 
@@ -176,7 +176,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte o número de maneiras de ladrilhar um tabuleiro 3×n com peças 3×1; valores específicos e n=15*
+*Count ways to tile a 3×n board with 3×1 pieces; specific values and n=15*
 
 > Jade has $n$ pieces of size $3 \times 1$ and wants to use them to cover a $3 \times n$ board. For example, for $n = 4$ she can cover the board in the following way:
 > 
@@ -250,7 +250,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*O hexágono regular pavimenta o plano; mostre que o pentágono regular, com uma condição angular específica, também pavimenta o plano.*
+*Regular hexagon tiles the plane; show regular pentagon with specific angle condition also tiles the plane*
 
 > Consider the following hexagon:
 > 
@@ -316,7 +316,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Números 'Garbosy': múltiplos positivos cujos quatro primeiros dígitos decimais são 2008; mostre que 17 é garbosy e que todos os positivos são*
+*'Garbosy' numbers: positive multiples whose first four decimal digits are 2008; show 17 is garbosy and all positives are*
 
 > We call a positive integer $n$ *garbosy* if it has a multiple whose four leading digits of its decimal representation are 2008. For example, 7 is garbosy because 200858 is a multiple of 7 and starts with 2008. Note that $200858 = 28694 \times 7$.
 > 

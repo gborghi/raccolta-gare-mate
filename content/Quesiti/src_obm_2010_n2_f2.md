@@ -43,7 +43,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Menor N tal que 33N tenha todos os dígitos iguais a 7; determine a soma dos dígitos de N*
+*Smallest N so that 33N has all digits equal to 7; find digit sum of N*
 
 > Let $N$ be the smallest positive integer such that $N \times 33$ yields a number whose digits are all equal to $7$. Find the sum of the digits of $N$.
 
@@ -231,7 +231,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Inteiros r,s; quadrática com raízes inteiras; conte o número de valores possíveis de |r−s|*
+*Integer r,s; quadratic with integer roots; count possible values of |r−s|*
 
 > Let $r$ and $s$ be integers. It is known that the quadratic equation
 > $$x^2 - (r + s)x + rs + 2010 = 0$$

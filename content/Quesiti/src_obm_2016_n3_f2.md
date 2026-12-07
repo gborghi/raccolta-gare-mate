@@ -88,7 +88,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre a+b, dado uma raiz comum de dois polinômios*
+*Find a+b given a shared root of two polynomials*
 
 > Let $r$ be a root of the equation $x^2 - 12x - 12 = 0$. We know that $r$ is also a root of the equation $x^4 - ax^2 - b = 0$, where $a$ and $b$ are real numbers. Find $a + b$.
 
@@ -321,7 +321,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte as células marrons na coloração 7x7 com restrições de maioria vermelha nas linhas e maioria azul nas colunas.*
+*Count brown cells in 7x7 coloring with row-red and column-blue majority constraints*
 
 > Janaína wants to paint the cells of a $7 \times 7$ board red, blue, or brown in the following way: in each row, the number of red cells cannot be less than the number of cells of each of the other colors; in each column, the number of blue cells cannot be less than the number of cells of each of the other colors. How many cells will be painted brown?
 

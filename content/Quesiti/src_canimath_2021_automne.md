@@ -135,7 +135,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Village : 5 bâtiments, chaque personne a ≥2 membres de sa famille dans le village ; montrer que quelqu’un partage un bâtiment avec un membre de sa famille*
+*Village 5 buildings, each person has ≥2 family members in village; show someone shares building with a family member*
 
 > A village is made up of 5 buildings. In the 5 buildings live 5, 15, 25, 35, and 45 people respectively. Each person counts at least two members of their family (excluding themselves) among the inhabitants of the village. Show that there exists a person who counts a member of their family among the inhabitants of their own building.
 
@@ -446,7 +446,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Village : 5 bâtiments comptant 5, 15, 25, 35, 45 habitants ; montrer que quelqu'un partage un bâtiment avec un membre de sa famille (lycée)*
+*Village 5 buildings with 5,15,25,35,45 residents; show someone shares building with family member (lycée)*
 
 > A village is made up of 5 buildings. In the 5 buildings live 5, 15, 25, 35, and 45 people respectively. Each person counts at least two members of their family (excluding themselves) among the inhabitants of the village. Show that there exists a person who counts a member of their family among the inhabitants of their own building.
 
@@ -674,7 +674,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Épreuve de 3 problèmes, notation de 0 à 7 ; 61 ou 40 élèves ; déterminer si A domine B sur tous les problèmes.*
+*Test with 3 problems scored 0–7; 61 or 40 students; find A dominating B on all problems*
 
 > Tristan organizes a test. The test consists of three problems, and each of the three problems is scored from $0$ to $7$; the total score is always a whole number.
 > 

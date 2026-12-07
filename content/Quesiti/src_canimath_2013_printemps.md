@@ -42,7 +42,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Losange avec le point spécial K sur CD, prouver que A, K, P sont colinéaires*
+*Rhombus with special point K on CD, prove A, K, P collinear*
 
 > Let $ABCD$ be a rhombus. Let $K$ be a point on line $(CD)$, other than $C$ and $D$, such that $AD = BK$. Let $P$ be the intersection point of line $(BD)$ with the perpendicular bisector of segment $[BC]$. Prove that points $A$, $K$, and $P$ are collinear.
 

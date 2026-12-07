@@ -266,6 +266,40 @@ level: triennio
 
 
 
+<span class="atom-split" id="q06 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q06 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 6" data-tags="topic_geometria_piana,topic_geometria_piana,skill_ragionamento_geometrico,skill_ragionamento_geometrico"></span>
+
+*Area quadrato inscritto con similitudine in triangolo*
+
+> La risposta è (C).
+> Indichiamo con O il centro del quadrato, con K il vertice del quadrato che appartiene al lato
+> AC e con 2x la lunghezza in metri della diagonale del quadrato. Per la similitudine dei triangoli
+> AHC e KOC, abbiamo che
+> CH
+> AH = OC
+> KO = 2 −x
+> x
+> .
+> Ma
+> CH
+> AH = 2 m
+> 0,5 m = 4 .
+> Da qui si ottiene x = 2
+> 5 m e quindi HK = 2
+> √
+> 2
+> 5
+> m. L’area del quadrato è allora 8
+> 25 m2.
+> [Problema proposto da U. Bindini e A. Sambusetti.]
+
+**Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_piana|Geometria piana]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
+**Area:** [[Geometria]]
+**Risposta:** C
+**Fonte:** [apri PDF p.2](https://drive.google.com/file/d/1tRJvf_aFHxwNrjDT3ZPhDiVLjPkv5ymq/view)
+
+
+
 <span class="atom-split" id="q09" data-atom="q09" data-title="Quesito 9" data-tags="topic_aritmetica,method_fattorizzazione,method_congruenze,skill_casework_accurato"></span>
 
 <div class="qlang-switch" data-default="it"></div>
@@ -618,39 +652,12 @@ level: triennio
 ![[src_archimede_2012_triennio__prob14.png]]
 
 > The answer is (A).
-> First we compute the slant height of the cone: a =
-> √
-> r2 + h2 = 30cm.
-> We now cut the cone along the slant height through Q, and thus obtain a circular sector with centre V, radius a and arc of length equal to 2πr: the central angle subtended by that arc therefore measures ϑ = 2πr
-> a =
-> 2πr
-> √
-> r2+h2 = 2
-> 3π radians.
-> V
-> o
-> a
-> d
-> P
-> Q
-> 60
-> The problem thus reduces to finding the length of the segment joining the midpoint P of the arc to the midpoint Q of one of the two radii that bound the sector.
-> Since the angle
-> d
-> PV Q = 60°, it follows that PQ is perpendicular to the radius containing Q, hence
-> d =
-> q
-> a2 −
-> a
-> 2
-> 2 =
-> √
-> 3
-> 2 a = 15
-> √
-> 3.
+> First we compute the slant height of the cone: $a = \sqrt{r^{2}+h^{2}} = 30$ cm.
+> We now cut the cone along the slant height through $Q$, and thus obtain a circular sector with centre $V$, radius $a$ and arc of length equal to $2\pi r$: the central angle subtended by that arc therefore measures $\vartheta = \dfrac{2\pi r}{a} = \dfrac{2\pi r}{\sqrt{r^{2}+h^{2}}} = \dfrac{2}{3}\pi$ radians.
+> The problem thus reduces to finding the length of the segment joining the midpoint $P$ of the arc to the midpoint $Q$ of one of the two radii that bound the sector.
+> Since the angle $\widehat{PVQ} = 60^\circ$, it follows that $PQ$ is perpendicular to the radius containing $Q$, hence
+> $$d = \sqrt{a^{2}-\left(\dfrac{a}{2}\right)^{2}} = \dfrac{\sqrt{3}}{2}a = 15\sqrt{3}.$$
 > [Problem set by Nirvana.]
-> 4
 
 
 **Topic:** [[topic_geometria_solida|Solid geometry]], [[topic_geometria_solida|Solid geometry]], [[topic_geometria_piana|Plane geometry]], [[topic_trigonometria|Trigonometry]]

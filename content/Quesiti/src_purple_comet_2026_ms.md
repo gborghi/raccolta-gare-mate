@@ -480,7 +480,7 @@ level: Purple Comet Middle School
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Sequence with cube root*
+*Successione con radice cubica*
 
 > Siano $a_1=-2$, $a_2=-1$ e $a_{n+1}=\sqrt[3]{n(a_n^2+1)+2a_{n-1}}$ per ogni $n\ge2$. Determinare $a_{2026}$.
 

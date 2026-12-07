@@ -614,6 +614,33 @@ level: kangourou
 
 
 
+<span class="atom-split" id="q11 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q11 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 11" data-tags="topic_geometria_solida,skill_ragionamento_geometrico"></span>
+
+*Somma lunghezze dei due spigoli mancanti di una piramide*
+
+![[src_kangourou_2023_student__prob11.png]]
+
+> Una piramide triangolare ha tutti gli spigoli di lunghezza intera. 
+> Quattro di queste lunghezze sono indicate nel diagramma. Qual è 
+> la somma delle lunghezze degli altri due spigoli?
+> A) 9	
+> 	
+> B) 10	
+> 	
+> C) 11	
+> 	
+> D) 12	
+> 	
+> E) 13
+
+**Topic:** [[topic_geometria_solida|Geometria solida]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
+**Area:** [[Geometria]]
+**Risposta:** C
+**Fonte:** [apri PDF p.2](https://drive.google.com/file/d/1C5VyzLlYbYpvgylYYniBbXWn7bHbyluF/view)
+
+
+
 <span class="atom-split" id="q12" data-atom="q12" data-title="Quesito 12" data-tags="topic_aritmetica,method_fattorizzazione,skill_manipolazione_algebrica,skill_riconoscimento_pattern"></span>
 
 <div class="qlang-switch" data-default="it"></div>
@@ -1756,3 +1783,37 @@ level: kangourou
 **Metodo:** [[method_congruenze|Modular arithmetic / congruences]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]
 **Abilita:** [[skill_conteggio_sistematico|Systematic counting]], [[skill_riconoscimento_pattern|Pattern recognition]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+
+
+
+<span class="atom-split" id="q30 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q30 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 30" data-tags="topic_aritmetica,method_congruenze,method_fattorizzazione,skill_conteggio_sistematico"></span>
+
+*Cifra d nel prodotto di sei interi consecutivi a 12 cifre*
+
+> Il prodotto di sei interi consecutivi è un numero di 12 cifre della forma 
+> abb cdd cdd abb, 
+> dove le cifre a, b, c e d sono a loro volta, in ordine opportuno, cifre consecutive.  Qual 
+> è il valore della cifra d ?
+> A) 1	
+> 	
+> B) 2	
+> 	
+> C) 3	
+> 	
+> D) 4	
+> 	
+> E) 5
+> 
+> C
+> C
+> B
+> D
+> B
+> A D
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
+**Metodo:** [[method_congruenze|Aritmetica modulare / congruenze]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
+**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]]
+**Area:** [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** C
+**Fonte:** [apri PDF p.6](https://drive.google.com/file/d/1C5VyzLlYbYpvgylYYniBbXWn7bHbyluF/view)

@@ -138,7 +138,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os números de dois dígitos cuja soma dos dígitos é um quadrado perfeito.*
+*Count two-digit numbers whose digit sum is a perfect square*
 
 > How many two-digit numbers have a digit sum equal to a perfect square? Note that, for example, 09 is a two-digit number and $853$ is a three-digit number.
 
@@ -179,6 +179,7 @@ level: OBM Nível 1
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
+**Risposta:** **6** · *risposta dedotta, non ufficiale*
 
 
 
@@ -193,6 +194,7 @@ level: OBM Nível 1
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
+**Answer:** **6** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1y7WlDnVemjZ3hQ_miSEh-MI-_YElHC7c/view)
 
 
@@ -280,7 +282,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Preencha a grade 9×9 com números de 1 a 9 em cada coluna, com as somas das linhas iguais; encontre X+Y*
+*Fill 9×9 grid with 1–9 per column, row sums equal; find X+Y*
 
 > In the table below, write the numbers from 1 to 9 in each column so that the sum of the numbers written in the 9 rows is the same, equal to $Y$. $X$ is the sum of the numbers in each column. Find $X + Y$.
 
@@ -453,7 +455,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Brinquedo de contagem de dígitos: a descrição de linha iterada gera uma sequência; encontre os dígitos na linha 10 e em 2006.*
+*Digit-count toy: iterated row description gives sequence; find digits on line 10 and 2006*
 
 > Esmeralda invented a toy. She typed some numbers in the first line of a sheet. Then, the description of the numbers typed appears on the second line: she presented the quantities of each number that appeared, in increasing order of the number. For example, after typing 21035662112, she typed $1\,0\;1\,1\;3\,2\;1\,5\;2\,6$, meaning: one 0, one 1, three 2s, one 5, two 6s.
 > 

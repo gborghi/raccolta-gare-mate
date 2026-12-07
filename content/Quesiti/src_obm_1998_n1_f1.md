@@ -121,7 +121,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte o número de somas distintas quando três dados são lançados*
+*Count distinct sums when three dice are thrown*
 
 > A boy throws three dice and adds the numbers that appear on the top faces. The number of different possible results of this sum is:
 >
@@ -249,7 +249,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Número de voltas do ciclista mais lento quando o mais rápido completa a volta 80*
+*Lap count for slower cyclist when faster completes lap 80*
 
 > In a cycling competition, Carlinho completes one full lap of the track in $30$ seconds, while Paulinho takes $32$ seconds to complete one lap. When Carlinho completes lap number $80$, Paulinho will be completing lap number:
 >
@@ -378,7 +378,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte o número de números de 3 dígitos cuja soma dos dígitos é 25*
+*Count 3-digit numbers whose digit sum is 25*
 
 > How many $3$-digit numbers are there whose digit sum equals $25$?
 >
@@ -517,7 +517,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre o último número em uma cadeia circular onde a soma de cada três consecutivos é 12*
+*Find last number in a circle chain where every three consecutive sum to 12*
 
 > Write a number in each circle in the row below so that the sum of any three consecutive numbers is $12$. The first circle contains $3$ and the sixth circle contains $5$.
 >
@@ -590,7 +590,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os cubos unitários com exatamente 2 faces pintadas após separar um sólido retangular pintado.*
+*Count unit cubes with exactly 2 painted faces after separating a painted rectangular solid*
 
 > Sixteen unit cubes (each with $1\,\text{cm}$ side) are placed together forming the rectangular solid (cuboid) shown above. The surface of the solid was painted green; then the cubes were separated. The number of cubes that have exactly two green faces is:
 >
@@ -1045,7 +1045,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte o número de sobrenomes distintos de 4 letras com um alfabeto de 2 letras*
+*Count distinct 4-letter surnames with a 2-letter alphabet*
 
 > The alphabet used on planet X has only two letters: X and x. A surname (family name) of each of its inhabitants is a sequence of $4$ letters. The maximum number of different surnames that can be given on planet X is:
 >
@@ -1309,7 +1309,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Determine o dia em que tanto um mentiroso quanto um verdadeiro dizem "Amanhã é um dia de mentiras".*
+*Determine the day when both a liar and a truth-teller say 'Tomorrow is a lying day'*
 
 > Pedro and Maria form a peculiar couple. Pedro lies on Wednesdays, Thursdays, and Fridays, and tells the truth on the rest of the week. Maria lies on Sundays, Mondays, and Tuesdays, and tells the truth on the rest of the week. One day, both say: "Tomorrow is a lying day." The day on which this statement was made was:
 >

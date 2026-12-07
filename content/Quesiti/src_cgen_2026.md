@@ -497,7 +497,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sommes consécutives signées : écrire tout entier M >= 1 sous la forme ±1^k ± 2^k ± ... ± n^k, au moyen de différences finies itérées et de la divisibilité ; généralisation aux polynômes à coefficients entiers.*
+*Signed consecutive sums: writing every integer M >= 1 as ±1^k ± 2^k ± ... ± n^k, via iterated finite differences and divisibility; generalisation to integer polynomials.*
 
 > **Exercise 2: Signed consecutive sums**
 >
@@ -691,7 +691,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Un fromage tentant : un corbeau et un renard découpent un disque d'aire 1, au moyen de deux cordes qui se croisent, en quatre morceaux qu'ils partagent ; pour quelle valeur de g le corbeau peut-il garantir une aire d'au moins g, selon qui effectue chaque coupe (et avec des coupes perpendiculaires) ?*
+*A tempting cheese: a crow and a fox cut a disc of area 1 with two crossing chords into four pieces and share them; for which g can the crow guarantee area at least g, depending on who makes each cut (and with perpendicular cuts).*
 
 > **Exercise 3: A tempting cheese**
 >

@@ -1045,6 +1045,32 @@ level: kangourou
 
 
 
+<span class="atom-split" id="q21 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q21 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 21" data-tags="topic_combinatoria,topic_algebra,method_doppio_conteggio,skill_casework_accurato"></span>
+
+*Somma di tutti i numeri sui vertici del solido*
+
+![[src_kangourou_2009_benjamin_marzo__prob21.png]]
+
+> Il solido in figura ha 6 facce, tutte triangolari.
+> Ad ogni suo vertice viene associato un numero in modo
+> che la somma dei numeri associati ai tre vertici di ogni
+> singola faccia sia la stessa per tutte le facce. La figura indica i numeri associati a due dei vertici. Quanto
+> vale la somma di tutti i numeri impiegati?
+> A) 9
+> B) 12
+> C) 17
+> D) 18
+> E) 24
+
+**Topic:** [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]]
+**Metodo:** [[method_doppio_conteggio|Doppio conteggio]]
+**Abilita:** [[skill_casework_accurato|Casework accurato]]
+**Area:** [[Algebra e Analisi]], [[Combinatoria, Logica e Probabilita]]
+**Risposta:** C
+**Fonte:** [apri PDF p.5](https://drive.google.com/file/d/1lxdNTn2VbfWd3pdfNiV483RgIKp8Vf6C/view)
+
+
+
 <span class="atom-split" id="q22" data-atom="q22" data-title="Quesito 22" data-tags="topic_combinatoria,topic_logica,method_casework,skill_casework_accurato"></span>
 
 <div class="qlang-switch" data-default="it"></div>

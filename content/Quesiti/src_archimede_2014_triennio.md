@@ -638,19 +638,11 @@ level: triennio
 ![[src_archimede_2014_triennio__prob20.png]]
 
 > An equilateral triangle ABC of side 1 m is divided into two parts of equal area by the segment DE parallel to AB, as in the figure; likewise, it is divided into two parts of equal area by the segment GF parallel to BC. How many metres long is the segment DF?
-> (A) (
-> √
-> 2 −1), (B)
-> √
-> 2
-> 2 , (C) (1 −
-> √
-> 3
-> 2 ), (D)
-> √
-> 3
-> 3 , (E) 1
-> 2.
+> - **(A)** $(\sqrt{2}-1)$
+> - **(B)** $\frac{\sqrt{2}}{2}$
+> - **(C)** $\left(1-\frac{\sqrt{3}}{2}\right)$
+> - **(D)** $\frac{\sqrt{3}}{3}$
+> - **(E)** $\frac{1}{2}$.
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]

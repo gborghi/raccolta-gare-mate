@@ -664,9 +664,9 @@ level: kangourou
 <div class="qlang-split" data-lang="en"></div>
 
 
-*What is the smallest prime integer p > 2 such that the number p3 + 7p2 is a perfect square?*
+*What is the smallest prime integer p > 2 such that the number $p^{3}+7p^{2}$ is a perfect square?*
 
-> (7 points) What is the smallest prime integer p > 2 such that the number p3 + 7p2 is a perfect square?
+> (7 points) What is the smallest prime integer p > 2 such that the number $p^{3}+7p^{2}$ is a perfect square?
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]], [[method_casework|Case analysis]]

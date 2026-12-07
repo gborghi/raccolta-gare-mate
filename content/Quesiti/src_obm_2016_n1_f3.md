@@ -43,7 +43,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Bissetrizes de ângulos, condições de paralelismo; prove que AB=AC a partir da colinearidade*
+*Angle bisectors, parallel conditions; prove AB=AC from collinearity*
 
 > Let $ABC$ be a triangle. The lines $r$ and $s$ are the internal bisectors of $\angle ABC$ and $\angle BCA$, respectively. The points $E$ on $r$ and $D$ on $s$ are such that $AD \parallel BE$ and $AE \parallel CD$. The lines $BD$ and $CE$ meet at $F$. Show that if the points $A$, $F$, $E$ are collinear, then $AB = AC$.
 
@@ -237,7 +237,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sequência polinomial a partir de relação de recorrência; prove que o valor é negativo para todo n, depois conte tais inteiros*
+*Polynomial sequence from recurrence; prove negative value for all n, then count such integers*
 
 > Consider the degree-$2$ polynomial $P_1(x) = 4x^2 + 12x - 3015$. Define the sequence of polynomials by $P_{n+1}(x) = \frac{P_n(x)^2}{2016}$ for every integer $n \ge 1$.
 > 

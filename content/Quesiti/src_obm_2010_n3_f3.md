@@ -138,6 +138,7 @@ level: OBM Nível 3
 **Metodo:** [[method_estremalita|Estremalità]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_modellizzazione|Modellizzazione]], [[skill_stima|Stima]]
 **Area:** [[Geometria]]
+**Risposta:** **√3** · *risposta dedotta, non ufficiale*
 
 
 
@@ -154,6 +155,7 @@ level: OBM Nível 3
 **Metodo:** [[method_estremalita|Estremalità]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_modellizzazione|Modellizzazione]], [[skill_stima|Stima]]
 **Area:** [[Geometria]]
+**Answer:** **√3** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1ovDjSumqrFuklc3ULDZ-ZJmM3q6fwQxX/view)
 
 
@@ -236,7 +238,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre todos os n para os quais n pontos (sem 3 colineares) podem ser coloridos de modo que todo triângulo não tenha ângulo obtuso.*
+*Find all n for which n points (no 3 collinear) can be colored so every triangle has no obtuse angle*
 
 > Determine all values of $n$ for which there exists a set $S$ of $n$ points, with no three collinear, having the following property: it is possible to color all points of $S$ so that every angle determined by three points of $S$ — whether all three of the same color or of three different colors — is non-obtuse. The number of available colors is unlimited.
 

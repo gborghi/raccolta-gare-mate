@@ -57,7 +57,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Application f_q de réarrangement itéré des chiffres appliquée aux chiffres décimaux d'un entier ; périodicité, points fixes et critères de divisibilité*
+*Iterated digit-rearrangement map f_q on the decimal digits of an integer; periodicity, fixed points and divisibility criteria*
 
 > If $n$ is a strictly positive natural number, write $\overline{a_i a_{i-1} \ldots a_1 a_0}$ for its decimal representation. Thus $n = 10^i a_i + 10^{i-1} a_{i-1} + \cdots + 10 a_1 + a_0$, where the digits $a_j$, $0 \le j \le i$, lie between $0$ and $9$, and $a_i \neq 0$.
 > Denote by $q$ an integer between $1$ and $9$ inclusive, set $p = 10q - 1$ and consider the function $f_q$ which to the integer $n = \overline{a_i a_{i-1} \ldots a_1 a_0}$ associates the integer:
@@ -201,7 +201,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Courbe de type hyperbole (1-x)(1-y)=a à l'intérieur du carré unité : nature, intervalle de variation de x+y et de x^2+y^2, rayons du cercle inscrit et des cercles exinscrits d'un triangle, et une inégalité impliquant le logarithme népérien*
+*Hyperbola-type curve (1-x)(1-y)=a inside the unit square: nature, range of x+y and x^2+y^2, incircle/exscribed-circle radii of a triangle and an inequality involving the natural logarithm*
 
 > PART 1.
 > Let $a$ be a real number such that $0 < a < 1$.

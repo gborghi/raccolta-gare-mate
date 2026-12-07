@@ -173,7 +173,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Um sistema de três equações, cada uma com a soma de duas raízes quadradas, tem exatamente uma solução não negativa.*
+*A system of three equations each with a sum of two square roots has exactly one nonnegative solution*
 
 > Let $a$, $b$, $c$ be given real numbers. Prove that the system of equations
 > $$\begin{cases} 2x + y + z = \sqrt{c^2 + x^2} + \sqrt{c^2 + y^2} \\ x + 2y + z = \sqrt{b^2 + x^2} + \sqrt{b^2 + z^2} \\ x + y + 2z = \sqrt{a^2 + x^2} + \sqrt{a^2 + y^2} \end{cases}$$
@@ -272,7 +272,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Determine o expoente beta(M,k) na contagem assintótica de múltiplos de potências k-primas com expoentes >= k*
+*Determine the exponent beta(M,k) in the asymptotic count of multiples of k-prime powers with exponents >= k*
 
 > Let $M$, $k$ be positive integers. Let $X_{M,k}$ be the set of multiples of numbers of the form $p_1^{a_1} p_2^{a_2} \cdots p_k^{a_k}$ where $p_1, p_2, \ldots, p_k$ are prime numbers such that $M \leq p_1 < p_2 < \cdots < p_k$ and $a_1, a_2, \ldots, a_k$ are integers greater than or equal to $k$. Prove that there exist positive real numbers $c(M, k)$ and $\beta(M, k)$ such that
 > $$\lim_{n \to \infty} \frac{|X_{M,k} \cap \{0, 1, \ldots, n\}|}{n^{\beta(M,k)}} = c(M, k),$$
@@ -328,13 +328,14 @@ level: OBM Nível Universitário
 **Metodo:** [[method_inclusione_esclusione|Inclusione-esclusione]], [[method_conteggio|Conteggio]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_stima|Stima]], [[skill_astrazione|Astrazione]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
+**Risposta:** **e^{-3/2}** · *risposta dedotta, non ufficiale*
 
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Limite de f(n)/n!, onde f(n) conta os derangamentos sem 2-ciclos (amigo secreto sem 'jam')*
+*Limit of f(n)/n! where f(n) counts derangements with no 2-cycles (secret friend with no 'jam')*
 
 > In a friends gathering, suppose no one is their own secret friend. We say that two people $A$ and $B$ have a "jam" (marmelada) if there exist two people $A$ and $B$ such that $B$ is $A$'s secret friend and $A$ is $B$'s secret friend. For each positive integer $n$, let $f(n)$ be the number of secret-friend drawings with $n$ people that have no "jam", i.e. $f(n)$ is the number of permutations $\sigma$ of $\{1, 2, \ldots, n\}$ such that:
 > 
@@ -349,4 +350,5 @@ level: OBM Nível Universitário
 **Metodo:** [[method_inclusione_esclusione|Inclusione-esclusione]], [[method_conteggio|Conteggio]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_stima|Stima]], [[skill_astrazione|Astrazione]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
+**Answer:** **e^{-3/2}** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/10ZZ53PN51VCIg4v8FeDtpK_VZe_GuZRq/view)

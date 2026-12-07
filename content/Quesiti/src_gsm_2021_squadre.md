@@ -819,10 +819,8 @@ level: squadre
 > What does it say?
 > Francesco
 > It says: “What is the value of
-> 4pa +
-> 4p
-> b where a and b are the two roots of the polynomial
-> x2 −2207x + 1?”
+> $\sqrt[4]{a}+\sqrt[4]{b}$ where $a$ and $b$ are the two roots of the polynomial
+> $x^{2}-2207x+1$?”
 > Simone
 > While we're at it, we might as well try to solve it. . .
 

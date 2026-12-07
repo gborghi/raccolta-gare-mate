@@ -146,6 +146,21 @@ level: kangourou
 
 
 
+<span class="atom-split" id="qc4 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="qc4 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito C4" data-tags="topic_geometria_piana,topic_algebra,method_casework,skill_manipolazione_algebrica"></span>
+
+*valori di n*
+
+> Negli usuali fogli (rettangolari) formato A4 il rapporto fra la lunghezza del lato più lungo e quella del lato più corto è $\sqrt{2}$. Vuoi disegnare su uno di tali fogli una griglia di dimensioni $(n+1) \times n$ formata da celle quadrate, non importa di quale taglia, ma la stessa per tutte le celle. Vuoi fare in modo che ogni lato della griglia sia parallelo a un bordo del foglio e che la distanza di ciascuno dei lati della griglia dal bordo del foglio più vicino sia la stessa, non importa quale, per ciascuno dei quattro lati. Quanti sono i possibili valori di $n$?
+
+**Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
+**Metodo:** [[method_casework|Analisi per casi]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]]
+**Area:** [[Algebra e Analisi]], [[Geometria]]
+**Risposta:** 1 e 2
+**Fonte:** [apri PDF p.1](https://drive.google.com/file/d/1lJat_HJPa_if1S_8tiIXnJFfuMmekK2y/view)
+
+
+
 <span class="atom-split" id="qc5" data-atom="qc5" data-title="Quesito C5" data-tags="topic_combinatoria,method_bigezione,skill_astrazione"></span>
 
 <div class="qlang-switch" data-default="it"></div>

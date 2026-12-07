@@ -532,11 +532,11 @@ level: biennio
 
 > Take a square DEFG of side 1 m, and draw the quarter-circles with centres D and F whose endpoints are the other two vertices of the square. Then draw the diagonal DF, which meets the two arcs at the points U and V. How many metres long is the segment UV?
 >
-> - **(A)** √ 2 2
-> - **(B)** √ 2−3 4
-> - **(C)** 9 16
-> - **(D)** 2− √ 2
-> - **(E)** 1 2
+> - **(A)** $\frac{\sqrt{2}}{2}$
+> - **(B)** $\sqrt{2}-\frac{3}{4}$
+> - **(C)** $\frac{9}{16}$
+> - **(D)** $2-\sqrt{2}$
+> - **(E)** $\frac{1}{2}$
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_coordinate|Coordinate method]]

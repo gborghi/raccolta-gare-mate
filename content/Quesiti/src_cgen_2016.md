@@ -240,7 +240,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*La rangée d'arbres qui cache la forêt : un observateur à l'origine au milieu d'arbres (disques de rayon R centrés aux points du réseau) ; déterminer pour quelles valeurs de R chaque direction est bloquée, en utilisant des arguments de rationalité de la pente et de parité.*
+*The row of trees that hides the forest: an observer at the origin among trees (discs of radius R centred at lattice points); determine for which R every direction is blocked, using slope rationality and parity arguments.*
 
 > Problem 2: The row of trees that hides the forest.
 > 
@@ -427,7 +427,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*En passant à C : avec j = e^{2i pi/3} et des variables Z_k = j^{F_k} fondées sur des dés, étudier la probabilité p_n que S_n = Z_1+...+Z_n = 0, déduire une forme fermée au moyen des binômes, et analyser la variable de comptage X_n des indices pour lesquels S_k = 0.*
+*Going into C: with j = e^{2i pi/3} and dice-based variables Z_k = j^{F_k}, study the probability p_n that S_n = Z_1+...+Z_n = 0, derive a closed form via binomials, and analyse the counting variable X_n of indices with S_k = 0.*
 
 > Problem 3: Going into $\mathbb{C}$.
 > 

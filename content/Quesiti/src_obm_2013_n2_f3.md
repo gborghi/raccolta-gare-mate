@@ -114,7 +114,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre inteiros positivos n tais que floor(sqrt(n))=2013; prove a condição de quadrado perfeito*
+*Find positive integers n with floor(sqrt(n))=2013; prove perfect square condition*
 
 > a) Find all positive integers $n$ such that $\lfloor \sqrt{n} \rfloor = 2013$.
 > 
@@ -126,6 +126,24 @@ level: OBM Nível 2
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_casework|Casework]], [[method_disuguaglianze|Disuguaglianze]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]], [[skill_stima|Stima]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Algebra e Analisi|Algebra and analysis]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1VmF6cRGRwHnU6LZqHAbDQ8RpHge5JFX2/view)
+
+
+
+<span class="atom-split" id="q02 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q02 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 2" data-tags="topic_aritmetica,topic_algebra,method_fattorizzazione,method_casework,method_disuguaglianze,skill_manipolazione_algebrica,skill_lettura_attenta,skill_stima"></span>
+
+*Find positive integers n with floor(sqrt(n))=2013; prove perfect square condition*
+
+> a) Find all positive integers $n$ such that $\lfloor \sqrt{n} \rfloor = 2013$.
+> 
+> b) Let $a$ and $b$ be positive integers such that $\lfloor \sqrt{ab} \rfloor = \lfloor \sqrt{a} \rfloor \cdot \lfloor \sqrt{b} \rfloor$. Prove that at least one of the two integers must be a perfect square.
+> 
+> (For any real number $x$, the number $\lfloor x \rfloor$ is defined as the greatest integer less than or equal to $x$.)
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
+**Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_casework|Casework]], [[method_disuguaglianze|Disuguaglianze]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]], [[skill_stima|Stima]]
+**Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1VmF6cRGRwHnU6LZqHAbDQ8RpHge5JFX2/view)
 
 
@@ -167,7 +185,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triângulo com circunferência circunscrita; perpendiculares de D às laterais; pontos médios perpendiculares*
+*Triangle with circumscribed circle; perpendiculars from D to sides; midpoints perpendicular*
 
 > Let $ABC$ be a triangle. Let $D$ be a point on the circumscribed circle of the triangle, and let $E$ and $F$ be the feet of the perpendiculars from $D$ to $AB$ and $DC$, respectively. Let $M$ be the midpoint of side $BC$. Suppose that $N$ is the midpoint of $EF$. Prove that lines $NA$ and $NM$ are perpendicular.
 > 
@@ -214,7 +232,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre números de dois algarismos cujo quadroide os divide.*
+*Find two-digit numbers whose quadroid divides them*
 
 > Given a two-digit number, we call its *quadroid* the number formed by concatenating the squares of its digits in the same order. For example, the quadroids of $19$, $72$, $65$ and $23$ are $181$, $494$, $3625$ and $49$, respectively. Find all two-digit numbers whose quadroid divides them.
 
@@ -254,6 +272,7 @@ level: OBM Nível 2
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria]]
+**Risposta:** **90°** · *risposta dedotta, non ufficiale*
 
 
 
@@ -268,6 +287,7 @@ level: OBM Nível 2
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria]]
+**Answer:** **90°** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1VmF6cRGRwHnU6LZqHAbDQ8RpHge5JFX2/view)
 
 
@@ -305,7 +325,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*n semirretas de cada um de A e B; mínimo de círculos distintos passando pelos pontos de interseção*
+*n semirays from each of A and B; minimum distinct circles through intersection points*
 
 > Consider a positive integer $n$ and two points $A$ and $B$ in a plane. Starting from point $A$, $n$ semirays are drawn, and starting from point $B$, $n$ semirays are drawn, in such a way that all of them lie in the half-plane defined by line $AB$, and that all angles formed by the $2n$ semirays with segment $AB$ are acute. Define circles passing through $A$, $B$ and through each intersection point between a semiray from $A$ and a semiray from $B$. What is the minimum number of **distinct** circles that can be defined by this construction?
 

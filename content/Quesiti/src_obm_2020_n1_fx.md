@@ -59,7 +59,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Retângulo dividido pela sua diagonal em triângulos brancos, cinzentos e azuis; determine as áreas e a área de um novo retângulo construído sobre a diagonal*
+*Rectangle divided by its diagonal into white, grey and blue triangles; find areas and the area of a new rectangle built on the diagonal*
 
 > A rectangle was divided into 3 triangles: one white, one grey and one blue. The blue triangle has, on the diagonal of the rectangle, double the length of the side of the grey triangle on that diagonal. The top side of the rectangle measures $36$ cm and the left side measures $40$ cm. Along the diagonal, the grey triangle occupies a segment of length $x$ and the blue triangle a segment of length $2x$.
 > 
@@ -131,7 +131,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Um dado padrão (as faces opostas somam 7) rola por um tabuleiro 3x3, de A a H; determine a face superior e as duas faces laterais visíveis.*
+*A standard die (opposite faces sum to 7) rolls across a 3x3 board from A to H; determine the top face and the two visible side faces*
 
 > On a die, the sum of the numbers on two opposite faces is always $7$. Figure 1 shows a board with $9$ square cells, one empty and the others marked with the letters of the alphabet from $A$ to $H$. Figure 2 shows a common die occupying the empty cell of that board.
 > 
@@ -196,7 +196,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Somas dos dígitos decimais iniciais de 7/33 e 11/41 após a vírgula decimal: atingem exatamente 1202, mostram que 2020 é impossível, atingem pelo menos 2021*
+*Sums of the initial decimal digits of 7/33 and 11/41 after the decimal point: reach exactly 1202, show 2020 is impossible, reach at least 2021*
 
 > When dividing an integer by another integer, we may obtain an integer result or not. For example, $12/3 = 4$ is an integer and $5/4 = 1{,}25$ is not an integer. There exist divisions in which the result is not an integer and, even using decimal places after the comma, the division never ends and we have a number with an infinite decimal representation. For example, $1/3 = 0{,}333\ldots$ so that the decimal representation of $1/3$ is infinite.
 > 
@@ -267,7 +267,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Identifique os números primos rotulados como A, B, C, D na lista; números primadoidos (cada dois dígitos consecutivos formam um número primo, todos os dígitos são distintos); prove que não existe nenhum primadoido de 6 dígitos e encontre o maior.*
+*Identify primes labelled A,B,C,D in the list; primadoido numbers (every two consecutive digits form a prime, all digits distinct); prove no 6-digit primadoido and find the largest*
 
 > Prime numbers are those positive integers that possess exactly two distinct positive divisors: $1$ and itself. The first positive prime numbers are
 > $$2, 3, 5, 7, 11, 13, 17, 19, 23, A, 31, 37, 41, B, 47, 53, 59, 61, 67, 71, C, 79, 83, 89, D, 101, \ldots$$

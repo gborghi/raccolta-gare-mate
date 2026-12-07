@@ -164,7 +164,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Contagem de números 'bacium' (3,5 vezes um inteiro) num intervalo*
+*Count of 'bacium' numbers (3.5 times an integer) in a range*
 
 > In a certain context a number is called a bacium if it is an integer that is $3{,}5$ times another integer. For example, $3{,}5$ is a bacium, since it is $3{,}5$ times $1$. How many bacium numbers exist between $2{,}1$ and $33{,}3$?
 > 
@@ -751,7 +751,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Massa de um aluno, dadas as dez somas pareadas de cinco alunos*
+*Mass of one student given the ten pairwise sums of five students*
 
 > The masses of all pairs among $5$ students are $90$kg, $92$kg, $93$kg, $94$kg, $95$kg, $96$kg, $97$kg, $98$kg, $100$kg and $101$kg. What is the mass of one of the students?
 > 
@@ -937,6 +937,24 @@ level: OBM Nível 2
 **Metodo:** [[method_casework|Casework]]
 **Abilita:** [[skill_lettura_attenta|Lettura attenta]], [[skill_modellizzazione|Modellizzazione]], [[skill_casework_accurato|Careful case analysis]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1QmLl6pKPJ0iyeIc_sSzeQhOVFg9xOXOT/view)
+
+> [!warning] Estratto/tradotto da verificare con la fonte.
+
+
+
+<span class="atom-split" id="q16 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q16 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 16" data-tags="topic_aritmetica,topic_combinatoria,method_casework,skill_lettura_attenta,skill_modellizzazione"></span>
+
+*Minimum cake pieces for equal sharing among either 4 or 6 people*
+
+> Esmeralda is organizing her birthday party and, because of an error in the distribution of the invitations, she does not know whether $4$ or $6$ people will be present. So she plans to leave the cake cut into some pieces so that, whether $4$ or $6$ people come, each of them will receive the same quantity of whole pieces of cake, with no piece needing to be cut further. What is the smallest number of pieces to reach this objective?
+> 
+> A) 24 \quad B) 10 \quad C) 8 \quad D) 7 \quad E) 6
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
+**Metodo:** [[method_casework|Casework]]
+**Abilita:** [[skill_lettura_attenta|Lettura attenta]], [[skill_modellizzazione|Modellizzazione]]
+**Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1QmLl6pKPJ0iyeIc_sSzeQhOVFg9xOXOT/view)
 
 > [!warning] Estratto/tradotto da verificare con la fonte.
@@ -1159,7 +1177,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os inteiros em (23456,65432) cujo produto dos dígitos é ímpar e não é múltiplo de 7*
+*Count integers in (23456,65432) with odd digit product not a multiple of 7*
 
 > How many numbers exist between $23456$ and $65432$ such that the product of their digits is an odd number that is not a multiple of $7$?
 > 
@@ -1169,6 +1187,24 @@ level: OBM Nível 2
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]], [[skill_casework_accurato|Careful case analysis]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1QmLl6pKPJ0iyeIc_sSzeQhOVFg9xOXOT/view)
+
+> [!warning] Estratto/tradotto da verificare con la fonte.
+
+
+
+<span class="atom-split" id="q20 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q20 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 20" data-tags="topic_aritmetica,topic_combinatoria,method_conteggio,method_casework,skill_conteggio_sistematico,skill_lettura_attenta"></span>
+
+*Count integers in (23456,65432) with odd digit product not a multiple of 7*
+
+> How many numbers exist between $23456$ and $65432$ such that the product of their digits is an odd number that is not a multiple of $7$?
+> 
+> A) 128 \quad B) 256 \quad C) 512 \quad D) 1024 \quad E) 2048
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
+**Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
+**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]]
+**Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1QmLl6pKPJ0iyeIc_sSzeQhOVFg9xOXOT/view)
 
 > [!warning] Estratto/tradotto da verificare con la fonte.
@@ -1218,7 +1254,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Área de um quadrado com um semicírculo inscrito cujo centro está sobre uma diagonal*
+*Area of a square with an inscribed semicircle whose center lies on a diagonal*
 
 > In the figure of radius $r$ we have a semicircle inscribed in a square in such a way that its center passes through one of the diagonals of the square. What is the area of the square?
 > 
@@ -1230,6 +1266,26 @@ level: OBM Nível 2
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Using symmetry]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria|Geometry]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1QmLl6pKPJ0iyeIc_sSzeQhOVFg9xOXOT/view)
+
+> [!warning] Estratto/tradotto da verificare con la fonte.
+
+
+
+<span class="atom-split" id="q21 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q21 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 21" data-tags="topic_geometria_piana,method_coordinate,skill_ragionamento_geometrico,skill_manipolazione_algebrica"></span>
+
+*Area of a square with an inscribed semicircle whose center lies on a diagonal*
+
+> In the figure of radius $r$ we have a semicircle inscribed in a square in such a way that its center passes through one of the diagonals of the square. What is the area of the square?
+> 
+> A) $\dfrac{3}{2} + \sqrt{2}$ \quad B) $1 + 2\sqrt{2}$ \quad C) $5 + \dfrac{\sqrt{2}}{2}$ \quad D) $4$ \quad E) $\dfrac{2}{3} + \sqrt{2}$
+
+![[src_obm_2012_n2_f1__Q21.png]]
+
+**Topic:** [[topic_geometria_piana|Geometria piana]]
+**Metodo:** [[method_coordinate|Coordinate]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
+**Area:** [[Geometria]]
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1QmLl6pKPJ0iyeIc_sSzeQhOVFg9xOXOT/view)
 
 > [!warning] Estratto/tradotto da verificare con la fonte.
@@ -1334,7 +1390,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Ano em que o mdc do ano e da edição da OBM é maximizado*
+*Year in which the gcd of year and OBM edition is maximized*
 
 > In $2012$ we are holding edition $34$ of the OBM, and $\mathrm{mdc}(2012, 34) = 2$. Supposing that the OBM is always held every year, in which year will the largest possible value for the $\mathrm{mdc}$ of the year and the edition of the OBM held in that year occur?
 > 

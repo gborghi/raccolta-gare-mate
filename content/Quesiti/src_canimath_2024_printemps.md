@@ -241,7 +241,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Connectivité du graphe : entre deux villes quelconques, un chemin passant par des routes en béton avec au plus 2 villes intermédiaires.*
+*Graph connectivity: between any two cities, path via concrete roads with at most 2 intermediates*
 
 > At the Animath camp there are at least four cities. Any two cities are connected either by a concrete road or by a dirt path (but not both at the same time). She does not wish to use any dirt paths. She notices that to travel from her home city to any other city, using only concrete roads, she must always pass through at least two intermediate cities.
 > 
@@ -290,7 +290,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trouver toutes les valeurs de l'expression du produit symétrique donnée les rapports égaux*
+*Find all values of symmetric product expression given equal ratios*
 
 > Let $x, y, z$ be three non-zero real numbers (not necessarily positive) such that
 > $$\frac{x+y}{z} = \frac{y+z}{x} = \frac{z+x}{y}.$$
@@ -487,7 +487,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triangle avec centre du cercle inscrit : montrer que l'angle BID vaut au moins 90 degrés*
+*Triangle with incenter: show angle BID is at least 90 degrees*
 
 > Let $ABC$ be a non-flat triangle. Let $I$ be the center of its inscribed circle and $D$ the point of intersection of the bisector of angle $\widehat{BAC}$ with the segment $[BC]$. Show that $\widehat{BID} \ge 90^\circ$.
 
@@ -585,7 +585,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trouver tous les nombres premiers p tels que l'ensemble {1, …, p} puisse être partitionné en groupes ayant des sommes consécutives égales.*
+*Find all primes p such that 1..p can be partitioned into groups of equal consecutive sums*
 
 > Determine all prime numbers $p$ satisfying the following property: if one writes the integers from $1$ to $p$ on a board, one can separate them into several groups where the sum of the integers in each group is the same, and within each group the integers form a set of consecutive integers.
 
@@ -737,7 +737,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trouver le plus grand c tel que la condition « somme des 1/z_i < c » garantisse que Theo puisse donner à chaque élève un cadeau qui lui plaît.*
+*Find largest c so that sum of 1/z_i < c guarantees Theo can give every student a liked gift*
 
 > At the Animath camp, there are $n$ students, numbered from $1$ to $n$, where $n \ge 2$ is a natural number. Théo has infinitely many different gifts, each existing in only one copy. Moreover, student number $i$ likes a finite number $z_i > 0$ of the gifts proposed by Théo.
 > 

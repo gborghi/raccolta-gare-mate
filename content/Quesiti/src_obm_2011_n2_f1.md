@@ -175,6 +175,24 @@ level: OBM Nível 2
 
 
 
+<span class="atom-split" id="q03 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q03 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 3" data-tags="topic_aritmetica,topic_geometria_solida,method_casework,method_estremalita,skill_conteggio_sistematico,skill_ragionamento_geometrico"></span>
+
+*Smallest possible sum of hidden faces of three stacked numbered cubes*
+
+> In the drawing beside, three equal cubes are supported on a table. Each cube has on its faces the numbers $0$, $1$, $3$, $4$, $5$, $9$, where each number appears exactly once. What is the smallest sum that can be obtained over the faces that touch the table or another cube?
+> 
+> (A) $6$ \quad (B) $8$ \quad (C) $9$ \quad (D) $10$ \quad (E) $12$
+
+![[src_obm_2011_n2_f1__Q03.png]]
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_solida|Geometria solida]]
+**Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]
+**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
+**Area:** [[Aritmetica e Teoria dei Numeri]], [[Geometria]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1WulWejIkw5yT4gQQGGQZPtZEj3iC7MYz/view)
+
+
+
 <span class="atom-split" id="q04" data-atom="q04" data-title="Quesito 4" data-tags="topic_algebra,method_fattorizzazione,method_simmetria,skill_manipolazione_algebrica,skill_lettura_attenta"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
@@ -263,7 +281,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os triângulos de perímetro 7 com lados inteiros*
+*Count triangles of perimeter 7 with integer sides*
 
 > How many triangles with perimeter $7$ have all sides with integer lengths?
 > 
@@ -369,7 +387,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Produto autorreferencial da contagem de vogais e da contagem de consoantes da opção correta*
+*Self-referential product of vowel-count and consonant-count of the correct option*
 
 > What is the product of the quantity of vowels by the quantity of consonants in the correct alternative? (Do not consider the letters A, B, C, D, E of the alternatives in the count.)
 > 
@@ -520,7 +538,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Determine o ângulo ADE, dada a diferença angular e uma perpendicular partindo do pé da bissetriz.*
+*Find angle ADE given angle difference and a perpendicular from bisector foot*
 
 > In the triangle $ABC$, $m(A\hat{B}C) - m(B\hat{A}C) = 50^\circ$, the bisector of angle $A\hat{C}B$ intersects side $AB$ at $D$. Let $E$ be the point of $AC$ such that $m(C\hat{D}E) = 90^\circ$. The measure of angle $A\hat{D}E$ is:
 > 
@@ -570,7 +588,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Soma dos algarismos do número subtraído para transformar 13/14 em 14/15*
+*Sum of digits of the number subtracted to turn 13/14 into 14/15*
 
 > Subtracting a same number from the numerator and the denominator of the fraction $\dfrac{13}{14}$, we obtain the fraction $\dfrac{14}{15}$. The sum of the digits of this number is:
 > 
@@ -723,7 +741,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Valor de n, dado que rasgar uma coisa em n partes repetidamente resulta em 2011 pedaços*
+*Value of n given repeated tear-one-into-n yields 2011 pieces*
 
 > Safira tore a sheet of paper into $n$ pieces and then took one of those pieces and tore it again into $n$ pieces. She continued this process, that is, on each step she took one of the pieces and tore it into $n$ pieces. Knowing that the final quantity of pieces of paper she obtained is $2011$, into how many pieces did Safira tear the sheet?
 > 

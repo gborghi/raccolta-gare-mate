@@ -139,9 +139,8 @@ level: IMO
 
 *Coppie di interi positivi (m, n) per cui una frazione spezzata è intera*
 
-> Determinare tutte le coppie ordinate (m, n) di interi positivi tali che
-> n3 + 1
-> mn −1
+> Determinare tutte le coppie ordinate $(m, n)$ di interi positivi tali che
+> $\frac{n^{3}+1}{mn-1}$
 > sia un intero.
 
 

@@ -256,13 +256,13 @@ level: triennio
 
 ![[src_archimede_2017_triennio__prob5.png]]
 
-> In the figure alongside, ABCD is a square of side 2 cm and the triangles ABE and CDF are equilateral. How many cm2 is the area of the quadrilateral FGEH?
+> In the figure alongside, $ABCD$ is a square of side $2$ cm and the triangles $ABE$ and $CDF$ are equilateral. How many cm$^{2}$ is the area of the quadrilateral $FGEH$?
 >
-> - **(A)** 8 √ 3 4
-> - **(B)** 2 √ 3 3
-> - **(C)** 8 √ 3 3 −4
-> - **(D)** 2 √ 3 3 −1
-> - **(E)** 1 2
+> - **(A)** $\frac{8\sqrt{3}}{4}$
+> - **(B)** $\frac{2\sqrt{3}}{3}$
+> - **(C)** $\frac{8\sqrt{3}}{3}-4$
+> - **(D)** $\frac{2\sqrt{3}}{3}-1$
+> - **(E)** $\frac{1}{2}$
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]

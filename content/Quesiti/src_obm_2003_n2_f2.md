@@ -50,7 +50,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Determine a área do quadrado BEFG, conhecendo as áreas dos quadrados ABCD e FHIJ.*
+*Find the area of square BEFG given the areas of squares ABCD and FHIJ*
 
 > In the drawing alongside, square $ABCD$ has area $30\,\text{cm}^2$ and square $FHIJ$ has area $20\,\text{cm}^2$. The vertices $A$, $D$, $E$, $H$ and $I$ of the two squares lie on a same straight line. Calculate the area of square $BEFG$.
 
@@ -107,7 +107,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Escolha 13 inteiros de 1 a 26, incluindo o 4, de modo que nenhum número escolhido divida outro.*
+*Choose 13 integers from 1 to 26 containing 4 such that no chosen number divides another*
 
 > Among the integers from $1$ to $26$, choose $13$ of them in such a way that:
 > 1) the number $4$ is among the chosen numbers;
@@ -163,7 +163,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre a área de uma região do papel após dobrar e desdobrar um retângulo três vezes.*
+*Find the area of a paper region after folding and unfolding a rectangle three times*
 
 > A rectangular sheet $ABCD$ of area $300\,\text{cm}^2$ was folded in half and then unfolded (segment $MN$); it was folded again and unfolded (segment $MC$) and finally folded and unfolded along the diagonal $BD$. Calculate the area of the piece of paper bounded by the dotted lines (the dark region in the figure).
 
@@ -216,7 +216,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre todos os números "poderosos" menores que 100, onde um número é igual ao produto de seus divisores próprios.*
+*Find all 'powerful' numbers less than 100, where a number equals the product of its proper divisors*
 
 > Consider the product of all positive divisors of a positive integer, different from this number itself. We say that a number is $\textit{powerful}$ if it is equal to that product. For example, the number $12$ is powerful, since its positive divisors smaller than it are $1$, $2$, $3$, $4$, $6$ and $1\cdot 2\cdot 3\cdot 4\cdot 6 = 144 = 12^2$. Present all powerful numbers less than $100$.
 
@@ -332,7 +332,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre outro número 'biquadrado' de quatro dígitos, igual à soma dos quadrados das suas duas metades de dois dígitos.*
+*Find another four-digit 'biquadrado' number, equal to the sum of squares of its two two-digit halves*
 
 > We say that a four-digit number $N$ is $\textit{biquadrado}$ when it is equal to the sum of the squares of the two numbers formed by its two halves: one formed by the first two digits of $N$, in order, and the other formed by the last two digits of $N$, also in the order in which they appear in $N$. For example, $1233$ is biquadrado since $1233 = 12^2 + 33^2$. Find another biquadrado number.
 > 

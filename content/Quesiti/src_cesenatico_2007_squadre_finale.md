@@ -44,6 +44,7 @@ level: squadre
 **Metodo:** [[method_conteggio|Combinatorial counting]], [[method_grafi|Graph theory]], [[method_invarianti|Invariants / monovariants]]
 **Abilita:** [[skill_conteggio_sistematico|Systematic counting]], [[skill_modellizzazione|Modelling / translating the text]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+**Answer:** 0051
 
 
 
@@ -82,6 +83,7 @@ level: squadre
 **Metodo:** [[method_coordinate|Coordinate method]], [[method_simmetria|Using symmetry]]
 **Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]]
 **Area:** [[Geometria|Geometry]]
+**Answer:** 0288
 
 
 
@@ -118,6 +120,24 @@ level: squadre
 **Metodo:** [[method_congruenze|Modular arithmetic / congruences]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]
 **Abilita:** [[skill_riconoscimento_pattern|Pattern recognition]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Algebra e Analisi|Algebra and analysis]]
+**Answer:** 6120
+
+
+
+<span class="atom-split" id="q03 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q03 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 3" data-tags="topic_aritmetica,topic_funzionali,method_congruenze,skill_riconoscimento_pattern"></span>
+
+*Ultime 4 cifre 2007-esimo multiplo di 3 prima di un quadrato*
+
+> Indigestione
+> Otenusa vuole provare a indovinare quante ciotole di ramen ha divorato il goloso Numeruto. Il maestro
+> Isoshilo le rivela che il numero di ciotole è pari alle ultime 4 cifre del 2007esimo termine della sequenza 3,
+> 15, 24, 48, . . . dei multipli positivi di 3 che precedono un quadrato. Quante ciotole ha ingurgitato Numeruto?
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_funzionali|Equazioni funzionali / successioni]]
+**Metodo:** [[method_congruenze|Aritmetica modulare / congruenze]]
+**Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
+**Area:** [[Algebra e Analisi]], [[Aritmetica e Teoria dei Numeri]]
+**Fonte:** [apri PDF p.1](https://drive.google.com/file/d/16pxGYGN_oj3bDy67dfV4MonzkKe7TTZV/view)
 
 
 
@@ -155,6 +175,7 @@ level: squadre
 **Metodo:** [[method_disuguaglianze|Classical inequalities]], [[method_trigonometria|Trigonometric techniques]]
 **Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]]
 **Area:** [[Geometria|Geometry]]
+**Answer:** 0050
 
 
 
@@ -229,6 +250,7 @@ level: squadre
 **Metodo:** [[method_conteggio|Combinatorial counting]], [[method_estremalita|Extremal principle]], [[method_casework|Case analysis]]
 **Abilita:** [[skill_casework_accurato|Careful case analysis]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+**Answer:** 0017
 
 
 
@@ -265,6 +287,7 @@ level: squadre
 **Metodo:** [[method_conteggio|Combinatorial counting]], [[method_inclusione_esclusione|Inclusion–exclusion]], [[method_casi_conteggio|Counting by cases]]
 **Abilita:** [[skill_conteggio_sistematico|Systematic counting]], [[skill_casework_accurato|Careful case analysis]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+**Answer:** 2520
 
 
 
@@ -305,6 +328,7 @@ level: squadre
 **Metodo:** [[method_casework|Case analysis]], [[method_conteggio|Combinatorial counting]]
 **Abilita:** [[skill_conteggio_sistematico|Systematic counting]], [[skill_ragionamento_geometrico|Geometric reasoning]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Geometria|Geometry]]
+**Answer:** 0024
 
 
 
@@ -344,6 +368,7 @@ level: squadre
 **Metodo:** [[method_grafi|Graph theory]], [[method_casework|Case analysis]]
 **Abilita:** [[skill_casework_accurato|Careful case analysis]], [[skill_modellizzazione|Modelling / translating the text]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+**Answer:** 2520
 
 
 
@@ -381,6 +406,7 @@ level: squadre
 **Metodo:** [[method_casework|Case analysis]], [[method_estremalita|Extremal principle]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]
 **Abilita:** [[skill_manipolazione_algebrica|Algebraic manipulation]]
 **Area:** [[Algebra e Analisi|Algebra and analysis]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Answer:** 5037
 
 
 
@@ -429,6 +455,7 @@ level: squadre
 **Metodo:** [[method_coordinate|Coordinate method]], [[method_simmetria|Using symmetry]]
 **Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]]
 **Area:** [[Geometria|Geometry]]
+**Answer:** 1500
 
 
 
@@ -465,6 +492,7 @@ level: squadre
 **Metodo:** [[method_doppio_conteggio|Double counting]]
 **Abilita:** [[skill_astrazione|Abstraction / generalisation]], [[skill_manipolazione_algebrica|Algebraic manipulation]], [[skill_lettura_attenta|Careful reading of the text]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Algebra e Analisi|Algebra and analysis]]
+**Answer:** 0121
 
 
 
@@ -502,6 +530,7 @@ level: squadre
 **Metodo:** [[method_estremalita|Extremal principle]], [[method_ricorsione|Recursion]]
 **Abilita:** [[skill_modellizzazione|Modelling / translating the text]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
 **Area:** [[Algebra e Analisi|Algebra and analysis]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Answer:** 0010
 
 
 
@@ -543,6 +572,7 @@ level: squadre
 **Metodo:** [[method_estremalita|Extremal principle]], [[method_ricorsione|Recursion]], [[method_induzione|Induction]]
 **Abilita:** [[skill_riconoscimento_pattern|Pattern recognition]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
 **Area:** [[Algebra e Analisi|Algebra and analysis]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Answer:** 0618
 
 
 
@@ -580,6 +610,7 @@ level: squadre
 **Metodo:** [[method_coordinate|Coordinate method]], [[method_simmetria|Using symmetry]]
 **Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]]
 **Area:** [[Geometria|Geometry]]
+**Answer:** 2520
 
 
 
@@ -621,6 +652,7 @@ level: squadre
 **Metodo:** [[method_disuguaglianze|Classical inequalities]], [[method_casework|Case analysis]]
 **Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
 **Area:** [[Geometria|Geometry]]
+**Answer:** 1740
 [[src_cesenatico_2007_squadre_finale__prob15.png]]
 
 
@@ -659,6 +691,7 @@ level: squadre
 **Metodo:** [[method_congruenze|Modular arithmetic / congruences]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]
 **Abilita:** [[skill_casework_accurato|Careful case analysis]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Answer:** 0015
 
 
 
@@ -696,6 +729,7 @@ level: squadre
 **Metodo:** [[method_congruenze|Modular arithmetic / congruences]]
 **Abilita:** [[skill_riconoscimento_pattern|Pattern recognition]], [[skill_casework_accurato|Careful case analysis]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Answer:** 2034
 
 
 
@@ -734,6 +768,7 @@ level: squadre
 **Metodo:** [[method_conteggio|Combinatorial counting]], [[method_doppio_conteggio|Double counting]], [[method_invarianti|Invariants / monovariants]]
 **Abilita:** [[skill_modellizzazione|Modelling / translating the wording]], [[skill_astrazione|Abstraction / generalisation]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+**Answer:** 2914
 
 
 
@@ -771,6 +806,7 @@ level: squadre
 **Metodo:** [[method_coordinate|Coordinate method]], [[method_trigonometria|Trigonometric techniques]], [[method_simmetria|Using symmetry]]
 **Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]]
 **Area:** [[Geometria|Geometry]]
+**Answer:** 0230
 
 
 
@@ -807,12 +843,8 @@ level: squadre
 *Sum of the positive integers N that can be written as the given sum in strictly increasing positive integers a_i; last four digits if the sum exceeds 9999*
 
 > A curious coincidence
-> A curious coincidence has recently been noticed. Every one of the greatest mateninja in the history of the village of Retta has had, as vital force, a positive integer N for which there exist positive integers a1, a2, . . . , a2007 such that a1 < a2 < ... < a2007 and
-> N = 1
-> a1 + 2
-> a2 + 3
-> a3 +··+ 2007
-> a2007.
+> A curious coincidence has recently been noticed. Every one of the greatest mateninja in the history of the village of Retta has had, as vital force, a positive integer $N$ for which there exist positive integers $a_1, a_2, \ldots, a_{2007}$ such that $a_1 < a_2 < \cdots < a_{2007}$ and
+> $$N = \frac{1}{a_1}+\frac{2}{a_2}+\frac{3}{a_3}+\cdots+\frac{2007}{a_{2007}}.$$
 > Find the sum of all such values of the vital force N (if that sum is greater than 9999, give its last 4 digits).
 
 
@@ -820,6 +852,7 @@ level: squadre
 **Metodo:** [[method_disuguaglianze|Classical inequalities]], [[method_estremalita|Extremal principle]], [[method_induzione|Induction]]
 **Abilita:** [[skill_astrazione|Abstraction / generalisation]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Algebra e Analisi|Algebra and analysis]]
+**Answer:** 5028
 
 
 
@@ -862,6 +895,7 @@ level: squadre
 **Metodo:** [[method_conteggio|Combinatorial counting]], [[method_grafi|Graph theory]], [[method_casi_conteggio|Counting by cases]]
 **Abilita:** [[skill_casework_accurato|Careful case analysis]], [[skill_modellizzazione|Modelling / translating the text]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+**Answer:** 2329
 
 
 
@@ -897,15 +931,13 @@ level: squadre
 
 > A rough path
 > Numeruto and his team are pursuing Sekante's kidnappers. Our mateninja advance cautiously; the fugitives have strewn the path with traps. Suddenly Numeruto walks into a snare.
-> Let p(x) =
-> x4+x2+1
-> 3
-> 2007. If p(x) = a0 + a1x + a2x2 + ·· + a8028x8028, the only way out of the trap is to compute a1 +a4 +a7 +...+a3k+1 +...+a8026. Give, as the answer, the sum of the numerator and the denominator of the result reduced to lowest terms.
+> Let $p(x) = \left(\frac{x^{4}+x^{2}+1}{3}\right)^{2007}$. If $p(x) = a_{0} + a_{1}x + a_{2}x^{2} + \cdots + a_{8028}x^{8028}$, the only way out of the trap is to compute $a_{1}+a_{4}+a_{7}+\cdots+a_{3k+1}+\cdots+a_{8026}$. Give, as the answer, the sum of the numerator and the denominator of the result reduced to lowest terms.
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_combinatoria|Combinatorics]]
 **Method:** [[method_fattorizzazione|Factorisation / algebraic manipulation]], [[method_ricorsione|Recursion]]
 **Skill:** [[skill_manipolazione_algebrica|Algebraic manipulation]]
 **Area:** [[Algebra e Analisi|Algebra and analysis]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+**Answer:** 0004
 
 
 
@@ -949,6 +981,7 @@ level: squadre
 **Metodo:** [[method_conteggio|Combinatorial counting]], [[method_casi_conteggio|Counting by cases]]
 **Abilita:** [[skill_conteggio_sistematico|Systematic counting]], [[skill_lettura_attenta|Careful reading of the text]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+**Answer:** 9864
 
 
 
@@ -987,3 +1020,4 @@ level: squadre
 **Metodo:** [[method_conteggio|Combinatorial counting]], [[method_grafi|Graph theory]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]
 **Abilita:** [[skill_conteggio_sistematico|Systematic counting]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Answer:** 0720

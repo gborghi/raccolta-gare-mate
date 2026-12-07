@@ -99,7 +99,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Comptez les mains de 5 cartes contenant quatre cartes de même valeur.*
+*Count 5-card hands containing four cards of the same value*
 
 > We are given a deck containing $52$ cards. Each card carries a *value* among "$1, 2, 3, 4, 5, 6, 7, 8, 9, 10$, jack, queen, king" as well as a *colour* (suit) among "heart, diamond, spade, club", in such a way that, for each value and each colour, the deck contains a unique card carrying that value and having that colour. A *hand of $5$ cards* is a choice of $5$ cards from this deck, without caring about the order in which the cards are chosen. How many hands of $5$ cards are there that contain four cards having the same value?
 > 
@@ -143,7 +143,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triangle isocèle, la bissectrice de l'angle B coupe AC en D avec BD=DA ; trouver les angles*
+*Isosceles triangle, bisector of angle B meets AC at D with BD=DA; find the angles*
 
 > Let $ABC$ be a triangle isosceles at $A$. The bisector of the angle $\widehat{ABC}$ meets the side $[AC]$ at $D$. Suppose that $BD = DA$. Determine the angles of the triangle.
 
@@ -187,7 +187,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Suite x -> x^2-2x+1, partant de 2 ; trouver le 2020e terme*
+*Sequence x -> x^2-2x+1 starting at 2; find the 2020th term*
 
 > A number appears on a computer screen. We know that if $x$ appears on the screen, then the number $x^2 - 2x + 1$ appears just afterwards. If the first number to appear is $2$, what is the $2020$th number to appear?
 
@@ -229,7 +229,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triangle acutangle : D est le pied de la hauteur issue de A, E est l'image de D par réflexion par rapport à la droite AC ; démontrer que FBC est isocèle en B.*
+*Acute triangle: D foot of altitude from A, E reflection of D across line AC; prove FBC isosceles at B*
 
 > Let $ABC$ be a triangle all of whose angles are acute. Let $D$ be the foot of the altitude from the vertex $A$. Let $E$ be the reflection of the point $D$ with respect to the line $(AC)$. The perpendicular to the line $(AE)$ passing through $B$ meets the line $(AC)$ at a point denoted $F$. Show that the triangle $FBC$ is isosceles at $B$.
 
@@ -376,7 +376,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trouver m, n, k tels que les diviseurs intermédiaires de n soient supérieurs d'une unité à ceux de m.*
+*Find m,n,k where intermediate divisors of n are one more than those of m*
 
 > Determine the integers $m \ge 2$, $n \ge 2$ and $k \ge 3$ having the following property: $m$ and $n$ each have $k$ positive divisors, and if $d_1 < \ldots < d_k$ are the positive divisors of $m$ (with $d_1 = 1$ and $d_k = m$) and $d_1' < \ldots < d_k'$ are the positive divisors of $n$ (with $d_1' = 1$ and $d_k' = n$), then $d_i' = d_i + 1$ for every integer $i$ such that $2 \le i \le k - 1$.
 
@@ -422,7 +422,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Compter les mains de 5 cartes contenant quatre cartes de même valeur (lycée)*
+*Count 5-card hands containing four cards of the same value (lycee)*
 
 > We are given a deck containing $52$ cards. Each card carries a *value* among "$1, 2, 3, 4, 5, 6, 7, 8, 9, 10$, jack, queen, king" as well as a *colour* (suit) among "heart, diamond, spade, club", in such a way that, for each value and each colour, the deck contains a unique card carrying that value and having that colour. A *hand of $5$ cards* is a choice of $5$ cards from this deck, without caring about the order in which the cards are chosen. How many hands of $5$ cards are there that contain four cards having the same value?
 > 
@@ -466,7 +466,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triangle isocèle, la bissectrice de l'angle B coupe AC en D avec BD=DA ; trouver les angles (lycée)*
+*Isosceles triangle, bisector of angle B meets AC at D with BD=DA; find the angles (lycee)*
 
 > Let $ABC$ be a triangle isosceles at $A$. The bisector of the angle $\widehat{ABC}$ meets the side $[AC]$ at $D$. Suppose that $BD = DA$. Determine the angles of the triangle $ABC$.
 
@@ -559,7 +559,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Avec min x_i >= max y_i, démontrer que P <= G <= 2P pour P=max(x_i-y_i), G=max x_i - min y_i*
+*With min x_i >= max y_i, prove P <= G <= 2P for P=max(x_i-y_i), G=max x_i - min y_i*
 
 > Let $x_1, \ldots, x_n$ and $y_1, \ldots, y_n$ be two lists of reals such that $\min_{1 \le i \le n} x_i \ge \max_{1 \le i \le n} y_i$. Set $P = \max_{1 \le i \le n}(x_i - y_i)$ and $G = \max_{1 \le i \le n} x_i - \min_{1 \le i \le n} y_i$. Show that $P \le G \le 2P$.
 > 
@@ -605,7 +605,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trouver tous les n >= 0 tels que n = 2 s(n), où s(n) est la somme des chiffres.*
+*Find all n>=0 with n = 2 s(n), where s(n) is the digit sum*
 
 > For every integer $n \ge 0$, let $s(n)$ denote the sum of the digits of $n$. Determine all integers $n$ such that $n = 2s(n)$.
 
@@ -649,7 +649,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trouver m, n, k tels que les diviseurs intermédiaires de n soient supérieurs de 1 à ceux de m (lycée)*
+*Find m,n,k where intermediate divisors of n are one more than those of m (lycee)*
 
 > Determine the integers $m \ge 2$, $n \ge 2$ and $k \ge 3$ having the following property: $m$ and $n$ each have $k$ positive divisors, and if $d_1 < \ldots < d_k$ are the positive divisors of $m$ (with $d_1 = 1$ and $d_k = m$) and $d_1' < \ldots < d_k'$ are the positive divisors of $n$ (with $d_1' = 1$ and $d_k' = n$), then $d_i' = d_i + 1$ for every integer $i$ such that $2 \le i \le k - 1$.
 
@@ -743,7 +743,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trouver tous les S tels que les entiers positifs, chacun ≤10 et dont la somme est égale à S, puissent toujours être répartis en deux groupes, chacun ≤70.*
+*Find all S so that positive integers each <=10 summing to S can always be split into two groups each <=70*
 
 > The sum of some positive integers (not necessarily distinct), each less than or equal to $10$, equals $S$. Find all values of $S$ such that, whatever these integers are, they can **always** be partitioned into two groups, each of sum less than or equal to $70$.
 

@@ -60,7 +60,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Équation fonctionnelle f(2x)=2f(x)^2-1 avec f(0)=1 ; montrer que f(x)=cos(x×sqrt(2a)) à l'aide d'un changement de variable trigonométrique et de limites.*
+*Functional equation f(2x)=2f(x)^2-1 with f(0)=1; show f(x)=cos(x×sqrt(2a)) using trig substitution and limits.*
 
 > Problem 1: Analysis. The goal of the exercise is to find the functions $f$ defined on $\mathbb{R}$, taking values in the interval $[-1,1]$, satisfying for every real $x$ the relation $f(2x) = 2f(x)^2 - 1$, such that $f(0) = 1$ and such that $\frac{1-f(x)}{x^2}$ admits a limit as $x$ tends to $0$, which will be denoted $a$. Recall that every $x$ in $[-1,1]$ can be written in a unique way as $x = \cos(\theta)$ with $\theta$ in $[0,\pi]$.
 > 
@@ -212,7 +212,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Périodes des suites finies ; pour a et b premiers entre eux, montrer qu'une suite de périodes a et b, de longueur >= a+b-1, est constante ; étudier la suite 0/1 V et sa propriété de symétrie.*
+*Periods of finite sequences; for coprime a,b show a sequence with periods a and b of length >= a+b-1 is constant; study the 0/1 sequence V and its symmetry property.*
 
 > Problem 3: Arithmetic. Given two integers $a$ and $b$, we denote by $[\![a,b]\!]$ the set of integers lying in the broad sense between $a$ and $b$. We consider a finite sequence of $n$ terms $U = (u_1, u_2, \ldots, u_n)$. We say that a strictly positive integer $p$ is a period of $U$ if $u_i = u_{i+p}$ for every integer $i$ such that $1 \le i \le n - p$. A sequence may have several periods.
 > 

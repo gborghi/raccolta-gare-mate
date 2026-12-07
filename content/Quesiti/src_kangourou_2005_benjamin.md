@@ -1295,11 +1295,11 @@ level: kangourou
 <div class="qlang-split" data-lang="en"></div>
 
 
-*The area of the shaded region in cm2*
+*The area of the shaded region in cm$^{2}$*
 
 ![[src_kangourou_2005_benjamin__prob24.png]]
 
-> The area of each of the small equilateral triangles in the figure is 1 cm2. What is the area in cm2 of the shaded region?
+> The area of each of the small equilateral triangles in the figure is 1 cm$^{2}$. What is the area in cm$^{2}$ of the shaded region?
 > A) 20
 > B) 22.5
 > C) 23.5

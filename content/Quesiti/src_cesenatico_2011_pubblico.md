@@ -409,8 +409,7 @@ level: gara del pubblico
 
 > An unusual climb
 > [40]
-> The third and last Labour imposed on the Gauls by Cleopatra consists in solving the riddle of the venerable Sage of the Mountain. Brave Abelix submits to this trial too. The old man blindfolds him carefully, takes the polynomial p(x) = ∏10
-> i=2(1+x2i)−1 and asks him point-blank for the sum of the base-2 digits of p(128). How must Abelix reply?
+> The third and last Labour imposed on the Gauls by Cleopatra consists in solving the riddle of the venerable Sage of the Mountain. Brave Abelix submits to this trial too. The old man blindfolds him carefully, takes the polynomial $p(x) = \prod_{i=2}^{10}(1+x^{2^{i}})-1$ and asks him point-blank for the sum of the base-2 digits of p(128). How must Abelix reply?
 
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Arithmetic / Number theory]]

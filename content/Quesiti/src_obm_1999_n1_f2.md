@@ -44,7 +44,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Remova 10 dígitos de um número longo para maximizar o valor restante*
+*Remove 10 digits from a long number to maximize the remaining value*
 
 > Remove 10 digits from the number $12345123451234512345$ so that the remaining number is as large as possible.
 

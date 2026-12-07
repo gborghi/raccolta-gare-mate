@@ -101,7 +101,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Qual dos produtos dados é ímpar?*
+*Which of the given products is odd?*
 
 > Which of the following products is odd?
 > 
@@ -519,7 +519,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Qual projeto de cerca de jardim tem o maior custo de construção?*
+*Which garden fence project costs the most to build?*
 
 > An architect presents to his client five different floor plans for an irregular terrain to be used as a garden, where the dark lines represent the fence that must be built to protect the flowers. The light regions in all cases are rectangular and the type of fence is the same in all cases. Which project will have the highest construction cost for the fence?
 > 
@@ -682,7 +682,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Quando deve o assistente de um artesão parar para igualar a produção?*
+*When must a craftsman's assistant stop to match output?*
 
 > A craftsman starts working at $8$ h and produces $6$ bracelets every $20$ minutes; his assistant starts working $1$ hour later and produces $8$ bracelets of the same type every $1$ hour. The craftsman will work until $12$ h and has told his assistant how many hours he should work to produce the same number as the craftsman. At what time should the assistant stop?
 > 
@@ -901,7 +901,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Fração de pessoas com cabelo loiro a partir de um gráfico de pizza*
+*Fraction of people with blonde hair from a pie chart*
 
 > The results of a survey on the hair color of $1200$ people are shown in the pie chart below. The chart shows: chestnut $30\%$, black $24\%$, auburn $16\%$, and blonde (the remaining sector). How many of these people have blonde hair?
 > 
@@ -1014,7 +1014,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre a casa das unidades da soma de um número de 4 dígitos em uma calculadora embaçada*
+*Find the units digit of a 4-digit sum on a blurry calculator*
 
 > When adding five consecutive numbers on her calculator, Esmeralda found a $4$-digit number: $200\square$. The last digit is not clear because the calculator screen is scratched, but she knows it is not zero. This digit can only be:
 > 
@@ -1078,7 +1078,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Deduza em qual caixa a moeda está, com base nas pistas de posicionamento.*
+*Deduce in which box the coin is, given placement clues*
 
 > On a table there are three boxes and three objects, one in each box: a coin, a stamp, and an eraser. It is known that:
 > \begin{itemize}
@@ -1315,7 +1315,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Quais vistas correspondem ao objeto 3D mostrado?*
+*Which views match the 3D object shown?*
 
 > Observe the figure. Two of the figures below represent the object shown above placed in other positions. They are:
 > 

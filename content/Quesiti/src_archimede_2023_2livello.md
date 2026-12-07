@@ -525,8 +525,7 @@ level: 2 livello
 
 *How many fractions m/n with n < 100 begin with 3,14*
 
-> Archimede knew well that π ≈ 3,1416 can be approximated from above by the fraction 22/7 ≈ 3,1429, and that at least the first two digits after the decimal point are correct. For how many pairs of integers (m, n), with 1 < n < 100, does the decimal expansion of the fraction m
-> n begin precisely with 3,14?
+> Archimede knew well that π ≈ 3,1416 can be approximated from above by the fraction 22/7 ≈ 3,1429, and that at least the first two digits after the decimal point are correct. For how many pairs of integers (m, n), with 1 < n < 100, does the decimal expansion of the fraction $\frac{m}{n}$ begin precisely with 3,14?
 >
 > - **(A)** 14
 > - **(B)** 21

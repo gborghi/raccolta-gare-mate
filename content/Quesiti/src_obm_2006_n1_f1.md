@@ -323,7 +323,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os números ímpares de três algarismos com algarismos distintos e divisíveis por 3.*
+*Count three-digit odd numbers with distinct digits divisible by 3*
 
 > How many three-digit odd numbers with three distinct digits are divisible by 3?
 >
@@ -652,7 +652,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Relógio digital: pares de dígitos que sempre aparecem nos quatro dígitos*
+*Digital clock: pairs of digits that always show on all four digits*
 
 > On a digital clock, the time is shown by means of four digits. For example, at 00:00 we know it is midnight and at 23:59 we know there is one minute to midnight. How many times per day are all four digits shown equal in pairs?
 >
@@ -1124,7 +1124,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Descubra a idade de Neto em 2006 a partir da soma dos anos de nascimento*
+*Find Neto's age in 2006 from sum of birth years*
 
 > At the end of 1994, Neto was half the age of his grandmother. The sum of their birth years is 3844. How old does Neto turn in 2006?
 >

@@ -56,7 +56,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os inteiros que satisfazem uma dupla desigualdade com raiz quadrada*
+*Count integers satisfying a double inequality with square root*
 
 > How many integers $x$ satisfy the inequality $3 < \sqrt{x} < 7$?
 > 
@@ -694,7 +694,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Pardais nos galhos: conte com as regras de pouso dadas*
+*Sparrows on branches: count given landing rules*
 
 > Sparrows are playing around an old tree. If two sparrows land on each branch, one sparrow is left flying. If all sparrows land on the same branch (three on each), one branch remains empty. How many sparrows are there?
 > 
@@ -825,7 +825,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Determine o preço do ingresso por aluno, dado o total e as ausências.*
+*Find ticket price per student given total and absences*
 
 > To attend the film \textit{Central do Brasil}, each of $x$ students from a class should pay $y$ reais for the bus fare. Since 3 students were absent, each of the students present had to pay 2 reais more to cover the total cost. What was the price per person?
 > 
@@ -1023,7 +1023,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Preencha a grade com dígitos de 1 a 5; encontre o dígito mais repetido*
+*Fill grid with digits 1-5; find most repeated digit*
 
 > Place the digits 1, 2, 3, 4, or 5 in each small cell of the grid shown, so that each digit appears at least once and the largest possible number formed is a multiple of 9.
 > 
@@ -1181,7 +1181,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte o número de maneiras de pintar uma bandeira com 4 cores, sendo que duas não podem ser adjacentes.*
+*Count ways to paint flag with 4 colours, two cannot be adjacent*
 
 > You are going to paint the flag below using 4 colours: blue, green, yellow, and red, one colour per region.
 > 

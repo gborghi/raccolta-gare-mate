@@ -86,7 +86,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre todos os inteiros n>1 tais que a soma das cifras divide o resto módulo n.*
+*Find all integers n>1 such that digit sum divides remainder mod n*
 
 > Find all integers $n > 1$ with the following property: for every $k$ with $0 \le k \le n$, there exists a multiple of $n$ whose digit sum, in base ten, leaves remainder $k$ when divided by $n$.
 
@@ -135,7 +135,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Jogo combinatório de pilhas de pedras: determine o vencedor para cada N*
+*Combinatorial stone-pile game: determine winner for each N*
 
 > Let $N$ be an integer greater than 2. Arnaldo and Bernaldo play the following game: there are $N$ stones in a pile. On the first move, made by Arnaldo, he must remove a quantity $k$ of stones from the pile with $1 \le k \le N$. Then Bernaldo must remove a quantity of stones from the pile with $1 \le m \le 2k$, and so on; each player, alternately, removes a quantity of stones from the pile between $1$ and twice the quantity that the opponent removed, inclusive. The player who takes the last stone wins.
 > 
@@ -182,12 +182,13 @@ level: OBM Nível 3
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
 **Area:** [[Algebra e Analisi]]
+**Risposta:** **\binom{2014}{1007}** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sequência polinomial infinita: encontre o maior k tal que P_{2014}(x) seja divisível por x^k*
+*Infinite polynomial sequence: find largest k such that P_{2014}(x) is divisible by x^k*
 
 > An infinite sequence of polynomials $P_0(x), P_1(x), P_2(x), \ldots, P_n(x), \ldots$ is defined by
 > $$P_0(x) = x \quad \text{and} \quad P_n(x) = P_{n-1}(x-1) \cdot P_{n-1}(x+1), \text{ for all } n \ge 1.$$
@@ -197,6 +198,7 @@ level: OBM Nível 3
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
 **Area:** [[Algebra e Analisi|Algebra and analysis]]
+**Answer:** **\binom{2014}{1007}** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1LAvBxKluh9m4aiErXKUSHqGuuL5qbA2V/view)
 
 

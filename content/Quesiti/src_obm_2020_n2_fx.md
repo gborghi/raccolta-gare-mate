@@ -43,7 +43,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Determine o ângulo BFC em um triângulo retângulo com condições de bissetriz e perpendicularidade.*
+*Find angle BFC in right triangle with bisector and perpendicular conditions*
 
 > Let $ABC$ be a right triangle and $D$ a point on $BC$ such that $AD \perp BC$. The bisector of angle $\angle DAC$ meets segment $DC$ at $E$. Let $F$ be the point on line $AE$ such that $BF \perp AE$. Given that $\angle BAE = 45^\circ$, find the measure of $\angle BFC$.
 
@@ -96,7 +96,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre todas as equações no quadro-negro em que dígitos apagados resultem em duas soluções inteiras.*
+*Find all equations on a blackboard where erased digits give two integer solutions*
 
 > On a blackboard the following text is found:
 > 
@@ -156,7 +156,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre o menor x_1 tal que uma sequência inteira infinita contenha 2020*
+*Find smallest x_1 so that an infinite integer sequence contains 2020*
 
 > Consider an infinite sequence $x_1, x_2, \ldots$ of positive integers such that, for every integer $n \ge 1$:
 > 
@@ -312,7 +312,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre k para o qual Arnaldo vence um jogo de tabuleiro de coloração 2020x2020*
+*Find k for which Arnaldo wins a 2020x2020 coloring board game*
 
 > Let $k$ be a positive integer. Arnaldo and Bernaldo play a game on a $2020 \times 2020$ board. Initially all cells of the board are empty. A move consists of choosing an empty cell and placing either a blue or a red token on it. Bernaldo wins if at any moment there exist $k$ consecutive cells in the same row or column all filled with tokens of the same color. Arnaldo goes first, and from then on the players alternate. Arnaldo wins if at some point the entire board is filled without Bernaldo winning.
 > 

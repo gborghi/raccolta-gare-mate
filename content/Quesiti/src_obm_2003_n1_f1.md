@@ -36,7 +36,7 @@ level: OBM Nível 1
 
 > Undici cubi unitari, tutti dello stesso spigolo, sono incollati come in figura. Il minimo numero di cubi unitari, uguali a quelli già usati, da aggiungere al solido formato dagli undici cubi per ottenere un cubo è:
 >
-> (A) 48 \quad (B) 49 \quad (C) 52 \quad (D) 53 \quad (E) 56
+> (A) 48 (B) 49 (C) 52 (D) 53 (E) 56
 
 ![[src_obm_2003_n1_f1__Q01.png]]
 
@@ -415,7 +415,7 @@ $$\begin{array}{|c|c|c|}
 
 > Si scrivano le cifre da 0 a 9 nei cerchi a lato, in modo che crescano in senso antiorario. Poi si sottragga 1 a ogni numero dispari e si aggiunga 1 a ogni numero pari. Scegliendo tre cerchi consecutivi, la massima somma che si può ottenere è:
 >
-> (A) 19 \quad (B) 21 \quad (C) 23 \quad (D) 24 \quad (E) 25
+> (A) 19 (B) 21 (C) 23 (D) 24 (E) 25
 
 ![[src_obm_2003_n1_f1__Q06.png]]
 
@@ -477,7 +477,11 @@ $$\begin{array}{|c|c|c|}
 
 > Il rettangolo in figura è diviso in 7 quadrati. Se l'area del quadrato più piccolo è 1, l'area del rettangolo è:
 >
-> (A) 42 \quad (B) 44 \quad (C) 45 \quad (D) 48 \quad (E) 49
+> - **(A)** $42$
+> - **(B)** $44$
+> - **(C)** $45$
+> - **(D)** $48$
+> - **(E)** $49$
 
 ![[src_obm_2003_n1_f1__Q07.png]]
 
@@ -719,7 +723,7 @@ $$\begin{array}{|c|c|c|}
 >
 > In quanti modi distinti si possono colorare di nero o di bianco le caselle di una tabella $2 \times 2$ in modo che due tabelle non coincidano per rotazione?
 >
-> (A) 4 \quad (B) 5 \quad (C) 6 \quad (D) 7 \quad (E) 8
+> (A) 4 (B) 5 (C) 6 (D) 7 (E) 8
 
 ![[src_obm_2003_n1_f1__Q11.png]]
 
@@ -783,7 +787,11 @@ $$\begin{array}{|c|c|c|}
 
 > A un banchetto tipico ogni piatto di riso è condiviso da 2 persone, ogni piatto di carne da 4 e ogni piatto di dolce da 5. Sono stati usati esattamente 77 piatti e ogni portata è stata servita a tutti. Quante persone c'erano al banchetto?
 >
-> (A) 20 \quad (B) 30 \quad (C) 45 \quad (D) 60 \quad (E) 75
+> - **(A)** $20$
+> - **(B)** $30$
+> - **(C)** $45$
+> - **(D)** $60$
+> - **(E)** $75$
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei numeri]]
 **Metodo:** [[method_casework|Analisi per casi]]
@@ -971,7 +979,7 @@ $$\begin{array}{|c|c|c|}
 
 > Un trofeo è fatto di cinque scatole cubiche di lato 10 cm, 20 cm, 30 cm, 40 cm e 50 cm, impilate l'una sull'altra. Il cubo più grande sta in basso, e ogni cubo più piccolo è centrato sulla faccia superiore di quello sotto. Così ogni cubo è saldato a quello di lato maggiore di 10 cm che sta subito sotto. Tutta la superficie esterna del trofeo va coperta con un certo rivestimento. Quanti metri quadrati di rivestimento servono?
 >
-> (A) 1.5 \quad (B) 2.5 \quad (C) 2.7 \quad (D) 2.75 \quad (E) 3
+> (A) 1.5 (B) 2.5 (C) 2.7 (D) 2.75 (E) 3
 
 ![[src_obm_2003_n1_f1__Q15.png]]
 
@@ -1106,7 +1114,7 @@ $$\begin{array}{|c|c|c|}
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Maior número obtível a partir do diagrama em árvore da calculadora com as teclas A e B*
+*Largest number obtainable from calculator tree diagram with keys A and B*
 
 > A certain machine has a display showing a positive integer $x$ and two keys A and B. When key A is pressed, the number on the display is replaced by $2x + 1$. When key B is pressed, the number on the display is replaced by $x - 1$. If the display initially shows 5 and we press key A (the number becomes $2 \times 5 + 1 = 11$), then pressing key B replaces it by $x - 1$. The tree diagram of results that can be obtained is shown in the figure. The largest number of two digits that can be obtained is:
 > 
@@ -1268,7 +1276,7 @@ $$\begin{array}{|c|c|c|c|}
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Quantas células Camila marcou no jogo de tabuleiro com Lara?*
+*How many cells did Camila mark in the board game with Lara*
 
 > Camila and Lara are playing a game on a $4 \times 4$ board. Camila marks some cells of the board and tells Lara the number of marked cells in the neighbourhood (sharing a side or vertex, i.e., an edge or corner) of each cell. In this game, two distinct cells are considered neighbours if they share a side or a corner. Lara must find out which cells were marked by Camila. After marking some cells, Camila passes the following board to Lara:
 > 

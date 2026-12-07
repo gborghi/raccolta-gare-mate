@@ -995,6 +995,44 @@ level: kangourou
 
 
 
+<span class="atom-split" id="q18 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q18 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 18" data-tags="topic_geometria_piana,skill_ragionamento_geometrico"></span>
+
+*Lunghezza del contorno della figura con tre cerchi*
+
+![[src_kangourou_2019_junior_marzo__prob18.png]]
+
+```tikz
+\begin{document}
+\begin{tikzpicture}[scale=1.5]
+  \draw (-1,0) circle (1);
+  \draw[dashed] (0,0) circle (1);
+  \draw (1,0) circle (1);
+  \fill (-1,0) circle (2pt);
+  \fill (0,0) circle (2pt);
+  \fill (1,0) circle (2pt);
+\end{tikzpicture}
+\end{document}
+```
+
+> La figura che ti mostriamo è ottenuta sovrapponendo 
+> parzialmente tre cerchi tutti di raggio un centimetro. I 
+> loro tre centri sono allineati e la circonferenza di quello 
+> mediano passa per i centri degli altri due. Quanti centi­
+> metri misura la linea di contorno della figura?
+> A) 10π / 3	
+> B) 5π / 3	
+> C) 2π / √3	
+> D) 2π√3		
+> E) 4π
+
+**Topic:** [[topic_geometria_piana|Geometria piana]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
+**Area:** [[Geometria]]
+**Risposta:** A
+**Fonte:** [apri PDF p.3](https://drive.google.com/file/d/1PtmAtUdOuvdwBrjfK7n2zqybGJv4FQB6/view)
+
+
+
 <span class="atom-split" id="q19" data-atom="q19" data-title="Quesito 19" data-tags="topic_aritmetica,topic_combinatoria,method_conteggio,method_estremalita,skill_conteggio_sistematico,skill_manipolazione_algebrica"></span>
 
 <div class="qlang-switch" data-default="it"></div>

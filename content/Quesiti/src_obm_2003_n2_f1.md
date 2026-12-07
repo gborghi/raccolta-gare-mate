@@ -36,7 +36,11 @@ level: OBM Nível 2
 
 > Il rettangolo nella figura qui sotto è diviso in 7 quadrati. Se l'area del quadrato più piccolo è 1, l'area del rettangolo è:
 >
-> (A) 42 \quad (B) 44 \quad (C) 45 \quad (D) 48 \quad (E) 49
+> - **(A)** $42$
+> - **(B)** $44$
+> - **(C)** $45$
+> - **(D)** $48$
+> - **(E)** $49$
 
 ![[src_obm_2003_n2_f1__Q01.png]]
 
@@ -216,7 +220,7 @@ level: OBM Nível 2
 >
 > Se il display mostra 5 e si premono i tasti A e B (in qualsiasi ordine e un qualsiasi numero di volte), il più grande numero di due cifre che si può ottenere è:
 >
-> (A) 85 \quad (B) 87 \quad (C) 92 \quad (D) 95 \quad (E) 96
+> (A) 85 (B) 87 (C) 92 (D) 95 (E) 96
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_funzionali|Equazioni funzionali / successioni]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_backward|Ragionamento all'indietro]]
@@ -434,7 +438,7 @@ $$\begin{array}{|c|c|c|}\hline & 14 & x \\ \hline 26 & & 13 \\ \hline & & \\\hli
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Pirâmide semelhante ao triângulo de Pascal, com a fileira de baixo 3,5,x,6 e o topo 42; ache x*
+*Pascal-triangle-like pyramid with bottom row 3,5,x,6 and top 42; find x*
 
 > In the figure, the number 42 is obtained as the top of a pyramid in which each number (except those in the bottom row) equals the sum of the two numbers directly below it. The bottom row is $3,\ 5,\ x,\ 6$. What is the value of $x$?
 > 
@@ -552,7 +556,7 @@ $$\begin{array}{|c|c|c|}\hline & 14 & x \\ \hline 26 & & 13 \\ \hline & & \\\hli
 
 > I numeri $a$, $b$, $c$ sono naturali consecutivi in ordine crescente (dunque $b = a+1$, $c = a+2$). Allora il valore di $c^2 - ab$ è uguale a:
 >
-> (A) 0 \quad (B) 1 \quad (C) $2a + b$ \quad (D) $2a + c$ \quad (E) $2b + c$
+> (A) 0 (B) 1 (C) $2a + b$ (D) $2a + c$ (E) $2b + c$
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei numeri]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -613,7 +617,11 @@ $$\begin{array}{|c|c|c|}\hline & 14 & x \\ \hline 26 & & 13 \\ \hline & & \\\hli
 >
 > Il termine di posto $2003$ è:
 >
-> (A) 1 \quad (B) 2 \quad (C) 3 \quad (D) 4 \quad (E) 5
+> - **(A)** $1$
+> - **(B)** $2$
+> - **(C)** $3$
+> - **(D)** $4$
+> - **(E)** $5$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei numeri]], [[topic_algebra|Algebra]], [[topic_funzionali|Equazioni funzionali / successioni]]
 **Metodo:** [[method_congruenze|Congruenze]]
@@ -797,7 +805,7 @@ $$\begin{array}{|c|c|c|}\hline & 14 & x \\ \hline 26 & & 13 \\ \hline & & \\\hli
 
 > Un mazzo di domino con doppio massimo 8 (tutte le tessere $[i,j]$ con $0 \le i \le j \le 8$) ha in tutto 45 tessere. Il valore di faccia che compare sul maggior numero di tessere, su quante tessere compare?
 >
-> (A) 34 \quad (B) 36 \quad (C) 42 \quad (D) 55 \quad (E) 45
+> (A) 34 (B) 36 (C) 42 (D) 55 (E) 45
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei numeri]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_simmetria|Sfruttamento della simmetria]]
@@ -1126,7 +1134,7 @@ $$\frac{2^{2003} \cdot 9^{1001}}{4^{1001} \cdot 3^{2003}} + \frac{2^{2002} \cdot
 >
 > è:
 >
-> (A) $\dfrac{1}{3}$ \quad (B) $\dfrac{2}{3}$ \quad (C) $1$ \quad (D) $\dfrac{4}{3}$ \quad (E) $2$
+> (A) $\dfrac{1}{3}$ (B) $\dfrac{2}{3}$ (C) $1$ (D) $\dfrac{4}{3}$ (E) $2$
 
 **Risposta:** C
 
@@ -1185,7 +1193,11 @@ $$\frac{2^{2003} \cdot 9^{1001}}{4^{1001} \cdot 3^{2003}} + \frac{2^{2002} \cdot
 
 > Si considerino i numeri $X = 2^{300}$, $Y = 11^{100}$ e $Z = 5^{400}$. Individuare l'ordinamento corretto:
 >
-> (A) $X < Z < Y$ \quad (B) $Y < X < Z$ \quad (C) $X < Y < Z$ \quad (D) $Z < X < Y$ \quad (E) $Z < Y < X$
+> - **(A)** $X < Z < Y$
+> - **(B)** $Y < X < Z$
+> - **(C)** $Y < Z < X$
+> - **(D)** $Z < X < Y$
+> - **(E)** $Z < Y < X$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei numeri]], [[topic_algebra|Algebra]], [[topic_disuguaglianze|Disuguaglianze]]
 **Metodo:** [[method_disuguaglianze|Disuguaglianze]]
@@ -1382,7 +1394,7 @@ $$\begin{array}{|c|c|c|c|}\hline 1 & 2 & 1 & 1 \\\hline 0 & 2 & 1 & 2 \\\hline 2
 
 > Si dividano i numeri $2, 3, 5, 7, 11, 13$ e $17$ in due gruppi non vuoti in modo che il prodotto $A$ di un gruppo e il prodotto $B$ dell'altro soddisfino $A - B = 1$. Qual è la somma delle cifre di $A$?
 >
-> (A) 10 \quad (B) 11 \quad (C) 13 \quad (D) 14 \quad (E) 15
+> (A) 10 (B) 11 (C) 13 (D) 14 (E) 15
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei numeri]], [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_fattorizzazione|Fattorizzazione]]
@@ -1438,7 +1450,7 @@ $$\begin{array}{|c|c|c|c|}\hline 1 & 2 & 1 & 1 \\\hline 0 & 2 & 1 & 2 \\\hline 2
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Procura-se o número máximo de perguntas no meio do intervalo para encontrar um ímpar menor que 100.*
+*Si cerca il massimo numero di domande a metà intervallo per trovare un dispari sotto 100*
 
 > Carlinhos pensa un intero positivo dispari minore di 100. Pedrinho indovina così: a ogni passo sceglie il valore di mezzo dell'intervallo rimasto e chiede se il numero di Carlinhos è maggiore o minore di quel valore. Pedrinho sceglie sempre il mezzo tra i dispari rimasti. Qual è il massimo numero di domande che gli servono per essere sicuro di trovare il numero?
 >

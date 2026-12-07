@@ -256,7 +256,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Pontos no torneio de futebol: prove/encontre as vitórias mínimas e as restrições de pontuação*
+*Football tournament points: prove/find min victories and score constraints*
 
 > Eight football teams play a tournament in which each team plays exactly once against each of the other teams. Each win is worth $3$ points, each loss is worth $0$ points, and in case of a draw, each team earns $1$ point.
 > 
@@ -329,7 +329,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Números do partido de 2022: divididos em metades cujo produto é igual ao original*
+*2022-partido numbers: split into halves whose product equals original*
 
 > A positive integer $N$ is called *2022-partido* if it has the following properties:
 > 

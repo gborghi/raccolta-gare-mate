@@ -230,7 +230,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Determine f(1998) para uma função que satisfaz uma equação funcional dada.*
+*Find f(1998) for a function satisfying a given functional equation*
 
 > Let $f: \mathbb{N} \to \mathbb{R}$ be a function such that $f(1) = 999$ and
 > $$f(1) + f(2) + \cdots + f(n) = n^2 f(n)$$

@@ -140,7 +140,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Rectangle avec des ceviennes ; montrer que a+b=c pour les aires des quatre régions*
+*Rectangle with cevians; show a+b=c for areas of four regions*
 
 > Let $ABCD$ be a rectangle. Let $P$ be a point on segment $[AB]$, and $Q$ a point on segment $[BC]$. The segments $[AQ]$ and $[DP]$ intersect at $X$; the segments $[AQ]$ and $[CP]$ intersect at $Y$; the segments $[DP]$ and $[CP]$ intersect at $Z$. Let $a$, $b$, $c$ be the areas of triangle $APX$, of quadrilateral $BPYQ$, and of triangle $CQZ$ of the quadrilateral $DXYZ$, respectively.
 > 
@@ -388,7 +388,7 @@ Se il pavimento x^2) = pavimento x^2, mostrare il pavimento x^2), il pavimento x
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Grille bleue/rouge de m x n ; maximiser le nombre de lignes ayant une majorité bleue plus le nombre de colonnes ayant une majorité rouge*
+*m x n blue/red grid; maximize rows with blue majority plus columns with red majority*
 
 > Let $m$ and $n$ be integers with $m \geq 3$. In an $m \times n$ grid, each unit square is colored blue or red. Let $A$ be the number of rows in which the blue squares are in the majority, and $B$ the number of columns in which the red squares are in the majority.
 > 

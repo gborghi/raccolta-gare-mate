@@ -254,6 +254,21 @@ level: Gara a Squadre
 
 
 
+<span class="atom-split" id="q07 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q07 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 7" data-tags="topic_aritmetica,topic_algebra,method_backward,skill_manipolazione_algebrica,skill_lettura_attenta"></span>
+
+*Numero di patate portate inizialmente dal viaggiatore*
+
+> Tre viaggiatori, sfamati, arrivano finalmente in un posto di ristoro e chiedono un piatto di patate. Quando l'oste gliele porta, li trova però addormentati. Lascia allora il piatto sul tavolo. Uno dei tre viaggiatori si sveglia e mangia un terzo delle patate; poi si riaddormenta. A questo punto si sveglia un secondo viaggiatore, mangia un terzo delle patate che rimangono nel piatto e poi anche lui si riaddormenta. Poco dopo si sveglia il terzo viaggiatore che, ignorando che i suoi compagni d'avventura si sono già serviti, mangia un terzo delle patate che sono rimaste nel piatto. Quando l'oste viene a ritirare il piatto, trova che vi sono ancora 8 patate. Quante patate aveva portato inizialmente?
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
+**Metodo:** [[method_backward|Backward]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]]
+**Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
+**Risposta:** 27
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1csoOdxkAD8Fd4QvzRpEPzVVVOCkJ8l1C/view)
+
+
+
 <span class="atom-split" id="q08" data-atom="q08" data-title="Quesito 8" data-tags="topic_geometria_piana,topic_disuguaglianze,method_estremalita,method_coordinate,method_disuguaglianze,skill_ragionamento_geometrico,skill_manipolazione_algebrica"></span>
 
 <div class="qlang-switch" data-default="it"></div>

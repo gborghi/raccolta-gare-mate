@@ -285,7 +285,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Problème de Dirichlet discret sur un graphe connexe : attribuer des nombres réels aux points bleus de sorte que chacun soit égal à la moyenne de ses voisins, avec des valeurs données aux points jaunes ; existence (itération monotone) et unicité de la solution.*
+*Discrete Dirichlet problem on a connected graph: assign reals to blue points so each equals the average of its neighbors, with given values at yellow points; existence (monotone iteration) and uniqueness of the solution.*
 
 > Problem 2: A so discreet Mr. Dirichlet.
 > 

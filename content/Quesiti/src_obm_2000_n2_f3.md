@@ -46,7 +46,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Três dados idênticos colados sobre uma mesa; determine a soma das três faces em contato com a mesa.*
+*Three identical glued dice on a table; find the sum of the three faces in contact with the table.*
 
 > Paulo has three common identical dice, on which the sum of the numbers on two opposite faces is always equal to $7$. He glues the dice together so that each pair of glued faces shows the same number, and then places them on a non-transparent table, as the figure indicates. The sum of the numbers on all eleven visible faces is $36$. What is the sum of the numbers on the three faces that are in contact with the table?
 
@@ -96,7 +96,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Dois baralhos com 50 cartas de dupla face cada, exibindo os números de 1 a 100; mostre que todas as 100 cartas podem ser dispostas de modo que as faces voltadas para cima mostrem todos os números de 1 a 100.*
+*Two decks of 50 double-sided cards each showing 1-100; show all 100 cards can be placed so the up faces show every number from 1 to 100.*
 
 > Isabel has two decks, each with $50$ cards. On each of the decks are written the numbers from $1$ to $100$ (on each card two numbers are written, one on each face of the card). Due to a manufacturing defect, the distribution of the numbers on the cards is not the same in the two decks (for example, in one of the decks the $1$ appears on the same card as the $2$; in the other, the $1$ appears with the $76$). Show how Isabel should proceed so that, when placing the $100$ cards on a table, the faces turned upward show all the numbers from $1$ to $100$.
 
@@ -153,7 +153,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trisseção de um ângulo por dobradura de papel; prove que as retas AA' e AB' dividem o ângulo alfa em três partes iguais.*
+*Paper-folding trisection of an angle; prove lines AA' and AB' divide angle alpha into three equal parts.*
 
 > On a sheet of paper a line $r$ passes through the corner $A$ of the sheet and forms an angle $\alpha$ with the horizontal border, as in figure 1. To divide this angle $\alpha$ into three equal parts, we carry out the following constructions:
 > a) initially, we mark two points $B$ and $C$ on the vertical border so that $AB = BC$; through the point $B$ we draw the line $s$ parallel to the border (figure 2);
@@ -205,7 +205,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Decida se duas potências distintas de 2, com o mesmo número de dígitos, podem ser rearranjos dos dígitos uma da outra.*
+*Decide whether two distinct powers of 2 with the same number of digits can be digit-rearrangements of each other.*
 
 > Is it possible to find two powers of $2$, distinct and with the same number of digits, such that one can be obtained through a rearrangement of the digits of the other?
 

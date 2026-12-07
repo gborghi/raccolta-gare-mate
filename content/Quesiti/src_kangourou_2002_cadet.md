@@ -257,22 +257,11 @@ level: kangourou
 
 > Look at the figure. K, L, M, N are the midpoints of the rectangle ABCD; likewise O, P, R, S are the midpoints of the sides of the quadrilateral KLMN. What fraction of the area of the rectangle ABCD is shaded?
 >
-> A.
-> 5
-> 3
-> B.
-> 3
-> 2
-> C.
-> 6
-> 5
-> D.
-> 4
-> 3
-> E.
-> 7
-> 5
-> .
+> A. $\frac{3}{5}$
+> B. $\frac{2}{3}$
+> C. $\frac{5}{6}$
+> D. $\frac{3}{4}$
+> E. $\frac{5}{7}$
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Method:** [[method_coordinate|Coordinate method]]

@@ -46,6 +46,7 @@ level: Concours Général
 **Metodo:** [[method_estremalita|Principio di estremalita]], [[method_invarianti|Invarianti / monovarianti]]
 **Abilita:** [[skill_lettura_attenta|Lettura attenta del testo]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_astrazione|Astrazione / generalizzazione]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** **1** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -63,6 +64,7 @@ level: Concours Général
 **Metodo:** [[method_estremalita|Extremal principle]], [[method_invarianti|Invariants / monovariants]]
 **Abilita:** [[skill_lettura_attenta|Careful reading of the text]], [[skill_conteggio_sistematico|Systematic counting]], [[skill_astrazione|Abstraction / generalisation]], [[skill_riconoscimento_pattern|Pattern recognition]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Answer:** **1** · *deduced answer, not official*
 
 
 
@@ -102,7 +104,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Maximiser le volume d'un cylindre droit inscrit dans une capsule formée d'une sphère et d'un cône partageant le même axe.*
+*Maximize the volume of a right cylinder inscribed in a capsule formed by a sphere and a cone sharing the same axis*
 
 > A space capsule has the shape of the solid of revolution bounded by a sphere of center $O$ and radius $R$, and a cone with apex $O$ which meets this sphere along a circle of radius $r$.
 > 
@@ -148,6 +150,7 @@ level: Concours Général
 **Metodo:** [[method_estremalita|Principio di estremalita]], [[method_trigonometria|Tecniche trigonometriche]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_stima|Stima e approssimazione]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria]]
+**Risposta:** **√3** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -163,6 +166,7 @@ level: Concours Général
 **Metodo:** [[method_estremalita|Extremal principle]], [[method_trigonometria|Trigonometric techniques]]
 **Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]], [[skill_stima|Estimation and approximation]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
 **Area:** [[Geometria|Geometry]]
+**Answer:** **√3** · *deduced answer, not official*
 
 
 
@@ -277,7 +281,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Pour un angle orienté alpha fixé, déterminer le lieu géométrique Gamma des points C qui voient AB sous cet angle, montrer que le centre de gravité G et le centre du cercle inscrit I décrivent des arcs, puis choisir C de manière à minimiser GI et à maximiser cette valeur minimale par rapport à alpha.*
+*For a fixed oriented angle alpha, find the locus Gamma of point C seeing AB under that angle, show the centroid G and incenter I describe arcs, then choose C minimizing GI and maximize that minimum over alpha*
 
 > In the plane, let $A$ and $B$ be two distinct points. For every point $C$ exterior to the line $(AB)$, denote by $G$ the isobarycenter (centroid) of triangle $ABC$ and by $I$ the center of its inscribed circle.
 > \textbf{1.} Let $\alpha$ be a real number such that $0 < \alpha < \pi$. What is the set $\Gamma$ of points $C$ such that

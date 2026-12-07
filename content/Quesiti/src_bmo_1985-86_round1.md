@@ -73,6 +73,7 @@ level: BMO Round 1
 **Metodo:** [[method_coordinate|Coordinate]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria|Geometria]]
+**Risposta:** **2\sqrt{r_1 r_2}** · *risposta dedotta, non ufficiale*
 
 
 

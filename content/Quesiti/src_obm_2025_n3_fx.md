@@ -63,7 +63,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre um número inteiro positivo n e 2n números reais não negativos com três propriedades*
+*Find positive integer n and 2n non-negative reals with three properties*
 
 > Prove that there exists a positive integer $n$ and $2n$ non-negative real numbers
 > $$0 \le a_1 \le a_2 \le \cdots \le a_n \quad \text{and} \quad 0 \le b_1 \le b_2 \le \cdots \le b_n$$
@@ -175,7 +175,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sequência infinita de inteiros positivos com a condição de que a diferença mínima seja uma potência de 2025; prove que é sobrejetiva sobre os inteiros positivos.*
+*Infinite sequence of positive integers with min-difference power-of-2025 condition; prove surjective onto positives*
 
 > Let $(a_k)_{k \ge 1}$ be an infinite sequence of positive integers such that:
 > 
@@ -235,7 +235,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre todos os inteiros positivos k tais que f(n)=nk tenha uma solução n inteira positiva.*
+*Find all positive integers k such that f(n)=nk has a positive integer solution n*
 
 > For every positive integer $n$, define
 > $$f(n) = \lfloor \sqrt{1} \rfloor + \lfloor \sqrt{2} \rfloor + \cdots + \lfloor \sqrt{n} \rfloor.$$
@@ -342,7 +342,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Quadrilátero convexo ABCD com condição angular; particionar a família de retas tangentes em 8 conjuntos concorrentes/paralelos*
+*Convex quadrilateral ABCD with angle condition; partition family of tangent lines into 8 concurrent/parallel sets*
 
 > Let $ABCD$ be a convex quadrilateral satisfying $90^\circ > \angle ABC > \angle CDA > \angle DAB$. Let $\mathcal{R}$ be the set of all lines $\ell$ such that there exists a circle tangent to the four reflections of $\ell$ across the four sides of the quadrilateral $ABCD$. Prove that $\mathcal{R}$ can be partitioned into $8$ groups so that the lines of each group are all concurrent or all parallel.
 

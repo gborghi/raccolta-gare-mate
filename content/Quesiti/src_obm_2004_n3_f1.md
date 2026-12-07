@@ -126,7 +126,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Comprimento EF de dois pontos sobre um semicírculo cujas projeções sobre o diâmetro estão a distâncias 1 e 8 de A.*
+*Length EF of two points on a semicircle whose feet on the diameter are at distances 1 and 8 from A.*
 
 > Let $AB$ be a segment of length 26, and let $C$ and $D$ be points on the segment $AB$ such that $AC=1$ and $AD=8$. Let $E$ and $F$ be points on a semicircle of diameter $AB$, with $EC$ and $FD$ perpendicular to $AB$. How much is $EF$?
 > 
@@ -240,7 +240,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Número de divisores da soma dos seis números de três algarismos formados a partir de três algarismos distintos e não nulos.*
+*Number of divisors of the sum of the six three-digit numbers formed from three distinct nonzero digits.*
 
 > Esmeralda, very attentive, took three distinct (nonzero) digits $a$, $b$ and $c$ and, with them, it is possible to form 6 distinct three-digit numbers, all with distinct digits. How many are the divisors of the sum of these 6 numbers?
 > 
@@ -299,7 +299,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Auto-referencial: o produto dos números nas alternativas incorretas é um cubo perfeito.*
+*Self-referential: the product of the numbers in the incorrect alternatives is a perfect cube.*
 
 > The product of the numbers that appear in the incorrect alternatives of this question is a perfect cube. Mark the correct alternative.
 > 
@@ -838,7 +838,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre n a partir da fatoração em primos de n!.*
+*Find n from the prime factorization of n!.*
 
 > For a positive integer $n$, we define $n!$ (read "$n$ factorial") as the product of all positive integers less than or equal to $n$. For example, $5!=1\cdot 2\cdot 3\cdot 4\cdot 5$. If $n!=2^{15}\cdot 3^6\cdot 5^3\cdot 7^2\cdot 11\cdot 13$, then $n$ equals
 > 
@@ -1263,7 +1263,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Média da turma mais baixa e mais alta possíveis, dadas as médias das 10 piores (3) e das 10 melhores (9) de 30 notas.*
+*Smallest and largest possible class average given means of the 10 worst (3) and 10 best (9) of 30 grades.*
 
 > In a test for a class of 30 students, the arithmetic mean of the 10 worst grades is 3 and the arithmetic mean of the 10 best grades is 9. The smallest possible value and the largest possible value for the arithmetic mean of the grades of the class are, respectively:
 > 
@@ -1338,7 +1338,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Quebra-cabeça lógico: determine qual caixa contém a moeda com base nas pistas posicionais da esquerda e da direita.*
+*Logic puzzle: determine which box holds the coin from left/right positional clues.*
 
 > On a table there are three boxes, each one with an object of a different colour: a coin, a paperclip and a rubber band. We know that:
 > 
@@ -1522,7 +1522,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Número de inteiros positivos n que podem ser pesados em uma única pesagem numa balança de dois pratos, com pesos de 1, 3 e 10 kg colocados em qualquer um dos pratos.*
+*Number of positive integers n that can be weighed in one weighing on a two-pan balance with 1, 3, 10 kg weights placed on either pan.*
 
 > A market vendor sells potatoes and, to weigh, uses a two-pan balance, a 1 kg weight, a 3 kg weight and a 10 kg weight. Consider the following statement: "This vendor can weigh (in a single weighing) $n$ kilograms of potatoes". How many positive values of $n$ make this statement true, supposing he may place the weights on both pans?
 > 

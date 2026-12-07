@@ -88,7 +88,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Número mínimo de operações para marcar o inteiro n na reta real, partindo de 0 e 1*
+*Minimum operations to mark integer n on real line starting from 0 and 1*
 
 > We are given the real line with only the points $0$ and $1$ marked. We may perform the following operation as many times as we wish: choose two already-marked points $a$ and $b$, and mark the reflection of $a$ across $b$. Let $f(n)$ be the minimum number of operations needed to mark the real number $n$ (which is the number at distance $|n|$ from $0$, to the right of $0$ if $n > 0$ and to the left of $0$ if $n < 0$). For example, $f(0) = f(1) = 0$ and $f(-1) = f(2) = 1$. Find $f(n)$.
 
@@ -186,7 +186,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Para todo m positivo, existe n_m tal que a soma unitária das potências n-ésimas dos inversos vale.*
+*For every positive m there exists n_m so unit sum of n-th powers of reciprocals holds*
 
 > Prove that for every positive integer $m$, there exists a positive integer $n_m$ such that for every positive integer $n \ge n_m$, there exist positive integers (not necessarily distinct) $a_1, a_2, \ldots, a_n$ such that
 > $$\frac{1}{a_1^n} + \frac{1}{a_2^n} + \cdots + \frac{1}{a_n^n} = 1.$$
@@ -240,7 +240,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Particione os inteiros positivos em dois ou três subconjuntos com limites de razão*
+*Partition positive integers into two or three subsets with ratio bounds*
 
 > (a) Prove that given constants $a, b$ with $1 < a < 2 < b$, there is no partition of the set of positive integers into two subsets $A_0, A_1$ such that: if $j \in \{0,1\}$ and $m, n$ belong to $A_j$, then $n/m < a$ or $n/m > b$.
 > 

@@ -381,7 +381,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Quatrième partie : construction 3D de triangles pseudo-rectangles donnant la surface x^2+y^2=z^2+1, et points entiers sur celle-ci.*
+*Quatrieme partie: 3D construction of pseudo-rectangle triangles giving the surface x^2+y^2=z^2+1, and integer points on it.*
 
 > This part takes place in space referred to a direct orthonormal frame $(O;\vec{u},\vec{v},\vec{w})$ associated with coordinates $(x,y,z)$.
 > 

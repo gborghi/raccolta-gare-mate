@@ -174,7 +174,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os números compostos no conjunto {1, 101, 1001, ..., 1000000000001}*
+*Count composite numbers in the set {1, 101, 1001, ..., 1000000000001}*
 
 > In the set $\{1,\ 101,\ 1001,\ \ldots,\ 1\,000\,000\,000\,001\}$ each element is a number formed by the digit $1$ at the extremities and digits $0$ between them. Some of these elements are prime numbers and others are composite. About the quantity of composite numbers we can state that:
 > 
@@ -526,7 +526,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Retângulo com lados inteiros distintos cujo perímetro é igual à área (anulado)*
+*Rectangle with distinct integer sides whose perimeter equals area (annulled)*
 
 > The measures of the sides of a rectangle are distinct integers. The lengths of these sides, such that the perimeter and the area of the rectangle are expressed by the same number, are:
 > 
@@ -644,7 +644,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Menor n>1 tal que P_n coincida com P_1 para arcos de 35 graus em uma circunferência*
+*Smallest n>1 such that P_n coincides with P_1 for 35-degree arcs on a circle*
 
 > The points $P_1, P_2, P_3, \ldots$ are, in this order, on a circle and are such that the arc joining each point to the next measures $35^\circ$. The smallest value of $n > 1$ such that $P_n$ coincides with $P_1$ is:
 > 
@@ -711,7 +711,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Qual afirmação é verdadeira para um tabuleiro de 6 linhas e 9 colunas com 32 células ocupadas?*
+*Which statement is true for a 6-row 9-column board with 32 occupied cells*
 
 > On a rectangular board with $6$ rows and $9$ columns, $32$ cells are occupied. We can state that:
 >
@@ -1187,7 +1187,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Qual figura é a rede de um cubo que mostra sua interseção com um plano?*
+*Which figure is the net of a cube showing its intersection with a plane*
 
 > Only one of the following figures represents the net (planification) of a cube on which its intersection with a plane is highlighted. Which one?
 
@@ -1386,7 +1386,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Ladrilhos brancos necessários quando 80 ladrilhos pretos são usados na sequência do mosaico*
+*White tiles needed when 80 black tiles are used in the mosaic sequence*
 
 > With white and black square tiles, all of the same size, the following mosaics are built. The rule for building these mosaics is the following: initially we form a square with $1$ white tile surrounded by black tiles; next, another square, with $4$ white tiles, also surrounded by black tiles; and so on successively. With $80$ black tiles, how many white tiles will be needed to make a sequence of mosaics like this one?
 > 

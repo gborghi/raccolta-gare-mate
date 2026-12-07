@@ -327,6 +327,20 @@ level: JMO Yosen
 
 
 
+<span class="atom-split" id="q10 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q10 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 10" data-tags="topic_aritmetica,topic_combinatoria,method_estremalita,method_conteggio,method_casework,skill_conteggio_sistematico,skill_manipolazione_algebrica,skill_riconoscimento_pattern"></span>
+
+*Count ordered triples of 3-digit numbers summing to 2005 with maximum digit-sum*
+
+> For a positive integer $n$, let $S(n)$ denote the sum of the digits of $n$. For example, $S(611) = 6 + 1 + 1 = 8$. Let $a, b, c$ be three-digit positive integers satisfying $a + b + c = 2005$. Let $M$ be the maximum possible value of $S(a) + S(b) + S(c)$. How many ordered triples $(a, b, c)$ achieve $S(a) + S(b) + S(c) = M$? (Triples that differ in the order of $a, b, c$ are counted as distinct.)
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
+**Metodo:** [[method_estremalita|Estremalità]], [[method_conteggio|Conteggio]], [[method_casework|Casework]]
+**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
+**Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1U0B4J7kz0GCuLgpT6xVC035HnhfXT4-8/view)
+
+
+
 <span class="atom-split" id="q11" data-atom="q11" data-title="Quesito 11" data-tags="topic_geometria_piana,topic_trigonometria,method_coordinate,method_trigonometria,method_estremalita,skill_ragionamento_geometrico,skill_manipolazione_algebrica,skill_stima"></span>
 
 <div class="qlang-switch" data-default="en"></div>

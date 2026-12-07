@@ -732,6 +732,21 @@ level: squadre
 
 
 
+<span class="atom-split" id="q21 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q21 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 21" data-tags="topic_probabilita,topic_combinatoria,method_conteggio,skill_conteggio_sistematico"></span>
+
+*Probabilita vittoria gioco doppia testa-croce*
+
+> Nelle bettole di Traal, si gioca il gioco della doppia testa-e-croce, con una moneta, tra due squadre di due giocatori. Un giocatore della prima squadra lancia la moneta: se esce croce, è eliminato dal gioco; se esce testa, non succede nulla. Ora, un giocatore dell'altra squadra lancia una moneta: se esce croce, è eliminato; se esce testa, elimina uno dei giocatori della prima squadra. Il gioco passa di nuovo alla prima squadra e si continua come dall'inizio. Perde la squadra che finisce prima i giocatori. Che probabilità ha la prima squadra di vincere? Si dia la risposta scrivendo le prime quattro cifre del risultato diverse da 0, 1 e 9, nell'ordine in cui compaiono. (Ad esempio, se il risultato fosse $\frac{5}{7} = 0.714285714\ldots$, si dovrebbe scrivere 7428.)
+
+**Topic:** [[topic_probabilita|Probabilita e statistica]], [[topic_combinatoria|Combinatoria]]
+**Metodo:** [[method_conteggio|Conteggio combinatorio]]
+**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]]
+**Area:** [[Combinatoria, Logica e Probabilita]]
+**Risposta:** 0.21875
+**Fonte:** [apri PDF p.4](https://drive.google.com/file/d/1VGtuMbYFZ06TTWn8tC1WdSSzjMeut787/view)
+
+
+
 <span class="atom-split" id="q22" data-atom="q22" data-title="Quesito 22" data-tags="topic_combinatoria,topic_aritmetica,method_casework,method_estremalita,method_cassetti,skill_conteggio_sistematico,skill_astrazione"></span>
 
 <div class="qlang-switch" data-default="it"></div>

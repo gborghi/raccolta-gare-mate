@@ -162,6 +162,21 @@ level: JJMO Yosen
 
 
 
+<span class="atom-split" id="q04 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q04 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 4" data-tags="topic_aritmetica,topic_combinatoria,method_casework,skill_casework_accurato,skill_conteggio_sistematico"></span>
+
+*Cards 1..12 split among A,B,C by sum of squares; find A's and B's cards*
+
+> There are cards labeled $1, 2, \ldots, 12$, one of each, $12$ cards in total. They are distributed to three people A, B, C, with $4$ cards each. For each person the sum of the squares of the numbers on their cards is computed: A's sum is $204$, B's sum is $211$, and C's sum is $235$. Determine the numbers on the cards distributed to A and to B.
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
+**Metodo:** [[method_casework|Casework]]
+**Abilita:** [[skill_casework_accurato|Casework accurato]], [[skill_conteggio_sistematico|Conteggio sistematico]]
+**Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
+**Risposta:** $A: \{2,6,8,10\},\ B: \{4,5,7,11\}$
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1BE-TTqjPF7agVmsyvYU0Cy1JWbvEYsDX/view)
+
+
+
 <span class="atom-split" id="q05" data-atom="q05" data-title="Quesito 5" data-tags="topic_geometria_piana,method_coordinate,method_trigonometria,method_simmetria,skill_ragionamento_geometrico,skill_manipolazione_algebrica"></span>
 
 <div class="qlang-switch" data-default="en"></div>

@@ -247,15 +247,12 @@ level: triennio
 
 *Ratio of the area of an interior triangle to the area of ABC*
 
-> On the three sides AB, BC and CA of a triangle ABC, take points L, M and N respectively such that AL = 1
-> 2BL, BM = 1
-> 2MC, CN = 1
-> 2NA. What is the ratio of the area of triangle LMN to the area of triangle ABC?
+> On the three sides AB, BC and CA of a triangle ABC, take points L, M and N respectively such that $AL = \frac{1}{2} BL$, $BM = \frac{1}{2} MC$, $CN = \frac{1}{2} NA$. What is the ratio of the area of triangle LMN to the area of triangle ABC?
 >
-> - **(A)** 1 4
-> - **(B)** 1 3
-> - **(C)** 5 12
-> - **(D)** 1 2
+> - **(A)** $\frac{1}{4}$
+> - **(B)** $\frac{1}{3}$
+> - **(C)** $\frac{5}{12}$
+> - **(D)** $\frac{1}{2}$
 > - **(E)** it depends on the particular triangle chosen.
 
 
@@ -658,15 +655,13 @@ level: triennio
 
 *Which number cannot be written as a/b + b/a*
 
-> Which of the following numbers cannot be written in the form a
-> b + b
-> a with a and b positive integers?
+> Which of the following numbers cannot be written in the form $\frac{a}{b}+\frac{b}{a}$ with $a$ and $b$ positive integers?
 >
-> - **(A)** 25 12
-> - **(B)** 10 3
-> - **(C)** 7 3
-> - **(D)** 17 4
-> - **(E)** 29 10.
+> - **(A)** $\frac{25}{12}$
+> - **(B)** $\frac{10}{3}$
+> - **(C)** $\frac{7}{3}$
+> - **(D)** $\frac{17}{4}$
+> - **(E)** $\frac{29}{10}$.
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / number theory]], [[topic_algebra|Algebra]]
@@ -821,11 +816,11 @@ level: triennio
 
 > The circles shown alongside have radii 2 and 1, and they touch internally at the point A. How far from O must the point P be so that the chords cut by the line through P perpendicular to OA have lengths one twice the other?
 >
-> - **(A)** 1 6
-> - **(B)** 1 3
-> - **(C)** 1 2
-> - **(D)** 2 3
-> - **(E)** 3 4. O b P A
+> - **(A)** $\frac{1}{6}$
+> - **(B)** $\frac{1}{3}$
+> - **(C)** $\frac{1}{2}$
+> - **(D)** $\frac{2}{3}$
+> - **(E)** $\frac{3}{4}$.
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]

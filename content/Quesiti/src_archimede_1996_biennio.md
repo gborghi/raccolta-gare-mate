@@ -795,11 +795,11 @@ level: biennio
 
 > Let ABC be an equilateral triangle, and let DEF be another equilateral triangle inscribed in it, with AB perpendicular to ED. The ratio of the area of ABC to the area of DEF is
 >
-> - **(A)** √ 3
-> - **(B)** 2
-> - **(C)** 5 2
-> - **(D)** 3
-> - **(E)** 3 √ 2.
+> - **(A)** $\sqrt{3}$
+> - **(B)** $2$
+> - **(C)** $\frac{5}{2}$
+> - **(D)** $3$
+> - **(E)** $3\sqrt{2}$.
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_simmetria|Using symmetry]]

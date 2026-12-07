@@ -181,16 +181,15 @@ level: triennio
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Value of the number 2101 + 293 over 286 + 278*
+*Value of $\frac{2^{101}+2^{93}}{2^{86}+2^{78}}$*
 
-> The number 2101 + 293
-> 286 + 278 is equal to:
+> The number $\frac{2^{101}+2^{93}}{2^{86}+2^{78}}$ is equal to:
 >
-> - **(A)** 27 · 5,
-> - **(B)** 213,
-> - **(C)** 213 · 3,
-> - **(D)** 215,
-> - **(E)** 215 · 17.
+> - **(A)** $2^{7}\cdot 5$,
+> - **(B)** $2^{13}$,
+> - **(C)** $2^{13}\cdot 3$,
+> - **(D)** $2^{15}$,
+> - **(E)** $2^{15}\cdot 17$.
 
 
 **Topic:** [[topic_algebra|Algebra]]

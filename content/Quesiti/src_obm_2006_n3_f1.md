@@ -166,7 +166,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Colônia de amebas começando amarela+vermelha; cada ameba se divide diariamente, cada filha, independentemente, mantém a cor ou fica vermelha com probabilidade 1/2; ache a probabilidade de haver exatamente uma ameba amarela após 2006 dias.*
+*Amoeba colony starting yellow+red; each amoeba divides daily, each daughter independently keeps color or becomes red w.p. 1/2; find probability of exactly one yellow after 2006 days.*
 
 > A colony of amoebas initially has one yellow amoeba and one red amoeba. Every day each amoeba divides into two identical amoebas. Each amoeba turns out the same color as its parent with probability $\frac{1}{2}$ and red with probability $\frac{1}{2}$. After 2006 days, what is the probability that the colony has exactly one yellow amoeba?
 > 
@@ -287,7 +287,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Dois reais distintos e não nulos a,b, com a-b=a/b; encontre um valor possível de a/b+1/b-ab.*
+*Two distinct nonzero reals a,b with a-b=a/b; find a possible value of a/b+1/b-ab.*
 
 > The two distinct real numbers $a$ and $b$ are nonzero and satisfy $a - b = \dfrac{a}{b}$. Indicate the alternative that shows one of the possible values of $\dfrac{a}{b} + \dfrac{1}{b} - ab$.
 > 
@@ -592,7 +592,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sequência de 9 números reais, primeiro 20, último 4, cada termo a partir do terceiro é a média aritmética de todos os anteriores; ache o segundo termo.*
+*Sequence of 9 reals, first 20, last 4, each term from the third on is the arithmetic mean of all previous ones; find the second term.*
 
 > A sequence has 9 real numbers, the first being 20 and the last being 4. Each term of the sequence, starting from the third, is the arithmetic mean of all the previous ones. What is the second term of the sequence?
 > 
@@ -711,7 +711,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Arnaldo tem quadrados azuis 2x2, amarelos 2x2 e verdes 3x3; monte um quadrado maior usando pelo menos três de cada tipo; minimize a contagem total.*
+*Arnaldo has blue 2x2, yellow 2x2, green 3x3 squares; assemble a larger square using at least three of each; minimize total count.*
 
 > Arnaldo has several squares of various colors: blue $2 \times 2$ squares, yellow $2 \times 2$ squares and green $3 \times 3$ squares. He wants to assemble a larger square so that at least three of each kind appear. What is the smallest number of squares he will be able to use?
 > 
@@ -776,7 +776,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*x, y racionais; dado que (x - y√2006)/(4 - y√2006) é racional, determine o produto xy.*
+*x,y rational; given (x - y√2006)/(4 - y√2006) is rational, determine product xy.*
 
 > Let $x$ and $y$ be rational numbers. Knowing that $\dfrac{x - y\sqrt{2006}}{4 - y\sqrt{2006}}$ is also a rational number, how much can the product $xy$ be?
 >
@@ -837,7 +837,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Cinco notas foram inseridas uma a uma, com a média acumulada sempre sendo um número inteiro; as notas são 71, 76, 80, 82, 91; descubra qual foi inserida por último.*
+*Five grades entered one by one with running average always an integer; grades 71,76,80,82,91; find which was entered last.*
 
 > Professor Piraldo applied a test to his five students and, after correcting them, entered the grades into an electronic spreadsheet that automatically computes the average as the grades are entered each time. He noticed that, as he entered the grades, the average computed by the spreadsheet was always an integer. The grades, in the order they were entered, were 71, 76, 80, 82 and 91, but not necessarily in this order. What was the last grade Piraldo entered?
 > 
@@ -957,7 +957,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*O inteiro positivo x é múltiplo de 2006, e sqrt(x) está entre 2005 e 2007; conte os valores possíveis de x.*
+*Positive integer x is a multiple of 2006 with sqrt(x) between 2005 and 2007; count possible x.*
 
 > The positive integer $x$ is a multiple of 2006 and $\sqrt{x}$ is between 2005 and 2007. What is the number of possible values of $x$?
 > 
@@ -1092,7 +1092,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Partindo de (2048,1024), operação (a,b)->((3a+b)/4,(a+3b)/4); entre os cinco pares listados, quais são alcançáveis.*
+*Starting from (2048,1024), operation (a,b)->((3a+b)/4,(a+3b)/4); among five listed pairs which are obtainable.*
 
 > Starting from the pair $(2048, 1024)$, we may apply, as many times as we wish, the operation that transforms the pair $(a, b)$ into the pair $\left(\dfrac{3a+b}{4}, \dfrac{a+3b}{4}\right)$; then, among the following pairs:
 >
@@ -1159,7 +1159,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Grade 13x17 numerada primeiro por linhas e depois renumerada por colunas; conte as células em que os dois números coincidem.*
+*13x17 grid numbered first by rows then re-numbered by columns; count cells where the two numbers coincide.*
 
 > In a rectangular grid of 13 rows and 17 columns we place numbers in each cell in the following way: first, we number the cells of the first row in increasing order, from left to right, with the numbers 1, 2, ..., 17; then we number the cells of the second row, also from left to right, in increasing order, with the numbers 18, 19, ..., 34, and we proceed analogously with the other rows, so that the numbers of the first column are, from top to bottom, 1, 18, 35, etc. After numbering all the cells, we redo the numbering, now by columns: we number the cells of the first column, from top to bottom, in increasing order, with the numbers 1, 2, ..., 13; then we number the cells of the second column, also from top to bottom, in increasing order, with the numbers 14, 15, ..., 26, and we proceed analogously with the other columns. In this way, each cell ends up with two numbers. In how many cells do the two numbers coincide?
 > 
@@ -1280,7 +1280,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sala quadrada de lado 4 m, totalmente revestida com tapetes iguais de 1 m por 2 m; conte o número de revestimentos (três são mostrados).*
+*Square room of side 4 m tiled completely with equal 1 m by 2 m rugs; count the number of tilings (three shown).*
 
 > The floor of a room has the shape of a square of side 4 m. In how many ways can we completely cover the room with equal rugs of dimensions 1 m by 2 m? We show below three ways to do it.
 > 
@@ -1341,7 +1341,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Pontos A, B no plano alfa, a uma distância de 8; conte as retas de alfa que estão a uma distância de 2 de A e a uma distância de 2 de B.*
+*Points A,B in plane alpha at distance 8; count lines of alpha at distance 2 from A and at distance 2 from B.*
 
 > Two points $A$ and $B$ of a plane $\alpha$ are at a distance of 8 units. How many lines of the plane $\alpha$ are at a distance of 2 units from $A$ and at a distance of 2 units from $B$?
 > 
@@ -1517,7 +1517,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*O cubo unitário é dividido em quatro regiões por dois planos (um passando pelos arestas AB e CD, o outro passando pelas arestas AE e DF); determine o(s) volume(s) da(s) maior(es) região(ões).*
+*Unit cube cut into four regions by two planes (one through edges AB,CD, other through AE,DF); find volume(s) of the largest region(s).*
 
 > A cube of edge 1 is cut into four regions by these two planes: one contains the edges $AB$ and $CD$, and the other contains the edges $AE$ and $DF$. What is (are) the volume(s) of the largest region(s)?
 > 

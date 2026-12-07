@@ -270,7 +270,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Problème de probabilités portant sur le nombre D_n de boules éliminées/restantes : étudier les probabilités p_j que la boule numéro j soit éliminée lors de la première sélection, la plus grande probabilité M_n, le résultat le plus probable au moyen de la propriété P_n (P(D_n=n)=M_n), ainsi qu'une chaîne d'inégalités P(D_n=k)<=P(D_n=k+1) pour k<=n-2. Seules les questions 8-17 sont visibles sur les images (l'énoncé/le cadre du problème et les questions 1-7 ne sont pas affichés).*
+*Probability problem on the number D_n of balls eliminated/remaining: study the probabilities p_j that ball number j is eliminated in the first selection, the largest probability M_n, the most probable result via property P_n (P(D_n=n)=M_n), and a chain of inequalities P(D_n=k)<=P(D_n=k+1) for k<=n-2. ONLY questions 8-17 are visible in the images (the statement/setup and questions 1-7 are not shown).*
 
 > Probleme (probability; title not visible, concerns a quantity $D_n$ counting balls; ONLY questions 8 onward are visible in the supplied images). It is now time to study the law of $D_n$ itself.
 > 

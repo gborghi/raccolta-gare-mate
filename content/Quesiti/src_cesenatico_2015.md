@@ -138,9 +138,9 @@ level: nazionale
 <div class="qlang-split" data-lang="en"></div>
 
 
-*All integer pairs (a, b) that solve a3 + b3 + 3ab = 1*
+*All integer pairs (a, b) that solve $a^{3}+b^{3}+3ab=1$*
 
-> Determine all pairs of integers (a, b) that solve the equation a3 + b3 + 3ab = 1.
+> Determine all pairs of integers (a, b) that solve the equation $a^{3}+b^{3}+3ab=1$.
 
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Arithmetic / Number theory]]

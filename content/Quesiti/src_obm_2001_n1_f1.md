@@ -103,7 +103,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os quadriláteros não cruzantes formados ao unir um ponto de cada uma das quatro circunferências que contêm 1, 2, 3, 4 pontos interiores.*
+*Count non-crossing quadrilaterals formed by joining one point from each of four circles containing 1,2,3,4 interior points*
 
 > In the figure below we have $4$ circumferences and some highlighted points in the interior of these circumferences. The circumferences contain in their interior, respectively, $1$, $2$, $3$ and $4$ of these highlighted points, and by joining $4$ of these points in such a way that they do not cross, distinct quadrilaterals are formed. How many distinct quadrilaterals can we draw under these conditions?
 > 
@@ -211,7 +211,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os números de dois algarismos que não são nem primos nem múltiplos de 2, 3 ou 5.*
+*Count two-digit numbers that are neither prime nor multiples of 2, 3 or 5*
 
 > How many two-digit numbers are neither prime nor multiples of $2$, $3$ or $5$?
 > 
@@ -701,7 +701,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Peso de uma moeda de 50 centavos, dada a equivalência massa-valor monetário com moedas de 20 centavos*
+*Weight of a 50-cent coin given mass-for-money equivalence with 20-cent coins*
 
 > In Tumbolia, one kilogram of $50$-cent coins is equivalent in money to two kilograms of $20$-cent coins. Thus, one $50$-cent coin will weigh:
 > 
@@ -753,7 +753,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Valor numérico comum do perímetro e da área de um retângulo com lados inteiros distintos*
+*Common numerical value of perimeter and area of a rectangle with distinct integer sides*
 
 > The measures of the sides of a rectangle are distinct integer numbers. The perimeter and the area of the rectangle are expressed by the same number. Determine these numbers.
 > 
@@ -806,7 +806,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Soma dos algarismos de um número de três algarismos N tal que 7N termina em 171*
+*Sum of digits of a three-digit N such that 7N ends in 171*
 
 > The number $N$ of three digits multiplied by $7$ gives as a result a number that ends in $171$. The sum of the digits of $N$ is:
 > 
@@ -912,7 +912,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Número de meninos numa turma, dados os restos módulo 4 e módulo 5, com 15 meninas e as meninas em maior número que os meninos*
+*Number of boys in a class given remainders mod 4 and mod 5, with 15 girls and girls outnumbering boys*
 
 > Counting the students of a class $4$ at a time leaves $2$ over, and counting $5$ at a time leaves $1$ over. Knowing that $15$ students are girls and that in this class the number of girls is greater than the number of boys, the number of boys in this class is:
 > 
@@ -1018,7 +1018,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Número de lobos entre cinco animais A–E que são cães (verdadeiros) ou lobos (mentirosos), dadas as suas declarações*
+*Number of wolves among five animals A–E that are dogs (truth) or wolves (liars), given their statements*
 
 > Five animals $A$, $B$, $C$, $D$ and $E$ are dogs or are wolves. Dogs always tell the truth and wolves always lie. $A$ says that $B$ is a dog. $B$ says that $C$ is a wolf. $C$ says that $D$ is a dog. $D$ says that $B$ and $E$ are animals of different species. $E$ says that $A$ is a dog. How many wolves are there among the five animals?
 > 

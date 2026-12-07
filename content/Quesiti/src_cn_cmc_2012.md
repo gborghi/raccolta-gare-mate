@@ -181,6 +181,21 @@ level: China Mathematical Competition
 
 
 
+<span class="atom-split" id="q20 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q20 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 20" data-tags="topic_geometria_analitica,method_coordinate,skill_manipolazione_algebrica,skill_ragionamento_geometrico"></span>
+
+*Ellipse point constructions: find relationship between QR and b*
+
+> (20 marks) Given an ellipse equation $\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$ ($a > b > 0$) in a plane rectangular coordinate system $xOy$, let $A_1$, $A_2$ be its left and right endpoints, $F_1$, $F_2$ be its left and right foci, and $P$ be any point on the ellipse different from $A_1$, $A_2$. Suppose there are points $Q$, $R$ satisfying $\overrightarrow{A_1 Q} = \overrightarrow{P A_1}$, $\overrightarrow{Q A_2} = \overrightarrow{A_2 P}$, $\overrightarrow{P A_1} = \overrightarrow{R F_1}$, $\overrightarrow{P F_2} = \overrightarrow{F_2 R}$. Find and prove the relationship between the length of segment $QR$ and $b$.
+
+**Topic:** [[topic_geometria_analitica|Geometria analitica]]
+**Metodo:** [[method_coordinate|Coordinate]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
+**Area:** [[Geometria]]
+**Risposta:** $QR = b$
+**Fonte:** [apri libro PDF](https://drive.google.com/file/d/1cjmD7lTT4vb3nB3ylcVCHeHucUE2rNI0/view)
+
+
+
 <span class="atom-split" id="q21" data-atom="q21" data-title="Quesito 21" data-tags="topic_algebra,topic_disuguaglianze,topic_insiemi_funzioni,method_casework,method_disuguaglianze,method_fattorizzazione,skill_manipolazione_algebrica,skill_ragionamento_geometrico,skill_lettura_attenta"></span>
 
 <div class="qlang-switch" data-default="en"></div>

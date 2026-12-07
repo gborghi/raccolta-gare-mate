@@ -1105,6 +1105,7 @@ level: China Mathematical Competition (First Round)
 **Metodo:** [[method_trigonometria|Trigonometria]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria]]
+**Risposta:** **(3+2√21)/5** · *risposta dedotta, non ufficiale*
 
 
 

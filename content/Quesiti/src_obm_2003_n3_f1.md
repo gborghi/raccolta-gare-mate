@@ -36,7 +36,7 @@ level: OBM Nível 3
 
 > Il numero $19\overline{AB}$, dove $A$ e $B$ sono cifre, è un quadrato perfetto. Il valore di $\sqrt{\overline{AB}}$ (la radice quadrata del numero di due cifre $\overline{AB}$) è:
 >
-> A) $5$ \quad B) $6$ \quad C) $7$ \quad D) $8$ \quad E) $5$
+> A) $5$ B) $6$ C) $7$ D) $8$ E) $5$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei numeri]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_casework|Analisi per casi]]
@@ -53,7 +53,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre sqrt(AB), onde 19AB é um quadrado perfeito, A e B são dígitos.*
+*Find sqrt(AB) where 19AB is a perfect square, A,B digits*
 
 > The number $19\overline{AB}$, where $A$ and $B$ are digits, is a perfect square. The value of $\sqrt{\overline{AB}}$ (the square root of the two-digit number $\overline{AB}$) is:
 > 
@@ -94,7 +94,11 @@ level: OBM Nível 3
 
 > Si consideri la sequenza oscillante: $1, 2, 3, 4, 5, 4, 3, 2, 1, 2, 3, 4, 5, 4, 3, 2, 1, 2, 3, 4, \ldots$ Qual è il termine $2003^{\text{rd}}$ di questa sequenza?
 >
-> A) $1$ \quad B) $2$ \quad C) $3$ \quad D) $4$ \quad E) $5$
+> - **(A)** $1$
+> - **(B)** $2$
+> - **(C)** $3$
+> - **(D)** $4$
+> - **(E)** $5$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei numeri]], [[topic_funzionali|Equazioni funzionali / successioni]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_congruenze|Congruenze]]
@@ -241,7 +245,7 @@ $$\begin{array}{|c|c|c|c|}\hline 1 & 2 & 1 & 1 \\ \hline 0 & 2 & 1 & 2 \\ \hline
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte o número de arranjos de 35 pessoas em uma fila, com Arnaldo em primeiro lugar entre seus 5 amigos.*
+*Count arrangements of 35 people in a line with Arnaldo first among his 5 friends*
 
 > Five friends — Arnaldo, Bernaldo, Cornaldo, Dernaldo, and Ernaldo — must form a line together with another 30 people (35 people in total). In how many ways can we form this line so that Arnaldo is ahead of each of the other four friends? (Note: The friends do not need to be in consecutive positions.)
 > 
@@ -297,7 +301,7 @@ $$V = \frac{4}{3}\pi R^3,$$
 >
 > dove $R$ è il raggio terrestre?
 >
-> A) $10^{10}$ \quad B) $10^{21}$ \quad C) $10^{26}$ \quad D) $10^{21}$ \quad E) $10^{36}$
+> A) $10^{10}$ B) $10^{21}$ C) $10^{26}$ D) $10^{21}$ E) $10^{36}$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei numeri]], [[topic_geometria_solida|Geometria solida]]
 **Abilita:** [[skill_stima|Stima]], [[skill_modellizzazione|Modellizzazione]]
@@ -368,7 +372,11 @@ $$S = \frac{1}{2} + \frac{1}{4} + \frac{2}{8} + \frac{3}{16} + \frac{5}{32} + \f
 >
 > dove il termine di posto $n$ è il numero di Fibonacci di posto $n$ diviso per $2^n$?
 >
-> A) $3/2$ \quad B) $2$ \quad C) $5/2$ \quad D) $3$ \quad E) $\dfrac{1+\sqrt{5}}{2}$
+> - **(A)** $\dfrac{3}{2}$
+> - **(B)** $2$
+> - **(C)** $\dfrac{5}{2}$
+> - **(D)** $3$
+> - **(E)** $\dfrac{1+\sqrt{5}}{2}$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei numeri]], [[topic_algebra|Algebra]], [[topic_funzionali|Equazioni funzionali / successioni]]
 **Metodo:** [[method_telescoping|Somme telescopiche]], [[method_ricorsione|Ricorsione]]
@@ -504,7 +512,7 @@ $$S = \frac{1}{2} + \frac{1}{4} + \frac{2}{8} + \frac{3}{16} + \frac{5}{32} + \f
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre n no clube de tênis com n jogadores canhotos e 2n jogadores destros, dada a proporção de vitórias 3:4*
+*Find n in tennis club with n left-handed, 2n right-handed players, given win ratio 3:4*
 
 > A tennis club has $n$ left-handed players and $2n$ right-handed players, with fewer than 20 players in total. In the last championship, each player played against every other club player exactly once. Each left-handed player beat exactly 20 right-handed players (in total, across all matches), and the ratio of total games won by left-handed players to total games won by right-handed players is $3:4$. What is the value of $n$?
 > 
@@ -549,7 +557,7 @@ $$S = \frac{1}{2} + \frac{1}{4} + \frac{2}{8} + \frac{3}{16} + \frac{5}{32} + \f
 >
 > Le circonferenze $C_1$ e $C_2$ hanno raggi $a$ e $b$. Qual è il raggio della circonferenza $C_3$?
 >
-> A) $2\sqrt{a^2 + b^2}$ \quad B) $a + b$ \quad C) $2\sqrt{ab}$ \quad D) $\dfrac{4ab}{a+b}$ \quad E) $2b - a$
+> A) $2\sqrt{a^2 + b^2}$ B) $a + b$ C) $2\sqrt{ab}$ D) $\dfrac{4ab}{a+b}$ E) $2b - a$
 
 ![[src_obm_2003_n3_f1__Q09.png]]
 
@@ -701,7 +709,7 @@ $$f(x;\, x) = x, \quad f(x;\, y) = f(y;\, x), \quad (x + y)\,f(x;\, y) = (2x + y
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre f(21,12) a partir de equações funcionais que definem f em pares de inteiros positivos.*
+*Find f(21,12) from functional equations defining f on positive integer pairs*
 
 > The function $f$ is defined for all ordered pairs $(x; y)$ of positive integers and has the following properties:
 > $$f(x;\, x) = x, \quad f(x;\, y) = f(y;\, x), \quad (x + y)\,f(x;\, y) = (2x + y)\,f(x;\, y + x).$$
@@ -908,7 +916,7 @@ $$f(x;\, x) = x, \quad f(x;\, y) = f(y;\, x), \quad (x + y)\,f(x;\, y) = (2x + y
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Descubra qual jogador tem menos chances no jogo de cara ou coroa com Beatriz, Isabele e Nicole.*
+*Find which player has fewer chances in coin-toss game with Beatriz,Isabele,Nicole*
 
 > Beatriz, Isabele, and Nicole are playing a game of consecutive coin tosses. Isabele wins if tails appear in two consecutive tosses; Nicole wins if heads appear in two consecutive tosses. They toss until one of them wins. Beatriz wins if neither Isabele nor Nicole has won yet when the game ends. Which player(s) have fewer chances of winning the game?
 > 
@@ -968,7 +976,7 @@ $$f(x;\, x) = x, \quad f(x;\, y) = f(y;\, x), \quad (x + y)\,f(x;\, y) = (2x + y
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Divida {2,3,5,7,11,13,17} em grupos A e B, com A-B=1; encontre a soma dos dígitos de A×B.*
+*Divide {2,3,5,7,11,13,17} into groups A,B with A-B=1; find digit sum of A×B*
 
 > Divide the numbers $2, 3, 5, 7, 11, 13$, and $17$ into two groups with products $A$ and $B$, such that $A - B = 1$. The sum of the digits of $A \cdot B$ is:
 > 
@@ -1031,7 +1039,7 @@ $$f(x;\, x) = x, \quad f(x;\, y) = f(y;\, x), \quad (x + y)\,f(x;\, y) = (2x + y
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre a área do triângulo BFG dentro do quadrado ABCD, com o triângulo equilátero BEF de lado 1.*
+*Find area of triangle BFG inside square ABCD with equilateral triangle BEF of side 1*
 
 > The figure below shows a square $ABCD$ and an equilateral triangle $BEF$, both with side length $1\,\text{cm}$. The points $A$, $B$, $E$ are collinear, and so are the points $A$, $G$, $F$.
 > 
@@ -1093,7 +1101,7 @@ $$f(x;\, x) = x, \quad f(x;\, y) = f(y;\, x), \quad (x + y)\,f(x;\, y) = (2x + y
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os convidados na festa, sabendo que há 77 pratos de 4 tipos, cada um servindo um número diferente de pessoas.*
+*Count guests at party given 77 plates of 4 types serving different numbers of people*
 
 > At a typical party, each plate of rice served $2$ people, each plate of mayonnaise served $3$ people, each plate of meat served $4$ people, and each plate of sweets served $5$ people. A total of $77$ plates were used and every person at the party was served exactly once. How many people were at the party?
 > 
@@ -1134,7 +1142,7 @@ $$f(x;\, x) = x, \quad f(x;\, y) = f(y;\, x), \quad (x + y)\,f(x;\, y) = (2x + y
 
 > Carlinha pensa un intero positivo dispari minore di $100$. Pedrinho vuole scoprirlo. Carlinha risponde sì o no a domande della forma: «Il numero è maggiore o uguale a $x$?» Quante domande di questo tipo deve fare Pedrinho per essere sicuro di trovare il numero di Carlinha?
 >
-> A) $15$ \quad B) $7$ \quad C) $15$ \quad D) $25$ \quad E) $45$
+> A) $15$ B) $7$ C) $15$ D) $25$ E) $45$
 
 **Topic:** [[topic_logica|Logica]], [[topic_aritmetica|Aritmetica / Teoria dei numeri]]
 **Metodo:** [[method_backward|Ragionamento all'indietro]], [[method_casework|Analisi per casi]]
@@ -1208,7 +1216,7 @@ $$f(x;\, x) = x, \quad f(x;\, y) = f(y;\, x), \quad (x + y)\,f(x;\, y) = (2x + y
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Determine a velocidade do trem, sabendo que Augusto e Eduardo mal conseguem escapar da ponte.*
+*Find speed of train given Augusto and Eduardo barely escape from bridge*
 
 > Two friends, Augusto and Eduardo, are crossing a bridge. Each has walked $\dfrac{2}{5}$ of the bridge when a train appears from behind Augusto (coming from Augusto's side). If Augusto runs back at $15\,\text{km/h}$, he barely escapes (exits just as the train arrives). Eduardo runs forward at $15\,\text{km/h}$ and also barely escapes. What is the speed of the train, in $\text{km/h}$?
 > 

@@ -112,7 +112,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sequências inteiras; infinitamente muitos N e M com condições de razão*
+*Integer sequences; infinitely many N and M with ratio conditions*
 
 > Determine whether there exist integers $a, b, c, d$ such that the sequences $(a_n)_{n \ge 0}$ and $(\beta_n)_{n \ge 0}$ defined by
 > $$a_0 = \beta_0 = 0;$$

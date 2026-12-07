@@ -132,6 +132,7 @@ level: squadre
 **Metodo:** [[method_disuguaglianze|Classical inequalities]]
 **Abilita:** [[skill_manipolazione_algebrica|Algebraic manipulation]]
 **Area:** [[Algebra e Analisi|Algebra and analysis]]
+**Answer:** **20** · *deduced answer, not official*
 
 
 
@@ -226,6 +227,7 @@ level: squadre
 **Metodo:** [[method_congruenze|Modular arithmetic / congruences]]
 **Abilita:** [[skill_manipolazione_algebrica|Algebraic manipulation]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Answer:** **2894** · *deduced answer, not official*
 
 
 
@@ -258,6 +260,7 @@ level: squadre
 **Metodo:** [[method_estremalita|Extremal principle]]
 **Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+**Answer:** **18** · *deduced answer, not official*
 
 
 

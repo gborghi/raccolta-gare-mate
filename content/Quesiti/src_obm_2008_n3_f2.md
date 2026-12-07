@@ -181,7 +181,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte as permutações de 1..9 em que todos os elementos entre i e i+1 são menores que i*
+*Count permutations of 1..9 where all elements between i and i+1 are less than i*
 
 > How many permutations of $1, 2, 3, \ldots, 9$ have the property that, for every $1 \le i < 9$, all numbers appearing between $i$ and $i+1$ in the permutation (where $i$ may appear either before or after $i+1$) are all less than $i$? For example, $976412358$ is a permutation with this property.
 
@@ -399,7 +399,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimize the product of 2008 entries of a 2008×2008 matrix (i+j), one per row and column*
+*Minimizar o produto de 2008 entradas de uma matriz 2008×2008 de termos i+j, uma por linha e por coluna*
 
 > Em uma matriz $2008 \times 2008$ o elemento na linha $i$ e coluna $j$ é o número $i + j$ (as linhas e colunas são numeradas de $1$ a $2008$). Escolhem-se $2008$ elementos desta matriz de modo que não haja dois elementos escolhidos numa mesma linha ou coluna. Os elementos são multiplicados. Qual o menor produto que se pode obter desta forma?
 
@@ -427,7 +427,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Minimizar o produto de 2008 entradas de uma matriz 2008×2008 de termos i+j, uma por linha e por coluna*
+*Minimize the product of 2008 entries of a 2008×2008 matrix (i+j), one per row and column*
 
 > In a $2008 \times 2008$ matrix, the element in row $i$ and column $j$ is the number $i + j$ (rows and columns are numbered from $1$ to $2008$). We choose $2008$ elements from this matrix such that no two chosen elements lie in the same row or the same column. The chosen elements are then multiplied together. What is the smallest possible product that can be obtained in this way?
 

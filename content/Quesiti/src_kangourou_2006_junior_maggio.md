@@ -100,6 +100,21 @@ level: kangourou
 
 
 
+<span class="atom-split" id="qj2 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="qj2 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito J2" data-tags="topic_combinatoria,topic_disuguaglianze,method_disuguaglianze,skill_astrazione"></span>
+
+*Somma minima dei valori assoluti su circonferenza numerata*
+
+> Denotiamo con $n$ un numero intero maggiore di 1 e supponiamo che $n$ punti di una circonferenza siano numerati da 1 a $n$ in un ordine del tutto casuale. Per ogni coppia (non ordinata) di punti adiacenti consideriamo il valore assoluto della differenza dei due numeri corrispondenti; sommiamo quindi tutti i valori assoluti così ottenuti. Quanto vale al minimo questa somma?
+
+**Topic:** [[topic_combinatoria|Combinatoria]], [[topic_disuguaglianze|Disuguaglianze]]
+**Metodo:** [[method_disuguaglianze|Disuguaglianze classiche]]
+**Abilita:** [[skill_astrazione|Astrazione / generalizzazione]]
+**Area:** [[Algebra e Analisi]], [[Combinatoria, Logica e Probabilita]]
+**Risposta:** 2n-2
+**Fonte:** [apri PDF p.1](https://drive.google.com/file/d/1oKF7UHyuDs_rLmhESoSgAg7wkcXYDjTf/view)
+
+
+
 <span class="atom-split" id="qj3" data-atom="qj3" data-title="Quesito J3" data-tags="topic_combinatoria,method_colorazione,skill_casework_accurato,skill_astrazione"></span>
 
 <div class="qlang-switch" data-default="it"></div>

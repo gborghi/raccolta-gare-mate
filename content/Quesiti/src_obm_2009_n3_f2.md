@@ -320,7 +320,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte o número de números de 6 dígitos com dígitos distintos que satisfazem duas condições*
+*Count 6-digit numbers from distinct digits satisfying two conditions*
 
 > Determine the number of 6-digit integers $n = \overline{a_1 a_2 a_3 a_4 a_5 a_6}$ that can be formed using six distinct digits from $\{1, 2, 3, 4, 5, 6, 7, 8, 9\}$ such that the following conditions are satisfied simultaneously:
 > \begin{enumerate}

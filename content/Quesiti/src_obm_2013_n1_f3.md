@@ -197,7 +197,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Papel quadrado dobrado em cada vértice forma uma pipa; determine a razão entre as áreas cinza e branca e a área de sobreposição.*
+*Square paper folded at each vertex forms a pinwheel; find gray/white area ratio and overlap area*
 
 > Paulo has a square sheet of paper $ABCD$ with side $20$ cm. The front of the sheet is white and the back is gray. He marks the center $X$ of the square $ABCD$. To make the fold he cuts along segment $BE$, where $E$ is the midpoint of a side, and folds the triangular flap so that point $B$ meets point $E$ (i.e., vertex $B$ is folded to meet the center $X$ of the fold). He repeats the procedure for each of the other three vertices of the square, completing the pinwheel (*cata-vento*), as shown in the figure.
 > 
@@ -323,7 +323,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Preencha uma grade 3x3 com números inteiros positivos distintos de modo que quaisquer dois números adjacentes se dividam mutuamente.*
+*Fill 3x3 grid with distinct positive integers so any two adjacent numbers divide each other*
 
 > We wish to fill a $3 \times 3$ table with $9$ distinct positive integers such that any two numbers sharing a side satisfy: one is divisible by the other (i.e., for any two adjacent entries $a$ and $b$, either $a \mid b$ or $b \mid a$).
 > 

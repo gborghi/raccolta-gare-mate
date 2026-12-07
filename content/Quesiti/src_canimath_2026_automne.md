@@ -718,7 +718,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Quand √n/2 + 10/√n est-il un entier ?*
+*When is √n/2 + 10/√n an integer?*
 
 > Determine all positive integers $n$ such that $\dfrac{\sqrt n}{2}+\dfrac{10}{\sqrt n}$ is an integer.
 

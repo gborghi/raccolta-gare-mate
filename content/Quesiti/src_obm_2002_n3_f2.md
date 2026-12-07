@@ -58,7 +58,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre um número de 4 dígitos a partir de exatamente uma pista verdadeira*
+*Find 4-digit number from exactly one true clue*
 
 > Arnaldo thought of a four-digit number and challenged Bernardo to discover which number it was. To help, he gave Bernardo the following three clues, exactly one of which is true:
 > 
@@ -222,7 +222,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre o terceiro número primo mais pequeno da forma n^2+5*
+*Find the third smallest prime of the form n^2+5*
 
 > The two smallest prime numbers of the form $n^2 + 5$ are $6^2 + 5 = 41$ and $12^2 + 5 = 149$. What is the third smallest prime of this form?
 
@@ -326,7 +326,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Quadrática com duas raízes; prove que b<0*
+*Quadratic with two roots; prove b<0*
 
 > Consider the equation $ax^2 + bx + c = 0$, where $a$, $b$, $c$ are real and $a > 0$. Suppose that this equation has two real roots $r$ and $s$ such that $0 < r < 1$ and $0 < s < 1$. Prove that $b < 0$.
 

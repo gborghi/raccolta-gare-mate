@@ -152,6 +152,7 @@ level: BMO Round 2
 **Metodo:** [[method_congruenze|Congruenze]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Algebra e Analisi|Algebra e analisi]]
+**Risposta:** **5x** · *risposta dedotta, non ufficiale*
 
 
 

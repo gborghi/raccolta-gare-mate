@@ -282,6 +282,7 @@ level: Olimpiade Polacca Round 1
 **Metodo:** [[method_conteggio|Conteggio]], [[method_induzione|Induzione]], [[method_congruenze|Aritmetica modulare / congruenze]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_riconoscimento_pattern|Riconoscimento di schemi]]
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** **2^m** · *risposta dedotta, non ufficiale*
 
 
 

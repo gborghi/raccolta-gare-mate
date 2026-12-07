@@ -121,6 +121,26 @@ level: OBM Nível Universitário
 
 
 
+<span class="atom-split" id="q02 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q02 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 2" data-tags="topic_insiemi_funzioni,topic_algebra,method_disuguaglianze,method_induzione,skill_manipolazione_algebrica,skill_ragionamento_geometrico,skill_astrazione"></span>
+
+*Fixed point and eigenvalue analysis for iterated function composition*
+
+> For each pair of integers $j, k \ge 2$, define the function $f_{jk} : \mathbb{R} \to \mathbb{R}$ by $f_{jk}(x) = 1 - (1 - x^j)^k$.
+> 
+> (a) Prove that for any integers $j, k \ge 2$, there exists a unique real number $p_{jk} \in (0,1)$ such that $f_{jk}(p_{jk}) = p_{jk}$. Moreover, defining $\lambda_{jk} := f'_{jk}(p_{jk})$, prove that $\lambda_{jk} > 1$.
+> 
+> (b) Prove that $p'_{jk} = 1 - p_{jk}$ for any integers $j, k \ge 2$.
+> 
+> (c) Prove that $\lambda_{jk} = \lambda_{kj}$ for any integers $j, k \ge 2$.
+
+**Topic:** [[topic_insiemi_funzioni|Insiemi e funzioni]], [[topic_algebra|Algebra]]
+**Metodo:** [[method_disuguaglianze|Disuguaglianze]], [[method_induzione|Induzione]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_astrazione|Astrazione]]
+**Area:** [[Algebra e Analisi]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1ASMMz2DYTBieu4G0G3yj2BJioNfgOgua/view)
+
+
+
 <span class="atom-split" id="q03" data-atom="q03" data-title="Quesito 3" data-tags="topic_combinatoria,topic_aritmetica,method_invarianti,method_casework,method_congruenze,skill_ragionamento_geometrico,skill_riconoscimento_pattern,skill_conteggio_sistematico,skill_lettura_attenta"></span>
 
 <div class="qlang-switch" data-default="pt"></div>

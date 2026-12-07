@@ -105,6 +105,7 @@ level: kangourou
 **Metodo:** [[method_colorazione|Colouring / parity]], [[method_casework|Case analysis]]
 **Abilita:** [[skill_casework_accurato|Careful case analysis]], [[skill_conteggio_sistematico|Systematic counting]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+**Answer:** 6
 
 
 

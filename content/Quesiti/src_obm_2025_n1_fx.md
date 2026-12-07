@@ -55,7 +55,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Anos cujos dois últimos dígitos dividem exatamente o ano: encontre os três próximos após 2025 e conte-os entre 1900 e 1999.*
+*Years whose last two digits divide the year exactly: find the next three after 2025, and count them between 1900 and 1999.*
 
 > A year $A$ is called *inteiro* (whole) when its last two digits are not both $0$ and the number formed by the last two digits of $A$ divides $A$ exactly, that is, gives an integer result. For example, $2025$ and $2002$ are whole years, since $\frac{2025}{25}=81$ and $\frac{2002}{2}=1001$ are integers. On the other hand, $2000$ and $2003$ are not whole years, since $2000$ ends in $00$ and $\frac{2003}{3}$ is not an integer.
 > 
@@ -116,7 +116,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Quadrado de lado x com diagonal de 2 cm, decomposto em quatro triângulos; em seguida, a área do quadrilátero IJKL formado por quadrados construídos no interior de um octógono regular.*
+*Square of side x with diagonal 2 cm decomposed into four triangles; then area of quadrilateral IJKL formed by squares built inside a regular octagon.*
 
 > (a) The figure below shows a square of side $x$ with diagonal $2$ cm. We obtain an equation for $x$ in two ways: directly through the area of the square, or by summing the four areas of the triangles formed by the sides and by the diagonals. Find this equation and compute the value of $x$.
 > 
@@ -179,7 +179,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Dois jogadores, alternadamente, riscam números de 1 a 25; você perde se, com a sua jogada, restarem três números cuja soma seja divisível por 3. Analise uma posição e decida quem vence desde o início.*
+*Two players alternately cross out numbers from 1 to 25; you lose if your move leaves three remaining numbers with sum divisible by 3. Analyze a position and decide who wins from the start.*
 
 > Ana and Beto decide to play a game. Initially the $25$ numbers, the integers from $1$ to $25$, are written on a blackboard. They play alternately crossing out a number from the blackboard, with Ana crossing out first. On each turn, a player chooses a number that has not yet been crossed out and crosses it out. A configuration is said to lose the game if the sum of the three numbers that remain (not crossed out) is divisible by $3$. The player who, with their move, leaves a configuration that loses the game, loses.
 > 
@@ -246,7 +246,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Supersoma S(N): soma de todos os números distintos formados pelas permutações dos dígitos de N. Encontre um múltiplo de 9 tal que S(N) seja múltiplo de 9, prove a implicação e encontre o menor N para o qual S(N) seja múltiplo de 2025.*
+*Supersum S(N): sum of all distinct numbers formed by the orderings of the digits of N. Find a multiple of 9 with S(N) a multiple of 9, prove the implication, and find the smallest N with S(N) a multiple of 2025.*
 
 > We will call the *supersum* of a positive integer $N$ the sum of all the numbers formed by the orderings of the digits of $N$. We will denote the supersum by $S(N)$. For example, if $N=\overline{AB}$ has the digits $A$ and $B$ (with $A\neq 0$), then the supersum of $N$ is $S(N)=AB+BA$; if $N=\overline{ABC}$ has the digits $A$, $B$ and $C$ (with $A\neq 0$), then the supersum of $N$ is $S(N)=ABC+ACB+BAC+BCA+CAB+CBA$. Observe that when $N$ has repeated digits we make all the orderings possible as long as they form distinct numbers. For example, $100$ has supersum $S(100)=100+010+001=111$, and $111$ has supersum $S(111)=111$. Note that we can also consider $N=010$ with three significant digits, but for $N$ to have three significant digits, $010$ is not allowed; the supersum is defined for $N$ different from zero.
 > 
@@ -327,7 +327,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*O jogo 'arrumadinho' em um tabuleiro 2xn: cada número da primeira linha deve reaparecer em uma coluna adjacente da segunda linha, e nenhum prefixo à esquerda da segunda linha deve ser igual a {1,...,k}, exceto quando k=n. Dê um exemplo para n=8 e conte as cartas 2x2025.*
+*The 'arrumadinho' game on a 2xn board: each first-row number must reappear in an adjacent second-row column, and no left prefix of the second row equals {1,...,k} except k=n. Give an example for n=8 and count the 2x2025 cards.*
 
 > A card of the game *arrumadinho* (tidy) is a $2\times n$ board that must satisfy the following rules:
 > 

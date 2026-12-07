@@ -189,7 +189,7 @@ level: kangourou
 <div class="qlang-split" data-lang="en"></div>
 
 
-*per quanti n|m*
+*per how many n|m*
 
 > A natural number $n$ is factored into $2014$ prime factors (not necessarily all distinct from one another). $1$ is added to each prime factor, and the new $2014$ numbers obtained are multiplied together, yielding a number $m$. Is it possible that, for some natural number $n$, $n$ divides the number $m$ thus obtained? If the answer is no, provide an appropriate justification. If the answer is yes, specify for how many natural numbers $n$ it happens that $n$ divides $m$.
 

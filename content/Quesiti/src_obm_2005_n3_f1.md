@@ -50,7 +50,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os inteiros entre 10 e 13000 cujos dígitos são consecutivos e crescentes.*
+*Count integers between 10 and 13000 whose digits are consecutive and increasing*
 
 > How many numbers between $10$ and $13000$, read from left to right, are formed by consecutive digits in increasing order? For example, $456$ is one of these numbers, but $7890$ is not.
 > (A) $10$ (B) $13$ (C) $18$ (D) $22$ (E) $25$
@@ -781,7 +781,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Números de 1 a 12 dispostos em círculo, com as somas dos vizinhos formando números triangulares; determine o número oposto a 12.*
+*Numbers 1..12 around a circle with neighbor sums triangular; find number opposite 12*
 
 > Esmeralda adores the triangular numbers (i.e., the numbers $1$, $3$, $6$, $10$, $15$, $21$, $28$, ...), so much so that she decided to place the numbers $1$, $2$, $3$, ..., $12$ around a circle in such a way that the sum of each pair of neighboring numbers is a triangular number. She left $12$ out at first. The number opposite to $12$ in her arrangement (the original number) is:
 > (A) $1$ (B) $4$ (C) $3$ (D) $6$ (E) $10$
@@ -840,7 +840,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sequência com a_{n+1}=a_{n+2}(a_{n+1}+a_n), dado a_5=35, determine a_4*
+*Sequence with a_{n+1}=a_{n+2}(a_{n+1}+a_n), given a_5=35 find a_4*
 
 > The terms $a_n$ of a sequence of positive integers satisfy the relation
 > $$a_{n+1} = a_{n+2}(a_{n+1} + a_n)\quad\text{for } n = 1, 2, 3, \ldots$$
@@ -1064,7 +1064,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Ângulo de um paralelogramo tal que as perpendiculares aos seus lados formam outro paralelogramo com ângulos iguais*
+*Angle of a parallelogram such that perpendiculars to its sides form another parallelogram with equal angles*
 
 > Drawing four lines perpendicular to the sides of a parallelogram, we obtain a region bounded by these four lines which is also a parallelogram. We can state that one of the angles of the original parallelogram, in order for the two parallelograms to have equal angles, is:
 > (A) $30^\circ$ (B) $45^\circ$ (C) $60^\circ$ (D) $75^\circ$ (E) $90^\circ$

@@ -45,6 +45,7 @@ level: Concours Général
 **Metodo:** [[method_coordinate|Metodo delle coordinate]], [[method_estremalita|Principio di estremalita]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
 **Abilita:** [[skill_modellizzazione|Modellizzazione / traduzione del testo]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
 **Area:** [[Geometria]], [[Algebra e Analisi]]
+**Risposta:** **1998** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -62,6 +63,7 @@ level: Concours Général
 **Metodo:** [[method_coordinate|Coordinate]], [[method_estremalita|Estremalità]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]
 **Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
 **Area:** [[Geometria|Geometry]], [[Algebra e Analisi|Algebra and analysis]]
+**Answer:** **1998** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1d96JAX20649Sa-7D58TjgLwqdERkPcCJ/view)
 
 
@@ -103,7 +105,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Suite réelle avec récurrence impliquant la partie entière ; prouver la périodicité*
+*Real sequence with floor recurrence; prove periodicity*
 
 > Let $(u_n)_{n \in \mathbb{N}}$ be a real sequence satisfying, for every integer $n$, the relation:
 > $$u_{n+2} = \lfloor u_{n+1} \rfloor - u_n,$$
@@ -156,7 +158,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trouver l'ensemble des valeurs d'une fonction définie par une expression de plafond à radical imbriqué*
+*Find the range of a function defined by a nested-radical floor expression*
 
 > For every real $x$, let $E(x)$ denote the greatest integer less than or equal to $x$. Let $k$ be a fixed integer greater than or equal to $2$. Consider the function $f$ from $\mathbb{N}$ to $\mathbb{N}$ defined by:
 > $$f(n) = n + E\!\left(\sqrt[k]{n + \sqrt{n}}\right).$$
@@ -268,7 +270,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Démontrer l'existence d'un ensemble de 2n-5 points perçant tous les triangles d'un ensemble de n points.*
+*Prove existence of a 2n-5 point set piercing all triangles from an n-point set*
 
 > Let $n$ be an integer greater than or equal to $3$. Consider a set $A$ of $n$ points in the plane such that no three points of $A$ are collinear.
 > 

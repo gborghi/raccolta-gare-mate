@@ -562,7 +562,7 @@ level: Olympiades Première
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Exercice 2, Q4 : prouver que pi_n <= n et trouver les cas d'égalité*
+*Exercise 2, Q4: prove pi_n <= n and find equality cases*
 
 > Exercise 2 - (4) Demonstrate that for every natural integer $n$, $\pi_n \le n$. For which integer(s) $n$ does one have $\pi_n = n$?
 
@@ -782,6 +782,21 @@ level: Olympiades Première
 **Metodo:** [[method_estremalita|Extremal principle]], [[method_ricorsione|Recursion]]
 **Abilita:** [[skill_astrazione|Astrazione]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Algebra e Analisi|Algebra and analysis]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1LLPTi5ufMEDVFp1I29WzXWLiM0F8_rKH/view)
+
+> [!warning] Estratto/tradotto da verificare con la fonte.
+
+
+
+<span class="atom-split" id="q14 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q14 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 14" data-tags="topic_aritmetica,skill_astrazione,skill_manipolazione_algebrica"></span>
+
+*Exercise 2, Q8: super primes form increasing sequence, prove pi(s_n)=s_n*
+
+> Exercise 2 - (8) One supposes that there exist infinitely many non-zero super prime natural integers. Suppose one constructs the smallest super prime integers $s_1 < \cdots < s_n$. Show that the smallest super prime $s_n$ verifies $\pi(s_n) = s_n$.
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
+**Abilita:** [[skill_astrazione|Astrazione]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
+**Area:** [[Aritmetica e Teoria dei Numeri]]
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1LLPTi5ufMEDVFp1I29WzXWLiM0F8_rKH/view)
 
 > [!warning] Estratto/tradotto da verificare con la fonte.
@@ -1326,7 +1341,7 @@ level: Olympiades Première
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Exercice 3, Q5 : a=5, grilles de tuiles avec b=6, b=9, et b divisible par 3 avec b>=6*
+*Exercise 3, Q5: a=5, tile grids with b=6, b=9, and b divisible by 3 with b>=6*
 
 > Exercise 3 - (5) One supposes here that $a = 5$. One will help oneself, if needed, with the $16$ small triominoes one has at one's disposal for tests on rough draft. (5a) Represent a convenient tiling of a grid when $b = 6$. (5b) Represent a convenient tiling of a grid when $b = 9$. (5c) One supposes $b$ divisible by $3$, $b \ge 6$. Show that one can tile a grid of size $5 \times b$.
 

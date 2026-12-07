@@ -131,7 +131,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Qual dos números dados divide um produto de potências?*
+*Which of the given numbers divides a product of powers.*
 
 > Which of the following numbers is a divisor of $3^5\cdot 4^4\cdot 5^3$?
 >
@@ -205,7 +205,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Faces triangulares numeradas de um sólido; conte as disposições com faces visíveis distintas.*
+*Numbered triangular faces of a solid; count placements with distinct visible faces.*
 
 > The four faces of a solid are equilateral triangles, numbered from $1$ to $4$, as in the figure. Colouring two of the faces blue and another two yellow, in how many different ways can the faces be coloured so that no two faces with the same colour have a common edge? (The solid may be turned so that one of the numbers stays underneath, i.e. one face is not visible.) In how many ways is this possible?
 >
@@ -488,7 +488,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os números de três algarismos, com algarismos distintos do conjunto {0,1,2,3}, que são múltiplos de 6.*
+*Count three-digit numbers, distinct digits from {0,1,2,3}, that are multiples of 6.*
 
 > Consider all three-digit numbers with $distinct$ digits, each one equal to $0$, $1$, $2$ or $3$. How many of these numbers are multiples of $6$?
 >
@@ -630,7 +630,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Polígono regular: as retas PQ e TS, quando prolongadas, se encontram em X, com ângulo QXS = 140 graus; determine o número de lados.*
+*Regular polygon: PQ and TS extended meet at X with angle QXS = 140 degrees; find number of sides.*
 
 > The points $P$, $Q$, $R$, $S$ and $T$ are vertices of a regular polygon. The sides $PQ$ and $TS$ are extended until they meet at $X$, as in the figure, and $Q\hat{X}S$ measures $140^\circ$. How many sides does the polygon have?
 >
@@ -715,7 +715,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Quatro amigos fazem afirmações sobre as próprias cartas; determine a afirmação falsa.*
+*Four friends make statements about their cards; determine the false statement.*
 
 > Four friends, Arnaldo, Bernaldo, Cernaldo and Dernaldo distribute cards. There are $20$ different cards, each card has one among four colours (yellow, green, red and another) and a number from $1$ to $5$. Each friend receives five cards. They make the following statements:
 >
@@ -857,7 +857,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Qual fração está mais próxima da raiz quadrada de 7?*
+*Which fraction is closest to the square root of 7.*
 
 > Which of the following fractions is closest to $\sqrt{7}$?
 >
@@ -999,7 +999,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte o número de maneiras de desenhar uma figura em um único traço a partir de P, sem retraçar arestas.*
+*Count ways to draw a figure in one stroke from P without retracing edges.*
 
 > In how many ways is it possible to draw the figure below without lifting the pencil from the paper (or any other utensil you prefer), starting at $P$ and passing over the same point more than once only at the common point of the three triangles?
 >
@@ -1072,7 +1072,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Desenvolvimento plano de um icosaedro com restrições nos vértices; determine o número na face marcada com ponto de interrogação.*
+*Net of an icosahedron with vertex constraints; find the number on the question-marked face.*
 
 > The figure below was cut from cardboard and then folded to form an icosahedron. The faces have numbers from $1$ to $5$ such that at each vertex (point) of the solid the numbers $1$ to $5$ all appear. Which number is on the face with the question mark?
 >
@@ -1285,7 +1285,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Jogo da barra de chocolate; escolha o primeiro corte de Elias para que Fabio fique com a peça de amendoim.*
+*Chocolate bar game; choose Elias's first cut so Fabio ends with the peanut piece.*
 
 > The figure represents a chocolate bar that has a peanut in only one piece. Elias and Fábio are going to share the chocolate, but neither wants the peanut. They decide to divide the chocolate by breaking it along its straight lines, horizontally or vertically, each time breaking off and throwing away one piece and keeping the rest, alternating who breaks; whoever leaves the other with only the piece containing the peanut loses (i.e. the loser is the one left with the peanut). Elias begins the division. What should be Elias's first division to guarantee that Fábio ends up with the peanut at the end?
 >
@@ -1502,7 +1502,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Com n=2010^2010 e log n definido, ordene as três grandezas n!, n^{log n}, (log n)^n.*
+*With n=2010^2010 and log n defined, order the three quantities n!, n^{log n}, (log n)^n.*
 
 > Let $n=2010^{2010}$ and let $\log n$ be the number $m$ such that $10^m=n$. Then
 >

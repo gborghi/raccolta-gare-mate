@@ -746,11 +746,11 @@ level: kangourou
 ![[src_kangourou_2003_cadet__prob15.png]]
 
 > In the figure two squares with equal sides cover a circle whose radius measures 3 cm. The area of the shaded figure is
-> A) 8(? - 1) cm2
-> B) 6(2 ? - 1) cm2
-> C) 9? - 25 cm2
-> D) 9(? - 2) cm2
-> E) 6? ?? ?cm2
+> A) 8(? - 1) cm$^{2}$
+> B) 6(2 ? - 1) cm$^{2}$
+> C) 9? - 25 cm$^{2}$
+> D) 9(? - 2) cm$^{2}$
+> E) 6? ?? ?cm$^{2}$
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
@@ -1245,11 +1245,11 @@ level: kangourou
 ![[src_kangourou_2003_cadet__prob24.png]]
 
 > In the figure 4 partly overlapping squares are shown, with sides of 11 cm, 9 cm, 7 cm and 5 cm. What is the difference between the area of the grey region and the area of the black region?
-> A) 25 cm2
-> B) 36 cm2
-> C) 49 cm2
-> D) 64 cm2
-> E) 0 cm2
+> A) $25\,\mathrm{cm}^{2}$
+> B) $36\,\mathrm{cm}^{2}$
+> C) $49\,\mathrm{cm}^{2}$
+> D) $64\,\mathrm{cm}^{2}$
+> E) $0\,\mathrm{cm}^{2}$
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]]

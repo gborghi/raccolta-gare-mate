@@ -81,6 +81,7 @@ level: BMO Round 1
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_telescoping|Metodo telescopico]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
 **Area:** [[Algebra e Analisi|Algebra e analisi]]
+**Risposta:** **2/1997** · *risposta dedotta, non ufficiale*
 
 
 

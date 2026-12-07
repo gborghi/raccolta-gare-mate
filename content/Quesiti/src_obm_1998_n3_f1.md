@@ -483,7 +483,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*A média aritmética de seis números é 4; após adicionar um sétimo número, a média passa a ser 5. Determine o número adicionado.*
+*Arithmetic mean of six numbers is 4; after adding a seventh number the mean becomes 5. Find the added number.*
 
 > The arithmetic mean of six numbers is $4$. When we add a seventh number, the new mean is $5$. The number that was added is:
 > 
@@ -603,7 +603,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Numa calculadora, a tecla A mapeia x para 1/x, e a tecla 2 dobra; partindo de 2, digita-se a sequência ABABAB...AB (998 pressionamentos de tecla). Encontre o número resultante.*
+*On a calculator, key A maps x to 1/x and key 2 doubles; starting from 2, the sequence ABABAB...AB (998 keystrokes) is typed. Find the resulting number.*
 
 > On a calculator, key $A$ transforms the number $x$ on the display into $\dfrac{1}{x}$ and key $2$ multiplies by $2$ the number on the display. If the number $2$ is on the display and we type the sequence ABABABAB...AB (total of $998$ keystrokes), the number that will appear on the display is equal to:
 > 
@@ -906,7 +906,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*O preço da pizza é proporcional à área; uma pizza de 20 cm de diâmetro custa R$ 3,60. Determine o preço de uma pizza de 30 cm de diâmetro.*
+*Pizza price is proportional to area; a 20cm-diameter pizza costs R\$3.60. Find the price of a 30cm-diameter pizza.*
 
 > You enter a restaurant to eat pizza and expect to pay an amount proportional to the quantity of food ordered. If a pizza of $20\,\text{cm}$ in diameter costs R\$ $3{,}60$, how much should you expect to pay for another one of the same flavor with $30\,\text{cm}$ in diameter?
 > 
@@ -1057,7 +1057,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Dois rádios vendidos pelo mesmo preço, um com lucro de 25% e outro com prejuízo de 25%; determine o resultado líquido sobre o capital investido.*
+*Two radios sold at equal prices, one with 25% profit and one with 25% loss; find the net result on invested capital.*
 
 > I sold two radios at equal prices. On one of them I made a profit of $25\%$ over the purchase price, and on the other a loss of $25\%$. With respect to the invested capital:
 > 
@@ -1147,7 +1147,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Quatro pessoas fazem afirmações sobre a resposta de um problema; determine o número máximo de afirmações que podem ser verdadeiras ao mesmo tempo.*
+*Four people make statements about a problem's answer; find the maximum number that can be simultaneously true.*
 
 > Regarding the answer of a problem, Maurício, Paulo, Eduardo and Carlos made the following statements:
 > 
@@ -1231,7 +1231,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre os valores reais de x que satisfazem sqrt(x) + sqrt(1/x) <= 2.*
+*Find the real values of x satisfying sqrt(x) + sqrt(1/x) <= 2.*
 
 > The real values of $x$ that satisfy the inequality $\sqrt{x} + \sqrt{\dfrac{1}{x}} \le 2$ are:
 > 
@@ -1314,7 +1314,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Coloque duas A, duas B e duas C em uma tabela 2x3, uma em cada célula, de modo que nenhuma coluna contenha duas letras iguais; conte as disposições.*
+*Place two A's, two B's and two C's in a 2x3 table, one per cell, so that no column contains two equal letters; count the arrangements.*
 
 > In how many ways can one place in the table below two letters $A$, two letters $B$ and two letters $C$, one in each cell, so that there are no two equal letters in the same column?
 > 
@@ -1395,7 +1395,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Um viajante deveria caminhar por uma hora entre o norte e o leste, num ângulo de 30 graus em relação ao leste, mas, por engano, caminha por uma hora entre o oeste e o norte, num ângulo de 30 graus em relação ao norte; determine o ângulo, em relação ao norte, da direção que ele deve seguir agora.*
+*A traveler should walk one hour between north and east at 30 degrees from east, but mistakenly walks one hour between west and north at 30 degrees from north; find the angle from north of the direction he must now take.*
 
 > A traveler should walk for one hour in a direction between north and east, making $30^\circ$ with east. He got it wrong and walked for one hour in a direction between west and north, forming $30^\circ$ with north. To reach his destination, he must now take a direction that makes with north an angle of:
 > 
@@ -1470,7 +1470,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*As balsas levam 25 min e as lanchas, 15 min, de Rio a Niterói; determine quando a balsa que partiu às 10h01 será ultrapassada pela lancha que partiu às 10h07.*
+*Ferries take 25 min and launches 15 min from Rio to Niteroi; find when the ferry that left at 10h01 is overtaken by the launch that left at 10h07.*
 
 > Ferries go from Rio to Niterói in $25$ minutes and launches make the trip in $15$ minutes. At what time is the ferry that departed from Rio at 10h01min overtaken by the launch that left Rio at 10h07min?
 > 
@@ -1667,7 +1667,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Dado um cubo, considere os 27 pontos formados pelos vértices, pelos pontos médios das arestas, pelos centros das faces e pelo centro do cubo; conte as retas que passam por três desses pontos.*
+*Given a cube, consider the 27 points formed by vertices, edge midpoints, face centers and the cube center; count the lines passing through three of these points.*
 
 > Given a cube, consider the set of $27$ points formed by the vertices of this cube, the midpoints of its edges, the centers of its faces and the center of the cube. How many lines are there that pass through three of these points?
 > 

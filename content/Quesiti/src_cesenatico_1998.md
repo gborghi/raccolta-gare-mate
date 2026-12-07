@@ -109,6 +109,7 @@ level: nazionale
 **Metodo:** [[method_casi_conteggio|Counting by cases]]
 **Abilita:** [[skill_casework_accurato|Careful case analysis]], [[skill_modellizzazione|Modelling / translating the text]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+**Answer:** **11/16** · *deduced answer, not official*
 
 
 

@@ -85,6 +85,7 @@ level: OBM Nível 1
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
+**Risposta:** **55** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -97,6 +98,7 @@ level: OBM Nível 1
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
+**Answer:** **55** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1yqR4kFXiNS-fLCkeDRYOk8J6RO6JsMcg/view)
 
 
@@ -142,12 +144,13 @@ level: OBM Nível 1
 **Metodo:** [[method_doppio_conteggio|Doppio conteggio]]
 **Abilita:** [[skill_lettura_attenta|Lettura attenta]], [[skill_modellizzazione|Modellizzazione]], [[skill_stima|Stima]], [[skill_conteggio_sistematico|Conteggio sistematico]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
+**Risposta:** **32,5%** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*A partir de uma tabela de presença de 5 dias, na qual cada aluno faltou exatamente 2 dias, determine qual porcentagem do total de ausências ocorreu no dia de menor presença.*
+*From a 5-day attendance table where each student missed exactly 2 days, find what percent of total absences fell on the lowest-attendance day*
 
 > In a course lasting five days, the attendance of the students was recorded in the table below:
 > 
@@ -161,6 +164,7 @@ level: OBM Nível 1
 **Metodo:** [[method_doppio_conteggio|Doppio conteggio]]
 **Abilita:** [[skill_lettura_attenta|Lettura attenta]], [[skill_modellizzazione|Modellizzazione]], [[skill_stima|Stima]], [[skill_conteggio_sistematico|Systematic counting]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+**Answer:** **32,5%** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1yqR4kFXiNS-fLCkeDRYOk8J6RO6JsMcg/view)
 
 
@@ -195,13 +199,14 @@ level: OBM Nível 1
 **Metodo:** [[method_casework|Casework]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_modellizzazione|Modellizzazione]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Geometria]], [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** **10 cm²** · *risposta dedotta, non ufficiale*
 
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Cubra uma mesa de 88 cm x 95 cm com folhas quadradas de 10 cm; determine a área coberta por quatro folhas sobrepostas.*
+*Cover an 88 cm x 95 cm table with 10 cm square sheets; find area covered by four overlapping sheets*
 
 > Mariazinha wants to cover the top of a rectangular table measuring $88$ cm by $95$ cm with square sheets of cardstock of side $10$ cm, starting from one corner, as shown in the figure. The sheets are cut from a roll $10$ cm wide and placed in rows, without superpositions, up to reaching the borders. Since the sheets must not surpass the edges, they are folded over the borders, forming rectangular regions with two thicknesses of sheets (gray region) and a rectangular region with four thicknesses of sheets (dark gray region). What is the area of the region covered by four sheets?
 
@@ -211,6 +216,7 @@ level: OBM Nível 1
 **Metodo:** [[method_casework|Casework]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_modellizzazione|Modellizzazione]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Geometria]], [[Aritmetica e Teoria dei Numeri]]
+**Answer:** **10 cm²** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1yqR4kFXiNS-fLCkeDRYOk8J6RO6JsMcg/view)
 
 
@@ -244,12 +250,13 @@ level: OBM Nível 1
 **Metodo:** [[method_estremalita|Estremalità]], [[method_conteggio|Conteggio]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]], [[skill_stima|Stima]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
 **Area:** [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** **392** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*No número de 2008 dígitos 200920092009...2009, apague o menor número de dígitos de modo que a soma dos dígitos restantes seja 2008.*
+*In the 2008-digit number 200920092009...2009, erase fewest digits so the remaining digit sum is 2008*
 
 > The number $200920092009\ldots 2009$ has $2008$ digits. What is the smallest quantity of digits that must be erased, so that the sum of the remaining digits is $2008$?
 
@@ -257,6 +264,7 @@ level: OBM Nível 1
 **Metodo:** [[method_estremalita|Estremalità]], [[method_conteggio|Conteggio]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]], [[skill_stima|Stima]], [[skill_riconoscimento_pattern|Pattern recognition]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Answer:** **392** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1yqR4kFXiNS-fLCkeDRYOk8J6RO6JsMcg/view)
 
 
@@ -289,13 +297,14 @@ level: OBM Nível 1
 **Metodo:** [[method_conteggio|Conteggio]], [[method_estremalita|Estremalità]], [[method_casework|Casework]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_casework_accurato|Casework accurato]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** **252** · *risposta dedotta, non ufficiale*
 
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Família de números que compartilham todos pelo menos um dígito comum; determine o maior número possível de membros.*
+*Family of numbers that all share at least one common digit; find the largest possible number of members*
 
 > We say that two or more numbers belong to the same family when they all possess at least one digit in common. For example, the numbers $72$, $32$, $25$ and $22$ belong to the same family, since they all possess the digit $2$, whereas the numbers $123$, $245$ and $568$ do not belong to the same family, since there is no digit that appears in all three of these numbers. Determine the largest quantity of members of a family whose elements have at least one digit in common.
 
@@ -303,6 +312,7 @@ level: OBM Nível 1
 **Metodo:** [[method_conteggio|Conteggio]], [[method_estremalita|Estremalità]], [[method_casework|Casework]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_casework_accurato|Casework accurato]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Aritmetica e Teoria dei Numeri]]
+**Answer:** **252** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1yqR4kFXiNS-fLCkeDRYOk8J6RO6JsMcg/view)
 
 
@@ -350,7 +360,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Figuras construídas a partir de triângulos retângulos de catetos 6, 8, 10, colando lados iguais; compare os perímetros e maximize com três triângulos.*
+*Figures built from right triangles with legs 6,8,10 by gluing equal sides; compare perimeters and maximize with three triangles*
 
 > Carlinhos makes paper figures in the shape of right triangles with sides $6$ cm, $8$ cm and $10$ cm. In each triangle, the angle marked with $\circ$ is the smaller one. By making equal sides of these triangles coincide over a sheet, without overlapping, he draws the contour of each figure obtained (thick line), as in the examples alongside. The perimeter of a figure is the length of its contour.
 > 
@@ -466,7 +476,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Xadrez: 7 rodadas, 4 partidas por rodada, 8 jogadores; após a 3ª rodada, pode haver um grupo empatado na primeira colocação, com o restante empatado na segunda, e todas as pontuações podem ser diferentes?*
+*Chess: 7 rounds, 4 games/round, 8 players; after round 3, can there be a tied first-place group with the rest tied second, and can all scores differ*
 
 > A chess championship has $7$ rounds, with $4$ games per round, $8$ participants, whose scores per game are as usual: one point for a victory, half a point for a draw and no point for a defeat. Each pair of players faces each other exactly once.
 > 

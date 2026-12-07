@@ -57,7 +57,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Jogo das pilhas de pedras: prove que o número final de pilhas é invariante*
+*Stone-pile game: prove final pile count is invariant*
 
 > A game for one person has the following rules: initially there are ten piles of stones, with $1, 2, 3, \ldots, 10$ stones respectively. A move consists of performing one of the following two operations:
 > 
@@ -251,7 +251,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Função de soma de paridade igual: prove a cota de crescimento com constante c*
+*Same-parity sum function: prove growth bound with constant c*
 
 > Let $n$ be a positive integer. Define $S(n)$ as the smallest positive integer such that $S(n)$ and $n$ have the same parity and there do **not** exist positive integers $k, x_1, x_2, \ldots, x_k$ such that $x_1 + x_2 + \cdots + x_k = n$ and $x_1^2 + x_2^2 + \cdots + x_k^2 = S(n)$. Prove that there exist a real constant $c > 0$ and a positive integer $n_0$ such that $S(n) \ge cn^{3/2}$ for every $n \ge n_0$.
 

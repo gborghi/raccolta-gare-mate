@@ -360,6 +360,36 @@ level: Classi Prime
 
 
 
+<span class="atom-split" id="q08 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q08 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 8" data-tags="topic_geometria_piana,method_simmetria,skill_ragionamento_geometrico"></span>
+
+*Cammino minimo riflesso verso la riva del mare*
+
+> Sull’isola Kenoncè la spiaggia di RivaDritta è famosa perch´e la linea che separa
+> la terra dal mare rimane prefettamente rettilinea per molti chilometri.
+> Luca
+> ha acceso un fuoco sulla spiaggia a distanza di 6 metri esatti dalla riva e poi
+> si è addormentato mentre Claudia è andata a cercare altra legna. Ad un certo
+> punto, mentre si trova esattamente a 39 metri in linea d’aria dal fuoco e a 21
+> metri dalla riva, Claudia vede che il fuoco potrebbe bruciare Luca e allora decide
+> di correre verso un punto C della riva, prendere dell’acqua e andare di corsa a
+> spegnere il fuoco. Qual è la lunghezza del tragitto che Claudia percorre di corsa,
+> se sceglie C in modo che essa sia minima?
+> A 45 m
+> B 48 m
+> C 42 m
+> D 44 m
+> E 50 m
+> F 49 m
+
+**Topic:** [[topic_geometria_piana|Geometria piana]]
+**Metodo:** [[method_simmetria|Sfruttamento della simmetria]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
+**Area:** [[Geometria]]
+**Risposta:** A
+**Fonte:** [apri PDF p.1](https://drive.google.com/file/d/1Kz4oMcFcg7Rb6TD-5d6ezy9elY5k049O/view)
+
+
+
 <span class="atom-split" id="q09" data-atom="q09" data-title="Quesito 9" data-tags="topic_combinatoria,topic_disuguaglianze,method_disuguaglianze,skill_riconoscimento_pattern"></span>
 
 <div class="qlang-switch" data-default="it"></div>

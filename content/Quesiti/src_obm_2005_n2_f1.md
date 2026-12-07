@@ -267,7 +267,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Livro de 600 páginas, impresso em branco nas páginas cujo número é múltiplo de 3 ou 4; conte as páginas impressas.*
+*600-page book printed blank on pages whose number is a multiple of 3 or 4; count printed pages*
 
 > Due to a printing defect, a $600$-page book has blank all the pages whose numbers are multiples of $3$ or of $4$. How many pages are printed?
 > A) $100$ \quad B) $150$ \quad C) $250$ \quad D) $300$ \quad E) $430$
@@ -276,6 +276,22 @@ level: OBM Nível 2
 **Metodo:** [[method_inclusione_esclusione|Inclusione-esclusione]], [[method_conteggio|Conteggio]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Careful reading of the text]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+**Risposta:** D
+**Fonte:** [apri PDF](https://drive.google.com/file/d/167dTgeiNJWCfw7mZFeAHtA0QE9-mHLFf/view)
+
+
+
+<span class="atom-split" id="q05 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q05 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 5" data-tags="topic_aritmetica,topic_combinatoria,method_inclusione_esclusione,method_conteggio,skill_conteggio_sistematico"></span>
+
+*600-page book printed blank on pages whose number is a multiple of 3 or 4; count printed pages*
+
+> Due to a printing defect, a $600$-page book has blank all the pages whose numbers are multiples of $3$ or of $4$. How many pages are printed?
+> A) $100$ \quad B) $150$ \quad C) $250$ \quad D) $300$ \quad E) $430$
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
+**Metodo:** [[method_inclusione_esclusione|Inclusione-esclusione]], [[method_conteggio|Conteggio]]
+**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]]
+**Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
 **Risposta:** D
 **Fonte:** [apri PDF](https://drive.google.com/file/d/167dTgeiNJWCfw7mZFeAHtA0QE9-mHLFf/view)
 
@@ -382,7 +398,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sequência em que cada termo a partir do terceiro é a soma dos dois anteriores; dado que o 2º termo é 1 e o 5º termo é 2005, determine o 6º termo.*
+*Sequence where each term from the third is the sum of the two preceding; given 2nd=1, 5th=2005, find 6th*
 
 > In a sequence, each term, starting from the third, is the sum of the two nearest preceding terms. The second term equals $1$ and the fifth term equals $2005$. What is the sixth term?
 > A) $3\,002$ \quad B) $3\,008$ \quad C) $3\,010$ \quad D) $4\,002$ \quad E) $5\,004$
@@ -701,7 +717,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Dois triângulos equiláteros apoiados sobre uma reta, com ângulos da base 75 e 65; determine o ângulo superior x.*
+*Two equilateral triangles standing on a line with base angles 75 and 65; find top angle x*
 
 > In the figure, the two triangles are equilateral. What is the value of the angle $x$? (The triangles stand on a horizontal line, making angles of $75^\circ$ and $65^\circ$ with it; $x$ is the angle at their intersection at the top.)
 > A) $30^\circ$ \quad B) $40^\circ$ \quad C) $50^\circ$ \quad D) $60^\circ$ \quad E) $70^\circ$
@@ -806,7 +822,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*O serralheiro solda peças em forma de S iguais (10,5,5,10 cm) usando 20 m de haste; qual desenho é a extremidade do painel?*
+*Locksmith welds equal S-shaped pieces (10,5,5,10 cm) using 20 m of rod; which drawing is the panel's end*
 
 > A locksmith welds metal rods to produce equal pieces that will be joined to form the panel below. The drawing alongside shows the measurements, in centimetres, of one of these pieces (an S/zig-zag shape with segments $10$, $5$, $5$, $10$). The locksmith uses exactly $20$ metres of rod to do his work. Which of the drawings below represents the end of the panel?
 > (Options A-E are drawings.)
@@ -907,7 +923,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os números entre 10 e 13000 formados por dígitos consecutivos em ordem crescente*
+*Count numbers between 10 and 13000 made of consecutive digits in increasing order*
 
 > How many numbers between $10$ and $13000$, when read from left to right, are formed by consecutive digits in increasing order? For example, $456$ is one such number, but $7890$ is not.
 > A) $10$ \quad B) $13$ \quad C) $18$ \quad D) $22$ \quad E) $25$
@@ -1031,6 +1047,23 @@ level: OBM Nível 2
 **Metodo:** [[method_simmetria|Using symmetry]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria|Geometry]]
+**Risposta:** C
+**Fonte:** [apri PDF](https://drive.google.com/file/d/167dTgeiNJWCfw7mZFeAHtA0QE9-mHLFf/view)
+
+
+
+<span class="atom-split" id="q19 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q19 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 19" data-tags="topic_geometria_piana,skill_ragionamento_geometrico,skill_manipolazione_algebrica"></span>
+
+*Smaller circles of equal radius r, centres at vertices of a square, inside larger circle; ratio of grey areas a/b*
+
+> In the figure, all the smaller circles have the same radius $r$ and the centres of the circles that touch the larger circle are the vertices of a square. Let $a$ and $b$ be the grey areas indicated in the figure. Then the ratio $\dfrac{a}{b}$ equals:
+> A) $\dfrac{1}{2}$ \quad B) $\dfrac{2}{3}$ \quad C) $1$ \quad D) $\dfrac{3}{2}$ \quad E) $2$
+
+![[src_obm_2005_n2_f1__Q19.png]]
+
+**Topic:** [[topic_geometria_piana|Geometria piana]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
+**Area:** [[Geometria]]
 **Risposta:** C
 **Fonte:** [apri PDF](https://drive.google.com/file/d/167dTgeiNJWCfw7mZFeAHtA0QE9-mHLFf/view)
 
@@ -1280,7 +1313,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Coloque os números escolhidos de 1..10 nos círculos brancos de modo que a soma dos vizinhos seja um quadrado perfeito; 2 são dados; encontre a soma total*
+*Place chosen numbers from 1..10 in white circles so neighbours sum to a perfect square; 2 given; find total sum*
 
 > Among the numbers $1, 2, 3, 4, 5, 6, 7, 8, 9$ and $10$, choose some and place them in the white circles so that the sum of the numbers in two neighbouring circles is always a perfect square. Note: the $2$ has already been placed in one of the circles, and repeated numbers are not allowed; moreover, circles separated by the black rectangle are not neighbours. The sum of the numbers placed in all the white circles is:
 > A) $36$ \quad B) $46$ \quad C) $47$ \quad D) $49$ \quad E) $55$

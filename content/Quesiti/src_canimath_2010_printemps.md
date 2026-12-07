@@ -43,7 +43,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trouver tous les entiers 1<x<y<z dont la somme symétrique est égale à 2009.*
+*Find all integers 1<x<y<z whose symmetric sum equals 2009*
 
 > Find all integers $x$, $y$, $z$ that satisfy:
 > $$1 < x < y < z \quad \text{and} \quad x + y + z + xy + yz + zx + xyz = 2009.$$

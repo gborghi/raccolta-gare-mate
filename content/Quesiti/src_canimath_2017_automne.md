@@ -96,7 +96,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*a_n = dernier chiffre de la somme des chiffres de 2005 écrit n fois de suite ; trouver n tel que a_n=0 et calculer une somme*
+*a_n = last digit of digit-sum of 2005 written n times in a row; find n with a_n=0 and compute a sum*
 
 > For every strictly positive integer $n$, define $a_n$ as the last digit of the sum of the digits of the number $2005\,2005\ldots 2005$ (one writes "$2005$" $n$ times in a row). For example, $a_1 = 7$ and $a_2 = 4$.
 > a) Which strictly positive integers $n$ satisfy $a_n = 0$?
@@ -146,7 +146,7 @@ Gioco da portiere per tre giocatori: contare le fasi totali e trovare chi ha seg
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Jeu de gardien de but à trois joueurs : compter le nombre total de phases et déterminer qui a marqué le 6e but*
+*Three-player goalkeeper game: count total phases and find who scored the 6th goal*
 
 > Football with three people is played in successive phases: one player is the goalkeeper while the other two, called "field players", try to score a goal. As soon as a player scores, the phase ends and that player becomes the goalkeeper for the next phase. Amandine, Bobby and Charles play this game. When the game is over, they recall that Amandine was a field player $12$ times, Bobby $21$ times, and Charles $8$ times.
 > a) How many phases were there in total?
@@ -281,7 +281,7 @@ Gioco da portiere per tre giocatori: contare le fasi totali e trovare chi ha seg
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trouver toutes les valeurs de xyz sachant que x+2y=z et x^2-4y^2+z^2=310.*
+*Find all values of xyz given x+2y=z and x^2-4y^2+z^2=310*
 
 > The strictly positive integers $x$, $y$ and $z$ satisfy the two following equations: $x + 2y = z$ and $x^2 - 4y^2 + z^2 = 310$. Find all the values that the product $xyz$ can take.
 
@@ -369,7 +369,7 @@ Numeri *2012 (±1) su un cerchio, non 10 somma consecutiva fino a 0; trovare pos
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Rectangle ABCD, E = pied de la perpendiculaire abaissée de B sur AC, cercle passant par A et E et centré sur (AD), F sur [CD] ; prouver que BF bissecte l'angle AFC*
+*Rectangle ABCD, E = foot of perp from B to AC, circle through A and E centred on (AD), F on [CD]; prove BF bisects angle AFC*
 
 > Let $ABCD$ be a rectangle such that $AB > BC$. Let $E$ be the orthogonal projection of $B$ onto $(AC)$, and $\Gamma$ the circle passing through $A$ and $E$ whose centre lies on $(AD)$. Let $F$ be the point of intersection of $\Gamma$ and $[CD]$. Prove that $(BF)$ is the bisector of $\widehat{AFC}$.
 

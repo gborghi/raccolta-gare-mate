@@ -314,7 +314,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Tabuleiro com 1–10; apague a,b, escreva a+b+ab/S; encontre a contagem de operações e o valor máximo restante*
+*Board with 1–10; erase a,b write a+b+ab/S; find operation count and max remaining value*
 
 > On a board the numbers $1, 2, \ldots, 10$ are written. At each step we choose two numbers $a$ and $b$ on the board, erase them, and write the number
 > $$a + b + \frac{ab}{S_{a,b}}$$
@@ -369,7 +369,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Soma dos dígitos s(n): encontre todos os pares de inteiros positivos (a,b) para os quais s(an+b)−s(n) tenha valor finito*
+*Digit sum s(n): find all positive integer pairs (a,b) making s(an+b)−s(n) finitely valued*
 
 > For every positive integer $n$, define $s(n)$ as the sum of the digits of $n$. Determine all pairs $(a, b)$ of positive integers for which
 > $$s(an + b) - s(n)$$
@@ -379,4 +379,20 @@ level: OBM Nível 3
 **Metodo:** [[method_congruenze|Congruenze]], [[method_induzione|Induzione]], [[method_casework|Casework]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_astrazione|Astrazione]], [[skill_stima|Estimation and approximation]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Algebra e Analisi|Algebra and analysis]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1n-tmzEBlNIungaQ43-LsU9CzJBumtIxE/view)
+
+
+
+<span class="atom-split" id="q06 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q06 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 6" data-tags="topic_aritmetica,topic_algebra,method_congruenze,method_induzione,method_casework,skill_manipolazione_algebrica,skill_riconoscimento_pattern,skill_astrazione"></span>
+
+*Digit sum s(n): find all positive integer pairs (a,b) making s(an+b)−s(n) finitely valued*
+
+> For every positive integer $n$, define $s(n)$ as the sum of the digits of $n$. Determine all pairs $(a, b)$ of positive integers for which
+> $$s(an + b) - s(n)$$
+> takes only finitely many values as $n$ ranges over all positive integers.
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
+**Metodo:** [[method_congruenze|Congruenze]], [[method_induzione|Induzione]], [[method_casework|Casework]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_astrazione|Astrazione]]
+**Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1n-tmzEBlNIungaQ43-LsU9CzJBumtIxE/view)

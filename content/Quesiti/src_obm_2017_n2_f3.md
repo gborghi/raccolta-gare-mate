@@ -110,7 +110,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Equação real em x,y,z; prove que C=-1 e encontre a solução*
+*Real equation in x,y,z; prove C=-1 and find solution*
 
 > We know that $C$ is a real number and $x$, $y$, $z$ are distinct nonzero real numbers satisfying:
 > $$x + \frac{y}{z} = y + \frac{z}{x} = z + \frac{x}{y} = C.$$
@@ -160,7 +160,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Tabela n×n com células pretas/brancas; cada linha e cada coluna contêm contagens diferentes.*
+*n×n table with black/white cells; row and column each contain different counts*
 
 > Let $n > 1$ be a positive integer. Consider an $n \times n$ table in which some of the $n^2$ cells are painted black and the remaining cells are painted white. Prove that it is possible to choose $(n-1)^2$ cells from the table such that, after removing the row and column containing each chosen cell, the number of black cells and white cells remaining is different.
 

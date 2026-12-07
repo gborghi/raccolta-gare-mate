@@ -216,7 +216,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Partager les entiers de 1 à 10 en paires ayant cinq sommes premières distinctes ; étendre à 1–20*
+*Partition integers 1–10 into pairs with five distinct prime sums; extend to 1–20*
 
 > a) Is it possible to partition the integers $1, 2, 3, \ldots, 10$ into five pairs such that the five pairwise sums are five different prime numbers?
 > 
@@ -262,7 +262,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Tournoi de football : déterminer le nombre d'équipes à partir des règles de notation pour les victoires, les matchs nuls et les défaites*
+*Football tournament: find number of teams given win/draw/loss scoring rules*
 
 > In a football tournament, each team plays against every other team exactly twice. There are no draws; a win earns two points and a loss earns zero points. It turns out that only one team has won the tournament with $26$ points, and the two last-placed teams are tied with $20$ points each. Determine the number of teams, and give an example of a tournament where these results occur.
 
@@ -359,7 +359,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Suites d'entiers à 10 termes satisfaisant x_10 ≤ 2(x_1+…+x_9)*
+*Integer sequences satisfying x_10 ≤ 2(x_1+…+x_9) with 10 terms*
 
 > Determine all integer sequences $x_1, x_2, \ldots, x_{10}$ such that
 > $$0 < x_1 < x_2 < \cdots < x_{10}$$

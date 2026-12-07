@@ -96,7 +96,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Max marcou células em um tabuleiro 2×3n com restrição de adjacência; conte as configurações*
+*Max marked cells in 2×3n board with adjacency constraint; count configurations*
 
 > Let $n$ be a positive integer. On a $2 \times 3n$ board, we mark some cells so that every cell (marked or not) is adjacent to at most two other distinct marked cells. Two cells are *adjacent* when they are distinct and share at least one vertex in common (i.e., they are neighbors horizontally, vertically, or diagonally); a cell is not adjacent to itself.
 > 
@@ -149,7 +149,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre todos os k positivos e os a irracionais >1 tais que floor(a^n) seja quadrado perfeito menos k para todos os n grandes.*
+*Find all positive k and irrational a>1 such that floor(a^n) is perfect square minus k for all large n*
 
 > Find all positive integers $k$ for which there exists an irrational number $a > 1$ and a positive integer $N$ such that $\lfloor a^n \rfloor$ is a perfect square minus $k$, for every integer $n$ with $n > N$.
 > 
@@ -202,7 +202,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre o menor número real que pertence a todo conjunto enquadrado (limitado, fechado sob (a-b)^2).*
+*Find smallest real belonging to every framed (bounded, closed under (a-b)^2) set*
 
 > A set $X$ of real numbers, finite or infinite, is called *bounded* when there exists a real $M$ such that $|x| \le M$ for all $x \in X$. For example, $A = [-3, n]$ and $B = \{2^k : k \in \mathbb{Z}_{\ge 0}\} = \{1, 2, 4, 8, \ldots\}$ are bounded (taking $M \ge n$ and $M \ge 1$, respectively). On the other hand, $C = \mathbb{Z}$ and $D = \mathbb{R}_{\ge 0}$ are not bounded.
 > 

@@ -63,7 +63,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conjuntos preciosos de dominós: prove, conte os duplos, conte todos*
+*Domino precious sets: prove, count doubles, count all*
 
 > A domino set is formed by 28 different pieces. Each piece has two halves, each half having from zero to six dots.
 > 

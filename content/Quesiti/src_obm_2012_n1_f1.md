@@ -151,7 +151,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os inteiros positivos cujo maior divisor próprio é 9*
+*Count positive integers whose largest proper divisor is 9*
 
 > How many positive integers have 9 as their greatest divisor other than the number itself?
 > 
@@ -474,7 +474,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Preencha uma tabela 2×3 com números inteiros positivos distintos de modo que o produto de cada linha seja 210.*
+*Fill 2×3 table with distinct positive integers so each row product is 210*
 
 > In the $2 \times 3$ table below, we write a positive integer in each cell so that the product of the numbers in each row equals 210, and all six numbers in the table are distinct. In how many ways can this be done?
 > 
@@ -882,7 +882,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Porcentagem de famílias com gatos e cães, considerando os dados de sobreposição*
+*Percentage of families with both cats and dogs given overlap data*
 
 > In Cajamirins, 20\% of families have cats (though fewer also have dogs), and 25\% of the families that have cats also have dogs. It is also known that 20\% of families have no dog. What percentage of families have both species as pets?
 > 

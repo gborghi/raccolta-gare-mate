@@ -698,6 +698,7 @@ level: 2 livello
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Skill:** [[skill_ragionamento_geometrico|Geometric reasoning]]
 **Area:** [[Geometria|Geometry]]
+**Answer:** **72°** · *deduced answer, not official*
 
 
 

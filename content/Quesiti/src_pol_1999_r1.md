@@ -101,6 +101,7 @@ level: Olimpiade Polacca Round 1
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria]]
+**Risposta:** **45°** · *risposta dedotta, non ufficiale*
 
 
 
@@ -255,6 +256,7 @@ level: Olimpiade Polacca Round 1
 **Metodo:** [[method_estremalita|Estremalità]], [[method_conteggio|Conteggio]], [[method_bigezione|Bigezione / corrispondenza]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_astrazione|Astrazione]]
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Algebra e Analisi]]
+**Risposta:** **⌈log₂ n⌉** · *risposta dedotta, non ufficiale*
 
 
 
@@ -351,6 +353,20 @@ level: Olimpiade Polacca Round 1
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]], [[method_conteggio|Conteggio combinatorio]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_modellizzazione|Modellizzazione]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
+
+
+
+<span class="atom-split" id="q11 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q11 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 11" data-tags="topic_probabilita,topic_combinatoria,method_ricorsione,method_induzione,skill_conteggio_sistematico,skill_modellizzazione"></span>
+
+*Urn Polya scheme: white+black ball plus 50 white and 50 black; 50 times draw and return with extra same-color ball; most probable number of white balls.*
+
+> There are a white ball and a black ball in an urn. In addition, we are given 50 white and 50 black balls. We repeat the following procedure 50 times: we choose at random one ball from the urn and return it to the urn together with another ball of the same color. What will be the most probable numbers of white balls in the urn?
+
+**Topic:** [[topic_probabilita|Probabilità]], [[topic_combinatoria|Combinatoria]]
+**Metodo:** [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]]
+**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_modellizzazione|Modellizzazione]]
+**Area:** [[Combinatoria, Logica e Probabilita]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1V7oOSGsHAxL_5EghkpgLngf57hM1XtSP/view)
 
 
 

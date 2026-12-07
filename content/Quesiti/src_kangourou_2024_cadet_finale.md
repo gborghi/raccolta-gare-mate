@@ -172,6 +172,7 @@ level: kangourou
 **Metodo:** [[method_estremalita|Extremal principle]]
 **Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]], [[skill_modellizzazione|Modelling / translating the text]]
 **Area:** [[Geometria|Geometry]]
+**Answer:** 60
 
 
 
@@ -235,3 +236,4 @@ level: kangourou
 **Metodo:** [[method_estremalita|Extremal principle]], [[method_conteggio|Combinatorial counting]]
 **Abilita:** [[skill_astrazione|Abstraction / generalisation]], [[skill_ragionamento_geometrico|Geometric reasoning]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Geometria|Geometry]]
+**Answer:** 4048

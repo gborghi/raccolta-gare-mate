@@ -672,7 +672,7 @@ Gioco di probabilità con scatole opache che nascondono dolci; scelte in stile M
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Soit E(x)={ent(k/x): k in N∗} l'ensemble des parties entières ; caractériser les réels alpha, beta dont les ensembles ont une intersection vide (P-cap) ou une union égale à N∗ (P-cup) ; théorèmes de type Beatty au moyen d'un argument de réseau géométrique*
+*Sets E(x)={ent(k/x): k in N∗} of integer parts; characterize reals alpha,beta whose sets have empty intersection (P-cap) or union N∗ (P-cup); Beatty-type theorems via a geometric lattice argument*
 
 > Problem 3: Intersections and reunions.
 > 

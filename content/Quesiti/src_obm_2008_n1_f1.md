@@ -48,7 +48,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Segmentos de 1 cm para formar triângulos equiláteros; qual contagem é impossível*
+*Segments of 1 cm to form equilateral triangles; which count is impossible*
 
 > With segments of 1 cm in length we can form triangles. For example, with nine segments we can form an equilateral triangle of side 3. With which number of segments is it impossible to form an equilateral triangle?
 > 
@@ -183,7 +183,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Pesquisa de preferência de cores com gráficos de pizza; determine a classificação geral*
+*Color preference survey with pie charts; determine overall ranking*
 
 > A survey was conducted with people of both sexes, in equal numbers, asking: Among the colors blue, red, and yellow, which do you prefer? Each person gave exactly one answer. The results appear in pie charts below.
 > 
@@ -504,7 +504,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Dois trapézios iguais unidos formam um quadrado com um furo quadrado interno; determine a área.*
+*Two equal trapezoids joined to form a square with inner square hole; find area*
 
 > By joining two equal trapezoids with bases $30\,\text{cm}$ and $50\,\text{cm}$, side by side, we can form a square of area $2500\,\text{cm}^2$, with a square hole in the middle. What is the area of each trapezoid, in $\text{cm}^2$?
 > 
@@ -771,7 +771,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triângulo com AE=BE=CE=CD e ângulos alfa, beta; ache alfa/beta*
+*Triangle with AE=BE=CE=CD and angles alpha, beta; find alpha/beta*
 
 > In the drawing, $AE = BE = CE = CD$. Also, $\alpha$ and $\beta$ are angle measures. What is the value of the ratio $\dfrac{\alpha}{\beta}$?
 > 
@@ -1046,7 +1046,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Cartas com 5 cores em 5 regiões; rotações tornam as cartas equivalentes; conte as cartas distintas*
+*Cards with 5 colors in 5 regions; rotations make cards equivalent; count distinct cards*
 
 > Soninha has many cards. Each card has five different colors (green, blue, red, yellow, orange), one in each region of the design. In the figure below, for example, the two cards shown are equal, since one can be rotated to match the other. How many different cards can Soninha produce?
 > 

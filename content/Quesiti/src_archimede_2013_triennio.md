@@ -293,9 +293,7 @@ level: triennio
 
 ![[src_archimede_2013_triennio__prob12.png]]
 
-> Given a triangle ABC, draw the bisector from the vertex A, meeting the side BC at the point D. If CD + CA = 12 m and CD =
-> 1
-> 3BC, what is the perimeter of the triangle?
+> Given a triangle $ABC$, draw the bisector from the vertex $A$, meeting the side $BC$ at the point $D$. If $CD + CA = 12$ m and $CD = \frac{1}{3}BC$, what is the perimeter of the triangle?
 >
 > - **(A)** less than 32 m
 > - **(B)** 32 m

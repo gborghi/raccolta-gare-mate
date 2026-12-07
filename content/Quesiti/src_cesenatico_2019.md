@@ -65,7 +65,7 @@ level: nazionale
 
 *If p + q squared is a perfect square, then p squared plus q to the n is never a perfect square*
 
-> Let p and q be prime numbers. Prove that, if p + q2 is a perfect square, then the number p2 + qn is not a perfect square for any positive integer n.
+> Let p and q be prime numbers. Prove that, if $p+q^{2}$ is a perfect square, then the number $p^{2}+q^{n}$ is not a perfect square for any positive integer n.
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]

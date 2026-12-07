@@ -554,7 +554,7 @@ level: biennio
 > - **(B)** 54°
 > - **(C)** 60°
 > - **(D)** 45°
-> - **(E)** 72° O A B C D P
+> - **(E)** $72^{\circ}$
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_trigonometria|Trigonometric techniques]]

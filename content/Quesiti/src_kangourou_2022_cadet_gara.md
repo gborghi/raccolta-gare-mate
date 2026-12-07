@@ -500,7 +500,7 @@ level: kangourou
 > In one and the same circle a regular hexagon and an equilateral triangle are inscribed. Dividing the area of the hexagon by the area of the triangle, what number do you get?
 >
 > A) 2
-> B) √3
+> B) $\sqrt{3}$
 > C) 3/2
 > D) 4/3
 > E) 7/6
@@ -1034,6 +1034,33 @@ level: kangourou
 **Abilita:** [[skill_modellizzazione|Modelling / translating the text]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
 **Area:** [[Algebra e Analisi|Algebra and analysis]]
 **Answer:** B
+
+
+
+<span class="atom-split" id="q20 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q20 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 20" data-tags="topic_algebra,skill_modellizzazione"></span>
+
+*Frazione di strada percorsa in bici*
+
+> Marco pedala sempre alla stessa velocità e cammina sempre alla stessa velocità. 
+> Per coprire il percorso casa - lago andata e ritorno impiega 20 minuti quando è in bici 
+> e 60 minuti quando è a piedi. Ieri Marco è partito da casa in bici ma, lungo la strada, 
+> si è fermato a casa della sua amica Eva e, dopo avervi lasciato la bici, ha proseguito 
+> a piedi. Al ritorno ha camminato fino alla casa di Eva, ha ripreso la bici e ha pedalato 
+> fino a casa. Il suo giro completo, senza contare le soste, è durato 52 minuti. Quale 
+> frazione di strada Marco ha percorso in bici?
+> A) 1/6	 	
+> B) 1/5	
+> 	
+> C) 1/4	 	
+> D) 1/3	 	
+> E) Il problema ammette più di una soluzione. 
+> I quesiti dal N. 21 al N. 30 valgono 5 punti ciascuno
+
+**Topic:** [[topic_algebra|Algebra]]
+**Abilita:** [[skill_modellizzazione|Modellizzazione / traduzione del testo]]
+**Area:** [[Algebra e Analisi]]
+**Risposta:** B
+**Fonte:** [apri PDF p.4](https://drive.google.com/file/d/1IP_YL3zekxV4Y9pMeuaGKNKcTP5owsa7/view)
 
 
 

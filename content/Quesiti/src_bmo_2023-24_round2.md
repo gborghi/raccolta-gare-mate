@@ -45,6 +45,22 @@ level: BMO Round 2
 
 
 
+<span class="atom-split" id="q01 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q01 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 1" data-tags="topic_aritmetica,topic_combinatoria,method_casework,method_congruenze,skill_lettura_attenta,skill_riconoscimento_pattern,skill_conteggio_sistematico"></span>
+
+*Prove 49 of first 60 terms of a decimal sequence have ≥3 prime factors*
+
+> In the sequence $7, 76, 769, 7692, 76923, 769230, \ldots$, the $n$th term is given by the first $n$ digits after the decimal point in the expansion of $10/13 = 0.7692307692\ldots$
+> 
+> Prove that of the first 60 terms of the sequence, at least 49 have three or more prime factors (repeated prime factors are allowed; for example, $76 = 2 \times 2 \times 19$ has three prime factors).
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
+**Metodo:** [[method_casework|Casework]], [[method_congruenze|Congruenze]]
+**Abilita:** [[skill_lettura_attenta|Lettura attenta]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_conteggio_sistematico|Conteggio sistematico]]
+**Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1qirmXk6tq7Hx6xI5cofs-qU6mUOTNEF2/view)
+
+
+
 <span class="atom-split" id="q02" data-atom="q02" data-title="Quesito 2" data-tags="topic_funzionali,topic_algebra,method_fattorizzazione,method_induzione,method_casework,skill_manipolazione_algebrica,skill_ragionamento_geometrico,skill_riconoscimento_pattern"></span>
 
 <div class="qlang-switch" data-default="en"></div>

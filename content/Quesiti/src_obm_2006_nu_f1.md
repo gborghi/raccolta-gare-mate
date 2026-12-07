@@ -245,7 +245,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre uma solução particular de uma EDO linear com dados iniciais nulos.*
+*Find a particular solution of a linear ODE with zero initial data*
 
 > The functions $y_1(t) = (1 + t^2)\,e^{t}$, $y_2(t) = (1 + t^2)\,e^{-t}$, and $y_3(t) = (-1 + t^2)\,e^{-t}$ are solutions of the differential equation
 > $$y''(t) + a(t)\,y'(t) + b(t)\,y(t) = c(t),$$

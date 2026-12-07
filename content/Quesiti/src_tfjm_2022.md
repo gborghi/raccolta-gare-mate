@@ -103,7 +103,7 @@ level: TFJM²
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Polygones pliés : étudier les polygones aplatis (plis) obtenables en pliant répétitivement un polygone convexe avec des plis convexes, y compris la périodicité des séquences résultantes.*
+*Folding polygons: study the flattened polygons (plies) obtainable by repeatedly folding a convex polygon with convex creases, including periodicity of resulting sequences.*
 
 > Folding of polygons.
 > 
@@ -329,7 +329,7 @@ Un professore confinato vuole sostituire Perrine per ricostruire l'arrangamento 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Un professeur confiné souhaite que la suppléante Perrine reconstitue l'arrangement des places de n élèves ; déterminer le nombre minimal de questions nécessaires selon plusieurs types de questions autorisés, avec des réponses adaptatives, des erreurs et des mensonges.*
+*A confined professor wants substitute Perrine to reconstruct the seating arrangement of n pupils; find the minimal number of questions needed under several allowed question types, with adaptive answers, errors, and lying.*
 
 > Confined professor.
 > 
@@ -442,7 +442,7 @@ Un cercatore d'oro senza memoria utilizza tre strumenti con vite limitate che i 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Un chercheur d'or sans mémoire utilise trois outils à durée de vie limitée que les gobelins peuvent réparer pendant la nuit ; il oublie tout chaque jour, il faut donc trouver une stratégie minimisant le coût total c_n sans jamais perdre de pépites, puis généraliser au cas de k outils, de talismans porte-bonheur et de sauveteurs.*
+*A memoryless gold-seeker uses three tools with limited lifetimes that goblins can repair overnight; he forgets everything daily, so find a strategy minimizing total cost c_n while never losing nuggets, then generalize to k tools, lucky charms, and rescuers.*
 
 > Memoryless dwarf.
 > 
@@ -570,7 +570,7 @@ Un cercatore d'oro senza memoria utilizza tre strumenti con vite limitate che i 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Bricolage microscopique : quelles configurations de droites Malo peut-il atteindre à partir d'une autre en utilisant trois opérations (réfléchir une droite par rapport à une autre, mettre à l'échelle l'ensemble de l'image par lambda, translater par un vecteur) ; étude des configurations sur réseaux carrés et triangulaires, ainsi que de l'interchangeabilité.*
+*Microscopic tinkering: which line configurations Malo can reach from another using three operations (reflect a line across another, scale the whole picture by lambda, translate by a vector); study square and triangular grid configurations and interchangeability.*
 
 > Microscopic tinkering (bricolage).
 > 
@@ -693,7 +693,7 @@ Un cercatore d'oro senza memoria utilizza tre strumenti con vite limitate che i 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Villes jumelées : chaque jour, Aliénor choisit un habitant de A sans correspondant, et Boniface en assigne un dans B en préservant l'amitié ; étudier les jumelages parfaits ainsi que la compatibilité asymétrique/symétrique maximale C(A,B), D(A,B) pour les villes-cycles et la ville infinie Z.*
+*Twin towns: each day Aliénor picks an inhabitant of A without a correspondent and Boniface assigns one in B preserving friendship; study perfect twinnings and the maximal asymmetric/symmetric compatibility C(A,B), D(A,B) for cycle-towns and the infinite town Z.*
 
 > Twin towns (Villes jumelées).
 > 
@@ -827,7 +827,7 @@ Un cercatore d'oro senza memoria utilizza tre strumenti con vite limitate che i 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Promenade de chiens : n chiens se déplacent chacun d'une unité par seconde vers le chien suivant (de manière cyclique) ; Boule, tenu en laisse de longueur L, doit éviter de rompre les laisses, qu'il reste sur place ou qu'il bouge ; étudier le cas du triangle, les longueurs de laisse universelles, ainsi que les variantes où un chien poursuit un chat sur un N-gone ou sur une droite.*
+*Dog walk: n dogs each move one unit per second toward the next dog (cyclically); Boule on a leash of length L must avoid breaking leashes whether he stays put or moves; study triangle case, universal leash lengths, and variants where a dog chases a cat on an N-gon or a line.*
 
 > Dog walk (Promenade de chiens).
 > 

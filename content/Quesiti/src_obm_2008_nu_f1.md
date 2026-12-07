@@ -144,7 +144,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte o número de maneiras pelas quais Esmeralda caminha 2008 passos em uma rede inteira, terminando na origem.*
+*Count ways Esmeralda walks 2008 steps on integer lattice ending at origin*
 
 > Esmeralda walks through the points with integer coordinates of the plane. If at a given moment she is at point $(a, b)$, in one step she can move to one of the two following points: $(a+1, b)$, $(a-1, b)$, $(a, b+1)$ or $(a, b-1)$. In how many ways can Esmeralda start from $(0, 0)$ and walk exactly $2008$ steps, ending at $(0, 0)$?
 

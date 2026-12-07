@@ -47,7 +47,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Prove que todo número inteiro positivo n tem uma chapa com exatamente n dígitos.*
+*Prove every positive integer n has a chapa with exactly n digits*
 
 > We say that a positive integer is a **chapa** if it is formed only by non-zero digits and the sum of the squares of its digits is also a perfect square. For example, 221 is a chapa because $2^2 + 2^2 + 1^2 = 9 = 3^2$ and all its digits are non-zero; 403 is not a chapa because $4^2 + 0^2 + 3^2 = 5^2$ but one of its digits is zero; and 5 is not a chapa because $1^2 + 2^2 = 5$ is not a perfect square (note: if all digits of 403 are non-zero then $1^2 + 2^2 = 5$ is not a perfect square).
 > 
@@ -90,12 +90,13 @@ level: OBM Nível 3
 **Metodo:** [[method_casework|Casework]], [[method_cassetti|Principio dei cassetti]], [[method_estremalita|Principio di estremalita]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]], [[skill_casework_accurato|Casework accurato]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
+**Risposta:** **1890** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre o mínimo m tal que toda distribuição de 2011 adesivos entre 33 amigos seja incompleta.*
+*Find minimum m so every distribution of 2011 stickers among 33 friends is incomplete*
 
 > An album composed of 2011 stickers is being collected by 33 friends. A distribution among the 33 friends is called *incomplete* when there exists at least one of the 33 friends who has fewer than $m$ stickers. Determine the minimum value of $m$ with the following property: every distribution of stickers among the 33 friends is such that, for any two friends, both are missing, for each of them, at least $m$ stickers in common.
 
@@ -103,6 +104,7 @@ level: OBM Nível 3
 **Metodo:** [[method_casework|Casework]], [[method_cassetti|Principio dei cassetti]], [[method_estremalita|Extremal principle]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]], [[skill_casework_accurato|Casework accurato]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+**Answer:** **1890** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1lg8sglroGshD0xnLsEEaoJUunh8VJxYI/view)
 
 

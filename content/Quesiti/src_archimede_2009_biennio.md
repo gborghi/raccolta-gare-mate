@@ -649,11 +649,11 @@ level: biennio
 
 > In the rhombus in the figure, triangles ABC and ACD are equilateral and have side of length 1 m. If the rhombus is rotated through 60° about the vertex A, what is the area of the region covered by the rhombus during the rotation?
 >
-> - **(A)** π 2 m2,
-> - **(B)** 1 m2,
-> - **(C)** π m2,
-> - **(D)** π 3 m2,
-> - **(E)** 2 m2.
+> - **(A)** $\frac{\pi}{2}\,\mathrm{m}^{2}$,
+> - **(B)** $1\,\mathrm{m}^{2}$,
+> - **(C)** $\pi\,\mathrm{m}^{2}$,
+> - **(D)** $\frac{\pi}{3}\,\mathrm{m}^{2}$,
+> - **(E)** $2\,\mathrm{m}^{2}$.
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]

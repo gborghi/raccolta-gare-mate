@@ -120,7 +120,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Primo ímpar p: menor k tal que os binomiais C(n,0), …, C(n,k) atinjam todos os resíduos módulo p para algum n.*
+*Odd prime p: least k such that binomials C(n,0), …, C(n,k) hit every residue mod p for some n.*
 
 > Let $p$ be an odd prime. Determine the smallest positive integer $k$ for which there exists a positive integer $n$ such that, when the numbers $\binom n0, \binom n1, \dots, \binom nk$ are divided by $p$, each of the remainders $0, 1, \dots, p-1$ appears at least once.
 >
@@ -315,7 +315,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Tabuleiro 100 × 100 com 50 células diagonais numeradas; número máximo de células adicionais preenchidas sem números distintos adjacentes.*
+*100 × 100 board with 50 numbered diagonal cells; maximum number of extra cells filled with no adjacent distinct numbers.*
 
 ![[src_obm_2026_n3_fx__Q05.png]]
 

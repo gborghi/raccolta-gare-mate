@@ -262,6 +262,27 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 
 
+<span class="atom-split" id="q06 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q06 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 6" data-tags="topic_combinatoria,topic_logica,method_estremalita,method_casework,skill_conteggio_sistematico,skill_casework_accurato"></span>
+
+*Numero minimo di uova affinché ogni cassetta ne abbia almeno una e ogni lato del pollaio ne contenga esattamente 10.*
+
+> Delle galline esemplari
+> 
+> Ogni mattina le galline di Liliana depongono le loro uova nelle otto cassette del pollaio in modo che Liliana conti sempre 10 uova su ciascun lato del pollaio. Nell'esempio della figura, le uova depositate sono 29.
+> 
+> Qual è il numero minimo di uova complessivamente depositate perché ciascuna delle otto cassette abbia almeno un uovo e ciascun lato del pollaio contenga esattamente 10 uova?
+
+![[src_bocconi_semifinale_2012__Q06.png]]
+
+**Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
+**Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]]
+**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_casework_accurato|Casework accurato]]
+**Area:** [[Combinatoria, Logica e Probabilita]]
+**Risposta:** 22
+**Fonte:** [apri PDF](https://drive.google.com/file/d/13Vmm4CQ0xmSiVQj4z_Lrn9wlIu_58b9h/view)
+
+
+
 <span class="atom-split" id="q07" data-atom="q07" data-title="Quesito 7" data-tags="topic_combinatoria,method_estremalita,method_colorazione,method_casework,skill_conteggio_sistematico,skill_ragionamento_geometrico,skill_casework_accurato"></span>
 
 <div class="qlang-switch" data-default="it"></div>

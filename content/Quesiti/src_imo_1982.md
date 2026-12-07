@@ -47,6 +47,7 @@ level: IMO
 **Metodo:** [[method_disuguaglianze|Classical inequalities]], [[method_induzione|Induction]]
 **Abilita:** [[skill_riconoscimento_pattern|Pattern recognition]]
 **Area:** [[Algebra e Analisi|Algebra and analysis]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Answer:** **660** · *deduced answer, not official*
 
 
 
@@ -197,6 +198,7 @@ level: IMO
 **Metodo:** [[method_coordinate|Coordinate method]], [[method_simmetria|Using symmetry]]
 **Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]]
 **Area:** [[Geometria|Geometry]]
+**Answer:** **√3/3** · *deduced answer, not official*
 
 
 

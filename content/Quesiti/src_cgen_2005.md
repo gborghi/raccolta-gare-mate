@@ -268,7 +268,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Une fonction continue sur [0;1], telle que f(0)=f(1)=0, satisfaisant une condition de déplacement par translation ; prouver que l'équation f(x)=0 admet au moins sept solutions, puis donner un exemple.*
+*A continuous function on [0;1] with f(0)=f(1)=0 satisfying a translation-displacement condition; prove f(x)=0 has at least seven solutions, then give an example.*
 
 > Let $f:[0;1]\longrightarrow\mathbb{R}$ be a numerical function defined and continuous on the interval $[0;1]$. We suppose that $f(0)=f(1)=0$ and that for all real $x$ of the interval $\left[0;\frac{6}{10}\right]$, $f\left(x+\frac{4}{10}\right)\neq f(x)$.
 > 
@@ -334,7 +334,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Itération du centre de gravité inscrit (puis, plus tard, de l'orthocentre) d'un triangle à partir de trois points non colinéaires ; prouver la convergence de la suite de points et étudier ce qui change lorsqu'on utilise l'orthocentre.*
+*Iterating the incenter (then later the orthocenter) of a triangle from three non-collinear points; prove convergence of the sequence of points and study what changes when using the orthocenter.*
 
 > We consider in the plane three points $A_0$, $B$, $C$ that are non-collinear.
 > 
@@ -505,7 +505,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Logarithme discret modulo un nombre premier : racines primitives, définition et existence du logarithme discret, un algorithme élémentaire, et la méthode du calcul d'indices d'Adleman avec une analyse de complexité probabiliste.*
+*Discrete logarithm modulo a prime: primitive roots, definition and existence of the discrete log, an elementary algorithm, and Adleman's index-calculus method with a probabilistic complexity analysis.*
 
 > If $m_1$ and $m_2$ are two integers such that $m_1\leq m_2$, we denote by $[m_1;m_2]$ the set of integers $k$ such that $m_1\leq k\leq m_2$.
 > 

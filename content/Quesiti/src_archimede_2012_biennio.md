@@ -812,7 +812,7 @@ level: biennio
 > Let ABC be an acute-angled triangle, and let H, on the side AB, be the foot of the altitude from the vertex C. Suppose that the area of triangle AHC is to the area of triangle ABC as AC is to 2AB. Which of the following statements is certainly true?
 >
 > - **(A)** ABC is right-angled
-> - **(B)** d CAB = 60°
+> - **(B)** $\angle CAB = 60^{\circ}$
 > - **(C)** AB = 2AH
 > - **(D)** AB = AC
 > - **(E)** ABC is equilateral

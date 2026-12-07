@@ -176,6 +176,7 @@ level: kangourou
 **Metodo:** [[method_estremalita|Extremal principle]]
 **Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]], [[skill_casework_accurato|Careful case analysis]]
 **Area:** [[Geometria|Geometry]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+**Answer:** 0
 
 
 
@@ -208,6 +209,7 @@ level: kangourou
 **Metodo:** [[method_estremalita|Extremal principle]], [[method_coordinate|Coordinate method]]
 **Abilita:** [[skill_astrazione|Abstraction / generalisation]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Geometria|Geometry]]
+**Answer:** 4048
 
 
 

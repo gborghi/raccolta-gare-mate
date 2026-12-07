@@ -138,3 +138,17 @@ level: BMO Round 2
 **Metodo:** [[method_conteggio|Conteggio]], [[method_inclusione_esclusione|Inclusione-esclusione]], [[method_casework|Casework]], [[method_grafi|Teoria dei grafi]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_modellizzazione|Modellizzazione]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
+
+
+
+<span class="atom-split" id="q04 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q04 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 4" data-tags="topic_combinatoria,method_conteggio,method_inclusione_esclusione,method_casework,skill_conteggio_sistematico,skill_modellizzazione,skill_ragionamento_geometrico"></span>
+
+*Six-city rail network, count ways to close lines keeping full connectivity*
+
+> In the land of Hexagonia, the six cities are connected by a rail network such that there is a direct rail line connecting each pair of cities. On Sundays, some lines may be closed for repair. The passengers' rail charter stipulates that any city must be accessible by rail from any other (not necessarily directly) at all times. In how many different ways can some of the lines be closed subject to this condition?
+
+**Topic:** [[topic_combinatoria|Combinatoria]]
+**Metodo:** [[method_conteggio|Conteggio]], [[method_inclusione_esclusione|Inclusione-esclusione]], [[method_casework|Casework]]
+**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_modellizzazione|Modellizzazione]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
+**Area:** [[Combinatoria, Logica e Probabilita]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/13patTNOY-l-7IEYEjDrmwDYanVi5UO1N/view)

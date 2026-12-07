@@ -49,7 +49,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre a soma dos dígitos a+b+c a partir de uma multiplicação longa*
+*Find digit sum a+b+c from a long multiplication*
 
 > In the following multiplication, $a$, $b$, and $c$ are digits:
 > $$\begin{array}{r} 1\;a\;b \\ \times\quad b\;3 \\ \hline * * * \\ * * * \\ \hline 1\;c\;c\;0\;1 \end{array}$$
@@ -68,7 +68,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count the ways to shade one cell per row and column in a 4x4 grid.*
+*Conte o número de maneiras de sombrear uma célula por linha e por coluna em uma grade 4x4*
 
 > De quantos modos podemos sombrear quatro casas do tabuleiro $4 \times 4$ abaixo de modo que em cada linha e em cada coluna exista uma única casa sombreada?
 
@@ -96,7 +96,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte o número de maneiras de sombrear uma célula por linha e por coluna em uma grade 4x4*
+*Count the ways to shade one cell per row and column in a 4x4 grid.*
 
 > In how many ways can we shade four cells of a $4 \times 4$ grid so that each row and each column contains exactly one shaded cell?
 

@@ -151,7 +151,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triângulo subdividido por cevianas provenientes de n divisões iguais; conte as regiões*
+*Triangle subdivided by cevians from n equal divisions; count regions*
 
 > Let $ABC$ be a triangle and $n$ a positive integer. On side $BC$ consider the points $A_1, A_2, \ldots, A_{2^n - 1}$ that divide $BC$ into $2^n$ equal parts, so that $BA_1 = A_1A_2 = \cdots = A_{2^n-1}C$. Define the points $B_1, B_2, \ldots, B_{2^n-1}$ on sides $CA$ and $AB$ analogously. Draw the segments $AA_1, AA_2, \ldots, AA_{2^n-1}$, $BB_1, BB_2, \ldots, BB_{2^n-1}$, $CC_1, CC_2, \ldots, CC_{2^n-1}$. Determine, as a function of $n$, into how many regions the region bounded by triangle $ABC$ is divided by these segments.
 

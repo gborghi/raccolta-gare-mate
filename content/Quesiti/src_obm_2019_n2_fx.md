@@ -316,7 +316,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Prove que existem 2019 pontos da rede mutuamente visíveis no plano.*
+*Prove 2019 mutually visible lattice points exist in the plane*
 
 > In the Cartesian plane, all points with both integer coordinates are colored blue. Two blue points are said to be *mutually visible* if the line segment connecting them contains no other blue points. Prove that there exists a set of $2019$ blue points that are pairwise mutually visible.
 

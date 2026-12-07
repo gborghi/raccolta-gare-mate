@@ -108,12 +108,10 @@ level: nazionale
 <div class="qlang-split" data-lang="en"></div>
 
 
-*The length of EX; the length AE is a broken extraction*
+*The length of EX, given $AE = 750\sqrt{2}$*
 
 > A complicated junction
-> Arthur Dehn's house is about to be destroyed to make room for a junction! It has the shape of a square ABCD of side 1500 in which a circle Γ is inscribed. From the point E of the side AB such that AE = 750
-> √
-> 2 there starts a straight road (not overlapping AB) tangent to Γ, which meets the line CD at X. What does EX measure?
+> Arthur Dehn's house is about to be destroyed to make room for a junction! It has the shape of a square ABCD of side 1500 in which a circle $\Gamma$ is inscribed. From the point E of the side AB such that $AE = 750\sqrt{2}$ there starts a straight road (not overlapping AB) tangent to $\Gamma$, which meets the line CD at X. What does EX measure?
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
@@ -569,9 +567,7 @@ level: nazionale
 *The area of BCGF, given FP = 35, PG = 100 and GF = 117; the ratios are a broken extraction*
 
 > [⋆] The poor sperm whale
-> The increasing-improbability drive has brought our heroes to Mathratea, but in the meantime it has created a flowerpot and a sperm whale in free fall several kilometres from the surface of the planet. What an improbable event! The poor cetacean, as it fell, had just time to invent this problem. Let ABC be a triangle and let D and E be points on AB and AC respectively such that AD = 1
-> 5AB and AE = 1
-> 3AC. Letting r be the line through A parallel to BC, let F be the intersection of r and CD, G the intersection of r and BE, and P the intersection of CD and BE. Knowing that FP = 35, PG = 100 and GF = 117, determine the area of BCGF.
+> The increasing-improbability drive has brought our heroes to Mathratea, but in the meantime it has created a flowerpot and a sperm whale in free fall several kilometres from the surface of the planet. What an improbable event! The poor cetacean, as it fell, had just time to invent this problem. Let ABC be a triangle and let D and E be points on AB and AC respectively such that $AD = \frac{1}{5}AB$ and $AE = \frac{1}{3}AC$. Letting r be the line through A parallel to BC, let F be the intersection of r and CD, G the intersection of r and BE, and P the intersection of CD and BE. Knowing that FP = 35, PG = 100 and GF = 117, determine the area of BCGF.
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Method:** [[method_coordinate|Coordinate method]]

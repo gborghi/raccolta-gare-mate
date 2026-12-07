@@ -274,7 +274,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sexto termo de uma sequência em que cada termo é igual à soma dos dois termos anteriores*
+*Sixth term of a sequence where each term equals sum of two previous*
 
 > In a sequence, each term from the third onward is the sum of the two preceding terms. The second term equals $1$ and the fifth term equals $2005$. What is the sixth term?
 > 

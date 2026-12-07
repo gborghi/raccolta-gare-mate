@@ -618,7 +618,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*O próximo ano após 2015 que coincide com ele (mesmos dias e mesmos dias da semana)*
+*Next year after 2015 that coincides with it (same days and weekdays)*
 
 > We say that two years coincide if they have the same number of days and the same days of the week on all dates that coincide. The year 2015 coincides with 2009. What is the next year after 2015 that coincides with 2015? Remember that we use multiples of 4 to find the leap years of century XXI (but the multiples of 100 are not leap, except multiples of 400), which have 366 days; the others have 365 days.
 > 
@@ -675,7 +675,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Menor inteiro que é o dobro de um quadrado e o triplo de um cubo*
+*Smallest integer that is double a square and triple a cube*
 
 > The number $5^2=25$ is a perfect square and the number $4^3=64$ is a perfect cube. What is the smallest positive integer that is double a perfect square and at the same time triple a perfect cube?
 > 
@@ -1026,7 +1026,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Dois lados inteiros distintos, com o maior igual a 2015, minimizando a área do triângulo*
+*Two distinct integer sides with largest 2015 minimizing triangle area*
 
 > A triangle has all distinct integer sides, the largest of them measuring 2015. What are the measures of the other two sides so that the area of the triangle is the smallest possible?
 > 
@@ -1254,7 +1254,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Quantidade de momentos de relógio digital em que o horário codifica ou inverte a data em 2015*
+*Count of digital-clock moments where time encodes or reverses the date in 2015*
 
 > Jonas likes to observe the digital clocks scattered around his city that inform him of the hour and the date. Because they are digital, the time appears in the format (hour : minute) and the date in the format (day / month). On a certain day a coincidence occurred: the hour (hour and minute, e.g. 12:06) coincided with the date in the format day/month (the same digits as day and month). He calls this an encoded moment. It can also occur that the hour coincides with the date read in reverse (e.g. 60:21 read backwards), and he calls this a reverse-encoded moment. Considering the whole year 2015 (taken as a leap year), from 01/01/2015 at 00:00 until 31/12/2015 at 23:59, how many encoded or reverse-encoded moments are there?
 > 
@@ -1374,7 +1374,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Quantos dos números de 1 a 9 podem ocupar a célula central de um X com somas dos braços iguais?*
+*How many of 1-9 can occupy the center cell of an X with equal arm sums*
 
 > Julieta made an X with nine little squares, as in the figure beside. She wants to write the numbers from 1 to 9 in these squares, in such a way that the sums of the four numbers along each of the four arms of the X are equal. How many of the numbers from 1 to 9 can occupy the central cell (in gray) of the X?
 > 

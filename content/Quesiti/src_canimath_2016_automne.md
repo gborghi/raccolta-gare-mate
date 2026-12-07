@@ -105,7 +105,7 @@ La logica: chi ha rotto la finestra tra quattro bambini
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Aire du triangle AOF, étant donné des triangles rectangles isocèles avec OA=8 cm*
+*Area of triangle AOF given isosceles right triangles with OA=8 cm*
 
 > In the figure below, the triangles $ABO$, $BCO$, $CDO$, $DEO$ and $FEO$ are isosceles right triangles. We are given that $OA = 8$ cm. Determine the area of triangle $AOF$ in cm$^2$.
 
@@ -247,7 +247,7 @@ La logica: chi ha rotto la finestra tra quattro bambini
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trouver tous les palindromes à quatre chiffres équilibrés qui sont des sommes de deux palindromes à quatre chiffres.*
+*Find all balanced four-digit palindromes that are sums of two four-digit palindromes*
 
 > A palindrome is a number whose decimal representation does not change when the digits are reversed. For example, 3773 is a palindrome. A number $\overline{abcd}$ is called *balanced* if $a + b = c + d$ (for example, 2736 is balanced). Determine all balanced four-digit numbers that are the sum of two four-digit palindromes.
 > 
@@ -291,7 +291,7 @@ La logica: chi ha rotto la finestra tra quattro bambini
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trouver tous les entiers n≥3 pouvant être placés sur un cercle de sorte que chacun soit égal au produit de ses deux voisins.*
+*Find all n≥3 integers placeable on a circle so each equals product of two neighbours*
 
 > Determine all integers $n \geq 3$ such that one can place $n$ distinct real numbers on a circle so that each of these numbers is equal to the product of its two neighbours.
 

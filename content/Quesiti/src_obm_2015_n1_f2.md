@@ -45,7 +45,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Quadrado cortado em 3 partes, rearranjadas formando um retângulo; determine o novo perímetro*
+*Square cut into 3 pieces rearranged into rectangle; find new perimeter*
 
 > In a square of perimeter $48$ cm, $M$ and $N$ are midpoints of two adjacent sides. $O$ is the center and $A$ is a vertex. By cutting the square along the dashed lines and rearranging the three pieces, a rectangle is formed with the same area as the original square but a different perimeter. What is this perimeter?
 
@@ -85,6 +85,7 @@ level: OBM Nível 1
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_modellizzazione|Modellizzazione]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Algebra e Analisi]], [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** **15** · *risposta dedotta, non ufficiale*
 
 
 
@@ -98,6 +99,7 @@ level: OBM Nível 1
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_modellizzazione|Modellizzazione]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Algebra e Analisi]], [[Aritmetica e Teoria dei Numeri]]
+**Answer:** **15** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/11_qL1O85P8NoFBftRDdedaPTfAL72hXz/view)
 
 
@@ -139,7 +141,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Duas tiras de 1 cm de largura são cortadas em retângulos que formam uma tira decorativa de 100 cm; determine a largura original.*
+*Two 1 cm-wide strips cut into rectangles forming 100 cm decorative strip; find original width*
 
 > Two strips of width $1$ cm, one black and one white, were glued together to form smaller rectangles. The rectangles were placed side by side (with no overlaps and using both strips completely) to form the decorative strip shown below. If the decorative strip has a total length of $100$ cm, what was the width, in cm, of each strip before it was cut?
 > 
@@ -184,12 +186,13 @@ level: OBM Nível 1
 **Metodo:** [[method_invarianti|Invarianti]], [[method_casework|Casework]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_lettura_attenta|Lettura attenta]], [[skill_casework_accurato|Casework accurato]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
+**Risposta:** **0** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*2015 pessoas em uma mesa redonda, cada uma diz que um vizinho é honesto e outro é desonesto; conte os honestos*
+*2015 people at round table, each says one neighbor honest and one dishonest; count honest*
 
 > There are $2015$ people seated around a circular table. Each of them is either honest (always tells the truth) or dishonest (always lies). Each person makes the following statement: "One of my two neighbors (the one on the left or the one on the right) is honest, and the other neighbor is dishonest." What is the number of honest people in the group?
 
@@ -197,6 +200,7 @@ level: OBM Nível 1
 **Metodo:** [[method_invarianti|Invarianti]], [[method_casework|Casework]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_lettura_attenta|Lettura attenta]], [[skill_casework_accurato|Careful case analysis]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+**Answer:** **0** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/11_qL1O85P8NoFBftRDdedaPTfAL72hXz/view)
 
 
@@ -362,7 +366,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Números de 10 dígitos em que cada novo dígito é igual à soma de todos os anteriores (ou ao último dígito dessa soma); determine o menor, o maior e os possíveis últimos dígitos.*
+*10-digit numbers where each new digit equals sum of all previous (or last digit of that sum); find smallest, largest, possible last digits*
 
 > Janaina likes to write $10$-digit numbers in the following way:
 > 
@@ -435,7 +439,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Hexágono regular com centro O, formado por 6 triângulos equiláteros (lado 6 cm); determine as áreas de várias subregiões.*
+*Regular hexagon with center O made of 6 equilateral triangles (side 6 cm); find areas of various sub-regions*
 
 > The regular hexagon $ABCDEF$ with center $O$, shown to the side, is composed of $6$ equilateral triangles of side $6$ cm.
 > 
@@ -498,7 +502,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Cubos unitários montados em um cubo maior e depois pintados; conte as faces pela visibilidade*
+*Unit cubes assembled into larger cube then painted; count faces by visibility*
 
 > Esmeralda glues white unit cubes together to build larger cubes. After assembling the larger cubes, she paints some of the visible faces of the small cubes green or yellow.
 > 

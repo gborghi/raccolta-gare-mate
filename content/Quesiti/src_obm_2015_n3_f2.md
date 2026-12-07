@@ -43,7 +43,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Esmeralda resolve bx=a em vez de ax=b; sua raiz é a raiz correta menos 60; determine m+n a partir da raiz correta m+sqrt(n)*
+*Esmeralda solves bx=a instead of ax=b; her root is the correct root minus 60; find m+n from correct root m+sqrt(n)*
 
 > (Part A) Professor Piraldo gave Esmeralda an equation of the form $ax = b$, where $a$ and $b$ are real. Esmeralda makes a mistake and solves the equation $bx = a$, obtaining a solution that is equal to the correct solution minus $60$. If the correct solution is of the form $m + \sqrt{n}$ with $m$ and $n$ integers, what is the value of $m + n$?
 
@@ -133,7 +133,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triângulo inscrito numa circunferência com ângulos dados; ponto interno aleatório X; probabilidade de X estar mais próximo de B do que de A ou C; determine p×q*
+*Triangle inscribed in circle with given angles; random interior point X, probability X is closer to B than to A or C; find p×q*
 
 > (Part A) Three points $A$, $B$ and $C$ are marked on the boundary of a circle in such a way that $m(\widehat{BAC}) = 60^\circ$, $m(\widehat{ABC}) = 80^\circ$ and $m(\widehat{ACB}) = 40^\circ$. A point $X$ is chosen at random in the interior of the circle. The probability that, among $A$, $B$ or $C$, the point $X$ is closer to $B$ is $\frac{p}{q}$, where $p$ and $q$ are coprime integers. How much is $p \cdot q$?
 
@@ -178,7 +178,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os subconjuntos de 5 elementos de {1,...,20} que, em ordem crescente, têm diferenças consecutivas maiores que 1,2,3,4.*
+*Count 5-element subsets of {1,...,20} that in increasing order have consecutive differences greater than 1,2,3,4*
 
 > (Part A) A subset of $5$ elements of the set $\{1, 2, 3, \ldots, 20\}$ is called $largo$ (large) if, when we write its elements in increasing order, they have the property that the difference between the second and the first element is greater than $1$, the difference between the third and the second is greater than $2$, the difference between the fourth and the third is greater than $3$, and the difference between the fifth and the fourth is greater than $4$. How many large subsets are there?
 
@@ -223,7 +223,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Funções f,g definidas recursivamente em inteiros não negativos; conte n em [0,2015] tal que f(n)=0*
+*Recursively defined functions f,g on nonnegative integers; count n in [0,2015] with f(n)=0*
 
 > (Part A) Let $f$ and $g$ be functions from the nonnegative integers to the nonnegative integers such that $f(0) = g(0) = 0$, and (functional equations relating $f(2x+1)$, $g(2x)$, $f(x)$, $g(2x+1)$, and $x$) hold for every nonnegative integer $x$. How many values of $n$ with $0 \le n \le 2015$ satisfy $f(n) = 0$?
 
@@ -409,7 +409,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Menor inteiro a>1 tal que a^(2^n)-1 seja múltiplo de 2015 para algum inteiro positivo n*
+*Smallest integer a>1 such that a^(2^n)-1 is a multiple of 2015 for some positive integer n*
 
 > (Part B) What is the smallest integer $a > 1$ for which there exists a positive integer $n$ such that $a^{2^n} - 1$ is a multiple of $2015$?
 

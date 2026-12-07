@@ -209,7 +209,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*O aluno marca X no relógio digital que mostra 7 a cada minuto; encontre metade da pontuação total.*
+*Student marks X on digital clock showing 7 every minute; find half of total marks*
 
 > A student with lots of free time and curiosity decided to do the following: every minute, when changing the hour on his digital clock, he would mark an $X$ in his notebook for each digit $7$ that appeared on the display. So if his clock showed $\mathbf{02{:}07}$ he marked $X$, and when it showed $\mathbf{07{:}17}$ he marked $XX$. He started doing this when the clock showed $\mathbf{01{:}00}$ and stopped almost twelve hours later, when the clock showed $\mathbf{12{:}59}$. Calculate half the number of $X$'s he marked in his notebook.
 
@@ -318,7 +318,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os anos bissextos de 1889 até hoje*
+*Count leap years from 1889 to today*
 
 > Leap years are multiples of $4$, except those that are multiples of $100$ but not of $400$. How many leap years have there been since the Proclamation of the Republic of Brazil in $1889$ until today (2003)?
 

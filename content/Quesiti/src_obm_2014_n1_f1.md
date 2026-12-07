@@ -53,7 +53,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Relógio analógico: conte quantas vezes os dois ponteiros apontam para uma configuração dada ao longo de um intervalo.*
+*Analog clock: count how many times the two hands point in a given configuration over a span*
 
 > Every analog clock has at least two hands: one to show the hour and the other to show the minute. Joaozinho notices that these hands are sometimes very far apart and sometimes very close, as in the figure. How many times, between $5$ hours and $7$ minutes of one morning and $7$ hours of the morning of the following day, does the configuration occur?
 > 
@@ -170,7 +170,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Menor diferença positiva entre um número de cinco algarismos e um número de quatro algarismos, tendo todos os nove algarismos distintos*
+*Smallest positive difference between a five-digit and a four-digit number with all nine digits distinct*
 
 > What is the smallest positive difference between a positive integer with five digits and a positive integer with four digits, with the nine digits all distinct?
 > 
@@ -422,7 +422,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*15 moedas de 25 e 10 centavos totalizando um valor dado; escolha a equação correta*
+*15 coins of 25 and 10 centavos totaling a given amount; pick the correct equation*
 
 > Wagner has $15$ coins, some of $25$ centavos and others of $10$ centavos. Let $x$ be the number of $25$-centavo coins. Which of the equations below allows finding this number?
 > 
@@ -663,7 +663,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Retângulo dividido por três segmentos concorrentes; áreas dadas: 24, 18, 8; determine a área total*
+*Rectangle split by three concurrent segments; given areas 24, 18, 8; find total area*
 
 > The rectangle of the figure was divided into several regions by means of three concurrent segments, one of them being a diagonal of the rectangle and the others parallel to the sides. The numbers indicate the areas, in $\text{m}^2$, of some regions; the values shown are $24$, $18$ and $8$. What is the area of the original rectangle?
 > 
@@ -778,7 +778,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os números inteiros positivos com quatro algarismos distintos cuja soma é 7.*
+*Count positive integers with four distinct digits whose sum is 7*
 
 > The number $2014$ has four distinct digits whose sum is $7$. How many positive integers have these properties?
 > 
@@ -1066,7 +1066,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Região cinza como união de retângulos iguais sem lacunas/sobreposições; determine a área cinza*
+*Gray region as union of equal rectangles with no gaps/overlaps; find gray area*
 
 > The gray region in the figure is the union of equal rectangles, without gaps nor overlaps. The dashed line is indicated in the figure. What is the area of the gray region?
 > 
@@ -1184,7 +1184,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Bloco retangular com 6 cubos pretos e 6 cubos brancos; identifique a vista de trás*
+*Rectangular block of 6 black and 6 white cubes; identify the view from behind*
 
 > The figure to the right shows a rectangular block assembled with six black little cubes and six white little cubes, all of the same size. Which of the figures below shows the same block seen from behind?
 > 

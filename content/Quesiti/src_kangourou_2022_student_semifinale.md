@@ -232,12 +232,12 @@ level: kangourou
 
 ![[src_kangourou_2022_student_semifinale__prob4.png]]
 
-> (4 points) In the picture you see a square divided into two grey rectangles and two squares. The two rectangles are congruent, and inside each of the two squares a circle is inscribed. In each of the squares, the part outside the circle is painted black. The area of the black region is 20(4 – π). With a configuration like this, what is the greatest possible value of the area of each of the two rectangles, as the two radii vary?
+> (4 points) In the picture you see a square divided into two grey rectangles and two squares. The two rectangles are congruent, and inside each of the two squares a circle is inscribed. In each of the squares, the part outside the circle is painted black. The area of the black region is $20(4-\pi)$. With a configuration like this, what is the greatest possible value of the area of each of the two rectangles, as the two radii vary?
 >
 > A) 40
-> B) 40√2
+> B) $40\sqrt{2}$
 > C) 20
-> D) 40 / π
+> D) $\dfrac{40}{\pi}$
 > E) None of the numbers proposed.
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
@@ -848,7 +848,7 @@ level: kangourou
 
 *What is the least possible value of s(P) as P varies in the set P?*
 
-> (7 points) Denote by P the set of polynomials with integer coefficients that have among their roots the number 1 + √2 + √3 and whose degree is as low as possible. For a polynomial P, denote by s(P) the sum of the absolute values of the coefficients of P. What is the least possible value of s(P) as P varies in the set P?
+> (7 points) Denote by P the set of polynomials with integer coefficients that have among their roots the number $1+\sqrt{2}+\sqrt{3}$ and whose degree is as low as possible. For a polynomial P, denote by s(P) the sum of the absolute values of the coefficients of P. What is the least possible value of s(P) as P varies in the set P?
 
 **Topic:** [[topic_algebra|Algebra]]
 **Method:** [[method_fattorizzazione|Factorisation / algebraic manipulation]]

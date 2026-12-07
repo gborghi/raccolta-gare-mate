@@ -44,7 +44,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Quinze élèves mangent de la glace en groupes de trois chaque soir ; chaque paire mange ensemble exactement une fois ; déterminez combien de jours a duré le camp.*
+*Fifteen students eat ice cream in groups of three each evening; every pair eats together exactly once; find how many days the camp lasted.*
 
 > Fifteen students take part in a mathematics camp. Each evening, three of them go to eat an ice cream. At the end of the camp, it turns out that any two students have always gone to eat an ice cream at the same time exactly once. How many days did the camp last? Justify your answer.
 
@@ -89,7 +89,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trois chiffres x>y>z>0 ; la somme des six permutations à trois chiffres est égale à 4884 ; trouver les nombres xyz possibles.*
+*Three digits x>y>z>0; sum of the six three-digit permutations equals 4884; find the possible numbers xyz.*
 
 > We take three digits $x, y, z$ such that $x > y > z > 0$. By taking the sum of the six three-digit numbers obtained by permuting these $3$ digits, one finds $4884$ (for example, if $x = 3$, $y = 2$ and $z = 1$ one finds $321 + 312 + 213 + 231 + 123 + 132 = 1332$). What are the possible values of the number formed by the three digits $x, y, z$ (taken in this order)? Justify your answer.
 
@@ -143,7 +143,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Hexagone ABCDEF avec rectangle BCEF et côtés égaux donnés ; son aire est égale à celle d’un rectangle dont les côtés consécutifs sont a et 36 ; trouver a^2.*
+*Hexagon ABCDEF with rectangle BCEF and given equal sides; its area equals that of a rectangle with consecutive sides a and 36; find a^2.*
 
 > In the figure below, $AB = AF = CD = DE = 18$, $BC = EF = a$ and $BF = 24$. Moreover, the quadrilateral $BCEF$ is a rectangle.
 > 
@@ -197,7 +197,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Un entier positif k inscrit au tableau peut être remplacé par a+b, où ab=k ; en partant de n, déterminer le plus petit nombre atteignable après un nombre fini de remplacements.*
+*A positive integer k on the board may be replaced by a+b where ab=k; starting from n, determine the smallest number reachable after finitely many replacements.*
 
 > For every strictly positive integer $k$, if $k$ is written on the board, one may erase it and replace it by the number $a + b$, provided that $a$ and $b$ are strictly positive integers such that $ab = k$ (for example, it is possible to replace $20$ by $12$, since $12 = 2 + 10$ and $20 = 2 \times 10$).
 > 
@@ -251,7 +251,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Pour n >= 2 nombres a_i dans [-1/2,1/2], le retrait de n'importe lequel d'entre eux laisse une somme entière ; prouver qu'ils sont tous égaux lorsque n est pair, et se demander s'ils sont contraints d'être égaux lorsque n est impair.*
+*For n>=2 numbers a_i in [-1/2,1/2], removing any single one leaves an integer sum; prove all equal when n even, and ask whether forced when n odd.*
 
 > We fix an integer $n \ge 2$ and consider numbers $a_1, \ldots, a_n$ such that $-\frac{1}{2} \le a_i \le \frac{1}{2}$ for all $1 \le i \le n$. We assume that one can remove any one of these numbers, the sum of the other $n-1$ always being a relative integer.
 > 
@@ -299,7 +299,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Les élèves s'assoient de telle sorte qu'un agencement carré laisse 5 élèves en trop, tandis qu'un rectangle ayant 7 rangs de plus que de colonnes permet d'asseoir tout le monde exactement ; déterminez le nombre maximal possible d'élèves.*
+*Students sit so that a square arrangement leaves 5 over, while a rectangle of 7 more rows than columns seats everyone exactly; find the largest possible number of students.*
 
 > A certain number of students take a mathematics test. If one arranges the tables to form a square, there will be $5$ students who have no seat. On the other hand, if one forms a rectangle with $7$ more rows than columns, all the students will have a seat (and there will be no empty seat). What is the largest possible number of students? Justify your answer.
 
@@ -343,7 +343,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Chaque côté d'un carré unité est divisé en 3 parties égales ; les droites tracées depuis les points de division forment un polygone gris ; déterminez son aire.*
+*Each side of a unit square is divided into 3 equal parts; lines drawn from the division points create a grey polygon; find its area.*
 
 > Each side of a unit square is divided into $3$ equal segments. One draws the figure below from this partition. What is the area of the grey polygon? Justify your answer.
 

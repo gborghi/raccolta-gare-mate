@@ -153,6 +153,21 @@ level: OBM Nível Universitário
 
 
 
+<span class="atom-split" id="q03 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q03 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 3" data-tags="topic_geometria_solida,topic_disuguaglianze,method_estremalita,method_disuguaglianze,skill_manipolazione_algebrica,skill_ragionamento_geometrico,skill_stima"></span>
+
+*Maximize volume of tetrahedron inscribed in an ellipsoid*
+
+> Find the largest possible volume of a tetrahedron inscribed in the ellipsoid with equation
+> $$\frac{x^2}{9} + \frac{y^2}{16} + \frac{z^2}{25} = 1.$$
+
+**Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_disuguaglianze|Disuguaglianze]]
+**Metodo:** [[method_estremalita|Estremalità]], [[method_disuguaglianze|Disuguaglianze]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_stima|Stima]]
+**Area:** [[Geometria]], [[Algebra e Analisi]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1t1VifBoLdIYTQCp9KTilPVmufvuvo00a/view)
+
+
+
 <span class="atom-split" id="q04" data-atom="q04" data-title="Quesito 4" data-tags="topic_algebra,method_induzione,method_fattorizzazione,skill_manipolazione_algebrica,skill_ragionamento_geometrico,skill_lettura_attenta,skill_riconoscimento_pattern"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
@@ -288,7 +303,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Prove que, para qualquer permutação de dígitos, existem menos de 2005 potências de grau 27 distintas com n dígitos.*
+*Prove fewer than 2005 distinct 27th powers with n digits exist for any digit permutation*
 
 > Prove that there exist fewer than 2005 distinct 27th powers (i.e., numbers of the form $n^{27}$, where $n$ is a positive integer), all having the same number of digits, such that any one of them can be obtained from any other by a permutation of its digits.
 

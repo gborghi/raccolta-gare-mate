@@ -262,7 +262,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Contagem de datas com dia, mês e dois últimos dígitos do ano iguais*
+*Count of dates with equal day, month, last two digits of year*
 
 > A nice date occurs when, written as $11/11/11$, the month, the day, and the last two digits of the year are all equal. Last year, this pattern occurred on $10/10/10$. How many days are there from $10/10/10$ to $11/11/11$, including both $10/10/10$ and $11/11/11$?
 > 
@@ -501,7 +501,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Área de um retângulo dividido em 10 quadrados com lados inteiros mínimos*
+*Area of rectangle divided into 10 squares with smallest integer sides*
 
 > The rectangle in the figure below is divided into 10 squares. The measures of the sides of all the squares are positive integers and are the smallest possible values. The area of this rectangle is:
 > 
@@ -619,7 +619,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Média de quatro números: ao somar cada um deles à média dos outros três, obtêm-se 60, 64, 68, 72.*
+*Mean of four numbers, each added to mean of the other three gives 60,64,68,72*
 
 > Esmeralda chose four numbers and, upon adding each one to the arithmetic mean of the other three, she obtained the numbers $60, 64, 68$ and $72$. What is the arithmetic mean of the four numbers she chose initially?
 > 
@@ -1034,7 +1034,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Contagem do dígito 9 em n^2, onde n é 2011 noves*
+*Count of digit 9 in n^2 where n is 2011 nines*
 
 > The number $n = 9999\cdots99$ has $2011$ digits, all equal to $9$. How many digits $9$ does the number $n^2$ have?
 > 
@@ -1094,7 +1094,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Soma dos números nas três faces do cubo em contato com a mesa*
+*Sum of numbers on three cube faces in contact with the table*
 
 > In the drawing, three equal cubes resting on a table have their faces painted with the numbers $0, 1, 3, 4, 5$ and $9$. What is the sum of the numbers on all the faces in contact with the table?
 > 

@@ -245,9 +245,8 @@ level: IMO
 
 *Se ab+1 divide a²+b², il quoziente è un quadrato; formula spezzata*
 
-> Siano a e b interi positivi tali che ab + 1 divide a2 + b2. Dimostrare che
-> a2 + b2
-> ab + 1
+> Siano $a$ e $b$ interi positivi tali che $ab+1$ divide $a^{2}+b^{2}$. Dimostrare che
+> $$\frac{a^{2}+b^{2}}{ab+1}$$
 > è il quadrato di un intero.
 
 

@@ -108,6 +108,7 @@ level: RMO
 **Metodo:** [[method_casework|Analisi per casi]], [[method_congruenze|Congruenze]], [[method_conteggio|Conteggio combinatorio]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
+**Risposta:** 2499
 
 
 

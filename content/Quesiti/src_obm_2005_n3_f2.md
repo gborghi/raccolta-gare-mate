@@ -139,7 +139,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Área do quarto lote quando o terreno quadrangular é dividido em quatro lotes*
+*Area of fourth lot when quadrangular land divided into four lots*
 
 > A quadrangular plot of land was divided into four smaller lots by two straight lines joining the midpoints of opposite sides of the plot. The areas of three of the lots are indicated in the figure (in square meters on the map): $250$, $200$, and $210$. What is the area of the fourth lot, represented by the shaded region in the figure?
 
@@ -231,7 +231,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Número mínimo de perguntas para determinar um polinômio com coeficientes inteiros positivos*
+*Minimum questions to determine polynomial with positive integer coefficients*
 
 > You want to determine a polynomial $p(x)$ with positive integer coefficients by asking questions of the form "What is the numerical value of $p(k)$?", where $k$ is an integer of your choice. What is the minimum number of questions sufficient to guarantee that the polynomial is determined?
 

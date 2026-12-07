@@ -43,7 +43,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os inteiros positivos de 4 dígitos que são 'abestado'*
+*Count positive 4-digit integers that are 'abestado'*
 
 > We say that a positive integer $n$ is *abestado* ("beasted") if reading its digits from right to left gives a number greater than $n$. For example, $2009$ is abestado because $9002 > 2009$; on the other hand, $2010$ is not abestado because reading $2010$ from right to left gives $0102$, which equals $102$, which is less than $2010$; and $3443$ is not abestado because reading it from right to left gives $3443$, which is exactly equal to the original. How many positive integers with exactly four digits are abestado?
 
@@ -277,7 +277,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Área mínima de um triângulo com todos os lados inteiros e área inteira*
+*Minimum area of triangle with all integer sides and integer area*
 
 > The three sides and the area of a triangle are all integers. What is the minimum possible value of the area of such a triangle?
 

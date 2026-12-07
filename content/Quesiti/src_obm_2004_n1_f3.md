@@ -50,7 +50,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre todos os quadrados perfeitos ímpares de 3 dígitos cuja soma dos dígitos seja um quadrado perfeito.*
+*Find all 3-digit odd perfect squares whose digit sum is a perfect square*
 
 > Find all three-digit natural numbers $n$ satisfying all of the following properties:
 > \begin{itemize}
@@ -290,7 +290,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Determine se um polígono de 13 lados pode cobrir o plano por cópias por translação.*
+*Determine if a 13-sided polygon can tile the plane by translation copies*
 
 > Consider the $6$-sided polygon $\boldsymbol{P}$ shown in the figure.
 > 

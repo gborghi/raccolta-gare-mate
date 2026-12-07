@@ -55,7 +55,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Preencha a grade n×n com os números 1–4 de modo que cada célula tenha exatamente um vizinho com o mesmo número.*
+*Fill n×n grid with 1–4 so each cell has exactly one neighbor with same number*
 
 > In each cell of an $n \times n$ grid we place one of the numbers $1, 2, 3, 4$, in such a way that each cell has exactly one neighboring cell with the same number. Is it possible to do this when
 > 
@@ -202,7 +202,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Primos p,q tais que (p²+q²)/(p+q) é inteiro implicam que esse valor é primo*
+*Primes p,q with (p²+q²)/(p+q) integer implies that value is prime*
 
 > Show that if $p, q$ are positive prime integers such that $r = \dfrac{p^2 + q^2}{p + q}$ is an integer, then $r$ is prime.
 
@@ -251,7 +251,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triângulo acutângulo com AB/√2 = BH = OB: determine todos os ângulos*
+*Acute triangle with AB/√2 = BH = OB: find all angles*
 
 > Let $ABC$ be an acute triangle and let $O$, $H$ be its circumcenter and orthocenter, respectively. Given that
 > $$\frac{AB}{\sqrt{2}} = BH = OB,$$

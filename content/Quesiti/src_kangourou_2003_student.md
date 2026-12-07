@@ -697,7 +697,7 @@ level: kangourou
 
 *How many terms of the sequence lie strictly between 521 and 249*
 
-> A computer prints the list of the seventh powers of the natural numbers, that is the sequence 17, 27, 37, ... etc. How many terms of this sequence lie strictly between the numbers 521 and 249?
+> A computer prints the list of the seventh powers of the natural numbers, that is the sequence $1^{7}$, $2^{7}$, $3^{7}$, ... etc. How many terms of this sequence lie strictly between the numbers 521 and 249?
 > A) 13
 > B) 8
 > C) 5

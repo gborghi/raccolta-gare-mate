@@ -531,7 +531,7 @@ level: PUMaC Team Round
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Integer part of a solution involving nested radicals*
+*Parte intera di una soluzione con radici annidate*
 
 > Sia $x$ l'unico numero reale che soddisfa
 > $$x=\frac{\sqrt2}{\sqrt{\sqrt{x+1}+\sqrt x}-\sqrt{\sqrt x+\sqrt{x-1}}}.$$

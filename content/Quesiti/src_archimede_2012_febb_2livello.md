@@ -661,11 +661,11 @@ level: 2 livello
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Smallest n such that a nested circle of initial radius 22012 has area less than 1*
+*Smallest $n$ such that a nested circle of initial radius $2^{2012}$ has area less than $1$*
 
 ![[src_archimede_2012_febb_2livello__prob13.png]]
 
-> Let Γ0 be a circle of radius 22012, and let A0B0C0 be an equilateral triangle inscribed in Γ0. Let Γ1 be a circle of smallest radius tangent to A0B0 at its midpoint H0, and tangent to Γ0. The circles Γ2, . . . , Γn are constructed in the same way, so that Γn is one of the circles of smallest radius tangent to Γn−1 and to a side of an equilateral triangle inscribed in Γn−1, at its midpoint. What is the smallest value of n for which the area of the disc enclosed by Γn is less than 1?
+> Let $\Gamma_0$ be a circle of radius $2^{2012}$, and let $A_0B_0C_0$ be an equilateral triangle inscribed in $\Gamma_0$. Let $\Gamma_1$ be a circle of smallest radius tangent to $A_0B_0$ at its midpoint $H_0$, and tangent to $\Gamma_0$. The circles $\Gamma_2, \ldots, \Gamma_n$ are constructed in the same way, so that $\Gamma_n$ is one of the circles of smallest radius tangent to $\Gamma_{n-1}$ and to a side of an equilateral triangle inscribed in $\Gamma_{n-1}$, at its midpoint. What is the smallest value of $n$ for which the area of the disc enclosed by $\Gamma_n$ is less than $1$?
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]

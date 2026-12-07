@@ -39,12 +39,13 @@ level: OBM Nível 3
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_estremalita|Principio di estremalita]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]], [[skill_stima|Stima e approssimazione]]
 **Area:** [[Algebra e Analisi]], [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** **37** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Menor inteiro positivo m tal que a equação quadrática tenha uma solução inteira*
+*Smallest positive integer m so the quadratic has an integer solution*
 
 > The second-degree equation $x^2 - 5x + m = 2011$ has at least one integer solution. What is the smallest positive integer value of $m$?
 
@@ -52,6 +53,7 @@ level: OBM Nível 3
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_estremalita|Extremal principle]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]], [[skill_stima|Estimation and approximation]]
 **Area:** [[Algebra e Analisi|Algebra and analysis]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Answer:** **37** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1Tj5ffTjBe9A2qcEzUelvm1J4CgFsczB3/view)
 
 
@@ -84,13 +86,14 @@ level: OBM Nível 3
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
+**Risposta:** **3600** · *risposta dedotta, non ufficiale*
 
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os anagramas de FELICIDADE que são alternados (consoante/vogal)*
+*Count anagrams of FELICIDADE that are alternated (consonant/vowel)*
 
 > A sequence of letters, with or without meaning, is called $alternated$ when it is formed by alternating consonants and vowels. For example, EZEQAF, MATEMATICA, LEGAL and ANIMADA are alternated words, whereas DSOIUF, OLIMPIADA and ORDINARIO are not. How many anagrams of the word FELICIDADE (including the word FELICIDADE itself) are alternated sequences?
 
@@ -98,6 +101,7 @@ level: OBM Nível 3
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
+**Answer:** **3600** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1Tj5ffTjBe9A2qcEzUelvm1J4CgFsczB3/view)
 
 
@@ -131,6 +135,7 @@ level: OBM Nível 3
 **Metodo:** [[method_trigonometria|Trigonometria]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_stima|Stima]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria]]
+**Risposta:** **237** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -144,6 +149,7 @@ level: OBM Nível 3
 **Metodo:** [[method_trigonometria|Trigonometria]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_stima|Stima]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
 **Area:** [[Geometria|Geometry]]
+**Answer:** **237** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1Tj5ffTjBe9A2qcEzUelvm1J4CgFsczB3/view)
 
 
@@ -176,6 +182,7 @@ level: OBM Nível 3
 **Metodo:** [[method_estremalita|Estremalità]]
 **Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_stima|Stima]]
 **Area:** [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** **1005** · *risposta dedotta, non ufficiale*
 
 
 
@@ -190,6 +197,7 @@ level: OBM Nível 3
 **Metodo:** [[method_estremalita|Estremalità]]
 **Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_stima|Stima]]
 **Area:** [[Aritmetica e Teoria dei Numeri]]
+**Answer:** **1005** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1Tj5ffTjBe9A2qcEzUelvm1J4CgFsczB3/view)
 
 
@@ -237,7 +245,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Função ímpar nos reais não nulos com uma identidade de soma de quadrados; encontre o inteiro mais próximo de f(33)*
+*Odd function on nonzero reals with a squared-sum identity; find nearest integer to f(33)*
 
 > Let $f$ be a function from the nonzero reals to the nonzero reals such that
 > \begin{itemize}
@@ -386,7 +394,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Polinômio de coeficientes inteiros: P(x)=2011 tem raízes 1 e t, P(x)=0 tem uma raiz inteira; determine todos os t*
+*Integer-coeff polynomial: P(x)=2011 has roots 1 and t, P(x)=0 has an integer root; find all t*
 
 > Let $P(x)$ be a polynomial with integer coefficients. It is known that $P(x) = 2011$ has at least two distinct integer roots equal to $1$ and $t$, and that $P(x) = 0$ has at least one integer root. Determine all possible values of $t$.
 
@@ -431,7 +439,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Colorações próprias de um disco dividido em n setores cíclicos com k cores*
+*Proper colorings of a disk split into n cyclic sectors with k colors*
 
 > Esmeralda has a circle of cardboard divided into $n$ circular sectors, numbered from $1$ to $n$, in clockwise order. In how many ways can Esmeralda paint the cardboard, painting each sector with a single color, having $k$ colors available, so that any two neighboring circular sectors (that is, sectors that share a segment in common, a border) have different colors? Note that this implies that the sectors numbered $1$ and $n$ must have different colors.
 

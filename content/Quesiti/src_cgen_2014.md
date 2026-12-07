@@ -165,7 +165,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Jeu de dés/de pièce « Vite, pile » : chacun des k joueurs lance une pièce équitable jusqu'à obtenir pile (score = nombre de lancers). Trouver la probabilité qu'un joueur donné gagne, la probabilité d'avoir un vainqueur unique (et la limite quand n tend vers l'infini), ainsi que le nombre attendu de vainqueurs (et sa limite).*
+*Dice/coin game 'Vite, pile': each of k players flips a fair coin until heads (score = number of flips). Find probability a given player wins, probability of a unique winner (and limit as n to infinity), and expected number of winners (and limit).*
 
 > In this problem, $k$ and $n$ are integers greater than or equal to $2$.
 > 
@@ -303,7 +303,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Chiffres derrière les lettres : un nombre d est « bon » pour un mot de longueur n si une certaine attribution (lettres à des chiffres distincts) est un multiple de d. Déterminer quels d sont bons ou mauvais (un d mauvais possède un mot « bloqueur » n'ayant aucun multiple), avec des résultats sur 10, 8, 27, 32, les nombres premiers via Fermat, 9, 18, et les relations de divisibilité.*
+*Digits behind letters: a number d is 'good' for a word of length n if some attribution (letters to distinct digits) is a multiple of d. Determine which d are good vs bad (a bad d has a 'blocker' word with no multiple), with results on 10, 8, 27, 32, primes via Fermat, 9, 18, and divisor relations.*
 
 > A \textbf{word} of length $n$ is a sequence of letters chosen from the 10 letters $A, B, C, D, E, F, G, H, I, J$. For example, $BEC$, $JJCD$, $AFFICHAGE$, $ABCDEFGHIJ$ are words of lengths $3$, $4$, $9$, $10$ respectively.
 > 

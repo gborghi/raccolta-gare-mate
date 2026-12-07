@@ -752,11 +752,11 @@ level: kangourou
 ![[src_kangourou_2003_benjamin__prob16.png]]
 
 > The square ABCD in the figure is formed by an inner square (white) and by four equal rectangles coloured grey (placed side by side without overlapping). Each grey rectangle has a perimeter of 40 cm. What is the area of the square ABCD?
-> A) 400 cm2
-> B) 200 cm2
-> C) 160 cm2
-> D) 100 cm2
-> E) 80 cm2
+> A) 400 cm$^{2}$
+> B) 200 cm$^{2}$
+> C) 160 cm$^{2}$
+> D) 100 cm$^{2}$
+> E) 80 cm$^{2}$
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]], [[skill_manipolazione_algebrica|Algebraic manipulation]]

@@ -662,10 +662,10 @@ level: nazionale
 <div class="qlang-split" data-lang="en"></div>
 
 
-*The last digit of the sum 11 +22 +33 +...+201****2016*
+*The last digit of the sum $1^{1}+2^{2}+3^{3}+\cdots+2016^{2016}$*
 
 > The jump into hyperspace
-> Han Singleton and Chewbashev must make the jump into hyperspace in order to shake off imperial fighters in pursuit. To do so safely, however, they must complete one last calculation, which consists in finding the value of the sum 11 +22 +33 +...+201****2016. What is the last digit of that number?
+> Han Singleton and Chewbashev must make the jump into hyperspace in order to shake off imperial fighters in pursuit. To do so safely, however, they must complete one last calculation, which consists in finding the value of the sum $1^{1}+2^{2}+3^{3}+\cdots+2016^{2016}$. What is the last digit of that number?
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]

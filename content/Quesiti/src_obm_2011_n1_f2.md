@@ -182,7 +182,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Massa total de um cubo 4x4x4 construído a partir de cubos pequenos cujo peso é dado pelo número de vizinhos*
+*Total mass of a 4x4x4 cube built from small cubes weighted by neighbor count*
 
 > With small cubes of the same size, a $4 \times 4 \times 4$ large cube was built. The small cubes are made of different materials: a small cube that has exactly $3$ face-neighbors (cubes sharing a face with it) weighs $10$ grams; one with $4$ face-neighbors weighs $8$ grams; one with $5$ face-neighbors weighs $6$ grams; and one with $6$ face-neighbors weighs $4$ grams. What is the total mass of the large cube, in grams?
 
@@ -227,7 +227,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os números de 3 algarismos sem o algarismo zero que tenham pelo menos dois algarismos iguais.*
+*Count 3-digit numbers with no zero digit having at least two equal digits*
 
 > How many $3$-digit numbers that contain no zero digit have at least two equal digits?
 
@@ -272,7 +272,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os irmãos de 60 que são menores que 1000*
+*Count brothers of 60 that are less than 1000*
 
 > We say two or more numbers are \textit{brothers} when they have exactly the same prime factors. For example, $10 = 2 \times 5$ and $20 = 2^2 \times 5$ are brothers, since $2$ and $5$ are their only prime factors. The number $60$ can have brothers less than $1000$. How many brothers less than $1000$ does $60$ have?
 
@@ -357,6 +357,31 @@ level: OBM Nível 1
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_invarianti|Invarianti]], [[method_congruenze|Modular arithmetic / congruences]]
 **Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1Ar4g2DOKYa7j5htIMthTZWmgqaBxlJG1/view)
+
+
+
+<span class="atom-split" id="q07 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q07 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 7" data-tags="topic_aritmetica,method_ricorsione,method_invarianti,skill_riconoscimento_pattern,skill_conteggio_sistematico,skill_manipolazione_algebrica"></span>
+
+*Units digit of partial sums of squares; find units digit for n=2011*
+
+> The sequence $1, 5, 4, 0, 5, \ldots$ is formed by the units digits of the successive partial sums of squares:
+> $$1^2 = 1$$
+> $$1^2 + 2^2 = 5$$
+> $$1^2 + 2^2 + 3^2 = 14$$
+> $$1^2 + 2^2 + 3^2 + 4^2 = 30$$
+> $$1^2 + 2^2 + 3^2 + 4^2 + 5^2 = 55$$
+> $$\vdots$$
+> $$1^2 + 2^2 + 3^2 + 4^2 + 5^2 + \cdots = \ldots$$
+> 
+> a) Write the sequence of units digits of the first ten sums $1^2,\; 1^2+2^2,\; \ldots,\; 1^2+2^2+\cdots+10^2$, obtained in the manner described above.
+> 
+> b) What is the units digit of $1^2 + 2^2 + \cdots + 2011^2$?
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
+**Metodo:** [[method_ricorsione|Ricorsione]], [[method_invarianti|Invarianti]]
+**Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
+**Area:** [[Aritmetica e Teoria dei Numeri]]
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1Ar4g2DOKYa7j5htIMthTZWmgqaBxlJG1/view)
 
 

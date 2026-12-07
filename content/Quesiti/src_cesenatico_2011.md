@@ -193,10 +193,10 @@ level: nazionale
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Integer solutions of n3 = p2 −p −1 with p prime*
+*Integer solutions of $n^{3}=p^{2}-p-1$ with p prime*
 
 > Determine all solutions (p, n) of the equation
-> n3 = p2 −p −1
+> $n^{3}=p^{2}-p-1$
 > where p is a prime number and n is an integer.
 
 

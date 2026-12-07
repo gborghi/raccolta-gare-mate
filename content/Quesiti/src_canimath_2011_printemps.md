@@ -138,7 +138,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Dispositions des places lors des dîners en table ronde, avec deux nouveaux voisins chacun*
+*Round-table dinner seatings with two new neighbours each*
 
 > Seventeen people dine every Saturday evening around a round table. How many Saturdays is it possible to dine together if each person wishes to have two new neighbours every time? What is the result for eighteen people?
 

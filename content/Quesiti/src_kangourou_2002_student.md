@@ -612,12 +612,12 @@ level: kangourou
 
 ![[src_kangourou_2002_student__prob12.png]]
 
-> The abstract sculpture seen in the figure alongside was obtained by removing a rectangular parallelepiped from a solid that was originally a cube. The volume of the original cube was 512 dm3. What is the area of the total surface of the sculpture?
+> The abstract sculpture seen in the figure alongside was obtained by removing a rectangular parallelepiped from a solid that was originally a cube. The volume of the original cube was 512 dm$^{3}$. What is the area of the total surface of the sculpture?
 >
-> A. 320 dm2
-> B. 336 dm2
-> C. 384 dm2
-> D. 468 dm2
+> A. 320 dm$^{2}$
+> B. 336 dm$^{2}$
+> C. 384 dm$^{2}$
+> D. 468 dm$^{2}$
 > E. nothing can be said without further information
 
 **Topic:** [[topic_geometria_solida|Solid geometry]]
@@ -951,10 +951,10 @@ level: kangourou
 
 > The "triangle" in the figure alongside is formed by circles of the same radius r. The height of the "triangle" is 2. What is the radius r?
 >
-> A. 1 / (1 + √ 3)
-> B. 2 / (1 + √ 3)
-> C. 2 / (2 + √ 3)
-> D. 1 / (2 + √ 3)
+> A. $\dfrac{1}{1+\sqrt{3}}$
+> B. $\dfrac{2}{1+\sqrt{3}}$
+> C. $\dfrac{2}{2+\sqrt{3}}$
+> D. $\dfrac{1}{2+\sqrt{3}}$
 > E. another answer
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_trigonometria|Trigonometry]]
@@ -1374,9 +1374,9 @@ level: kangourou
 <div class="qlang-split" data-lang="en"></div>
 
 
-*How many integers between 1 and 102002 have digit-sum 2*
+*How many integers between 1 and $10^{2002}$ have digit-sum 2*
 
-> How many integers between 1 and 102002 have the sum of their digits equal to 2?
+> How many integers between 1 and $10^{2002}$ have the sum of their digits equal to 2?
 > A. 2007006
 > B. 2005003
 > C. 2003001

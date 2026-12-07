@@ -57,7 +57,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Superdado construído a partir de oito dados unitários; as faces opostas de cada dado somam 7. Determine a soma das seis faces de um superdado dado e construa um cuja soma das seis faces seja 106.*
+*Superdado built from eight unit dice; opposite faces of each die sum to 7. Find the six-face sum of a given superdado and build one whose six-face sum is 106.*
 
 > An ordinary playing die is a cube whose faces carry the numbers from $1$ to $6$, in which the numbers on opposite faces sum to $7$. By gluing eight dice together, one assembles a *superdado* (super-die), which is a cube in which each face is composed of four faces of the smaller dice. It is also known that two faces of the smaller dice that were glued together to form the superdado necessarily carry the same number. Note that glued faces can no longer be seen, and that equal numbers on each face may be turned upside down or laid sideways.
 > 
@@ -112,7 +112,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*AB é o diâmetro do círculo; CD é uma corda perpendicular a AB, que a corta em E; para qualquer ponto P em CD, as retas AP e BP cortam o círculo novamente em F e G; O é o circuncentro de EFG. Mostre que a área de OCD é constante.*
+*AB diameter of circle, CD chord perpendicular to it meeting AB at E; for any P on CD, lines AP and BP meet the circle again at F and G; O is circumcenter of EFG. Show area of OCD is constant.*
 
 > Let $AB$ be a diameter of a circle $\Gamma$ and let $CD$ be a chord perpendicular to that diameter. Let $E$ be the point of intersection of $CD$ and $AB$, and let $P$ be any point on the chord $CD$ different from $E$. The lines $AP$ and $BP$ meet $\Gamma$ again at $F$ and $G$, respectively. If $O$ is the circumcenter of triangle $EFG$, show that the area of triangle $OCD$ is always the same, whatever the chosen point $P$.
 
@@ -159,7 +159,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre todos os inteiros n>1 tais que, para todo k com 0<=k<n, exista um múltiplo de n cuja soma dos dígitos deixe resto k na divisão por n.*
+*Find all integers n>1 such that for every k with 0<=k<n there is a multiple of n whose digit sum leaves remainder k upon division by n.*
 
 > Find all integers $n$, $n > 1$, with the following property: for every $k$ with $0 \le k < n$, there exists a multiple of $n$ whose sum of digits, in base ten, leaves remainder $k$ upon division by $n$.
 
@@ -201,6 +201,7 @@ level: OBM Nível 2
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria]]
+**Risposta:** **1** · *risposta dedotta, non ufficiale*
 
 
 
@@ -216,6 +217,7 @@ level: OBM Nível 2
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria]]
+**Answer:** **1** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1r_0ohfJcDfYsegu0fO1NCvt_VFQTKDiP/view)
 
 
@@ -300,7 +302,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Um tabuleiro 2m x 2n, com um número inteiro em cada célula; a jogada escolhe três células que formam um tromino em L e soma 1 a cada uma delas. Encontre a condição necessária e suficiente, em termos de m, n e dos números iniciais, para que todos os números fiquem iguais.*
+*A 2m x 2n board with an integer in each cell; the move picks three cells forming an L-tromino and adds 1 to each. Find the necessary and sufficient condition, in terms of m, n and the initial numbers, to make all numbers equal.*
 
 > In each cell of a $2m \times 2n$ board an integer is written. The allowed operation is to choose three cells forming a figure congruent to an L-tromino, as indicated in the figure below, and to add $1$ to each of these three cells. Determine the necessary and sufficient condition, in terms of $m$, $n$ and the initial numbers, for it to be possible to make all the numbers equal.
 

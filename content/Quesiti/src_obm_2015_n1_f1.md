@@ -129,7 +129,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Hora de cortar um tronco em 9 pedaços, dado o custo de 5 cortes*
+*Time to cut a log into 9 pieces given cost of 5 cuts*
 
 > To cut a straight eucalyptus trunk into 6 parts, the woodsman Josué makes 5 cuts. He takes half an hour to make these cuts, which are always made in the same way. How long will Josué take to cut another identical trunk into 9 pieces?
 >
@@ -270,7 +270,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre o valor de uma compra dado um erro no troco*
+*Find value of a purchase given a change error*
 
 > Joana went to a store, chose a product and gave the cashier a single banknote, telling the cashier no change was owed. She then realised the note was either a 50-real note or a 20-real note. The cashier gave back 27 reais. Joana correctly claimed she had been given 9 reais less change than she should have. What was the value of the purchase?
 >
@@ -696,7 +696,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Determine o preço do ingresso de cinema, sabendo que as despesas totais são iguais.*
+*Find cinema ticket price given equal total expenses*
 
 > Carlos and his friends, Danilo and Edson, went to the cinema. Carlos paid the entrance tickets for everyone, Danilo paid for the popcorn and Edson paid for the car parking. To settle the accounts, Danilo paid Carlos R\$8.00 and Edson paid Carlos R\$14.00, so that the total expense of each one came to R\$32.00. What was the price of one cinema ticket?
 >

@@ -48,13 +48,14 @@ level: OBM Nível 2
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria]]
+**Risposta:** **3 m²** · *risposta dedotta, non ufficiale*
 
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Área do triângulo obtido ao refletir cada vértice de um triângulo retângulo em relação ao lado oposto*
+*Area of triangle obtained by reflecting each vertex of a right triangle across the opposite side*
 
 > In the drawing alongside, the line $t$ is perpendicular to the segment $AB$ and passes through its midpoint $M$. We say that $A$ is the reflection of $B$ with respect to the line $t$ (or with respect to the segment $PQ$).
 > 
@@ -68,6 +69,7 @@ level: OBM Nível 2
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria]]
+**Answer:** **3 m²** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1nXOkuveTEgG-AREkbRruZntjlbpxTLWP/view)
 
 
@@ -154,7 +156,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Jogo de palitos em um tabuleiro m x n; quem completar primeiro um quadrado unitário vence; determine o jogador que possui uma estratégia vencedora.*
+*Matchstick game on an m x n board; first to complete a unit square wins; determine the player with a winning strategy*
 
 > You are given a checkered $m \times n$ board and matchsticks of the size of the sides of the cells. Two players play alternately and, on each move, one of the players places a matchstick on a side of a cell of the board, it being forbidden to overlap matchsticks.
 > 
@@ -258,7 +260,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triângulo inscrito numa circunferência; perpendiculares traçadas de P, sobre o arco AB, a BO e AO; prove um triângulo isósceles e uma relação de produto*
+*Triangle inscribed in a circle; perpendiculars from P on arc AB to BO and AO; prove an isosceles triangle and a product relation*
 
 > Let $ABC$ be a triangle inscribed in a circle with center $O$, and let $P$ be a point on the arc $AB$ that does not contain $C$. The perpendicular drawn from $P$ to the line $BO$ intersects $AB$ at $S$ and $BC$ at $T$. The perpendicular drawn from $P$ to $AO$ intersects $AB$ at $Q$ and $AC$ at $R$.
 > 
@@ -313,7 +315,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Totiente de Euler phi: prove que, para todo m, existe n tal que phi(n) = m!.*
+*Euler totient phi: prove that for every m there exists n with phi(n) = m!*
 
 > Let $n$ be a positive integer. We define $\varphi(n) = \left(1 - \dfrac{1}{p_1}\right) \cdot \left(1 - \dfrac{1}{p_2}\right) \cdot \ldots \cdot \left(1 - \dfrac{1}{p_k}\right) \cdot n$, where $p_1, p_2, \ldots, p_k$ are the distinct prime factors of $n$. Prove that for every $m \ge 1$, there exists $n$ such that $\varphi(n) = m!$.
 > 

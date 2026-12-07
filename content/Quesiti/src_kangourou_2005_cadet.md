@@ -1133,11 +1133,11 @@ level: kangourou
 ```
 
 > In the figure two rectangles ABCD and DBEF are shown. If AB and AD measure 4 cm and 3 cm respectively, what is the area of the rectangle DBEF?
-> A) 10 cm2
-> B) 12 cm2
-> C) 13 cm2
-> D) 14 cm2
-> E) 16 cm2
+> A) 10 cm$^{2}$
+> B) 12 cm$^{2}$
+> C) 13 cm$^{2}$
+> D) 14 cm$^{2}$
+> E) 16 cm$^{2}$
 > x
 > ...
 > 1

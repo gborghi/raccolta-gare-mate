@@ -42,7 +42,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Compter les enfants dans une famille à partir des contraintes sur le rapport entre frères et sœurs*
+*Count children in a family from sibling-ratio constraints*
 
 > Fred and Sarah are the eldest children of the same large family. Fred has half as many brothers as sisters, while Sarah has as many sisters as brothers. How many children are there in this family?
 
@@ -476,7 +476,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trouver l'angle ABC sachant que le centre du cercle inscrit est I, que AI=BC et que l'angle ICA=2 fois l'angle IAC.*
+*Find angle ABC given incircle center I, AI=BC and angle ICA=2 angle IAC*
 
 > Let $ABC$ be a triangle and $I$ the centre of its inscribed circle. Suppose that $AI = BC$ and that $\widehat{ICA} = 2\,\widehat{IAC}$. What is the value of $\widehat{ABC}$?
 
@@ -576,7 +576,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Démontrer l'inégalité 5x^2+y^2+4 >= 4x+4xy pour tous les réels, déterminer les cas d'égalité.*
+*Prove inequality 5x^2+y^2+4 >= 4x+4xy for all reals, find equality cases*
 
 > Prove that, for all reals $x$ and $y$,
 > $$5x^2 + y^2 + 4 \ge 4x + 4xy.$$

@@ -43,7 +43,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Retas tangentes a partir de um ponto exterior: determine CE em função de a e b*
+*Tangent lines from exterior point, find CE in terms of a,b*
 
 > Let $\Gamma$ be a circle and $A$ a point exterior to $\Gamma$. The tangent lines to $\Gamma$ passing through $A$ touch $\Gamma$ at $B$ and $C$. Let $M$ be the midpoint of $AB$. The segment $MC$ meets $\Gamma$ again at $D$, and the line $AD$ meets $\Gamma$ again at $E$. Given that $AB = a$ and $BC = b$, find $CE$ in terms of $a$ and $b$.
 
@@ -88,7 +88,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Jogo: Arnaldo escolhe de A, Bernaldo escolhe qualquer número inteiro positivo, minimize os divisores de ab*
+*Game: Arnaldo picks from A, Bernaldo picks any positive integer, minimize divisors of ab*
 
 > Arnaldo and Bernaldo play the following game: given a fixed finite set $A$ of positive integers, Arnaldo chooses a number $a$ belonging to $A$ (but tells no one which number he chose). Then Bernaldo chooses any positive integer $b$ (which may or may not belong to $A$). Arnaldo then announces only the number of positive divisors of the product $ab$. Show that Arnaldo can always choose $b$ in a way that allows him to discover the number $a$ chosen by Arnaldo.
 
@@ -137,7 +137,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre todas as funções injetivas de reais não nulos que satisfazem uma equação funcional*
+*Find all injective functions from nonzero reals satisfying a functional equation*
 
 > Find all injective functions $f$ from the nonzero reals to the nonzero reals such that
 > $$f(x+y) \cdot \bigl(f(x) + f(y)\bigr) = f(xy)$$
@@ -229,7 +229,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*x irracional em (0,1): conte os blocos distintos de k dígitos na expansão decimal, prove p(k)>=k+1*
+*Irrational x in (0,1): count distinct k-digit blocks in decimal expansion, prove p(k)>=k+1*
 
 > Let $x$ be an irrational number with $0 < x < 1$, and let $x = 0.a_1 a_2 a_3 \cdots$ be its decimal expansion. For each $k \ge 1$, let $p(k)$ denote the number of distinct sequences of $k$ consecutive digits in the decimal expansion of $x$. Prove that $p(k) \ge k+1$ for every positive integer $k$.
 

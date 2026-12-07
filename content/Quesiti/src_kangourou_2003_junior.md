@@ -831,11 +831,11 @@ level: kangourou
 ![[src_kangourou_2003_junior__prob15.png]]
 
 > In the figure 4 partly overlapping squares are shown, with sides of 11 cm, 9 cm, 7 cm and 5 cm. What is the difference between the area of the grey region and the area of the black region?
-> A) 25 cm2
-> B) 36 cm2
-> C) 49 cm2
-> D) 64 cm2
-> E) 0 cm2
+> A) 25 cm$^{2}$
+> B) 36 cm$^{2}$
+> C) 49 cm$^{2}$
+> D) 64 cm$^{2}$
+> E) 0 cm$^{2}$
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Method:** [[method_simmetria|Using symmetry]]
@@ -1236,12 +1236,12 @@ level: kangourou
 
 ![[src_kangourou_2003_junior__prob22.png]]
 
-> The rectangle ABCD has area 36 cm2. A circle with centre at the point O is inscribed in the triangle ABD. What is the area of the rectangle OPCQ?
-> A) 24 cm2
-> B) 6 ? ?cm2
-> C) 18 cm2
+> The rectangle ABCD has area 36 cm$^{2}$. A circle with centre at the point O is inscribed in the triangle ABD. What is the area of the rectangle OPCQ?
+> A) 24 cm$^{2}$
+> B) 6 ? ?cm$^{2}$
+> C) 18 cm$^{2}$
 > D) 12
-> cm2
+> cm$^{2}$
 > E) It cannot be determined, since it depends on the ratio of the lengths of the sides of the rectangle.
 > 2
 > 1

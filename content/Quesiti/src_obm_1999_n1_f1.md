@@ -163,7 +163,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Gráfico da taxa dólar–real ao longo de 6 meses; determine a parcela de maio dado o valor de dezembro.*
+*Graph of dollar–real rate over 6 months; find May installment given December value.*
 
 > The graph below shows the approximate value of the dollar in reais on the 15th of each of the last 6 months.
 > 
@@ -217,7 +217,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Linha de metrô com 12 estações equally-spaced; determine o comprimento total.*
+*Metro line with 12 equally-spaced stations; find total length.*
 
 > In a certain city, the metro has all its 12 stations on a straight line. The distance between any two neighbouring stations is always the same. It is known that the distance between the 3rd and the 6th stations equals 3\,300 metres. What is the total length of this line?
 > 
@@ -322,7 +322,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os números primos de dois dígitos cujo antecessor é um quadrado perfeito.*
+*Count two-digit primes whose predecessor is a perfect square.*
 
 > How many two-digit numbers are prime and have their predecessor (the number immediately before them) be a perfect square?
 > 
@@ -483,7 +483,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Pilha de cubos de plástico azuis exposta ao ar; conte os cubos com exatamente 3 faces azuis e 3 faces cinzas.*
+*Stack of blue plastic cubes exposed to air; count cubes with exactly 3 blue and 3 grey faces.*
 
 > Several blue plastic cubic boxes were stacked in the open air in the position shown in the figure. Over time, the plastic exposed to the air lost its colour, turning grey. When dismantling the stack, we verified that the number of boxes with exactly three blue faces and three grey faces is:
 > 
@@ -653,7 +653,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*A impressora substitui zeros por espaços em branco; determine o número mínimo de páginas a serem reimpressas.*
+*Printer replaces zeros with blanks; find minimum number of pages to reprint.*
 
 > Renata typed a 100-page document numbered from 1 to 100 and printed it. While leafing through it, she noticed that her printer was defective, since it replaced every zero with a blank when printing page numbers. After fixing the printer, how many pages must she reprint at minimum?
 > 
@@ -865,7 +865,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Balança de pratos com três maçãs e um bloco de 200 g; determine o peso total das maçãs.*
+*Balance scale with three apples and one 200g block; find total weight of apples.*
 
 > Marcos placed three apples on a two-pan balance scale. He has a single 200-gram block. Observing the balance, he notices: (i) the larger apple weighs as much as the other two apples together; (ii) the block and the smaller apple together weigh as much as the other two apples together; (iii) the smaller apple together with the medium apple weighs as much as the block. What is the total weight of the three apples?
 > 
@@ -971,7 +971,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*O sistema de rotação de placas proíbe cada carro duas vezes por semana, de segunda a sábado; determine a média de dias de proibição.*
+*Plate-rotation system bans each car twice per week Mon–Sat; find average days banned.*
 
 > In a certain city, the following vehicle licence-plate rotation system was adopted: twice a week, from Monday to Saturday, each car is prohibited from circulating according to the last digit of its plate number. On each day, one digit is prohibited from circulation. What is the average number of days per week that a given car is prohibited from circulating?
 > 
@@ -1021,7 +1021,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*O VCR grava um filme de 150 min em uma única fita, alternando de EP (6 h) para SP (2 h); determine os minutos decorridos no momento da troca.*
+*VCR records 150-min film on single tape switching from EP (6h) to SP (2h); find elapsed minutes at switch.*
 
 > Alexandre, consulting the film schedule, decided to record \emph{Contato}, whose duration is 150 minutes. To record the entire film on a single tape, he started recording at a slower speed (mode EP, which allows 6 hours of recording) and at some point switched to a faster speed (mode SP, which allows 2 hours of recording). The tape ended exactly at the end of the film. How many minutes elapsed from the start of the film to the moment the recording mode was changed?
 > 
@@ -1073,7 +1073,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os inteiros positivos cujo último dígito é igual ao número de dígitos do número.*
+*Count positive integers whose last digit equals the number of digits of the number.*
 
 > You know that there exist 9 one-digit numbers, 90 two-digit numbers, 900 three-digit numbers, and so on. Consider every positive integer whose last digit equals the number of digits of that integer. For example, 9\,074 is one of them, since its last digit is 4 and it has 4 digits. How many such numbers exist?
 > 

@@ -588,6 +588,7 @@ level: PRMO
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta del testo]]
 **Area:** [[Algebra e Analisi]]
+**Risposta:** **36** · *risposta dedotta, non ufficiale*
 
 
 

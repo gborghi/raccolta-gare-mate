@@ -90,7 +90,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Retângulo dividido em 9 quadrados; determine o lado do quadrado I sabendo que o lado de A é 1*
+*Rectangle divided into 9 squares; find side of square I given side of A is 1*
 
 > A rectangle is divided into 9 squares $A, B, C, D, E, F, G, H$ and $I$. Square $A$ has side length $1$. What is the side length of square $I$?
 

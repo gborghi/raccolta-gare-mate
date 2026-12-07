@@ -91,7 +91,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre ZYX a partir de uma adição colunar de criptaritmética*
+*Find ZYX from a cryptarithmetic column addition*
 
 > In the addition of three 4-digit numbers below, different letters represent different digits. What is the number $\overline{ZYX}$?
 > $$\begin{array}{r} XXXX \\ +\; YYYY \\ \hline ZZZZ \\ \hline YXXZ \end{array}$$
@@ -355,7 +355,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Jogo de dados: complete a tabela e encontre as pontuações a partir de informações parciais*
+*Dice game: complete table and find scores from partial info*
 
 > Ana, Beto, and Carlos invented a game in which each of them rolls a die and records the gain (positive points) or double the points of the other two obtained in the roll, at the same time the others note them as losses (negative). The score is reviewed after each roll.
 > 

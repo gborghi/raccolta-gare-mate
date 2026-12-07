@@ -130,7 +130,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os números inteiros positivos de três algarismos cuja soma dos algarismos é igual a 4.*
+*Count three-digit positive integers whose digit sum equals 4*
 
 > How many positive integers with three digits have the sum of their digits equal to $4$? Observation: remember that none of the zeros on the left counts as a digit; for example, the number $031$ has two digits.
 > 
@@ -418,7 +418,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Fração a/b, entre 0 e 1/7, a partir da posição na reta numérica; determine os possíveis valores de a+b*
+*Fraction a/b between 0 and 1/7 from number line position; find possible a+b*
 
 > The fraction $\dfrac{a}{b}$, where $a$ and $b$ are positive integers, represents a number between $0$ and $\dfrac{1}{7}$, in the position shown in the diagram beside. What is a possible value for the sum $a + b$?
 > 
@@ -704,7 +704,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Fila: 7 pessoas separam eles, 6 atrás de Esmeralda, 2 entram no meio; determine a posição de Esmeralda*
+*Queue: 7 people separate them, 6 behind Esmeralda, 2 enter between; find Esmeralda's position*
 
 > Esmeralda and Perola are in a queue. Perola notices that $7$ people separate them and that there are $6$ people behind Esmeralda. Two extra people then enter the queue between Esmeralda and Perola. The numbers below could be Esmeralda's position counting from the front of the queue, except:
 > 
@@ -765,7 +765,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Preencha as células da tabela com o produto dos cabeçalhos da linha e da coluna; conte as células de número ímpar.*
+*Fill table cells with product of row and column headers; count odd-numbered cells*
 
 > Fill the empty cells of the table with the product of the numbers of the corresponding row and column. How many cells will contain odd numbers?
 > 
@@ -882,7 +882,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Código de barras de barras pretas/brancas com três larguras; códigos de contagem para finas/médias/grossas, separados por brancos finos*
+*Barcode of black/white bars with three widths; count codes for thin/medium/thick separated by thin whites*
 
 > A barcode is formed by vertical black bars of three different widths. Two black bars are always separated by a white bar, also of three different widths. The code starts and ends with a black bar, as in the example below. Considering the code $S$, formed by a thin black bar, a medium one and a thick one, separated by thin white bars, how many different codes $S$ can be formed?
 > 

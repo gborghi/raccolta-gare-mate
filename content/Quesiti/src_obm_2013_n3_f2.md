@@ -43,7 +43,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Retângulo com lados inteiros cujo perímetro é numericamente igual à área; ache n*
+*Rectangle with integer sides whose perimeter equals area numerically; find n*
 
 > A rectangle that is not a square has sides with integer lengths, measured in centimetres. If its perimeter is $c$ centimetres and its area is $c$ square centimetres, determine $n$, the number of such rectangles.
 
@@ -245,7 +245,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Perímetro do triângulo ortico de ABC, com lados 13,14,15; encontre a+b*
+*Perimeter of orthic triangle of ABC with sides 13,14,15; find a+b*
 
 > It can be shown that for an acute triangle $ABC$, the triangle $DEF$ with $D$, $E$, $F$ being respectively the feet of the altitudes from the sides $BC$, $CA$, and $AB$ minimises the perimeter among all triangles inscribed in $ABC$. Triangle $DEF$ is called the *orthic triangle* of $ABC$. If $AB = 13$, $BC = 14$, and $CA = 15$, the perimeter of the orthic triangle can be written as $\dfrac{a}{b}$, where $a$ and $b$ are coprime positive integers. Determine the value of $a + b$.
 
@@ -447,7 +447,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Maior n tal que B é divisível por 3^n, onde a soma 1+1/2+...+1/2013=A/B na forma irredutível*
+*Largest n such that B is divisible by 3^n, where sum 1+1/2+...+1/2013=A/B in lowest terms*
 
 > We write the sum of the reciprocals of the integers from $1$ to $2013$ as the irreducible fraction $\dfrac{A}{B}$, that is,
 > $$1 + \frac{1}{2} + \frac{1}{3} + \cdots + \frac{1}{2013} = \frac{A}{B}, \qquad \gcd(A,B) = 1.$$

@@ -33,9 +33,9 @@ level: IMO
 
 *Interi 1 < a < b < c per cui (a−1)(b−1)(c−1) divide abc−1*
 
-> Trovare tutti gli interi a, b, c con 1 < a < b < c tali che
-> (a −1)(b −1)(c −1)
-> è un divisore di abc −1.
+> Trovare tutti gli interi $a$, $b$, $c$ con $1 < a < b < c$ tali che
+> $(a-1)(b-1)(c-1)$
+> è un divisore di $abc-1$.
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]

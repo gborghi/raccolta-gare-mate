@@ -444,7 +444,7 @@ level: squadre
 >
 > For how many ordered pairs (x, y) of integers is the equality
 >
-> 10xy – x2 – 9y2 = 2023
+> $10xy-x^{2}-9y^{2}=2023$
 >
 > satisfied?
 

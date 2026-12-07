@@ -318,7 +318,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre xy para x,y distintos tais que x-1/x=y-1/y*
+*Distinct x,y with x-1/x=y-1/y, find xy*
 
 > The numbers $x$ and $y$ are distinct and satisfy $x - \dfrac{1}{x} = y - \dfrac{1}{y}$. Then $xy$ is equal to
 >
@@ -517,7 +517,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os inteiros de 3 dígitos cujo nenhum dígito é igual a 2,5,7,8*
+*Count 3-digit integers with no digit equal to 2,5,7,8*
 
 > How many integers in the list $100, 101, 102, \ldots, 999$ do not have digits equal to $2$, $5$, $7$ or $8$?
 >
@@ -978,7 +978,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Números inteiros positivos com soma 83 e produto 1024; encontre o menor.*
+*Positive integers sum 83 product 1024; find the smallest*
 
 > Some positive integers, not necessarily distinct, are written on the blackboard. Their sum is $83$ and their product is $1024$. The smallest number is equal to
 >
@@ -1110,7 +1110,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Polígono regular, os lados PQ e TS, quando prolongados, se encontram em X formando um ângulo de 140; determine os lados.*
+*Regular polygon, sides PQ and TS extended meet at X with angle 140, find sides*
 
 > The points $P$, $Q$, $R$, $S$ and $T$ are vertices of a regular polygon. The sides $PQ$ and $TS$ are extended until they meet at $X$, as the figure shows, and $Q\hat{X}S$ measures $140^\circ$. How many sides does the polygon have?
 >
@@ -1177,7 +1177,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Desenvolvimento plano do icosaedro, faces 1-5 ao redor de cada vértice, encontre o número no ponto de interrogação*
+*Icosahedron net, faces 1-5 around each vertex, find number at question mark*
 
 > The figure below was cut from cartolina and then folded to form an icosahedron. The blank faces were numbered so that around each vertex (points of the solid) the numbers from $1$ to $5$ appear. Which number is on the face with the question mark?
 >

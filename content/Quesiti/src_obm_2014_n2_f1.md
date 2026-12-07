@@ -225,7 +225,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Qual palavra tem mais letras do que o número que ela nomeia?*
+*Which word has more letters than the number it names?*
 
 > Which of the following alternatives contains a word with more letters than the number named by that word?
 > 
@@ -337,7 +337,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Descubra qual número tem exatamente 2014 divisores positivos*
+*Find which number has exactly 2014 positive divisors*
 
 > To find the number of positive divisors of a positive integer $n$, it suffices to take its prime factorization and compute the product of the exponents of the primes each increased by 1. For example, $2880 = 2^5 \cdot 3^2 \cdot 5 \cdot 7$ has $(5+1)(2+1)(1+1)(1+1) = 5 \cdot 3 \cdot 2 \cdot 2 = 36$ divisors. What is the least positive integer with exactly 2014 positive divisors?
 > 
@@ -572,7 +572,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre o custo mínimo para visitar todas as cinco cidades, dada a tabela de preços.*
+*Find minimum cost to visit all five cities given price table*
 
 > The table below shows the price in reais of trips between two of the five cities $A$, $B$, $C$, $D$, and $E$. The rows indicate the city of departure and the columns the city of arrival. For example, going from $A$ to $B$ costs 1 real and from $B$ to $A$ costs 2 reais. Pablo wants to visit all five cities spending the minimum possible (note that the price of the return trip to the starting city is also included). How much does Pablo need to spend?
 > 
@@ -628,7 +628,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Retângulo dividido por três segmentos; determine a área total dadas as áreas das regiões brancas*
+*Rectangle divided by three segments; find total area given white region areas*
 
 > The rectangle in the figure was divided by three segments into several regions, some rectangular and others triangular. One line is parallel to neither side; one is a diagonal; the numbers indicate the areas in $\text{m}^2$ of the white regions (24, 18, and 8). What is the area of the original rectangle?
 > 
@@ -852,7 +852,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte peças válidas em um triominó simplificado com vértices 0–5*
+*Count valid pieces in simplified triomino with vertices 0–5*
 
 > The simplified triomino game is made up of pieces in the shape of a triangle in which each of the three vertices carries a number from 0 to 5. For any piece of the triomino, the numbers at the vertices must be in strictly increasing order when read clockwise starting from the top vertex (i.e., $X \le Y \le Z$ where $X$ is the top vertex). A piece belongs to the game when $X \le Y \le Z$. Of the four sample pieces shown, the first three belong to the game but the fourth does not. How many pieces are there in a simplified triomino set?
 > 
@@ -917,7 +917,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Caminho mais curto de A a D, escolhendo trajetórias em arco circular com ângulos dados*
+*Shortest path A to D choosing circular arc trails with given angles*
 
 > In the game Lento e Calmo (Slow and Calm), a racing game, there are trails on some stretches of the tracks. The trails are always arcs of a circle with the center given in the figure. The trails are not the same as the straight stretches of the path. Given the data of the figure — trail 1 subtends an arc of $100^\circ$ and trail 2 subtends an arc of $120^\circ$ at their respective centers — in which circumstance does the player cover the shortest distance from point $A$ to point $D$?
 >
@@ -980,7 +980,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre o ângulo x com triângulos isósceles e cordas paralelas em uma circunferência*
+*Find angle x with isosceles triangles and parallel chords on a circle*
 
 > Consider the figure on the right, where points $A$ through $I$ lie on a circle. It is known that triangles $ABC$, $CDE$, $EFG$, and $GHI$ are isosceles, and that segments $BC$, $DE$, $FG$, and $HI$ are parallel. What is the measure of angle $x = \angle APC$?
 > 
@@ -1357,7 +1357,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte o número de maneiras de preencher uma tabela Bitonho 2×2014 com 0s e 1s.*
+*Count ways to fill 2×2014 Bitonho table with 0s and 1s*
 
 > Bitonho is a game of filling a $2 \times 2014$ table with zeros and ones in such a way that if two horizontally adjacent cells in the same row are equal, then the two cells of the other row in the same columns are not equal. For example, in the drawing below, cells $A$ and $B$ are not equal. In how many ways can a $2 \times 2014$ table be filled following the Bitonho rule?
 > 

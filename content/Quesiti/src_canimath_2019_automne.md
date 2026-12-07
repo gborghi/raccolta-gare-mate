@@ -91,7 +91,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Poules et vaches ; compter les vaches à partir du nombre total d'animaux et du nombre de pantoufles*
+*Chickens and cows; count cows given total animals and number of slippers*
 
 > Monsieur Deschamps owns chickens and cows; chickens have two legs and cows four. In preparation for winter, he must make slippers (pantoufles) for all of them. He has 160 animals in total and must make 400 slippers. How many cows does he own?
 
@@ -136,7 +136,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triangle isocèle ABC avec l'angle ABC = 60° ; trouver toutes les valeurs de l'angle ACB*
+*Isosceles triangle ABC with angle ABC = 60°; find all values of angle ACB*
 
 > Let $ABC$ be an isosceles triangle such that $\widehat{ABC} = 60^\circ$; we do not know which vertex is the apex. Find all possible values of $\widehat{ACB}$.
 
@@ -176,6 +176,7 @@ level: Coupe Animath Automne
 **Metodo:** [[method_coordinate|Metodo delle coordinate]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria]]
+**Risposta:** **1** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -189,6 +190,7 @@ level: Coupe Animath Automne
 **Metodo:** [[method_coordinate|Coordinate]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria]]
+**Answer:** **1** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1oOmLDN10nSIrcWcDC300Rb2-h5E-EoHW/view)
 
 
@@ -223,12 +225,13 @@ level: Coupe Animath Automne
 **Metodo:** [[method_conteggio|Conteggio combinatorio]], [[method_casework|Analisi per casi]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta del testo]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
+**Risposta:** **45** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Compter les entiers à 3 chiffres dont les chiffres forment une progression arithmétique de gauche à droite.*
+*Count 3-digit integers whose digits form an arithmetic progression left to right*
 
 > How many integers between 100 and 999 (inclusive) are such that their digits form an arithmetic progression when read from left to right?\\
 > We say that a sequence of three numbers $a$, $b$, $c$ forms an arithmetic progression if $a + c = 2b$.
@@ -237,6 +240,7 @@ level: Coupe Animath Automne
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
+**Answer:** **45** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1oOmLDN10nSIrcWcDC300Rb2-h5E-EoHW/view)
 
 
@@ -385,7 +389,7 @@ L'ordinamento rigoroso delle frazioni implica l'ordinamento dei loro medianti?
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Nombre entier ayant exactement 300 uns, ne contenant aucun zéro en écriture décimale, et étant un carré parfait*
+*Integer with exactly 300 ones, no zeros in decimal, and a perfect square*
 
 > Does there exist an integer whose decimal representation contains exactly 300 digits equal to $1$, no digit equal to $0$, and which is a perfect square?\\
 > We say that an integer $n$ is a perfect square if there exists an integer $k$ such that $n = k^2$. For example, $9 = 3 \times 3$ is a perfect square but $2$ is not.
@@ -434,7 +438,7 @@ L'ordinamento rigoroso delle frazioni implica l'ordinamento dei loro medianti?
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Poules et vaches ; compter les vaches à partir du nombre total d'animaux et de chaussons (version lycée)*
+*Chickens and cows; count cows given total animals and slippers (lycée version)*
 
 > Monsieur Deschamps owns chickens and cows; chickens have two legs and cows four. In preparation for winter, he must make slippers (pantoufles) for all of them. He has 160 animals in total and must make 400 slippers. How many cows does he own?
 
@@ -475,6 +479,7 @@ L'ordinamento rigoroso delle frazioni implica l'ordinamento dei loro medianti?
 **Metodo:** [[method_cassetti|Principio dei cassetti]]
 **Abilita:** [[skill_lettura_attenta|Lettura attenta del testo]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
+**Risposta:** **7** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -488,6 +493,7 @@ L'ordinamento rigoroso delle frazioni implica l'ordinamento dei loro medianti?
 **Metodo:** [[method_cassetti|Principio dei cassetti]]
 **Abilita:** [[skill_lettura_attenta|Lettura attenta]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
+**Answer:** **7** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1oOmLDN10nSIrcWcDC300Rb2-h5E-EoHW/view)
 
 
@@ -520,6 +526,7 @@ L'ordinamento rigoroso delle frazioni implica l'ordinamento dei loro medianti?
 **Metodo:** [[method_coordinate|Metodo delle coordinate]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria]]
+**Risposta:** **1** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -533,6 +540,7 @@ L'ordinamento rigoroso delle frazioni implica l'ordinamento dei loro medianti?
 **Metodo:** [[method_coordinate|Coordinate]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria]]
+**Answer:** **1** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1oOmLDN10nSIrcWcDC300Rb2-h5E-EoHW/view)
 
 
@@ -631,7 +639,7 @@ L'ordinamento rigoroso delle frazioni implica l'ordinamento dei loro medianti?
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Nombre entier ayant exactement 300 uns, aucun zéro, et étant un carré parfait (version lycée)*
+*Integer with exactly 300 ones, no zeros, and perfect square (lycée version)*
 
 > Does there exist an integer whose decimal representation contains exactly 300 digits equal to $1$, no digit equal to $0$, and which is a perfect square?\\
 > We say that an integer $n$ is a perfect square if there exists an integer $k$ such that $n = k^2$. For example, $9 = 3 \times 3$ is a perfect square but $2$ is not.
@@ -732,7 +740,7 @@ Gioco di divisione: dimostra che Paul vince per N=2019 e perde per N=2020
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Hauteurs du triangle ABC : pieds E, F ; montrer que AFHE est un parallélogramme sachant que AH est perpendiculaire à EF*
+*Triangle ABC altitudes: feet E, F; show AFHE is parallelogram given AH perpendicular to EF*
 
 > Let $ABC$ be a triangle. Let $E$ be the foot of the altitude from $B$ of triangle $ABC$, and $F$ the foot of the altitude from $C$ of triangle $ABC$. Let $H$ be the intersection point of the lines $(BE)$ and $(CF)$, and $O$ the centre of the circumscribed circle of $ABC$. Note that $H$ is the orthocentre of the triangle. Show that $AF = AE$ and that the quadrilateral $AFHE$ is a parallelogram.
 
@@ -782,7 +790,7 @@ Gioco di divisione: dimostra che Paul vince per N=2019 e perde per N=2020
 <div class="qlang-split" data-lang="en"></div>
 
 
-*2020 points sur un cercle numérotés de 1 à 2020 ; trouver 1010 cordes telles que chaque point soit associé une fois à une corde et que la somme a-b soit égale à 1010^2*
+*2020 points on circle numbered 1–2020; find 1010 chords matching each point once with sum a-b equal to 1010^2*
 
 > We place 2020 points on a circle, numbered at random from 1 to 2020; the numbers are all distinct. For each chord connecting two points, we associate the value $a - b$ where $a > b$ are the numbers of the two endpoints. Show that it is possible to connect the points by 1010 chords such that:
 > 

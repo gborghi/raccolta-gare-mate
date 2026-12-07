@@ -721,7 +721,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os inteiros positivos x tais que floor(x/3)+floor(x/5)... =10*
+*Count positive integers x with floor(x/3)+floor(x/5)... =10*
 
 > The notation $\lfloor x \rfloor$ means the largest whole number that does not exceed $x$. For example, $\lfloor 3{,}5 \rfloor = 3$ and $\lfloor 5 \rfloor = 5$. How many positive integers $x$ are there for which $\left\lfloor \dfrac{x}{3} \right\rfloor + \left\lfloor \dfrac{x}{5} \right\rfloor = 10$?
 >
@@ -1091,7 +1091,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Dois números de dois algarismos cuja soma é o dobro do produto de seus algarismos*
+*Two two-digit numbers whose sum is twice the product of their digits*
 
 > How many two-digit numbers are there that are equal to twice the product of their digits?
 >
@@ -1375,7 +1375,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte retângulos com vértices A, B entre as interseções das linhas de uma grade 9x9*
+*Count rectangles with vertices A,B among 9x9 grid line intersections*
 
 > How many rectangles are there having the points $A$ and $B$ as vertices, and whose vertices are among the intersection points of the 9 horizontal lines with the 9 vertical lines of the figure below?
 >
@@ -1456,6 +1456,26 @@ level: OBM Nível 3
 **Metodo:** [[method_simmetria|Simmetria]], [[method_casework|Casework]], [[method_colorazione|Colouring / parity]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_modellizzazione|Modelling / translating the text]]
 **Area:** [[Geometria|Geometry]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+**Risposta:** A
+**Fonte:** [apri PDF](https://drive.google.com/file/d/110i-jvX1UKUS1YR22wUVW87ecHndpi40/view)
+
+> [!warning] Estratto/tradotto da verificare con la fonte.
+
+
+
+<span class="atom-split" id="q20 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q20 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 20" data-tags="topic_geometria_piana,topic_logica,method_simmetria,method_casework,skill_ragionamento_geometrico,skill_riconoscimento_pattern"></span>
+
+*Position of glued flag on the rightmost gear in a meshing chain*
+
+> Juliano glued a grey little flag onto each gear, as shown in the figure below. The gears are all equal and, when the gear on the left turned a little, its little flag occupied the position indicated by the white dotted little flag. In this situation, we can affirm that the position of the little flag on the gear on the right is:
+> (A) (B) (C) (D) (E)
+
+![[src_obm_2000_n3_f1__Q20.png]]
+
+**Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_logica|Logica]]
+**Metodo:** [[method_simmetria|Simmetria]], [[method_casework|Casework]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
+**Area:** [[Geometria]], [[Combinatoria, Logica e Probabilita]]
 **Risposta:** A
 **Fonte:** [apri PDF](https://drive.google.com/file/d/110i-jvX1UKUS1YR22wUVW87ecHndpi40/view)
 
@@ -1798,7 +1818,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os números de três algarismos em que um algarismo é igual à média dos outros dois.*
+*Count three-digit numbers with one digit equal to mean of the other two*
 
 > How many three-digit numbers (which do not start with 0) have a digit equal to the arithmetic mean of the other two?
 >

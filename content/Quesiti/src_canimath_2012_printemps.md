@@ -42,7 +42,7 @@ Dividere sette formaggi in modo che due persone ottengano tre interi e condivida
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Partager sept fromages de telle sorte que deux personnes en reçoivent chacune trois entiers et partagent le septième à parts égales.*
+*Splitting seven cheeses so two people each get three whole and share the seventh equally*
 
 > Mr and Mrs Mathon share a board of seven cheeses. They each wish to take three of them whole, and to share the seventh one so that each receives the same total weight of cheese. Is it possible, whatever the weights of the seven cheeses, to choose the three cheeses of one person, the three cheeses of the other, and how to cut the seventh cheese so that their wish is satisfied?
 

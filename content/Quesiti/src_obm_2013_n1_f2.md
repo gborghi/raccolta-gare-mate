@@ -48,7 +48,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sequência de seis números com somas iguais de trios consecutivos; determine o produto de dois números ocultos.*
+*Six-number sequence with equal consecutive-triple sums; find product of two blanked numbers*
 
 > Raquel was completing a puzzle that consisted of writing six numbers in a row, one per box, such that the sum of any three consecutive numbers was always the same. After she completed the sequence by writing the six numbers, she spilled ink on the magazine, blotting out four numbers, as shown in the figure. She remembers that one of the two numbers she had written (i.e., one of the two visible numbers) was a seven. What is the product of the two numbers she wrote?
 > 
@@ -286,7 +286,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Apague os inteiros de 1 a 1000, dois a dois, começando pelo segundo; conte os alunos*
+*Erase integers 1–1000 two by two starting from second; count students*
 
 > Teacher Maria wrote on the blackboard all integers from $1$ to $1000$. She called a student and asked him to erase numbers starting from the second one, erasing every other number (i.e., erasing the 2nd, 4th, 6th, $\ldots$). Then she asked the next student to do the same with the remaining numbers (starting from the second remaining number, erasing every other one), and so on. How many students went to the blackboard?
 
@@ -346,7 +346,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Tabela com X=produto e Y=quociente; encontre a linha 10 e a soma na linha 2013*
+*Table with X=product and Y=quotient; find row 10 and sum in row 2013*
 
 > In the table to the side, starting from the second row, the number written in column $X$ is equal to the product of the numbers in column $Y$ of the previous row and the number written in column $X$ of the previous row, and the number written in column $Y$ is equal to the quotient of the number written in column $X$ of the previous row divided by the number written in column $Y$ of the previous row.
 > 

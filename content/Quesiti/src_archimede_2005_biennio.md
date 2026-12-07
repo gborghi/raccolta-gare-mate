@@ -396,10 +396,10 @@ level: biennio
 
 > Triangle ABC is right-angled, and the legs AB and AC measure 3 m and 4 m respectively. Let B′ and C′ be points on the sides AB and AC respectively such that the line containing the segment B′C′ is parallel to the line containing the segment BC and 1 m away from it (see the figure). Find the area of triangle AB′C′.
 >
-> - **(A)** 49 24 m2,
-> - **(B)** 2 m2,
-> - **(C)** 65 24 m2,
-> - **(D)** 7 2 m2,
+> - **(A)** $\frac{49}{24}\,\mathrm{m}^{2}$,
+> - **(B)** $2\,\mathrm{m}^{2}$,
+> - **(C)** $\frac{65}{24}\,\mathrm{m}^{2}$,
+> - **(D)** $\frac{7}{2}\,\mathrm{m}^{2}$,
 > - **(E)** none of the above. A B’ B C’ C
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_geometria_solida|Solid geometry]]

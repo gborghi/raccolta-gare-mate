@@ -732,7 +732,7 @@ level: kangourou
 
 *Which number is certainly not equal to that sum of squares?*
 
-> Let a, b and c be integers. Which of the following numbers is certainly NOT equal to (a – b)2 + (b – c)2 + (c – a)2?
+> Let a, b and c be integers. Which of the following numbers is certainly NOT equal to $(a-b)^{2}+(b-c)^{2}+(c-a)^{2}$?
 >
 > A) 0
 > B) 1

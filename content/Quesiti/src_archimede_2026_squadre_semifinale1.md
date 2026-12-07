@@ -306,7 +306,7 @@ level: squadre
 
 *Somma numeri nei quadratini di quadrati annidati*
 
-> Penalties That Matter
+> Punizioni che contano
 > Giuseppe Mascellani
 > Anche questa volta Ron deve scontare la punizione inflitta dalla prof.ssa Dolores Unboundrige. Ron prende
 > pazientemente il suo quaderno di pergamene quadrettate e inizia a disegnare su ogni pergamena un quadrato diverso.
@@ -329,7 +329,7 @@ level: squadre
 
 *Sum of numbers in the small squares of nested squares*
 
-> Punizioni che contano
+> Penalties That Matter
 > Giuseppe Mascellani
 > Once again Ron must serve the punishment imposed by Prof.ssa Dolores Unboundrige. Ron patiently takes his notebook of gridded parchments and begins to draw on each parchment a different square.
 > The square Q1 has side 1 small square, the square Q2 has side 2, and so on up to Q11, which has side 11. Then he starts again from the first parchment and in the square Q1 Ron writes 11; in the four small squares of Q2 he writes 10; in each 1×1 small square contained in Q3 he writes the number 9; and so on up to writing 1 in all the small squares of Q11. The spiteful Prof.ssa Unboundrige will be satisfied only when Ron tells her the sum of all the numbers written in the small squares. What number allows Ron to serve his sentence?
@@ -415,7 +415,7 @@ level: squadre
 
 *Somma n con K_n=729 in successione ricorsiva geometrica*
 
-> Test of Loyalty
+> Prova di lealtà
 > Giuseppe Mascellani
 > Il matemago più cattivo di sempre, Colui-che-non-può-essere-dimostrato, testa la lealtà dei suoi seguaci proponendo
 > il seguente quesito. Dato un intero positivo a, definisce K0 = 1 e, per ogni n ≥0, Kn+1 = Kn +aKn−1 +...+anK0.
@@ -435,7 +435,7 @@ level: squadre
 
 *Sum n with K_n=729 in recursive geometric sequence*
 
-> Prova di lealtà
+> Test of Loyalty
 > Giuseppe Mascellani
 > The worst mathematician of all time, He-who-cannot-be-proven, tests the loyalty of his followers by proposing
 > the following question. Given a positive integer a, he defines K0 = 1 and, for every n ≥0, Kn+1 = Kn +aKn−1 +...+anK0.
@@ -551,7 +551,7 @@ level: squadre
 
 *Interi differenza somma di due quadrati in [-256,256]*
 
-> Section on Necessary Conditions
+> Stanza delle Condizioni Necessarie
 > Gaia Fuselli
 > Nella Stanza delle Condizioni Necessarie c’è tutto ciò che serve a un matemago. Luna Lovegödel stava cercando
 > gli interi n compresi tra −256 e 256, estremi inclusi, che si possano scrivere come differenza tra la somma di due
@@ -571,7 +571,7 @@ level: squadre
 
 *Integers that are the difference of the sum of two squares in [-256,256]*
 
-> Stanza delle Condizioni Necessarie
+> Section on Necessary Conditions
 > Gaia Fuselli
 > In the Room of Necessary Conditions there is everything a mathematician needs. Luna Lovegödel was looking for
 > the integers n between −256 and 256, endpoints included, that can be written as the difference between the sum of two

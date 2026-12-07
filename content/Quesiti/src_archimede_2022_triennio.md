@@ -839,11 +839,11 @@ level: triennio
 
 > In the acute-angled triangle ABC, the sides AB and BC measure 17 m and 25 m, and the altitude BH measures 15 m. Consider the triangle A′B′C′, contained in ABC, whose sides are parallel to those of ABC and lie 2 m away from them. How many m2 is the area of A′B′C′?
 >
-> - **(A)** 315/2
-> - **(B)** 280/3
+> - **(A)** $\frac{315}{2}$
+> - **(B)** $\frac{280}{3}$
 > - **(C)** 140
 > - **(D)** 105
-> - **(E)** 126 311
+> - **(E)** $126$
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]

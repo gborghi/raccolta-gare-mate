@@ -96,7 +96,7 @@ level: kangourou
 
 *How many integers lie between them?*
 
-> How many integers lie between 20 – √21 and 20 + √21?
+> How many integers lie between $20-\sqrt{21}$ and $20+\sqrt{21}$?
 >
 > A) 9
 > B) 10

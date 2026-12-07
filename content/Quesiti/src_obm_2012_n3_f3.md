@@ -139,7 +139,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Menor n tal que os últimos 2012 dígitos decimais de n^n sejam iguais a 1*
+*Smallest n such that last 2012 decimal digits of n^n equal 1*
 
 > What is the smallest natural number $n$ for which there exists a natural number $k$ such that the last $2012$ digits of $n^k$ in decimal representation are all equal to $1$?
 
@@ -235,7 +235,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte o número de colorações da grade n×n com 4 cores, sem quadrado 2×2 monocrômatico de lado.*
+*Count colourings of n×n grid with 4 colours, no monochromatic 2×2 square side*
 
 > In how many ways can the cells of an $n \times n$ board be coloured with $4$ colours such that no two cells sharing a side have the same colour, and in every $2 \times 2$ square formed by four cells in consecutive rows and columns all four colours appear?
 

@@ -691,13 +691,13 @@ level: biennio
 
 ![[src_archimede_2010_biennio__prob14.png]]
 
-> ABCDEF is a regular hexagon of side 1 cm. G is the intersection of the diagonals AC and BE. What is the area of triangle ABG?
+> $ABCDEF$ is a regular hexagon of side $1$ cm. $G$ is the intersection of the diagonals $AC$ and $BE$. What is the area of triangle $ABG$?
 >
-> - **(A)** √ 3−1 2 cm2,
-> - **(B)** √ 3 8 cm2,
-> - **(C)** 9 40 cm2,
-> - **(D)** 1+ √ 3 12 cm2,
-> - **(E)** √ 3 4 cm2.
+> - **(A)** $\frac{\sqrt{3}-1}{2}$ cm$^{2}$,
+> - **(B)** $\frac{\sqrt{3}}{8}$ cm$^{2}$,
+> - **(C)** $\frac{9}{40}$ cm$^{2}$,
+> - **(D)** $\frac{1+\sqrt{3}}{12}$ cm$^{2}$,
+> - **(E)** $\frac{\sqrt{3}}{4}$ cm$^{2}$.
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]

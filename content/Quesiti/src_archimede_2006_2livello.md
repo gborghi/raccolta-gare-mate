@@ -355,11 +355,11 @@ level: 2 livello
 
 > Two circles of the same radius meet at X and Y. Let P be a point on an arc XY of one circle that lies inside the other. Given that the segment XY has length 3 and that the angle $\widehat{XPY}$ measures 120°, what is the area of the intersection of the two discs?
 >
-> - **(A)** 2(π −1 4 √ 3)
-> - **(B)** 3(π − √ 3)
-> - **(C)** 1 2(3π − √ 3)
-> - **(D)** 2(π −2 3 √ 3)
-> - **(E)** 2(π −3 4 √ 3).
+> - **(A)** $2\left(\pi-\frac{1}{4}\sqrt{3}\right)$
+> - **(B)** $3\left(\pi-\sqrt{3}\right)$
+> - **(C)** $\frac{1}{2}\left(3\pi-\sqrt{3}\right)$
+> - **(D)** $2\left(\pi-\frac{2}{3}\sqrt{3}\right)$
+> - **(E)** $2\left(\pi-\frac{3}{4}\sqrt{3}\right)$.
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_trigonometria|Trigonometry]]
@@ -602,6 +602,27 @@ level: 2 livello
 **Metodo:** [[method_conteggio|Combinatorial counting]], [[method_casi_conteggio|Counting by cases]]
 **Abilita:** [[skill_conteggio_sistematico|Systematic counting]], [[skill_lettura_attenta|Careful reading of the text]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+
+
+
+<span class="atom-split" id="q12 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q12 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 12" data-tags="topic_combinatoria,method_conteggio,skill_conteggio_sistematico"></span>
+
+*Numeri di 17 cifre (1 e 2) compatibili con max/min di colonna*
+
+> Sulla lavagna c’è scritto un numero di 17 cifre composto da soli 1 e 2. Paolo entra e riscrive il numero
+> in sequenza inversa, allineandolo sotto il precedente. Gianni entra e scrive sotto ogni colonna la
+> cifra massima che compare in quella colonna. Alberto entra e scrive sotto ogni colonna la cifra
+> minima che compare in quella colonna, poi cancella le prime due righe. Carla entra e trova scritti
+> i numeri 12212212221221221 e 11211111211111211 e le viene spiegato che cosa hanno fatto Paolo,
+> Gianni e Alberto. Quanti sono i diversi numeri che potevano essere scritti sulla lavagna come primo
+> numero?
+
+**Topic:** [[topic_combinatoria|Combinatoria]]
+**Metodo:** [[method_conteggio|Conteggio combinatorio]]
+**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]]
+**Area:** [[Combinatoria, Logica e Probabilita]]
+**Risposta:** 16
+**Fonte:** [apri PDF p.3](https://drive.google.com/file/d/16vwkUgnRKjkVvV3P1qOJAWPbhVOVwLlf/view)
 
 
 

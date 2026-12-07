@@ -336,14 +336,13 @@ level: Classi Prime
 
 ![[src_archimede_2014_classiprime__prob6.png]]
 
-> In the regular octagon ABCDEFGH the diagonals AC and BE meet at the point P. What is the size of the angle d
-> APE?
-> A 112, 5°
-> B 120°
-> C 117, 5°
-> D 144°
-> E 108°
-> F 115, 5°
+> In the regular octagon $ABCDEFGH$ the diagonals $AC$ and $BE$ meet at the point $P$. What is the size of angle $APE$?
+> A $112{,}5^{\circ}$
+> B $120^{\circ}$
+> C $117{,}5^{\circ}$
+> D $144^{\circ}$
+> E $108^{\circ}$
+> F $115{,}5^{\circ}$
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
@@ -646,18 +645,14 @@ level: Classi Prime
 
 ![[src_archimede_2014_classiprime__prob11.png]]
 
-> In the trapezium ABCD the longer base AB is twice the shorter base CD. Joining the midpoints of the non-parallel sides divides the trapezium into two parts of areas α and β (α the smaller, β the larger). What is the ratio of α to β?
-> A 5
-> 7
-> B 1
-> 2
-> C 2
-> 3
-> D 3
-> 4
-> E 7
-> 9
-> F it cannot be determined from the data given alone
+> In the trapezium $ABCD$ the longer base $AB$ is twice the shorter base $CD$. Joining the midpoints of the non-parallel sides divides the trapezium into two parts of areas $\alpha$ and $\beta$ ($\alpha$ the smaller, $\beta$ the larger). What is the ratio of $\alpha$ to $\beta$?
+>
+> - **(A)** $\frac{5}{7}$
+> - **(B)** $\frac{1}{2}$
+> - **(C)** $\frac{2}{3}$
+> - **(D)** $\frac{3}{4}$
+> - **(E)** $\frac{7}{9}$
+> - **(F)** it cannot be determined from the data given alone
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]

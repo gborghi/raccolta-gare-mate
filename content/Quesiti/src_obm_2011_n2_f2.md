@@ -88,7 +88,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os números compostos de dois algarismos formados com algarismos distintos dentre 2,3,4,5,6.*
+*Count two-digit composites formed from distinct digits among 2,3,4,5,6*
 
 > How many composite two-digit numbers can be formed using distinct digits chosen from $\{2, 3, 4, 5, 6\}$?
 
@@ -178,7 +178,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os números de dois algarismos cuja 4ª potência termina em 01*
+*Count two-digit numbers whose 4th power ends in 01*
 
 > The number $7$, when raised to the fourth power, ends in $01$: $7^4 = 2401$. How many two-digit numbers, when raised to the fourth power, end in $01$?
 
@@ -380,7 +380,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte o número de pares ordenados (a,b) de inteiros positivos tais que a+b+gcd(a,b)=33*
+*Count ordered pairs (a,b) of positive integers with a+b+gcd(a,b)=33*
 
 > How many ordered pairs $(a, b)$, with $a$ and $b$ positive integers, satisfy
 > $$a + b + \gcd(a, b) = 33?$$

@@ -405,7 +405,7 @@ level: squadre
 
 > A demanding client
 > [35]
-> A new and difficult mission has been commissioned from the village of Retta. The grand council must select every mateninja whose vital force is a three-digit number N for which the last three digits of N3 are 888. Find the sum of all such values.
+> A new and difficult mission has been commissioned from the village of Retta. The grand council must select every mateninja whose vital force is a three-digit number $N$ for which the last three digits of $N^3$ are 888. Find the sum of all such values.
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]
@@ -625,11 +625,7 @@ level: squadre
 > The last trial
 > [50]
 > The examination to become a Mezzin is nearly over. Few exhausted mateninja have managed to get this far. But only those who can say what the value of
-> 10000(sin π
-> 5)(sin 2
-> 5π)(sin 3
-> 5π)(sin 4
-> 5π)
+> $10000\left(\sin\frac{\pi}{5}\right)\left(\sin\frac{2}{5}\pi\right)\left(\sin\frac{3}{5}\pi\right)\left(\sin\frac{4}{5}\pi\right)$
 > is will be allowed to bear the longed-for title. What value must one give in order to finish the examination?
 
 
@@ -637,6 +633,7 @@ level: squadre
 **Metodo:** [[method_telescoping|Telescoping sums]], [[method_trigonometria|Trigonometric techniques]], [[method_simmetria|Using symmetry]]
 **Abilita:** [[skill_manipolazione_algebrica|Algebraic manipulation]], [[skill_riconoscimento_pattern|Pattern recognition]]
 **Area:** [[Geometria|Geometry]]
+**Answer:** **3125** · *deduced answer, not official*
 
 
 
@@ -954,9 +951,9 @@ level: squadre
 > A question of measurements
 > [70]
 > The amount of vital force Numeruto needs for his higher multiplication technique must be carefully calibrated, or the technique fails. Numeruto must find the maximum of the function
-> f(a,b,c,d) = 2bd −d2 −b2 +100a−100c+280,
+> $f(a,b,c,d)=2bd-d^{2}-b^{2}+100a-100c+280$,
 > as a, b, c, d range over the positive integers satisfying
-> (a+b)2 +2a+b = (c+d)2 +2c+d.
+> $(a+b)^{2}+2a+b=(c+d)^{2}+2c+d$.
 > What is that maximum?
 
 

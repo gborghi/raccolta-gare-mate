@@ -1089,7 +1089,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os palitos brancos na 2002ª figura de uma sequência de grades 3 por n*
+*Count white sticks in the 2002nd figure of a 3-by-n grid sequence*
 
 > The figures below are constructed with black and white sticks. To construct the figures, the black sticks form the squares and the white sticks the interior. The figure of number $n$ corresponds to a rectangle $3$ by $n$. Continuing this procedure, how many white sticks will we have in figure $2002$?
 > 
@@ -1278,7 +1278,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre o volume V removido duas vezes de uma mistura de vinho e água*
+*Find volume V removed twice from a wine-water mixture*
 
 > A factory bought $2000$ litres of pure wine and then removed a certain volume $V$ of wine to produce a juice and substituted this volume by water. Then, it removed again the same volume $V$ of the mixture and again substituted it by water. In the final mixture there exist $1125$ litres of wine. The volume $V$ is:
 > 

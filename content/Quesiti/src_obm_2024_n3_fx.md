@@ -53,7 +53,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sequência inteira infinita com somas nulas e termos não nulos*
+*Infinite integer sequence with zero sums and nonzero terms*
 
 > Display an infinite sequence $a_1, a_2, \ldots$ of integers with both of the following properties:
 > 
@@ -163,7 +163,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Colonizando Marte: as agências alternam as viagens; determine qual agência não pode falhar primeiro*
+*Colonizing Mars: agencies alternate trips; determine which agency cannot fail first*
 
 > Let $n$ be a positive integer. Humanity is about to begin colonizing Mars. Agencies SpaceY and SpaceZ are responsible for making the trips between planets. If the rockets do not fail, they will make trips alternately, with SpaceY making the first trip. In each trip, the agency will carry out one of the following types of mission:
 > 
@@ -320,7 +320,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sequência definida pelo menor não divisor; prove que todo número inteiro positivo aparece*
+*Sequence defined via smallest non-divisor; prove every positive integer appears*
 
 > For $k$ a positive integer, let $p(k)$ denote the smallest prime that does not divide $k$. Given a positive integer $a$, define the infinite sequence $a_0, a_1, \ldots$ by $a_0 = a$ and, for $n > 0$, $a_n \neq a_i$ for $0 \leq i < n$; the sequence has the following properties:
 > 

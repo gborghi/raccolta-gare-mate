@@ -103,13 +103,13 @@ level: nazionale
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Four-digit pleasant numbers, with equal odd places and equal even places, whose digit product divides n2*
+*Four-digit pleasant numbers, with equal odd places and equal even places, whose digit product divides $n^{2}$*
 
 > A natural number n is called pleasant if it has the following properties:
 > • its decimal expression consists of 4 digits;
 > • the first and the third digit of n are equal;
 > • the second and the fourth digit of n are equal;
-> • the product of the digits of n divides n2.
+> • the product of the digits of n divides $n^{2}$.
 > Determine all pleasant numbers.
 
 

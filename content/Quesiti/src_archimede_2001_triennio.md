@@ -774,10 +774,10 @@ level: triennio
 > Given that the perimeter of the parallelogram FECD is 4, the area of the equilateral triangle ABC is
 >
 > - **(A)** 8
-> - **(B)** √ 3
+> - **(B)** $\sqrt{3}$
 > - **(C)** 4
 > - **(D)** 6
-> - **(E)** 2 √ 3.
+> - **(E)** $2\sqrt{3}$.
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
@@ -966,14 +966,13 @@ level: triennio
 
 *Ratio of the first cyclist's speed to the third's, given two catches*
 
-> Three cyclists set off from Cesenatico along the road to Cortona. The first sets off one hour before the other two, who set off together. Each cyclist keeps a constant speed. After some time the third cyclist catches the first, and two hours later the second catches him as well. The ratio of the speed of the second cyclist to the speed of the third is 2
-> 3. What is the ratio of the speed of the first to the speed of the third?
+> Three cyclists set off from Cesenatico along the road to Cortona. The first sets off one hour before the other two, who set off together. Each cyclist keeps a constant speed. After some time the third cyclist catches the first, and two hours later the second catches him as well. The ratio of the speed of the second cyclist to the speed of the third is $\frac{2}{3}$. What is the ratio of the speed of the first to the speed of the third?
 >
-> - **(A)** 1 4
-> - **(B)** 1 3
-> - **(C)** 2 5
-> - **(D)** 1 2
-> - **(E)** 2 3.
+> - **(A)** $\frac{1}{4}$
+> - **(B)** $\frac{1}{3}$
+> - **(C)** $\frac{2}{5}$
+> - **(D)** $\frac{1}{2}$
+> - **(E)** $\frac{2}{3}$.
 
 
 **Topic:** [[topic_algebra|Algebra]]

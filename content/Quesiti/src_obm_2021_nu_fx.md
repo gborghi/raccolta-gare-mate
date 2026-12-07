@@ -55,7 +55,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Matrizes circulantes 3x3 com det=1: entradas racionais infinitas, entradas inteiras finitas*
+*Circulant 3x3 matrices with det=1: rational entries infinite, integer entries finite*
 
 > Consider matrices of the form
 > $$M = \begin{pmatrix} a & b & c \\ c & a & b \\ b & c & a \end{pmatrix} \qquad \text{with} \quad \det M = 1.$$
@@ -157,7 +157,7 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Encontre todos os inteiros positivos k para os quais floor(α^n) = m²−k para todo n grande.*
+*Find all positive integers k for which floor(α^n) = m²−k for all large n*
 
 > Find all positive integers $k$ for which there exist an irrational number $\alpha > 1$ and a positive integer $N$ such that $\lfloor \alpha^n \rfloor$ is of the form $m^2 - k$ for some integer $m$, for every integer $n > N$.
 
@@ -199,13 +199,14 @@ level: OBM Nível Universitário
 **Metodo:** [[method_conteggio|Conteggio]], [[method_telescoping|Telescoping]]
 **Abilita:** [[skill_stima|Stima]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
+**Risposta:** **1** · *risposta dedotta, non ufficiale*
 
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Para n>1, seja k(n) o expoente máximo de potência perfeita; determine o limite da média de Cesàro.*
+*For n>1 let k(n) be the max perfect-power exponent; find limit of Cesaro mean*
 
 > For each integer $n > 1$, let $k(n)$ be the largest positive integer $k$ such that $n = m^k$ for some positive integer $m$. Determine
 > $$\lim_{n \to \infty} \frac{1}{n} \sum_{j=2}^{n} k(j).$$
@@ -214,6 +215,7 @@ level: OBM Nível Universitário
 **Metodo:** [[method_conteggio|Conteggio]], [[method_telescoping|Telescoping]]
 **Abilita:** [[skill_stima|Stima]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
+**Answer:** **1** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1MgR4bVfP7Fq55ZFrheOqs-UCf6k35qyg/view)
 
 

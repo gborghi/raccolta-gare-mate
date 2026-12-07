@@ -53,7 +53,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Dobre uma folha retangular ao longo da sua diagonal, de modo que C se encontre com A; mostre que o quadrilátero da dobra é um losango e determine a sua área.*
+*Fold a rectangular sheet along its diagonal, then so C meets A; show the crease quadrilateral is a rhombus and find its area*
 
 > A sheet of rectangular paper $ABCD$, of area $1$, is folded along its diagonal $AC$ and then unfolded; next it is folded so that vertex $C$ coincides with vertex $A$, and then unfolded, leaving the crease $MN$, as in the drawing below.
 > 
@@ -120,7 +120,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*42 crianças numeradas em uma linha estão sobre uma grade de ladrilhos quadrados, com números consecutivos em ladrilhos adjacentes; decida qual desenho do inspetor está errado e complete o desenho correto.*
+*42 children numbered in a line stand on a grid of square tiles, consecutive numbers on adjacent tiles; decide which inspector's drawing is wrong and complete the correct one*
 
 > The $42$ children of a kindergarten school joined hands forming a line, and one of them received the number $1$, the next one number $2$, and so on, successively, up to the last one, who received the number $42$. Still holding hands, they went out into the courtyard and each one placed themselves on a tile (a square tile); two children with consecutive numbers placed themselves on adjacent tiles of one same row or one same column, side by side. Afterwards two inspectors each made a drawing showing, on some of the tiles, where some of the children had placed themselves. The two drawings (one by Maria, one by C\u00e9lia) were supposed to represent the same arrangement on the same tiles. Comparing them, the head inspector said to one of the two: "Your drawing is wrong!"
 > 
@@ -315,7 +315,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Prove que as quatro alturas de um quadrilátero convexo são concorrentes se, e somente se, o quadrilátero for cíclico.*
+*Prove the four altitudes of a convex quadrilateral concur iff the quadrilateral is cyclic*
 
 > In a convex quadrilateral, the *altitude* with respect to a side is defined as the perpendicular to that side passing through the midpoint of the opposite side. Prove that the four altitudes have a common point if and only if the quadrilateral is inscribable (cyclic), that is, if and only if there exists a circle that contains its four vertices.
 

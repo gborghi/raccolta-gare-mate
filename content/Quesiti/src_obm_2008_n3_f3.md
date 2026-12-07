@@ -43,7 +43,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Prove que todo número inteiro positivo é 'gaudy' (tem múltiplos que começam com 2008).*
+*Prove every positive integer is 'gaudy' (has multiple starting with 2008)*
 
 > We call a positive integer *gaudy* if it has a multiple whose first four decimal digits are $2008$. For example, $7$ is gaudy because $200858$ is a multiple of $7$ and begins with $2008$ (note that $200858 = 28694 \times 7$). Prove that every positive integer is gaudy.
 

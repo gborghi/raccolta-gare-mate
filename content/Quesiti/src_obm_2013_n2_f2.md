@@ -95,6 +95,7 @@ level: OBM Nível 2
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_casework|Casework]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]], [[skill_conteggio_sistematico|Conteggio sistematico]]
 **Area:** [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** **3125** · *risposta dedotta, non ufficiale*
 
 
 
@@ -115,6 +116,7 @@ level: OBM Nível 2
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_casework|Casework]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]], [[skill_conteggio_sistematico|Conteggio sistematico]]
 **Area:** [[Aritmetica e Teoria dei Numeri]]
+**Answer:** **3125** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/16jz8AX5epqRi_4AzCthzju1jrj_ZupO7/view)
 
 
@@ -152,7 +154,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os minutos de "power-hour" entre 00:00 e 02:59*
+*Count 'power-hour' minutes between 00:00 and 02:59*
 
 > A \textit{hora potência} (power hour) is an hour whose format represents a perfect power of a positive integer with exponent greater than $1$; that is, something in the format $a^b$ where $a$ and $b$ are positive integers and $b > 1$. For example, $03{:}43$ is a power hour because $343 = 7^3$, but $01{:}10$ is not a power hour because $110$ is not a perfect power. Also, $02{:}89$ is not a power hour because there is no time $02{:}89$. How many power-hour minutes are there from $00{:}00$ to $02{:}59$?
 
@@ -243,13 +245,14 @@ level: OBM Nível 2
 **Metodo:** [[method_colorazione|Colorazione]], [[method_estremalita|Estremalità]], [[method_casework|Casework]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_modellizzazione|Modellizzazione]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
+**Risposta:** **14** · *risposta dedotta, non ufficiale*
 
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Máximo de bispos em um tabuleiro 8x8 sem que dois ataquem um ao outro*
+*Max bishops on 8x8 board with no two attacking each other*
 
 > A \textit{bispo} (bishop) is a chess piece that can only make diagonal moves; that is, it can move any number of squares diagonally. In the figure below, the possible directions of movement of a bishop from a given square of the board are indicated. We say that two bishops \textit{attack each other} when one of them is in a square that can be reached by the other. What is the maximum number of bishops that can be placed on an $8 \times 8$ chessboard such that no two bishops attack each other?
 
@@ -259,6 +262,7 @@ level: OBM Nível 2
 **Metodo:** [[method_colorazione|Colorazione]], [[method_estremalita|Estremalità]], [[method_casework|Casework]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_modellizzazione|Modellizzazione]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
+**Answer:** **14** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/16jz8AX5epqRi_4AzCthzju1jrj_ZupO7/view)
 
 
@@ -380,6 +384,7 @@ level: OBM Nível 2
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_conteggio|Conteggio]], [[method_cassetti|Principio dei cassetti]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
+**Risposta:** **64** · *risposta dedotta, non ufficiale*
 
 
 
@@ -395,6 +400,7 @@ level: OBM Nível 2
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_conteggio|Conteggio]], [[method_cassetti|Principio dei cassetti]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
+**Answer:** **64** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/16jz8AX5epqRi_4AzCthzju1jrj_ZupO7/view)
 
 
@@ -472,6 +478,7 @@ level: OBM Nível 2
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_casework|Casework]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Geometria]]
+**Risposta:** **120°** · *risposta dedotta, non ufficiale*
 
 
 
@@ -486,4 +493,5 @@ level: OBM Nível 2
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_casework|Casework]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Geometria]]
+**Answer:** **120°** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/16jz8AX5epqRi_4AzCthzju1jrj_ZupO7/view)

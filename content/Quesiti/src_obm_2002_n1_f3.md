@@ -67,7 +67,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Grade 5x5 de inteiros de 1 a 25: escolha cinco números, nenhum par na mesma linha ou coluna; encontre um conjunto com elemento maior 23 e um cujo elemento maior seja o menor possível.*
+*5x5 grid of integers 1-25: choose five numbers, no two in the same line or column; find a set with largest element 23, and one whose largest element is smallest possible*
 
 > On the board below are written all the integers from $1$ to $25$. Consider all the sets formed by five of these numbers, in such a way that there are no two numbers belonging to the same line or the same column.
 > 
@@ -129,13 +129,14 @@ level: OBM Nível 1
 **Metodo:** [[method_simmetria|Simmetria]], [[method_coordinate|Coordinate]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_modellizzazione|Modellizzazione]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Geometria]]
+**Risposta:** **3 m²** · *risposta dedotta, non ufficiale*
 
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*X é a reflexão de B em relação à reta r (configuração de mediatriz); X' Y' Z' são as reflexões dos vértices do triângulo XYZ em relação aos lados opostos; calcule a área do triângulo X'Y'Z'.*
+*X is reflection of B across line r (perpendicular bisector setup); X' Y' Z' are reflections of vertices of triangle XYZ across the opposite sides; compute the area of triangle X'Y'Z'*
 
 > In the drawing, the line $r$ is perpendicular to the segment $AB$ and passes through its midpoint $M$. We say that $X$ is the symmetric (reflection) of $B$ with respect to the line $r$ when $r$ is the perpendicular bisector of segment $BX$ (analogously for the symmetric of a point with respect to segment $PQ$).
 > 
@@ -149,6 +150,7 @@ level: OBM Nível 1
 **Metodo:** [[method_simmetria|Simmetria]], [[method_coordinate|Coordinate]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_modellizzazione|Modellizzazione]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Geometria]]
+**Answer:** **3 m²** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/15lQ7pjQw33CmRKlTG9zAbRyQY3NZVoW3/view)
 
 > [!warning] Estratto/tradotto da verificare con la fonte.
@@ -194,7 +196,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Um parque em forma de quadrilátero com vários portões; rotule seus vértices de modo que os números ao longo de cada lado somem até o mesmo total T; dê um exemplo de numeração que resulte em um valor possível de T*
+*A quadrilateral-shaped park with several gates; label its points so that the numbers along each side add up to the same total T; give an example numbering achieving one possible value of T*
 
 > The park below has the shape of a quadrilateral and possesses several gates (entrances): one at each vertex of the quadrilateral and one on each side. The gates are to be numbered, four by four, so that on each side the sum $T$ of the numbers is the same. Number the points so that the sum is always the same number, equal to $T$. Present below an example of a numbering of the points that gives one of the possible values of $T$.
 
@@ -257,7 +259,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sete moedas dispostas em círculo, uma mostrando a face visível; determine se, virando cinco moedas consecutivas a cada vez (a) ou quatro moedas consecutivas a cada vez (b), é possível fazer com que todas fiquem com a face voltada para baixo.*
+*Seven coins in a circle, one showing its visible face; determine whether by flipping five consecutive coins each time (a) or four consecutive coins each time (b) all can be made to show face down*
 
 > Seven coins are arranged in a circle, with one face visible (showing heads).
 > 
@@ -316,7 +318,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Num tabuleiro 8x8, dois jogadores colocam, alternadamente, peões 1x1 em casas; perde o jogador que não puder mover; determine qual jogador tem uma estratégia vencedora independente da jogada do adversário.*
+*On an 8x8 board two players alternately place 1x1 pawns on squares; the player who cannot move loses; determine which player has a winning strategy independent of the opponent's play*
 
 > Two players play on a chessboard ($8 \times 8$) made up of squares the size of the pieces. The two players play alternately, and on each play a player places a $1 \times 1$ pawn on an empty square of the board. The player who cannot place a pawn on the board loses. Can a player win independently of how the adversary plays — that is, does one of the players have a winning strategy?
 

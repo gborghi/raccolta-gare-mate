@@ -49,7 +49,7 @@ Distribuire le palline bianche e nere in due urne per massimizzare la probabilit
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Répartir b boules blanches et n boules noires dans deux urnes de manière à maximiser la probabilité d'extraire une boule blanche.*
+*Distribute b white and n black balls into two urns to maximize the probability of drawing a white ball*
 
 > We have $b$ white balls and $n$ black balls -- at least one of each -- which we distribute between two urns so that neither of them is empty; we denote by $s$ the number of balls in the first urn, and by $r$ the number of those balls that are white. The event considered is the drawing of one ball at random from one of the two urns, the urn itself being chosen at random; the aim of the exercise is to determine the distributions that make the probability $p$ of drawing a white ball maximal.
 > 
@@ -105,7 +105,7 @@ Distribuire le palline bianche e nere in due urne per massimizzare la probabilit
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triangles ABC (dits cartésiens) aux côtés entiers et à l'angle A = 2pi/3 : longueurs rationnelles, cercle inscrit/cercle exinscrit, et caractérisation en théorie des nombres*
+*Triangles ABC (called Cartesian) with integer sides and angle A = 2pi/3: rational lengths, incircle/excircle, and number-theoretic characterization*
 
 > This problem deals with triangles $ABC$ said to be Cartesian, that is to say with integer sides $BC = a$, $CA = b$, $AB = c$ and angle at $A$ measuring $\dfrac{2\pi}{3}$ radians. Unless otherwise stated, $ABC$ is not assumed to be Cartesian.
 > 

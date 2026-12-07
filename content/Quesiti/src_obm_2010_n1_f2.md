@@ -146,7 +146,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Maneiras de visualizar um cubo com três faces pintadas a partir dos lados visíveis*
+*Ways to view a cube with three painted faces from visible sides*
 
 > Soninha painted six faces of a cube in the following way: one face preta (black) and the opposite face vermelha (red), one face amarela (yellow) and the opposite face azul (blue), one face branca (white) and the opposite face verde (green). Looking at the cube so as to see three faces at once, and considering only the set of colors of the three visible faces, in how many different ways can this cube be seen?
 
@@ -195,7 +195,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*O último dígito quando Esmeralda escreve números inteiros positivos em sequência e para no 149162536º dígito*
+*Last digit when Esmeralda writes positive integers in sequence and stops at the 149162536th digit*
 
 > Esmeralda wrote the positive integers one after another forming a sequence: $1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, \ldots$ and stopped when she reached the $149{,}162{,}536$th digit. What was the last digit she wrote?
 
@@ -289,7 +289,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Máximo de candidatos com a maior pontuação em uma competição de 10 questões, com regras de pontuação estabelecidas*
+*Maximum candidates scoring highest in a 10-question contest with given scoring rules*
 
 > A contest has $10$ questions; each correct answer scores $3$ points, each wrong answer scores $-1$ point, and each unanswered question scores $0$ points. No two candidates gave the same set of answers, and corrections were done by the same mark sheet. How many candidates at most could have achieved the highest score in this contest?
 
@@ -400,7 +400,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Faces das cartas: soma dos dígitos no verso; encontre as cartas em que uma face é o dobro da outra*
+*Card faces: sum of digits on reverse; find cards where one face is double the other*
 
 > Maria has $90$ cards numbered from $10$ to $99$ on one face; on the other face of each card she wrote the sum of the digits of the number on the front. For example, the card with $43$ on the front has $7$ written on the back. In how many cards is the number on one face exactly double the number on the other face?
 
@@ -455,7 +455,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Cortes mínimos para unir quadrados em um só; cortes que preservam a área, de 3x3 e 4x4 para 5x5*
+*Minimum cuts to merge squares into one; area-preserving cuts of 3x3 and 4x4 into 5x5*
 
 > Making three cuts in a $3\times 3$ square and joining the resulting pieces to a $4\times 4$ square, we obtain a $5\times 5$ square, as indicated in the figure. The cuts must be parallel to the sides of the squares and there must be no overlapping of pieces during assembly.
 > 

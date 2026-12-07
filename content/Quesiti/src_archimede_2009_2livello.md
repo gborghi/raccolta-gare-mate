@@ -507,10 +507,10 @@ level: 2 livello
 > Alberto, Barbara and Carlo are playing cards. At each hand the winner gains 2 points, while each of the other two players loses one point. At the start they all have 0 points. What is the probability that, after 10 hands, they are all back on zero points?
 >
 > - **(A)** 0
-> - **(B)** 1 5
-> - **(C)** 1 3
-> - **(D)** 10 6 310
-> - **(E)** 1 − 2 3 10 .
+> - **(B)** $\frac{1}{5}$
+> - **(C)** $\frac{1}{3}$
+> - **(D)** $\dfrac{\binom{10}{6}}{3^{10}}$
+> - **(E)** $1-\left(\frac{2}{3}\right)^{10}$.
 
 
 **Topic:** [[topic_probabilita|Probability and statistics]], [[topic_aritmetica|Arithmetic / Number theory]]

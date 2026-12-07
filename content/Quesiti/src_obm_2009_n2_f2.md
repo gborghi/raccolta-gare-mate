@@ -181,7 +181,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os inteiros de dois dígitos divisíveis por cada um de seus dígitos*
+*Count two-digit integers divisible by each of their digits*
 
 > Determine how many two-digit integers are divisible by both of their digits.
 
@@ -422,7 +422,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Geometria das medianas de triângulos: determine MN perpendicular a AB, sabendo que AN=2NC e AC=12.*
+*Triangle median geometry: find MN perpendicular to AB given AN=2NC, AC=12*
 
 > Let $N$ be a point on side $AC$ of triangle $ABC$ such that $AN = 2NC$, and let $M$ be a point on side $AB$ such that $MN \perp AB$. Given that $AC = 12\,\text{cm}$ and that $G$ is the centroid of triangle $ABC$ (the intersection point of the medians), determine the length of segment $MN$.
 > 

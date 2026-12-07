@@ -172,7 +172,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sous-ensembles finis A de C de « type S » (deux éléments quelconques z1, z2 satisfont z1×z2 = z1^2 + z2^2) ; étude de b(A), le plus petit module strictement supérieur à 1 d’un élément de A (ou l’infini) ; exemples, les réseaux Z[j] et les ensembles associés, et détermination de toutes les valeurs possibles de b(A).*
+*Finite subsets A of C of 'type S' (any two elements z1, z2 satisfy z1×z2 = z1^2 + z2^2); study of b(A), the smallest modulus strictly greater than 1 of an element of A (or infinity); examples, the lattices Z[j] and related sets, and determination of all possible values of b(A).*
 
 > A finite subset $\mathscr{A}$ of $\mathbb{C}$ (the set of complex numbers) is said to be of type $S$ if, for any two elements $z_1$ and $z_2$ of $\mathscr{A}$, the product $z_1 z_2$ is equal to the sum $z_1^2 + z_2^2$ of their squares.
 > 
@@ -316,7 +316,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Problème de probabilités. Franck doit passer des examens à choix multiples où chaque bonne réponse rapporte +1 point, chaque mauvaise réponse -1 point, et l'absence de réponse vaut 0 point. Premier examen : 10 questions, il faut au moins 7 points pour réussir ; décider quelles questions répondre, étant donné la probabilité de succès p. Deuxième examen : 50 questions, il faut au moins 26 points pour réussir ; comparer les stratégies et trouver la stratégie optimale en fonction de p.*
+*Probability problem. Franck must pass MCQ exams where each correct answer gives +1 point, each wrong answer -1 point, and no answer 0 points. First exam: 10 questions, pass needs at least 7 points; decide which questions to answer given success probability p. Second exam: 50 questions, pass needs at least 26 points; compare strategies and find optimal as function of p.*
 
 > \textbf{2.1 Franck takes a first exam.}
 > 
@@ -466,7 +466,7 @@ level: Concours Général
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Triangles dans l'espace E, de sommets à coordonnées entières dans un repère orthonormé. Résultats préliminaires sur le pied d'une hauteur, ainsi que sur la rationalité ou l'irrationalité de sqrt(n) pour n non carré parfait, et sur l'arithmétique des sommes de trois carrés. Puis étude des triangles (équilatéraux, isocèles 3-3-2 et 2-2-3) qui admettent une copie semblable ayant tous leurs sommets entiers, au moyen de la tangente d'angles de la forme r×sqrt(k), avec k sans facteur carré.*
+*Triangles in space E with integer-coordinate vertices in an orthonormal frame. Preliminary results on the foot of an altitude and rationality, irrationality of sqrt(n) for non-square n, and arithmetic of sums of three squares. Then study of which triangles (equilateral, isosceles 3-3-2 and 2-2-3) admit a similar copy with all integer vertices, via the tangent of angles having the form r×sqrt(k) with k square-free.*
 
 > \textbf{3 Problem 3: In space, all integers.}
 > 

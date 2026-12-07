@@ -516,7 +516,7 @@ level: squadre
 
 > The roots
 >
-> Consider all the solutions of the equation x6 – 16x4 + 16x2 = 1, and raise each of them to the sixth power. Then add up the results thus obtained. What do you get?
+> Consider all the solutions of the equation $x^{6}-16x^{4}+16x^{2}=1$, and raise each of them to the sixth power. Then add up the results thus obtained. What do you get?
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_funzionali|Functional equations / sequences]]
 **Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]]

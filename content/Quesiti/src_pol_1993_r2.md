@@ -190,3 +190,4 @@ level: Olimpiade Polacca Round 2
 **Metodo:** [[method_estremalita|Estremalità]]
 **Abilita:** [[skill_astrazione|Astrazione]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Algebra e Analisi]]
+**Risposta:** **1/500** · *risposta dedotta, non ufficiale*

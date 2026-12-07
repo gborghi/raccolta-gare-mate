@@ -230,9 +230,7 @@ level: biennio
 
 *Year of Archimede's birth from a chain of equalities*
 
-> Archimede was born in the year x BC. Given that a = b, c = b
-> 3, b = e,
-> d = 49, e = a, a = 2001 and x = c −380, when was Archimede born?
+> Archimede was born in the year $x$ BC. Given that $a = b$, $c = \frac{b}{3}$, $b = e$, $d = 49$, $e = a$, $a = 2001$ and $x = c - 380$, when was Archimede born?
 >
 > - **(A)** 287 BC
 > - **(B)** 289 BC

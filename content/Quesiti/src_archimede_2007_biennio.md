@@ -410,16 +410,13 @@ level: biennio
 
 *Value of (a+b)/(b+c) given b/a = 2 and c/b = 3*
 
-> If a, b and c are numbers such that b
-> a = 2 and c
-> b = 3, what is the value of a + b
-> b + c ?
+> If $a$, $b$ and $c$ are numbers such that $\frac{b}{a} = 2$ and $\frac{c}{b} = 3$, what is the value of $\frac{a+b}{b+c}$?
 >
-> - **(A)** 3 8,
-> - **(B)** 3 5,
-> - **(C)** 3 4,
-> - **(D)** 1 3,
-> - **(E)** 2 3.
+> - **(A)** $\frac{3}{8}$,
+> - **(B)** $\frac{3}{5}$,
+> - **(C)** $\frac{3}{4}$,
+> - **(D)** $\frac{1}{3}$,
+> - **(E)** $\frac{2}{3}$.
 
 
 **Topic:** [[topic_algebra|Algebra]]

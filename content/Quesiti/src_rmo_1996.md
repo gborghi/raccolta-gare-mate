@@ -39,6 +39,7 @@ level: RMO
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
 **Area:** [[Geometria]], [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** **65/8** · *risposta dedotta, non ufficiale*
 
 
 

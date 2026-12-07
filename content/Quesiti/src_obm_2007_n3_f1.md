@@ -213,7 +213,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Um dado em que as faces opostas somam 7 foi lançado quatro vezes; determine a direção da face 1.*
+*Die with opposite faces summing 7 rolled four times; find direction of face 1*
 
 > The drawing below shows an ordinary die whose sums of the points on opposite faces are always equal to 7. It is placed on a horizontal table with face ``1'' facing East (Leste). The die is then moved four times. A movement consists of a $90^\circ$ rotation about an edge. After the first movement the face in contact with the table becomes ``1'', then ``2'', and finally face ``5''. In which direction is face ``1'' facing after this sequence of movements? (The figure indicates the North and East directions.)
 > 
@@ -268,7 +268,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Números agrupados em pares com produto igual; quais pares com 10*
+*Numbers grouped into pairs with equal product; which pairs with 10*
 
 > The numbers $72$, $8$, $24$, $10$, $5$, $45$, $36$, $15$ are grouped into pairs so that the product of each pair is the same. Which number is paired with $10$?
 > 
@@ -375,7 +375,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sequência 27,207,2007,...; qual número inteiro da lista é múltiplo de 81?*
+*Sequence 27,207,2007,...; which listed integer is a multiple of 81*
 
 > Consider the following sequence:
 > $$27=3\times3\times3,\quad 207=3\times3\times23,\quad 2007=3\times3\times223,\quad 20007=3\times3\times2223,\ \ldots$$
@@ -432,7 +432,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Qual número inteiro positivo n faz com que a soma das frações seja igual a 309?*
+*Which positive integer n makes the sum of fractions equal to 309*
 
 > Which of the positive integers below satisfies the following equation:
 > $$\frac{4}{n^4}+\frac{5}{n^4}+\frac{6}{n^4}+\cdots+\frac{n^4-6}{n^4}+\frac{n^4-5}{n^4}+\frac{n^4-4}{n^4}=309\,?$$
@@ -612,7 +612,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os quase-anagramas de BACANA que começam com A*
+*Count quasi-anagrams of BACANA that start with A*
 
 > We say a word $Q$ is a \textit{quasi-anagram} of another word $P$ when $Q$ can be obtained by removing one letter from $P$ and shuffling the order of the remaining letters, resulting in a word with one letter fewer than $P$. A quasi-anagram word need not have meaning in any language. For example, RARO, RACR and ARCO are quasi-anagrams of CARRO.
 > 
@@ -789,7 +789,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Repunitos; encontre possíveis q tais que pX^2+qX+r seja um repuito para todo repuito X*
+*Repunits; find possible q with pX^2+qX+r a repunit for every repunit X*
 
 > We say a natural number $X$ is a \textit{repunit} when all its digits are equal to 1, i.e., when $X$ is of the form $11\ldots1$.
 > 
@@ -954,7 +954,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte pares de inteiros tais que x^8+3y^4=4x^2 y^3 e 1<=y<=2007*
+*Count integer pairs with x^8+3y^4=4x^2 y^3 and 1<=y<=2007*
 
 > The number of pairs $(x,y)$ of positive integers that satisfy the equation
 > $$x^8+3y^4=4x^2y^3,$$
@@ -1135,7 +1135,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Menor perímetro inteiro de um triângulo com um lado igual a 5sqrt3/2*
+*Smallest integer perimeter of a triangle with one side 5sqrt3/2*
 
 > What is the smallest possible integer perimeter of a triangle that has one of its sides with measure equal to $\dfrac{5\sqrt{3}}{2}$?
 > 

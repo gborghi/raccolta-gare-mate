@@ -45,6 +45,7 @@ level: squadre
 **Method:** [[method_inclusione_esclusione|Inclusion–exclusion]]
 **Skill:** [[skill_conteggio_sistematico|Systematic counting]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+**Answer:** 0112
 
 
 
@@ -84,6 +85,7 @@ level: squadre
 **Metodo:** [[method_congruenze|Modular arithmetic / congruences]], [[method_casework|Case analysis]]
 **Abilita:** [[skill_casework_accurato|Careful case analysis]], [[skill_modellizzazione|Modelling / translating the text]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Answer:** 1975
 
 
 
@@ -126,6 +128,7 @@ level: squadre
 **Metodo:** [[method_conteggio|Combinatorial counting]], [[method_grafi|Graph theory]]
 **Abilita:** [[skill_conteggio_sistematico|Systematic counting]], [[skill_ragionamento_geometrico|Geometric reasoning]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Geometria|Geometry]]
+**Answer:** 5583
 
 
 
@@ -168,6 +171,7 @@ level: squadre
 **Metodo:** [[method_trigonometria|Trigonometric techniques]]
 **Abilita:** [[skill_manipolazione_algebrica|Algebraic manipulation]], [[skill_riconoscimento_pattern|Pattern recognition]]
 **Area:** [[Geometria|Geometry]]
+**Answer:** 0671
 
 
 
@@ -205,6 +209,7 @@ level: squadre
 **Metodo:** [[method_congruenze|Modular arithmetic / congruences]], [[method_conteggio|Combinatorial counting]], [[method_casi_conteggio|Counting by cases]]
 **Abilita:** [[skill_conteggio_sistematico|Systematic counting]], [[skill_casework_accurato|Careful case analysis]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+**Answer:** 0333
 
 
 
@@ -247,6 +252,7 @@ level: squadre
 **Metodo:** [[method_trigonometria|Trigonometric techniques]], [[method_estremalita|Extremal principle]]
 **Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]], [[skill_stima|Estimation and approximation]]
 **Area:** [[Geometria|Geometry]]
+**Answer:** 0877
 
 
 
@@ -285,6 +291,7 @@ level: squadre
 **Metodo:** [[method_estremalita|Extremal principle]], [[method_casework|Case analysis]]
 **Abilita:** [[skill_casework_accurato|Careful case analysis]], [[skill_modellizzazione|Modelling / translating the text]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+**Answer:** 3888
 
 
 
@@ -325,6 +332,7 @@ level: squadre
 **Metodo:** [[method_congruenze|Modular arithmetic / congruences]], [[method_conteggio|Combinatorial counting]], [[method_casework|Case analysis]]
 **Abilita:** [[skill_casework_accurato|Careful case analysis]], [[skill_modellizzazione|Modelling / translating the text]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Answer:** 0045
 
 
 
@@ -365,6 +373,7 @@ level: squadre
 **Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]], [[method_casework|Case analysis]]
 **Abilita:** [[skill_manipolazione_algebrica|Algebraic manipulation]], [[skill_casework_accurato|Careful case analysis]]
 **Area:** [[Algebra e Analisi|Algebra and analysis]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Answer:** 0059
 
 
 
@@ -407,6 +416,7 @@ level: squadre
 **Metodo:** [[method_trigonometria|Trigonometric techniques]]
 **Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
 **Area:** [[Geometria|Geometry]]
+**Answer:** 0435
 
 
 
@@ -443,6 +453,7 @@ level: squadre
 **Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]]
 **Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]], [[skill_riconoscimento_pattern|Pattern recognition]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
 **Area:** [[Geometria|Geometry]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Algebra e Analisi|Algebra and analysis]]
+**Answer:** 2592
 
 
 
@@ -479,6 +490,7 @@ level: squadre
 **Metodo:** [[method_trigonometria|Trigonometric techniques]], [[method_casework|Case analysis]]
 **Abilita:** [[skill_manipolazione_algebrica|Algebraic manipulation]], [[skill_ragionamento_geometrico|Geometric reasoning]], [[skill_casework_accurato|Careful case analysis]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Geometria|Geometry]]
+**Answer:** 2376
 
 
 
@@ -518,6 +530,7 @@ level: squadre
 **Metodo:** [[method_simmetria|Using symmetry]]
 **Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]], [[skill_modellizzazione|Modelling / translating the text]]
 **Area:** [[Geometria|Geometry]]
+**Answer:** 7524
 
 
 
@@ -566,6 +579,7 @@ level: squadre
 **Metodo:** [[method_conteggio|Combinatorial counting]], [[method_casework|Case analysis]]
 **Abilita:** [[skill_casework_accurato|Careful case analysis]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+**Answer:** 6016
 
 
 
@@ -597,14 +611,15 @@ level: squadre
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Last four digits of the sum of the products of the non-empty subsets of 2007, 2·2007, …, 20072*
+*Last four digits of the sum of the products of the non-empty subsets of 2007, 2·2007, …, $2007^{2}$*
 
 > The higher technique of multiplication
 > [⋆]
-> Numeruto is an expert in the higher technique of multiplication, a magical art that lets him obtain at once the product of any set of integers. Master Isoshilo has nevertheless set him a very hard training exercise: given the integers 2007, 2 · 2007, 3 · 2007, . . . , 20072, he must compute the product of every non-empty subset of the given numbers and add them all up. Can you help him (even without mateninja powers), by computing at least the last 4 digits of the result?
+> Numeruto is an expert in the higher technique of multiplication, a magical art that lets him obtain at once the product of any set of integers. Master Isoshilo has nevertheless set him a very hard training exercise: given the integers 2007, 2 · 2007, 3 · 2007, . . . , $2007^{2}$, he must compute the product of every non-empty subset of the given numbers and add them all up. Can you help him (even without mateninja powers), by computing at least the last 4 digits of the result?
 
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_congruenze|Modular arithmetic / congruences]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]
 **Abilita:** [[skill_manipolazione_algebrica|Algebraic manipulation]], [[skill_riconoscimento_pattern|Pattern recognition]]
 **Area:** [[Algebra e Analisi|Algebra and analysis]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Answer:** 9999

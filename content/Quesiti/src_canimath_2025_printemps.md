@@ -40,6 +40,7 @@ level: Coupe Animath Printemps
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta del testo]]
 **Area:** [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** **3** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -55,6 +56,7 @@ level: Coupe Animath Printemps
 **Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Answer:** **3** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/16rGf8kkVD1Vi5lk9GqGUdKvYaRghwaVL/view)
 
 
@@ -291,7 +293,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Démontrer que tous les points colinéaires à distances entières entre eux ont des distances deux à deux paires.*
+*Prove all collinear integer-distance points have even pairwise distances*
 
 > Let $n \geq 1$ be an integer. Rémi chose $2n+1$ collinear, pairwise distinct points such that all pairwise distances between these points are integers. Elsa observes that, for any point she picks among the $2n+1$ points, when she computes the $2n$ distances from that point to each of the other $2n$ points, she obtains an even count of odd distances.
 > 
@@ -583,7 +585,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trouver tous les n>=2 pour lesquels deux ensembles de sommes cycliques couvrent chacun n entiers consécutifs.*
+*Find all n>=2 for which two cyclic-sum sets each cover n consecutive integers*
 
 > Determine all strictly positive integers $n \geq 2$ for which there exist strictly positive integers $a_1, a_2, \ldots, a_n$ such that both sets
 > $$\{a_1, a_2, \ldots, a_n\} \quad \text{and} \quad \{a_1+a_2,\, a_2+a_3,\, \ldots,\, a_{n-1}+a_n,\, a_n+a_1\}$$

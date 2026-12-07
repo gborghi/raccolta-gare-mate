@@ -503,13 +503,13 @@ level: triennio
 
 ![[src_archimede_2025_triennio_rec__prob8.png]]
 
-> Take a square DEFG of side 1 m, and draw the quarter-circles with centres D and F and endpoints at the other two vertices. Then draw the segment joining the midpoints of the sides DE and FG, which meets the two arcs at the points U and V. How many metres long is the segment UV?
+> Take a square $DEFG$ of side $1$ m, and draw the quarter-circles with centres $D$ and $F$ and endpoints at the other two vertices. Then draw the segment joining the midpoints of the sides $DE$ and $FG$, which meets the two arcs at the points $U$ and $V$. How many metres long is the segment $UV$?
 >
-> - **(A)** √ 3−1
-> - **(B)** √ 2 2
-> - **(C)** √ 3 2
-> - **(D)** √ 3 3
-> - **(E)** 3 4
+> - **(A)** $\sqrt{3}-1$
+> - **(B)** $\frac{\sqrt{2}}{2}$
+> - **(C)** $\frac{\sqrt{3}}{2}$
+> - **(D)** $\frac{\sqrt{3}}{3}$
+> - **(E)** $\frac{3}{4}$
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_geometria_analitica|Coordinate geometry]]

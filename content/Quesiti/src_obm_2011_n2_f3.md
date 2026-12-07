@@ -190,7 +190,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Número máximo de inteiros positivos cujas somas dos subconjuntos com todos os elementos distintos não são divisíveis por nenhum quadrado perfeito*
+*Max count of positive integers with all distinct-element subset sums not divisible by any perfect square*
 
 > Esmeralda wrote a list of positive integers on a sheet of paper. Renan noticed that all the numbers on the list, and all sums of any quantity of distinct numbers from the list, are not divisible by any perfect square different from $1$. What is the maximum number of numbers on Esmeralda's list?
 

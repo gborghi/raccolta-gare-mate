@@ -269,7 +269,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Processo de adição de divisores a partir de 2022; encontre o maior número inalcançável*
+*Divisor-addition process from 2022; find largest unattainable number*
 
 > Initially, a number is written on the chalkboard. Then, each minute, Esmeralda chooses a divisor $d > 1$ of the number $n$ currently on the board, erases $n$, and writes $n + d$. If the initial number is $2022$, what is the largest number that Esmeralda can never write on the chalkboard?
 

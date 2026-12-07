@@ -572,6 +572,31 @@ level: squadre
 
 
 
+<span class="atom-split" id="q12 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q12 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 12" data-tags="topic_algebra,method_invarianti,skill_modellizzazione"></span>
+
+*Tempo di recupero di un cappello in un fiume*
+
+> E il barcarolo va . . .
+> 40 punti
+> Massimo sta portando la sua amica Giovanna su per un fiume con una barchetta. Massimo rema controcorrente ad una velocità costante rispetto alla riva di 1 Km/h mentre il
+> fiume scorre con una velocità costante di 2 Km/h (sempre rispetto alla riva). Giovanna
+> appoggia il suo cappellino sul bordo della barchetta e continuando a chiaccherare con
+> Massimo non si accorge che il cappellino cade in acqua e si allontana galleggiando.
+> Solo 30 minuti dopo la caduta del cappellino Giovanna si accorge di averlo perso. Massimo allora gira immediatamente la barca e insegue il capellino remando sempre allo
+> stesso ritmo di prima (mantenendo dunque, in modulo, la stessa velocità relativa rispetto
+> all’acqua).
+> Trascurando il tempo che Massimo impiega a fare la virata, determinare quanti minuti
+> intercorrono tra l’istante in cui il cappellino cade in acqua e quello in cui Giovanna
+> riesce a recuperarlo.
+
+**Topic:** [[topic_algebra|Algebra]]
+**Metodo:** [[method_invarianti|Invarianti / monovarianti]]
+**Abilita:** [[skill_modellizzazione|Modellizzazione / traduzione del testo]]
+**Area:** [[Algebra e Analisi]]
+**Fonte:** [apri PDF p.5](https://drive.google.com/file/d/1fulZREcAta--7FVGb1odWJSNix3C1lcb/view)
+
+
+
 <span class="atom-split" id="q13" data-atom="q13" data-title="Quesito 13" data-tags="topic_aritmetica,method_fattorizzazione,skill_stima,skill_manipolazione_algebrica"></span>
 
 <div class="qlang-switch" data-default="it"></div>

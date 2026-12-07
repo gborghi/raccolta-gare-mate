@@ -540,7 +540,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte o número de inteiros positivos m tais que 2004/(m^2-2) seja um inteiro positivo.*
+*Count positive integers m making 2004/(m^2-2) a positive integer*
 
 > For how many positive integers $m$ is the number $\dfrac{2004}{m^2 - 2}$ a positive integer?
 > 
@@ -867,7 +867,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Qual dos cinco planos de jardim tem o maior comprimento total da cerca?*
+*Which of five garden plans has the greatest total fence length*
 
 > An architect presents to his client five different plans for the project of landscaping a rectangular plot, where the solid lines represent the fence that must be built to protect the flowers. The shaded regions are the rectangular flower beds and the type of fence is the same in all cases. In which of these projects will the cost of building the fence be greatest?
 > 
@@ -975,7 +975,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Quais duas folhas de papel dobram-se formando um cubo?*
+*Which two paper pieces fold into a cube*
 
 > A cube can be built, from two of the paper pieces presented in one of the alternatives below, only by folding along the dashed lines and joining along the solid lines. These two pieces are:
 > 
@@ -1092,7 +1092,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Dedução lógica: qual caixa contém a moeda a partir das pistas da ordem*
+*Logical deduction: which box holds the coin from ordering clues*
 
 > On a table there are three boxes and three objects, each one in a different box: a coin, a staple, and an eraser. It is known that:
 > - The green box is to the left of the blue box;
@@ -1314,7 +1314,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*O tempo em que o assistente para para igualar a produção de braceletes do artesão*
+*Time the assistant stops so as to match the artisan's bracelet output*
 
 > An artisan starts working at 8 h and produces 6 bracelets every twenty minutes; his assistant starts working one hour later and produces 8 bracelets of the same type every half hour. The artisan stops working at 12 h but warns his assistant that he must continue working until he produces the same amount as the artisan. At what time will the assistant stop?
 > 
@@ -1367,7 +1367,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte os números de seis dígitos com dois 1's que são exibidos como 2004 quando a tecla 1 está quebrada.*
+*Count six-digit numbers with two 1's that display as 2004 when 1-key is broken*
 
 > Esmeralda, the typist, tried to type a six-digit number, but the two digits 1 did not appear (the key was defective). What appeared was 2004. How many six-digit numbers could she have tried to type?
 > 

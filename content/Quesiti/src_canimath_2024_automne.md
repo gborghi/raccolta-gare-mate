@@ -101,7 +101,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trouver l'angle QDP en utilisant deux bissectrices issues du point D sur un côté du triangle.*
+*Find angle QDP using two angle bisectors from point D on triangle side*
 
 > Let $ABC$ be a triangle and $D$ a point on segment $[BC]$ (other than $B$ and $C$). Let $P$ be the point on segment $[AB]$ such that $(DP)$ is the angle bisector of $\widehat{ADB}$, and $Q$ the point on segment $[AC]$ such that $(DQ)$ is the angle bisector of $\widehat{CDA}$.
 > 
@@ -148,7 +148,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Entiers positifs a, b, n tels que a, b | n et n = a + b + ab ; montrer que a = b*
+*Positive integers a,b,n with a,b | n and n=a+b+ab; show a=b*
 
 > Let $a$, $b$, and $n$ be three strictly positive integers such that $a$ and $b$ both divide $n$, and $n = a + b + ab$. Show that $a = b$.
 
@@ -330,7 +330,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Nombres réels a,b,c>0 tels que la somme de deux quelconques d'entre eux est ≥ leur produit ; montrer que a+b+c ≥ (3/4)abc*
+*Reals a,b,c>0 with pairwise sum ≥ product; show a+b+c ≥ (3/4)abc*
 
 > Let $a$, $b$, and $c$ be strictly positive real numbers such that
 > $$a + b \ge ab, \quad b + c \ge bc, \quad c + a \ge ca.$$
@@ -431,7 +431,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Entiers a≥2, b≥2 tels que (a−1)/(b−1)−a/b=1 ; montrer que a/b et (a−1)/(b−1) sont des entiers.*
+*Integers a≥2,b≥2 with (a−1)/(b−1)−a/b=1; show a/b and (a−1)/(b−1) are integers*
 
 > Let $a \ge 2$ and $b \ge 2$ be two integers. Suppose that
 > $$\frac{a-1}{b-1} - \frac{a}{b} = 1.$$
@@ -624,7 +624,7 @@ Sequenza di numeri interi infiniti: k+l ∙ a_k+a_l; mostrare k−l ∙ a_k−a_
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Suite entière infinie : k+l | a_k+a_l ; montrer que k−l | a_k−a_l pour k≠l*
+*Infinite integer sequence: k+l | a_k+a_l; show k−l | a_k−a_l for k≠l*
 
 > Let $a_1, a_2, \ldots$ be an infinite sequence of integers. Suppose that for all integers $k \ge 1$ and $l \ge 1$, $k + l$ divides $a_k + a_l$. Show that for all integers $k \ge 1$ and $l \ge 1$ with $k \ne l$, $k - l$ divides $a_k - a_l$.
 
@@ -723,7 +723,7 @@ Sequenza di numeri interi infiniti: k+l ∙ a_k+a_l; mostrare k−l ∙ a_k−a_
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trouver le plus grand α tel que, pour tous les x_1,...,x_2024, un certain indice i donne une somme des parties fractionnaires ≤ α.*
+*Find largest α such that for all x_1,...,x_2024 some index i gives sum of fractional parts ≤ α*
 
 > Determine the largest real number $\alpha$ having the following property:
 > 

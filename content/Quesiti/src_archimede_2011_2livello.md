@@ -238,14 +238,13 @@ level: 2 livello
 
 *Probability that Nicola wins at least 4 coins in five games*
 
-> At a fair there is a very tempting game, because one may enter for free; whoever wins receives a prize. The agreed prize for each of the first four games is one coin, and for the fifth it is two coins. At each game Nicola has probability 2
-> 3 of winning the prize, and he decides to play 5 games. What is the probability that Nicola wins at least 4 coins?
+> At a fair there is a very tempting game, because one may enter for free; whoever wins receives a prize. The agreed prize for each of the first four games is one coin, and for the fifth it is two coins. At each game Nicola has probability $\frac{2}{3}$ of winning the prize, and he decides to play 5 games. What is the probability that Nicola wins at least 4 coins?
 >
-> - **(A)** 5 2 3 5
-> - **(B)** 4 2 3 5
-> - **(C)** 3 2 3 5
-> - **(D)** 2 2 3 5
-> - **(E)** 2 3 5 .
+> - **(A)** $5\left(\frac{2}{3}\right)^{5}$
+> - **(B)** $4\left(\frac{2}{3}\right)^{5}$
+> - **(C)** $3\left(\frac{2}{3}\right)^{5}$
+> - **(D)** $2\left(\frac{2}{3}\right)^{5}$
+> - **(E)** $\left(\frac{2}{3}\right)^{5}$.
 
 
 **Topic:** [[topic_probabilita|Probability and statistics]]

@@ -785,13 +785,13 @@ level: biennio
 
 ![[src_archimede_2008_biennio__prob16.png]]
 
-> The radius of the circle alongside is 5 cm; moreover the points A, B and C divide the circle into three arcs of equal length. Find the area bounded by the chords AC and BC and by the arc with endpoints A and B that contains D.
+> The radius of the circle alongside is $5$ cm; moreover the points $A$, $B$ and $C$ divide the circle into three arcs of equal length. Find the area bounded by the chords $AC$ and $BC$ and by the arc with endpoints $A$ and $B$ that contains $D$.
 >
-> - **(A)** 25( π 3 + √ 3 2 ) cm2,
-> - **(B)** 25( π 6 + √ 3) cm2,
-> - **(C)** 15( π 3 + √ 3 2 ) cm2,
-> - **(D)** 25 √ 3 2 cm2,
-> - **(E)** 25 2 ( π 3 + √ 3 2 ) cm2.
+> - **(A)** $25\left(\frac{\pi}{3}+\frac{\sqrt{3}}{2}\right)$ cm$^{2}$,
+> - **(B)** $25\left(\frac{\pi}{6}+\sqrt{3}\right)$ cm$^{2}$,
+> - **(C)** $15\left(\frac{\pi}{3}+\frac{\sqrt{3}}{2}\right)$ cm$^{2}$,
+> - **(D)** $\frac{25\sqrt{3}}{2}$ cm$^{2}$,
+> - **(E)** $\frac{25}{2}\left(\frac{\pi}{3}+\frac{\sqrt{3}}{2}\right)$ cm$^{2}$.
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_trigonometria|Trigonometry]]

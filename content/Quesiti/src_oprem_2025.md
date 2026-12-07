@@ -59,7 +59,7 @@ level: Olympiades Première
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Horloge atypique à n heures où 1+6=2 ; choisir n tel que 1+12=2*
+*Atypical n-hour clock where 1+6=2; choose n so that 1+12=2*
 
 > **Exercise 1 - For all candidates**
 > 
@@ -172,6 +172,7 @@ level: Olympiades Première
 **Metodo:** [[method_simmetria|Sfruttamento della simmetria]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_modellizzazione|Modellizzazione]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria]]
+**Risposta:** **8** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -189,6 +190,7 @@ level: Olympiades Première
 **Metodo:** [[method_simmetria|Using symmetry]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_modellizzazione|Modellizzazione]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria|Geometry]]
+**Answer:** **8** · *deduced answer, not official*
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1HsE1DBbBvOrtVhIU9-kZBY7SbmdMBHbu/view)
 
 
@@ -348,7 +350,7 @@ level: Olympiades Première
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Coupez un quart de disque en deux parties de même aire le long de l'axe de symétrie : où couper ?*
+*Cut a quarter-disk into two equal areas along the axis of symmetry: where to cut*
 
 > **Exercise 1 - For all candidates**
 > 
@@ -944,7 +946,7 @@ level: Olympiades Première
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Intro de l'exercice 3 : prouver que 1+...+m=m(m+1)/2 par inversion, déduire la formule de la somme décalée, et les exemples 6, 7, 204*
+*Exercise 3 intro: prove 1+...+m=m(m+1)/2 by reversal, derive shifted-sum formula, and the examples 6, 7, 204*
 
 > **Exercise 3 - For candidates of the general stream NOT following the 'spe maths' specialty, and ALL technological-stream candidates**
 > 

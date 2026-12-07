@@ -53,7 +53,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Quadrado formado por quatro retângulos congruentes; determine os comprimentos dos lados*
+*Square from four congruent rectangles; find side lengths*
 
 > A square is formed by four congruent rectangles and a smaller square in its interior, as shown in the figure. The rectangles, in gray, each have a perimeter of 24 cm.
 > 
@@ -124,7 +124,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sequências inteiras: cada termo é o resto da divisão por 9 do produto dos dois termos anteriores.*
+*Integer sequences: each term is remainder mod 9 of product of two previous*
 
 > Consider sequences of integers that have the following two properties:
 > 

@@ -83,7 +83,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Soit f une fonction quadratique telle que f(t)=f(f(f(t)))=0 ; montrer que f(0)×f(1)=0.*
+*Quadratic f with f(t)=f(f(f(t)))=0, show f(0)×f(1)=0*
 
 > Let $a$, $b$ be two real numbers and $f$ the function from $\mathbb{R}$ to $\mathbb{R}$ which to $x$ associates $x^2 + ax + b$. Suppose that there exists a real number $t$ such that $f(t) = f(f(f(t))) = 0$. Show that $f(0) \times f(1) = 0$.
 
@@ -142,6 +142,21 @@ level: Coupe Animath Automne
 
 
 
+<span class="atom-split" id="q03 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q03 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 3" data-tags="topic_logica,topic_aritmetica,method_casework,skill_lettura_attenta,skill_casework_accurato"></span>
+
+*Twelve candidates each announcing cumulative number of lies, determine total lies*
+
+> Twelve candidates for the post of mayor take part in a televised debate. After a while, one of them declares "so far, we have lied once". A second one then says "Now, that makes twice". A third one then exclaims "Three times, now", and so on up to the twelfth, who states that before him there have been twelve lies. The presenter then stops the discussion.
+> Knowing that at least one of the candidates correctly announced how many times one had lied before his turn to speak, determine how many candidates lied in total.
+
+**Topic:** [[topic_logica|Logica]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
+**Metodo:** [[method_casework|Casework]]
+**Abilita:** [[skill_lettura_attenta|Lettura attenta]], [[skill_casework_accurato|Casework accurato]]
+**Area:** [[Combinatoria, Logica e Probabilita]], [[Aritmetica e Teoria dei Numeri]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1RNbKxAOZfG-sQiSBuoqFicWeAHpoWhNB/view)
+
+
+
 <span class="atom-split" id="q04" data-atom="q04" data-title="Quesito 4" data-tags="topic_funzionali,method_simmetria,skill_manipolazione_algebrica,skill_riconoscimento_pattern"></span>
 
 <div class="qlang-switch" data-default="fr"></div>
@@ -174,7 +189,7 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trouver toutes les fonctions f de R∗ vers R∗ telles que x f(x/2) - f(2/x) = 1*
+*Find all f from R∗ to R∗ with x f(x/2) - f(2/x) = 1*
 
 > Find all functions $f : \mathbb{R}^* \to \mathbb{R}^*$ that satisfy $x f\left(\frac{x}{2}\right) - f\left(\frac{2}{x}\right) = 1$ for every nonzero real number $x$.
 
@@ -264,7 +279,7 @@ Ballo: nessun ragazzo ha ballato con tutte le ragazze; trova un paio di ragazzi 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Ball : aucun garçon n'a dansé avec toutes les filles ; trouvez une paire croisée de garçons et de filles*
+*Ball: no boy danced with all girls; find a crossing pair of boys and girls*
 
 > At a ball, no boy has danced with all the girls, and each girl has danced with at least one boy. Prove that one can find boys $g$ and $g'$, and girls $f$ and $f'$, such that $g$ has danced with $f$ but not with $f'$, and $g'$ has danced with $f'$ but not with $f$.
 
@@ -308,7 +323,7 @@ Ballo: nessun ragazzo ha ballato con tutte le ragazze; trova un paio di ragazzi 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Trouver les triplets d'entiers positifs (p,n,m) tels que p soit premier et p^n+144=m^2.*
+*Find positive integer triples (p,n,m) with p prime and p^n+144=m^2*
 
 > Find all triples of positive integers $(p, n, m)$ such that $p$ is prime and $p^n + 144 = m^2$.
 

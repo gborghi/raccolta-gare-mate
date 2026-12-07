@@ -790,15 +790,15 @@ level: triennio
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Which expression is half of 41998*
+*Which expression is half of $4^{1998}$*
 
-> Which of the following expressions is half of 41998?
+> Which of the following expressions is half of $4^{1998}$?
 >
-> - **(A)** 21998
-> - **(B)** 41997
-> - **(C)** 2999
-> - **(D)** 4999
-> - **(E)** 23995.
+> - **(A)** $2^{1998}$
+> - **(B)** $4^{1997}$
+> - **(C)** $2^{999}$
+> - **(D)** $4^{999}$
+> - **(E)** $2^{3995}$.
 
 
 **Topic:** [[topic_algebra|Algebra]]

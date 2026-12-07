@@ -43,7 +43,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sequência de números inteiros positivos com regra de paridade; encontre o 2014º termo*
+*Positive integer sequence with even/odd rule; find 2014th term*
 
 > Carolina writes a sequence of positive integers in which: if a number is even, the next number is half of it; if it is odd, the next number is seven units greater. The first number of the sequence is 10, so the first three numbers of this sequence are 10, 5, 12, $\ldots$ What is the 2014th number in this sequence?
 
@@ -235,7 +235,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conte pares de inteiros positivos menores que 100 em que a soma é igual ao dobro da diferença.*
+*Count pairs of positive integers under 100 where sum equals twice the difference*
 
 > The set $\{18, 54\}$ has the property that the sum of its elements, 72, equals twice their difference, 36. How many sets of two positive integers, both less than 100, have this property?
 > 
@@ -290,7 +290,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Tabuleiro 3x3 preenchido com os inteiros de 1 a 9; são fornecidos quatro produtos de subtabuleiros 2x2 menos 100; determine a soma da borda.*
+*3x3 board filled with integers 1-9; four 2x2 subboard products minus 100 given; find border sum*
 
 > Juliana writes in the cells of a $3 \times 3$ board nine integers from 1 to 9, one in each cell. She then copies the four numbers written in each of the four $2 \times 2$ sub-boards contained in the $3 \times 3$ board, and notes down the result of the product of those four numbers minus 100, as indicated in the figure. The four results shown are 30, 19, 12, and 21.
 > 
@@ -345,7 +345,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Número 2014: par, sem dígitos repetidos, soma dos dígitos prima; encontre o menor e o maior com as mesmas propriedades*
+*Number 2014: even, no repeated digits, digit sum prime; find smallest and largest with same properties*
 
 > The number 2014 is even, has no repeated digits in its representation, and the sum of its digits is a prime number.
 > a) What is the smallest positive integer with these three properties?
@@ -404,7 +404,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Quadrado EFGH inscrito no quadrado ABCD, com pontos médios I, J, K, L; determine três áreas*
+*Square EFGH inscribed in square ABCD with midpoints I,J,K,L; find three areas*
 
 > In the figure, we have $AF = 12$ cm and $AE = 16$ cm. The vertices of square $EFGH$ lie on the sides of square $ABCD$, and the points $I$, $J$, $K$, $L$ are midpoints of the sides of $EFGH$.
 > 
@@ -469,7 +469,7 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Coloque sinais +, -, x entre os dígitos de 2014; conte os resultados inteiros e distintos*
+*Place +, -, x signs between digits of 2014; count integer and distinct results*
 
 > By placing signs $+$, $-$, or $\times$ between the digits of 2014 and computing the value of the expression, we can obtain different results. For example, $2 + 0 - 1 \times 4 = -2$, $2 - 0 + 1 \times 4 = 6$.
 > 
