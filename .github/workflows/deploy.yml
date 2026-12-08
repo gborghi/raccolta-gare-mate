@@ -42,6 +42,10 @@ jobs:
         run: node concept_cooccurrence.mjs
       - name: Shrink heavy assets for low-RAM mobile
         run: node shrink_build.mjs
+      - name: Blocca le copie in conflitto di Dropbox
+        run: node scripts/check-conflict-copies.mjs public
+        env:
+          CONFLICT_GATE: warn   # solo avviso finché Kepler non decide sui 13 doppi (8/12/2026); poi togliere questa riga
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

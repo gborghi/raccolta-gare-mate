@@ -328,9 +328,16 @@ export function stripLoneBacklink(body, translationOf) {
   return { body: removed || inline ? out.join("\n") : body, removed, inline }
 }
 
+// Dropbox conflict copies ("… (desktop-xyz's conflicted copy 2026-11-27).md", in Italian
+// "… (copia in conflitto di …).md") are never content: skip them everywhere, so a sync
+// conflict in the vault can't publish duplicate quesiti (case: 7/12/2026, 97 duplicates).
+const CONFLICT_RE = /conflicted copy|copia in conflitto/i
+let conflictSkipped = 0
+
 async function walk(dir, base = dir, out = []) {
   for (const ent of await fs.readdir(dir, { withFileTypes: true })) {
     const full = path.join(dir, ent.name)
+    if (CONFLICT_RE.test(ent.name)) { conflictSkipped++; continue }
     if (ent.isDirectory()) await walk(full, base, out)
     else if (ent.name.endsWith(".md")) out.push(path.relative(base, full))
   }
@@ -357,6 +364,7 @@ async function main() {
     decorSet = new Set()
   }
   const files = await walk(VAULT)
+  if (conflictSkipped) console.warn(`WARN: skipped ${conflictSkipped} Dropbox conflicted copies in the vault`)
   const quesiti = []
   const kwIndex = {}
   let written = 0
@@ -576,6 +584,7 @@ async function main() {
   try {
     await fs.cp(path.join(VAULT, "_attachments"), path.join(CONTENT, "_attachments"), {
       recursive: true,
+      filter: (src) => !CONFLICT_RE.test(path.basename(src)),
     })
   } catch (e) {
     console.log("attachments copy skipped:", e.message)
