@@ -6,6 +6,8 @@ family: archimede
 year: '2022'
 level: biennio
 ---
+**Data della gara:** 1 dicembre 2022
+
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2022_biennio"></div>
 
 

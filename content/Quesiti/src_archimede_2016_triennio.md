@@ -6,6 +6,8 @@ family: archimede
 year: '2016'
 level: triennio
 ---
+**Data della gara:** 23 novembre 2016
+
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2016_triennio"></div>
 
 

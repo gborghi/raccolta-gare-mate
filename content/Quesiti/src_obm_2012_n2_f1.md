@@ -1132,7 +1132,7 @@ level: OBM Nível 2
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]], [[skill_casework_accurato|Careful case analysis]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
-**Risposta:** chiave ufficiale: C (1fase_nivel2_gabarito_2012.pdf, p.5)
+**Risposta:** n.d. · chiave ufficiale: C (1fase_nivel2_gabarito_2012.pdf, p.5)
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1QmLl6pKPJ0iyeIc_sSzeQhOVFg9xOXOT/view)
 
 > [!warning] Estratto/tradotto da verificare con la fonte.
@@ -1189,7 +1189,7 @@ level: OBM Nível 2
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Using symmetry]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria|Geometry]]
-**Risposta:** chiave ufficiale: A (1fase_nivel2_gabarito_2012.pdf, p.6)
+**Risposta:** n.d. · chiave ufficiale: A (1fase_nivel2_gabarito_2012.pdf, p.6)
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1QmLl6pKPJ0iyeIc_sSzeQhOVFg9xOXOT/view)
 
 > [!warning] Estratto/tradotto da verificare con la fonte.
@@ -1200,7 +1200,7 @@ level: OBM Nível 2
 
 *Area di un quadrato con un semicerchio inscritto il cui centro giace su una diagonale*
 
-> Nella figura di raggio $r$, abbiamo un semicerchio inscritto in un quadrato in modo tale che il suo centro passi per una delle diagonali del quadrato. Qual è l'area del quadrato?
+> Nella figura abbiamo un semicerchio di raggio $1$ inscritto in un quadrato in modo tale che il suo centro passi per una delle diagonali del quadrato. Qual è l'area del quadrato?
 >
 > A) $\dfrac{3}{2} + \sqrt{2}$ \quad B) $1 + 2\sqrt{2}$ \quad C) $5 + \dfrac{\sqrt{2}}{2}$ \quad D) $4$ \quad E) $\dfrac{2}{3} + \sqrt{2}$
 
@@ -1220,7 +1220,7 @@ level: OBM Nível 2
 
 *Area of a square with an inscribed semicircle whose center lies on a diagonal*
 
-> In the figure of radius $r$ we have a semicircle inscribed in a square in such a way that its center passes through one of the diagonals of the square. What is the area of the square?
+> In the figure we have a semicircle of radius $1$ inscribed in a square in such a way that its center passes through one of the diagonals of the square. What is the area of the square?
 > 
 > A) $\dfrac{3}{2} + \sqrt{2}$ \quad B) $1 + 2\sqrt{2}$ \quad C) $5 + \dfrac{\sqrt{2}}{2}$ \quad D) $4$ \quad E) $\dfrac{2}{3} + \sqrt{2}$
 

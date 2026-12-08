@@ -6,6 +6,8 @@ family: archimede
 year: '2023'
 level: triennio
 ---
+**Data della gara:** 30 novembre 2023
+
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2023_triennio"></div>
 
 

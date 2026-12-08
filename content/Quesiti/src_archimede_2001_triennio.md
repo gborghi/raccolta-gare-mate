@@ -6,6 +6,8 @@ family: archimede
 year: '2001'
 level: triennio
 ---
+**Data della gara:** 5 dicembre 2001
+
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2001_triennio"></div>
 
 

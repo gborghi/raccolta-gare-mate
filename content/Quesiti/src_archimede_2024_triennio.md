@@ -6,6 +6,8 @@ family: archimede
 year: '2024'
 level: triennio
 ---
+**Data della gara:** 28 novembre 2024
+
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2024_triennio"></div>
 
 
@@ -763,7 +765,7 @@ level: triennio
 **Metodo:** [[method_invarianti|Invarianti / monovarianti]], [[method_backward|Ragionamento all'indietro]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
 **Area:** [[Aritmetica e Teoria dei Numeri]]
-**Risposta:** chiave ufficiale: E (Archimede2024.zip, chiave versione 311 (gara 28/11/2024))
+**Risposta:** n.d. · chiave ufficiale: E (Archimede2024.zip, chiave versione 311 (gara 28/11/2024))
 **Fonte:** [apri PDF p.5](https://drive.google.com/file/d/143YPNmeWeZZbsXCwBGxRCZGJVSX0Jrxx/view)
 
 
@@ -818,7 +820,7 @@ level: triennio
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria]]
-**Risposta:** chiave ufficiale: B (Archimede2024.zip, chiave versione 311 (gara 28/11/2024))
+**Risposta:** n.d. · chiave ufficiale: B (Archimede2024.zip, chiave versione 311 (gara 28/11/2024))
 **Fonte:** [apri PDF p.7](https://drive.google.com/file/d/143YPNmeWeZZbsXCwBGxRCZGJVSX0Jrxx/view)
 
 

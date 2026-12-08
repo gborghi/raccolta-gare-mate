@@ -6,6 +6,8 @@ family: archimede
 year: '2026'
 level: triennio
 ---
+**Data della gara:** 3 dicembre 2026
+
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2026_triennio"></div>
 
 
@@ -28,7 +30,7 @@ level: triennio
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Area:** [[Aritmetica e Teoria dei Numeri]]
 **Risposta:** A
-**Fonte:** [apri PDF p.3](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=3)
+**Fonte:** [apri PDF p.9](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=9)
 
 
 
@@ -50,7 +52,7 @@ level: triennio
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Area:** [[Geometria]]
 **Risposta:** B
-**Fonte:** [apri PDF p.3](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=3)
+**Fonte:** [apri PDF p.9](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=9)
 
 
 
@@ -72,7 +74,7 @@ level: triennio
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
 **Risposta:** E
-**Fonte:** [apri PDF p.3](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=3)
+**Fonte:** [apri PDF p.9](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=9)
 
 
 
@@ -94,7 +96,7 @@ level: triennio
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Area:** [[Aritmetica e Teoria dei Numeri]]
 **Risposta:** C
-**Fonte:** [apri PDF p.3](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=3)
+**Fonte:** [apri PDF p.9](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=9)
 
 
 
@@ -116,7 +118,7 @@ level: triennio
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
 **Risposta:** D
-**Fonte:** [apri PDF p.3](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=3)
+**Fonte:** [apri PDF p.9](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=9)
 
 
 
@@ -138,7 +140,7 @@ level: triennio
 **Topic:** [[topic_probabilita|Probabilita e statistica]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
 **Risposta:** C
-**Fonte:** [apri PDF p.3](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=3)
+**Fonte:** [apri PDF p.10](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=10)
 
 
 
@@ -160,7 +162,7 @@ level: triennio
 **Topic:** [[topic_probabilita|Probabilita e statistica]], [[topic_geometria_solida|Geometria solida]]
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Geometria]]
 **Risposta:** E
-**Fonte:** [apri PDF p.3](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=3)
+**Fonte:** [apri PDF p.10](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=10)
 
 
 
@@ -182,7 +184,7 @@ level: triennio
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
 **Risposta:** A
-**Fonte:** [apri PDF p.3](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=3)
+**Fonte:** [apri PDF p.10](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=10)
 
 
 
@@ -204,7 +206,7 @@ level: triennio
 **Topic:** [[topic_logica|Logica, giochi, strategie]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
 **Risposta:** C
-**Fonte:** [apri PDF p.4](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=4)
+**Fonte:** [apri PDF p.11](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=11)
 
 
 
@@ -226,7 +228,7 @@ level: triennio
 **Topic:** [[topic_algebra|Algebra]]
 **Area:** [[Algebra e Analisi]]
 **Risposta:** D
-**Fonte:** [apri PDF p.4](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=4)
+**Fonte:** [apri PDF p.11](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=11)
 
 
 
@@ -248,7 +250,7 @@ level: triennio
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Geometria]]
 **Risposta:** E
-**Fonte:** [apri PDF p.4](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=4)
+**Fonte:** [apri PDF p.11](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=11)
 
 
 
@@ -272,7 +274,7 @@ level: triennio
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Area:** [[Geometria]]
 **Risposta:** B
-**Fonte:** [apri PDF p.4](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=4)
+**Fonte:** [apri PDF p.11](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=11)
 
 
 
@@ -294,7 +296,7 @@ level: triennio
 **Topic:** [[topic_algebra|Algebra]], [[topic_disuguaglianze|Disuguaglianze]]
 **Area:** [[Algebra e Analisi]]
 **Risposta:** C
-**Fonte:** [apri PDF p.4](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=4)
+**Fonte:** [apri PDF p.12](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=12)
 
 
 
@@ -316,7 +318,7 @@ level: triennio
 **Topic:** [[topic_algebra|Algebra]]
 **Area:** [[Algebra e Analisi]]
 **Risposta:** D
-**Fonte:** [apri PDF p.4](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=4)
+**Fonte:** [apri PDF p.12](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=12)
 
 
 
@@ -340,7 +342,7 @@ level: triennio
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Area:** [[Geometria]]
 **Risposta:** B
-**Fonte:** [apri PDF p.4](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=4)
+**Fonte:** [apri PDF p.12](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=12)
 
 
 
@@ -362,4 +364,4 @@ level: triennio
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Area:** [[Geometria]]
 **Risposta:** A
-**Fonte:** [apri PDF p.4](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=4)
+**Fonte:** [apri PDF p.13](https://olimpiadi.dm.unibo.it/wp-content/uploads/2026/12/Archimede2026_testiesoluzioni.pdf#page=13)

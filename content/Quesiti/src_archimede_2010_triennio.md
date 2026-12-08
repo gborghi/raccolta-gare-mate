@@ -6,6 +6,8 @@ family: archimede
 year: '2010'
 level: triennio
 ---
+**Data della gara:** 17 novembre 2010
+
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2010_triennio"></div>
 
 

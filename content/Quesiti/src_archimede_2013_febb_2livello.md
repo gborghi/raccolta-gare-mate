@@ -6,6 +6,8 @@ family: archimede
 year: '2013'
 level: 2 livello
 ---
+**Data della gara:** 21 febbraio 2013
+
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2013_febb_2livello"></div>
 
 

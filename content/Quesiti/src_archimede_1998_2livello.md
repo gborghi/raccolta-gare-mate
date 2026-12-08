@@ -6,6 +6,8 @@ family: archimede
 year: '1998'
 level: 2 livello
 ---
+**Data della gara:** 18 febbraio 1998
+
 <div class="atom-reader" data-gara="Quesiti/src_archimede_1998_2livello"></div>
 
 

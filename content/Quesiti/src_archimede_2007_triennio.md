@@ -6,6 +6,8 @@ family: archimede
 year: '2007'
 level: triennio
 ---
+**Data della gara:** 21 novembre 2007
+
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2007_triennio"></div>
 
 

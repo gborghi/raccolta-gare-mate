@@ -6,6 +6,8 @@ family: archimede
 year: '2025'
 level: biennio
 ---
+**Data della gara:** 27 novembre 2025
+
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2025_biennio"></div>
 
 
@@ -17,8 +19,7 @@ level: biennio
 
 *Valore frazione con potenze di 10*
 
-> Qual è il valore di 102025 + 102026 + 102027
-> 102025 + 102025 + 102025 ?
+> Qual è il valore di $\dfrac{10^{2025} + 10^{2026} + 10^{2027}}{10^{2025} + 10^{2025} + 10^{2025}}$ ?
 >
 > - **(A)** 100/3
 > - **(B)** 100
@@ -39,8 +40,7 @@ level: biennio
 
 *Value of a fraction with powers of 10*
 
-> What is the value of $102025 + 102026 + 102027$
-> $102025 + 102025 + 102025$ ?
+> What is the value of $\dfrac{10^{2025} + 10^{2026} + 10^{2027}}{10^{2025} + 10^{2025} + 10^{2025}}$ ?
 >
 > - **(A)** $100/3$
 > - **(B)** $100$
@@ -108,7 +108,7 @@ level: biennio
 *Biglie gialle minime per superare il 20%*
 
 > Una scatola contiene 30 biglie rosse. Laura aggiunge altre biglie nella scatola, di
-> colore giallo. Quante biglie gialle deve aggiungere, come minimo, perch´e le biglie
+> colore giallo. Quante biglie gialle deve aggiungere, come minimo, perché le biglie
 > gialle siano più del 20% del totale?
 >
 > - **(A)** 10
@@ -153,7 +153,7 @@ level: biennio
 
 *Somma cifre di 10^2025+10^803+3^4+2^5*
 
-> Roberta scrive per esteso il numero n = 102025 + 10803 + 34 + 25.
+> Roberta scrive per esteso il numero $n = 10^{2025} + 10^{803} + 3^{4} + 2^{5}$.
 > Qual è la somma di tutte le cifre di n?
 >
 > - **(A)** 7
@@ -175,7 +175,7 @@ level: biennio
 
 *Sum of digits of 10^2025+10^803+3^4+2^5*
 
-> Roberta writes out in full the number n = 10^2025 + 10^803 + 3^4 + 2^5.
+> Roberta writes out in full the number $n = 10^{2025} + 10^{803} + 3^{4} + 2^{5}$.
 > What is the sum of all the digits of n?
 >
 > - **(A)** 7
@@ -199,7 +199,7 @@ level: biennio
 
 *Lato BC in triangolo isoscele con angolo C quadruplo*
 
-> Nel triangolo ABC, gli angoli bA e bB sono uguali, mentre bC è il quadruplo di bA.
+> Nel triangolo ABC, gli angoli $\widehat{A}$ e $\widehat{B}$ sono uguali, mentre $\widehat{C}$ è il quadruplo di $\widehat{A}$.
 > Sapendo che l’altezza uscente da C è di 24 cm, quanti cm misura il lato BC?
 >
 > - **(A)** 36
@@ -221,7 +221,7 @@ level: biennio
 
 *Side BC in an isosceles triangle with angle C four times as large*
 
-> In triangle ABC, angles ∠A and ∠B are equal, while ∠C is four times ∠A.
+> In triangle ABC, angles $\widehat{A}$ and $\widehat{B}$ are equal, while $\widehat{C}$ is four times $\widehat{A}$.
 > Given that the altitude from C is 24 cm, how many cm is side BC?
 >
 > - **(A)** 36
@@ -245,8 +245,7 @@ level: biennio
 
 *Quante potenze di 2025 sono quadrati perfetti*
 
-> Consideriamo i numeri 2025, 20252, 20253, . . . , 20252025, ossia tutte le potenze
-> del tipo 2025n con 1 ⩽n ⩽2025. Quanti di essi sono quadrati di numeri interi?
+> Consideriamo i numeri $2025, 2025^2, 2025^3, \dots, 2025^{2025}$, ossia tutte le potenze del tipo $2025^n$ con $1 \leqslant n \leqslant 2025$. Quanti di essi sono quadrati di numeri interi?
 >
 > - **(A)** 2025
 > - **(B)** 45
@@ -267,7 +266,7 @@ level: biennio
 
 *Number of powers of the form 2025n that are squares of integers*
 
-> Consider the numbers 2025, 20252, 20253, . . . , 20252025, that is, all powers of the form 2025n with 1 ⩽n ⩽2025. How many of them are squares of integers?
+> Consider the numbers $2025, 2025^2, 2025^3, \dots, 2025^{2025}$, that is, all powers of the form $2025^n$ with $1 \leqslant n \leqslant 2025$. How many of them are squares of integers?
 >
 > - **(A)** 2025
 > - **(B)** 45
@@ -434,42 +433,13 @@ level: biennio
 
 ![[src_archimede_2025_biennio__prob10.png]]
 
-```tikz
-\begin{document}
-\begin{tikzpicture}[scale=0.25]
-  \coordinate (D) at (0,0);
-  \coordinate (C) at (0,15);
-  \coordinate (E) at (20,0);
-  \coordinate (F) at (24.93,13.10);
-  \draw (D)--(C)--(F)--(E)--cycle;
-  \draw (1.2,0)--(1.2,1.2)--(0,1.2);
-  \node[left] at (C) {$C$};
-  \node[below left] at (D) {$D$};
-  \node[below] at (E) {$E$};
-  \node[right] at (F) {$F$};
-  \node[left] at (0,7.5) {$15$};
-  \node[below] at (10,0) {$20$};
-  \node[above] at (12,14.5) {$25$};
-  \node[right] at (22.5,6.5) {$14$};
-\end{tikzpicture}
-\end{document}
-```
-
 > Nel quadrilatero CDEF, i lati CD e DE sono tra loro
 > perpendicolari. Le lunghezze (in mm) dei lati sono le
 > seguenti: CD = 15,
 > DE = 20,
 > EF = 14,
 > FC = 25.
-> Quanti mm2 misura l’area del quadrilatero CDEF ?
-> D
-> E
-> F
-> C
-> 15
-> 20
-> 14
-> 25
+> Quanti $\text{mm}^2$ misura l’area del quadrilatero CDEF ?
 >
 > - **(A)** 324
 > - **(B)** 318
@@ -492,7 +462,7 @@ level: biennio
 
 ![[src_archimede_2025_biennio__prob10.png]]
 
-> In the quadrilateral CDEF, the sides CD and DE are perpendicular to each other. The lengths (in mm) of the sides are as follows: CD = 15, DE = 20, EF = 14, FC = 25. How many mm2 is the area of the quadrilateral CDEF?
+> In the quadrilateral CDEF, the sides CD and DE are perpendicular to each other. The lengths (in mm) of the sides are as follows: CD = 15, DE = 20, EF = 14, FC = 25. How many $\text{mm}^2$ is the area of the quadrilateral CDEF?
 >
 > - **(A)** 324
 > - **(B)** 318
@@ -611,11 +581,11 @@ level: biennio
 
 > Il numero reale k soddisfa la relazione −1 < k < 0. Si può concludere che . . .
 >
-> - **(A)** k < k3 < k2
-> - **(B)** k < k2 < k3
-> - **(C)** k2 < k < k3
-> - **(D)** k3 < k2 < k
-> - **(E)** k3 < k < k2
+> - **(A)** $k < k^3 < k^2$
+> - **(B)** $k < k^2 < k^3$
+> - **(C)** $k^2 < k < k^3$
+> - **(D)** $k^3 < k^2 < k$
+> - **(E)** $k^3 < k < k^2$
 
 **Topic:** [[topic_disuguaglianze|Disuguaglianze]]
 **Metodo:** [[method_disuguaglianze|Disuguaglianze classiche]]
@@ -632,11 +602,11 @@ level: biennio
 
 > The real number k satisfies the relation −1 < k < 0. It can be concluded that . . .
 >
-> - **(A)** k < k3 < k2
-> - **(B)** k < k2 < k3
-> - **(C)** k2 < k < k3
-> - **(D)** k3 < k2 < k
-> - **(E)** k3 < k < k2
+> - **(A)** $k < k^3 < k^2$
+> - **(B)** $k < k^2 < k^3$
+> - **(C)** $k^2 < k < k^3$
+> - **(D)** $k^3 < k^2 < k$
+> - **(E)** $k^3 < k < k^2$
 
 
 **Topic:** [[topic_disuguaglianze|Inequalities]]
@@ -656,11 +626,11 @@ level: biennio
 > Giacomo sta scrivendo, in ordine alfabetico, tutti i possibili anagrammi della parola
 > PUNTO. Quale posizione occupa la parola PUNTO in questo elenco?
 >
-> - **(A)** la 57a
-> - **(B)** la 56a
-> - **(C)** la 65a
-> - **(D)** la 66a
-> - **(E)** la 68a
+> - **(A)** la 57ª
+> - **(B)** la 56ª
+> - **(C)** la 65ª
+> - **(D)** la 66ª
+> - **(E)** la 68ª
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio combinatorio]], [[method_casi_conteggio|Conteggio per casi]]
@@ -703,7 +673,6 @@ level: biennio
 > un altro colore. Quanti cubi, al massimo, potrà colorare in modi tra loro differenti?
 > (le colorazioni di due cubi vanno considerate uguali se, muovendoli in qualsiasi
 > maniera, essi non appaiono distinguibili dai colori delle facce)
-> 
 >
 > - **(A)** 90
 > - **(B)** 180
@@ -754,27 +723,19 @@ level: biennio
 ![[src_archimede_2025_biennio__prob16.png]]
 
 > Nel parallelogramma ABCD, la cui area è uguale a
-> 72 cm2, consideriamo il punto N del lato CD per cui
+> $72\,\text{cm}^2$, consideriamo il punto N del lato CD per cui
 > risulta DN = 2 NC.
 > Sia poi I il punto del segmento
 > BN per cui si ha BI = 2 IN e sia T il punto del
 > segmento AN per cui si ha NT = 2 TA.
-> Quanti cm2
-> misura l’area del poligono ABCINTD (la superficie
+> Quanti $\text{cm}^2$ misura l’area del poligono ABCINTD (la superficie
 > ombreggiata nella figura)?
-> A
-> B
-> C
-> D
-> N
-> I
-> T
 >
 > - **(A)** 48
 > - **(B)** 45
 > - **(C)** 52
 > - **(D)** 54
-> - **(E)** 42 211
+> - **(E)** 42
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]]
@@ -792,26 +753,18 @@ level: biennio
 ![[src_archimede_2025_biennio__prob16.png]]
 
 > In parallelogram ABCD, whose area is equal to
-> 72 cm2, consider the point N on side CD for which
+> $72\,\text{cm}^2$, consider the point N on side CD for which
 > DN = 2 NC.
 > Let I be the point on segment
 > BN for which BI = 2 IN, and let T be the point on
 > segment AN for which NT = 2 TA.
-> How many cm2
-> is the area of polygon ABCINTD (the shaded surface in the figure)?
-> A
-> B
-> C
-> D
-> N
-> I
-> T
+> How many $\text{cm}^2$ is the area of polygon ABCINTD (the shaded surface in the figure)?
 >
 > - **(A)** 48
 > - **(B)** 45
 > - **(C)** 52
 > - **(D)** 54
-> - **(E)** 42 211
+> - **(E)** 42
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]

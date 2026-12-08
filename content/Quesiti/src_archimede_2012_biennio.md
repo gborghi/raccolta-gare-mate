@@ -6,6 +6,8 @@ family: archimede
 year: '2012'
 level: biennio
 ---
+**Data della gara:** 22 novembre 2012
+
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2012_biennio"></div>
 
 

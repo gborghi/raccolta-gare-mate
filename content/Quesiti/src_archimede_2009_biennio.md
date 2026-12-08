@@ -6,6 +6,8 @@ family: archimede
 year: '2009'
 level: biennio
 ---
+**Data della gara:** 18 novembre 2009
+
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2009_biennio"></div>
 
 

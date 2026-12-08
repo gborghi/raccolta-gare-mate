@@ -6,6 +6,8 @@ family: archimede
 year: '2014'
 level: triennio
 ---
+**Data della gara:** 27 novembre 2014
+
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2014_triennio"></div>
 
 
