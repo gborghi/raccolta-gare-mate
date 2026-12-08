@@ -1,5 +1,20 @@
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import { classNames } from "../util/lang"
+import fs from "fs"
+import path from "path"
+
+// Number of quesiti computed from the data (scripts/home-stats.mjs writes
+// quartz/static/home-stats.json before the build); never a hand-written number.
+function nQuesiti(): string | null {
+  try {
+    const p = path.join(process.cwd(), "quartz", "static", "home-stats.json")
+    const n = JSON.parse(fs.readFileSync(p, "utf8")).n_quesiti
+    return typeof n === "number" ? String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".") : null
+  } catch {
+    return null
+  }
+}
+const N_QUESITI = nQuesiti()
 
 // Full-width site footer, rendered at <body> level by renderPage.tsx (mirrors Navbar).
 // The forest band spans the viewport while its content is capped to the design's
@@ -63,7 +78,7 @@ const SiteFooter: QuartzComponent = ({ displayClass }: QuartzComponentProps) => 
 
         <div class="site-footer-bottom">
           <span>© {year} · Raccolta Gare di Matematica</span>
-          <span>17.800 quesiti · classificati per argomento, metodo e abilità · it / en</span>
+          <span>{N_QUESITI ? `${N_QUESITI} quesiti · ` : ""}classificati per argomento, metodo e abilità · it / en</span>
         </div>
       </div>
     </footer>

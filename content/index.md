@@ -8,14 +8,14 @@ title: Raccolta Gare di Matematica
     <div class="home-hero-copy">
       <div class="home-hero-eyebrow">Archivio didattico · Open · it / en</div>
       <h1 class="home-hero-title">Le gare di matematica,<br><em>coltivate</em> e catalogate.</h1>
-      <p class="home-hero-lead">Un archivio vivo di <strong>18.900 quesiti</strong> — Giochi di Archimede, Kangourou, Cesenatico e gare internazionali — con testo, risposta e classificazione per argomento, metodo e abilità.</p>
+      <p class="home-hero-lead">Un archivio vivo di <strong>19.010 quesiti</strong> — Giochi di Archimede, Kangourou, Cesenatico e gare internazionali — con testo, risposta e classificazione per argomento, metodo e abilità.</p>
       <div class="home-hero-cta">
         <a class="btn-primary" href="Clusters/">Esplora l'archivio</a>
         <a class="btn-ghost" href="cerca">Ricerca per tag →</a>
       </div>
       <div class="home-hero-stats">
-        <div class="stat"><span class="stat-n">18.900</span><span class="stat-l">Quesiti</span></div>
-        <div class="stat"><span class="stat-n">630</span><span class="stat-l">Gare</span></div>
+        <div class="stat"><span class="stat-n">19.010</span><span class="stat-l">Quesiti</span></div>
+        <div class="stat"><span class="stat-n">1.653</span><span class="stat-l">Gare</span></div>
         <div class="stat"><span class="stat-n">12</span><span class="stat-l">Argomenti</span></div>
       </div>
     </div>
@@ -43,7 +43,7 @@ title: Raccolta Gare di Matematica
     <a class="area-card" href="Clusters/aritmetica-e-teoria-dei-numeri">
       <span class="area-banner"><img class="area-emblem" src="static/decor/aritmetica-e-teoria-dei-numeri.webp" alt="" loading="lazy"></span>
       <span class="area-body">
-        <span class="area-n">3.259</span>
+        <span class="area-n">7.897</span>
         <span class="area-name">Aritmetica e Teoria dei Numeri</span>
         <span class="area-desc">Interi, divisibilità, congruenze, cifre.</span>
         <span class="area-go">apri →</span>
@@ -52,7 +52,7 @@ title: Raccolta Gare di Matematica
     <a class="area-card" href="Clusters/combinatoria,-logica-e-probabilita">
       <span class="area-banner"><img class="area-emblem" src="static/decor/combinatoria-logica-e-probabilita.webp" alt="" loading="lazy"></span>
       <span class="area-body">
-        <span class="area-n">3.328</span>
+        <span class="area-n">6.942</span>
         <span class="area-name">Combinatoria, Logica e Probabilità</span>
         <span class="area-desc">Conteggi, strategie, casualità.</span>
         <span class="area-go">apri →</span>
@@ -61,7 +61,7 @@ title: Raccolta Gare di Matematica
     <a class="area-card" href="Clusters/geometria">
       <span class="area-banner"><img class="area-emblem" src="static/decor/geometria.webp" alt="" loading="lazy"></span>
       <span class="area-body">
-        <span class="area-n">2.832</span>
+        <span class="area-n">6.216</span>
         <span class="area-name">Geometria</span>
         <span class="area-desc">Piano, spazio, analitica, trigonometria.</span>
         <span class="area-go">apri →</span>
@@ -70,7 +70,7 @@ title: Raccolta Gare di Matematica
     <a class="area-card" href="Clusters/algebra-e-analisi">
       <span class="area-banner"><img class="area-emblem" src="static/decor/algebra-e-analisi.webp" alt="" loading="lazy"></span>
       <span class="area-body">
-        <span class="area-n">1.829</span>
+        <span class="area-n">5.334</span>
         <span class="area-name">Algebra e Analisi</span>
         <span class="area-desc">Equazioni, funzioni, disuguaglianze.</span>
         <span class="area-go">apri →</span>
@@ -83,32 +83,32 @@ title: Raccolta Gare di Matematica
   <div class="class-lists">
     <div class="class-col">
       <div class="class-eyebrow">Argomenti · 12</div>
-      <a class="class-row" href="Topics/topic_aritmetica"><span>Aritmetica / Teoria dei Numeri</span><span class="class-n">3.295</span></a>
-      <a class="class-row" href="Topics/topic_combinatoria"><span>Combinatoria</span><span class="class-n">2.191</span></a>
-      <a class="class-row" href="Topics/topic_geometria_piana"><span>Geometria piana</span><span class="class-n">2.179</span></a>
-      <a class="class-row" href="Topics/topic_algebra"><span>Algebra</span><span class="class-n">1.504</span></a>
-      <a class="class-row" href="Topics/topic_logica"><span>Logica, giochi, strategie</span><span class="class-n">1.257</span></a>
-      <a class="class-row" href="Topics/topic_geometria_solida"><span>Geometria solida</span><span class="class-n">603</span></a>
+      <a class="class-row" href="Topics/topic_aritmetica"><span>Aritmetica / Teoria dei Numeri</span><span class="class-n">7.925</span></a>
+      <a class="class-row" href="Topics/topic_combinatoria"><span>Combinatoria</span><span class="class-n">5.429</span></a>
+      <a class="class-row" href="Topics/topic_geometria_piana"><span>Geometria piana</span><span class="class-n">5.001</span></a>
+      <a class="class-row" href="Topics/topic_algebra"><span>Algebra</span><span class="class-n">4.346</span></a>
+      <a class="class-row" href="Topics/topic_logica"><span>Logica, giochi, strategie</span><span class="class-n">1.913</span></a>
+      <a class="class-row" href="Topics/topic_geometria_solida"><span>Geometria solida</span><span class="class-n">1.124</span></a>
       <a class="class-more" href="Topics/">Tutti gli argomenti →</a>
     </div>
     <div class="class-col">
       <div class="class-eyebrow">Metodi · 21</div>
-      <a class="class-row" href="Methods/method_conteggio"><span>Conteggio combinatorio</span><span class="class-n">1.189</span></a>
-      <a class="class-row" href="Methods/method_congruenze"><span>Congruenze</span><span class="class-n">976</span></a>
-      <a class="class-row" href="Methods/method_casework"><span>Analisi per casi</span><span class="class-n">779</span></a>
-      <a class="class-row" href="Methods/method_fattorizzazione"><span>Fattorizzazione</span><span class="class-n">570</span></a>
-      <a class="class-row" href="Methods/method_coordinate"><span>Metodo delle coordinate</span><span class="class-n">440</span></a>
-      <a class="class-row" href="Methods/method_estremalita"><span>Principio di estremalità</span><span class="class-n">424</span></a>
+      <a class="class-row" href="Methods/method_casework"><span>Analisi per casi</span><span class="class-n">6.306</span></a>
+      <a class="class-row" href="Methods/method_fattorizzazione"><span>Fattorizzazione</span><span class="class-n">3.888</span></a>
+      <a class="class-row" href="Methods/method_conteggio"><span>Conteggio combinatorio</span><span class="class-n">3.044</span></a>
+      <a class="class-row" href="Methods/method_congruenze"><span>Congruenze</span><span class="class-n">2.734</span></a>
+      <a class="class-row" href="Methods/method_simmetria"><span>Sfruttamento della simmetria</span><span class="class-n">2.375</span></a>
+      <a class="class-row" href="Methods/method_estremalita"><span>Principio di estremalità</span><span class="class-n">2.164</span></a>
       <a class="class-more" href="Methods/">Tutti i metodi →</a>
     </div>
     <div class="class-col">
       <div class="class-eyebrow">Abilità · 9</div>
-      <a class="class-row" href="Skills/skill_ragionamento_geometrico"><span>Ragionamento geometrico</span><span class="class-n">2.275</span></a>
-      <a class="class-row" href="Skills/skill_conteggio_sistematico"><span>Conteggio sistematico</span><span class="class-n">1.436</span></a>
-      <a class="class-row" href="Skills/skill_casework_accurato"><span>Casework accurato</span><span class="class-n">1.397</span></a>
-      <a class="class-row" href="Skills/skill_manipolazione_algebrica"><span>Manipolazione algebrica</span><span class="class-n">1.367</span></a>
-      <a class="class-row" href="Skills/skill_modellizzazione"><span>Modellizzazione</span><span class="class-n">875</span></a>
-      <a class="class-row" href="Skills/skill_riconoscimento_pattern"><span>Riconoscimento di pattern</span><span class="class-n">601</span></a>
+      <a class="class-row" href="Skills/skill_manipolazione_algebrica"><span>Manipolazione algebrica</span><span class="class-n">9.450</span></a>
+      <a class="class-row" href="Skills/skill_ragionamento_geometrico"><span>Ragionamento geometrico</span><span class="class-n">6.989</span></a>
+      <a class="class-row" href="Skills/skill_conteggio_sistematico"><span>Conteggio sistematico</span><span class="class-n">4.959</span></a>
+      <a class="class-row" href="Skills/skill_casework_accurato"><span>Casework accurato</span><span class="class-n">4.500</span></a>
+      <a class="class-row" href="Skills/skill_lettura_attenta"><span>Lettura attenta del testo</span><span class="class-n">4.244</span></a>
+      <a class="class-row" href="Skills/skill_modellizzazione"><span>Modellizzazione</span><span class="class-n">3.922</span></a>
       <a class="class-more" href="Skills/">Tutte le abilità →</a>
     </div>
   </div>

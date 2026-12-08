@@ -32,6 +32,8 @@ jobs:
         run: node scripts/patch-search-boolean.mjs
       - name: Hide answers (click to reveal)
         run: node scripts/answer-reveal.mjs content
+      - name: Numeri della home e del piè di pagina dai dati
+        run: node scripts/home-stats.mjs
       - name: Build Quartz
         run: npx quartz build
         env:

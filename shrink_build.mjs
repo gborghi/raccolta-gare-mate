@@ -135,6 +135,7 @@ runNode("scripts/inject-quesito-search.mjs")
 runNode("scripts/compress-search-index.mjs")
 runNode("scripts/make-mobile-index.mjs")
 runNode("scripts/build-search-shards.mjs")
+runNode("scripts/kw-translations.mjs")              // quesiti_kw.json: anche le parole delle traduzioni IT/EN
 // from /Quesiti/index.html, "../cerca/" is the faceted search page
 await stubFolderPage("Quesiti/index.html", "../cerca/", "Cerca quesiti")
 // --- single published output (GitHub Pages = reference, Cloudflare = byte-exact mirror) ---
@@ -149,6 +150,9 @@ await import("./scripts/write-redirects.mjs")       // old URLs of vanished gara
 await import("./scripts/strip-public-answers.mjs")   // quesiti.json: no answer letter in the published JSON
 await import("./scripts/make-search-meta.mjs")       // static/searchMeta.json (search: metadata / campo:valore)
 process.env.HOST = "github"; await import("./scripts/host-urls.mjs") // sitemap/robots/RSS -> GitHub base URL
+// canonical on ONE host (GitHub Pages) in every page, before the hashes below (8/12/2026)
+process.env.CANONICAL_BASE ||= "https://gborghi.github.io/raccolta-gare-mate"
+runNode("scripts/add-canonical.mjs")
 runNode("scripts/version-assets.mjs")                 // index.css/prescript.js/postscript.js?v=<hash>: no stale immutable JS/CSS on phones
 await import("./scripts/write-mirror-manifest.mjs")   // LAST: hashes of every published file
 console.log("shrink_build done")
