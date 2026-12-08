@@ -205,10 +205,10 @@ level: biennio
 *Quale affermazione e vera se a^2bc=1 con interi*
 
 > I numeri a, b e c sono interi relativi.
-> Si sa che a2bc = 1.
+> Si sa che $a^2$bc = 1.
 > Quale delle seguenti
 > affermazioni è sicuramente vera?
-> (A) a = 1 e b = 1, (B) a = −1 e c = 1, (C) b2ac = 1, (D) a2b2 = 1, (E) a ̸= 1.
+> (A) a = 1 e b = 1, (B) a = −1 e c = 1, (C) $b^2$ac = 1, (D) $a^2$b2 = 1, (E) a ̸= 1.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -554,7 +554,7 @@ level: biennio
 
 *Numero di cifre di 20^10*
 
-> Quante cifre ha il numero 2010?
+> Quante cifre ha il numero $20^{10}$?
 > (A) 10, (B) 11, (C) 13, (D) 14, (E) 15.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -702,7 +702,7 @@ level: biennio
 > giardino in bianco tutto intorno). Per far questo, lega una
 > corda di 2 m all’angolo A della casa, la tende e, spostandone
 > l’estremità, disegna il perimetro della zona da seminare.
-> Quanti m2 seminerà Francesco?
+> Quanti $m^2$ seminerà Francesco?
 > (A) 2π +
 > √
 > 3, (B) 15

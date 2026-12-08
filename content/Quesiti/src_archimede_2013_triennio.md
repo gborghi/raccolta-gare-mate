@@ -204,7 +204,7 @@ level: triennio
 *Coppie reali con x^2k+y^2k=(xy)^k*
 
 > Sapendo che k è un numero intero positivo fissato, per quante coppie (x, y) di
-> numeri reali maggiori o uguali a 0 vale l’uguaglianza x2k + y2k = (xy)k?
+> numeri reali maggiori o uguali a 0 vale l’uguaglianza $x^2$k + y2k = (xy)k?
 >
 > - **(A)** 0
 > - **(B)** 1
@@ -464,13 +464,13 @@ level: triennio
 
 *Ordinamento crescente di 3^33, 4^30, 5^25*
 
-> Come si ordinano in ordine crescente di grandezza i tre numeri 333, 430, 525 ?
+> Come si ordinano in ordine crescente di grandezza i tre numeri $3^{33}$, 430, $5^{25}$ ?
 >
-> - **(A)** 333 < 430 < 525
-> - **(B)** 333 < 525 < 430
-> - **(C)** 430 < 333 < 525
-> - **(D)** 430 < 525 < 333
-> - **(E)** 525 < 430 < 333
+> - **(A)** $3^{33}$ < 430 < $5^{25}$
+> - **(B)** $3^{33}$ < 525 < $4^{30}$
+> - **(C)** $4^{30}$ < 333 < $5^{25}$
+> - **(D)** $4^{30}$ < 525 < $3^{33}$
+> - **(E)** $5^{25}$ < 430 < 333
 
 **Topic:** [[topic_disuguaglianze|Disuguaglianze]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_disuguaglianze|Disuguaglianze classiche]]
@@ -488,10 +488,10 @@ level: triennio
 > How are the three numbers 333, 430, 525 ordered in increasing size?
 >
 > - **(A)** 333 < 430 < 525
-> - **(B)** 333 < 525 < 430
-> - **(C)** 430 < 333 < 525
-> - **(D)** 430 < 525 < 333
-> - **(E)** 525 < 430 < 333
+> - **(B)** $3^{33}$ < 525 < $4^{30}$
+> - **(C)** $4^{30}$ < 333 < $5^{25}$
+> - **(D)** $4^{30}$ < 525 < $3^{33}$
+> - **(E)** $5^{25}$ < 430 < 333
 
 
 **Topic:** [[topic_disuguaglianze|Inequalities]], [[topic_algebra|Algebra]]
@@ -556,7 +556,7 @@ level: triennio
 *Numero minimo di monomi nel prodotto di due trinomi*
 
 > Siano p(x) e q(x) due trinomi, dove per trinomio si intende la somma di tre monomi
-> non nulli di gradi diversi tra loro (ad esempio −x5 + 3x2 + 2x è un trinomio).
+> non nulli di gradi diversi tra loro (ad esempio −$x^5$ + 3x2 + 2x è un trinomio).
 > Facciamo il prodotto p(x)q(x): da quanti monomi non nulli è composto, come
 > minimo, tale prodotto?
 >

@@ -161,14 +161,13 @@ level: triennio
 
 *Semplificare (2^101+2^93)/(2^86+2^78)*
 
-> Il numero 2101 + 293
-> 286 + 278 è uguale a:
+> Il numero $\dfrac{2^{101}+2^{93}}{2^{86}+2^{78}}$ è uguale a:
 >
-> - **(A)** 27 · 5,
-> - **(B)** 213,
-> - **(C)** 213 · 3,
-> - **(D)** 215,
-> - **(E)** 215 · 17.
+> - **(A)** $2^7$ · 5,
+> - **(B)** $2^{13}$,
+> - **(C)** $2^{13}$ · 3,
+> - **(D)** $2^{15}$,
+> - **(E)** $2^{15}$ · 17.
 
 **Topic:** [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -308,11 +307,11 @@ level: triennio
 > il foglio del presenze scrivendo “presente” oppure “assente” a fianco del nome di
 > ciascuno studente. Quanti sono i possibili fogli delle presenze distinti?
 >
-> - **(A)** 102,
-> - **(B)** 22 + 23 + 24,
-> - **(C)** 103,
-> - **(D)** 210,
-> - **(E)** 104.
+> - **(A)** $10^2$,
+> - **(B)** $2^2$ + 23 + 24,
+> - **(C)** $10^3$,
+> - **(D)** $2^{10}$,
+> - **(E)** $10^4$.
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio combinatorio]]
@@ -331,9 +330,9 @@ level: triennio
 >
 > - **(A)** 102,
 > - **(B)** 22 + 23 + 24,
-> - **(C)** 103,
-> - **(D)** 210,
-> - **(E)** 104.
+> - **(C)** $10^3$,
+> - **(D)** $2^{10}$,
+> - **(E)** $10^4$.
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]]
@@ -402,7 +401,7 @@ level: triennio
 
 *Quanti tra 2,3,5,7,11 dividono 371^4-41^4*
 
-> Quanti tra i numeri 2, 3, 5, 7 e 11 dividono 3714 −414?
+> Quanti tra i numeri 2, 3, 5, 7 e 11 dividono $371^4$ −$41^4$?
 >
 > - **(A)** uno,
 > - **(B)** due,
@@ -543,10 +542,10 @@ level: triennio
 
 *Sesta cifra decimale di 13^7/10^5 piu radice 3 su 10^5*
 
-> Qual è la sesta cifra decimale dopo la virgola del numero 137 +
+> Qual è la sesta cifra decimale dopo la virgola del numero $13^7$ +
 > √
 > 3
-> 105
+> $10^5$
 > ?
 >
 > - **(A)** 0,
@@ -691,11 +690,11 @@ level: triennio
 > del gruppo con cui si trova gli dà un Euro. Quanti Euro avrà guadagnato Antonio
 > al termine di tutte le possibili scelte distinte di gruppi con cui uscire?
 >
-> - **(A)** 27 · 7,
-> - **(B)** 23 · 53,
-> - **(C)** 210,
-> - **(D)** 211,
-> - **(E)** 28 · 32.
+> - **(A)** $2^7$ · 7,
+> - **(B)** $2^3$ · $5^3$,
+> - **(C)** $2^{10}$,
+> - **(D)** $2^{11}$,
+> - **(E)** $2^8$ · 32.
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio combinatorio]], [[method_doppio_conteggio|Doppio conteggio]]
@@ -713,10 +712,10 @@ level: triennio
 > In a class there are 9 pupils and one of them, Antonio, goes out every day with a different group of classmates and each time he goes out, each member of the group he is with gives him one Euro. How many Euros will Antonio have earned by the end of all the possible distinct choices of groups with which to go out?
 >
 > - **(A)** 27 · 7,
-> - **(B)** 23 · 53,
-> - **(C)** 210,
-> - **(D)** 211,
-> - **(E)** 28 · 32.
+> - **(B)** $2^3$ · $5^3$,
+> - **(C)** $2^{10}$,
+> - **(D)** $2^{11}$,
+> - **(E)** $2^8$ · 32.
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]]

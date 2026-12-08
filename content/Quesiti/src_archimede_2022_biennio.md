@@ -583,7 +583,7 @@ level: biennio
 
 *Probabilita di cubetto con una faccia dipinta*
 
-> Laura dipinge di blu l’intera superficie di un cubo di legno, poi lo taglia suddividendolo in 63 = 216 cubetti uguali. Mescolando i cubetti ed estraendone uno a
+> Laura dipinge di blu l’intera superficie di un cubo di legno, poi lo taglia suddividendolo in $6^3$ = 216 cubetti uguali. Mescolando i cubetti ed estraendone uno a
 > caso, qual è la probabilità che Laura ne trovi uno che abbia esattamente una faccia
 > dipinta di blu?
 >
@@ -799,7 +799,7 @@ level: biennio
 > Nel triangolo ABC, i lati AB e AC misurano rispettivamente 10 m e 17 m, l’altezza
 > AH misura 8 m e l’angolo bA è ottuso. Indicando con D il punto medio di AB, con
 > E il punto medio di BD, con F il punto medio di AC e con G il punto medio di
-> AF, quanti m2 misura l’area del triangolo DEG?
+> AF, quanti $m^2$ misura l’area del triangolo DEG?
 >
 > - **(A)** 9/2
 > - **(B)** 19/4

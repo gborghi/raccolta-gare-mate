@@ -810,11 +810,11 @@ level: biennio
 > e il segmento DE sia perpendicolare a AC. Quanto misura
 > l’area del triangolo DEF?
 >
-> - **(A)** 3 √ 3 4 m2,
-> - **(B)** √ 3 2 m2,
-> - **(C)** 3 √ 3 m2,
-> - **(D)** 3 2 m2,
-> - **(E)** 4 √ 3 3 m2.
+> - **(A)** 3 √ 3 4 $m^2$,
+> - **(B)** √ 3 2 $m^2$,
+> - **(C)** 3 √ 3 $m^2$,
+> - **(D)** 3 2 $m^2$,
+> - **(E)** 4 √ 3 3 $m^2$.
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]]
@@ -837,10 +837,10 @@ level: biennio
 > the area of triangle DEF?
 >
 > - **(A)** 3 √ 3 4 m2,
-> - **(B)** √ 3 2 m2,
-> - **(C)** 3 √ 3 m2,
-> - **(D)** 3 2 m2,
-> - **(E)** 4 √ 3 3 m2.
+> - **(B)** √ 3 2 $m^2$,
+> - **(C)** 3 √ 3 $m^2$,
+> - **(D)** 3 2 $m^2$,
+> - **(E)** 4 √ 3 3 $m^2$.
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
@@ -908,7 +908,7 @@ level: biennio
 *Coppie interi maggiori di 1 con x^2+y=xy+1*
 
 > Quante coppie (x, y), formate da numeri interi strettamente maggiori di 1, sono
-> tali che: x2 + y = xy + 1?
+> tali che: $x^2$ + y = xy + 1?
 >
 > - **(A)** Nessuna,
 > - **(B)** una,
@@ -960,7 +960,7 @@ level: biennio
 > - **(B)** 10 4√ 3 cm,
 > - **(C)** 15 cm,
 > - **(D)** 8 4√ 2 cm,
-> - **(E)** 10 √ 3 cm. PROGETTO OLIMPIADI DI MATEMATICA U.M.I. UNIONE MATEMATICA ITALIANA MINISTERO DELLA PUBBLICA ISTRUZIONE SCUOLA NORMALE SUPERIORE I Giochi di Archimede - Gara Triennio 17 novembre 2010
+> - **(E)** 10 √ 3 cm.
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -980,7 +980,7 @@ level: biennio
 > - **(B)** 10 4√ 3 cm
 > - **(C)** 15 cm
 > - **(D)** 8 4√ 2 cm
-> - **(E)** 10 √ 3 cm. MATHEMATICS OLYMPIAD PROJECT U.M.I. ITALIAN MATHEMATICAL UNION MINISTRY OF PUBLIC EDUCATION SCUOLA NORMALE SUPERIORE the Giochi di Archimede - Senior paper 17 November 2010
+> - **(E)** 10 √ 3 cm.
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]

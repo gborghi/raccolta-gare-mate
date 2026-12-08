@@ -159,7 +159,7 @@ level: triennio
 > - **(B)** α = 3
 > - **(C)** α > 0
 > - **(D)** α = √ 3
-> - **(E)** α ̸= 0. ( x2 + y2 = α x = 3y
+> - **(E)** α ̸= 0. ( $x^2$ + $y^2$ = α x = 3y
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]]
@@ -180,7 +180,7 @@ level: triennio
 > - **(B)** α = 3
 > - **(C)** α > 0
 > - **(D)** α = √ 3
-> - **(E)** α ̸= 0. ( x2 + y2 = α x = 3y
+> - **(E)** α ̸= 0. ( $x^2$ + $y^2$ = α x = 3y
 
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_geometria_analitica|Analytic geometry]]
@@ -302,7 +302,7 @@ level: triennio
 > - **(B)** 52
 > - **(C)** 53
 > - **(D)** 58
-> - **(E)** √ 482 + 102.
+> - **(E)** √ $48^2$ + 102.
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Sfruttamento della simmetria]]
@@ -324,7 +324,7 @@ level: triennio
 > - **(B)** 52
 > - **(C)** 53
 > - **(D)** 58
-> - **(E)** √ 482 + 102.
+> - **(E)** √ $48^2$ + 102.
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
@@ -795,7 +795,7 @@ level: triennio
 *Numero iniziale dopo 2000 iterazioni raddoppia e meno 1*
 
 > Un numero viene prima raddoppiato e poi diminuito di un’unità. Applicando
-> questo procedimento 2000 volte di seguito si perviene al risultato 22001 + 1. Qual
+> questo procedimento 2000 volte di seguito si perviene al risultato $2^{2001}$ + 1. Qual
 > è il numero di partenza?
 >
 > - **(A)** 1

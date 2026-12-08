@@ -167,10 +167,10 @@ level: 2 livello
 > colorare le sei facce del dado usando in totale almeno tre colori diversi e facendo in modo che
 > facce opposte siano di colori diversi?
 >
-> - **(A)** 43 · 33
-> - **(B)** 36 −26
-> - **(C)** 26 · 32
-> - **(D)** 24 · 3 · 5 · 7
+> - **(A)** $4^3$ · $3^3$
+> - **(B)** $3^6$ −$2^6$
+> - **(C)** $2^6$ · $3^2$
+> - **(D)** $2^4$ · 3 · 5 · 7
 > - **(E)** Nessuna delle precedenti
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
@@ -189,9 +189,9 @@ level: 2 livello
 > Cecilia has a die with six faces (numbered from 1 to 6) and 4 colours available. In how many ways can she colour the six faces of the die, using at least three different colours in all, so that opposite faces have different colours?
 >
 > - **(A)** 43 · 33
-> - **(B)** 36 −26
-> - **(C)** 26 · 32
-> - **(D)** 24 · 3 · 5 · 7
+> - **(B)** $3^6$ −$2^6$
+> - **(C)** $2^6$ · $3^2$
+> - **(D)** $2^4$ · 3 · 5 · 7
 > - **(E)** none of the above
 
 
@@ -211,7 +211,7 @@ level: 2 livello
 
 > Sia k un intero positivo. Poniamo a1 = 1 e, per ogni n ≥1, an+1 = k(a1 + · · + an) + 1 (quindi
 > per esempio a2 = ka1 + 1 e a3 = k(a1 + a2) + 1). Qual è il più piccolo valore di k tale che a2016
-> sia multiplo di 34031 · 74027?
+> sia multiplo di $3^{4031}$ · $7^{4027}$?
 >
 > - **(A)** 1271
 > - **(B)** 1322
@@ -499,11 +499,11 @@ level: 2 livello
 > Alberto che Barbara hanno il 50% di probabilità di segnare, qual è la probabilità che la partita
 > non termini prima del ventunesimo gol?
 >
-> - **(A)** 39 218
-> - **(B)** 310 220
-> - **(C)** 320 240
-> - **(D)** 13 · 17 · 19 · 31 218
-> - **(E)** 3 · 7 · 13 · 17 · 19 218 Problemi a risposta numerica – 5 punti
+> - **(A)** 39 $2^{18}$
+> - **(B)** 310 $2^{20}$
+> - **(C)** 320 $2^{40}$
+> - **(D)** 13 · 17 · 19 · 31 $2^{18}$
+> - **(E)** 3 · 7 · 13 · 17 · 19 $2^{18}$ Problemi a risposta numerica – 5 punti
 
 **Topic:** [[topic_probabilita|Probabilita e statistica]]
 **Metodo:** [[method_conteggio|Conteggio combinatorio]], [[method_ricorsione|Ricorsione]]
@@ -521,9 +521,9 @@ level: 2 livello
 > Alberto and Barbara are playing table football. Before they start, they decide that the match will end as soon as one of them has scored 3 goals more than the other. Given that, for every ball played, both Alberto and Barbara have a 50% chance of scoring, what is the probability that the match does not end before the twenty-first goal?
 >
 > - **(A)** 39 218
-> - **(B)** 310 220
-> - **(C)** 320 240
-> - **(D)** 13 · 17 · 19 · 31 218
+> - **(B)** 310 $2^{20}$
+> - **(C)** 320 $2^{40}$
+> - **(D)** 13 · 17 · 19 · 31 $2^{18}$
 > - **(E)** 3 · 7 · 13 · 17 · 19 218
 
 

@@ -19,11 +19,11 @@ level: triennio
 
 > Quale tra i seguenti è il quadrato di un numero intero?
 >
-> - **(A)** 336 · 779 · 2116
-> - **(B)** 338 · 779 · 217
-> - **(C)** 339 · 7713 · 2113
-> - **(D)** 3316 · 779 · 214
-> - **(E)** 3312 · 7716 · 219
+> - **(A)** $33^6$ · 779 · $21^{16}$
+> - **(B)** $33^8$ · 779 · $21^7$
+> - **(C)** $33^9$ · 7713 · $21^{13}$
+> - **(D)** $33^{16}$ · 779 · $21^4$
+> - **(E)** $33^{12}$ · 7716 · 219
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -41,10 +41,10 @@ level: triennio
 > Which of the following is the square of an integer?
 >
 > - **(A)** 336 · 779 · 2116
-> - **(B)** 338 · 779 · 217
-> - **(C)** 339 · 7713 · 2113
-> - **(D)** 3316 · 779 · 214
-> - **(E)** 3312 · 7716 · 219
+> - **(B)** $33^8$ · 779 · $21^7$
+> - **(C)** $33^9$ · 7713 · $21^{13}$
+> - **(D)** $33^{16}$ · 779 · $21^4$
+> - **(E)** $33^{12}$ · 7716 · 219
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]
@@ -291,7 +291,7 @@ level: triennio
 
 *Interi n con n^6+2n^5 multiplo di 49, somma di due*
 
-> Consideriamo i numeri interi positivi n tali che n6 + 2n5 sia multiplo di 49. Supponendo di aver disposto tali valori
+> Consideriamo i numeri interi positivi n tali che $n^6$ + 2n5 sia multiplo di 49. Supponendo di aver disposto tali valori
 > n in ordine crescente, indicare la somma tra il 2°e il 7°di questi numeri.
 >
 > - **(A)** 53
@@ -556,7 +556,7 @@ level: triennio
 
 *Valori di k con polinomio avente radice doppia dell'altra*
 
-> Consideriamo i valori reali k tali che il polinomio p(x) = x2 −(k + 1)x + (k + 2) abbia una radice che è doppia
+> Consideriamo i valori reali k tali che il polinomio p(x) = $x^2$ −(k + 1)x + (k + 2) abbia una radice che è doppia
 > dell’altra. Indicare la somma di tutti questi valori k.
 >
 > - **(A)** 1/2

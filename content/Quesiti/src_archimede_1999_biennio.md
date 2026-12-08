@@ -65,13 +65,13 @@ level: biennio
 
 *Valore di un prodotto in notazione scientifica*
 
-> Quanto vale (12, 5 · 10−3) · (8 · 10111) ?
+> Quanto vale (12, 5 · 10−3) · (8 · $10^{111}$) ?
 >
-> - **(A)** 10110
-> - **(B)** 1110
-> - **(C)** 1037
+> - **(A)** $10^{110}$
+> - **(B)** $1^{110}$
+> - **(C)** $10^{37}$
 > - **(D)** 100 · 10−333
-> - **(E)** 1000108.
+> - **(E)** $1000^{108}$.
 
 **Topic:** [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -89,11 +89,11 @@ level: biennio
 
 > What is the value of (12.5 · 10−3) · (8 · 10111) ?
 >
-> - **(A)** 10110
-> - **(B)** 1110
-> - **(C)** 1037
+> - **(A)** $10^{110}$
+> - **(B)** $1^{110}$
+> - **(C)** $10^{37}$
 > - **(D)** 100 · 10−333
-> - **(E)** 1000108.
+> - **(E)** $1000^{108}$.
 
 
 **Topic:** [[topic_algebra|Algebra]]
@@ -299,7 +299,7 @@ level: biennio
 
 *Cifra delle unita di 1999 alla 1999*
 
-> Qual è la cifra delle unità di 19991999?
+> Qual è la cifra delle unità di $1999^{1999}$?
 >
 > - **(A)** 1
 > - **(B)** 3
@@ -441,7 +441,7 @@ level: biennio
 > - **(B)** fra 2 e 3 ettari
 > - **(C)** fra 3 e 4 ettari
 > - **(D)** fra 4 e 5 ettari
-> - **(E)** superiore a 5 ettari. (si ricorda che 1 ettaro corrisponde a 10 000 m2)
+> - **(E)** superiore a 5 ettari. (si ricorda che 1 ettaro corrisponde a 10 000 $m^2$)
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Sfruttamento della simmetria]]
@@ -572,7 +572,7 @@ level: biennio
 *Metri quadri per figlio dividendo un campo quadrato*
 
 > Giovanni possiede un campo quadrato il cui lato misura un numero intero di metri
-> e la cui area (espressa in m2) è un numero compreso tra 1900 e 2000. Giovanni
+> e la cui area (espressa in $m^2$) è un numero compreso tra 1900 e 2000. Giovanni
 > decide di dividere il campo in parti uguali tra i suoi due figli.
 > Ciascun figlio
 > riceverà un numero di metri quadri compreso tra

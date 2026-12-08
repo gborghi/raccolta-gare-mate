@@ -539,7 +539,7 @@ level: biennio
 
 > Il deposito della libreria di Tullio è una stanza cubica di lato 5 m e negli ultimi tempi è diventato troppo piccolo per poter contenere tutte le giacenze di
 > magazzino. Perciò Tullio ne ha comprato uno nuovo, sempre di forma cubica,
-> che, sostituito al precedente, gli ha permesso di guadagnare 218 m3 di spazio. Di
+> che, sostituito al precedente, gli ha permesso di guadagnare 218 $m^3$ di spazio. Di
 > quanti metri il lato del nuovo deposito e più lungo di quello vecchio?
 >
 > - **(A)** 1 m

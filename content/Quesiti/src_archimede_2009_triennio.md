@@ -308,11 +308,11 @@ level: triennio
 > nel palazzo) e lascia la fionda per terra. Quanto misura la superficie in cui David
 > dovrà cercare, al massimo, prima di ritrovare la sua fionda?
 >
-> - **(A)** 320π m2,
-> - **(B)** 160π m2,
-> - **(C)** 100(4π − √ 5−1 2 ) m2,
-> - **(D)** 100(2π + √ 5−1 2 ) m2,
-> - **(E)** 280π m2.
+> - **(A)** 320π $m^2$,
+> - **(B)** 160π $m^2$,
+> - **(C)** 100(4π − √ 5−1 2 ) $m^2$,
+> - **(D)** 100(2π + √ 5−1 2 ) $m^2$,
+> - **(E)** 280π $m^2$.
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Analisi per casi]]
@@ -330,10 +330,10 @@ level: triennio
 > Davide and Golia live in a building whose floor plan is a regular pentagon with side 10 metres. The building's gate is located at one of the pentagon's vertices and the building is surrounded, within a radius of several kilometres, by flat ground. Golia steals David's slingshot, leaves through the gate, travels no more than 20 metres (without re-entering the building) and leaves the slingshot on the ground. What is the maximum area in which David must search, at most, before finding his slingshot?
 >
 > - **(A)** 320π m2,
-> - **(B)** 160π m2,
-> - **(C)** 100(4π − √ 5−1 2 ) m2,
-> - **(D)** 100(2π + √ 5−1 2 ) m2,
-> - **(E)** 280π m2.
+> - **(B)** 160π $m^2$,
+> - **(C)** 100(4π − √ 5−1 2 ) $m^2$,
+> - **(D)** 100(2π + √ 5−1 2 ) $m^2$,
+> - **(E)** 280π $m^2$.
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
@@ -350,7 +350,7 @@ level: triennio
 
 *Seconda cifra del prodotto (10^4+1)(10^2+1)(10+1)*
 
-> Qual è la seconda cifra, partendo da sinistra, del numero (104 +1)(102+1)(10+1)?
+> Qual è la seconda cifra, partendo da sinistra, del numero ($10^4$ +1)(102+1)(10+1)?
 >
 > - **(A)** 0,
 > - **(B)** 1,
@@ -444,7 +444,7 @@ level: triennio
 
 *Cifra delle unita di 66^66 diviso 2*
 
-> Qual è la cifra delle unità del numero: 6666
+> Qual è la cifra delle unità del numero: $66^{66}$
 > 2 ?
 >
 > - **(A)** 1,
@@ -630,11 +630,11 @@ level: triennio
 > passa per i punti medi di tutti i lati del cubo. Quanto misura l’area della superficie
 > del cubo esterna alla sfera?
 >
-> - **(A)** (6 −3π 2 ) m2,
-> - **(B)** (8 −2π) m2,
-> - **(C)** (6 −4π 3 ) m2,
-> - **(D)** (12 −3π) m2,
-> - **(E)** π m2.
+> - **(A)** (6 −3π 2 ) $m^2$,
+> - **(B)** (8 −2π) $m^2$,
+> - **(C)** (6 −4π 3 ) $m^2$,
+> - **(D)** (12 −3π) $m^2$,
+> - **(E)** π $m^2$.
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]]
@@ -652,10 +652,10 @@ level: triennio
 > A cube of side 1 m and a sphere have the same center, and the surface of the sphere passes through the midpoints of all the edges of the cube. What is the area of the surface of the cube outside the sphere?
 >
 > - **(A)** (6 −3π 2 ) m2,
-> - **(B)** (8 −2π) m2,
-> - **(C)** (6 −4π 3 ) m2,
-> - **(D)** (12 −3π) m2,
-> - **(E)** π m2.
+> - **(B)** (8 −2π) $m^2$,
+> - **(C)** (6 −4π 3 ) $m^2$,
+> - **(D)** (12 −3π) $m^2$,
+> - **(E)** π $m^2$.
 
 
 **Topic:** [[topic_geometria_solida|Solid geometry]]

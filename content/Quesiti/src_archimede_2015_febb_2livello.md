@@ -346,7 +346,7 @@ level: 2 livello
 
 *Quaterne con a^2-c^2=b^2-d^2=ab+bc+cd+da=1024*
 
-> Per quante quaterne (a, b, c, d) di numeri interi non negativi le tre espressioni a2 −c2, b2 −d2 e
+> Per quante quaterne (a, b, c, d) di numeri interi non negativi le tre espressioni $a^2$ −c2, b2 −$d^2$ e
 > ab + bc + cd + da sono tutte uguali a 1024?
 >
 > - **(A)** 0
@@ -395,13 +395,13 @@ level: 2 livello
 
 > Dato il triangolo ABC rettangolo in A costruiamo sull’ipotenusa il quadrato BCDE (con D, E
 > dalla parte opposta di A rispetto a BC). Sapendo che le aree dei triangoli ABE e ACD valgono
-> rispettivamente 6 m2 e 27 m2, quanto vale l’area del triangolo ABC?
+> rispettivamente 6 $m^2$ e 27 $m^2$, quanto vale l’area del triangolo ABC?
 >
-> - **(A)** 3 √ 2 m2
-> - **(B)** 6 m2
-> - **(C)** 12 m2
-> - **(D)** 9 √ 2 m2
-> - **(E)** 18 m2
+> - **(A)** 3 √ 2 $m^2$
+> - **(B)** 6 $m^2$
+> - **(C)** 12 $m^2$
+> - **(D)** 9 √ 2 $m^2$
+> - **(E)** 18 $m^2$
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]]
@@ -421,10 +421,10 @@ level: 2 livello
 > Given the right triangle ABC with the right angle at A, we construct the square BCDE on the hypotenuse (with D, E on the side opposite A with respect to BC). Knowing that the areas of triangles ABE and ACD are respectively 6 m2 and 27 m2, what is the area of triangle ABC?
 >
 > - **(A)** 3 √ 2 m2
-> - **(B)** 6 m2
-> - **(C)** 12 m2
-> - **(D)** 9 √ 2 m2
-> - **(E)** 18 m2
+> - **(B)** 6 $m^2$
+> - **(C)** 12 $m^2$
+> - **(D)** 9 √ 2 $m^2$
+> - **(E)** 18 $m^2$
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
@@ -501,11 +501,11 @@ level: 2 livello
 > salta su un gradino speciale, questo cambia colore: da verde diventa rosso, da rosso verde.
 > Quanti saranno i gradini speciali illuminati di verde alla fine dell’esibizione?
 >
-> - **(A)** 22015 −21008
-> - **(B)** 22014
-> - **(C)** 22014 −21007
-> - **(D)** 22013
-> - **(E)** 2015 · 21008
+> - **(A)** $2^{2015}$ −$2^{1008}$
+> - **(B)** $2^{2014}$
+> - **(C)** $2^{2014}$ −$2^{1007}$
+> - **(D)** $2^{2013}$
+> - **(E)** 2015 · $2^{1008}$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_congruenze|Aritmetica modulare / congruenze]], [[method_conteggio|Conteggio combinatorio]]
@@ -525,10 +525,10 @@ level: 2 livello
 > How many special steps will be lit green at the end of the show?
 >
 > - **(A)** 22015 −21008
-> - **(B)** 22014
-> - **(C)** 22014 −21007
-> - **(D)** 22013
-> - **(E)** 2015 · 21008
+> - **(B)** $2^{2014}$
+> - **(C)** $2^{2014}$ −$2^{1007}$
+> - **(D)** $2^{2013}$
+> - **(E)** 2015 · $2^{1008}$
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]
@@ -649,7 +649,7 @@ level: 2 livello
 *Radice quarta di una somma di potenze di 2*
 
 > Quanto vale
-> 4p
+> $4^p$
 > 220 + 227 + 231 + 232 + 237 + 240 ?
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -813,7 +813,7 @@ level: 2 livello
 
 > ESERCIZIO DIMOSTRATIVO
 > Sia n un intero positivo e siano 1 = d1 < d2 < d3 < . . . < dk = n i suoi divisori positivi, ordinati
-> per grandezza. Si sa che k ≥4 e che d2
+> per grandezza. Si sa che k ≥4 e che $d^2$
 > 3 + d2
 > 4 = 2n + 1.
 > (a) Trovare tutti i possibili valori di k.

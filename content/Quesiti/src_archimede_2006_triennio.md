@@ -63,7 +63,7 @@ level: triennio
 *Valori di a con x^2+2ax+1=0 a radici coincidenti*
 
 > Il numero reale a è tale che l’equazione
-> x2 + 2ax + 1 = 0
+> $x^2$ + 2ax + 1 = 0
 > ha due soluzioni reali coincidenti. Quanti sono i possibili valori di a?
 >
 > - **(A)** Nessuno,
@@ -111,11 +111,11 @@ level: triennio
 > In un triangolo rettangolo le proiezioni dei cateti sull’ipotenusa misurano 3 m e 12
 > m rispettivamente. Quanto misura l’area del triangolo?
 >
-> - **(A)** 45 m2,
-> - **(B)** 60 m2,
-> - **(C)** 72 m2,
-> - **(D)** 84 m2,
-> - **(E)** 90 m2.
+> - **(A)** 45 $m^2$,
+> - **(B)** 60 $m^2$,
+> - **(C)** 72 $m^2$,
+> - **(D)** 84 $m^2$,
+> - **(E)** 90 $m^2$.
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -133,10 +133,10 @@ level: triennio
 > In a right triangle, the projections of the legs onto the hypotenuse measure 3 m and 12 m respectively. What is the area of the triangle?
 >
 > - **(A)** 45 m2,
-> - **(B)** 60 m2,
-> - **(C)** 72 m2,
-> - **(D)** 84 m2,
-> - **(E)** 90 m2.
+> - **(B)** 60 $m^2$,
+> - **(C)** 72 $m^2$,
+> - **(D)** 84 $m^2$,
+> - **(E)** 90 $m^2$.
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
@@ -640,7 +640,7 @@ level: triennio
 
 *Cifra delle unita di 17 elevato 17*
 
-> Qual è la cifra delle unità di 1717?
+> Qual è la cifra delle unità di $17^{17}$?
 >
 > - **(A)** 1,
 > - **(B)** 3,
@@ -761,11 +761,11 @@ level: triennio
 > viene diviso in tre segmenti AE, EF e FB di uguale lunghezza. Si tracciano i segmenti EC e FD che si intersecano
 > nel punto H. Quanto è l’area del triangolo HCD?
 >
-> - **(A)** 36 m2,
-> - **(B)** 48 m2,
-> - **(C)** 54 m2,
-> - **(D)** 60 m2,
-> - **(E)** 72 m2.
+> - **(A)** 36 $m^2$,
+> - **(B)** 48 $m^2$,
+> - **(C)** 54 $m^2$,
+> - **(D)** 60 $m^2$,
+> - **(E)** 72 $m^2$.
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]]
@@ -785,10 +785,10 @@ level: triennio
 > In the square ABCD, of side 12 m, the side AB is divided into three segments AE, EF and FB of equal length. The segments EC and FD are drawn, and they meet at the point H. What is the area of triangle HCD?
 >
 > - **(A)** 36 m2,
-> - **(B)** 48 m2,
-> - **(C)** 54 m2,
-> - **(D)** 60 m2,
-> - **(E)** 72 m2.
+> - **(B)** 48 $m^2$,
+> - **(C)** 54 $m^2$,
+> - **(D)** 60 $m^2$,
+> - **(E)** 72 $m^2$.
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]

@@ -385,7 +385,7 @@ level: 2 livello
 
 > Siano x, y numeri reali positivi.
 > Quale delle seguenti condizioni è sufficiente per garantire che
-> xy > yx?
+> $x^y$ > $y^x$?
 >
 > - **(A)** 1 < x < y
 > - **(B)** 1 < y < x
@@ -614,7 +614,7 @@ level: 2 livello
 *Somma algebrica dei coefficienti di un polinomio*
 
 > Qual è la somma algebrica dei coefficienti del polinomio
-> (x21 + 4x2 −3)2001 −(x21 + 4x2 + 3)667 + x21 + 4x2?
+> ($x^{21}$ + 4x2 −3)2001 −($x^{21}$ + 4x2 + 3)667 + $x^{21}$ + 4x2?
 
 **Topic:** [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -630,7 +630,7 @@ level: 2 livello
 *Algebraic sum of the coefficients of a polynomial*
 
 > What is the algebraic sum of the coefficients of the polynomial
-> (x21 + 4x2 −3)2001 −(x21 + 4x2 + 3)667 + x21 + 4x2?
+> (x21 + 4x2 −3)2001 −(x21 + 4x2 + 3)667 + $x^{21}$ + 4x2?
 
 
 **Topic:** [[topic_algebra|Algebra]]
@@ -689,7 +689,7 @@ level: 2 livello
 
 > ESERCIZIO DIMOSTRATIVO
 > Determinare tutte le soluzioni (a, b), con a, b interi relativi, dell’equazione
-> a3 + b3 = 91.
+> $a^3$ + $b^3$ = 91.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]], [[method_casework|Analisi per casi]]

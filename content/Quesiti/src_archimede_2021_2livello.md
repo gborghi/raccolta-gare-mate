@@ -111,7 +111,7 @@ level: 2 livello
 
 *Somma cifre di 2021+(10^2021+21)^2*
 
-> Quanto vale la somma delle cifre del numero 2021 + (102021 + 21)2?
+> Quanto vale la somma delle cifre del numero $20^{21}$ + ($10^{2021}$ + 21)2?
 >
 > - **(A)** 21
 > - **(B)** 30
@@ -209,7 +209,7 @@ level: 2 livello
 
 *Polinomio con p(α)=β e p(β)=α, somma α+β*
 
-> Nello studiare il polinomio p(x) = x2 + 2x −6, Enrica ha scoperto due numeri reali distinti α e
+> Nello studiare il polinomio p(x) = $x^2$ + 2x −6, Enrica ha scoperto due numeri reali distinti α e
 > β tali che p(α) = β e p(β) = α. Quanto vale α + β?
 >
 > - **(A)** −3
@@ -359,11 +359,11 @@ level: 2 livello
 > (b) sceglie tre caselle consecutive e solo in queste sostituisce ogni 0 con un 1 e viceversa.
 > Quante diverse combinazioni di 0 e 1 può ottenere Boole?
 >
-> - **(A)** 25
-> - **(B)** 26
-> - **(C)** 27
-> - **(D)** 28 −2
-> - **(E)** 28
+> - **(A)** $2^5$
+> - **(B)** $2^6$
+> - **(C)** $2^7$
+> - **(D)** $2^8$ −2
+> - **(E)** $2^8$
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_invarianti|Invarianti / monovarianti]]
@@ -385,9 +385,9 @@ level: 2 livello
 >
 > - **(A)** 25
 > - **(B)** 26
-> - **(C)** 27
-> - **(D)** 28 −2
-> - **(E)** 28
+> - **(C)** $2^7$
+> - **(D)** $2^8$ −2
+> - **(E)** $2^8$
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]]
@@ -455,7 +455,7 @@ level: 2 livello
 *Terne con 2^a+2^b+2^c divisore di 8^a+8^b+8^c*
 
 > Determinare il numero di terne ordinate (a,b,c) di interi non negativi tali che ciascuno dei numeri
-> 2a, 2b, 2c sia minore di 10000 e che il numero 2a + 2b + 2c sia un divisore di 8a + 8b + 8c.
+> 2a, 2b, $2^c$ sia minore di 10000 e che il numero 2a + 2b + $2^c$ sia un divisore di 8a + 8b + $8^c$.
 >
 > - **(A)** 14
 > - **(B)** 50
@@ -554,8 +554,8 @@ level: 2 livello
 
 *Sestuple con somma di cubi 168, resto modulo 6*
 
-> Sia N il numero di sestuple ordinate di interi (a,b,c,d,e,f) tali che a3+b3+c3+d3+e3+f3 = 168
-> e −2021202120219 < abcdef < 2021202120219, dove abcdef è il prodotto dei sei interi. Quale
+> Sia N il numero di sestuple ordinate di interi (a,b,c,d,e,f) tali che $a^3$+b3+c3+d3+e3+$f^3$ = 168
+> e −$202120212021^9$ < abcdef < $202120212021^9$, dove abcdef è il prodotto dei sei interi. Quale
 > dei seguenti è il resto di N nella divisione per 6?
 >
 > - **(A)** 0
@@ -601,7 +601,7 @@ level: 2 livello
 *Numeri con proprietà speculare, conteggio fino a 3 cifre*
 
 > Il numero 144 è molto particolare in quanto gode della proprietà speculare: non solo è vero che
-> 144 = 122 (ossia è un quadrato perfetto), ma è vero anche che 441 = 212, cioè invertendo l’ordine
+> 144 = $12^2$ (ossia è un quadrato perfetto), ma è vero anche che 441 = $21^2$, cioè invertendo l’ordine
 > delle sue cifre si ottiene precisamente il quadrato del numero ottenuto invertendo le cifre della
 > sua radice quadrata. Anche il numero 100 ha la proprietà speculare, così come il numero 1,
 > mentre il numero 49 no. Quanti sono i numeri interi positivi con al più 3 cifre che godono della

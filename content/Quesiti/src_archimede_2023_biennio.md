@@ -369,11 +369,11 @@ level: biennio
 > 3, incluso 0, siano tutti segnati di blu e che non ci siano tacche vicine dello stesso
 > colore. In quanti diversi modi Martina potrà realizzare la colorazione?
 >
-> - **(A)** 21349
-> - **(B)** 32023
-> - **(C)** 2675
-> - **(D)** 32024
-> - **(E)** 2674
+> - **(A)** $2^{1349}$
+> - **(B)** $3^{2023}$
+> - **(C)** $2^{675}$
+> - **(D)** $3^{2024}$
+> - **(E)** $2^{674}$
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_ricorsione|Ricorsione]]
@@ -396,9 +396,9 @@ level: biennio
 >
 > - **(A)** 21349
 > - **(B)** 32023
-> - **(C)** 2675
-> - **(D)** 32024
-> - **(E)** 2674
+> - **(C)** $2^{675}$
+> - **(D)** $3^{2024}$
+> - **(E)** $2^{674}$
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]]
@@ -524,7 +524,7 @@ level: biennio
 > (x, y),
 > con −20 ⩽x ⩽20 e
 > −20 ⩽y ⩽20, tali che
-> x2y3 = 7xy ?
+> $x^2$y3 = 7xy ?
 >
 > - **(A)** 82
 > - **(B)** 81

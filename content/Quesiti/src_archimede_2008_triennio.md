@@ -18,7 +18,7 @@ level: triennio
 *Valori di b con radici intere di x2+bx-16*
 
 > Per quanti valori distinti del numero reale b l’equazione
-> x2 + bx −16 = 0 ,
+> $x^2$ + bx −16 = 0 ,
 > ha due soluzioni reali (eventualmente coincidenti) e queste sono entrambe numeri
 > interi?
 >

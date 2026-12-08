@@ -59,12 +59,12 @@ level: triennio
 > La risposta è (A).
 > Il volume di una sfera di raggio R è 4πR3
 > 3
-> , mentre la sua superficie è 4πR2. Indichiamo con
+> , mentre la sua superficie è 4π$R^2$. Indichiamo con
 > R1 e R2 i raggi di S1 e S2 rispettivamente. Sappiamo che
-> 4πR3
+> 4π$R^3$
 > 2
 > 3
-> 4πR3
+> 4π$R^3$
 > 1
 > 3
 > = 2
@@ -81,14 +81,14 @@ level: triennio
 > 2
 > ⇒R2
 > 2
-> R2
+> $R^2$
 > 1
 > =
 > 3√
 > 4 .
 > Poich´e il rapporto tra la superficie di S2 e quella di S1 coincide con R2
 > 2
-> R2
+> $R^2$
 > 1
 > , esso vale
 > 3√
@@ -308,12 +308,12 @@ level: triennio
 *Primi p, q con p^q+1 primo*
 
 > La risposta è (B).
-> Osserviamo che pq + 1 è pari se pq è dispari, e viceversa è dispari se pq è pari. Poich´e l’unico
-> numero primo pari è 2, affinch´e pq + 1 sia primo esso deve essere uguale a 2 oppure deve essere
-> dispari. Ma pq + 1 = 2 implica pq = 1 il che è impossibile. Dunque dobbiamo avere che pq è
-> pari, e quindi p deve essere pari, ed essendo primo si deve avere p = 2. Se q è dispari pq + 1
+> Osserviamo che $p^q$ + 1 è pari se $p^q$ è dispari, e viceversa è dispari se $p^q$ è pari. Poich´e l’unico
+> numero primo pari è 2, affinch´e $p^q$ + 1 sia primo esso deve essere uguale a 2 oppure deve essere
+> dispari. Ma $p^q$ + 1 = 2 implica $p^q$ = 1 il che è impossibile. Dunque dobbiamo avere che $p^q$ è
+> pari, e quindi p deve essere pari, ed essendo primo si deve avere p = 2. Se q è dispari $p^q$ + 1
 > ammette la scomposizione:
-> (pq + 1) = (p + 1)(pq−1 −pq−2 + · · + p2 −p + 1)
+> ($p^q$ + 1) = (p + 1)($p^q$−1 −pq−2 + · · + p2 −p + 1)
 > e quindi in particolare è divisibile per p + 1 e pertanto non può essere primo. Allora anche q
 > deve essere pari e quindi q = 2. L’unica possibilità è allora p = q = 2.
 
@@ -352,7 +352,7 @@ level: triennio
 
 > La risposta è (B).
 > Sviluppando il cubo del binomio possiamo scrivere
-> (102013 + 1)3 = 106039 + 3 · 104026 + 3 · 102013 + 1 .
+> ($10^{2013}$ + 1)3 = $10^{6039}$ + 3 · $10^{4026}$ + 3 · $10^{2013}$ + 1 .
 > Ciascuno dei 4 numeri a destra dell’uguaglianza, scritti in base 10, ha una sola cifra diversa da
 > zero e in una posizione diversa da quella degli altri, quindi la somma delle cifre del numero che
 > si ottiene sommandoli è 1 + 3 + 3 + 1 = 8.
@@ -374,7 +374,7 @@ level: triennio
 
 > The answer is (B).
 > Expanding the cube of the binomial we can write
-> (102013 + 1)3 = 106039 + 3 · 104026 + 3 · 102013 + 1 .
+> (102013 + 1)3 = 106039 + 3 · $10^{4026}$ + 3 · 102013 + 1 .
 > Each of the 4 numbers on the right of the equality, written in base 10, has only one digit different from
 > zero and in a position different from the others, so the sum of the digits of the number obtained by adding them is 1 + 3 + 3 + 1 = 8.
 > [Problem proposed by C. Di Stefano.]
@@ -397,19 +397,19 @@ level: triennio
 
 > La risposta è (D).
 > Possiamo scrivere
-> n5 −5n3 + 4n
+> $n^5$ −5n3 + 4n
 > =
-> n(n4 −5n2 + 4)
+> n($n^4$ −5n2 + 4)
 > =
-> n(n2 −4)(n2 −1)
+> n($n^2$ −4)($n^2$ −1)
 > =
 > (n −2)(n −1)n(n + 1)(n + 2) .
 > Dunque stiamo considerando un numero che può sempre essere scritto come prodotto di cinque
 > numeri naturali consecutivi (tutti strettamente positivi, poich´e n ≥3). In una sequenza di 5
 > numeri naturali consecutivi vi sono certamente due numeri pari di cui uno multiplo di 4, un
 > multiplo di 3 e un multiplo di 5. Dunque il loro prodotto è certamente multiplo di 120 = 2·3·4·5.
-> D’altra parte per n = 3 abbiamo n5 −5n3 + 4n = 120 quindi 120 è il più grande divisore di
-> n5 −5n3 + 4n al variare di n ≥3.
+> D’altra parte per n = 3 abbiamo $n^5$ −5n3 + 4n = 120 quindi 120 è il più grande divisore di
+> $n^5$ −5n3 + 4n al variare di n ≥3.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_disuguaglianze|Disuguaglianze classiche]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -430,7 +430,7 @@ level: triennio
 > =
 > n(n4 −5n2 + 4)
 > =
-> n(n2 −4)(n2 −1)
+> n($n^2$ −4)($n^2$ −1)
 > =
 > (n −2)(n −1)n(n + 1)(n + 2) .
 > So we are considering a number that can always be written as the product of five
@@ -482,7 +482,7 @@ level: triennio
 > 1
 > 6 + x2 ≥−2
 > √
-> 3x
+> $3^x$
 > ⇔
 > 6
 > √
@@ -600,7 +600,7 @@ level: triennio
 > La risposta è (A).
 > Calcoliamo prima di tutto l’apotema del cono: a =
 > √
-> r2 + h2 = 30cm.
+> $r^2$ + $h^2$ = 30cm.
 > Tagliamo ora il cono lungo l’apotema passante per Q, e otteniamo
 > così un settore circolare di centro V , raggio a ed arco di circonferenza
 > di lunghezza uguale a 2πr: l’angolo al centro che sottende tale arco
@@ -608,7 +608,7 @@ level: triennio
 > a =
 > 2πr
 > √
-> r2+h2 = 2
+> $r^2$+h2 = 2
 > 3π radianti.
 > V
 > o
@@ -727,15 +727,15 @@ level: triennio
 *Valori di k con soluzione intera di x^10+kx^2+4=0*
 
 > La risposta è (B).
-> Indichiamo con n la soluzione intera dell’equazione x10 + kx2 + 4 = 0; osserviamo che n ̸= 0
+> Indichiamo con n la soluzione intera dell’equazione $x^{10}$ + kx2 + 4 = 0; osserviamo che n ̸= 0
 > altrimenti l’equazione non è verificata. Possiamo scrivere:
-> n10 + kn2 + 4 = 0
-> k = −n8 −4
+> $n^{10}$ + kn2 + 4 = 0
+> k = −$n^8$ −4
 > n2 .
-> Dunque, dato che k è intero e n8 è intero,
+> Dunque, dato che k è intero e $n^8$ è intero,
 > 4
-> n2 è intero, e quindi n2 divide 4 e quindi può essere
-> solo n = ±1, n = ±2. Nel primo caso abbiamo k = −5 e nel secondo k = −28 −1. k può
+> $n^2$ è intero, e quindi n2 divide 4 e quindi può essere
+> solo n = ±1, n = ±2. Nel primo caso abbiamo k = −5 e nel secondo k = −$2^8$ −1. k può
 > assumere solo due valori.
 > [Problema proposto da P. Leonetti.]
 
@@ -830,27 +830,27 @@ level: triennio
 > 
 > 1 +
 > 1
-> 32012
+> $3^{2012}$
 > 
 > =
 > 1
-> 32012
+> $3^{2012}$
 > 
 > 1
 > 32012 + 2
 > 
 > −1 <
 > 3
-> 32012 −1 < 0
+> $3^{2012}$ −1 < 0
 > pertanto 1 +
 > 1
-> 32012 < x. D’altra parte, poich´e sappiamo che x > 1, da f(x) = 0 deduciamo
+> $3^{2012}$ < x. D’altra parte, poich´e sappiamo che x > 1, da f(x) = 0 deduciamo
 > immediatamente che
 > x = 1 +
 > 1
 > (x + 1)2012 < 1 +
 > 1
-> 22012
+> $2^{2012}$
 > [Problema proposto da S. Mongodi.]
 > 6
 

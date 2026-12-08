@@ -70,11 +70,11 @@ level: triennio
 > numero scritto sulla lavagna e sostituirlo o con il suo doppio o con il suo quadrato.
 > Qual è il numero più grande che si può ottenere in 8 mosse?
 >
-> - **(A)** 28
-> - **(B)** 47
-> - **(C)** 88
-> - **(D)** 264
-> - **(E)** 2128.
+> - **(A)** $2^8$
+> - **(B)** $4^7$
+> - **(C)** $8^8$
+> - **(D)** $2^{64}$
+> - **(E)** $2^{128}$.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica, giochi, strategie]]
 **Metodo:** [[method_estremalita|Principio di estremalita]]
@@ -93,9 +93,9 @@ level: triennio
 >
 > - **(A)** 28
 > - **(B)** 47
-> - **(C)** 88
-> - **(D)** 264
-> - **(E)** 2128.
+> - **(C)** $8^8$
+> - **(D)** $2^{64}$
+> - **(E)** $2^{128}$.
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_logica|Logic, games, strategies]]
@@ -339,7 +339,7 @@ level: triennio
 
 *Valore x+y dato un sistema di equazioni esponenziali*
 
-> Se 2x = 4y+1 e 27y = 3x+1, quanto vale x + y?
+> Se 2x = $4^y$+1 e $27^y$ = $3^x$+1, quanto vale x + y?
 >
 > - **(A)** −3
 > - **(B)** 3
@@ -533,7 +533,7 @@ level: triennio
 > - **(A)** 20√ 2
 > - **(B)** 9√ 2
 > - **(C)** 4√ 2
-> - **(D)** 20√ 29
+> - **(D)** 20√ $2^9$
 > - **(E)** 20√ 4.
 
 **Topic:** [[topic_algebra|Algebra]]
@@ -558,7 +558,7 @@ level: triennio
 > - **(A)** 20√ 2
 > - **(B)** 9√ 2
 > - **(C)** 4√ 2
-> - **(D)** 20√ 29
+> - **(D)** 20√ $2^9$
 > - **(E)** 20√ 4.
 
 
@@ -768,7 +768,7 @@ level: triennio
 
 *Quante soluzioni intere positive di x quadro meno y quadro = 60*
 
-> Quante soluzioni intere positive ha l’equazione x2 −y2 = 60?
+> Quante soluzioni intere positive ha l’equazione $x^2$ −$y^2$ = 60?
 >
 > - **(A)** Una
 > - **(B)** due

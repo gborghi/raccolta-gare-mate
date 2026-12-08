@@ -303,7 +303,7 @@ level: biennio
 
 *Quanti n positivi con n+30 maggiore di n quadrato*
 
-> Quanti sono i numeri positivi n tali che n + 30 > n2?
+> Quanti sono i numeri positivi n tali che n + 30 > $n^2$?
 >
 > - **(A)** infiniti
 > - **(B)** 30

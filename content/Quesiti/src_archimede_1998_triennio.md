@@ -79,7 +79,7 @@ level: triennio
 > - **(A)** x = y
 > - **(B)** x > y
 > - **(C)** x < y
-> - **(D)** x2 −y2 > 1
+> - **(D)** $x^2$ −$y^2$ > 1
 > - **(E)** x e y non si possono confrontare.
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_disuguaglianze|Disuguaglianze]]
@@ -100,7 +100,7 @@ level: triennio
 > - **(A)** x = y
 > - **(B)** x > y
 > - **(C)** x < y
-> - **(D)** x2 −y2 > 1
+> - **(D)** $x^2$ −$y^2$ > 1
 > - **(E)** x and y cannot be compared.
 
 
@@ -483,11 +483,11 @@ level: triennio
 > Siano x e y numeri reali tali che xy < x. Quale delle seguenti affermazioni è
 > sicuramente falsa?
 >
-> - **(A)** x2y > x2
+> - **(A)** $x^2$y > $x^2$
 > - **(B)** y ≥1
 > - **(C)** xy2 > xy + 3
 > - **(D)** xy2 = xy
-> - **(E)** x2 + y2 ≤4(y −1).
+> - **(E)** $x^2$ + $y^2$ ≤4(y −1).
 
 **Topic:** [[topic_disuguaglianze|Disuguaglianze]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_disuguaglianze|Disuguaglianze classiche]], [[method_casework|Analisi per casi]]
@@ -508,7 +508,7 @@ level: triennio
 > - **(B)** y ≥1
 > - **(C)** xy2 > xy + 3
 > - **(D)** xy2 = xy
-> - **(E)** x2 + y2 ≤4(y −1).
+> - **(E)** $x^2$ + $y^2$ ≤4(y −1).
 
 
 **Topic:** [[topic_disuguaglianze|Inequalities]], [[topic_algebra|Algebra]]
@@ -771,13 +771,13 @@ level: triennio
 
 *Quale espressione e la meta di 4 alla 1998*
 
-> Quale fra le seguenti espressioni rappresenta la metà di 41998?
+> Quale fra le seguenti espressioni rappresenta la metà di $4^{1998}$?
 >
-> - **(A)** 21998
-> - **(B)** 41997
-> - **(C)** 2999
-> - **(D)** 4999
-> - **(E)** 23995.
+> - **(A)** $2^{1998}$
+> - **(B)** $4^{1997}$
+> - **(C)** $2^{999}$
+> - **(D)** $4^{999}$
+> - **(E)** $2^{3995}$.
 
 **Topic:** [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]

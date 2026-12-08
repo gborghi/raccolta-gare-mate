@@ -117,12 +117,12 @@ level: 2 livello
 
 *Espressione equivalente a (x+y+z)^3 - x^3 - y^3 - z^3*
 
-> Quale fra le seguenti espressioni è equivalente a (x + y + z)3 −x3 −y3 −z3?
+> Quale fra le seguenti espressioni è equivalente a (x + y + z)3 −x3 −y3 −$z^3$?
 >
 > - **(A)** 3x2(y + z) + 3y2(x + z) + 3z2(x + y)
 > - **(B)** 3x(y + z)2 + 3y(x + z)2 + 3z(x + y)2
 > - **(C)** 3(x + y)(x + z)(y + z)
-> - **(D)** 3x(y2 + z2) + 3y(x2 + z2) + 3z(x2 + y2)
+> - **(D)** 3x($y^2$ + $z^2$) + 3y($x^2$ + $z^2$) + 3z($x^2$ + $y^2$)
 > - **(E)** 3xy(1 −z) + 3xz(1 −y) + 3yz(1 −x).
 
 **Topic:** [[topic_algebra|Algebra]]
@@ -143,7 +143,7 @@ level: 2 livello
 > - **(A)** 3x2(y + z) + 3y2(x + z) + 3z2(x + y)
 > - **(B)** 3x(y + z)2 + 3y(x + z)2 + 3z(x + y)2
 > - **(C)** 3(x + y)(x + z)(y + z)
-> - **(D)** 3x(y2 + z2) + 3y(x2 + z2) + 3z(x2 + y2)
+> - **(D)** 3x($y^2$ + $z^2$) + 3y($x^2$ + $z^2$) + 3z($x^2$ + $y^2$)
 > - **(E)** 3xy(1 −z) + 3xz(1 −y) + 3yz(1 −x).
 
 
@@ -481,16 +481,16 @@ level: 2 livello
 *Valore di radice cubica di 2+√5 più radice cubica di 2-√5*
 
 > Quanto vale
-> 3p
+> $3^p$
 > 2 +
 > √
 > 5 +
-> 3p
+> $3^p$
 > 2 −
 > √
 > 5 ?
 >
-> - **(A)** 3p 9 −4 √ 5
+> - **(A)** $3^p$ 9 −4 √ 5
 > - **(B)** 1
 > - **(C)** 3 2
 > - **(D)** 3√ 4
@@ -519,7 +519,7 @@ level: 2 livello
 > √
 > 5 ?
 >
-> - **(A)** 3p 9 −4 √ 5
+> - **(A)** $3^p$ 9 −4 √ 5
 > - **(B)** 1
 > - **(C)** 3 2
 > - **(D)** 3√ 4

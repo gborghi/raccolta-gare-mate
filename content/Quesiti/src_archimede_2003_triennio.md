@@ -821,7 +821,7 @@ level: triennio
 
 *Somma reciproci delle radici di un polinomio di grado 4*
 
-> Il polinomio x4 −2x3 −7x2 −2x + 1 ha quattro radici reali a, b, c, d. Quanto vale
+> Il polinomio $x^4$ −2x3 −7x2 −2x + 1 ha quattro radici reali a, b, c, d. Quanto vale
 > 1
 > a + 1
 > b + 1
@@ -926,7 +926,7 @@ level: triennio
 > quando ormai la situazione è compromessa: egli calcola che non solo tra un minuto
 > il virus avrà corrotto tutta la memoria, ma anzi ormai basterebbe triplicare la
 > regione cancellata e aggiungere 1 byte per esaurire esattamente la memoria del
-> computer, che ammonta a 2.5 Gb = 2.5 · 230 byte. Quanto era grande la regione
+> computer, che ammonta a 2.5 Gb = 2.5 · $2^{30}$ byte. Quanto era grande la regione
 > cancellata 14 minuti fa?
 >
 > - **(A)** 1 byte

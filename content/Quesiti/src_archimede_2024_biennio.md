@@ -63,7 +63,7 @@ level: biennio
 *Digits needed to write 100^200+738*
 
 > Carlo, con molta pazienza, sta scrivendo per esteso il numero
-> 100200 + 738.
+> $100^{200}$ + $7^{38}$.
 > Quante cifre dovrà scrivere in tutto?
 >
 > - **(A)** 2000

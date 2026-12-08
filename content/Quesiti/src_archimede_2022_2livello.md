@@ -213,7 +213,7 @@ level: 2 livello
 > - **(A)** 69
 > - **(B)** 72
 > - **(C)** 105
-> - **(D)** 27
+> - **(D)** $2^7$
 > - **(E)** Nessuna delle precedenti.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
@@ -451,7 +451,7 @@ level: 2 livello
 
 *Potenze di 2 da 1 a 2^100 che iniziano per 1*
 
-> Maddalena scrive su un foglio tutte le potenze di 2 da 1 a 2100 (estremi inclusi). Quanti dei
+> Maddalena scrive su un foglio tutte le potenze di 2 da 1 a $2^{100}$ (estremi inclusi). Quanti dei
 > numeri che ha scritto iniziano per 1?
 >
 > - **(A)** 28 o meno
@@ -505,9 +505,9 @@ level: 2 livello
 >
 > - **(A)** 129
 > - **(B)** 253
-> - **(C)** 27
-> - **(D)** 27+37+1 2
-> - **(E)** 37
+> - **(C)** $2^7$
+> - **(D)** $2^7$+37+1 2
+> - **(E)** $3^7$
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio combinatorio]], [[method_ricorsione|Ricorsione]]
@@ -526,9 +526,9 @@ level: 2 livello
 >
 > - **(A)** 129
 > - **(B)** 253
-> - **(C)** 27
-> - **(D)** 27+37+1 2
-> - **(E)** 37
+> - **(C)** $2^7$
+> - **(D)** $2^7$+37+1 2
+> - **(E)** $3^7$
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]]
@@ -710,7 +710,7 @@ level: 2 livello
 > questa divisibilità è detto fiore di abc.
 > Esempio. Il numero 132 è petaloso, in quanto 132 divide 23100. Siccome 23100/132 = 175 è
 > intero ma 2310/132 = 17,5 non lo è, il fiore di 132 è 2.
-> (a) Sia abc un numero di tre cifre (diverse fra loro e non nulle) della forma 2x ·3y ·5z con x, y, z
+> (a) Sia abc un numero di tre cifre (diverse fra loro e non nulle) della forma $2^x$ ·3y ·$5^z$ con x, y, z
 > interi non negativi e y ≤2. Dimostrare che abc è petaloso.
 > (b) Quanto vale al massimo il fiore di un numero petaloso (di tre cifre)?
 > (c) Sia abc un numero petaloso. Dimostrare che abc non è divisibile per 13.

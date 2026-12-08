@@ -497,7 +497,7 @@ level: biennio
 
 > Quante sono le terne ordinate distinte (x, y, z) formate da numeri interi positivi
 > (strettamente maggiori di zero) tali che
-> x2 + 2xy + y2 −z2 = 9 ?
+> $x^2$ + 2xy + $y^2$ −$z^2$ = 9 ?
 >
 > - **(A)** Nessuna,
 > - **(B)** due,

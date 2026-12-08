@@ -407,8 +407,8 @@ level: 2 livello
 *Due quadratiche con radice comune, somma a+b*
 
 > Siano a e b due numeri reali distinti. Si sa che le due equazioni
-> x2 + ax + 3b = 0
-> x2 + bx + 3a = 0
+> $x^2$ + ax + 3b = 0
+> $x^2$ + bx + 3a = 0
 > hanno una soluzione in comune: quali sono i possibili valori per la somma a + b?
 >
 > - **(A)** 0 o −3

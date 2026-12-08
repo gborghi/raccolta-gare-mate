@@ -17,7 +17,7 @@ level: biennio
 
 *Quante cifre ha il numero 2^3·5^4·10^5*
 
-> Quante cifre ha il numero 23 · 54 · 105?
+> Quante cifre ha il numero $2^3$ · 54 · $10^5$?
 >
 > - **(A)** Sei,
 > - **(B)** sette,
@@ -64,10 +64,10 @@ level: biennio
 > √
 > 1212 è uguale a:
 >
-> - **(A)** 66,
-> - **(B)** 122 √ 3,
-> - **(C)** 212 36,
-> - **(D)** 612,
+> - **(A)** $6^6$,
+> - **(B)** $12^2$ √ 3,
+> - **(C)** $2^{12}$ 36,
+> - **(D)** $6^{12}$,
 > - **(E)** nessuno dei numeri precedenti.
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_geometria_piana|Geometria piana]]
@@ -88,8 +88,8 @@ level: biennio
 >
 > - **(A)** 66,
 > - **(B)** 122 √ 3,
-> - **(C)** 212 36,
-> - **(D)** 612,
+> - **(C)** $2^{12}$ 36,
+> - **(D)** $6^{12}$,
 > - **(E)** none of the previous numbers.
 
 
@@ -373,10 +373,10 @@ level: biennio
 > contenente il segmento B′C′ sia parallela a quella contenente il segmento BC e distante 1 m da essa (vedi figura).
 > Calcolare l’area del triangolo AB′C′.
 >
-> - **(A)** 49 24 m2,
-> - **(B)** 2 m2,
-> - **(C)** 65 24 m2,
-> - **(D)** 7 2 m2,
+> - **(A)** 49 24 $m^2$,
+> - **(B)** 2 $m^2$,
+> - **(C)** 65 24 $m^2$,
+> - **(D)** 7 2 $m^2$,
 > - **(E)** nessuna delle precedenti. A B’ B C’ C
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_solida|Geometria solida]]

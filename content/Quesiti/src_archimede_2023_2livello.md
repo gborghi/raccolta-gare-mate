@@ -24,7 +24,7 @@ level: 2 livello
 > - **(A)** 32
 > - **(B)** 34
 > - **(C)** 36
-> - **(D)** 39
+> - **(D)** $3^9$
 > - **(E)** 40
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
@@ -45,7 +45,7 @@ level: 2 livello
 > - **(A)** 32
 > - **(B)** 34
 > - **(C)** 36
-> - **(D)** 39
+> - **(D)** $3^9$
 > - **(E)** 40
 
 
@@ -176,10 +176,10 @@ level: 2 livello
 > 2 o il numero 3. Quanti sono i modi di riempire la griglia tali che la somma di ogni riga e la
 > somma di ogni colonna siano divisibili per 3?
 >
-> - **(A)** 38 −1
-> - **(B)** 38
-> - **(C)** 2 · 38
-> - **(D)** 39
+> - **(A)** $3^8$ −1
+> - **(B)** $3^8$
+> - **(C)** 2 · $3^8$
+> - **(D)** $3^9$
 > - **(E)** Nessuna delle precedenti
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
@@ -198,8 +198,8 @@ level: 2 livello
 > Marina fills the cells of a 4 × 4 grid by writing in each the number 1, the number 2, or the number 3. How many ways are there to fill the grid so that the sum of every row and the sum of every column are divisible by 3?
 >
 > - **(A)** 38 −1
-> - **(B)** 38
-> - **(C)** 2 · 38
+> - **(B)** $3^8$
+> - **(C)** 2 · $3^8$
 > - **(D)** 39
 > - **(E)** none of the above
 
@@ -314,7 +314,7 @@ level: 2 livello
 *Espressione razionale prima per quattro n, somma*
 
 > Per esattamente quattro valori interi di n compresi fra 1 e 10, estremi inclusi, l’espressione
-> n9 + 3n+1n6 + 33n rappresenta un numero primo. Quanto vale la somma di questi quattro valori
+> $n^9$ + 3n+1n6 + 33n rappresenta un numero primo. Quanto vale la somma di questi quattro valori
 > di n?
 >
 > - **(A)** 12
@@ -599,7 +599,7 @@ level: 2 livello
 > Filippo ha notato che se attacca
 > l’aspirapolvere alla presa vicino alla porta d’ingresso riesce a pulire tutto il pavimento: questo
 > vuol dire che tutti i punti del pavimento sono a distanza minore di 5m dal punto della parete
-> dove si trova la presa. Quanto vale, al massimo, l’area del soggiorno (in m2)?
+> dove si trova la presa. Quanto vale, al massimo, l’area del soggiorno (in $m^2$)?
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_estremalita|Principio di estremalita]], [[method_coordinate|Metodo delle coordinate]]

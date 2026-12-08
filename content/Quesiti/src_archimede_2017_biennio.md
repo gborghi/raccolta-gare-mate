@@ -17,7 +17,7 @@ level: biennio
 
 *Cifra delle centinaia di 5^2017*
 
-> Qual è la cifra delle centinaia di 52017?
+> Qual è la cifra delle centinaia di $5^{2017}$?
 >
 > - **(A)** 5
 > - **(B)** 2
@@ -109,7 +109,7 @@ level: biennio
 
 *Coppie (m,n) con m^n = 2^12*
 
-> Quante sono le coppie di numeri interi positivi (m, n) tali che mn = 212?
+> Quante sono le coppie di numeri interi positivi (m, n) tali che $m^n$ = $2^{12}$?
 >
 > - **(A)** 2
 > - **(B)** 1
@@ -498,16 +498,16 @@ level: biennio
 
 *Area triangolo AEH con punti di trisezione/quadrisezione*
 
-> L’area del triangolo ABC è pari a 60 m2.
+> L’area del triangolo ABC è pari a 60 $m^2$.
 > Siano D, E i punti interni al lato
 > AB tali che AD = DE = EB e siano F, G, H i punti interni ad AC tali che
 > AF = FG = GH = HC. Qual è l’area del triangolo AEH?
 >
-> - **(A)** 20 m2
-> - **(B)** 45 m2
-> - **(C)** 30 m2
-> - **(D)** 40 m2
-> - **(E)** 24 m2
+> - **(A)** 20 $m^2$
+> - **(B)** 45 $m^2$
+> - **(C)** 30 $m^2$
+> - **(D)** 40 $m^2$
+> - **(E)** 24 $m^2$
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
@@ -526,10 +526,10 @@ level: biennio
 > Let D, E be the points inside side AB such that AD = DE = EB and let F, G, H be the points inside AC such that AF = FG = GH = HC. What is the area of triangle AEH?
 >
 > - **(A)** 20 m2
-> - **(B)** 45 m2
-> - **(C)** 30 m2
-> - **(D)** 40 m2
-> - **(E)** 24 m2
+> - **(B)** 45 $m^2$
+> - **(C)** 30 $m^2$
+> - **(D)** 40 $m^2$
+> - **(E)** 24 $m^2$
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
@@ -642,11 +642,11 @@ level: biennio
 > raggio 13 m. Si sa che il centro della circonferenza è interno al trapezio ABCD ed
 > inoltre AB = 24 m, CD = 10 m. Qual è l’area di ABCD?
 >
-> - **(A)** 272 m2
-> - **(B)** 289 m2
-> - **(C)** 170 m2
-> - **(D)** 306 m2
-> - **(E)** 340 m2
+> - **(A)** 272 $m^2$
+> - **(B)** 289 $m^2$
+> - **(C)** 170 $m^2$
+> - **(D)** 306 $m^2$
+> - **(E)** 340 $m^2$
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]]
@@ -666,10 +666,10 @@ level: biennio
 > moreover AB = 24 m, CD = 10 m. What is the area of ABCD?
 >
 > - **(A)** 272 m2
-> - **(B)** 289 m2
-> - **(C)** 170 m2
-> - **(D)** 306 m2
-> - **(E)** 340 m2
+> - **(B)** 289 $m^2$
+> - **(C)** 170 $m^2$
+> - **(D)** 306 $m^2$
+> - **(E)** 340 $m^2$
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
@@ -745,7 +745,7 @@ level: biennio
 > - **(B)** 12
 > - **(C)** 16
 > - **(D)** 13
-> - **(E)** 14 1 2 3 4 5 6 7 2 6 12 ... ... ... 12 ... ... ... ... ... ... ... ... ... ... ... ... ... ... T2 Unione Matematica Italiana PROGETTO OLIMPIADI DI MATEMATICA Ministero dell’Istruzione, dell’Università e della Ricerca I Giochi di Archimede - Gara Biennio 23 novembre 2017 • La prova è costituita da 16 problemi. Ogni domanda è seguita da 5 risposte indicate con le lettere (A), (B), (C), (D), (E). Una sola di queste risposte è corretta, le altre 4 sono sbagliate. • Ciascuna risposta corretta vale 5 punti, ciascuna risposta sbagliata vale 0 punti. Per ogni risposta lasciata in bianco oppure illeggibile verrà assegnato 1 punto. • Per ognuno dei problemi, devi trascrivere la lettera corrispondente alla risposta che ritieni corretta nella griglia riportata qui sotto. Non sono ammesse cancellature o correzioni sulla griglia. Non è consentito l’uso di alcun tipo di calcolatrice o di strumenti di comunicazione. Il tempo che hai a disposizione per svolgere la prova è di 110 minuti. Buon lavoro e buon divertimento! NOME COGNOME CLASSE data di nascita: mail (facoltativa): 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+> - **(E)** 14 1 2 3 4 5 6 7 2 6 12 ... ... ... 12 ... ... ... ... ... ... ... ... ... ... ... ... ... ...
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_congruenze|Aritmetica modulare / congruenze]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]], [[method_conteggio|Conteggio combinatorio]]

@@ -361,7 +361,7 @@ level: 2 livello
 > 
 > 
 > x + y + z = 7
-> x2 + y2 + z2 = 27
+> $x^2$ + y2 + $z^2$ = 27
 > xyz = 5,
 > quante terne ordinate di numeri reali (x, y, z) ne sono soluzione?
 >
@@ -391,7 +391,7 @@ level: 2 livello
 > 
 > 
 > x + y + z = 7
-> x2 + y2 + z2 = 27
+> x2 + y2 + $z^2$ = 27
 > xyz = 5,
 > how many ordered triples of real numbers (x, y, z) are solutions?
 >
@@ -468,7 +468,7 @@ level: 2 livello
 
 *Coefficienti non nulli del prodotto di binomi (1+x^3^k)*
 
-> Consideriamo il polinomio p(x) = (1 + x31)(1 + x32)(1 + x33)(1 + x34)(1 + x35)(1 + x39), e
+> Consideriamo il polinomio p(x) = (1 + x31)(1 + x32)(1 + x33)(1 + x34)(1 + x35)(1 + $x^{39}$), e
 > supponiamo di svolgere il prodotto, ottenendo quindi un’espressione del tipo a0 + a1x + a2x2 +
 > . . . + a402x402, dove ad esempio a0 = a402 = 1. Quanti dei coefficienti a0, . . . , a402 sono diversi
 > da zero?
@@ -612,7 +612,7 @@ level: 2 livello
 *Esponente del primo 2 in prodotto di (5^d-1)*
 
 > Qual è l’esponente del primo 2 nella fattorizzazione del numero
-> (5 −1)(55 −1) . . . (55...5
+> (5 −1)($5^5$ −1) . . . ($5^5$...5
 > −1)
 > dove in ogni fattore compare ad esponente un “5” in più che nel precedente e nell’ultimo ne
 > compaiono, come esponenti, 2014?
@@ -772,7 +772,7 @@ level: 2 livello
 
 > ESERCIZIO DIMOSTRATIVO
 > Trovare tutte le coppie (a, b) di numeri interi positivi tali che a + 1 sia un divisore di b −1 e
-> b sia un divisore di a2 + a + 2.
+> b sia un divisore di $a^2$ + a + 2.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_congruenze|Aritmetica modulare / congruenze]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]], [[method_casework|Analisi per casi]]

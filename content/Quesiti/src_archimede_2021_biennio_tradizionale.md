@@ -197,11 +197,11 @@ level: biennio
 
 > Quale tra i seguenti è il quadrato di un numero intero?
 >
-> - **(A)** 7716 · 149 · 2225
-> - **(B)** 7711 · 1416 · 2225
-> - **(C)** 7717 · 149 · 2211
-> - **(D)** 779 · 1416 · 2213
-> - **(E)** 779 · 1412 · 2216
+> - **(A)** $77^{16}$ · 149 · $22^{25}$
+> - **(B)** $77^{11}$ · 1416 · $22^{25}$
+> - **(C)** $77^{17}$ · 149 · $22^{11}$
+> - **(D)** $77^9$ · 1416 · $22^{13}$
+> - **(E)** $77^9$ · 1412 · 2216
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -219,10 +219,10 @@ level: biennio
 > Which of the following is the square of an integer?
 >
 > - **(A)** 7716 · 149 · 2225
-> - **(B)** 7711 · 1416 · 2225
-> - **(C)** 7717 · 149 · 2211
-> - **(D)** 779 · 1416 · 2213
-> - **(E)** 779 · 1412 · 2216
+> - **(B)** $77^{11}$ · 1416 · $22^{25}$
+> - **(C)** $77^{17}$ · 149 · $22^{11}$
+> - **(D)** $77^9$ · 1416 · $22^{13}$
+> - **(E)** $77^9$ · 1412 · 2216
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]
@@ -378,14 +378,14 @@ level: biennio
 
 *Area del triangolo ottenuto prolungando i lati di DEF*
 
-> L’area del triangolo DEF è di 8 m2. Si prolunga il lato DE di un segmento EE′ = DE; si prolunga il lato EF di
+> L’area del triangolo DEF è di 8 $m^2$. Si prolunga il lato DE di un segmento EE′ = DE; si prolunga il lato EF di
 > un segmento FF ′ = EF; si prolunga il lato FD di un segmento DD′ = 2 FD. Quale sarà l’area di D′E′F ′?
 >
-> - **(A)** 88 m2
-> - **(B)** 72 m2
-> - **(C)** 64 m2
-> - **(D)** 80 m2
-> - **(E)** 84 m2
+> - **(A)** 88 $m^2$
+> - **(B)** 72 $m^2$
+> - **(C)** 64 $m^2$
+> - **(D)** 80 $m^2$
+> - **(E)** 84 $m^2$
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]]
@@ -403,10 +403,10 @@ level: biennio
 > The area of triangle DEF is 8 m2. The side DE is extended by a segment EE′ = DE; the side EF is extended by a segment FF′ = EF; the side FD is extended by a segment DD′ = 2 FD. What will be the area of D′E′F′?
 >
 > - **(A)** 88 m2
-> - **(B)** 72 m2
-> - **(C)** 64 m2
-> - **(D)** 80 m2
-> - **(E)** 84 m2
+> - **(B)** 72 $m^2$
+> - **(C)** 64 $m^2$
+> - **(D)** 80 $m^2$
+> - **(E)** 84 $m^2$
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
@@ -474,7 +474,7 @@ level: biennio
 *Lato CD del trapezio con diagonali perpendicolari*
 
 > Nel trapezio ABCD, di basi AB e CD, le diagonali AC e BD sono tra loro perpendicolari. I segmenti AB e BD
-> misurano, nell’ordine, 20 m e 17 m; l’area del triangolo ABD è di 102 m2. Quanti metri misura il lato CD?
+> misurano, nell’ordine, 20 m e 17 m; l’area del triangolo ABD è di 102 $m^2$. Quanti metri misura il lato CD?
 >
 > - **(A)** 9/5
 > - **(B)** 4/3
@@ -531,7 +531,7 @@ level: biennio
 > - **(B)** 108
 > - **(C)** 100
 > - **(D)** 112
-> - **(E)** 104 2042 Unione Matematica Italiana PROGETTO OLIMPIADI DI MATEMATICA Ministero dell’Istruzione I Giochi di Archimede - Gara Biennio 2 dicembre 2021  La prova è costituita da 12 problemi. Ogni domanda è seguita da 5 risposte indicate con le lettere (A), (B), (C), (D), (E). Una sola di queste risposte è corretta, le altre 4 sono errate.  Ciascuna risposta corretta vale 5 punti, ciascuna risposta errata vale 0 punti. Per ogni risposta lasciata in bianco oppure illeggibile verrà assegnato 1 punto.  Per ognuno dei problemi, occorre trascrivere la lettera corrispondente alla risposta ritenuta corretta nella griglia riportata qui sotto. Non sono ammesse cancellature o correzioni sulla griglia. Non è permesso l’uso di alcun tipo di calcolatrice o di qualsiasi strumento di comunicazione durante la prova. Il tempo che hai a disposizione è di 60 minuti. Buon lavoro e buon divertimento! NOME COGNOME CLASSE data di nascita: indirizzo mail: RISPOSTE AI PROBLEMI: 1 2 3 4 5 6 7 8 9 10 11 12 I Giochi di Archimede 2021 GARA BIENNIO – – CODICE PROVA: 2042
+> - **(E)** 104
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio combinatorio]], [[method_ricorsione|Ricorsione]], [[method_casi_conteggio|Conteggio per casi]]

@@ -21,7 +21,7 @@ level: 2 livello
 > a −b = 2. Quanto vale a3
 > b3 ?
 >
-> - **(A)** −27
+> - **(A)** −$2^7$
 > - **(B)** −8
 > - **(C)** 1
 > - **(D)** 8
@@ -421,11 +421,11 @@ level: 2 livello
 > strettamente minore di 1, e che il prodotto mn sia uguale a 1 · 2 · 3 · · · 24 · 25 (ovvero al prodotto
 > dei primi 25 interi positivi)?
 >
-> - **(A)** 27
-> - **(B)** 28 −1
-> - **(C)** 28
-> - **(D)** 29 −1
-> - **(E)** 29.
+> - **(A)** $2^7$
+> - **(B)** $2^8$ −1
+> - **(C)** $2^8$
+> - **(D)** $2^9$ −1
+> - **(E)** $2^9$.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio combinatorio]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -444,9 +444,9 @@ level: 2 livello
 >
 > - **(A)** 27
 > - **(B)** 28 −1
-> - **(C)** 28
-> - **(D)** 29 −1
-> - **(E)** 29.
+> - **(C)** $2^8$
+> - **(D)** $2^9$ −1
+> - **(E)** $2^9$.
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]
@@ -560,7 +560,7 @@ level: 2 livello
 
 *Folletto dimezza x^2-y^2, numero massimo di scherzetti*
 
-> Un folletto sceglie due numeri dispari x, y tali che 0 < y < x < 2012, calcola x2 −y2 e scrive il
+> Un folletto sceglie due numeri dispari x, y tali che 0 < y < x < 2012, calcola $x^2$ −$y^2$ e scrive il
 > risultato su un foglio. Ogni mattina (a partire da quella del giorno successivo) si sveglia, legge il
 > numero scritto sul foglio e, se questo numero è pari, lo sostituisce con la sua metà e va a fare uno
 > scherzetto a qualcuno.
@@ -643,7 +643,7 @@ level: 2 livello
 \end{document}
 ```
 
-> Sia Γ0 una circonferenza di raggio 22012, e sia A0B0C0 un triangolo equilatero inscritto in Γ0.
+> Sia Γ0 una circonferenza di raggio $2^{2012}$, e sia A0B0C0 un triangolo equilatero inscritto in Γ0.
 > Sia Γ1 la circonferenza di raggio più piccolo tangente ad A0B0 nel suo punto medio H0, e a Γ0. Si
 > costruiscono le circonferenze Γ2, . . . , Γn allo stesso modo, in modo che Γn sia una delle circonferenze
 > di raggio più piccolo tangente a Γn−1 e ad un lato di un triangolo equilatero inscritto in Γn−1 nel

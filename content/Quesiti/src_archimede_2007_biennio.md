@@ -248,13 +248,13 @@ level: biennio
 
 *Semplificare 10^100+100^10*
 
-> Il numero 10100 + 10010 è uguale a:
+> Il numero $10^{100}$ + 10010 è uguale a:
 >
-> - **(A)** 10020,
-> - **(B)** 1020(1 + 1080),
-> - **(C)** 10100(1010 + 1),
-> - **(D)** 10120,
-> - **(E)** 110110.
+> - **(A)** $100^{20}$,
+> - **(B)** $10^{20}$(1 + $10^{80}$),
+> - **(C)** $10^{100}$($10^{10}$ + 1),
+> - **(D)** $10^{120}$,
+> - **(E)** $110^{110}$.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -272,10 +272,10 @@ level: biennio
 > The number 10100 + 10010 is equal to:
 >
 > - **(A)** 10020,
-> - **(B)** 1020(1 + 1080),
-> - **(C)** 10100(1010 + 1),
-> - **(D)** 10120,
-> - **(E)** 110110.
+> - **(B)** $10^{20}$(1 + $10^{80}$),
+> - **(C)** $10^{100}$($10^{10}$ + 1),
+> - **(D)** $10^{120}$,
+> - **(E)** $110^{110}$.
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]
@@ -494,11 +494,11 @@ level: biennio
 > Il quadrato ABCD disegnato a fianco ha il lato lungo 3 m. Il segmento EF è lungo 1 m ed
 > è parallelo ad AB. Quanto vale l’area dell’esagono ABFCDE?
 >
-> - **(A)** 5 m2,
-> - **(B)** 5, 5 m2,
-> - **(C)** 6 m2,
-> - **(D)** 7 m2,
-> - **(E)** 7, 5 m2.
+> - **(A)** 5 $m^2$,
+> - **(B)** 5, 5 $m^2$,
+> - **(C)** 6 $m^2$,
+> - **(D)** 7 $m^2$,
+> - **(E)** 7, 5 $m^2$.
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
@@ -518,10 +518,10 @@ level: biennio
 > The square ABCD drawn alongside has side length 3 m. The segment EF is 1 m long and is parallel to AB. What is the area of the hexagon ABFCDE?
 >
 > - **(A)** 5 m2,
-> - **(B)** 5, 5 m2,
-> - **(C)** 6 m2,
-> - **(D)** 7 m2,
-> - **(E)** 7, 5 m2.
+> - **(B)** 5, 5 $m^2$,
+> - **(C)** 6 $m^2$,
+> - **(D)** 7 $m^2$,
+> - **(E)** 7, 5 $m^2$.
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
@@ -632,14 +632,14 @@ level: biennio
 
 > In un triangolo ABC scegliamo un punto D su AB e un punto E su AC in modo
 > che la lunghezza di AD sia un terzo di quella di AB e la lunghezza di AE sia un
-> terzo di quella di AC. Sapendo che l’area del triangolo ADE è 5 m2, determinare
+> terzo di quella di AC. Sapendo che l’area del triangolo ADE è 5 $m^2$, determinare
 > l’area del quadrilatero BCED.
 >
-> - **(A)** 10 m2,
-> - **(B)** 20 m2,
-> - **(C)** 25 m2,
-> - **(D)** 30 m2,
-> - **(E)** 40 m2.
+> - **(A)** 10 $m^2$,
+> - **(B)** 20 $m^2$,
+> - **(C)** 25 $m^2$,
+> - **(D)** 30 $m^2$,
+> - **(E)** 40 $m^2$.
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -658,10 +658,10 @@ level: biennio
 > In a triangle ABC we choose a point D on AB and a point E on AC so that the length of AD is one third of that of AB and the length of AE is one third of that of AC. Knowing that the area of triangle ADE is 5 m2, determine the area of quadrilateral BCED.
 >
 > - **(A)** 10 m2,
-> - **(B)** 20 m2,
-> - **(C)** 25 m2,
-> - **(D)** 30 m2,
-> - **(E)** 40 m2.
+> - **(B)** 20 $m^2$,
+> - **(C)** 25 $m^2$,
+> - **(D)** 30 $m^2$,
+> - **(E)** 40 $m^2$.
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
@@ -830,18 +830,18 @@ level: biennio
 ![[src_archimede_2007_biennio__prob18.png]]
 
 > Disponendo quattro triangoli rettangoli identici come nella figura di sinistra
-> l’area del quadrato bianco è 17 m2.
+> l’area del quadrato bianco è 17 $m^2$.
 > Disponendoli invece come nella figura
 > di destra, l’area del rombo bianco è 8
-> m2.
+> $m^2$.
 > Quanto vale l’area del quadrato
 > ABCD?
 >
-> - **(A)** 19 m2,
-> - **(B)** 24 m2,
-> - **(C)** 25 m2,
-> - **(D)** 32 m2,
-> - **(E)** 36 m2.
+> - **(A)** 19 $m^2$,
+> - **(B)** 24 $m^2$,
+> - **(C)** 25 $m^2$,
+> - **(D)** 32 $m^2$,
+> - **(E)** 36 $m^2$.
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -864,10 +864,10 @@ level: biennio
 > What is the area of square ABCD?
 >
 > - **(A)** 19 m2,
-> - **(B)** 24 m2,
-> - **(C)** 25 m2,
-> - **(D)** 32 m2,
-> - **(E)** 36 m2.
+> - **(B)** 24 $m^2$,
+> - **(C)** 25 $m^2$,
+> - **(D)** 32 $m^2$,
+> - **(E)** 36 $m^2$.
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]

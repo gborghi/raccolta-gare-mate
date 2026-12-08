@@ -128,7 +128,7 @@ level: biennio
 > - **(A)** [3(n + 1)]2
 > - **(B)** 3n2 + 1
 > - **(C)** (3n + 1)2
-> - **(D)** 3(n2 + 1)
+> - **(D)** 3($n^2$ + 1)
 > - **(E)** 3(n + 1)2.
 
 **Topic:** [[topic_algebra|Algebra]]
@@ -149,7 +149,7 @@ level: biennio
 > - **(A)** [3(n + 1)]2
 > - **(B)** 3n2 + 1
 > - **(C)** (3n + 1)2
-> - **(D)** 3(n2 + 1)
+> - **(D)** 3($n^2$ + 1)
 > - **(E)** 3(n + 1)2.
 
 
@@ -580,7 +580,7 @@ level: biennio
 >
 > - **(A)** 16
 > - **(B)** 20
-> - **(C)** 25
+> - **(C)** $2^5$
 > - **(D)** 26
 > - **(E)** 27.
 
@@ -604,7 +604,7 @@ level: biennio
 >
 > - **(A)** 16
 > - **(B)** 20
-> - **(C)** 25
+> - **(C)** $2^5$
 > - **(D)** 26
 > - **(E)** 27.
 
@@ -736,11 +736,11 @@ level: biennio
 
 > Quale dei seguenti numeri termina con il maggior numero di zeri?
 >
-> - **(A)** 22 · 33 · 55
-> - **(B)** 23 · 35 · 52
-> - **(C)** 25 · 53 · 32
-> - **(D)** 44 · 56 · 64
-> - **(E)** 46 · 65 · 54.
+> - **(A)** $2^2$ · 33 · $5^5$
+> - **(B)** $2^3$ · 35 · $5^2$
+> - **(C)** $2^5$ · 53 · $3^2$
+> - **(D)** $4^4$ · 56 · $6^4$
+> - **(E)** $4^6$ · 65 · 54.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -759,10 +759,10 @@ level: biennio
 > Which of the following numbers ends with the greatest number of zeros?
 >
 > - **(A)** 22 · 33 · 55
-> - **(B)** 23 · 35 · 52
-> - **(C)** 25 · 53 · 32
-> - **(D)** 44 · 56 · 64
-> - **(E)** 46 · 65 · 54.
+> - **(B)** $2^3$ · 35 · $5^2$
+> - **(C)** $2^5$ · 53 · $3^2$
+> - **(D)** $4^4$ · 56 · $6^4$
+> - **(E)** $4^6$ · 65 · 54.
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]

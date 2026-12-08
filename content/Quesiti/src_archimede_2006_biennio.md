@@ -252,7 +252,7 @@ level: biennio
 
 *Perimetro di un rettangolo con base 3/2 dell'altezza*
 
-> In un rettangolo di area 150 m2 la misura della base è uguale ai 3
+> In un rettangolo di area 150 $m^2$ la misura della base è uguale ai 3
 > 2 di quella dell’altezza. Quanto misura il perimetro del rettangolo?
 >
 > - **(A)** 50 m,

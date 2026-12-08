@@ -223,11 +223,11 @@ level: triennio
 > In un parallelolgramma ABCD, si tracciano i segmenti
 > DE, EF, FG, GH, HB tra i lati AB e CD.
 > Le
-> aree (in m2) dei triangoli DEF, FGH, HBC sono
+> aree (in $m^2$) dei triangoli DEF, FGH, HBC sono
 > quelle indicate in figura.
 > Sapendo che il segmento
 > AE è il doppio di EG, che a sua volta è il doppio di
-> GB, indicare quanti m2 misura l’area del triangolo EFG.
+> GB, indicare quanti $m^2$ misura l’area del triangolo EFG.
 > A
 > B
 > C
@@ -305,7 +305,7 @@ level: triennio
 
 *Grado di un polinomio composto da potenze*
 
-> Che grado ha il polinomio p(x) = (9x5 −x2 +1)10 ·(x7 +8x3 −10)+(x6 −7x+6)7 ?
+> Che grado ha il polinomio p(x) = (9x5 −$x^2$ +1)10 ·($x^7$ +8x3 −10)+($x^6$ −7x+6)7 ?
 >
 > - **(A)** 10
 > - **(B)** 57
@@ -326,7 +326,7 @@ level: triennio
 
 *Degree of a polynomial made of powers*
 
-> What is the degree of the polynomial p(x) = (9x5 −x2 +1)10 ·(x7 +8x3 −10)+(x6 −7x+6)7 ?
+> What is the degree of the polynomial p(x) = (9x5 −x2 +1)10 ·(x7 +8x3 −10)+($x^6$ −7x+6)7 ?
 >
 > - **(A)** 10
 > - **(B)** 57
@@ -821,7 +821,7 @@ level: triennio
 *Area triangolo BCD con D simmetrico rispetto al baricentro*
 
 > Sia ABC un triangolo rettangolo in B, i cui cateti AB e BC misurano, rispettivamente, 8 e 15 m. Indicando con D il simmetrico di A rispetto al baricentro di
-> ABC, quanti m2 misura l’area del triangolo BCD ?
+> ABC, quanti $m^2$ misura l’area del triangolo BCD ?
 >
 > - **(A)** 16
 > - **(B)** 15

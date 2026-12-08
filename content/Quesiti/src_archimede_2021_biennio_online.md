@@ -239,11 +239,11 @@ level: biennio
 
 > Quale tra i seguenti è il quadrato di un numero intero?
 >
-> - **(A)** 334 · 779 · 217
-> - **(B)** 337 · 775 · 2111
-> - **(C)** 334 · 779 · 2116
-> - **(D)** 3316 · 779 · 218
-> - **(E)** 3311 · 7716 · 219
+> - **(A)** $33^4$ · 779 · $21^7$
+> - **(B)** $33^7$ · 775 · $21^{11}$
+> - **(C)** $33^4$ · 779 · $21^{16}$
+> - **(D)** $33^{16}$ · 779 · $21^8$
+> - **(E)** $33^{11}$ · 7716 · 219
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -261,10 +261,10 @@ level: biennio
 > Which of the following is the square of an integer?
 >
 > - **(A)** 334 · 779 · 217
-> - **(B)** 337 · 775 · 2111
-> - **(C)** 334 · 779 · 2116
-> - **(D)** 3316 · 779 · 218
-> - **(E)** 3311 · 7716 · 219
+> - **(B)** $33^7$ · 775 · $21^{11}$
+> - **(C)** $33^4$ · 779 · $21^{16}$
+> - **(D)** $33^{16}$ · 779 · $21^8$
+> - **(E)** $33^{11}$ · 7716 · 219
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]
@@ -423,7 +423,7 @@ level: biennio
 *Lato CD del trapezio con diagonali perpendicolari*
 
 > Nel trapezio ABCD, di basi AB e CD, le diagonali AC e BD sono tra loro perpendicolari. I segmenti AB e BD
-> misurano, nell’ordine, 15 m e 18 m; l’area del triangolo ABD è di 81 m2. Quanti metri misura il lato CD?
+> misurano, nell’ordine, 15 m e 18 m; l’area del triangolo ABD è di 81 $m^2$. Quanti metri misura il lato CD?
 >
 > - **(A)** 35/6
 > - **(B)** 5/4
@@ -532,14 +532,14 @@ level: biennio
 
 *Area del triangolo ottenuto prolungando i lati di DEF*
 
-> L’area del triangolo DEF è di 6 m2. Si prolunga il lato DE di un segmento EE′ = DE; si prolunga il lato EF di
+> L’area del triangolo DEF è di 6 $m^2$. Si prolunga il lato DE di un segmento EE′ = DE; si prolunga il lato EF di
 > un segmento FF ′ = 2 EF; si prolunga il lato FD di un segmento DD′ = 2 FD. Quale sarà l’area di D′E′F ′?
 >
-> - **(A)** 74 m2
-> - **(B)** 78 m2
-> - **(C)** 88 m2
-> - **(D)** 84 m2
-> - **(E)** 80 m2 Giochi di Archimede 2021 - GARA BIENNIO CODICE PROVA 2035 - RISPOSTE ESATTE
+> - **(A)** 74 $m^2$
+> - **(B)** 78 $m^2$
+> - **(C)** 88 $m^2$
+> - **(D)** 84 $m^2$
+> - **(E)** 80 $m^2$ Giochi di Archimede 2021 - GARA BIENNIO CODICE PROVA 2035 - RISPOSTE ESATTE
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]]

@@ -202,13 +202,13 @@ level: 2 livello
 
 *Relazione tra coefficienti se due radici hanno somma zero*
 
-> Sia P(x) = x3 + ax2 + bx + c. Sapendo che la somma di due delle radici del polinomio vale zero,
+> Sia P(x) = $x^3$ + ax2 + bx + c. Sapendo che la somma di due delle radici del polinomio vale zero,
 > quale fra le seguenti relazioni tra i coefficienti di P(x) è sempre vera?
 >
 > - **(A)** abc = 0
 > - **(B)** c = ab
 > - **(C)** c = a + b
-> - **(D)** b2 = ac
+> - **(D)** $b^2$ = ac
 > - **(E)** nessuna delle risposte precedenti è corretta.
 
 **Topic:** [[topic_algebra|Algebra]]
@@ -229,7 +229,7 @@ level: 2 livello
 > - **(A)** abc = 0
 > - **(B)** c = ab
 > - **(C)** c = a + b
-> - **(D)** b2 = ac
+> - **(D)** $b^2$ = ac
 > - **(E)** none of the previous answers is correct.
 
 
@@ -352,10 +352,10 @@ level: 2 livello
 > 2 e taglia lungo la
 > linea tracciata. Quanto vale l’area della falce di luna che ottiene?
 >
-> - **(A)** r2
+> - **(A)** $r^2$
 > - **(B)** √ 2 2 πr2
 > - **(C)** 1 3πr2
-> - **(D)** π 4 + 1 2  r2
+> - **(D)** π 4 + 1 2  $r^2$
 > - **(E)** π 4 + 1  r2
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -381,7 +381,7 @@ level: 2 livello
 > - **(A)** r2
 > - **(B)** √ 2 2 πr2
 > - **(C)** 1 3πr2
-> - **(D)** π 4 + 1 2  r2
+> - **(D)** π 4 + 1 2  $r^2$
 > - **(E)** π 4 + 1  r2
 
 
@@ -592,7 +592,7 @@ level: 2 livello
 
 *Ultime 3 cifre di p(21) dato p(k)=2^k per k da 1 a 20*
 
-> Sia p(x) = x20 + a19x19 + a18x18 + . . . + a1x + a0 un polinomio, con gli ai interi. Sappiamo che, per
+> Sia p(x) = $x^{20}$ + a19x19 + a18x18 + . . . + a1x + a0 un polinomio, con gli ai interi. Sappiamo che, per
 > tutti gli interi k compresi tra 1 e 20, p(k) = 2k. Quali sono le ultime 3 cifre di p(21)?
 
 **Topic:** [[topic_algebra|Algebra]]
@@ -626,8 +626,8 @@ level: 2 livello
 *Per quanti a il sistema simmetrico ha soluzioni intere*
 
 > Se a è un intero positivo minore di 100, per quanti valori di a il sistema
->  x2 = y + a
-> y2 = x + a
+>  $x^2$ = y + a
+> $y^2$ = x + a
 > ha soluzioni
 > intere?
 

@@ -147,8 +147,8 @@ level: triennio
 *chi vince*
 
 > Alberto, Barbara, Carlo e Daria partecipano a un gioco. All’inizio, con un sorteggio,
-> ad ognuno viene assegnato un numero: ad Alberto 2101 + 2121 + 2180, a Barbara
-> 2100 + 2202 + 2400, a Carlo 2101 + 2109, a Daria 2100 + 2108. Poi si svolgono vari
+> ad ognuno viene assegnato un numero: ad Alberto $2^{101}$ + 2121 + $2^{180}$, a Barbara
+> $2^{100}$ + 2202 + $2^{400}$, a Carlo $2^{101}$ + $2^{109}$, a Daria $2^{100}$ + $2^{108}$. Poi si svolgono vari
 > turni: in ogni turno, ciascun giocatore dimezza il proprio numero (se esso è pari),
 > oppure esce dal gioco (se è dispari). Vince chi esce per ultimo dal gioco (può darsi
 > che più giocatori vincano ex aequo). Chi vincerà la sfida?
@@ -447,10 +447,10 @@ level: triennio
 
 *Piu grande fattore primo di 3^12-1*
 
-> Qual è il più grande fattore primo di 312 −1?
+> Qual è il più grande fattore primo di $3^{12}$ −1?
 >
 > - **(A)** 73
-> - **(B)** 36 + 1
+> - **(B)** $3^6$ + 1
 > - **(C)** 107
 > - **(D)** 13
 > - **(E)** 949
@@ -784,7 +784,7 @@ level: triennio
 > cm2 è l’area del quadrilatero ABCD?
 >
 > - **(A)** 27
-> - **(B)** 36
+> - **(B)** $3^6$
 > - **(C)** 24
 > - **(D)** più di 50
 > - **(E)** un valore tra 40 e 50
@@ -805,7 +805,7 @@ level: triennio
 > Of the convex quadrilateral ABCD, the lengths of the sides AB, BC, CD and DA are known; they are, in order, 4, 9, 6 and 11 cm. Letting E and F denote the midpoints of the sides AB and CD, it is also known that the area of the quadrilateral BEDF is 18 cm². How many cm² is the area of the quadrilateral ABCD?
 >
 > - **(A)** 27
-> - **(B)** 36
+> - **(B)** $3^6$
 > - **(C)** 24
 > - **(D)** more than 50
 > - **(E)** a value between 40 and 50
@@ -831,14 +831,14 @@ level: triennio
 > (x + k)
 > .
 > Ad esempio, se fosse n = 5 e k = 2, si avrebbe p(x) = (x + 1)(x + 3)(x + 4)(x + 5).
-> Supponiamo che, per una certa scelta di n e k, il coefficiente di xn−2 nel polinomio
+> Supponiamo che, per una certa scelta di n e k, il coefficiente di $x^n$−2 nel polinomio
 > p(x) sia uguale a 67. Qual è, in tal caso, il valore di n?
 >
 > - **(A)** 68
 > - **(B)** 10
 > - **(C)** 12
 > - **(D)** 11
-> - **(E)** 69 T2 Unione Matematica Italiana PROGETTO OLIMPIADI DI MATEMATICA Ministero dell’Istruzione, dell’Università e della Ricerca Scuola Normale Superiore I Giochi di Archimede - Gara Triennio 23 novembre 2016 • La prova è costituita da 20 problemi. Ogni domanda è seguita da cinque risposte indicate con le lettere (A) , (B) , (C) , (D) , (E) : una sola di queste risposte è corretta, le altre 4 sono errate. • Ogni risposta corretta vale 5 punti, ogni risposta sbagliata vale 0 punti, ogni problema lasciato senza risposta vale 1 punto. • Per ciascuno dei problemi, devi trascrivere la lettera corrispondente alla risposta che ritieni corretta nella griglia riportata qui sotto. Non sono ammesse cancellature o correzioni sulla griglia. Non è consentito l’uso di alcun tipo di calcolatrice o di strumenti di comunicazione. Il tempo che hai a disposizione per svolgere la prova è di 110 minuti. Buon lavoro e buon divertimento! NOME COGNOME classe: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+> - **(E)** 69
 
 **Topic:** [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]

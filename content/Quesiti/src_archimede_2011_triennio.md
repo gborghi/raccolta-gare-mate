@@ -447,7 +447,7 @@ level: triennio
 > - **(B)** 48,
 > - **(C)** 96,
 > - **(D)** 264,
-> - **(E)** 46.
+> - **(E)** $4^6$.
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_colorazione|Colorazione / parita]], [[method_conteggio|Conteggio combinatorio]], [[method_casi_conteggio|Conteggio per casi]]
@@ -468,7 +468,7 @@ level: triennio
 > - **(B)** 48,
 > - **(C)** 96,
 > - **(D)** 264,
-> - **(E)** 46.
+> - **(E)** $4^6$.
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_geometria_solida|Solid geometry]]
@@ -486,7 +486,7 @@ level: triennio
 *Terne primi minori di 100 con p^2+q^2=r*
 
 > Quante terne ordinate (p, q, r), formate da numeri primi minori di 100, verificano
-> p2 + q2 = r? [1 non è un numero primo.]
+> $p^2$ + $q^2$ = r? [1 non è un numero primo.]
 >
 > - **(A)** 2,
 > - **(B)** 4,

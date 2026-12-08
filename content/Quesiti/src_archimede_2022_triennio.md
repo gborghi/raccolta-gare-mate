@@ -25,8 +25,8 @@ level: triennio
 > - **(A)** (n + 2)2
 > - **(B)** (n + 1)2
 > - **(C)** (n + 1)(n + 2)
-> - **(D)** n2 + 2
-> - **(E)** n2 + 9 4
+> - **(D)** $n^2$ + 2
+> - **(E)** $n^2$ + 9 4
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_disuguaglianze|Disuguaglianze]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -49,8 +49,8 @@ level: triennio
 > - **(A)** (n + 2)2
 > - **(B)** (n + 1)2
 > - **(C)** (n + 1)(n + 2)
-> - **(D)** n2 + 2
-> - **(E)** n2 + 9 4
+> - **(D)** $n^2$ + 2
+> - **(E)** $n^2$ + 9 4
 
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_disuguaglianze|Inequalities]]
@@ -202,7 +202,7 @@ level: triennio
 
 *Probabilita di cubetto con due facce dipinte*
 
-> Laura dipinge di blu l’intera superficie di un cubo di legno, poi lo taglia suddividendolo in 63 = 216 cubetti uguali. Mescolando i cubetti ed estraendone uno a
+> Laura dipinge di blu l’intera superficie di un cubo di legno, poi lo taglia suddividendolo in $6^3$ = 216 cubetti uguali. Mescolando i cubetti ed estraendone uno a
 > caso, qual è la probabilità che Laura ne trovi uno che abbia esattamente due facce
 > dipinte di blu?
 >
@@ -640,7 +640,7 @@ level: triennio
 *Stato finale del gioco delle caramelle con invariante*
 
 > Alberto e Barbara hanno due sacchetti, che contengono rispettivamente 2022 e
-> 999 caramelle. In qualsiasi momento, uno dei due può mangiare una caramella dal
+> $9^{99}$ caramelle. In qualsiasi momento, uno dei due può mangiare una caramella dal
 > proprio sacchetto (senza dover rispettare turni o criteri di alternanza), a condizione
 > che, in tal caso, regali un’altra caramella all’altra persona, che la mette nel proprio
 > sacchetto. Dopo un po’ di tempo, nessuno dei due può più mangiare caramelle. Si
@@ -688,7 +688,7 @@ level: triennio
 
 *Numero di k con polinomio avente radice intera positiva*
 
-> Indicare quanti sono i valori k ∈R per i quali il polinomio p(x) = x2 −kx + 36
+> Indicare quanti sono i valori k ∈R per i quali il polinomio p(x) = $x^2$ −kx + 36
 > ha almeno una radice intera positiva che sia minore di 1000.
 >
 > - **(A)** 3
@@ -808,7 +808,7 @@ level: triennio
 > Consideriamo il triangolo A′B′C′, contenuto in
 > ABC, i cui lati sono paralleli a quelli di ABC e
 > si trovano a 2 m di distanza da questi. Quanti
-> m2 misura l’area di A′B′C′?
+> $m^2$ misura l’area di A′B′C′?
 > A
 > B
 > C

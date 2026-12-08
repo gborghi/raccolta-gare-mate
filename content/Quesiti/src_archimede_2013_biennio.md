@@ -115,8 +115,8 @@ level: biennio
 >
 > - **(A)** 1 8
 > - **(B)** 1 7
-> - **(C)** 1 −1 27
-> - **(D)** 35 27
+> - **(C)** 1 −1 $2^7$
+> - **(D)** 35 $2^7$
 > - **(E)** 1 2
 
 **Topic:** [[topic_probabilita|Probabilita e statistica]]
@@ -136,8 +136,8 @@ level: biennio
 >
 > - **(A)** 1 8
 > - **(B)** 1 7
-> - **(C)** 1 −1 27
-> - **(D)** 35 27
+> - **(C)** 1 −1 $2^7$
+> - **(D)** 35 $2^7$
 > - **(E)** 1 2
 
 
@@ -410,7 +410,7 @@ level: biennio
 *Divisori di n^2 se n ha 6 divisori*
 
 > Se n è un numero naturale con 6 divisori interi positivi, quanti divisori interi positivi
-> ha n2? N.B.: tra i divisori di un numero contiamo anche 1 ed il numero stesso.
+> ha $n^2$? N.B.: tra i divisori di un numero contiamo anche 1 ed il numero stesso.
 >
 > - **(A)** 11
 > - **(B)** 12
@@ -596,10 +596,10 @@ level: biennio
 > 6 m. Quanto vale l’area della parte del cerchio non coperta dal
 > triangolo ?
 >
-> - **(A)** ( 3 2π−8 √ 3) m2
-> - **(B)** π 2 m2
+> - **(A)** ( 3 2π−8 √ 3) $m^2$
+> - **(B)** π 2 $m^2$
 > - **(C)** (π−3 √ 3 4 ) m2
-> - **(D)** ( 3 2π−9 √ 3 8 ) m2
+> - **(D)** ( 3 2π−9 √ 3 8 ) $m^2$
 > - **(E)** 3 2π m2
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
@@ -625,9 +625,9 @@ level: biennio
 > triangle?
 >
 > - **(A)** ( 3 2π−8 √ 3) m2
-> - **(B)** π 2 m2
+> - **(B)** π 2 $m^2$
 > - **(C)** (π−3 √ 3 4 ) m2
-> - **(D)** ( 3 2π−9 √ 3 8 ) m2
+> - **(D)** ( 3 2π−9 √ 3 8 ) $m^2$
 > - **(E)** 3 2π m2
 
 
@@ -745,13 +745,13 @@ level: biennio
 
 *Coefficiente di x^199 in (x^2+x+1)^100*
 
-> Qual è il coefficiente di x199 in (x2 + x + 1)100?
+> Qual è il coefficiente di $x^{199}$ in ($x^2$ + x + 1)100?
 >
 > - **(A)** 100
 > - **(B)** 298
 > - **(C)** 4950
 > - **(D)** 5050
-> - **(E)** 992
+> - **(E)** $99^2$
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_conteggio|Conteggio combinatorio]]
@@ -772,7 +772,7 @@ level: biennio
 > - **(B)** 298
 > - **(C)** 4950
 > - **(D)** 5050
-> - **(E)** 992
+> - **(E)** $99^2$
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_algebra|Algebra]]
@@ -795,11 +795,11 @@ level: biennio
 > il lato del quadrato è lungo 2 m e che le punte della stella
 > cadono nei punti medi dei lati del quadrato.
 >
-> - **(A)** 1 m2
-> - **(B)** 2 m2
+> - **(A)** 1 $m^2$
+> - **(B)** 2 $m^2$
 > - **(C)** 1 2 m2
-> - **(D)** π m2
-> - **(E)** 2 √ 2 m2
+> - **(D)** π $m^2$
+> - **(E)** 2 √ 2 $m^2$
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Sfruttamento della simmetria]]
@@ -821,10 +821,10 @@ level: biennio
 > fall at the midpoints of the sides of the square.
 >
 > - **(A)** 1 m2
-> - **(B)** 2 m2
+> - **(B)** 2 $m^2$
 > - **(C)** 1 2 m2
-> - **(D)** π m2
-> - **(E)** 2 √ 2 m2
+> - **(D)** π $m^2$
+> - **(E)** 2 √ 2 $m^2$
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]

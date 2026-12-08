@@ -86,7 +86,7 @@ level: biennio
 *Lato piu lungo cortile triangolo rettangolo isoscele*
 
 > Il cortile della casa di Luigi ha la forma di un triangolo rettangolo isoscele. Sapendo
-> che l’area del cortile è 16 m2, quanto misura il lato più lungo del cortile?
+> che l’area del cortile è 16 $m^2$, quanto misura il lato più lungo del cortile?
 >
 > - **(A)** 2 m
 > - **(B)** 4 m
@@ -132,9 +132,9 @@ level: biennio
 > delimitata dal cerchio inscritto e dal cerchio circoscritto all’esagono.
 >
 > - **(A)** π 2 m2
-> - **(B)** π m2
+> - **(B)** π $m^2$
 > - **(C)** 4π 3 m2
-> - **(D)** 2π m2
+> - **(D)** 2π $m^2$
 > - **(E)** π 9 m2
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -153,9 +153,9 @@ level: biennio
 > A regular hexagon of side 2 m is given. Calculate the area of the circular ring bounded by the inscribed circle and the circumscribed circle of the hexagon.
 >
 > - **(A)** π 2 m2
-> - **(B)** π m2
+> - **(B)** π $m^2$
 > - **(C)** 4π 3 m2
-> - **(D)** 2π m2
+> - **(D)** 2π $m^2$
 > - **(E)** π 9 m2
 
 

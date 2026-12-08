@@ -77,6 +77,7 @@ level: biennio
 **Metodo:** [[method_casework|Analisi per casi]]
 **Abilita:** [[skill_modellizzazione|Modellizzazione / traduzione del testo]], [[skill_casework_accurato|Casework accurato]]
 **Area:** [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** D
 **Fonte:** [apri PDF p.1](https://drive.google.com/file/d/1zc0JYTnNpi8CAPYei6bpOc9FH3jCHObB/view)
 
 
@@ -263,7 +264,7 @@ level: biennio
 > In un parallelolgramma ABCD, si prende il punto E sul
 > lato AB in modo che BE sia il triplo di AE. Si sa che
 > i lati AB e BC misurano, nell’ordine, 19 e 23 m e che
-> l’area del triangolo CDE è di 180 m2. Quanti m2 misura
+> l’area del triangolo CDE è di 180 $m^2$. Quanti $m^2$ misura
 > l’area del triangolo EDA?
 > A
 > B
@@ -493,6 +494,7 @@ level: biennio
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
 **Area:** [[Geometria]]
+**Risposta:** D
 **Fonte:** [apri PDF p.2](https://drive.google.com/file/d/1zc0JYTnNpi8CAPYei6bpOc9FH3jCHObB/view)
 
 
@@ -687,6 +689,7 @@ level: biennio
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]], [[method_casework|Analisi per casi]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_casework_accurato|Casework accurato]]
 **Area:** [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** E
 **Fonte:** [apri PDF p.2](https://drive.google.com/file/d/1zc0JYTnNpi8CAPYei6bpOc9FH3jCHObB/view)
 
 

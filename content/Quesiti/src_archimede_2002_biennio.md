@@ -555,9 +555,9 @@ level: biennio
 *Quali affermazioni su 3^10 cubo dispari quadrato*
 
 > Fra le seguenti affermazioni:
-> (i) 310 è un cubo;
-> (ii) 310 è dispari;
-> (iii) 310 è un quadrato;
+> (i) $3^{10}$ è un cubo;
+> (ii) $3^{10}$ è dispari;
+> (iii) $3^{10}$ è un quadrato;
 > quali sono quelle corrette?
 >
 > - **(A)** Solo (i)

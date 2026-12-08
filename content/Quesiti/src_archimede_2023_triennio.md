@@ -486,11 +486,11 @@ level: triennio
 > di 4, incluso 0, siano tutti segnati di blu e che non ci siano tacche vicine dello stesso
 > colore. In quanti diversi modi Gabriele potrà realizzare la colorazione?
 >
-> - **(A)** 27 · 21505
-> - **(B)** 27 · 25505
-> - **(C)** 27 · 16505
-> - **(D)** 27 · 18505
-> - **(E)** 27 · 36505
+> - **(A)** 27 · $21^{505}$
+> - **(B)** 27 · $25^{505}$
+> - **(C)** 27 · $16^{505}$
+> - **(D)** 27 · $18^{505}$
+> - **(E)** 27 · $36^{505}$
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_ricorsione|Ricorsione]]
@@ -512,10 +512,10 @@ level: triennio
 > colour. In how many different ways can Gabriele carry out the colouring?
 >
 > - **(A)** 27 · 21505
-> - **(B)** 27 · 25505
-> - **(C)** 27 · 16505
-> - **(D)** 27 · 18505
-> - **(E)** 27 · 36505
+> - **(B)** 27 · $25^{505}$
+> - **(C)** 27 · $16^{505}$
+> - **(D)** 27 · $18^{505}$
+> - **(E)** 27 · $36^{505}$
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]]

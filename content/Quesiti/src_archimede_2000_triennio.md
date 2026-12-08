@@ -535,7 +535,7 @@ level: triennio
 
 *Valore di f(x+1)-f(x) per funzione esponenziale 4^x*
 
-> Si ha, per ogni x, f(x) = 4x. Allora f(x + 1) −f(x) vale:
+> Si ha, per ogni x, f(x) = $4^x$. Allora f(x + 1) −f(x) vale:
 >
 > - **(A)** f(x)
 > - **(B)** 2f(x)
@@ -594,11 +594,11 @@ level: triennio
 > a
 > d
 >
-> - **(A)** √ a2 + d2
-> - **(B)** a+ d2 4a
-> - **(C)** a+ 1 2 q a2 + d2 4
-> - **(D)** d+ a2 4d
-> - **(E)** d+ 1 2 q d2 + a2 4 .
+> - **(A)** √ $a^2$ + $d^2$
+> - **(B)** a+ $d^2$ 4a
+> - **(C)** a+ 1 2 q a2 + $d^2$ 4
+> - **(D)** d+ $a^2$ 4d
+> - **(E)** d+ 1 2 q d2 + $a^2$ 4 .
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]]
@@ -620,10 +620,10 @@ level: triennio
 > d
 >
 > - **(A)** √ a2 + d2
-> - **(B)** a+ d2 4a
-> - **(C)** a+ 1 2 q a2 + d2 4
-> - **(D)** d+ a2 4d
-> - **(E)** d+ 1 2 q d2 + a2 4 .
+> - **(B)** a+ $d^2$ 4a
+> - **(C)** a+ 1 2 q a2 + $d^2$ 4
+> - **(D)** d+ $a^2$ 4d
+> - **(E)** d+ 1 2 q d2 + $a^2$ 4 .
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
@@ -640,7 +640,7 @@ level: triennio
 
 *Divisori di 2^48-1 compresi tra 60 e 70*
 
-> Si sa che il numero 248 −1 possiede esattamente due divisori compresi fra 60 e
+> Si sa che il numero $2^{48}$ −1 possiede esattamente due divisori compresi fra 60 e
 > 70. Quali sono?
 >
 > - **(A)** 61 e 63
@@ -685,7 +685,7 @@ level: triennio
 
 *Calcolare c(a+b) date radici di cubica e prodotto ab*
 
-> Siano a, b, c le soluzioni dell’equazione x3 −3x2 −18x + 40 = 0. Sapendo che
+> Siano a, b, c le soluzioni dell’equazione $x^3$ −3x2 −18x + 40 = 0. Sapendo che
 > ab = 10, calcolare c(a + b).
 >
 > - **(A)** −28

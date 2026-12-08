@@ -310,7 +310,7 @@ level: 2 livello
 
 *Seconda cifra del prodotto (10^16+1)...(10+1)*
 
-> Qual è la seconda cifra (partendo da sinistra) del numero (1016+1)(108+1)(104+1)(102+1)(10+1)?
+> Qual è la seconda cifra (partendo da sinistra) del numero ($10^{16}$+1)($10^8$+1)($10^4$+1)($10^2$+1)(10+1)?
 >
 > - **(A)** 0
 > - **(B)** 1
@@ -672,7 +672,7 @@ level: 2 livello
 > 18 m. La sua altezza misura 15 m, e il piede dell’altezza cade nel centro del quadrato. La piramide
 > è orientata in modo che, quando i raggi del sole arrivano da sud inclinati di 45°rispetto al suolo,
 > l’area della parte di terreno su cui essa spande la sua ombra sia la più piccola possibile. Quanto
-> vale quest’area espressa in m2?
+> vale quest’area espressa in $m^2$?
 > (Nota: il terreno coperto dalla base della piramide non va contato come terreno in ombra.)
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_geometria_piana|Geometria piana]]
@@ -713,7 +713,7 @@ level: 2 livello
 
 > ESERCIZIO DIMOSTRATIVO
 > Trovare tutte le terne ordinate di numeri interi positivi (p, q, n) tali che p, q siano primi e
-> p2 + q2 = pqn + 1.
+> $p^2$ + $q^2$ = pqn + 1.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_congruenze|Aritmetica modulare / congruenze]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]

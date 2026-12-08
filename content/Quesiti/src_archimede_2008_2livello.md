@@ -496,7 +496,7 @@ level: 2 livello
 
 *Somma dei reciproci delle radici di equazione reciproca*
 
-> Indicando con x1, x2, x3 e x4 le soluzioni dell’equazione x4 −2x3 −7x2 −2x + 1 = 0, quanto vale
+> Indicando con x1, x2, x3 e x4 le soluzioni dell’equazione $x^4$ −2x3 −7x2 −2x + 1 = 0, quanto vale
 > 1
 > x1
 > + 1
@@ -810,7 +810,7 @@ level: 2 livello
 > ga sono tutti cubi perfetti. Dimostrare che anche a, b, c, d, e, f, g sono cubi perfetti.
 > b) Si hanno sei numeri interi positivi a, b, c, d, e, f tali che i prodotti ab, bc, cd, de, ef, fa sono
 > tutti cubi perfetti. È sempre vero che a, b, c, d, e, f sono tutti cubi perfetti?
-> Nota: si dice cubo perfetto un intero m tale che m = n3 per qualche intero n.
+> Nota: si dice cubo perfetto un intero m tale che m = $n^3$ per qualche intero n.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]], [[method_congruenze|Aritmetica modulare / congruenze]]

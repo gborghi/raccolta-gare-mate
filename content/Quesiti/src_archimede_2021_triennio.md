@@ -159,11 +159,11 @@ level: triennio
 
 > Quale tra i seguenti è il quadrato di un numero intero?
 >
-> - **(A)** 7716 · 149 · 2215
-> - **(B)** 779 · 1416 · 2225
-> - **(C)** 777 · 1417 · 2213
-> - **(D)** 779 · 1416 · 2213
-> - **(E)** 779 · 1412 · 2216
+> - **(A)** $77^{16}$ · 149 · $22^{15}$
+> - **(B)** $77^9$ · 1416 · $22^{25}$
+> - **(C)** $77^7$ · 1417 · $22^{13}$
+> - **(D)** $77^9$ · 1416 · $22^{13}$
+> - **(E)** $77^9$ · 1412 · 2216
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -181,10 +181,10 @@ level: triennio
 > Which of the following is the square of an integer?
 >
 > - **(A)** 7716 · 149 · 2215
-> - **(B)** 779 · 1416 · 2225
-> - **(C)** 777 · 1417 · 2213
-> - **(D)** 779 · 1416 · 2213
-> - **(E)** 779 · 1412 · 2216
+> - **(B)** $77^9$ · 1416 · $22^{25}$
+> - **(C)** $77^7$ · 1417 · $22^{13}$
+> - **(D)** $77^9$ · 1416 · $22^{13}$
+> - **(E)** $77^9$ · 1412 · 2216
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]
@@ -246,7 +246,7 @@ level: triennio
 
 *Interi n con n^6+3n^5 multiplo di 49, somma di due*
 
-> Consideriamo i numeri interi positivi n tali che n6 + 3n5 sia multiplo di 49. Supponendo di aver disposto tali valori
+> Consideriamo i numeri interi positivi n tali che $n^6$ + 3n5 sia multiplo di 49. Supponendo di aver disposto tali valori
 > n in ordine crescente, indicare la somma tra il 4°e il 7°di questi numeri.
 >
 > - **(A)** 77
@@ -443,7 +443,7 @@ level: triennio
 
 *Valori di k con polinomio avente radice doppia dell'altra*
 
-> Consideriamo i valori reali k tali che il polinomio p(x) = x2 −(k + 1)x + (3k + 1) abbia una radice che è doppia
+> Consideriamo i valori reali k tali che il polinomio p(x) = $x^2$ −(k + 1)x + (3k + 1) abbia una radice che è doppia
 > dell’altra. Indicare la somma di tutti questi valori k.
 >
 > - **(A)** 19/2
@@ -593,7 +593,7 @@ level: triennio
 > - **(B)** 8/3
 > - **(C)** non si può stabilire
 > - **(D)** 9/2
-> - **(E)** 18/5 1302 Unione Matematica Italiana PROGETTO OLIMPIADI DI MATEMATICA Ministero dell’Istruzione I Giochi di Archimede - Gara Triennio 2 dicembre 2021  La prova è costituita da 12 problemi. Ogni domanda è seguita da 5 risposte indicate con le lettere (A), (B), (C), (D), (E). Una sola di queste risposte è corretta, le altre 4 sono errate.  Ciascuna risposta corretta vale 5 punti, ciascuna risposta errata vale 0 punti. Per ogni risposta lasciata in bianco oppure illeggibile verrà assegnato 1 punto.  Per ognuno dei problemi, occorre trascrivere la lettera corrispondente alla risposta ritenuta corretta nella griglia riportata qui sotto. Non sono ammesse cancellature o correzioni sulla griglia. Non è permesso l’uso di alcun tipo di calcolatrice o di qualsiasi strumento di comunicazione durante la prova. Il tempo che hai a disposizione è di 60 minuti. Buon lavoro e buon divertimento! NOME COGNOME CLASSE data di nascita: indirizzo mail: RISPOSTE AI PROBLEMI: 1 2 3 4 5 6 7 8 9 10 11 12 I Giochi di Archimede 2021 GARA TRIENNIO – – CODICE PROVA: 1302
+> - **(E)** 18/5
 
 **Topic:** [[topic_funzionali|Equazioni funzionali / successioni]]
 **Metodo:** [[method_simmetria|Sfruttamento della simmetria]]

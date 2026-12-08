@@ -254,7 +254,7 @@ level: 2 livello
 
 *Minimo di |x|+2|y| con x^2+4y^2=1*
 
-> Siano x e y numeri reali tali che si abbia x2 + 4y2 = 1; quanto vale come minimo |x| + 2|y|?
+> Siano x e y numeri reali tali che si abbia $x^2$ + 4y2 = 1; quanto vale come minimo |x| + 2|y|?
 >
 > - **(A)** 1 2
 > - **(B)** 1
@@ -389,7 +389,7 @@ level: 2 livello
 
 *Polinomio con p(5n-1)=5^(5n)-1, calcolare p(3)*
 
-> Sapendo che il polinomio p è tale che, per ogni intero n, p(5n −1) = 55n −1, quanto varrà p(3)?
+> Sapendo che il polinomio p è tale che, per ogni intero n, p($5^n$ −1) = $5^5$n −1, quanto varrà p(3)?
 >
 > - **(A)** 1023
 > - **(B)** 999
@@ -524,7 +524,7 @@ level: 2 livello
 
 *Coppie intere ordinate con xy=4(y^2+x)*
 
-> Quante sono le coppie di interi ordinate (x, y) tali che xy = 4(y2 + x)?
+> Quante sono le coppie di interi ordinate (x, y) tali che xy = 4($y^2$ + x)?
 >
 > - **(A)** 0
 > - **(B)** 1

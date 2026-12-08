@@ -408,7 +408,7 @@ level: 2 livello
 
 > Marcella, giocando, trova per puro caso due polinomi p(x) e q(x), non costanti e a coefficienti
 > interi, verificanti la relazione:
-> p(q(x + 1)) = p(x3)q(x + 1)5 .
+> p(q(x + 1)) = p($x^3$)q(x + 1)5 .
 > Che cosa possiamo affermare con certezza dei due polinomi trovati da Marcella?
 >
 > - **(A)** Il coefficiente direttore di p(x)q(x) è positivo

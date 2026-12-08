@@ -578,7 +578,7 @@ level: 2 livello
 
 *Massimo numero di fattori interi di x^16 + x*
 
-> Francesco vuole scrivere il polinomio x16 + x come prodotto di più polinomi a coefficienti interi,
+> Francesco vuole scrivere il polinomio $x^{16}$ + x come prodotto di più polinomi a coefficienti interi,
 > ognuno di grado almeno 1. Quanti fattori potrà¨ı¿1
 > 2 ottenere al massimo?
 >
@@ -625,7 +625,7 @@ level: 2 livello
 
 *Massimo k con k^2 che divide n!/(n-6)! per ogni n>6*
 
-> Determinare il massimo intero positivo k tale che k2 divide
+> Determinare il massimo intero positivo k tale che $k^2$ divide
 > n!
 > (n −6)! per ogni n > 6.
 
@@ -661,9 +661,9 @@ level: 2 livello
 
 *Prime tre cifre decimali della somma di potenze di x*
 
-> Sia x la più piccola delle due soluzioni dell’equazione x2 −4x + 2 = 0. Quali sono le prime tre cifre
+> Sia x la più piccola delle due soluzioni dell’equazione $x^2$ −4x + 2 = 0. Quali sono le prime tre cifre
 > dopo la virgola nella scrittura (in base 10) del numero
-> x + x2 + x3 + · · + x2009?
+> x + $x^2$ + x3 + · · + x2009?
 
 **Topic:** [[topic_algebra|Algebra]]
 **Metodo:** [[method_telescoping|Somme telescopiche]]
@@ -697,7 +697,7 @@ level: 2 livello
 
 > ESERCIZIO DIMOSTRATIVO
 > a) Qual è il minimo intero positivo c tale che esista almeno una coppia (a, b) di interi positivi
-> distinti tali che 2c2 = a2 + b2?
+> distinti tali che 2c2 = a2 + $b^2$?
 > b) Dimostrare che esistono infinite terne (a, b, c) di interi positivi distinti tali che 2c2 = a2 + b2.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -809,7 +809,7 @@ level: 2 livello
 
 > ESERCIZIO DIMOSTRATIVO
 > Determinare tutti gli interi positivi m per i quali sia 2 · 5m + 10
-> 3m + 1
+> $3^m$ + 1
 > che 9m + 1
 > 5m + 5 sono interi.
 

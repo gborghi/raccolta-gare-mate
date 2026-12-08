@@ -294,12 +294,12 @@ level: triennio
 
 *Terne interi 0-100 con identita tra quadrati*
 
-> Quante terne distinte (x, y, z), formate da numeri interi compresi tra 0 e 100 (estremi inclusi), soddisfano (x −y)2 + (y + z)2 = (x + y)2 + (y −z)2?
+> Quante terne distinte (x, y, z), formate da numeri interi compresi tra 0 e 100 (estremi inclusi), soddisfano (x − y)^2 + (y + z)^2 = (x + y)^2 + (y − z)^2?
 >
 > - **(A)** 101 · 201,
-> - **(B)** 106,
-> - **(C)** 1012,
-> - **(D)** 104,
+> - **(B)** $10^6$,
+> - **(C)** $101^2$,
+> - **(D)** $10^4$,
 > - **(E)** 51 · 301.
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_combinatoria|Combinatoria]]
@@ -315,12 +315,12 @@ level: triennio
 
 *Triples of integers 0–100 with an identity between squares*
 
-> How many distinct triples (x, y, z), formed by integers between 0 and 100 inclusive, satisfy (x −y)2 + (y + z)2 = (x + y)2 + (y −z)2?
+> How many distinct triples (x, y, z), formed by integers between 0 and 100 inclusive, satisfy (x − y)^2 + (y + z)^2 = (x + y)^2 + (y − z)^2?
 >
 > - **(A)** 101 · 201,
-> - **(B)** 106,
-> - **(C)** 1012,
-> - **(D)** 104,
+> - **(B)** $10^6$,
+> - **(C)** $101^2$,
+> - **(D)** $10^4$,
 > - **(E)** 51 · 301.
 
 
@@ -345,10 +345,10 @@ level: triennio
 > DAF sono equilateri. Quanto vale l’area di
 > EFGH?
 >
-> - **(A)** 1 6 m2,
-> - **(B)** 1 4 m2,
-> - **(C)** (2 − √ 3) m2,
-> - **(D)** (3 √ 3 −5) m2,
+> - **(A)** 1 6 $m^2$,
+> - **(B)** 1 4 $m^2$,
+> - **(C)** (2 − √ 3) $m^2$,
+> - **(D)** (3 √ 3 −5) $m^2$,
 > - **(E)** 1 3 m2.
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -372,9 +372,9 @@ level: triennio
 > EFGH?
 >
 > - **(A)** 1 6 m2,
-> - **(B)** 1 4 m2,
-> - **(C)** (2 − √ 3) m2,
-> - **(D)** (3 √ 3 −5) m2,
+> - **(B)** 1 4 $m^2$,
+> - **(C)** (2 − √ 3) $m^2$,
+> - **(D)** (3 √ 3 −5) $m^2$,
 > - **(E)** 1 3 m2.
 
 
@@ -489,11 +489,11 @@ level: triennio
 > Valeria deve scegliere la combinazione della sua cassaforte, che deve essere un numero di cinque cifre, tutte diverse da zero, divisibile per tre, e tale che delle prime
 > quattro cifre (da sinistra) due siano pari e due dispari. Quante possibilità ha?
 >
-> - **(A)** 25 · 52,
-> - **(B)** 25 · 52 · 32,
-> - **(C)** 22 · 53 · 32,
-> - **(D)** 52 · 34,
-> - **(E)** 210 · 5 · 3.
+> - **(A)** $2^5$ · $5^2$,
+> - **(B)** $2^5$ · 52 · $3^2$,
+> - **(C)** $2^2$ · 53 · $3^2$,
+> - **(D)** $5^2$ · $3^4$,
+> - **(E)** $2^{10}$ · 5 · 3.
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_conteggio|Conteggio combinatorio]], [[method_congruenze|Aritmetica modulare / congruenze]], [[method_casi_conteggio|Conteggio per casi]]
@@ -511,10 +511,10 @@ level: triennio
 > Valeria must choose the combination of her safe, which must be a five-digit number, all of whose digits are different from zero, divisible by three, and such that of the first four digits (from left) two are even and two are odd. How many possibilities does she have?
 >
 > - **(A)** 25 · 52,
-> - **(B)** 25 · 52 · 32,
-> - **(C)** 22 · 53 · 32,
-> - **(D)** 52 · 34,
-> - **(E)** 210 · 5 · 3.
+> - **(B)** $2^5$ · 52 · $3^2$,
+> - **(C)** $2^2$ · 53 · $3^2$,
+> - **(D)** $5^2$ · $3^4$,
+> - **(E)** $2^{10}$ · 5 · 3.
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_aritmetica|Arithmetic / Number theory]]
@@ -696,15 +696,15 @@ level: triennio
 
 *Volume cono tagliato a un quarto dell'altezza*
 
-> Un cono circolare retto ha volume 1 m3. Si taglia il cono parallelamente alla base,
+> Un cono circolare retto ha volume 1 $m^3$. Si taglia il cono parallelamente alla base,
 > a una distanza dal vertice pari a un quarto dell’altezza del cono. Si ottiene così un
 > nuovo cono; qual è il suo volume?
 >
-> - **(A)** 1 64 m3,
-> - **(B)** 3 64 m3,
-> - **(C)** 27 64 m3,
-> - **(D)** 48 64 m3,
-> - **(E)** 63 64 m3.
+> - **(A)** 1 64 $m^3$,
+> - **(B)** 3 64 $m^3$,
+> - **(C)** 27 64 $m^3$,
+> - **(D)** 48 64 $m^3$,
+> - **(E)** 63 64 $m^3$.
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
@@ -721,10 +721,10 @@ level: triennio
 > A right circular cone has volume 1 m3. The cone is cut parallel to the base, at a distance from the vertex equal to one quarter of the height of the cone. This produces a new cone; what is its volume?
 >
 > - **(A)** 1 64 m3,
-> - **(B)** 3 64 m3,
-> - **(C)** 27 64 m3,
-> - **(D)** 48 64 m3,
-> - **(E)** 63 64 m3.
+> - **(B)** 3 64 $m^3$,
+> - **(C)** 27 64 $m^3$,
+> - **(D)** 48 64 $m^3$,
+> - **(E)** 63 64 $m^3$.
 
 
 **Topic:** [[topic_geometria_solida|Solid geometry]]

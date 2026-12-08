@@ -169,7 +169,7 @@ level: 2 livello
 
 *Quanti primi della forma n^(n+1) + 1*
 
-> Quanti sono i numeri primi che possono essere espressi nella forma nn+1 + 1, con n intero positivo?
+> Quanti sono i numeri primi che possono essere espressi nella forma $n^n$+1 + 1, con n intero positivo?
 >
 > - **(A)** 0
 > - **(B)** 1
@@ -323,7 +323,7 @@ level: 2 livello
 
 *Numero soluzioni reali distinte del polinomio di grado 6*
 
-> Quante sono le soluzioni reali distinte dell’equazione x6 + 2x5 + 2x4 + 2x3 + 2x2 + 2x + 1 = 0 ?
+> Quante sono le soluzioni reali distinte dell’equazione $x^6$ + 2x5 + 2x4 + 2x3 + 2x2 + 2x + 1 = 0 ?
 >
 > - **(A)** 0
 > - **(B)** 1
@@ -462,7 +462,7 @@ level: 2 livello
 
 *Somma delle seste potenze delle soluzioni dell'equazione*
 
-> Quanto vale la somma delle seste potenze delle soluzioni dell’equazione x6 −16x4 + 16x2 −1 = 0 ?
+> Quanto vale la somma delle seste potenze delle soluzioni dell’equazione $x^6$ −16x4 + 16x2 −1 = 0 ?
 >
 > - **(A)** 6375
 > - **(B)** 6482
@@ -506,7 +506,7 @@ level: 2 livello
 
 *Coppie (x,y) con x^2-y^2 multiplo di 2011 e 2011 divisori*
 
-> x e y sono due interi positivi tali che x2 −y2 è positivo, multiplo di 2011 e ha esattamente 2011
+> x e y sono due interi positivi tali che $x^2$ −y2 è positivo, multiplo di 2011 e ha esattamente 2011
 > divisori positivi. Quante sono le coppie ordinate (x, y) che verificano tali condizioni?
 > Nota: 2011 è un numero primo
 >
@@ -638,7 +638,7 @@ level: 2 livello
 *Coppie intere (x,y) che verificano l'equazione quartica*
 
 > Quante sono le coppie ordinate (x, y) di interi relativi che verificano l’equazione
-> y4 −8y2 + 7 = 8x2 −2x2y2 −x4 ?
+> $y^4$ −8y2 + 7 = 8x2 −2x2y2 −x4 ?
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]

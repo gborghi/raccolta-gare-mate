@@ -200,7 +200,7 @@ level: triennio
 
 *Massimo n con 24^n divisore di 60^100*
 
-> Indicare il massimo numero intero n tale che 24n sia un divisore di 60100.
+> Indicare il massimo numero intero n tale che $24^n$ sia un divisore di $60^{100}$.
 >
 > - **(A)** 73
 > - **(B)** 76
@@ -511,7 +511,7 @@ level: triennio
 
 *Primi p con x^2-(43-p)x+5p a radici intere positive*
 
-> Determinare tutti i numeri primi p tali che il polinomio P(x) = x2 −(43 −p)x + 5p abbia due radici intere positive.
+> Determinare tutti i numeri primi p tali che il polinomio P(x) = $x^2$ −(43 −p)x + 5p abbia due radici intere positive.
 > Indicare come risposta la somma dei suddetti numeri p.
 >
 > - **(A)** 20

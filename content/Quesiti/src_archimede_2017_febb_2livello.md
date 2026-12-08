@@ -115,10 +115,10 @@ level: 2 livello
 > b = a + 6, c = b + 6, d = c + 6 e e = d + 6). Quali delle seguenti affermazioni è falsa?
 >
 > - **(A)** a + b + c + d + e è multiplo di 5.
-> - **(B)** abcde > 104.
+> - **(B)** abcde > $10^4$.
 > - **(C)** a + b + c + d + e è multiplo di 29.
 > - **(D)** abcde è multiplo di 29.
-> - **(E)** L’unico quadrato perfetto che divide abcde è 1. Nota. Si ricorda che un intero n è detto quadrato perfetto se esiste un intero a tale che n = a2.
+> - **(E)** L’unico quadrato perfetto che divide abcde è 1. Nota. Si ricorda che un intero n è detto quadrato perfetto se esiste un intero a tale che n = $a^2$.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_congruenze|Aritmetica modulare / congruenze]], [[method_casework|Analisi per casi]]
@@ -209,9 +209,9 @@ level: 2 livello
 >
 > - **(A)** 0
 > - **(B)** 1
-> - **(C)** 221
-> - **(D)** 321
-> - **(E)** 421
+> - **(C)** $2^{21}$
+> - **(D)** $3^{21}$
+> - **(E)** $4^{21}$
 
 **Topic:** [[topic_algebra|Algebra]]
 **Metodo:** [[method_simmetria|Sfruttamento della simmetria]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -230,9 +230,9 @@ level: 2 livello
 >
 > - **(A)** 0
 > - **(B)** 1
-> - **(C)** 221
-> - **(D)** 321
-> - **(E)** 421
+> - **(C)** $2^{21}$
+> - **(D)** $3^{21}$
+> - **(E)** $4^{21}$
 
 
 **Topic:** [[topic_algebra|Algebra]]
@@ -391,8 +391,8 @@ level: 2 livello
 
 *Coppie reali (x,y) con x+y^2=y^3 e y+x^2=x^3*
 
-> Quante sono le coppie di numeri reali (x,y) che soddisfano entrambe le equazioni x + y2 = y3 e
-> y + x2 = x3?
+> Quante sono le coppie di numeri reali (x,y) che soddisfano entrambe le equazioni x + $y^2$ = $y^3$ e
+> y + $x^2$ = $x^3$?
 >
 > - **(A)** 1
 > - **(B)** 3
@@ -532,8 +532,8 @@ level: 2 livello
 
 *Cifra iniziale di 5^n sapendo che 2^n inizia con 7*
 
-> Sia n un intero positivo tale che la rappresentazione decimale di 2n inizia con la cifra 7 (ovvero
-> la cifra non nulla più a sinistra è 7). Con che cifra inizia la rappresentazione decimale di 5n?
+> Sia n un intero positivo tale che la rappresentazione decimale di $2^n$ inizia con la cifra 7 (ovvero
+> la cifra non nulla più a sinistra è 7). Con che cifra inizia la rappresentazione decimale di $5^n$?
 >
 > - **(A)** 1
 > - **(B)** 2
@@ -661,12 +661,12 @@ level: 2 livello
 *Infinite terne (x,y,z) con x^2+y^2+z^2 quadrato, anche con MCD 1*
 
 > ESERCIZIO DIMOSTRATIVO
-> (a) Dimostrare che esistono infinite terne (x,y,z) di interi positivi tali che x2 + y2 + z2 sia un
+> (a) Dimostrare che esistono infinite terne (x,y,z) di interi positivi tali che $x^2$ + y2 + $z^2$ sia un
 > quadrato perfetto.
-> (b) Dimostrare che esistono infinite terne (x,y,z) di interi positivi tali che x2 + y2 + z2 sia un
+> (b) Dimostrare che esistono infinite terne (x,y,z) di interi positivi tali che $x^2$ + y2 + $z^2$ sia un
 > quadrato perfetto e con la proprietà che il massimo comun divisore dei tre numeri (x,y,z)
 > sia 1.
-> Nota. Si ricorda che un intero n è detto quadrato perfetto se esiste un intero a tale che n = a2.
+> Nota. Si ricorda che un intero n è detto quadrato perfetto se esiste un intero a tale che n = $a^2$.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_induzione|Induzione]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]

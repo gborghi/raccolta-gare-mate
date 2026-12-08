@@ -17,7 +17,7 @@ level: biennio
 
 *Divisore di 3^5·4^4·5^3 tra opzioni date*
 
-> Quale dei seguenti numeri è un divisore di 35 · 44 · 53?
+> Quale dei seguenti numeri è un divisore di $3^5$ · 44 · $5^3$?
 >
 > - **(A)** 42,
 > - **(B)** 45,
@@ -452,7 +452,7 @@ level: biennio
 *Quadrati perfetti che dividono 1600*
 
 > Quanti quadrati perfetti dividono 1600? [Un quadrato perfetto è un numero del
-> tipo n2, con n numero naturale. 1, 4, 9, 16, sono esempi di quadrati perfetti.]
+> tipo $n^2$, con n numero naturale. 1, 4, 9, 16, sono esempi di quadrati perfetti.]
 >
 > - **(A)** 2,
 > - **(B)** 4,
@@ -554,11 +554,11 @@ level: biennio
 > senza passare più di una volta da nessun punto eccettuato
 > il vertice comune ai tre triangoli?
 >
-> - **(A)** 24 3,
-> - **(B)** 23 3,
-> - **(C)** 24,
-> - **(D)** 22 33,
-> - **(E)** 33. P
+> - **(A)** $2^4$ 3,
+> - **(B)** $2^3$ 3,
+> - **(C)** $2^4$,
+> - **(D)** $2^2$ 33,
+> - **(E)** $3^3$. P
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_grafi|Teoria dei grafi]], [[method_conteggio|Conteggio combinatorio]]
@@ -582,9 +582,9 @@ level: biennio
 >
 > - **(A)** 24 3,
 > - **(B)** 23 3,
-> - **(C)** 24,
-> - **(D)** 22 33,
-> - **(E)** 33. P
+> - **(C)** $2^4$,
+> - **(D)** $2^2$ 33,
+> - **(E)** $3^3$. P
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]]
@@ -625,11 +625,11 @@ level: biennio
 > rispetto al vertice A, qual è l’area della superficie coperta
 > dal rombo nella rotazione?
 >
-> - **(A)** π 2 m2,
-> - **(B)** 1 m2,
-> - **(C)** π m2,
-> - **(D)** π 3 m2,
-> - **(E)** 2 m2.
+> - **(A)** π 2 $m^2$,
+> - **(B)** 1 $m^2$,
+> - **(C)** π $m^2$,
+> - **(D)** π 3 $m^2$,
+> - **(E)** 2 $m^2$.
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Sfruttamento della simmetria]]
@@ -718,7 +718,7 @@ level: biennio
 
 > La professoressa di Italiano entra in una classe di 24 studenti, tutti presenti, per
 > un’ora di interrogazione. Decide di interrogare gli studenti a cui corrisponde sul
-> registro un numero n che sia primo e tale che anche n3 + 3 sia primo. Quanti
+> registro un numero n che sia primo e tale che anche $n^3$ + 3 sia primo. Quanti
 > studenti interroga?
 >
 > - **(A)** Uno,
@@ -810,7 +810,7 @@ level: biennio
 
 *Ordine tra a, b e 1 data disuguaglianza cubica*
 
-> a e b sono due numeri maggiori o uguali a zero. Sappiamo che: a3 + a < b −b3.
+> a e b sono due numeri maggiori o uguali a zero. Sappiamo che: $a^3$ + a < b −$b^3$.
 > Qual è l’ordine corretto tra i tre numeri a, b e 1?
 >
 > - **(A)** b < a < 1,
@@ -862,11 +862,11 @@ level: biennio
 > due sono maiuscole e due sono minuscole. Quante password diverse deve provare
 > Carla, al massimo, per accendere il computer?
 >
-> - **(A)** 3 · 54,
-> - **(B)** 55,
-> - **(C)** 6 · 54,
-> - **(D)** 56,
-> - **(E)** 3 · 56.
+> - **(A)** 3 · $5^4$,
+> - **(B)** $5^5$,
+> - **(C)** 6 · $5^4$,
+> - **(D)** $5^6$,
+> - **(E)** 3 · $5^6$.
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio combinatorio]]
@@ -885,10 +885,10 @@ level: biennio
 > Carla has forgotten the password for turning on her brand-new computer! She remembers, however, that it is a sequence of 4 vowels, not necessarily distinct, of which two are upper-case and two are lower-case. At most, how many different passwords must Carla try to turn on the computer?
 >
 > - **(A)** 3 · 54,
-> - **(B)** 55,
-> - **(C)** 6 · 54,
-> - **(D)** 56,
-> - **(E)** 3 · 56.
+> - **(B)** $5^5$,
+> - **(C)** 6 · $5^4$,
+> - **(D)** $5^6$,
+> - **(E)** 3 · $5^6$.
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]]

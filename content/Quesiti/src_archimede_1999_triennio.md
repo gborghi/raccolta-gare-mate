@@ -88,11 +88,11 @@ level: triennio
 > Siano x e y due numeri reali tali che x > y. Quali delle seguenti disuguaglianze
 > è sempre verificata?
 >
-> - **(A)** x2 > xy
-> - **(B)** x2 > y2
+> - **(A)** $x^2$ > xy
+> - **(B)** $x^2$ > $y^2$
 > - **(C)** x/y > 1
-> - **(D)** x3 > y3
-> - **(E)** x4 > y4.
+> - **(D)** $x^3$ > $y^3$
+> - **(E)** $x^4$ > y4.
 
 **Topic:** [[topic_disuguaglianze|Disuguaglianze]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_disuguaglianze|Disuguaglianze classiche]], [[method_casework|Analisi per casi]]
@@ -111,10 +111,10 @@ level: triennio
 > is always true?
 >
 > - **(A)** x2 > xy
-> - **(B)** x2 > y2
+> - **(B)** $x^2$ > $y^2$
 > - **(C)** x/y > 1
-> - **(D)** x3 > y3
-> - **(E)** x4 > y4.
+> - **(D)** $x^3$ > $y^3$
+> - **(E)** $x^4$ > y4.
 
 
 **Topic:** [[topic_disuguaglianze|Inequalities]], [[topic_algebra|Algebra]]
@@ -406,7 +406,7 @@ level: triennio
 
 *Quante radici reali di una equazione esponenziale*
 
-> Quante radici reali possiede l’equazione 9 −2x = 23−x?
+> Quante radici reali possiede l’equazione 9 −$2^x$ = $2^3$−x?
 >
 > - **(A)** Due
 > - **(B)** più di due, ma un numero finito

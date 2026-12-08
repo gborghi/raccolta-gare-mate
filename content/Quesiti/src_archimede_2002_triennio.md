@@ -112,7 +112,7 @@ level: triennio
 > - **(B)** 8 2 3
 > - **(C)** √0, 49
 > - **(D)** 1000,5
-> - **(E)** 10000,1.
+> - **(E)** $1000^0$,1.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_lettura_attenta|Lettura attenta del testo]]
@@ -132,7 +132,7 @@ level: triennio
 > - **(B)** 8 2 3
 > - **(C)** √0, 49
 > - **(D)** 1000,5
-> - **(E)** 10000,1.
+> - **(E)** $1000^0$,1.
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]

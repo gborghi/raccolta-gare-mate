@@ -17,7 +17,7 @@ level: triennio
 
 *Interi n con n^3+2n^2+n quadrato perfetto*
 
-> Quanti sono i numeri interi positivi n tali che n3+2n2+n sia un quadrato perfetto?
+> Quanti sono i numeri interi positivi n tali che $n^3$+2n2+n sia un quadrato perfetto?
 >
 > - **(A)** Nessuno,
 > - **(B)** almeno 1, ma non più di 4,
@@ -195,7 +195,7 @@ level: triennio
 *Valori di a con 2a^4-4ab+b^2+2=0*
 
 > a e b sono due numeri reali tali che
-> 2a4 −4ab + b2 + 2 = 0 .
+> 2a4 −4ab + $b^2$ + 2 = 0 .
 > Quanti valori distinti può assumere a?
 >
 > - **(A)** 1,
@@ -644,7 +644,7 @@ level: triennio
 
 *Ipotenusa del triangolo rettangolo di perimetro minimo*
 
-> Tra i triangoli rettangoli di area 6 m2 quello di perimetro minimo ha l’ipotenusa di
+> Tra i triangoli rettangoli di area 6 $m^2$ quello di perimetro minimo ha l’ipotenusa di
 > lunghezza
 >
 > - **(A)** 3 m,
@@ -694,11 +694,11 @@ level: triennio
 > ad una B (andando da sinistra verso destra) sia una M? (Quindi, ad esempio,
 > ABEB deve essere contata ma OBAM no).
 >
-> - **(A)** 43 · 5,
-> - **(B)** 42 · 52,
-> - **(C)** 4 · 53,
-> - **(D)** 29,
-> - **(E)** 54.
+> - **(A)** $4^3$ · 5,
+> - **(B)** $4^2$ · $5^2$,
+> - **(C)** 4 · $5^3$,
+> - **(D)** $2^9$,
+> - **(E)** $5^4$.
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio combinatorio]], [[method_casi_conteggio|Conteggio per casi]]
@@ -718,10 +718,10 @@ level: triennio
 > from left to right) is an M? (So, for example, ABEB must be counted but OBAM no).
 >
 > - **(A)** 43 · 5,
-> - **(B)** 42 · 52,
-> - **(C)** 4 · 53,
-> - **(D)** 29,
-> - **(E)** 54.
+> - **(B)** $4^2$ · $5^2$,
+> - **(C)** 4 · $5^3$,
+> - **(D)** $2^9$,
+> - **(E)** $5^4$.
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]]

@@ -252,11 +252,11 @@ level: triennio
 
 > Quanto vale il quadrato del quadrato del quadrato di 8?
 >
-> - **(A)** 28
-> - **(B)** 84
-> - **(C)** 86
-> - **(D)** 88
-> - **(E)** 264.
+> - **(A)** $2^8$
+> - **(B)** $8^4$
+> - **(C)** $8^6$
+> - **(D)** $8^8$
+> - **(E)** $2^{64}$.
 
 **Topic:** [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -275,9 +275,9 @@ level: triennio
 >
 > - **(A)** 28
 > - **(B)** 84
-> - **(C)** 86
-> - **(D)** 88
-> - **(E)** 264.
+> - **(C)** $8^6$
+> - **(D)** $8^8$
+> - **(E)** $2^{64}$.
 
 
 **Topic:** [[topic_algebra|Algebra]]
@@ -477,7 +477,7 @@ level: triennio
 
 *Cifra delle unita di una somma di quadrati*
 
-> Qual è la cifra delle unità di 12 + 22 + 32 + . . . + 19962?
+> Qual è la cifra delle unità di $1^2$ + 22 + 32 + . . . + $1996^2$?
 >
 > - **(A)** 1
 > - **(B)** 2
@@ -528,7 +528,7 @@ level: triennio
 > - **(B)** π 2
 > - **(C)** 2
 > - **(D)** √ 2
-> - **(E)** 4 −π.      x2 + y2 ≤1 (x −1)2 + (y −1)2 ≥1 (x + 1)2 + (y + 1)2 ≥1
+> - **(E)** 4 −π.      $x^2$ + $y^2$ ≤1 (x −1)2 + (y −1)2 ≥1 (x + 1)2 + (y + 1)2 ≥1
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]]
@@ -549,7 +549,7 @@ level: triennio
 > - **(B)** π 2
 > - **(C)** 2
 > - **(D)** √ 2
-> - **(E)** 4 −π.      x2 + y2 ≤1 (x −1)2 + (y −1)2 ≥1 (x + 1)2 + (y + 1)2 ≥1
+> - **(E)** 4 −π.      $x^2$ + $y^2$ ≤1 (x −1)2 + (y −1)2 ≥1 (x + 1)2 + (y + 1)2 ≥1
 
 
 **Topic:** [[topic_geometria_analitica|Analytic geometry]], [[topic_geometria_piana|Plane geometry]]
@@ -618,10 +618,10 @@ level: triennio
 > cui diagonali sono lunghe l e formano un angolo di 30°con la base del rettangolo.
 > Il volume del cilindro è
 >
-> - **(A)** 1 16 l3 π
+> - **(A)** 1 16 $l^3$ π
 > - **(B)** 3 8l3
 > - **(C)** 3 4l3
-> - **(D)** 3 32 l3 π
+> - **(D)** 3 32 $l^3$ π
 > - **(E)** le risposte precedenti sono tutte sbagliate.
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_trigonometria|Trigonometria]]
@@ -642,7 +642,7 @@ level: triennio
 > - **(A)** 1 16 l3 π
 > - **(B)** 3 8l3
 > - **(C)** 3 4l3
-> - **(D)** 3 32 l3 π
+> - **(D)** 3 32 $l^3$ π
 > - **(E)** all of the previous answers are wrong.
 
 
@@ -712,9 +712,9 @@ level: triennio
 >
 > - **(A)** n(n + 1) 2 2
 > - **(B)** n + n(n + 1)2 2
-> - **(C)** n3+n2+n+1
+> - **(C)** $n^3$+$n^2$+n+1
 > - **(D)** n(2n−1)(n+1)
-> - **(E)** n3. 1 2 3 · · n 2 3 4 · · n + 1 3 4 5 · · n + 2 · · · · · · · · n n + 1 n + 2 · · 2n −1
+> - **(E)** $n^3$. 1 2 3 · · n 2 3 4 · · n + 1 3 4 5 · · n + 2 · · · · · · · · n n + 1 n + 2 · · 2n −1
 
 **Topic:** [[topic_algebra|Algebra]]
 **Metodo:** [[method_conteggio|Conteggio combinatorio]]
@@ -734,9 +734,9 @@ level: triennio
 >
 > - **(A)** n(n + 1) 2 2
 > - **(B)** n + n(n + 1)2 2
-> - **(C)** n3+n2+n+1
+> - **(C)** $n^3$+$n^2$+n+1
 > - **(D)** n(2n−1)(n+1)
-> - **(E)** n3. 1 2 3 · · n 2 3 4 · · n + 1 3 4 5 · · n + 2 · · · · · · · · n n + 1 n + 2 · · 2n −1
+> - **(E)** $n^3$. 1 2 3 · · n 2 3 4 · · n + 1 3 4 5 · · n + 2 · · · · · · · · n n + 1 n + 2 · · 2n −1
 
 
 **Topic:** [[topic_algebra|Algebra]]

@@ -25,7 +25,7 @@ level: 2 livello
 > di un foglio contemporaneo misura 1, quanto è lungo l’altro lato?
 >
 > - **(A)** √ 2020
-> - **(B)** 20203/2
+> - **(B)** $2020^3$/2
 > - **(C)** 2021 2
 > - **(D)** 2020
 > - **(E)** Nessuna delle precedenti
@@ -45,7 +45,7 @@ level: 2 livello
 > If an A4 sheet is cut exactly in half along a straight line parallel to the shorter side, two sheets are created that have the same shape as the original, that is, that are obtained from it by a rotation and a reduction in scale. This year we will say that a rectangular sheet is "contemporary" if, when it is cut into 2020 equal parts by cuts parallel to its shorter side, one obtains 2020 rectangles that have the same shape as the original. If the short side of a contemporary sheet measures 1, how long is the other side?
 >
 > - **(A)** √ 2020
-> - **(B)** 20203/2
+> - **(B)** $2020^3$/2
 > - **(C)** 2021 2
 > - **(D)** 2020
 > - **(E)** none of the above
@@ -66,7 +66,7 @@ level: 2 livello
 
 > Alberto e Barbara scrivono dei numeri alla lavagna. Parte Alberto e scrive il numero reale x.
 > Poi Barbara scrive il numero 1. I due poi si alternano, e ad ogni turno scrivono un numero.
-> Alberto nel suo turno moltiplica l’ultimo numero scritto per x2 e scrive il risultato. Barbara nel
+> Alberto nel suo turno moltiplica l’ultimo numero scritto per $x^2$ e scrive il risultato. Barbara nel
 > suo turno somma all’ultimo numero scritto x + 1 e scrive il risultato.
 > Si fermano quando sulla lavagna sono scritti 2020 numeri. Quali delle seguenti affermazioni è
 > sempre vera?
@@ -397,7 +397,7 @@ level: 2 livello
 > 
 > 
 > 
-> 203x1 + 213x2 + 223x3 + · · + 493x30 = 13
+> $20^3$x1 + 213x2 + 223x3 + · · + 493x30 = 13
 > 213x1 + 223x2 + 233x3 + · · + 503x30 = 1
 > 223x1 + 233x2 + 243x3 + · · + 513x30 = 19.
 > Quanto vale 21x1 + 22x2 + 23x3 + · · + 50x30?
@@ -543,17 +543,17 @@ level: 2 livello
 *Massima potenza di 5 che divide combinazione coefficienti*
 
 > Dato il polinomio
-> (x2 + 5x −19)50 = a0 + a1x + a2x2 + · · + a100x100,
+> ($x^2$ + 5x −19)50 = a0 + a1x + a2x2 + · · + a100x100,
 > si consideri la quantità
 > M = a0 −a1 + 4a2 −9a3 + 16a4 −81a5 + 64a6 −729a7 + · · + 298a98 −398a99 + 2100a100,
 > in cui il coefficiente di a2k è 22k e il coefficiente di a2k+1 è −32k. Qual è la massima potenza di
 > 5 che divide M?
 >
-> - **(A)** 50
-> - **(B)** 51
-> - **(C)** 55
-> - **(D)** 550
-> - **(E)** 5100 Problemi a risposta numerica – 5 punti
+> - **(A)** $5^0$
+> - **(B)** $5^1$
+> - **(C)** $5^5$
+> - **(D)** $5^{50}$
+> - **(E)** $5^{100}$ Problemi a risposta numerica – 5 punti
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]], [[method_congruenze|Aritmetica modulare / congruenze]]
@@ -577,9 +577,9 @@ level: 2 livello
 >
 > - **(A)** 50
 > - **(B)** 51
-> - **(C)** 55
-> - **(D)** 550
-> - **(E)** 5100 Problemi a risposta numerica – 5 punti
+> - **(C)** $5^5$
+> - **(D)** $5^{50}$
+> - **(E)** $5^{100}$ Problemi a risposta numerica – 5 punti
 
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Arithmetic / Number theory]]
@@ -677,12 +677,12 @@ level: 2 livello
 *Divisori di un quadrato perfetto, massimo numero*
 
 > ESERCIZIO DIMOSTRATIVO
-> (a) Supponiamo che n = k2 sia un quadrato perfetto. Dimostrare che il numero di divisori
+> (a) Supponiamo che n = $k^2$ sia un quadrato perfetto. Dimostrare che il numero di divisori
 > positivi di n strettamente minori di k è uguale al numero di divisori di n strettamente
 > maggiori di k.
-> (b) Supponiamo che n = k2 sia un quadrato perfetto. Dimostrare che n ha al massimo 2k −1
+> (b) Supponiamo che n = $k^2$ sia un quadrato perfetto. Dimostrare che n ha al massimo 2k −1
 > divisori positivi.
-> (c) Trovare tutti gli interi positivi k tali che k2 abbia esattamente 2k −1 divisori positivi.
+> (c) Trovare tutti gli interi positivi k tali che $k^2$ abbia esattamente 2k −1 divisori positivi.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_bigezione|Bigezione / corrispondenza]], [[method_congruenze|Aritmetica modulare / congruenze]], [[method_casework|Analisi per casi]]
@@ -718,7 +718,7 @@ level: 2 livello
 
 > ESERCIZIO DIMOSTRATIVO
 > Su un enorme foglio a quadretti, Marco considera un rettangolo lungo 2020 quadretti e alto 2.
-> A questo punto vuole unire con 20202 segmenti ciascuno dei 2020 centri dei quadretti nella fila
+> A questo punto vuole unire con $2020^2$ segmenti ciascuno dei 2020 centri dei quadretti nella fila
 > inferiore del rettangolo a ciascuno dei centri dei quadretti della fila superiore. Inoltre, vuole che
 > se due di questi segmenti si intersecano (eventualmente anche solo in un estremo) siano tracciati
 > con penne di colore diverso.

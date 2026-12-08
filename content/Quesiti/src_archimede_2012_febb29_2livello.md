@@ -448,8 +448,8 @@ level: 2 livello
 >
 > - **(A)** 6
 > - **(B)** 18
-> - **(C)** 62
-> - **(D)** 26
+> - **(C)** $6^2$
+> - **(D)** $2^6$
 > - **(E)** infinite.
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
@@ -469,8 +469,8 @@ level: 2 livello
 >
 > - **(A)** 6
 > - **(B)** 18
-> - **(C)** 62
-> - **(D)** 26
+> - **(C)** $6^2$
+> - **(D)** $2^6$
 > - **(E)** infinite.
 
 
@@ -707,7 +707,7 @@ level: 2 livello
 > come segue:
 > (
 > x0 = a,
-> xn+1 = 2 −x2
+> xn+1 = 2 −$x^2$
 > n
 > per n ≥1.
 > (a) Trovare tutti i valori di a per cui xn è costante (cioè vale xn = a per tutti gli n).

@@ -17,7 +17,7 @@ level: triennio
 
 *Natura radici di x^2+bx+c=0 con c<0*
 
-> Nell’equazione x2 + bx + c = 0 si sa che c < 0. Allora certamente:
+> Nell’equazione $x^2$ + bx + c = 0 si sa che c < 0. Allora certamente:
 >
 > - **(A)** l’equazione non ha radici reali,
 > - **(B)** l’equazione ha due radici reali coincidenti,
