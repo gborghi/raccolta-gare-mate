@@ -200,7 +200,7 @@ level: triennio
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Quante volte si incrociano le lancette in una giornata (minuti in senso antiorario)*
+*Quante volte si incrociano le lancette in una giornata (ore in senso antiorario)*
 
 > Alice ha un orologio piuttosto strano. C’è il classico quadrante a 12 ore, con la
 > lancetta delle ore e quella dei minuti. Tuttavia, mentre la lancetta dei minuti si
@@ -225,7 +225,7 @@ level: triennio
 <div class="qlang-split" data-lang="en"></div>
 
 
-*How many times the hands cross in a day (minute hand running anticlockwise)*
+*How many times the hands cross in a day (hour hand running anticlockwise)*
 
 > Alice has a rather strange clock. There is the classic 12-hour dial, with the hour hand and the minute hand. However, while the minute hand moves as usual (rotating clockwise), the hour hand moves in the opposite direction (counterclockwise). How many times will the two hands cross over the course of a day (that is, from midnight to the next midnight, considering both the initial and the final instant)?
 >
@@ -296,7 +296,7 @@ level: triennio
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Area del quadrato EFGH inscritto in ABCD (lato 3 cm)*
+*Area del quadrato EFGH i cui lati dividono in tre parti uguali i lati di ABCD (lato 3 cm)*
 
 > I lati del quadrato ABCD misurano 3 cm. I lati del
 > quadrato EFGH dividono i lati di ABCD in tre
@@ -318,7 +318,7 @@ level: triennio
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Area of square EFGH inscribed in ABCD (side 3 cm)*
+*Area of square EFGH whose sides divide the sides of ABCD into three equal parts (side 3 cm)*
 
 > The sides of square ABCD measure 3 cm. The sides of square EFGH divide the sides of ABCD into three equal parts. What is the area of $EFGH$ in $\text{cm}^2$?
 >
