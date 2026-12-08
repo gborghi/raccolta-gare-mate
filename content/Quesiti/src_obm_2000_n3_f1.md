@@ -1462,27 +1462,6 @@ level: OBM Nível 3
 > [!warning] Estratto/tradotto da verificare con la fonte.
 
 
-
-<span class="atom-split" id="q20 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q20 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 20" data-tags="topic_geometria_piana,topic_logica,method_simmetria,method_casework,skill_ragionamento_geometrico,skill_riconoscimento_pattern"></span>
-
-*Position of glued flag on the rightmost gear in a meshing chain*
-
-> Juliano glued a grey little flag onto each gear, as shown in the figure below. The gears are all equal and, when the gear on the left turned a little, its little flag occupied the position indicated by the white dotted little flag. In this situation, we can affirm that the position of the little flag on the gear on the right is:
-> (A) (B) (C) (D) (E)
-
-![[src_obm_2000_n3_f1__Q20.png]]
-
-**Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_logica|Logica]]
-**Metodo:** [[method_simmetria|Simmetria]], [[method_casework|Casework]]
-**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
-**Area:** [[Geometria]], [[Combinatoria, Logica e Probabilita]]
-**Risposta:** A
-**Fonte:** [apri PDF](https://drive.google.com/file/d/110i-jvX1UKUS1YR22wUVW87ecHndpi40/view)
-
-> [!warning] Estratto/tradotto da verificare con la fonte.
-
-
-
 <span class="atom-split" id="q21" data-atom="q21" data-title="Quesito 21" data-tags="topic_geometria_piana,method_simmetria,skill_ragionamento_geometrico"></span>
 
 <div class="qlang-switch" data-default="pt"></div>

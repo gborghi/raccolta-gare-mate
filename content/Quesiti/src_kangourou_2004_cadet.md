@@ -832,33 +832,6 @@ level: kangourou
 **Answer:** C
 
 
-
-<span class="atom-split" id="q17 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q17 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 17" data-tags="topic_geometria_piana,topic_aritmetica,skill_ragionamento_geometrico"></span>
-
-*Lunghezza secondo percorso (terne pitagoriche)*
-
-![[src_kangourou_2004_cadet__prob17.png]]
-
-> Il pavimento del cortile della scuola è lastricato con piastrelle
-> rettangolari tutte uguali fra loro, i cui lati misurano un numero intero
-> di decimetri. Su di esso i ragazzi giocano al
-> salto del canguro seguendo i due percorsi
-> tracciati con il gesso che vedi in figura. Se
-> il primo percorso dall’alto è lungo 65 decimetri,  quanti decimetri è lungo il secondo
-> percorso?
-> A) 78
-> B)  82
-> C) 83
-> D) 88          E) 95
-
-**Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
-**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
-**Area:** [[Aritmetica e Teoria dei Numeri]], [[Geometria]]
-**Risposta:** C
-**Fonte:** [apri PDF p.4](https://drive.google.com/file/d/1moY1UsYrdf2XBfK-55-lOxTvEioSzfUm/view)
-
-
-
 <span class="atom-split" id="q18" data-atom="q18" data-title="Quesito 18" data-tags="topic_algebra,method_backward,skill_modellizzazione,skill_manipolazione_algebrica"></span>
 
 <div class="qlang-switch" data-default="it"></div>
@@ -1504,53 +1477,3 @@ level: kangourou
 **Answer:** C
 
 
-
-<span class="atom-split" id="q30 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q30 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 30" data-tags="topic_geometria_solida,topic_algebra,skill_modellizzazione"></span>
-
-*Altezza acqua nella tanica II immersa*
-
-![[src_kangourou_2004_cadet__prob30.png]]
-
-> Osserva 
-> la
-> figura. Nella tanica
-> I, la cui base ha una
-> superficie 
-> di 
-> 2
-> decimetri quadrati,
-> l'acqua 
-> raggiunge
-> l'altezza di 5 centimetri. La tanica II, alta 7 centimetri e la cui base ha una superficie di
-> 1 decimetro quadrato, viene immersa, vuota, nella tanica I fino ad essere ancorata sul fondo di questa. A questo punto una parte dell'acqua si
-> riversa nella tanica II. Che altezza raggiunge l'acqua nella tanica II?
-> (Considera trascurabile lo spessore delle pareti delle taniche.)
-> A) 1 cm        B) 2 cm      C) 3 cm       D) 4 cm      E) 5 cm  
-> a
-> b
-> c
-> b + c
-> a + c
-> a + b
-> 1
-> 3
-> 5
-> 999 sec.
-> x
-> y
-> z
-> 1 sec.
-> tanica II
-> 7
-> 5
-> tanica I
-> 
-> Soluzioni Cadets 2004 -  Pag.  n°
-> 1
-> SOLUZIONI CADET 2004
-
-**Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_algebra|Algebra]]
-**Abilita:** [[skill_modellizzazione|Modellizzazione / traduzione del testo]]
-**Area:** [[Algebra e Analisi]], [[Geometria]]
-**Risposta:** C
-**Fonte:** [apri PDF p.6](https://drive.google.com/file/d/1moY1UsYrdf2XBfK-55-lOxTvEioSzfUm/view)

@@ -145,31 +145,6 @@ level: OBM Nível 2
 > [!warning] Estratto/tradotto da verificare con la fonte.
 
 
-
-<span class="atom-split" id="q02 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q02 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 2" data-tags="topic_geometria_piana,topic_aritmetica,method_ricorsione,skill_ragionamento_geometrico,skill_riconoscimento_pattern,skill_manipolazione_algebrica"></span>
-
-*Sequence of squares, each new square built on the diagonal of the previous larger one*
-
-> Janaina draws a sequence of figures as shown below. Each figure has one square more than the previous figure, and each added square has side equal to the diagonal of the larger square of the previous figure. Moreover, all the squares of each figure share a common vertex. The square of figure $1$ has area $2\ \mathrm{cm}^2$.
-> 
-> a) What is the area of the larger square of figure $2$?
-> 
-> b) What is the total area of figure $2$?
-> 
-> c) What is the total area of figure $6$?
-
-![[src_obm_2016_n2_f3__Q02.png]]
-
-**Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
-**Metodo:** [[method_ricorsione|Ricorsione]]
-**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
-**Area:** [[Geometria]], [[Aritmetica e Teoria dei Numeri]]
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1pFIjmivzjoZv5XiNmeuw7FxzBsl4gRIj/view)
-
-> [!warning] Estratto/tradotto da verificare con la fonte.
-
-
-
 <span class="atom-split" id="q03" data-atom="q03" data-title="Quesito 3" data-tags="topic_combinatoria,topic_aritmetica,method_congruenze,method_casework,method_cassetti,skill_conteggio_sistematico,skill_casework_accurato,skill_astrazione"></span>
 
 <div class="qlang-switch" data-default="pt"></div>

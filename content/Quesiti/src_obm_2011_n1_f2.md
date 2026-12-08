@@ -360,32 +360,6 @@ level: OBM Nível 1
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1Ar4g2DOKYa7j5htIMthTZWmgqaBxlJG1/view)
 
 
-
-<span class="atom-split" id="q07 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q07 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 7" data-tags="topic_aritmetica,method_ricorsione,method_invarianti,skill_riconoscimento_pattern,skill_conteggio_sistematico,skill_manipolazione_algebrica"></span>
-
-*Units digit of partial sums of squares; find units digit for n=2011*
-
-> The sequence $1, 5, 4, 0, 5, \ldots$ is formed by the units digits of the successive partial sums of squares:
-> $$1^2 = 1$$
-> $$1^2 + 2^2 = 5$$
-> $$1^2 + 2^2 + 3^2 = 14$$
-> $$1^2 + 2^2 + 3^2 + 4^2 = 30$$
-> $$1^2 + 2^2 + 3^2 + 4^2 + 5^2 = 55$$
-> $$\vdots$$
-> $$1^2 + 2^2 + 3^2 + 4^2 + 5^2 + \cdots = \ldots$$
-> 
-> a) Write the sequence of units digits of the first ten sums $1^2,\; 1^2+2^2,\; \ldots,\; 1^2+2^2+\cdots+10^2$, obtained in the manner described above.
-> 
-> b) What is the units digit of $1^2 + 2^2 + \cdots + 2011^2$?
-
-**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
-**Metodo:** [[method_ricorsione|Ricorsione]], [[method_invarianti|Invarianti]]
-**Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
-**Area:** [[Aritmetica e Teoria dei Numeri]]
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1Ar4g2DOKYa7j5htIMthTZWmgqaBxlJG1/view)
-
-
-
 <span class="atom-split" id="q08" data-atom="q08" data-title="Quesito 8" data-tags="topic_aritmetica,topic_combinatoria,method_casework,method_conteggio,method_estremalita,method_fattorizzazione,skill_manipolazione_algebrica,skill_conteggio_sistematico,skill_lettura_attenta"></span>
 
 <div class="qlang-switch" data-default="pt"></div>

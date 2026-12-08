@@ -10,870 +10,786 @@ level: triennio
 
 
 
-<span class="atom-split" id="q01" data-atom="q01" data-title="Quesito 1" data-tags="topic_combinatoria,topic_geometria_piana,skill_conteggio_sistematico,skill_modellizzazione,skill_manipolazione_algebrica"></span>
+<span class="atom-split" id="q01" data-atom="q01" data-title="Quesito 1" data-tags="topic_combinatoria,topic_algebra,method_fattorizzazione,skill_conteggio_sistematico,skill_manipolazione_algebrica"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Colorazioni griglia 3x3 con numero dispari di verdi per riga/colonna*
+*Modi di scegliere quantita di problemi per materia con vincoli*
 
-> Quale angolo convesso formano le due lancette di un orologio alle ore 1 : 20
-> (supponendo che si muovano entrambe a velocità costante)?
+> Sapendo che (2h −1)2 = h(4h + 1), qual è il valore di 3h + 1 ?
 >
-> - **(A)** 75°
-> - **(B)** 80°
-> - **(C)** 90°
-> - **(D)** 72°
-> - **(E)** 84°
-
-**Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
-**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_modellizzazione|Modellizzazione / traduzione del testo]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
-**Area:** [[Combinatoria, Logica e Probabilita]], [[Geometria]]
-**Risposta:** D
-**Fonte:** [apri PDF p.3](https://drive.google.com/file/d/16ZG5msIm07ttOUzhgedgG24X76im2-w5/view)
-
-
-<div class="qlang-split" data-lang="en"></div>
-
-
-*Grid colourings 3x3 with an odd number of greens per row/column*
-
-> What convex angle do the two hands of a clock form at 1:20
-> (assuming both move at constant speed)?
->
-> - **(A)** 75°
-> - **(B)** 80°
-> - **(C)** 90°
-> - **(D)** 72°
-> - **(E)** 84°
-
-
-**Topic:** [[topic_combinatoria|Combinatorics]], [[topic_geometria_piana|Plane geometry]]
-**Abilita:** [[skill_conteggio_sistematico|Systematic counting]], [[skill_modellizzazione|Modelling / translating the text]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
-**Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Geometria|Geometry]]
-
-
-
-<span class="atom-split" id="q02" data-atom="q02" data-title="Quesito 2" data-tags="topic_algebra,topic_combinatoria,method_cassetti,skill_riconoscimento_pattern,skill_casework_accurato"></span>
-
-<div class="qlang-switch" data-default="it"></div>
-
-
-*Coordinate della formica dopo 2025 giorni di passi a spirale*
-
-> Roberta ha molti biglietti colorati, ciascuno contenuto dentro una bustina: si sa
-> che 22 sono rossi, 17 verdi, 13 gialli, 20 azzurri. Prende alcune bustine a caso, senza
-> aprirle (i colori dei biglietti non si vedono dall’esterno). Quante deve prenderne,
-> come minimo, per essere certa di trovare almeno 3 biglietti di un colore ed altri 3
-> di un altro colore (diverso dal primo)?
->
-> - **(A)** 29
-> - **(B)** 16
-> - **(C)** 26
-> - **(D)** 25
-> - **(E)** 27
-
-**Topic:** [[topic_algebra|Algebra]], [[topic_combinatoria|Combinatoria]]
-**Metodo:** [[method_cassetti|Principio dei cassetti]]
-**Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_casework_accurato|Casework accurato]]
-**Area:** [[Algebra e Analisi]], [[Combinatoria, Logica e Probabilita]]
-**Risposta:** A
-**Fonte:** [apri PDF p.3](https://drive.google.com/file/d/16ZG5msIm07ttOUzhgedgG24X76im2-w5/view)
-
-
-<div class="qlang-split" data-lang="en"></div>
-
-
-*Coordinates of the ant after 2025 days of spiral steps*
-
-> Roberta has many coloured tickets, each contained inside an envelope: it is known that 22 are red, 17 green, 13 yellow, 20 blue. She takes some envelopes at random, without opening them (the colours of the tickets cannot be seen from the outside). How many must she take, at minimum, to be certain of finding at least 3 tickets of one colour and another 3 of a different colour?
->
-> - **(A)** 29
-> - **(B)** 16
-> - **(C)** 26
-> - **(D)** 25
-> - **(E)** 27
-
-
-**Topic:** [[topic_algebra|Algebra]], [[topic_combinatoria|Combinatorics]]
-**Metodo:** [[method_cassetti|Pigeonhole principle]]
-**Abilita:** [[skill_riconoscimento_pattern|Pattern recognition]], [[skill_casework_accurato|Careful case analysis]]
-**Area:** [[Algebra e Analisi|Algebra and analysis]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
-
-
-
-<span class="atom-split" id="q03" data-atom="q03" data-title="Quesito 3" data-tags="topic_geometria_piana,topic_aritmetica,skill_casework_accurato,skill_riconoscimento_pattern,skill_lettura_attenta"></span>
-
-<div class="qlang-switch" data-default="it"></div>
-
-
-*Massima distanza tra due punti in piazza quadrata, distanze dai lati*
-
-> Carla, con molta pazienza, sta scrivendo per esteso il numero
-> 1000300 + 759.
-> Quante cifre dovrà scrivere in tutto?
->
-> - **(A)** 959
-> - **(B)** 300
-> - **(C)** 30059
-> - **(D)** 3059
-> - **(E)** 901
-
-**Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
-**Abilita:** [[skill_casework_accurato|Casework accurato]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_lettura_attenta|Lettura attenta del testo]]
-**Area:** [[Geometria]], [[Aritmetica e Teoria dei Numeri]]
-**Risposta:** E
-**Fonte:** [apri PDF p.3](https://drive.google.com/file/d/16ZG5msIm07ttOUzhgedgG24X76im2-w5/view)
-
-
-<div class="qlang-split" data-lang="en"></div>
-
-
-*Maximum distance between two points in a square, distances from the sides*
-
-> Carla, with great patience, is writing out in full the number
-> 1000300 + 759.
-> How many digits will she have to write in total?
->
-> - **(A)** 959
-> - **(B)** 300
-> - **(C)** 30059
-> - **(D)** 3059
-> - **(E)** 901
-
-
-**Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_aritmetica|Arithmetic / Number theory]]
-**Abilita:** [[skill_casework_accurato|Careful casework]], [[skill_riconoscimento_pattern|Pattern recognition]], [[skill_lettura_attenta|Careful reading of the text]]
-**Area:** [[Geometria|Geometry]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
-
-
-
-<span class="atom-split" id="q04" data-atom="q04" data-title="Quesito 4" data-tags="topic_aritmetica,topic_geometria_piana,skill_manipolazione_algebrica,skill_ragionamento_geometrico"></span>
-
-<div class="qlang-switch" data-default="it"></div>
-
-
-*Interi m di tre cifre con f(m)=f(m-1)+25, somma e prodotto cifre*
-
-> Nel triangolo isoscele DEF, dove DE = EF, l’angolo “
-> E è di 32°.
-> L’altezza uscente da D e la bisettrice uscente da F si intersecano nel punto I.
-> Qual è l’ampiezza dell’angolo convesso ’
-> DIF ?
->
-> - **(A)** 129°
-> - **(B)** 126°
-> - **(C)** 128°
-> - **(D)** 127°
-> - **(E)** 130°
-
-**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_piana|Geometria piana]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
-**Area:** [[Aritmetica e Teoria dei Numeri]], [[Geometria]]
-**Risposta:** D
-**Fonte:** [apri PDF p.3](https://drive.google.com/file/d/16ZG5msIm07ttOUzhgedgG24X76im2-w5/view)
-
-
-<div class="qlang-split" data-lang="en"></div>
-
-
-*Three-digit integers m with f(m)=f(m-1)+25, sum and product of digits*
-
-> In the isosceles triangle DEF, where DE = EF, the angle “E is 32°.
-> The altitude from D and the bisector from F intersect at point I.
-> What is the measure of the convex angle ’DIF?
->
-> - **(A)** 129°
-> - **(B)** 126°
-> - **(C)** 128°
-> - **(D)** 127°
-> - **(E)** 130°
-
-
-**Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_geometria_piana|Plane geometry]]
-**Abilita:** [[skill_manipolazione_algebrica|Algebraic manipulation]], [[skill_ragionamento_geometrico|Geometric reasoning]]
-**Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Geometria|Geometry]]
-
-
-
-<span class="atom-split" id="q05" data-atom="q05" data-title="Quesito 5" data-tags="topic_aritmetica,method_congruenze,skill_conteggio_sistematico,skill_riconoscimento_pattern"></span>
-
-<div class="qlang-switch" data-default="it"></div>
-
-
-*Somma di conteggi di primi/non-primi su 100 righe*
-
-> Filippo vorrebbe scrivere sotto forma di numero decimale la frazione 8
-> 13 .
-> Quale cifra occuperà il millesimo posto dopo la virgola?
->
-> - **(A)** 6
-> - **(B)** 1
-> - **(C)** 3
-> - **(D)** 5
-> - **(E)** 8
-
-**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
-**Metodo:** [[method_congruenze|Aritmetica modulare / congruenze]]
-**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
-**Area:** [[Aritmetica e Teoria dei Numeri]]
-**Risposta:** D
-**Fonte:** [apri PDF p.3](https://drive.google.com/file/d/16ZG5msIm07ttOUzhgedgG24X76im2-w5/view)
-
-
-<div class="qlang-split" data-lang="en"></div>
-
-
-*Sum of counts of primes/non-primes over 100 rows*
-
-> Filippo would like to write the fraction 8/13 as a decimal number. Which digit will occupy the thousandth place after the decimal point?
->
-> - **(A)** 6
-> - **(B)** 1
-> - **(C)** 3
-> - **(D)** 5
-> - **(E)** 8
-
-
-**Topic:** [[topic_aritmetica|Arithmetic / Number theory]]
-**Metodo:** [[method_congruenze|Modular arithmetic / congruences]]
-**Abilita:** [[skill_conteggio_sistematico|Systematic counting]], [[skill_riconoscimento_pattern|Pattern recognition]]
-**Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
-
-
-
-<span class="atom-split" id="q06" data-atom="q06" data-title="Quesito 6" data-tags="topic_geometria_piana,topic_algebra,method_fattorizzazione,skill_ragionamento_geometrico,skill_manipolazione_algebrica,skill_lettura_attenta"></span>
-
-<div class="qlang-switch" data-default="it"></div>
-
-
-*Area triangolo AB'C' con simmetrici rispetto all'incentro*
-
-> Indicare qual è la somma di tutti i numeri reali x per i quali vale l’uguaglianza
-> 2x + 1 · 4x2 −7x −10
-> 
-> (x3 −2)4 + 1
-> 
-> = 0
->
-> - **(A)** 0
-> - **(B)** 5 4
-> - **(C)** 7 2
-> - **(D)** 9 4
-> - **(E)** −1 2
-
-**Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
-**Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
-**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta del testo]]
-**Area:** [[Geometria]], [[Algebra e Analisi]]
-**Risposta:** C
-**Fonte:** [apri PDF p.3](https://drive.google.com/file/d/16ZG5msIm07ttOUzhgedgG24X76im2-w5/view)
-
-
-<div class="qlang-split" data-lang="en"></div>
-
-
-*Area of triangle AB'C' with reflections about the incenter*
-
-> State the sum of all real numbers x for which the equality
-> 2x + 1 · 4x2 −7x −10
-> (
-> (x3 −2)4 + 1
-> )
-> = 0
->
-> - **(A)** 0
-> - **(B)** 5 4
-> - **(C)** 7 2
-> - **(D)** 9 4
-> - **(E)** −1 2
-
-
-**Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_algebra|Algebra]]
-**Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]]
-**Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]], [[skill_manipolazione_algebrica|Algebraic manipulation]], [[skill_lettura_attenta|Careful reading of the text]]
-**Area:** [[Geometria|Geometry]], [[Algebra e Analisi|Algebra and analysis]]
-
-
-
-<span class="atom-split" id="q07" data-atom="q07" data-title="Quesito 7" data-tags="topic_combinatoria,topic_algebra,method_estremalita,skill_modellizzazione,skill_manipolazione_algebrica,skill_riconoscimento_pattern"></span>
-
-<div class="qlang-switch" data-default="it"></div>
-
-
-*Massima somma punteggi test vero/falso con risposte concordi note*
-
-> Elisa ha disegnato una piramide come quella qui a fianco.
-> Nelle caselle in basso scriverà cinque numeri scelti tra 1,
-> 2, 3, 4, 5, 6 (cinque numeri differenti, in un ordine qualsiasi).
-> Poi riempirà le altre caselle scrivendo in ciascuna
-> di esse la somma dei due numeri sottostanti.
-> Qual è la
-> differenza tra il numero più grande ed il numero più piccolo
-> che Elisa potrebbe scrivere nella casella in cima alla piramide?
->
-> - **(A)** 48
-> - **(B)** 36
-> - **(C)** 32
-> - **(D)** 42
-> - **(E)** 52
+> - **(A)** 4/3
+> - **(B)** 3/2
+> - **(C)** 8/5
+> - **(D)** 4/5
+> - **(E)** 5/2
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]]
-**Metodo:** [[method_estremalita|Principio di estremalita]]
-**Abilita:** [[skill_modellizzazione|Modellizzazione / traduzione del testo]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
+**Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
+**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Algebra e Analisi]]
-**Risposta:** C
-**Fonte:** [apri PDF p.3](https://drive.google.com/file/d/16ZG5msIm07ttOUzhgedgG24X76im2-w5/view)
+**Risposta:** A · chiave ufficiale: C (archimede2025_testi_soluzioni.pdf, versione triennio (gara 27/11/2025))
+**Fonte:** [apri PDF p.3](https://drive.google.com/file/d/1RGoDAGgGcuG2BBtu5OZKKWqbN3WR1MqQ/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Maximum total score of a true/false test with known agreeing answers*
+*Ways of choosing the number of problems per subject with constraints*
 
-> Elisa has drawn a pyramid like the one shown here.
-> In the boxes at the bottom she will write five numbers chosen from 1, 2, 3, 4, 5, 6 (five different numbers, in any order).
-> Then she will fill in the other boxes by writing in each of them the sum of the two numbers below it.
-> What is the
-> difference between the largest and the smallest number that Elisa could write in the box at the top of the pyramid?
+> Knowing that (2h −1)2 = h(4h + 1), what is the value of 3h + 1?
 >
-> - **(A)** 48
-> - **(B)** 36
-> - **(C)** 32
-> - **(D)** 42
-> - **(E)** 52
+> - **(A)** 4/3
+> - **(B)** 3/2
+> - **(C)** 8/5
+> - **(D)** 4/5
+> - **(E)** 5/2
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_algebra|Algebra]]
-**Metodo:** [[method_estremalita|Extremal principle]]
-**Abilita:** [[skill_modellizzazione|Modelling / translating the text]], [[skill_manipolazione_algebrica|Algebraic manipulation]], [[skill_riconoscimento_pattern|Pattern recognition]]
+**Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]]
+**Abilita:** [[skill_conteggio_sistematico|Systematic counting]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Algebra e Analisi|Algebra and analysis]]
 
 
 
-<span class="atom-split" id="q08" data-atom="q08" data-title="Quesito 8" data-tags="topic_combinatoria,topic_aritmetica,method_conteggio,method_inclusione_esclusione,skill_casework_accurato"></span>
+<span class="atom-split" id="q02" data-atom="q02" data-title="Quesito 2" data-tags="topic_logica,topic_combinatoria,topic_algebra,topic_disuguaglianze,skill_casework_accurato,skill_modellizzazione,skill_manipolazione_algebrica,skill_lettura_attenta"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Sequenze complete di 50 (+1) e 50 (-1) le cui somme parziali toccano 0..49*
+*Disposizioni di cavalieri/furfanti a tavola rotonda, a meno di rotazione*
 
-> Quanti sono, tra i numeri interi che vanno da 1 a 2024, quelli che sono, al tempo
-> stesso, multipli sia di 21 che di 28, ma non sono multipli di 15?
+> Una scatola contiene 40 biglie rosse. Andrea aggiunge altre biglie nella scatola, di
+> colore blu. Quante biglie blu deve aggiungere, come minimo, perch´e le biglie blu
+> siano più del 25% del totale?
 >
-> - **(A)** 20
-> - **(B)** 23
-> - **(C)** 24
-> - **(D)** 21
-> - **(E)** 19
+> - **(A)** 10
+> - **(B)** 14
+> - **(C)** 13
+> - **(D)** 12
+> - **(E)** 11
 
-**Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
-**Metodo:** [[method_conteggio|Conteggio combinatorio]], [[method_inclusione_esclusione|Inclusione-esclusione]]
-**Abilita:** [[skill_casework_accurato|Casework accurato]]
-**Area:** [[Combinatoria, Logica e Probabilita]], [[Aritmetica e Teoria dei Numeri]]
-**Risposta:** C
-**Fonte:** [apri PDF p.3](https://drive.google.com/file/d/16ZG5msIm07ttOUzhgedgG24X76im2-w5/view)
+**Topic:** [[topic_logica|Logica, giochi, strategie]], [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]], [[topic_disuguaglianze|Disuguaglianze]]
+**Abilita:** [[skill_casework_accurato|Casework accurato]], [[skill_modellizzazione|Modellizzazione / traduzione del testo]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta del testo]]
+**Area:** [[Combinatoria, Logica e Probabilita]], [[Algebra e Analisi]]
+**Risposta:** B
+**Fonte:** [apri PDF p.3](https://drive.google.com/file/d/1RGoDAGgGcuG2BBtu5OZKKWqbN3WR1MqQ/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sequences of 50 (+1) and 50 (-1) whose partial sums touch 0..49*
+*Arrangements of knights/furfanti around a round table, up to rotation*
 
-> How many of the integers from 1 to 2024 are, at the same time, multiples of both 21 and 28, but are not multiples of 15?
+> A box contains 40 red marbles. Andrea adds more marbles to the box, of
+> blue colour. How many blue marbles must he add, at minimum, so that the blue marbles are more than 25% of the total?
 >
-> - **(A)** 20
-> - **(B)** 23
-> - **(C)** 24
-> - **(D)** 21
-> - **(E)** 19
+> - **(A)** 10
+> - **(B)** 14
+> - **(C)** 13
+> - **(D)** 12
+> - **(E)** 11
 
 
-**Topic:** [[topic_combinatoria|Combinatorics]], [[topic_aritmetica|Arithmetic / Number theory]]
-**Metodo:** [[method_conteggio|Combinatorial counting]], [[method_inclusione_esclusione|Inclusion–exclusion]]
-**Abilita:** [[skill_casework_accurato|Careful casework]]
-**Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Topic:** [[topic_logica|Logic, games, strategies]], [[topic_combinatoria|Combinatorics]], [[topic_algebra|Algebra]], [[topic_disuguaglianze|Inequalities]]
+**Abilita:** [[skill_casework_accurato|Careful casework]], [[skill_modellizzazione|Modelling / translating the text]], [[skill_manipolazione_algebrica|Algebraic manipulation]], [[skill_lettura_attenta|Careful reading of the text]]
+**Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Algebra e Analisi|Algebra and analysis]]
 
 
 
-<span class="atom-split" id="q09" data-atom="q09" data-title="Quesito 9" data-tags="topic_algebra,topic_aritmetica,method_casework,method_fattorizzazione,skill_manipolazione_algebrica,skill_casework_accurato"></span>
+<span class="atom-split" id="q03" data-atom="q03" data-title="Quesito 3" data-tags="topic_algebra,topic_aritmetica,method_fattorizzazione,skill_modellizzazione,skill_riconoscimento_pattern,skill_manipolazione_algebrica"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Valore q(4) del polinomio con radici i quadrati delle radici di p*
+*Eta marziano/venusiana, anni trascorsi multiplo di 3*
 
-> Giulio sta cercando i numeri interi n tali che il valore assoluto di
-> (n −2)(n −20)
-> sia un numero primo. Qual è la somma di tutti questi numeri n?
+> Consideriamo i numeri $2025^3, 2025^9, 2025^{27}, \dots, 2025^{3^{2025}}$, ossia tutte le potenze del tipo $2025^{3^n}$ con 1 ⩽n ⩽2025. Quanti di essi sono quadrati di numeri interi?
 >
-> - **(A)** 36
-> - **(B)** 40
-> - **(C)** 32
-> - **(D)** 21
-> - **(E)** 44
+> - **(A)** 2025
+> - **(B)** nessuno
+> - **(C)** 150
+> - **(D)** 1012
+> - **(E)** 75
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
-**Metodo:** [[method_casework|Analisi per casi]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_casework_accurato|Casework accurato]]
+**Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
+**Abilita:** [[skill_modellizzazione|Modellizzazione / traduzione del testo]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Algebra e Analisi]], [[Aritmetica e Teoria dei Numeri]]
-**Risposta:** A
-**Fonte:** [apri PDF p.3](https://drive.google.com/file/d/16ZG5msIm07ttOUzhgedgG24X76im2-w5/view)
+**Risposta:** D · chiave ufficiale: A (archimede2025_testi_soluzioni.pdf, versione triennio (gara 27/11/2025))
+**Fonte:** [apri PDF p.3](https://drive.google.com/file/d/1RGoDAGgGcuG2BBtu5OZKKWqbN3WR1MqQ/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Value q(4) of the polynomial with roots the squares of the roots of p*
+*Number of powers of the form 2025(3n) that are squares of integers*
 
-> Giulio is looking for the integers n such that the absolute value of
-> (n −2)(n −20)
-> is a prime number. What is the sum of all these numbers n?
+> Consider the numbers 20253, 20259, 202527, . . . , 2025(32025), that is, all powers of the form 2025(3n) with 1 ⩽n ⩽2025. How many of them are squares of integers?
 >
-> - **(A)** 36
-> - **(B)** 40
-> - **(C)** 32
-> - **(D)** 21
-> - **(E)** 44
+> - **(A)** 2025
+> - **(B)** none
+> - **(C)** 150
+> - **(D)** 1012
+> - **(E)** 75
 
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Arithmetic / Number theory]]
-**Metodo:** [[method_casework|Case analysis]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]
-**Abilita:** [[skill_manipolazione_algebrica|Algebraic manipulation]], [[skill_casework_accurato|Careful case analysis]]
+**Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]]
+**Abilita:** [[skill_modellizzazione|Modelling / translating the text]], [[skill_riconoscimento_pattern|Pattern recognition]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
 **Area:** [[Algebra e Analisi|Algebra and analysis]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
 
 
 
-<span class="atom-split" id="q10" data-atom="q10" data-title="Quesito 10" data-tags="topic_aritmetica,topic_combinatoria,method_conteggio,method_casi_conteggio,skill_conteggio_sistematico"></span>
+<span class="atom-split" id="q04" data-atom="q04" data-title="Quesito 4" data-tags="topic_geometria_piana,topic_combinatoria,method_conteggio,method_casi_conteggio,skill_ragionamento_geometrico,skill_conteggio_sistematico,skill_modellizzazione"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Divisori formaggiosi di n^2 con n=3^14·7^40*
+*Lunghezza CQ dato un quadrato e aree di poligoni*
 
-> Paola deve reimpostare il pin del suo cellulare, costituito da una sequenza di 4 cifre
-> (ciascuna delle quali può essere una qualsiasi cifra da 0 a 9). Per memorizzarlo,
-> farà in modo che vi compaiano esattamente due diverse cifre.
-> Quanti sono i possibili pin che Paola ha a sua disposizione?
+> Giulia ha un sacchetto con 17 caramelle alla menta, che vuole condividere con tre
+> amiche e con sua cugina Claudia. Ciascuna di loro, compresa Giulia stessa, dovrà
+> ricevere almeno una caramella; inoltre, per non creare malumori, le tre amiche di
+> Giulia dovranno ricevere lo stesso numero di caramelle. In quanti modi Giulia potrà
+> fare la suddivisione?
 >
-> - **(A)** 480
-> - **(B)** 560
-> - **(C)** 540
-> - **(D)** 630
-> - **(E)** 720
+> - **(A)** 33
+> - **(B)** 36
+> - **(C)** 32
+> - **(D)** 30
+> - **(E)** 35
 
-**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
+**Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio combinatorio]], [[method_casi_conteggio|Conteggio per casi]]
-**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]]
-**Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
-**Risposta:** E
-**Fonte:** [apri PDF p.3](https://drive.google.com/file/d/16ZG5msIm07ttOUzhgedgG24X76im2-w5/view)
-
-
-<div class="qlang-split" data-lang="en"></div>
-
-
-*Divisors of n^2 with n=3^14·7^40*
-
-> Paola must reset the pin of her mobile phone, consisting of a sequence of 4 digits
-> (each of which can be any digit from 0 to 9). To memorise it,
-> she will make sure that exactly two different digits appear.
-> How many possible pins does Paola have available?
->
-> - **(A)** 480
-> - **(B)** 560
-> - **(C)** 540
-> - **(D)** 630
-> - **(E)** 720
-
-
-**Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]
-**Metodo:** [[method_conteggio|Combinatorial counting]], [[method_casi_conteggio|Counting by cases]]
-**Abilita:** [[skill_conteggio_sistematico|Systematic counting]]
-**Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
-
-
-
-<span class="atom-split" id="q11" data-atom="q11" data-title="Quesito 11" data-tags="topic_geometria_piana,method_coordinate,skill_ragionamento_geometrico"></span>
-
-<div class="qlang-switch" data-default="it"></div>
-
-
-*Area triangolo dati lato, mediana e altezza*
-
-> Nel rettangolo ABCD, i punti E, F, G, H, I, L
-> suddividono i lati in 2 oppure 3 parti uguali, come
-> in figura.
-> Le aree dei triangoli OIL, ODE, OAF
-> (espresse in mm2) sono quelle indicate in figura.
-> Di quanti mm2 è l’area del triangolo OGH ?
-> O
-> A
-> B
-> C
-> D
-> E
-> F
-> G
-> H
-> I
-> L
-> 14
-> 17
-> 11
-> ?
->
-> - **(A)** 8
-> - **(B)** 12
-> - **(C)** 9
-> - **(D)** 11
-> - **(E)** 10
-
-**Topic:** [[topic_geometria_piana|Geometria piana]]
-**Metodo:** [[method_coordinate|Metodo delle coordinate]]
-**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
-**Area:** [[Geometria]]
-**Risposta:** C
-**Fonte:** [apri PDF p.4](https://drive.google.com/file/d/16ZG5msIm07ttOUzhgedgG24X76im2-w5/view)
-
-
-<div class="qlang-split" data-lang="en"></div>
-
-
-*Triangle area given side, median and height*
-
-> In rectangle ABCD, the points E, F, G, H, I, L divide the sides into 2 or 3 equal parts, as in the figure.
-> The areas of triangles OIL, ODE, OAF (expressed in mm2) are those indicated in the figure.
-> What is the area of triangle OGH, in mm2?
-> O
-> A
-> B
-> C
-> D
-> E
-> F
-> G
-> H
-> I
-> L
-> 14
-> 17
-> 11
-> ?
->
-> - **(A)** 8
-> - **(B)** 12
-> - **(C)** 9
-> - **(D)** 11
-> - **(E)** 10
-
-
-**Topic:** [[topic_geometria_piana|Plane geometry]]
-**Method:** [[method_coordinate|Coordinate method]]
-**Skill:** [[skill_ragionamento_geometrico|Geometric reasoning]]
-**Area:** [[Geometria|Geometry]]
-
-
-
-<span class="atom-split" id="q12" data-atom="q12" data-title="Quesito 12" data-tags="topic_algebra,topic_aritmetica,method_grafi,skill_manipolazione_algebrica,skill_modellizzazione"></span>
-
-<div class="qlang-switch" data-default="it"></div>
-
-
-*Minimo p(-2) di polinomio quartico con vincoli e p(a)>=a^3*
-
-> In un grande lago ci sono 50 isole, numerate da 2 a 51. Due diverse isole sono
-> collegate da un ponte se e solo se uno dei rispettivi numeri divide l’altro.
-> Per
-> ogni isola, il relativo distretto è costituito dall’isola stessa e tutte quelle da essa
-> raggiungibili tramite una sequenza di ponti. Quanti sono in tutto i distretti?
->
-> - **(A)** 6
-> - **(B)** 7
-> - **(C)** 1
-> - **(D)** 2
-> - **(E)** 5
-
-**Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
-**Metodo:** [[method_grafi|Teoria dei grafi]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_modellizzazione|Modellizzazione / traduzione del testo]]
-**Area:** [[Algebra e Analisi]], [[Aritmetica e Teoria dei Numeri]]
-**Risposta:** D
-**Fonte:** [apri PDF p.4](https://drive.google.com/file/d/16ZG5msIm07ttOUzhgedgG24X76im2-w5/view)
-
-
-<div class="qlang-split" data-lang="en"></div>
-
-
-*Minimum p(-2) of a quartic polynomial with constraints and p(a)>=a^3*
-
-> In a large lake there are 50 islands, numbered from 2 to 51. Two different islands are connected by a bridge if and only if one of their respective numbers divides the other. For each island, its district consists of the island itself and all those reachable from it via a sequence of bridges. How many districts are there in total?
->
-> - **(A)** 6
-> - **(B)** 7
-> - **(C)** 1
-> - **(D)** 2
-> - **(E)** 5
-
-
-**Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Arithmetic / Number theory]]
-**Metodo:** [[method_grafi|Graph theory]]
-**Abilita:** [[skill_manipolazione_algebrica|Algebraic manipulation]], [[skill_modellizzazione|Modelling / translating the text]]
-**Area:** [[Algebra e Analisi|Algebra and analysis]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
-
-
-
-<span class="atom-split" id="q13" data-atom="q13" data-title="Quesito 13" data-tags="topic_combinatoria,topic_aritmetica,topic_geometria_piana,method_coordinate,skill_conteggio_sistematico,skill_ragionamento_geometrico"></span>
-
-<div class="qlang-switch" data-default="it"></div>
-
-
-*Abbinamenti palline-cassetti con MCD(a,b)=1*
-
-> La circonferenza ω passa per il vertice D del rettangolo
-> ABCD ed è tangente ai lati AB e BC nei punti P e Q.
-> I segmenti AP e CQ misurano, nell’ordine, 3 m e 4 m.
-> Quanti m2 misura l’area del rettangolo ABCD ?
-> A
-> B
-> C
-> D
-> P
-> Q
-> ω
->
-> - **(A)** 72
-> - **(B)** 75
-> - **(C)** 80
-> - **(D)** 84
-> - **(E)** 81
-
-**Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_piana|Geometria piana]]
-**Metodo:** [[method_coordinate|Metodo delle coordinate]]
-**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
-**Area:** [[Combinatoria, Logica e Probabilita]], [[Aritmetica e Teoria dei Numeri]], [[Geometria]]
-**Risposta:** 3600
-**Fonte:** [apri PDF p.4](https://drive.google.com/file/d/16ZG5msIm07ttOUzhgedgG24X76im2-w5/view)
-
-
-<div class="qlang-split" data-lang="en"></div>
-
-
-*Pairings of balls-drawers with MCD(a,b)=1*
-
-> The circle ω passes through vertex D of rectangle ABCD and is tangent to sides AB and BC at points P and Q.
-> The segments AP and CQ measure, in order, 3 m and 4 m.
-> How many m2 does the area of rectangle ABCD measure?
-> A
-> B
-> C
-> D
-> P
-> Q
-> ω
->
-> - **(A)** 72
-> - **(B)** 75
-> - **(C)** 80
-> - **(D)** 84
-> - **(E)** 81
-
-
-**Topic:** [[topic_combinatoria|Combinatorics]], [[topic_aritmetica|Arithmetic / Number theory]], [[topic_geometria_piana|Plane geometry]]
-**Metodo:** [[method_coordinate|Coordinate method]]
-**Abilita:** [[skill_conteggio_sistematico|Systematic counting]], [[skill_ragionamento_geometrico|Geometric reasoning]]
-**Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Geometria|Geometry]]
-
-
-
-<span class="atom-split" id="q14" data-atom="q14" data-title="Quesito 14" data-tags="topic_geometria_piana,topic_probabilita,topic_combinatoria,method_casework,method_casi_conteggio,skill_ragionamento_geometrico,skill_conteggio_sistematico,skill_modellizzazione"></span>
-
-<div class="qlang-switch" data-default="it"></div>
-
-
-*Angolo in A di triangolo isoscele con AD+BD=BC*
-
-> Sara vuole fare una camminata lungo il bordo di un parco di forma quadrata, i cui
-> lati misurano 1 km ciascuno. Partendo da un vertice V , con un lancio di moneta
-> sceglie casualmente in quale direzione andare e percorre un intero lato del quadrato.
-> Ogni volta che raggiunge un vertice, fa un nuovo lancio di moneta per scegliere la
-> direzione.
-> Se la camminata sarà di 4 km, qual è la probabilità che si concluda
-> proprio nel vertice V da cui era partita?
->
-> - **(A)** 5/16
-> - **(B)** 1/8
-> - **(C)** 1/2
-> - **(D)** 1/4
-> - **(E)** 3/8
-
-**Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_probabilita|Probabilita e statistica]], [[topic_combinatoria|Combinatoria]]
-**Metodo:** [[method_casework|Analisi per casi]], [[method_casi_conteggio|Conteggio per casi]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_modellizzazione|Modellizzazione / traduzione del testo]]
 **Area:** [[Geometria]], [[Combinatoria, Logica e Probabilita]]
-**Risposta:** 100
-**Fonte:** [apri PDF p.4](https://drive.google.com/file/d/16ZG5msIm07ttOUzhgedgG24X76im2-w5/view)
+**Risposta:** B · chiave ufficiale: E (archimede2025_testi_soluzioni.pdf, versione triennio (gara 27/11/2025))
+**Fonte:** [apri PDF p.3](https://drive.google.com/file/d/1RGoDAGgGcuG2BBtu5OZKKWqbN3WR1MqQ/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Angle at A of an isosceles triangle with AD+BD=BC*
+*Length CQ given a square and areas of polygons*
 
-> Sara wants to take a walk along the edge of a square-shaped park, whose sides measure 1 km each. Starting from a vertex V, she randomly chooses which direction to go by flipping a coin and walks along a whole side of the square. Each time she reaches a vertex, she flips a new coin to choose the direction.
-> If the walk is 4 km long, what is the probability that it ends exactly at the vertex V from which she started?
+> Giulia has a bag with 17 mint candies, which she wants to share with three
+> friends and with her cousin Claudia. Each of them, including Giulia herself, must
+> receive at least one candy; moreover, so as not to create ill feeling, Giulia's three friends must receive the same number of candies. In how many ways can Giulia make the division?
 >
-> - **(A)** 5/16
-> - **(B)** 1/8
-> - **(C)** 1/2
-> - **(D)** 1/4
-> - **(E)** 3/8
+> - **(A)** 33
+> - **(B)** 36
+> - **(C)** 32
+> - **(D)** 30
+> - **(E)** 35
 
 
-**Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_probabilita|Probability and statistics]], [[topic_combinatoria|Combinatorics]]
-**Metodo:** [[method_casework|Case analysis]], [[method_casi_conteggio|Counting by cases]]
+**Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_combinatoria|Combinatorics]]
+**Metodo:** [[method_conteggio|Combinatorial counting]], [[method_casi_conteggio|Counting by cases]]
 **Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]], [[skill_conteggio_sistematico|Systematic counting]], [[skill_modellizzazione|Modelling / translating the text]]
 **Area:** [[Geometria|Geometry]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
 
 
 
-<span class="atom-split" id="q15" data-atom="q15" data-title="Quesito 15" data-tags="topic_combinatoria,topic_aritmetica,method_invarianti,method_backward,skill_astrazione,skill_riconoscimento_pattern"></span>
+<span class="atom-split" id="q05" data-atom="q05" data-title="Quesito 5" data-tags="topic_probabilita,topic_algebra,method_conteggio,skill_manipolazione_algebrica,skill_modellizzazione,skill_lettura_attenta"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Berenice determina i numeri da somme adiacenti*
+*Massimo numero di facce arancioni con probabilita stesso colore 50%*
 
-> Alberto e Barbara fanno una gara di braccio di ferro in questo modo: all’inizio
-> hanno entrambi 1 punto; ad ogni sfida, chi vince guadagna tanti punti quanti ne
-> ha l’avversario in quel momento, mentre chi perde mantiene il punteggio che aveva.
-> Dopo un certo numero di sfide, Barbara ha 9000 punti.
-> Quale, tra i seguenti, potrebbe essere il punteggio di Alberto?
+> Alice ha un orologio piuttosto strano. C’è il classico quadrante a 12 ore, con la
+> lancetta delle ore e quella dei minuti. Tuttavia, mentre la lancetta dei minuti si
+> muove come al solito (ruotando in senso orario), quella delle ore procede al contrario
+> (in senso anti-orario). Quante volte le due lancette si incroceranno nell’arco di una
+> giornata (ossia da mezzanotte alla mezzanotte successiva, considerando sia l’istante
+> iniziale sia l’istante finale)?
 >
-> - **(A)** 5005
-> - **(B)** 4114
-> - **(C)** 3130
-> - **(D)** 3003
-> - **(E)** 7117
+> - **(A)** 27
+> - **(B)** 26
+> - **(C)** 25
+> - **(D)** 24
+> - **(E)** 23
 
-**Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
-**Metodo:** [[method_invarianti|Invarianti / monovarianti]], [[method_backward|Ragionamento all'indietro]]
-**Abilita:** [[skill_astrazione|Astrazione / generalizzazione]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
-**Area:** [[Combinatoria, Logica e Probabilita]], [[Aritmetica e Teoria dei Numeri]]
-**Fonte:** [apri PDF p.5](https://drive.google.com/file/d/16ZG5msIm07ttOUzhgedgG24X76im2-w5/view)
+**Topic:** [[topic_probabilita|Probabilita e statistica]], [[topic_algebra|Algebra]]
+**Metodo:** [[method_conteggio|Conteggio combinatorio]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_modellizzazione|Modellizzazione / traduzione del testo]], [[skill_lettura_attenta|Lettura attenta del testo]]
+**Area:** [[Combinatoria, Logica e Probabilita]], [[Algebra e Analisi]]
+**Risposta:** D · chiave ufficiale: A (archimede2025_testi_soluzioni.pdf, versione triennio (gara 27/11/2025))
+**Fonte:** [apri PDF p.3](https://drive.google.com/file/d/1RGoDAGgGcuG2BBtu5OZKKWqbN3WR1MqQ/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Berenice determines the numbers from adjacent sums*
+*Maximum number of orange faces with 50% probability of the same colour*
 
-> Alberto and Barbara have a tug-of-war contest in this way: at the start
-> they both have 1 point; at each challenge, the winner gains as many points as
-> the opponent has at that moment, while the loser keeps the score they had.
-> After a certain number of challenges, Barbara has 9000 points.
-> Which, among the following, could be Alberto's score?
+> Alice has a rather strange clock. There is the classic 12-hour dial, with the hour hand and the minute hand. However, while the minute hand moves as usual (rotating clockwise), the hour hand moves in the opposite direction (counterclockwise). How many times will the two hands cross over the course of a day (that is, from midnight to the next midnight, considering both the initial and the final instant)?
 >
-> - **(A)** 5005
-> - **(B)** 4114
-> - **(C)** 3130
-> - **(D)** 3003
-> - **(E)** 7117
+> - **(A)** 27
+> - **(B)** 26
+> - **(C)** 25
+> - **(D)** 24
+> - **(E)** 23
 
 
-**Topic:** [[topic_combinatoria|Combinatorics]], [[topic_aritmetica|Arithmetic / Number theory]]
-**Metodo:** [[method_invarianti|Invariants / monovariants]], [[method_backward|Working backwards]]
-**Abilita:** [[skill_astrazione|Abstraction / generalisation]], [[skill_riconoscimento_pattern|Pattern recognition]]
-**Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Topic:** [[topic_probabilita|Probability and statistics]], [[topic_algebra|Algebra]]
+**Metodo:** [[method_conteggio|Combinatorial counting]]
+**Abilita:** [[skill_manipolazione_algebrica|Algebraic manipulation]], [[skill_modellizzazione|Modelling / translating the text]], [[skill_lettura_attenta|Careful reading of the text]]
+**Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Algebra e Analisi|Algebra and analysis]]
 
 
 
-<span class="atom-split" id="q16" data-atom="q16" data-title="Quesito 16" data-tags="topic_geometria_piana,method_simmetria,skill_ragionamento_geometrico"></span>
+<span class="atom-split" id="q06" data-atom="q06" data-title="Quesito 6" data-tags="topic_aritmetica,topic_logica,method_casework,skill_lettura_attenta,skill_casework_accurato,skill_modellizzazione"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Altezze, simmetrico e ciclicita, similitudine e perpendicolarita AP*
+*massimo divisore = k volte minimo divisore >1*
 
-> Considerato un trapezio PQRS, dove il lato PQ è
-> parallelo a RS, sia T il punto della diagonale QS tale che
-> RT sia parallelo a SP. Le aree dei triangoli QRT e RST
-> misurano, nell’ordine, 6 e 4 m2. Quanti m2 misura l’area
-> dell’intero trapezio PQRS ?
-> P
-> Q
-> R
-> S
-> T
-> 6
-> 4
+> Nell’isola dei cavalieri e dei furfanti, ciascun abitante o è un cavaliere (che dice
+> sempre la verità) o è un furfante (che mente sempre). La classe di Dino è formata
+> da 23 alunni in tutto. Il suo compagno di banco Filippo dichiara: “in classe nostra
+> ci sono precisamente 13 furfanti”. Altri 10 compagni affermano poi: “Dino è un
+> cavaliere”, gli altri 11 dicono invece: “Dino è un furfante”. Dino preferisce non
+> sbilanciarsi e resta in silenzio. Quanti sono i cavalieri presenti nella classe?
 >
-> - **(A)** 30
-> - **(B)** 35
-> - **(C)** 32
-> - **(D)** 36
-> - **(E)** 27 311
+> - **(A)** 12
+> - **(B)** non si può stabilire
+> - **(C)** 13
+> - **(D)** 10
+> - **(E)** 11
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica, giochi, strategie]]
+**Metodo:** [[method_casework|Analisi per casi]]
+**Abilita:** [[skill_lettura_attenta|Lettura attenta del testo]], [[skill_casework_accurato|Casework accurato]], [[skill_modellizzazione|Modellizzazione / traduzione del testo]]
+**Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
+**Risposta:** E
+**Fonte:** [apri PDF p.3](https://drive.google.com/file/d/1RGoDAGgGcuG2BBtu5OZKKWqbN3WR1MqQ/view)
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Number of knights in Dino's class of knights and knaves*
+
+> On the island of knights and knaves, each inhabitant is either a knight (who always tells the truth) or a knave (who always lies). Dino's class consists of 23 students in all. His deskmate Filippo declares: "in our class there are exactly 13 knaves". Another 10 classmates then claim: "Dino is a knight", while the other 11 say: "Dino is a knave". Dino prefers not to commit himself and stays silent. How many knights are there in the class?
+>
+> - **(A)** 12
+> - **(B)** it cannot be determined
+> - **(C)** 13
+> - **(D)** 10
+> - **(E)** 11
+
+
+**Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_logica|Logic, games and strategies]]
+**Metodo:** [[method_casework|Case analysis]]
+**Abilita:** [[skill_lettura_attenta|Careful reading]], [[skill_casework_accurato|Careful case analysis]], [[skill_modellizzazione|Modelling / translating the text]]
+**Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+
+
+
+<span class="atom-split" id="q07" data-atom="q07" data-title="Quesito 7" data-tags="topic_geometria_piana,method_coordinate,skill_ragionamento_geometrico"></span>
+
+<div class="qlang-switch" data-default="it"></div>
+
+
+*Area cerchio da corde perpendicolari, teorema delle corde*
+
+> I lati del quadrato ABCD misurano 3 cm. I lati del
+> quadrato EFGH dividono i lati di ABCD in tre
+> parti uguali. Quanti cm2 misura l’area di EFGH?
+> A
+> B
+> C
+> D
+> E
+> F
+> G
+> H
+>
+> - **(A)** 25/3
+> - **(B)** 9
+> - **(C)** 8
+> - **(D)** 16 3 √ 2
+> - **(E)** 6 √ 2
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
-**Metodo:** [[method_simmetria|Sfruttamento della simmetria]]
+**Metodo:** [[method_coordinate|Metodo delle coordinate]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
 **Area:** [[Geometria]]
-**Fonte:** [apri PDF p.7](https://drive.google.com/file/d/16ZG5msIm07ttOUzhgedgG24X76im2-w5/view)
+**Risposta:** C
+**Fonte:** [apri PDF p.3](https://drive.google.com/file/d/1RGoDAGgGcuG2BBtu5OZKKWqbN3WR1MqQ/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Heights, symmetry and cyclicity, similarity and perpendicularity AP*
+*Area of a circle from perpendicular chords, chord theorem*
 
-> Consider a trapezium PQRS, where side PQ is parallel to RS, and let T be the point on diagonal QS such that RT is parallel to SP. The areas of triangles QRT and RST measure, in order, 6 and 4 m². How many m² is the area of the whole trapezium PQRS?
-> P
-> Q
-> R
-> S
-> T
-> 6
-> 4
+> The sides of square ABCD measure 3 cm. The sides of square EFGH divide the sides of ABCD into three equal parts. What is the area of EFGH in cm2?
+> A
+> B
+> C
+> D
+> E
+> F
+> G
+> H
 >
-> - **(A)** 30
-> - **(B)** 35
-> - **(C)** 32
-> - **(D)** 36
-> - **(E)** 27 311
+> - **(A)** 25/3
+> - **(B)** 9
+> - **(C)** 8
+> - **(D)** 16 3 √ 2
+> - **(E)** 6 √ 2
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
-**Method:** [[method_simmetria|Using symmetry]]
-**Skill:** [[skill_ragionamento_geometrico|Geometric reasoning]]
+**Metodo:** [[method_coordinate|Coordinate method]]
+**Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]]
 **Area:** [[Geometria|Geometry]]
 
 
 
-<span class="atom-split" id="q17" data-atom="q17" data-title="Quesito 17" data-tags="topic_aritmetica,method_congruenze,skill_manipolazione_algebrica"></span>
+<span class="atom-split" id="q08" data-atom="q08" data-title="Quesito 8" data-tags="topic_algebra,topic_funzionali,topic_combinatoria,method_conteggio,skill_manipolazione_algebrica,skill_conteggio_sistematico"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
 
-*mcm(a,b)=n(a+b) e mcm(a,b,c)=n(a+b+c)*
+*Polinomio che concatena cifre 4, valore p(10)*
 
-> **[Problema non presente]** La prova Archimede 2025 Gara Triennio (28 novembre 2024) è costituita da soli 16 problemi. Il problema 17 non esiste in questo documento.
+> Enrico sta scrivendo, in ordine alfabetico, tutti i possibili anagrammi della parola
+> NUMERO. Quale posizione occupa la parola NUMERO in questo elenco?
+>
+> - **(A)** la 341a
+> - **(B)** la 344a
+> - **(C)** la 361a
+> - **(D)** la 337a
+> - **(E)** la 336a
 
-**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
-**Metodo:** [[method_congruenze|Aritmetica modulare / congruenze]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]]
-**Area:** [[Aritmetica e Teoria dei Numeri]]
-**Fonte:** [apri PDF p.9](https://drive.google.com/file/d/16ZG5msIm07ttOUzhgedgG24X76im2-w5/view)
+**Topic:** [[topic_algebra|Algebra]], [[topic_funzionali|Equazioni funzionali / successioni]], [[topic_combinatoria|Combinatoria]]
+**Metodo:** [[method_conteggio|Conteggio combinatorio]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_conteggio_sistematico|Conteggio sistematico]]
+**Area:** [[Algebra e Analisi]], [[Combinatoria, Logica e Probabilita]]
+**Risposta:** B
+**Fonte:** [apri PDF p.3](https://drive.google.com/file/d/1RGoDAGgGcuG2BBtu5OZKKWqbN3WR1MqQ/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*mcm(a,b)=n(a+b) and mcm(a,b,c)=n(a+b+c)*
+*Position of NUMERO among its anagrams in alphabetical order*
 
-> **[Problem not present]** The Archimede 2025 Senior paper (28 November 2024) consists of only 16 problems. Problem 17 does not exist in this document.
+> Enrico is writing, in alphabetical order, all possible anagrams of the word NUMERO. What position does the word NUMERO occupy in this list?
+>
+> - **(A)** the 341st
+> - **(B)** the 344th
+> - **(C)** the 361st
+> - **(D)** the 337th
+> - **(E)** the 336th
 
 
-**Topic:** [[topic_aritmetica|Arithmetic / Number theory]]
-**Method:** [[method_congruenze|Modular arithmetic / congruences]]
-**Skill:** [[skill_manipolazione_algebrica|Algebraic manipulation]]
-**Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Topic:** [[topic_algebra|Algebra]], [[topic_funzionali|Functional equations / sequences]], [[topic_combinatoria|Combinatorics]]
+**Metodo:** [[method_conteggio|Combinatorial counting]]
+**Abilita:** [[skill_manipolazione_algebrica|Algebraic manipulation]], [[skill_conteggio_sistematico|Systematic counting]]
+**Area:** [[Algebra e Analisi|Algebra and analysis]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+
+
+
+<span class="atom-split" id="q09" data-atom="q09" data-title="Quesito 9" data-tags="topic_aritmetica,topic_combinatoria,topic_algebra,topic_disuguaglianze,method_disuguaglianze,skill_casework_accurato,skill_manipolazione_algebrica"></span>
+
+<div class="qlang-switch" data-default="it"></div>
+
+
+*Coppie di palindromi di 4 cifre con differenza palindroma*
+
+> Il numero reale k soddisfa la relazione −1 < k < 0. Si può concludere che . . .
+>
+> - **(A)** 1 k < k2 < k3 < 1 k2
+> - **(B)** k < 1 k < k2 < 1 k2
+> - **(C)** 1 k < k3 < 1 k2 < k2
+> - **(D)** 1 k < k3 < k2 < 1 k2
+> - **(E)** k3 < 1 k < k2 < 1 k2
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]], [[topic_disuguaglianze|Disuguaglianze]]
+**Metodo:** [[method_disuguaglianze|Disuguaglianze classiche]]
+**Abilita:** [[skill_casework_accurato|Casework accurato]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
+**Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]], [[Algebra e Analisi]]
+**Risposta:** C · chiave ufficiale: D (archimede2025_testi_soluzioni.pdf, versione triennio (gara 27/11/2025))
+**Fonte:** [apri PDF p.4](https://drive.google.com/file/d/1RGoDAGgGcuG2BBtu5OZKKWqbN3WR1MqQ/view)
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Pairs of four-digit palindromes with palindromic difference*
+
+> The real number k satisfies the relation −1 < k < 0. It can be concluded that . . .
+>
+> - **(A)** 1 k < k2 < k3 < 1 k2
+> - **(B)** k < 1 k < k2 < 1 k2
+> - **(C)** 1 k < k3 < 1 k2 < k2
+> - **(D)** 1 k < k3 < k2 < 1 k2
+> - **(E)** k3 < 1 k < k2 < 1 k2
+
+
+**Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]], [[topic_algebra|Algebra]], [[topic_disuguaglianze|Inequalities]]
+**Metodo:** [[method_disuguaglianze|Classical inequalities]]
+**Abilita:** [[skill_casework_accurato|Careful casework]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
+**Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Algebra e Analisi|Algebra and analysis]]
+
+
+
+<span class="atom-split" id="q10" data-atom="q10" data-title="Quesito 10" data-tags="topic_aritmetica,topic_algebra,topic_geometria_piana,method_estremalita,skill_astrazione,skill_ragionamento_geometrico"></span>
+
+<div class="qlang-switch" data-default="it"></div>
+
+
+*Coppie (a,b) con polinomio intero p(5,1)=a, p(17,19)=b*
+
+> I lati AB e BC del triangolo ABC sono suddivisi in 3
+> parti uguali dai punti P, Q e R, S. Si sa che l’area del
+> triangolo ABC è di 120 m2. Preso un punto X qualsiasi
+> del lato CA, quanti m2 misura, come minimo, l’area del
+> quadrilatero ombreggiato?
+> A
+> B
+> C
+> X
+> P
+> Q
+> R
+> S
+>
+> - **(A)** 64/3
+> - **(B)** 24
+> - **(C)** 20
+> - **(D)** 18
+> - **(E)** 81/4
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]], [[topic_geometria_piana|Geometria piana]]
+**Metodo:** [[method_estremalita|Principio di estremalita]]
+**Abilita:** [[skill_astrazione|Astrazione / generalizzazione]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
+**Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]], [[Geometria]]
+**Risposta:** B · chiave ufficiale: C (archimede2025_testi_soluzioni.pdf, versione triennio (gara 27/11/2025))
+**Fonte:** [apri PDF p.4](https://drive.google.com/file/d/1RGoDAGgGcuG2BBtu5OZKKWqbN3WR1MqQ/view)
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Pairs (a,b) with integer polynomial p(5,1)=a, p(17,19)=b*
+
+> The sides AB and BC of triangle ABC are divided into 3 equal parts by the points P, Q and R, S. It is known that the area of triangle ABC is 120 m2. For any point X on side CA, what is the minimum area, in m2, of the shaded quadrilateral?
+> A
+> B
+> C
+> X
+> P
+> Q
+> R
+> S
+>
+> - **(A)** 64/3
+> - **(B)** 24
+> - **(C)** 20
+> - **(D)** 18
+> - **(E)** 81/4
+
+
+**Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_algebra|Algebra]], [[topic_geometria_piana|Plane geometry]]
+**Metodo:** [[method_estremalita|Extremal principle]]
+**Abilita:** [[skill_astrazione|Abstraction / generalisation]], [[skill_ragionamento_geometrico|Geometric reasoning]]
+**Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Algebra e Analisi|Algebra and analysis]], [[Geometria|Geometry]]
+
+
+
+<span class="atom-split" id="q11" data-atom="q11" data-title="Quesito 11" data-tags="topic_geometria_piana,topic_aritmetica,topic_algebra,method_congruenze,method_estremalita,method_fattorizzazione,method_casework,skill_ragionamento_geometrico,skill_manipolazione_algebrica,skill_casework_accurato"></span>
+
+<div class="qlang-switch" data-default="it"></div>
+
+
+*Somma valori angolo CAB in trapezio con condizioni su P*
+
+> I numeri naturali a, b, c sono primi e soddisfano la relazione abc = 3 (a+b+c)+1.
+> Quale può essere, al massimo, il valore della quantità 5a + 3b + c ?
+>
+> - **(A)** 79
+> - **(B)** 73
+> - **(C)** 75
+> - **(D)** 71
+> - **(E)** 77
+
+**Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
+**Metodo:** [[method_congruenze|Aritmetica modulare / congruenze]], [[method_estremalita|Principio di estremalita]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]], [[method_casework|Analisi per casi]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_casework_accurato|Casework accurato]]
+**Area:** [[Geometria]], [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
+**Risposta:** B
+**Fonte:** [apri PDF p.4](https://drive.google.com/file/d/1RGoDAGgGcuG2BBtu5OZKKWqbN3WR1MqQ/view)
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Sum of values of angle CAB in a trapezium with conditions on P*
+
+> The natural numbers a, b, c are prime and satisfy the relation abc = 3 (a+b+c)+1.
+> What can be, at most, the value of the quantity 5a + 3b + c ?
+>
+> - **(A)** 79
+> - **(B)** 73
+> - **(C)** 75
+> - **(D)** 71
+> - **(E)** 77
+
+
+**Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_aritmetica|Arithmetic / Number theory]], [[topic_algebra|Algebra]]
+**Metodo:** [[method_congruenze|Modular arithmetic / congruences]], [[method_estremalita|Extremal principle]], [[method_fattorizzazione|Factorisation / algebraic manipulation]], [[method_casework|Case analysis]]
+**Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]], [[skill_manipolazione_algebrica|Algebraic manipulation]], [[skill_casework_accurato|Careful case analysis]]
+**Area:** [[Geometria|Geometry]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Algebra e Analisi|Algebra and analysis]]
+
+
+
+<span class="atom-split" id="q12" data-atom="q12" data-title="Quesito 12" data-tags="topic_algebra,topic_geometria_analitica,topic_probabilita,topic_combinatoria,method_conteggio,skill_manipolazione_algebrica,skill_conteggio_sistematico,skill_modellizzazione"></span>
+
+<div class="qlang-switch" data-default="it"></div>
+
+
+*Minimo di x+y con vincoli e equazione con radici*
+
+> Michela mette in fila, su un ripiano della sua libreria, 5 libri di narrativa, 3 di poesia
+> e 2 libri fotografici, in maniera del tutto casuale. Qual è la probabilità che i libri
+> di poesia vengano a trovarsi tutti e 3 vicini (senza altri libri in mezzo a loro)?
+>
+> - **(A)** 1/24
+> - **(B)** 1/72
+> - **(C)** 1/120
+> - **(D)** 3/10
+> - **(E)** 1/15
+
+**Topic:** [[topic_algebra|Algebra]], [[topic_geometria_analitica|Geometria analitica]], [[topic_probabilita|Probabilita e statistica]], [[topic_combinatoria|Combinatoria]]
+**Metodo:** [[method_conteggio|Conteggio combinatorio]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_modellizzazione|Modellizzazione / traduzione del testo]]
+**Area:** [[Algebra e Analisi]], [[Geometria]], [[Combinatoria, Logica e Probabilita]]
+**Risposta:** E
+**Fonte:** [apri PDF p.4](https://drive.google.com/file/d/1RGoDAGgGcuG2BBtu5OZKKWqbN3WR1MqQ/view)
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Minimum of x+y with constraints and equation with roots*
+
+> Michela lines up, on a shelf of her bookcase, 5 novels, 3 poetry books and 2 photography books, completely at random. What is the probability that the poetry books all end up next to each other (with no other books in between them)?
+>
+> - **(A)** 1/24
+> - **(B)** 1/72
+> - **(C)** 1/120
+> - **(D)** 3/10
+> - **(E)** 1/15
+
+
+**Topic:** [[topic_algebra|Algebra]], [[topic_geometria_analitica|Analytic geometry]], [[topic_probabilita|Probability and statistics]], [[topic_combinatoria|Combinatorics]]
+**Metodo:** [[method_conteggio|Combinatorial counting]]
+**Abilita:** [[skill_manipolazione_algebrica|Algebraic manipulation]], [[skill_conteggio_sistematico|Systematic counting]], [[skill_modellizzazione|Modelling / translating the text]]
+**Area:** [[Algebra e Analisi|Algebra and analysis]], [[Geometria|Geometry]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+
+
+
+<span class="atom-split" id="q13" data-atom="q13" data-title="Quesito 13" data-tags="topic_algebra,topic_combinatoria,topic_aritmetica,method_congruenze,method_conteggio,skill_modellizzazione,skill_conteggio_sistematico,skill_riconoscimento_pattern"></span>
+
+<div class="qlang-switch" data-default="it"></div>
+
+
+*Allenamento di corsa/cammino, valore x per finire a casa*
+
+> Giorgio ha una tabella quadrata formata da 4 × 4 caselle. Vuole disporre delle
+> monete su alcune caselle (non più di una per casella), in modo che ciascuna riga e
+> ciascuna colonna contengano un numero dispari di monete.
+> Quante sono le possibili configurazioni?
+>
+> - **(A)** 450
+> - **(B)** 441
+> - **(C)** 576
+> - **(D)** 480
+> - **(E)** 512
+
+**Topic:** [[topic_algebra|Algebra]], [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
+**Metodo:** [[method_congruenze|Aritmetica modulare / congruenze]], [[method_conteggio|Conteggio combinatorio]]
+**Abilita:** [[skill_modellizzazione|Modellizzazione / traduzione del testo]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
+**Area:** [[Algebra e Analisi]], [[Combinatoria, Logica e Probabilita]], [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** 50 · chiave ufficiale: E (archimede2025_testi_soluzioni.pdf, versione triennio (gara 27/11/2025))
+**Fonte:** [apri PDF p.4](https://drive.google.com/file/d/1RGoDAGgGcuG2BBtu5OZKKWqbN3WR1MqQ/view)
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Running/walking practice, value x to finish at home*
+
+> Giorgio has a square table made up of 4 × 4 cells. He wants to place coins on some cells (no more than one per cell) so that each row and each column contain an odd number of coins.
+> How many possible configurations are there?
+>
+> - **(A)** 450
+> - **(B)** 441
+> - **(C)** 576
+> - **(D)** 480
+> - **(E)** 512
+
+
+**Topic:** [[topic_algebra|Algebra]], [[topic_combinatoria|Combinatorics]], [[topic_aritmetica|Arithmetic / Number theory]]
+**Metodo:** [[method_congruenze|Modular arithmetic / congruences]], [[method_conteggio|Combinatorial counting]]
+**Abilita:** [[skill_modellizzazione|Modelling / translating the text]], [[skill_conteggio_sistematico|Systematic counting]], [[skill_riconoscimento_pattern|Pattern recognition]]
+**Area:** [[Algebra e Analisi|Algebra and analysis]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+
+
+
+<span class="atom-split" id="q14" data-atom="q14" data-title="Quesito 14" data-tags="topic_aritmetica,topic_combinatoria,topic_geometria_piana,method_coordinate,skill_conteggio_sistematico,skill_ragionamento_geometrico,skill_manipolazione_algebrica"></span>
+
+<div class="qlang-switch" data-default="it"></div>
+
+
+*Terne (x,y,z) con x+y+z+MCD(x,y,z)=24*
+
+> Un quadrato di lato 4 cm contiene tre cerchi, tangenti tra
+> loro e tangenti ai lati del quadrato, come nella figura qui a
+> fianco. I cerchi α e β hanno lo stesso raggio.
+> Quanti cm misura il raggio di γ ?
+> α
+> β
+> γ
+>
+> - **(A)** 7/6
+> - **(B)** 1
+> - **(C)** 5/4
+> - **(D)** 9/8
+> - **(E)** 10/9
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
+**Metodo:** [[method_coordinate|Metodo delle coordinate]]
+**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
+**Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]], [[Geometria]]
+**Risposta:** 298 · chiave ufficiale: D (archimede2025_testi_soluzioni.pdf, versione triennio (gara 27/11/2025))
+**Fonte:** [apri PDF p.4](https://drive.google.com/file/d/1RGoDAGgGcuG2BBtu5OZKKWqbN3WR1MqQ/view)
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Triples (x,y,z) with x+y+z+GCD(x,y,z)=24*
+
+> A square of side 4 cm contains three circles, tangent to one another and tangent to the sides of the square, as in the figure alongside. The circles α and β have the same radius.
+> How many cm is the radius of γ?
+> α
+> β
+> γ
+>
+> - **(A)** 7/6
+> - **(B)** 1
+> - **(C)** 5/4
+> - **(D)** 9/8
+> - **(E)** 10/9
+
+
+**Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]], [[topic_geometria_piana|Plane geometry]]
+**Metodo:** [[method_coordinate|Coordinate method]]
+**Abilita:** [[skill_conteggio_sistematico|Systematic counting]], [[skill_ragionamento_geometrico|Geometric reasoning]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
+**Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Geometria|Geometry]]
+
+
+
+<span class="atom-split" id="q15" data-atom="q15" data-title="Quesito 15" data-tags="topic_geometria_piana,topic_combinatoria,topic_geometria_solida,method_conteggio,method_simmetria,method_casi_conteggio,skill_ragionamento_geometrico,skill_conteggio_sistematico,skill_astrazione"></span>
+
+<div class="qlang-switch" data-default="it"></div>
+
+
+*Triangolo isoscele con BC=BP, rapporto BC/AB e parallelogramma*
+
+> Emma è impegnata a colorare le facce di un gran numero di cubi. Ha a disposizione
+> 7 colori diversi. In ciascun cubo, vuole colorare 1 faccia di un colore, altre 2 facce di
+> un altro colore e le altre 3 di un altro colore ancora. Quanti cubi, al massimo, potrà
+> colorare in modi tra loro differenti?
+> (le colorazioni di due cubi vanno considerate
+> uguali se, muovendoli in qualsiasi maniera, essi non appaiono distinguibili dai colori
+> delle facce)
+> 
+>
+> - **(A)** 630
+> - **(B)** 840
+> - **(C)** 420
+> - **(D)** 1050
+> - **(E)** 210
+
+**Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]]
+**Metodo:** [[method_conteggio|Conteggio combinatorio]], [[method_simmetria|Sfruttamento della simmetria]], [[method_casi_conteggio|Conteggio per casi]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_astrazione|Astrazione / generalizzazione]]
+**Area:** [[Geometria]], [[Combinatoria, Logica e Probabilita]]
+**Risposta:** A
+**Fonte:** [apri PDF p.5](https://drive.google.com/file/d/1RGoDAGgGcuG2BBtu5OZKKWqbN3WR1MqQ/view)
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Isosceles triangle with BC=BP, ratio BC/AB and parallelogram*
+
+> Emma is busy colouring the faces of a large number of cubes. She has 7 different colours available. In each cube, she wants to colour 1 face one colour, another 2 faces a second colour and the remaining 3 a third colour. What is the maximum number of cubes she can colour in mutually different ways?
+> (two colourings of two cubes are considered equal if, by moving them in any way, they do not appear distinguishable by the colours of the faces)
+> 
+> - **(A)** 630
+> - **(B)** 840
+> - **(C)** 420
+> - **(D)** 1050
+> - **(E)** 210
+
+
+**Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_combinatoria|Combinatorics]], [[topic_geometria_solida|Solid geometry]]
+**Metodo:** [[method_conteggio|Combinatorial counting]], [[method_simmetria|Using symmetry]], [[method_casi_conteggio|Counting by cases]]
+**Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]], [[skill_conteggio_sistematico|Systematic counting]], [[skill_astrazione|Abstraction / generalisation]]
+**Area:** [[Geometria|Geometry]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+
+
+
+<span class="atom-split" id="q16" data-atom="q16" data-title="Quesito 16" data-tags="topic_combinatoria,topic_geometria_piana,skill_casework_accurato,skill_ragionamento_geometrico,skill_manipolazione_algebrica"></span>
+
+<div class="qlang-switch" data-default="it"></div>
+
+
+*Griglia 11x11 ciliegi/peschi, condizioni di fioritura*
+
+> Il quadrilatero ABCD è inscritto in una circonferenza. Indicato con E il punto
+> d’intersezione tra le diagonali AC e BD, si sa che AC = 10 AE e BD = 5 BE.
+> Qual è il rapporto tra la diagonale maggiore e quella minore?
+>
+> - **(A)** 2
+> - **(B)** 4/3
+> - **(C)** 3/2
+> - **(D)** 5/4
+> - **(E)** 8/5 311
+
+**Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
+**Abilita:** [[skill_casework_accurato|Casework accurato]], [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
+**Area:** [[Combinatoria, Logica e Probabilita]], [[Geometria]]
+**Risposta:** B
+**Fonte:** [apri PDF p.7](https://drive.google.com/file/d/1RGoDAGgGcuG2BBtu5OZKKWqbN3WR1MqQ/view)
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*11x11 grid of cherries/peaches, flowering conditions*
+
+> A quadrilateral ABCD is inscribed in a circle. Let E be the point of intersection of the diagonals AC and BD, and suppose AC = 10 AE and BD = 5 BE. What is the ratio of the longer diagonal to the shorter diagonal?
+>
+> - **(A)** 2
+> - **(B)** 4/3
+> - **(C)** 3/2
+> - **(D)** 5/4
+> - **(E)** 8/5 311
+
+
+**Topic:** [[topic_combinatoria|Combinatorics]], [[topic_geometria_piana|Plane geometry]]
+**Abilita:** [[skill_casework_accurato|Careful casework]], [[skill_ragionamento_geometrico|Geometric reasoning]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
+**Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Geometria|Geometry]]

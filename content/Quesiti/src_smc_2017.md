@@ -1097,31 +1097,6 @@ level: Senior Mathematical Challenge
 **Area:** [[Geometria]]
 
 
-
-<span class="atom-split" id="q22 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q22 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 22" data-tags="topic_geometria_piana,skill_ragionamento_geometrico,skill_manipolazione_algebrica"></span>
-
-*Regular octagon and inscribed square formed by four diagonals; square edges have length 1. Find area of octagon.*
-
-> The diagram shows a regular octagon and a square formed by drawing four diagonals of the octagon. The edges of the square have length $1$.
-> 
-> What is the area of the octagon?
->
-> - **(A)** $\dfrac{\sqrt{6}}{2}$
-> - **(B)** $\dfrac{3}{2}$
-> - **(C)** $\dfrac{2\sqrt{2}}{3}$
-> - **(D)** $\sqrt{2}$
-> - **(E)** $\dfrac{\sqrt{6}}{2}$
-
-![[src_smc_2017__Q22.png]]
-
-**Topic:** [[topic_geometria_piana|Geometria piana]]
-**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
-**Area:** [[Geometria]]
-**Risposta:** (D)
-**Fonte:** [apri PDF](https://drive.google.com/file/d/12VC7RLQaMaRu-nMn_4F1w9xBlhP5u-_i/view)
-
-
-
 <span class="atom-split" id="q23" data-atom="q23" data-title="Quesito 23" data-tags="topic_geometria_analitica,topic_algebra,method_coordinate,skill_manipolazione_algebrica,skill_ragionamento_geometrico"></span>
 
 <div class="qlang-switch" data-default="en"></div>

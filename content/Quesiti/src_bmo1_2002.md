@@ -139,21 +139,6 @@ level: BMO Round 1
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatoria, logica e probabilità]]
 
 
-
-<span class="atom-split" id="q04 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q04 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 4" data-tags="topic_combinatoria,method_conteggio,method_casework,method_ricorsione,skill_conteggio_sistematico,skill_ragionamento_geometrico"></span>
-
-*Count handshake pairings of 12 people at circular table, no adjacent pairs*
-
-> Twelve people are seated around a circular table. In how many ways can six pairs of people engage in handshakes so that no two people who shake hands are sitting next to each other? (Nobody is allowed to shake hands with more than one person at once.)
-
-**Topic:** [[topic_combinatoria|Combinatoria]]
-**Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]], [[method_ricorsione|Ricorsione]]
-**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
-**Area:** [[Combinatoria, Logica e Probabilita]]
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1SAj-0uYYOy870pd-gXcOffwjmTfQSrtn/view)
-
-
-
 <span class="atom-split" id="q05" data-atom="q05" data-title="Quesito 5" data-tags="topic_insiemi_funzioni,topic_algebra,topic_funzionali,method_induzione,method_ricorsione,skill_manipolazione_algebrica,skill_riconoscimento_pattern,skill_astrazione"></span>
 
 <div class="qlang-switch" data-default="en"></div>

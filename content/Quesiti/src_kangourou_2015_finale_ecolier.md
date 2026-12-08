@@ -81,25 +81,6 @@ level: kangourou
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
 
 
-
-<span class="atom-split" id="qe2 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="qe2 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito E2" data-tags="topic_logica,skill_lettura_attenta"></span>
-
-*Dado non regolare con condizioni somma facce opposte*
-
-> In un dado regolare la somma dei punti riportati su due facce opposte è sempre 7. Amedeo dice di aver costruito un dado non regolare per il quale si verificano tutti i seguenti tre fatti:
-> - vi sono facce con un numero dispari di punti;
-> - la somma dei punti riportati su due facce opposte è 7 se su una delle due compare un numero dispari di punti;
-> - la somma dei punti riportati su due facce opposte è 8 se su una delle due facce compare un numero pari di punti.
-> Anna non gli crede. Se pensi che abbia ragione Amedeo, indica uno dei dadi che potrebbe avere costruito; se pensi che faccia bene Anna a non credergli, spiega il motivo.
-
-**Topic:** [[topic_logica|Logica, giochi, strategie]]
-**Abilita:** [[skill_lettura_attenta|Lettura attenta del testo]]
-**Area:** [[Combinatoria, Logica e Probabilita]]
-**Risposta:** ha ragione Anna
-**Fonte:** [apri PDF p.1](https://drive.google.com/file/d/1O-xFIX4zZ-qz0k9i1ez_-HZRIJcc3aP1/view)
-
-
-
 <span class="atom-split" id="qe3" data-atom="qe3" data-title="Quesito E3" data-tags="topic_logica,method_casework,skill_modellizzazione,skill_casework_accurato,skill_lettura_attenta"></span>
 
 <div class="qlang-switch" data-default="it"></div>

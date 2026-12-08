@@ -204,7 +204,7 @@ level: triennio
 *Coppie reali con x^2k+y^2k=(xy)^k*
 
 > Sapendo che k è un numero intero positivo fissato, per quante coppie (x, y) di
-> numeri reali maggiori o uguali a 0 vale l’uguaglianza $x^2$k + y2k = (xy)k?
+> numeri reali maggiori o uguali a 0 vale l’uguaglianza $x^{2k} + y^{2k} = (xy)^k$?
 >
 > - **(A)** 0
 > - **(B)** 1

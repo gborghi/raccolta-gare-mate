@@ -355,21 +355,6 @@ level: Olimpiade Polacca Round 1
 **Area:** [[Combinatoria, Logica e Probabilita]]
 
 
-
-<span class="atom-split" id="q11 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q11 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 11" data-tags="topic_probabilita,topic_combinatoria,method_ricorsione,method_induzione,skill_conteggio_sistematico,skill_modellizzazione"></span>
-
-*Urn Polya scheme: white+black ball plus 50 white and 50 black; 50 times draw and return with extra same-color ball; most probable number of white balls.*
-
-> There are a white ball and a black ball in an urn. In addition, we are given 50 white and 50 black balls. We repeat the following procedure 50 times: we choose at random one ball from the urn and return it to the urn together with another ball of the same color. What will be the most probable numbers of white balls in the urn?
-
-**Topic:** [[topic_probabilita|Probabilità]], [[topic_combinatoria|Combinatoria]]
-**Metodo:** [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]]
-**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_modellizzazione|Modellizzazione]]
-**Area:** [[Combinatoria, Logica e Probabilita]]
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1V7oOSGsHAxL_5EghkpgLngf57hM1XtSP/view)
-
-
-
 <span class="atom-split" id="q12" data-atom="q12" data-title="Quesito 12" data-tags="topic_geometria_solida,method_casework,method_coordinate,skill_ragionamento_geometrico,skill_casework_accurato,skill_manipolazione_algebrica"></span>
 
 <div class="qlang-switch" data-default="en"></div>

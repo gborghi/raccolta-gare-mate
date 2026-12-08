@@ -179,26 +179,6 @@ level: OBM Nível 2
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1IF2AhS-oyKoh7_VN0FmjTtVwiNv_ZbJT/view)
 
 
-
-<span class="atom-split" id="q03 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q03 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 3" data-tags="topic_combinatoria,method_estremalita,method_casework,method_invarianti,skill_conteggio_sistematico,skill_ragionamento_geometrico,skill_stima"></span>
-
-*Longest guaranteed increasing path in 10×10 grid with 1–100*
-
-> The numbers $1$ to $100$ are placed without repetition, one in each cell of a $10 \times 10$ grid. An *increasing path of length $k$* in this grid is a sequence of cells $c_1, c_2, \ldots, c_k$ such that, for each $i = 2, 3, \ldots, k$, the following properties hold:
-> 
-> - cells $c_i$ and $c_{i-1}$ share a side or a vertex;
-> - the number in $c_i$ is greater than the number in $c_{i-1}$.
-> 
-> What is the largest positive integer $k$ such that we can always find an increasing path of length $k$, regardless of how the numbers $1$ to $100$ are arranged in the grid?
-
-**Topic:** [[topic_combinatoria|Combinatoria]]
-**Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]], [[method_invarianti|Invarianti]]
-**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_stima|Stima]]
-**Area:** [[Combinatoria, Logica e Probabilita]]
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1IF2AhS-oyKoh7_VN0FmjTtVwiNv_ZbJT/view)
-
-
-
 <span class="atom-split" id="q04" data-atom="q04" data-title="Quesito 4" data-tags="topic_aritmetica,topic_combinatoria,method_congruenze,method_conteggio,method_casework,skill_conteggio_sistematico,skill_manipolazione_algebrica,skill_riconoscimento_pattern"></span>
 
 <div class="qlang-switch" data-default="pt"></div>

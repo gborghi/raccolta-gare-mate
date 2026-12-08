@@ -429,24 +429,6 @@ level: squadre
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
 
 
-
-<span class="atom-split" id="q09 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q09 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 9" data-tags="topic_combinatoria,topic_logica,method_estremalita,method_invarianti,skill_casework_accurato"></span>
-
-*unioni e divisioni, numero massimo di mucchi*
-
-> **... e passatempi** (30 punti)
-> 
-> Eccone un altro. Si parte con un certo numero di mucchi di pietre e sono consentite le seguenti operazioni: se ne possono unire due e se ne può dividere uno in due mucchi uguali (se il numero delle pietre è pari). Supponendo che Obob parta con 3 mucchi fatti rispettivamente di 441, 1437 e 327 pietre qual è il numero massimo di mucchi a cui può arrivare?
-
-**Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica, giochi, strategie]]
-**Metodo:** [[method_estremalita|Principio di estremalita]], [[method_invarianti|Invarianti / monovarianti]]
-**Abilita:** [[skill_casework_accurato|Casework accurato]]
-**Area:** [[Combinatoria, Logica e Probabilita]]
-**Risposta:** 0735
-**Fonte:** [apri PDF p.2](https://drive.google.com/file/d/1BmICgzhXXszLqAUxg8mhu_z1YXo7y9a6/view)
-
-
-
 <span class="atom-split" id="q10" data-atom="q10" data-title="Quesito 10" data-tags="topic_algebra,topic_aritmetica,method_estremalita,method_fattorizzazione,method_casework,skill_manipolazione_algebrica,skill_casework_accurato"></span>
 
 <div class="qlang-switch" data-default="it"></div>

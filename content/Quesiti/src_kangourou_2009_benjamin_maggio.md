@@ -244,15 +244,3 @@ level: kangourou
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
 
 
-
-<span class="atom-split" id="qb6 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="qb6 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito B6" data-tags="topic_combinatoria,topic_logica,skill_casework_accurato"></span>
-
-*Chi ha vinto piu mani alla morra cinese*
-
-> In ogni mano del gioco della morra cinese ciascuno di due giocatori pronuncia contemporaneamente all'altro una delle tre parole *carta*, *forbici*, *sasso*: carta batte sasso, forbici batte carta e sasso batte forbici. Marco e Flora hanno giocato 10 mani nessuna delle quali è finita in pareggio (cioè le parole pronunciate in ogni singola mano sono sempre state diverse). Marco ha utilizzato 3 volte sasso, 6 volte forbici e 1 volta carta; Flora invece ha utilizzato 2 volte sasso, 4 volte forbici e 4 volte carta. Non sappiamo in quale ordine le parole sono state pronunciate. Chi ha vinto più mani e quante mani ha vinto?
-
-**Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica, giochi, strategie]]
-**Abilita:** [[skill_casework_accurato|Casework accurato]]
-**Area:** [[Combinatoria, Logica e Probabilita]]
-**Risposta:** Marco 7
-**Fonte:** [apri PDF p.1](https://drive.google.com/file/d/19pm5aviRkJPcSDCnWu9e_2Wl9DVc4vb2/view)

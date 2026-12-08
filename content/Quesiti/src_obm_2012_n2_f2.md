@@ -64,25 +64,6 @@ level: OBM Nível 2
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1eh3-XUlx8DQIfyrafQYPn3K5T8QkbX4r/view)
 
 
-
-<span class="atom-split" id="q01 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q01 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 1" data-tags="topic_combinatoria,method_casework,method_estremalita,skill_ragionamento_geometrico,skill_conteggio_sistematico,skill_casework_accurato"></span>
-
-*Knight minimum moves to reach any square on 5x5 board*
-
-> Jo\~ao likes to verify properties of the chess knight on a $5 \times 5$ board. In one of his experiments, Jo\~ao places a knight in the lower-left square of the $5 \times 5$ board. What is the minimum number of moves the knight needs to make so that it can reach any square of the $5 \times 5$ board?
-> 
-> *Note:* The knight moves in an $L$-shape: two squares in one direction and then one square in a perpendicular direction, as illustrated in the figure.
-
-![[src_obm_2012_n2_f2__Q01.png]]
-
-**Topic:** [[topic_combinatoria|Combinatoria]]
-**Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]
-**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_casework_accurato|Casework accurato]]
-**Area:** [[Combinatoria, Logica e Probabilita]]
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1eh3-XUlx8DQIfyrafQYPn3K5T8QkbX4r/view)
-
-
-
 <span class="atom-split" id="q02" data-atom="q02" data-title="Quesito 2" data-tags="topic_algebra,topic_aritmetica,method_fattorizzazione,skill_manipolazione_algebrica,skill_lettura_attenta"></span>
 
 <div class="qlang-switch" data-default="pt"></div>

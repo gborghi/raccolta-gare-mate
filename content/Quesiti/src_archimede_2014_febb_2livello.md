@@ -612,8 +612,7 @@ level: 2 livello
 *Esponente del primo 2 in prodotto di (5^d-1)*
 
 > Qual è l’esponente del primo 2 nella fattorizzazione del numero
-> (5 −1)($5^5$ −1) . . . ($5^5$...5
-> −1)
+> $$(5-1)(5^5-1)\cdots\left(5^{5^{\cdot^{\cdot^{5}}}}-1\right)$$
 > dove in ogni fattore compare ad esponente un “5” in più che nel precedente e nell’ultimo ne
 > compaiono, come esponenti, 2014?
 

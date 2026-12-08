@@ -376,22 +376,6 @@ level: JJMO Yosen
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]], [[Geometria]]
 
 
-
-<span class="atom-split" id="q11 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q11 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 11" data-tags="topic_aritmetica,topic_combinatoria,method_casework,method_fattorizzazione,skill_manipolazione_algebrica,skill_conteggio_sistematico,skill_modellizzazione"></span>
-
-*Count box dimensions a<=b<=c for a×b×c box built from unit cubes with equal unpainted count*
-
-> Unit cubes are assembled into an $a \times b \times c$ ($a, b, c$ positive integers) rectangular box. Each unit cube on the surface of the box is painted. The number of unit cubes that are not painted equals the number of unit cubes on the surface that are painted. Find the number of triples $(a, b, c)$ with $a \le b \le c$ satisfying this condition. (Triples that are merely rearrangements of each other are counted as one.)
-
-**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
-**Metodo:** [[method_casework|Casework]], [[method_fattorizzazione|Fattorizzazione]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_modellizzazione|Modellizzazione]]
-**Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
-**Risposta:** 20
-**Fonte:** [apri PDF](https://drive.google.com/file/d/13wAAjH-8O3z3X-d5OXGv03XfqnR1FQmR/view)
-
-
-
 <span class="atom-split" id="q12" data-atom="q12" data-title="Quesito 12" data-tags="topic_geometria_piana,topic_trigonometria,method_coordinate,method_trigonometria,skill_ragionamento_geometrico,skill_manipolazione_algebrica,skill_modellizzazione"></span>
 
 <div class="qlang-switch" data-default="en"></div>

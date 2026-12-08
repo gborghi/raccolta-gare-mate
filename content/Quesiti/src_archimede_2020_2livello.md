@@ -25,7 +25,7 @@ level: 2 livello
 > di un foglio contemporaneo misura 1, quanto è lungo l’altro lato?
 >
 > - **(A)** √ 2020
-> - **(B)** $2020^3$/2
+> - **(B)** $2020^{3/2}$
 > - **(C)** 2021 2
 > - **(D)** 2020
 > - **(E)** Nessuna delle precedenti
@@ -45,7 +45,7 @@ level: 2 livello
 > If an A4 sheet is cut exactly in half along a straight line parallel to the shorter side, two sheets are created that have the same shape as the original, that is, that are obtained from it by a rotation and a reduction in scale. This year we will say that a rectangular sheet is "contemporary" if, when it is cut into 2020 equal parts by cuts parallel to its shorter side, one obtains 2020 rectangles that have the same shape as the original. If the short side of a contemporary sheet measures 1, how long is the other side?
 >
 > - **(A)** √ 2020
-> - **(B)** $2020^3$/2
+> - **(B)** $2020^{3/2}$
 > - **(C)** 2021 2
 > - **(D)** 2020
 > - **(E)** none of the above
@@ -391,16 +391,9 @@ level: 2 livello
 
 *Sistema lineare con cubi, valore di combinazione*
 
-> I numeri reali x1, x2, x3, . . . , x30 verificano le seguenti condizioni:
-> 
-> 
-> 
-> 
-> 
-> $20^3$x1 + 213x2 + 223x3 + · · + 493x30 = 13
-> 213x1 + 223x2 + 233x3 + · · + 503x30 = 1
-> 223x1 + 233x2 + 243x3 + · · + 513x30 = 19.
-> Quanto vale 21x1 + 22x2 + 23x3 + · · + 50x30?
+> I numeri reali $x_1, x_2, x_3, \ldots, x_{30}$ verificano le seguenti condizioni:
+> $$\begin{cases} 20^3x_1 + 21^3x_2 + 22^3x_3 + \cdots + 49^3x_{30} = 13 \\ 21^3x_1 + 22^3x_2 + 23^3x_3 + \cdots + 50^3x_{30} = 1 \\ 22^3x_1 + 23^3x_2 + 24^3x_3 + \cdots + 51^3x_{30} = 19. \end{cases}$$
+> Quanto vale $21x_1 + 22x_2 + 23x_3 + \cdots + 50x_{30}$?
 >
 > - **(A)** Ci sono più valori accettabili
 > - **(B)** Il sistema non ha soluzione
@@ -427,9 +420,7 @@ level: 2 livello
 > 
 > 
 > 
-> 203x1 + 213x2 + 223x3 + · · + 493x30 = 13
-> 213x1 + 223x2 + 233x3 + · · + 503x30 = 1
-> 223x1 + 233x2 + 243x3 + · · + 513x30 = 19.
+> $$\begin{cases} 20^3x_1 + 21^3x_2 + 22^3x_3 + \cdots + 49^3x_{30} = 13 \\ 21^3x_1 + 22^3x_2 + 23^3x_3 + \cdots + 50^3x_{30} = 1 \\ 22^3x_1 + 23^3x_2 + 24^3x_3 + \cdots + 51^3x_{30} = 19. \end{cases}$$
 > What is the value of 21x1 + 22x2 + 23x3 + · · + 50x30?
 >
 > - **(A)** there is more than one acceptable value
@@ -543,17 +534,17 @@ level: 2 livello
 *Massima potenza di 5 che divide combinazione coefficienti*
 
 > Dato il polinomio
-> ($x^2$ + 5x −19)50 = a0 + a1x + a2x2 + · · + a100x100,
+> $$(x^2 + 5x - 19)^{50} = a_0 + a_1x + a_2x^2 + \cdots + a_{100}x^{100},$$
 > si consideri la quantità
-> M = a0 −a1 + 4a2 −9a3 + 16a4 −81a5 + 64a6 −729a7 + · · + 298a98 −398a99 + 2100a100,
-> in cui il coefficiente di a2k è 22k e il coefficiente di a2k+1 è −32k. Qual è la massima potenza di
+> $$M = a_0 - a_1 + 4a_2 - 9a_3 + 16a_4 - 81a_5 + 64a_6 - 729a_7 + \cdots + 2^{98}a_{98} - 3^{98}a_{99} + 2^{100}a_{100},$$
+> in cui il coefficiente di $a_{2k}$ è $2^{2k}$ e il coefficiente di $a_{2k+1}$ è $-3^{2k}$. Qual è la massima potenza di
 > 5 che divide M?
 >
 > - **(A)** $5^0$
 > - **(B)** $5^1$
 > - **(C)** $5^5$
 > - **(D)** $5^{50}$
-> - **(E)** $5^{100}$ Problemi a risposta numerica – 5 punti
+> - **(E)** $5^{100}$
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]], [[method_congruenze|Aritmetica modulare / congruenze]]
@@ -579,7 +570,7 @@ level: 2 livello
 > - **(B)** 51
 > - **(C)** $5^5$
 > - **(D)** $5^{50}$
-> - **(E)** $5^{100}$ Problemi a risposta numerica – 5 punti
+> - **(E)** $5^{100}$
 
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Arithmetic / Number theory]]
@@ -641,9 +632,7 @@ level: 2 livello
 *Polinomi con p(x)^2=p(x^2)+alpha p(x), conteggio*
 
 > Quanti sono i polinomi p(x) a coefficienti reali, di grado compreso fra 1 e 2020 (estremi inclusi),
-> per cui esiste un numero reale α tale che l’equazione p(x)2 = p
-> x2
-> + αp(x) sia verificata per
+> per cui esiste un numero reale α tale che l’equazione $p(x)^2 = p\left(x^2\right) + \alpha p(x)$ sia verificata per
 > ogni numero reale x?
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_funzionali|Equazioni funzionali / successioni]]

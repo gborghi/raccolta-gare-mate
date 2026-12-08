@@ -51,32 +51,6 @@ level: nazionale
 **Area:** [[Algebra e Analisi|Algebra and analysis]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
 
 
-
-<span class="atom-split" id="q01 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q01 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 1" data-tags="topic_funzionali,method_ricorsione,skill_riconoscimento_pattern"></span>
-
-*trovare quella del 25 dicembre*
-
-> Analizzando di nuovo la divisibilità per 3, si ottiene che anche x1 e y1 devono essere divisibili
-> per 3, e dunque l’equazione può essere nuovamente semplificata dividendo per 9. Procedendo
-> in questo modo, si arriverà al punto in cui l’equazione si riduce alla forma
-> 3 · 6682005 = x2
-> n + y2
-> n.
-> Ma di nuovo, questa equazione è possibile solo se xn e yn sono divisibili per 3, e quindi x2
-> n + y2
-> n
-> è divisibile per 9. Poich´e però 3 · 6682005 non è divisibile per 9, una tale equazione non ha
-> soluzioni.
-
-**Topic:** [[topic_funzionali|Equazioni funzionali / successioni]]
-**Metodo:** [[method_ricorsione|Ricorsione]]
-**Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
-**Area:** [[Algebra e Analisi]]
-**Risposta:** -3 gradi
-**Fonte:** [apri PDF p.1](https://drive.google.com/file/d/1SUJ83wt6O3HsePZYy6Y39_rKksLv5Bk-/view)
-
-
-
 <span class="atom-split" id="q02" data-atom="q02" data-title="Quesito 2" data-tags="topic_geometria_piana,method_coordinate,method_casework,skill_ragionamento_geometrico,skill_casework_accurato"></span>
 
 <div class="qlang-switch" data-default="it"></div>

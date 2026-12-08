@@ -169,7 +169,7 @@ level: 2 livello
 
 *Quanti primi della forma n^(n+1) + 1*
 
-> Quanti sono i numeri primi che possono essere espressi nella forma $n^n$+1 + 1, con n intero positivo?
+> Quanti sono i numeri primi che possono essere espressi nella forma $n^{n+1} + 1$, con n intero positivo?
 >
 > - **(A)** 0
 > - **(B)** 1

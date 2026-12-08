@@ -81,24 +81,6 @@ level: China Mathematical Competition
 **Area:** [[Geometria]], [[Algebra e Analisi]]
 
 
-
-<span class="atom-split" id="q02 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q02 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 2" data-tags="topic_trigonometria,topic_algebra,method_casework,skill_manipolazione_algebrica,skill_casework_accurato"></span>
-
-*Range of parameter a so that a trigonometric expression has minimum -3*
-
-> The minimum of $y = (a\cos^2 x - 3)\sin x$ is $-3$. Then the range of real number $a$ is ________.
-
-**Topic:** [[topic_trigonometria|Trigonometria]], [[topic_algebra|Algebra]]
-**Metodo:** [[method_casework|Casework]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_casework_accurato|Casework accurato]]
-**Area:** [[Geometria]], [[Algebra e Analisi]]
-**Risposta:** $-\frac{3}{2} \le a \le 12$
-**Fonte:** [apri libro PDF](https://drive.google.com/file/d/1cjmD7lTT4vb3nB3ylcVCHeHucUE2rNI0/view)
-
-> [!warning] Estratto da verificare con la fonte.
-
-
-
 <span class="atom-split" id="q03" data-atom="q03" data-title="Quesito 3" data-tags="topic_aritmetica,topic_geometria_analitica,method_conteggio,method_simmetria,method_casi_conteggio,skill_conteggio_sistematico,skill_stima,skill_manipolazione_algebrica"></span>
 
 <div class="qlang-switch" data-default="en"></div>

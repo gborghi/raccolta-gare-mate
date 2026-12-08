@@ -209,15 +209,3 @@ level: kangourou
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
 
 
-
-<span class="atom-split" id="qb6 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="qb6 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito B6" data-tags="topic_probabilita,skill_conteggio_sistematico"></span>
-
-*Spartizione equa degli 8 euro col problema dei punti*
-
-> Antonia e Luca si giocano a testa o croce la cifra di 8 euro, lanciando una moneta non truccata. Decidono che la cifra sarà intascata dal primo di loro che avrà avuto 6 lanci a proprio favore. Quando sono sul punteggio di 5 per Antonia e 3 per Luca, sono però costretti ad interrompere il gioco e discutono su come spartirsi gli 8 euro (che nessuno finora ha vinto). Qual è il modo equo di spartirli (cioè il modo che tiene conto della probabilità di vittoria che ognuno dei due ha al momento dell'interruzione)?
-
-**Topic:** [[topic_probabilita|Probabilita e statistica]]
-**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]]
-**Area:** [[Combinatoria, Logica e Probabilita]]
-**Risposta:** 7 e 1
-**Fonte:** [apri PDF p.1](https://drive.google.com/file/d/1WOGwM7hMulRZ-gZ3Bqwg0wTpNtCoA93i/view)

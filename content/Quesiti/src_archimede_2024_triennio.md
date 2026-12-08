@@ -79,7 +79,7 @@ level: triennio
 **Metodo:** [[method_cassetti|Principio dei cassetti]]
 **Abilita:** [[skill_lettura_attenta|Lettura attenta del testo]], [[skill_casework_accurato|Casework accurato]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
-**Risposta:** A
+**Risposta:** C · chiave ufficiale: A (Archimede2024.zip, chiave versione 311 (gara 28/11/2024))
 **Fonte:** [apri PDF p.3](https://drive.google.com/file/d/143YPNmeWeZZbsXCwBGxRCZGJVSX0Jrxx/view)
 
 
@@ -124,7 +124,7 @@ level: triennio
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
-**Risposta:** E
+**Risposta:** B · chiave ufficiale: E (Archimede2024.zip, chiave versione 311 (gara 28/11/2024))
 **Fonte:** [apri PDF p.3](https://drive.google.com/file/d/143YPNmeWeZZbsXCwBGxRCZGJVSX0Jrxx/view)
 
 
@@ -172,7 +172,7 @@ level: triennio
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
 **Area:** [[Geometria]]
-**Risposta:** D
+**Risposta:** C · chiave ufficiale: D (Archimede2024.zip, chiave versione 311 (gara 28/11/2024))
 **Fonte:** [apri PDF p.3](https://drive.google.com/file/d/143YPNmeWeZZbsXCwBGxRCZGJVSX0Jrxx/view)
 
 
@@ -268,7 +268,7 @@ level: triennio
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
-**Risposta:** B
+**Risposta:** D · chiave ufficiale: B (Archimede2024.zip, chiave versione 311 (gara 28/11/2024))
 **Fonte:** [apri PDF p.3](https://drive.google.com/file/d/143YPNmeWeZZbsXCwBGxRCZGJVSX0Jrxx/view)
 
 
@@ -322,7 +322,7 @@ level: triennio
 **Metodo:** [[method_estremalita|Principio di estremalita]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria]], [[Algebra e Analisi]], [[Combinatoria, Logica e Probabilita]]
-**Risposta:** D
+**Risposta:** C · chiave ufficiale: D (Archimede2024.zip, chiave versione 311 (gara 28/11/2024))
 **Fonte:** [apri PDF p.3](https://drive.google.com/file/d/143YPNmeWeZZbsXCwBGxRCZGJVSX0Jrxx/view)
 
 
@@ -374,7 +374,7 @@ level: triennio
 **Metodo:** [[method_congruenze|Aritmetica modulare / congruenze]], [[method_inclusione_esclusione|Inclusione-esclusione]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_conteggio_sistematico|Conteggio sistematico]]
 **Area:** [[Algebra e Analisi]], [[Aritmetica e Teoria dei Numeri]]
-**Risposta:** A
+**Risposta:** C · chiave ufficiale: A (Archimede2024.zip, chiave versione 311 (gara 28/11/2024))
 **Fonte:** [apri PDF p.3](https://drive.google.com/file/d/143YPNmeWeZZbsXCwBGxRCZGJVSX0Jrxx/view)
 
 
@@ -420,7 +420,7 @@ level: triennio
 **Metodo:** [[method_conteggio|Conteggio combinatorio]], [[method_casework|Analisi per casi]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
 **Abilita:** [[skill_casework_accurato|Casework accurato]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Algebra e Analisi]], [[Aritmetica e Teoria dei Numeri]]
-**Risposta:** E
+**Risposta:** A · chiave ufficiale: E (Archimede2024.zip, chiave versione 311 (gara 28/11/2024))
 **Fonte:** [apri PDF p.3](https://drive.google.com/file/d/143YPNmeWeZZbsXCwBGxRCZGJVSX0Jrxx/view)
 
 
@@ -535,7 +535,7 @@ level: triennio
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Geometria]]
-**Risposta:** C
+**Risposta:** D · chiave ufficiale: C (Archimede2024.zip, chiave versione 311 (gara 28/11/2024))
 **Fonte:** [apri PDF p.4](https://drive.google.com/file/d/143YPNmeWeZZbsXCwBGxRCZGJVSX0Jrxx/view)
 
 
@@ -602,7 +602,7 @@ level: triennio
 **Metodo:** [[method_grafi|Teoria dei grafi]], [[method_casework|Analisi per casi]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_modellizzazione|Modellizzazione / traduzione del testo]]
 **Area:** [[Geometria]], [[Aritmetica e Teoria dei Numeri]]
-**Risposta:** B
+**Risposta:** E · chiave ufficiale: B (Archimede2024.zip, chiave versione 311 (gara 28/11/2024))
 **Fonte:** [apri PDF p.4](https://drive.google.com/file/d/143YPNmeWeZZbsXCwBGxRCZGJVSX0Jrxx/view)
 
 
@@ -656,7 +656,7 @@ level: triennio
 **Metodo:** [[method_coordinate|Metodo delle coordinate]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria]]
-**Risposta:** A
+**Risposta:** 29 · chiave ufficiale: A (Archimede2024.zip, chiave versione 311 (gara 28/11/2024))
 **Fonte:** [apri PDF p.4](https://drive.google.com/file/d/143YPNmeWeZZbsXCwBGxRCZGJVSX0Jrxx/view)
 
 
@@ -715,7 +715,7 @@ level: triennio
 **Metodo:** [[method_conteggio|Conteggio combinatorio]], [[method_casework|Analisi per casi]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_modellizzazione|Modellizzazione / traduzione del testo]]
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Geometria]]
-**Risposta:** C
+**Risposta:** 26880 · chiave ufficiale: C (Archimede2024.zip, chiave versione 311 (gara 28/11/2024))
 **Fonte:** [apri PDF p.4](https://drive.google.com/file/d/143YPNmeWeZZbsXCwBGxRCZGJVSX0Jrxx/view)
 
 
@@ -763,6 +763,7 @@ level: triennio
 **Metodo:** [[method_invarianti|Invarianti / monovarianti]], [[method_backward|Ragionamento all'indietro]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
 **Area:** [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** chiave ufficiale: E (Archimede2024.zip, chiave versione 311 (gara 28/11/2024))
 **Fonte:** [apri PDF p.5](https://drive.google.com/file/d/143YPNmeWeZZbsXCwBGxRCZGJVSX0Jrxx/view)
 
 
@@ -817,6 +818,7 @@ level: triennio
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria]]
+**Risposta:** chiave ufficiale: B (Archimede2024.zip, chiave versione 311 (gara 28/11/2024))
 **Fonte:** [apri PDF p.7](https://drive.google.com/file/d/143YPNmeWeZZbsXCwBGxRCZGJVSX0Jrxx/view)
 
 
@@ -845,58 +847,3 @@ level: triennio
 **Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]]
 **Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
 **Area:** [[Geometria|Geometry]]
-
-
-
-<span class="atom-split" id="q17" data-atom="q17" data-title="Quesito 17" data-tags="topic_combinatoria,method_conteggio,method_induzione,skill_casework_accurato,skill_astrazione,skill_riconoscimento_pattern"></span>
-
-<div class="qlang-switch" data-default="it"></div>
-
-
-*Suddivisione di stringhe 0/1 in blocchi, conteggio stringhe*
-
-> **ESERCIZIO DIMOSTRATIVO**
-> 
-> Data una stringa di cifre 0 e 1, Giacomo vorrebbe dividerla in blocchi da 2 o 3 cifre consecutive in modo da soddisfare una delle seguenti due condizioni:
-> 
-> (1) in ogni blocco, ogni (eventuale) cifra 0 compare a sinistra di ogni (eventuale) cifra 1. I blocchi consentiti sono cioè $00, 01, 11, 000, 001, 011, 111$;
-> 
-> (2) in ogni blocco, ogni (eventuale) cifra 0 compare a destra di ogni (eventuale) cifra 1. I blocchi consentiti sono cioè $00, 10, 11, 000, 100, 110, 111$.
-> 
-> Per esempio, per la stringa $011011$ la suddivisione $01 \mid 10 \mid 11$ non va bene, perché i blocchi non sono né tutti del tipo (1), né tutti del tipo (2). La suddivisione $011 \mid 011$ invece va bene, perché tutti i blocchi sono del tipo (1).
-> 
-> (a) Siano $m, n$ interi maggiori o uguali a 0, con $m + n \geq 2$. Dimostrare che la stringa costituita da $m$ cifre 0 seguite da $n$ cifre 1 si può dividere in blocchi come affermato da Giacomo.
-> 
-> (b) Sia $l \geq 4$ un intero. Dimostrare che il numero di stringhe di cifre 0 e 1 di lunghezza $l$ per cui Giacomo **non** può effettuare una suddivisione come sopra è $2^{l-3}$.
-
-**Topic:** [[topic_combinatoria|Combinatoria]]
-**Metodo:** [[method_conteggio|Conteggio combinatorio]], [[method_induzione|Induzione]]
-**Abilita:** [[skill_casework_accurato|Casework accurato]], [[skill_astrazione|Astrazione / generalizzazione]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
-**Area:** [[Combinatoria, Logica e Probabilita]]
-**Fonte:** [apri PDF p.9](https://drive.google.com/file/d/143YPNmeWeZZbsXCwBGxRCZGJVSX0Jrxx/view)
-
-
-<div class="qlang-split" data-lang="en"></div>
-
-
-*Splitting 0/1 strings into blocks, counting strings*
-
-> **DEMONSTRATION EXERCISE**
->
-> Given a string of digits 0 and 1, Giacomo would like to split it into blocks of 2 or 3 consecutive digits so as to satisfy one of the following two conditions:
->
-> (1) in each block, every (eventual) digit 0 appears to the left of every (eventual) digit 1. The allowed blocks are namely $00, 01, 11, 000, 001, 011, 111$;
->
-> (2) in each block, every (eventual) digit 0 appears to the right of every (eventual) digit 1. The allowed blocks are namely $00, 10, 11, 000, 100, 110, 111$.
->
-> For example, for the string $011011$ the split $01 \mid 10 \mid 11$ does not work, because the blocks are neither all of type (1) nor all of type (2). The split $011 \mid 011$ instead works, because all the blocks are of type (1).
->
-> (a) Let $m, n$ be integers greater than or equal to 0, with $m + n \geq 2$. Prove that the string consisting of $m$ digits 0 followed by $n$ digits 1 can be split into blocks as Giacomo says.
->
-> (b) Let $l \geq 4$ be an integer. Prove that the number of strings of digits 0 and 1 of length $l$ for which Giacomo **cannot** carry out a split as above is $2^{l-3}$.
-
-
-**Topic:** [[topic_combinatoria|Combinatorics]]
-**Metodo:** [[method_conteggio|Combinatorial counting]], [[method_induzione|Induction]]
-**Abilita:** [[skill_casework_accurato|Careful casework]], [[skill_astrazione|Abstraction / generalisation]], [[skill_riconoscimento_pattern|Pattern recognition]]
-**Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]

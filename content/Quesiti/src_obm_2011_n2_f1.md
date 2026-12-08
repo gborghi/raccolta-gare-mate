@@ -174,25 +174,6 @@ level: OBM Nível 2
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1WulWejIkw5yT4gQQGGQZPtZEj3iC7MYz/view)
 
 
-
-<span class="atom-split" id="q03 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q03 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 3" data-tags="topic_aritmetica,topic_geometria_solida,method_casework,method_estremalita,skill_conteggio_sistematico,skill_ragionamento_geometrico"></span>
-
-*Smallest possible sum of hidden faces of three stacked numbered cubes*
-
-> In the drawing beside, three equal cubes are supported on a table. Each cube has on its faces the numbers $0$, $1$, $3$, $4$, $5$, $9$, where each number appears exactly once. What is the smallest sum that can be obtained over the faces that touch the table or another cube?
-> 
-> (A) $6$ \quad (B) $8$ \quad (C) $9$ \quad (D) $10$ \quad (E) $12$
-
-![[src_obm_2011_n2_f1__Q03.png]]
-
-**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_solida|Geometria solida]]
-**Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]
-**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
-**Area:** [[Aritmetica e Teoria dei Numeri]], [[Geometria]]
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1WulWejIkw5yT4gQQGGQZPtZEj3iC7MYz/view)
-
-
-
 <span class="atom-split" id="q04" data-atom="q04" data-title="Quesito 4" data-tags="topic_algebra,method_fattorizzazione,method_simmetria,skill_manipolazione_algebrica,skill_lettura_attenta"></span>
 
 <div class="qlang-switch" data-default="pt"></div>

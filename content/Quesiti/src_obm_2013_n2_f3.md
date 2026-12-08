@@ -129,25 +129,6 @@ level: OBM Nível 2
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1VmF6cRGRwHnU6LZqHAbDQ8RpHge5JFX2/view)
 
 
-
-<span class="atom-split" id="q02 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q02 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 2" data-tags="topic_aritmetica,topic_algebra,method_fattorizzazione,method_casework,method_disuguaglianze,skill_manipolazione_algebrica,skill_lettura_attenta,skill_stima"></span>
-
-*Find positive integers n with floor(sqrt(n))=2013; prove perfect square condition*
-
-> a) Find all positive integers $n$ such that $\lfloor \sqrt{n} \rfloor = 2013$.
-> 
-> b) Let $a$ and $b$ be positive integers such that $\lfloor \sqrt{ab} \rfloor = \lfloor \sqrt{a} \rfloor \cdot \lfloor \sqrt{b} \rfloor$. Prove that at least one of the two integers must be a perfect square.
-> 
-> (For any real number $x$, the number $\lfloor x \rfloor$ is defined as the greatest integer less than or equal to $x$.)
-
-**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
-**Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_casework|Casework]], [[method_disuguaglianze|Disuguaglianze]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]], [[skill_stima|Stima]]
-**Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1VmF6cRGRwHnU6LZqHAbDQ8RpHge5JFX2/view)
-
-
-
 <span class="atom-split" id="q03" data-atom="q03" data-title="Quesito 3" data-tags="topic_geometria_piana,method_coordinate,method_trigonometria,skill_ragionamento_geometrico,skill_manipolazione_algebrica,skill_modellizzazione"></span>
 
 <div class="qlang-switch" data-default="pt"></div>

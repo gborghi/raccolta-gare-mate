@@ -49,29 +49,6 @@ level: nazionale
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
 
 
-
-<span class="atom-split" id="q01 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q01 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 1" data-tags="topic_aritmetica,method_congruenze,skill_casework_accurato"></span>
-
-*resti mod 25 e 15, divisibile per 25cl*
-
-> La pozione magica
-> Il britannico Cantorax ha bisogno di una grande quantità di pozione magica per salvare il suo villaggio
-> dai romani. Parabolix ne ha preparata a volontà e deve imbottigliarla. Ha a disposizione contenitori di
-> varie dimensioni ma vuole mettere la pozione in contenitori tutti uguali tra loro. Inizialmente prova a usare
-> recipienti da 25 litri, ma gli avanza 1 litro. Tenta allora con i recipienti da 15 litri, ma stavolta gli avanzano
-> 6 litri. Infine decide di mettere la pozione in bottigliette da 25 centilitri e ovviamente riesce a non fare
-> avanzare pozione. Sapendo che Parabolix ha prodotto meno di 500 litri di pozione e che ha usato più di 1500
-> bottigliette, qual è il numero esatto di bottigliette utilizzate?
-
-**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
-**Metodo:** [[method_congruenze|Aritmetica modulare / congruenze]]
-**Abilita:** [[skill_casework_accurato|Casework accurato]]
-**Area:** [[Aritmetica e Teoria dei Numeri]]
-**Risposta:** 1704
-**Fonte:** [apri PDF p.1](https://drive.google.com/file/d/1uaY8PKQKactUduVW6rau-BxgOjQrCbra/view)
-
-
-
 <span class="atom-split" id="q02" data-atom="q02" data-title="Quesito 2" data-tags="topic_aritmetica,method_congruenze,method_casework,skill_manipolazione_algebrica,skill_riconoscimento_pattern"></span>
 
 <div class="qlang-switch" data-default="it"></div>

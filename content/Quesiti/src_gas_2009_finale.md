@@ -122,28 +122,6 @@ level: squadre
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
 
 
-
-<span class="atom-split" id="q03 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q03 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 3" data-tags="topic_logica,method_estremalita,skill_casework_accurato"></span>
-
-*Massimo numero di elfi tra prigionieri sinceri/bugiardi*
-
-> Sincerità elfica
-> Gli elfisono creature nobili e rifuggono la falsità e l’inganno: essi dicono sempre il vero. Gli
-> umani, invece, sono un popolo meno austero e non hanno alcun rimorso nel caso in cui abbiano la
-> necessità di mentire: possono dire il vero o il falso. Quando gli orchi conquistano una roccaforte
-> umana, catturano 9999 prigionieri. Essi vengono interrogati in ordine; i primi 2009 affermano
-> di essere elfi. A partire dal 2010°, l’n-esimo afferma “Ci sono almeno n −2009 umani tra noi”.
-> Quanti possono essere, al massimo, gli elfi?
-
-**Topic:** [[topic_logica|Logica, giochi, strategie]]
-**Metodo:** [[method_estremalita|Principio di estremalita]]
-**Abilita:** [[skill_casework_accurato|Casework accurato]]
-**Area:** [[Combinatoria, Logica e Probabilita]]
-**Risposta:** 6004
-**Fonte:** [apri PDF p.1](https://drive.google.com/file/d/17jdT1ebDPfUdl0nCqwHvY-c--AEI2vju/view)
-
-
-
 <span class="atom-split" id="q04" data-atom="q04" data-title="Quesito 4" data-tags="topic_aritmetica,topic_combinatoria,method_fattorizzazione,skill_manipolazione_algebrica,skill_riconoscimento_pattern"></span>
 
 <div class="qlang-switch" data-default="it"></div>

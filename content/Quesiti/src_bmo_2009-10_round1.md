@@ -192,15 +192,3 @@ level: BMO Round 1
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
 
 
-
-<span class="atom-split" id="q06 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q06 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 6" data-tags="topic_aritmetica,topic_combinatoria,method_congruenze,method_casework,method_fattorizzazione,skill_manipolazione_algebrica,skill_conteggio_sistematico,skill_lettura_attenta"></span>
-
-*Integer map (x,y)→(x²+y, x−y) with x+y=p²; count distinct treasure locations*
-
-> Long John Silverman has a map on which the point $P$ has integer coordinates $(x, y)$ with $x > 0$, $y > 0$, and $x + y = p^2$ for some prime $p$. On the map the point $(x, y)$ is mapped to the point $(x^2 + y,\, x - y)$ where $x > y > 0$. He has indicated on the map that the three numbers $x + y$, $x^2 + y$, and $x - y$ are all distinct. Find how many different places the treasure may be hidden.
-
-**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
-**Metodo:** [[method_congruenze|Congruenze]], [[method_casework|Casework]], [[method_fattorizzazione|Fattorizzazione]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]]
-**Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1awOFH4w30UoodeziKpr1Y2H1zYJ0Te28/view)

@@ -265,41 +265,6 @@ level: triennio
 **Area:** [[Geometria|Geometry]]
 
 
-
-<span class="atom-split" id="q06 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q06 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 6" data-tags="topic_geometria_piana,topic_geometria_piana,skill_ragionamento_geometrico,skill_ragionamento_geometrico"></span>
-
-*Area quadrato inscritto con similitudine in triangolo*
-
-> La risposta è (C).
-> Indichiamo con O il centro del quadrato, con K il vertice del quadrato che appartiene al lato
-> AC e con 2x la lunghezza in metri della diagonale del quadrato. Per la similitudine dei triangoli
-> AHC e KOC, abbiamo che
-> CH
-> AH = OC
-> KO = 2 −x
-> x
-> .
-> Ma
-> CH
-> AH = 2 m
-> 0,5 m = 4 .
-> Da qui si ottiene x = 2
-> 5 m e quindi HK = 2
-> √
-> 2
-> 5
-> m. L’area del quadrato è allora 8
-> 25 m2.
-> [Problema proposto da U. Bindini e A. Sambusetti.]
-
-**Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_piana|Geometria piana]]
-**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
-**Area:** [[Geometria]]
-**Risposta:** C
-**Fonte:** [apri PDF p.2](https://drive.google.com/file/d/1tRJvf_aFHxwNrjDT3ZPhDiVLjPkv5ymq/view)
-
-
-
 <span class="atom-split" id="q09" data-atom="q09" data-title="Quesito 9" data-tags="topic_aritmetica,method_fattorizzazione,method_congruenze,skill_casework_accurato"></span>
 
 <div class="qlang-switch" data-default="it"></div>
@@ -313,7 +278,7 @@ level: triennio
 > dispari. Ma $p^q$ + 1 = 2 implica $p^q$ = 1 il che è impossibile. Dunque dobbiamo avere che $p^q$ è
 > pari, e quindi p deve essere pari, ed essendo primo si deve avere p = 2. Se q è dispari $p^q$ + 1
 > ammette la scomposizione:
-> ($p^q$ + 1) = (p + 1)($p^q$−1 −pq−2 + · · + p2 −p + 1)
+> $$(p^q + 1) = (p + 1)(p^{q-1} - p^{q-2} + \cdots + p^2 - p + 1)$$
 > e quindi in particolare è divisibile per p + 1 e pertanto non può essere primo. Allora anche q
 > deve essere pari e quindi q = 2. L’unica possibilità è allora p = q = 2.
 
@@ -397,19 +362,13 @@ level: triennio
 
 > La risposta è (D).
 > Possiamo scrivere
-> $n^5$ −5n3 + 4n
-> =
-> n($n^4$ −5n2 + 4)
-> =
-> n($n^2$ −4)($n^2$ −1)
-> =
-> (n −2)(n −1)n(n + 1)(n + 2) .
+> $$n^5 - 5n^3 + 4n = n(n^4 - 5n^2 + 4) = n(n^2 - 4)(n^2 - 1) = (n-2)(n-1)n(n+1)(n+2).$$
 > Dunque stiamo considerando un numero che può sempre essere scritto come prodotto di cinque
 > numeri naturali consecutivi (tutti strettamente positivi, poich´e n ≥3). In una sequenza di 5
 > numeri naturali consecutivi vi sono certamente due numeri pari di cui uno multiplo di 4, un
 > multiplo di 3 e un multiplo di 5. Dunque il loro prodotto è certamente multiplo di 120 = 2·3·4·5.
-> D’altra parte per n = 3 abbiamo $n^5$ −5n3 + 4n = 120 quindi 120 è il più grande divisore di
-> $n^5$ −5n3 + 4n al variare di n ≥3.
+> D’altra parte per n = 3 abbiamo $n^5 - 5n^3 + 4n = 120$ quindi 120 è il più grande divisore di
+> $n^5 - 5n^3 + 4n$ al variare di n ≥3.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_disuguaglianze|Disuguaglianze classiche]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -598,18 +557,11 @@ level: triennio
 ```
 
 > La risposta è (A).
-> Calcoliamo prima di tutto l’apotema del cono: a =
-> √
-> $r^2$ + $h^2$ = 30cm.
+> Calcoliamo prima di tutto l’apotema del cono: $a = \sqrt{r^2 + h^2} = 30$ cm.
 > Tagliamo ora il cono lungo l’apotema passante per Q, e otteniamo
 > così un settore circolare di centro V , raggio a ed arco di circonferenza
 > di lunghezza uguale a 2πr: l’angolo al centro che sottende tale arco
-> misura dunque ϑ = 2πr
-> a =
-> 2πr
-> √
-> $r^2$+h2 = 2
-> 3π radianti.
+> misura dunque $\vartheta = \frac{2\pi r}{a} = \frac{2\pi r}{\sqrt{r^2+h^2}} = \frac{2}{3}\pi$ radianti.
 > V
 > o
 > a
@@ -622,17 +574,7 @@ level: triennio
 > Poich´e l’angolo
 > d
 > PV Q = 60°, segue che PQ è perpendicolare al raggio contenente Q, dunque
-> d =
-> q
-> a2 −
->  a
-> 2
-> 2 =
-> √
-> 3
-> 2 a = 15
-> √
-> 3.
+> $$d = \sqrt{a^2 - \left(\frac{a}{2}\right)^2} = \frac{\sqrt{3}}{2}\,a = 15\sqrt{3}.$$
 > [Problema proposto da Nirvana.]
 > 4
 
@@ -727,15 +669,11 @@ level: triennio
 *Valori di k con soluzione intera di x^10+kx^2+4=0*
 
 > La risposta è (B).
-> Indichiamo con n la soluzione intera dell’equazione $x^{10}$ + kx2 + 4 = 0; osserviamo che n ̸= 0
+> Indichiamo con n la soluzione intera dell’equazione $x^{10} + kx^2 + 4 = 0$; osserviamo che n ̸= 0
 > altrimenti l’equazione non è verificata. Possiamo scrivere:
-> $n^{10}$ + kn2 + 4 = 0
-> k = −$n^8$ −4
-> n2 .
-> Dunque, dato che k è intero e $n^8$ è intero,
-> 4
-> $n^2$ è intero, e quindi n2 divide 4 e quindi può essere
-> solo n = ±1, n = ±2. Nel primo caso abbiamo k = −5 e nel secondo k = −$2^8$ −1. k può
+> $$n^{10} + kn^2 + 4 = 0 \qquad k = -n^8 - \frac{4}{n^2}.$$
+> Dunque, dato che k è intero e $n^8$ è intero, $\frac{4}{n^2}$ è intero, e quindi $n^2$ divide 4 e quindi può essere
+> solo n = ±1, n = ±2. Nel primo caso abbiamo k = −5 e nel secondo $k = -2^8 - 1$. k può
 > assumere solo due valori.
 > [Problema proposto da P. Leonetti.]
 
@@ -823,34 +761,13 @@ level: triennio
 *Stima soluzione di equazione polinomiale (t-1)(t+1)^2012=1*
 
 > La risposta è (B).
-> Consideriamo la funzione polinomiale f(t) = (t −1)(t + 1)2012 −1. Per t > 1 questa funzione
-> è crescente, in quanto entrambe le funzioni (t −1) e (t + 1)2012 lo sono, e dunque lo è il loro
-> prodotto. Si ha per ipotesi f(x) = 0 mentre
-> f
-> 
-> 1 +
-> 1
-> $3^{2012}$
-> 
-> =
-> 1
-> $3^{2012}$
-> 
-> 1
-> 32012 + 2
-> 
-> −1 <
-> 3
-> $3^{2012}$ −1 < 0
-> pertanto 1 +
-> 1
-> $3^{2012}$ < x. D’altra parte, poich´e sappiamo che x > 1, da f(x) = 0 deduciamo
+> Consideriamo la funzione polinomiale $f(t) = (t-1)(t+1)^{2012} - 1$. Per $t > 1$ questa funzione
+> è crescente, in quanto entrambe le funzioni $(t-1)$ e $(t+1)^{2012}$ lo sono, e dunque lo è il loro
+> prodotto. Si ha per ipotesi $f(x) = 0$ mentre
+> $$f\left(1 + \frac{1}{3^{2012}}\right) = \frac{1}{3^{2012}}\left(\frac{1}{3^{2012}} + 2\right) - 1 < \frac{3}{3^{2012}} - 1 < 0$$
+> pertanto $1 + \frac{1}{3^{2012}} < x$. D’altra parte, poiché sappiamo che $x > 1$, da $f(x) = 0$ deduciamo
 > immediatamente che
-> x = 1 +
-> 1
-> (x + 1)2012 < 1 +
-> 1
-> $2^{2012}$
+> $$x = 1 + \frac{1}{(x+1)^{2012}} < 1 + \frac{1}{2^{2012}}$$
 > [Problema proposto da S. Mongodi.]
 > 6
 

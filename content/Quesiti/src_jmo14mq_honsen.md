@@ -106,20 +106,6 @@ level: JMO Honsen
 **Area:** [[Geometria]]
 
 
-
-<span class="atom-split" id="q03 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q03 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 3" data-tags="topic_geometria_solida,topic_geometria_piana,skill_ragionamento_geometrico,skill_astrazione"></span>
-
-*Perpendicular planes; bisector meets circle, prove angle bisected*
-
-> In space, there are two mutually perpendicular planes $\pi_1$ and $\pi_2$. Let $A$ and $B$ be two distinct points on the line of intersection of $\pi_1$ and $\pi_2$, and let $C$ be a point that lies on $\pi_2$ but not on $\pi_1$. Let $P$ be the intersection of the bisector of $\angle BCA$ with $AB$, and let $S$ be the circle in $\pi_1$ having $AB$ as a diameter. Show that, for any plane $\pi_3$ containing $CP$, if $D$ and $E$ denote the intersection points of $\pi_3$ with $S$, then $CP$ is the bisector of $\angle DCE$.
-
-**Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_geometria_piana|Geometria piana]]
-**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_astrazione|Astrazione]]
-**Area:** [[Geometria]]
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1aESRi7OnarSwt4c_TIM_ZNlZDgdoPbhj/view)
-
-
-
 <span class="atom-split" id="q04" data-atom="q04" data-title="Quesito 4" data-tags="topic_disuguaglianze,topic_algebra,method_disuguaglianze,skill_manipolazione_algebrica"></span>
 
 <div class="qlang-switch" data-default="en"></div>

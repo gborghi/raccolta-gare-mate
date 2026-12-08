@@ -46,26 +46,6 @@ level: squadre
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
 
 
-
-<span class="atom-split" id="q01 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q01 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 1" data-tags="topic_aritmetica,topic_logica,method_casework,skill_lettura_attenta"></span>
-
-*Anni multipli auto-referenziale fino al 2010*
-
-> Il Bar ScummTM
-> All’alba dell’8 maggio 1726, Jack Disparrow, Bourbakossa e Elizabeth Somm siedono sbronzi al tavolo di un bar,
-> quando si presenta un giovane dall’aria ingenua che dice di aver saputo che per diventare un π-rata deve rivolgersi in
-> quel bar ai tre π-rati dall’aspetto importante. Tra il serio e il faceto, i tre amici gli sottopongono un quesito piratesco:
-> “Quanti sono gli anni da adesso al 2010 che sono multipli della risposta a questa domanda?”
-
-**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica, giochi, strategie]]
-**Metodo:** [[method_casework|Analisi per casi]]
-**Abilita:** [[skill_lettura_attenta|Lettura attenta del testo]]
-**Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
-**Risposta:** 0017
-**Fonte:** [apri PDF p.1](https://drive.google.com/file/d/1at6XBrcAVouPGJB31qlfncKdV0FXxe2_/view)
-
-
-
 <span class="atom-split" id="q02" data-atom="q02" data-title="Quesito 2" data-tags="topic_algebra,method_fattorizzazione,skill_manipolazione_algebrica"></span>
 
 <div class="qlang-switch" data-default="it"></div>

@@ -215,15 +215,3 @@ level: OBM Nível 1
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1IF5oIN7pSMmXLD_JUuT4LeOoSufQgncA/view)
 
 
-
-<span class="atom-split" id="q04 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q04 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 4" data-tags="topic_combinatoria,topic_aritmetica,method_casework,method_conteggio,skill_lettura_attenta,skill_conteggio_sistematico,skill_modellizzazione,skill_ragionamento_geometrico"></span>
-
-*Table tennis series; count matches between Adriano and Bruno*
-
-> Adriano, Bruno and Carlos played a series of table tennis matches. Each time a player lost, he was replaced by the player who had been waiting. The first match was disputed by Adriano and Bruno. It is known that Adriano won $12$ matches and Bruno won $21$ matches. How many times did Adriano and Bruno face each other?
-
-**Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
-**Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
-**Abilita:** [[skill_lettura_attenta|Lettura attenta]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_modellizzazione|Modellizzazione]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
-**Area:** [[Combinatoria, Logica e Probabilita]], [[Aritmetica e Teoria dei Numeri]]
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1IF5oIN7pSMmXLD_JUuT4LeOoSufQgncA/view)

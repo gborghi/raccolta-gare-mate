@@ -613,24 +613,6 @@ level: kangourou
 **Area:** [[Geometria|Geometry]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
 
 
-
-<span class="atom-split" id="q13 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q13 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 13" data-tags="topic_geometria_solida,method_coordinate,method_disuguaglianze,skill_ragionamento_geometrico"></span>
-
-*Massima somma spigoli parallelepipedo con volume ottaedro 150*
-
-> (Punti 6) In ogni parallelepipedo rettangolo i centri delle sei facce sono i vertici di un ottaedro. Se 
-> le misure degli spigoli del parallelepipedo sono espresse ciascuna da un numero intero di centimetri 
-> e il volume dell’ottaedro vale 150 cm3, quanto può valere al massimo la somma delle misure degli 
-> spigoli del parallelepipedo?
-
-**Topic:** [[topic_geometria_solida|Geometria solida]]
-**Metodo:** [[method_coordinate|Metodo delle coordinate]], [[method_disuguaglianze|Disuguaglianze classiche]]
-**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
-**Area:** [[Geometria]]
-**Fonte:** [apri PDF p.2](https://drive.google.com/file/d/1DISykfbsyDVueVK-78qFIHIpc0krevzV/view)
-
-
-
 <span class="atom-split" id="q14" data-atom="q14" data-title="Quesito 14" data-tags="topic_logica,topic_aritmetica,method_casework,skill_modellizzazione,skill_manipolazione_algebrica"></span>
 
 <div class="qlang-switch" data-default="it"></div>

@@ -742,34 +742,6 @@ level: 2 livello
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
 
 
-
-<span class="atom-split" id="q16 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q16 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 16" data-tags="topic_combinatoria,method_backward,skill_casework_accurato"></span>
-
-*Sequenze di salti della pulce per finire a 80 cm dopo 5 salti*
-
-![[src_archimede_2007_2livello__prob16.png]]
-
-> Una pulce si muove saltando avanti e indietro lungo una retta. La tana della pulce è un punto della
-> retta. Le regole di salto sono le seguenti:
-> • se la pulce si trova ad una distanza minore o uguale a un metro dalla tana, dopo il salto
-> successivo si troverà ad una distanza doppia della precedente allontanandosi ancora di più
-> dalla tana.
-> • se la pulce si trova ad una distanza d maggiore di un metro dalla tana, dopo il salto successivo
-> si troverà ad una distanza 1
-> d dalla tana ma dalla parte opposta rispetto a quella dove si trova
-> attualmente.
-> Se dopo 5 salti la pulce si trova a 80 cm dalla tana in una certa direzione, con quante sequenze
-> distinte di salti può aver raggiunto quella posizione?
-
-**Topic:** [[topic_combinatoria|Combinatoria]]
-**Metodo:** [[method_backward|Ragionamento all'indietro]]
-**Abilita:** [[skill_casework_accurato|Casework accurato]]
-**Area:** [[Combinatoria, Logica e Probabilita]]
-**Risposta:** 6
-**Fonte:** [apri PDF p.3](https://drive.google.com/file/d/1Nnb4lxAHI0GOubJv2i1Z7wN2DIr-jhFs/view)
-
-
-
 <span class="atom-split" id="q17" data-atom="q17" data-title="Quesito 17" data-tags="topic_aritmetica,method_fattorizzazione,method_casework,skill_casework_accurato,skill_manipolazione_algebrica"></span>
 
 <div class="qlang-switch" data-default="it"></div>

@@ -123,24 +123,6 @@ level: squadre
 **Answer:** 6120
 
 
-
-<span class="atom-split" id="q03 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q03 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 3" data-tags="topic_aritmetica,topic_funzionali,method_congruenze,skill_riconoscimento_pattern"></span>
-
-*Ultime 4 cifre 2007-esimo multiplo di 3 prima di un quadrato*
-
-> Indigestione
-> Otenusa vuole provare a indovinare quante ciotole di ramen ha divorato il goloso Numeruto. Il maestro
-> Isoshilo le rivela che il numero di ciotole è pari alle ultime 4 cifre del 2007esimo termine della sequenza 3,
-> 15, 24, 48, . . . dei multipli positivi di 3 che precedono un quadrato. Quante ciotole ha ingurgitato Numeruto?
-
-**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_funzionali|Equazioni funzionali / successioni]]
-**Metodo:** [[method_congruenze|Aritmetica modulare / congruenze]]
-**Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
-**Area:** [[Algebra e Analisi]], [[Aritmetica e Teoria dei Numeri]]
-**Fonte:** [apri PDF p.1](https://drive.google.com/file/d/16pxGYGN_oj3bDy67dfV4MonzkKe7TTZV/view)
-
-
-
 <span class="atom-split" id="q04" data-atom="q04" data-title="Quesito 4" data-tags="topic_geometria_piana,topic_trigonometria,method_disuguaglianze,method_trigonometria,skill_ragionamento_geometrico"></span>
 
 <div class="qlang-switch" data-default="it"></div>

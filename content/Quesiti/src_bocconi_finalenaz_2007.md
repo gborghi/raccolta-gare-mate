@@ -600,26 +600,6 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Geometria|Geometry]]
 
 
-
-<span class="atom-split" id="q16 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q16 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 16" data-tags="topic_combinatoria,topic_geometria_piana,method_conteggio,method_ricorsione,skill_conteggio_sistematico,skill_riconoscimento_pattern,skill_modellizzazione"></span>
-
-*Numero di triangoli leggibili con due ventagli da 2007 stecche*
-
-> I VENTAGLI
-> La figura rappresenta due «ventagli» (con quattro stecche) che si sovrappongono come in figura. Considerate ora la stessa situazione, ma con due ventagli di 2007 stecche.
-> Quanti sono i triangoli che ora potreste «leggere» in figura?
-
-![[src_bocconi_finalenaz_2007__Q16.png]]
-
-**Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
-**Metodo:** [[method_conteggio|Conteggio]], [[method_ricorsione|Ricorsione]]
-**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_modellizzazione|Modellizzazione]]
-**Area:** [[Combinatoria, Logica e Probabilita]], [[Geometria]]
-**Risposta:** 8.072.216.216 triangoli
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1BBdv980dO4OBpz4LarvITpk0aFQiW8ZW/view)
-
-
-
 <span class="atom-split" id="q17" data-atom="q17" data-title="Quesito 17" data-tags="topic_combinatoria,topic_logica,method_casework,method_simmetria,skill_conteggio_sistematico,skill_casework_accurato,skill_ragionamento_geometrico"></span>
 
 <div class="qlang-switch" data-default="it"></div>

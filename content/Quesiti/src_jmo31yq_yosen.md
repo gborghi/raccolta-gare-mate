@@ -217,22 +217,6 @@ level: JMO Yosen
 **Risposta:** 11
 
 
-
-<span class="atom-split" id="q06 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q06 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 6" data-tags="topic_aritmetica,method_congruenze,method_casework,method_conteggio,skill_riconoscimento_pattern,skill_conteggio_sistematico,skill_lettura_attenta"></span>
-
-*Count distinct values of f among f(1)..f(10^10)*
-
-> For a positive integer $n$, let $f(n)$ denote the number of positive integers $m$ such that $m$ and $n$ are mutually coprime and $m+1$ and $n+1$ are also mutually coprime, where $m$ ranges over $1,2,\dots,n$. Among $f(1),f(2),\dots,f(10^{10})$, how many distinct positive integers appear?
-
-**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
-**Metodo:** [[method_congruenze|Congruenze]], [[method_casework|Casework]], [[method_conteggio|Conteggio]]
-**Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]]
-**Area:** [[Aritmetica e Teoria dei Numeri]]
-**Risposta:** 11
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1OaNH9dsPASreVzt0kNEfXrpZaywkBl-p/view)
-
-
-
 <span class="atom-split" id="q07" data-atom="q07" data-title="Quesito 7" data-tags="topic_geometria_piana,method_coordinate,skill_ragionamento_geometrico,skill_manipolazione_algebrica"></span>
 
 <div class="qlang-switch" data-default="en"></div>

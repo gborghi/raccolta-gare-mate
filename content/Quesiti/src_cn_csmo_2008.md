@@ -232,23 +232,6 @@ level: China Southeastern Mathematical Olympiad
 **Area:** [[Geometria]]
 
 
-
-<span class="atom-split" id="q06 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q06 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 6" data-tags="topic_geometria_piana,method_coordinate,method_trigonometria,skill_ragionamento_geometrico,skill_lettura_attenta"></span>
-
-*Prove M, N, D collinear given incircle tangency and midpoint conditions*
-
-> As shown in the figure, $BC$ and $AC$ are tangent to the inscribed circle $I$ of $\triangle ABC$ at $M$ and $N$ respectively. $E$ and $F$ are the midpoints of $AB$ and $AC$ respectively. $EF$ intersects $BI$ at point $D$. Prove that $M$, $N$, $D$ are collinear.
-
-![[src_cn_b07_w182__Q06.png]]
-
-**Topic:** [[topic_geometria_piana|Geometria piana]]
-**Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
-**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Lettura attenta]]
-**Area:** [[Geometria]]
-**Fonte:** [apri libro PDF](https://drive.google.com/file/d/1A6F-Sk42BaQt80ts_sFXZiDY4uHJtL3I/view)
-
-
-
 <span class="atom-split" id="q07" data-atom="q07" data-title="Quesito 7" data-tags="topic_combinatoria,topic_logica,method_invarianti,method_casework,method_estremalita,skill_ragionamento_geometrico,skill_casework_accurato,skill_modellizzazione,skill_lettura_attenta"></span>
 
 <div class="qlang-switch" data-default="en"></div>

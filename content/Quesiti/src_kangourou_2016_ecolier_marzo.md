@@ -882,57 +882,6 @@ level: kangourou
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
 
 
-
-<span class="atom-split" id="q16 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q16 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 16" data-tags="topic_combinatoria,method_estremalita,skill_casework_accurato"></span>
-
-*Massimo quadrati certamente occupati da 8 monete su 11*
-
-![[src_kangourou_2016_ecolier_marzo__prob16.png]]
-
-```tikz
-\begin{document}
-\begin{tikzpicture}
-  \draw (0,0) grid[xstep=0.7, ystep=0.7] (7.7,0.7);
-\end{tikzpicture}
-\end{document}
-```
-
-> Nicola ha un’assicella divisa in 11 quadrati, come mostra la 
-> figura. 
-> Mette 8 monete in 8 quadrati consecutivi, una in ciascun quadrato, 
-> senza lasciare quadrati vuoti tra due monete. Qual è il massimo numero di quadrati in 
-> cui possiamo essere certi che c’è una moneta?
-> A) 1	
-> 	
-> B) 3	
-> 	
-> C) 4	
-> 	
-> D) 5	
-> 	
-> E) 6
-> ?
-> 1
-> 2
-> 3
-> 4
-> 5
-> 1
-> 2
-> X
-> Y
-> 
-> I quesiti dal N. 17 al N. 24 valgono 5 punti ciascuno
-
-**Topic:** [[topic_combinatoria|Combinatoria]]
-**Metodo:** [[method_estremalita|Principio di estremalita]]
-**Abilita:** [[skill_casework_accurato|Casework accurato]]
-**Area:** [[Combinatoria, Logica e Probabilita]]
-**Risposta:** D
-**Fonte:** [apri PDF p.3](https://drive.google.com/file/d/1An2jMEf6cVmFq7tGye_p5QA_KESshjLX/view)
-
-
-
 <span class="atom-split" id="q17" data-atom="q17" data-title="Quesito 17" data-tags="topic_geometria_piana,method_simmetria,skill_ragionamento_geometrico"></span>
 
 <div class="qlang-switch" data-default="it"></div>

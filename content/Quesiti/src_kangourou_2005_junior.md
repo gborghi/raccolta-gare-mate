@@ -1388,33 +1388,6 @@ level: kangourou
 **Area:** [[Geometria|Geometry]]
 
 
-
-<span class="atom-split" id="q26 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q26 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 26" data-tags="topic_geometria_piana,skill_ragionamento_geometrico"></span>
-
-*Distanza E da D con uguaglianza aree trapezi*
-
-![[src_kangourou_2005_junior__prob26.png]]
-
-> Un rettangolo è suddiviso in due regioni dalla spezzata ABCD, come indica la
-> figura. I segmenti AB, BC e CD sono paralleli a lati del rettangolo e le loro lunghezze in metri sono, rispettivamente, 30, 24 e
-> 10. Sia E un punto del lato superiore del
-> rettangolo tale che l'area di ciascuno dei trapezi in cui AE suddivide
-> il rettangolo coincida con quella della regione iniziale che contiene gli
-> stessi vertici del rettangolo. Quanto dista in metri E da D?
-> A) 8
-> B) 12
-> C) 13
-> D) 14
-> E) 16
-
-**Topic:** [[topic_geometria_piana|Geometria piana]]
-**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
-**Area:** [[Geometria]]
-**Risposta:** B
-**Fonte:** [apri PDF p.6](https://drive.google.com/file/d/1e8iPo9MMdPbC2VKpYSfyey4g0a-pI6TH/view)
-
-
-
 <span class="atom-split" id="q27" data-atom="q27" data-title="Quesito 27" data-tags="topic_aritmetica,method_conteggio,method_fattorizzazione,method_casi_conteggio,skill_conteggio_sistematico"></span>
 
 <div class="qlang-switch" data-default="it"></div>

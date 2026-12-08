@@ -389,7 +389,7 @@ level: 2 livello
 
 *Polinomio con p(5n-1)=5^(5n)-1, calcolare p(3)*
 
-> Sapendo che il polinomio p è tale che, per ogni intero n, p($5^n$ −1) = $5^5$n −1, quanto varrà p(3)?
+> Sapendo che il polinomio p è tale che, per ogni intero n, $p(5^n - 1) = 5^{5n} - 1$, quanto varrà p(3)?
 >
 > - **(A)** 1023
 > - **(B)** 999

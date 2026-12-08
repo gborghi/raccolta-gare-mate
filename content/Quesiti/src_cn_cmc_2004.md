@@ -258,22 +258,6 @@ level: China Mathematical Competition
 **Area:** [[Geometria]], [[Algebra e Analisi]]
 
 
-
-<span class="atom-split" id="q07 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q07 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 7" data-tags="topic_trigonometria,topic_insiemi_funzioni,method_simmetria,skill_manipolazione_algebrica,skill_ragionamento_geometrico"></span>
-
-*Area of rectangle under graph of periodic function*
-
-> In a planar rectangular system $xOy$, the area enclosed by the graphs of the function $f(x) = a\sin x + \cos x$ $(a > 0)$ defined on an interval with the least positive period and by the graph of the function $g(x) = \sqrt{a^2 + 1}$ is ___.
-
-**Topic:** [[topic_trigonometria|Trigonometria]], [[topic_insiemi_funzioni|Insiemi e funzioni]]
-**Metodo:** [[method_simmetria|Simmetria]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
-**Area:** [[Geometria]], [[Algebra e Analisi]]
-**Risposta:** $4\pi$
-**Fonte:** [apri libro PDF](https://drive.google.com/file/d/1Bie5BlTQQyjdGifDyOeZ-kZzNFzUwbxT/view)
-
-
-
 <span class="atom-split" id="q08" data-atom="q08" data-title="Quesito 8" data-tags="topic_insiemi_funzioni,topic_funzionali,method_backward,skill_manipolazione_algebrica,skill_lettura_attenta"></span>
 
 <div class="qlang-switch" data-default="en"></div>

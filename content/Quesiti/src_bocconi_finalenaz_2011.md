@@ -257,24 +257,6 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
 
 
-
-<span class="atom-split" id="q07 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q07 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 7" data-tags="topic_combinatoria,topic_logica,method_casework,method_backward,skill_ragionamento_geometrico,skill_conteggio_sistematico,skill_lettura_attenta"></span>
-
-*Numero minimo di mosse nel puzzle con casella vuota*
-
-> In questo gioco si può spostare nella casella vuota un quadratino situato al suo fianco. Per esempio, nella situazione rappresentata nella figura di sinistra, si può spostare nella casella vuota il quadratino «3» o il quadratino «2». In quante mosse, al minimo, si può passare dalla situazione della figura di sinistra a quella della figura di destra (che sia impossibile effettuare la trasformazione precedente)?
-
-![[src_bocconi_finalenaz_2011__Q07.png]]
-
-**Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
-**Metodo:** [[method_casework|Casework]], [[method_backward|Backward]]
-**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]]
-**Area:** [[Combinatoria, Logica e Probabilita]]
-**Risposta:** Ci vorranno 10 mosse
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1851f3rdxXY9DB9nNCcrWBZrtg5a-N23A/view)
-
-
-
 <span class="atom-split" id="q08" data-atom="q08" data-title="Quesito 8" data-tags="topic_logica,topic_combinatoria,topic_aritmetica,method_casework,skill_lettura_attenta,skill_ragionamento_geometrico,skill_casework_accurato,skill_modellizzazione"></span>
 
 <div class="qlang-switch" data-default="it"></div>

@@ -831,7 +831,7 @@ level: triennio
 > (x + k)
 > .
 > Ad esempio, se fosse n = 5 e k = 2, si avrebbe p(x) = (x + 1)(x + 3)(x + 4)(x + 5).
-> Supponiamo che, per una certa scelta di n e k, il coefficiente di $x^n$−2 nel polinomio
+> Supponiamo che, per una certa scelta di n e k, il coefficiente di $x^{n-2}$ nel polinomio
 > p(x) sia uguale a 67. Qual è, in tal caso, il valore di n?
 >
 > - **(A)** 68

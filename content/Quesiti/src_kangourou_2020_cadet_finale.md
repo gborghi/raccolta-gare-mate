@@ -152,28 +152,6 @@ level: kangourou
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
 
 
-
-<span class="atom-split" id="qc4 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="qc4 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito C4" data-tags="topic_combinatoria,method_casework,skill_astrazione"></span>
-
-*Verita affermazioni su numero in posizione speciale griglia 6x6*
-
-> Riempiamo una griglia quadrata $6 \times 6$ inserendovi i primi 62 numeri interi positivi, uno per casella: se accade che uno dei numeri inseriti è il più grande fra tutti quelli nella sua riga e il più piccolo fra tutti quelli nella sua colonna, diciamo che quel numero è in **posizione speciale** relativamente al modo in cui abbiamo riempito la griglia. Discuti, motivando la risposta, la verità o la falsità per ciascuna delle seguenti tre affermazioni:
-> 
-> a) relativamente ad ogni modo di riempire la griglia esiste almeno un numero speciale;
-> 
-> b) relativamente a qualche modo di riempire la griglia esiste almeno un numero speciale;
-> 
-> c) relativamente ad ogni modo di riempire la griglia esiste al più un numero speciale.
-
-**Topic:** [[topic_combinatoria|Combinatoria]]
-**Metodo:** [[method_casework|Analisi per casi]]
-**Abilita:** [[skill_astrazione|Astrazione / generalizzazione]]
-**Area:** [[Combinatoria, Logica e Probabilita]]
-**Risposta:** aF bV cV
-**Fonte:** [apri PDF p.1](https://drive.google.com/file/d/1USVAWxQY6y2E_COFv5RMawnN3IdAjH49/view)
-
-
-
 <span class="atom-split" id="qc5" data-atom="qc5" data-title="Quesito C5" data-tags="topic_combinatoria,method_conteggio,skill_conteggio_sistematico"></span>
 
 <div class="qlang-switch" data-default="it"></div>

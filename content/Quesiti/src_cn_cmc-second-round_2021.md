@@ -439,22 +439,6 @@ level: China Mathematical Competition (Second Round)
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
 
 
-
-<span class="atom-split" id="q13 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q13 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 13" data-tags="topic_aritmetica,topic_algebra,method_congruenze,method_estremalita,method_fattorizzazione,skill_manipolazione_algebrica,skill_stima,skill_lettura_attenta"></span>
-
-*If m>1, n>1 not perfect square, m divides n^2+n+1, prove |m-n| > sqrt(3n)-2*
-
-> (Test Paper B1, Problem 3) Let $m$, $n$ be integers greater than $1$, and $n$ is not a perfect square. If $n^2 + n + 1$ is divisible by $m$, prove that
-> $$|m - n| > \sqrt{3n} - 2.$$
-
-**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
-**Metodo:** [[method_congruenze|Congruenze]], [[method_estremalita|Estremalità]], [[method_fattorizzazione|Fattorizzazione]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_stima|Stima]], [[skill_lettura_attenta|Lettura attenta]]
-**Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
-**Fonte:** [apri libro PDF](https://drive.google.com/file/d/1OFC5fmTEMyWQSx2doV1_Jplo27sQCZ_A/view)
-
-
-
 <span class="atom-split" id="q14" data-atom="q14" data-title="Quesito 14" data-tags="topic_combinatoria,topic_logica,method_casework,method_estremalita,skill_lettura_attenta,skill_conteggio_sistematico,skill_casework_accurato,skill_modellizzazione"></span>
 
 <div class="qlang-switch" data-default="en"></div>

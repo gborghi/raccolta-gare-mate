@@ -1161,37 +1161,6 @@ level: kangourou
 **Answer:** C
 
 
-
-<span class="atom-split" id="q21 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q21 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 21" data-tags="topic_algebra,skill_manipolazione_algebrica"></span>
-
-*Lunghezza della strada piu breve tra tre villaggi*
-
-![[src_kangourou_2021_cadet__prob21.png]]
-
-> Tre villaggi sono collegati tra loro da strade forestali come 
-> suggerisce la cartina. La strada da Palù a Colle passando da Due 
-> Fonti è 1 km più lunga della strada diretta; la strada da Palù a Due 
-> Fonti passando per Colle è 5 km più lunga della strada diretta; la 
-> strada da Colle a Due Fonti passando per Palù è 7 km più lunga 
-> della strada diretta. Quanti chilometri è lunga la più breve delle strade tra i tre villaggi?
-> A) 1	
-> 	
-> B) 2	
-> 	
-> C) 3	
-> 	
-> D) 4	
-> 	
-> E) 5
-
-**Topic:** [[topic_algebra|Algebra]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]]
-**Area:** [[Algebra e Analisi]]
-**Risposta:** C
-**Fonte:** [apri PDF p.4](https://drive.google.com/file/d/10yr7Z5ayYt9lLdczog-WMVrCLAu5aN2G/view)
-
-
-
 <span class="atom-split" id="q22" data-atom="q22" data-title="Quesito 22" data-tags="topic_aritmetica,topic_algebra,method_casework,method_congruenze,skill_modellizzazione,skill_manipolazione_algebrica"></span>
 
 <div class="qlang-switch" data-default="it"></div>
@@ -1376,60 +1345,6 @@ level: kangourou
 **Abilita:** [[skill_casework_accurato|Careful case analysis]], [[skill_modellizzazione|Modelling / translating the text]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
 **Answer:** B
-
-
-
-<span class="atom-split" id="q24 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q24 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 24" data-tags="topic_combinatoria,topic_logica,method_cassetti,skill_casework_accurato"></span>
-
-*Massimo numero di gettoni nella scatola (cassetti)*
-
-> Una scatola contiene solo gettoni verdi, rossi, blu e gialli. Comunque si peschino dalla scatola 
-> •	
-> 27 gettoni, ce n’è sempre almeno uno verde; 
-> •	
-> 25 gettoni, ce n’è sempre almeno uno rosso; 
-> •	
-> 22 gettoni, ce n’è sempre almeno uno blu; 
-> •	
-> 17 gettoni, ce n’è sempre almeno uno giallo. 
-> Qual è il massimo numero di gettoni che la scatola potrebbe contenere? 
-> A) 27	
-> 	
-> B) 29	
-> 	
-> C) 51	
-> 	
-> D) 87	
-> 	
-> E) 91
-> Colle
-> Due Fonti
-> Palù
-> D E C A
-> B
-> E D
-> C A
-> D
-> C B
-> A D
-> E A B
-> B
-> C
-> D
-> A E B
-> C
-> D C E
-> A B
-> D
-> 
-
-**Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica, giochi, strategie]]
-**Metodo:** [[method_cassetti|Principio dei cassetti]]
-**Abilita:** [[skill_casework_accurato|Casework accurato]]
-**Area:** [[Combinatoria, Logica e Probabilita]]
-**Risposta:** B
-**Fonte:** [apri PDF p.4](https://drive.google.com/file/d/10yr7Z5ayYt9lLdczog-WMVrCLAu5aN2G/view)
-
 
 
 <span class="atom-split" id="q25" data-atom="q25" data-title="Quesito 25" data-tags="topic_aritmetica,topic_algebra,method_fattorizzazione,skill_manipolazione_algebrica"></span>

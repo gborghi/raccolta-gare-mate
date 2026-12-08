@@ -957,32 +957,6 @@ level: kangourou
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
 
 
-
-<span class="atom-split" id="q18 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q18 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 18" data-tags="topic_combinatoria,topic_logica,method_colorazione,skill_casework_accurato"></span>
-
-*Somma carte del primo saggio (parita)*
-
-> Una scatola contiene sette carte numerate da 1 a 7. Due saggi
-> pescano a caso delle carte dalla scatola: il primo ne prende tre, il
-> secondo due delle rimanenti; le ultime due restano chiuse nella scatola. Il primo saggio, dopo aver guardato solo i numeri scritti sulle carte
-> da lui pescate, dice al secondo: "Sono certo che la somma dei numeri
-> riportati sulle tue carte è pari". Quanto vale la somma dei numeri
-> riportati sulle carte pescate dal primo saggio?
-> A) 10
-> B) 12
-> C) 6
-> D) 9
-> E) 15
-
-**Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica, giochi, strategie]]
-**Metodo:** [[method_colorazione|Colorazione / parita]]
-**Abilita:** [[skill_casework_accurato|Casework accurato]]
-**Area:** [[Combinatoria, Logica e Probabilita]]
-**Risposta:** B
-**Fonte:** [apri PDF p.4](https://drive.google.com/file/d/1pH0pbJc1k80gy5_qwGoKsuuehXoTOZKL/view)
-
-
-
 <span class="atom-split" id="q19" data-atom="q19" data-title="Quesito 19" data-tags="topic_aritmetica,skill_modellizzazione,skill_manipolazione_algebrica,skill_lettura_attenta"></span>
 
 <div class="qlang-switch" data-default="it"></div>

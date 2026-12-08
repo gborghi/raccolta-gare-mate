@@ -40,8 +40,6 @@ jobs:
         run: CF_MIRROR=1 node emit-cf-files.mjs   # waits for the Pages build of the latest main
       - name: Blocca le copie in conflitto di Dropbox
         run: node scripts/check-conflict-copies.mjs public
-        env:
-          CONFLICT_GATE: warn   # solo avviso finché Kepler non decide sui 13 doppi (8/12/2026); poi togliere questa riga
       - name: Deploy Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
         with:

@@ -280,23 +280,6 @@ level: OBM Nível 2
 **Fonte:** [apri PDF](https://drive.google.com/file/d/167dTgeiNJWCfw7mZFeAHtA0QE9-mHLFf/view)
 
 
-
-<span class="atom-split" id="q05 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q05 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 5" data-tags="topic_aritmetica,topic_combinatoria,method_inclusione_esclusione,method_conteggio,skill_conteggio_sistematico"></span>
-
-*600-page book printed blank on pages whose number is a multiple of 3 or 4; count printed pages*
-
-> Due to a printing defect, a $600$-page book has blank all the pages whose numbers are multiples of $3$ or of $4$. How many pages are printed?
-> A) $100$ \quad B) $150$ \quad C) $250$ \quad D) $300$ \quad E) $430$
-
-**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
-**Metodo:** [[method_inclusione_esclusione|Inclusione-esclusione]], [[method_conteggio|Conteggio]]
-**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]]
-**Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
-**Risposta:** D
-**Fonte:** [apri PDF](https://drive.google.com/file/d/167dTgeiNJWCfw7mZFeAHtA0QE9-mHLFf/view)
-
-
-
 <span class="atom-split" id="q06" data-atom="q06" data-title="Quesito 6" data-tags="topic_geometria_solida,topic_aritmetica,skill_stima,skill_modellizzazione"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
@@ -1049,24 +1032,6 @@ level: OBM Nível 2
 **Area:** [[Geometria|Geometry]]
 **Risposta:** C
 **Fonte:** [apri PDF](https://drive.google.com/file/d/167dTgeiNJWCfw7mZFeAHtA0QE9-mHLFf/view)
-
-
-
-<span class="atom-split" id="q19 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q19 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 19" data-tags="topic_geometria_piana,skill_ragionamento_geometrico,skill_manipolazione_algebrica"></span>
-
-*Smaller circles of equal radius r, centres at vertices of a square, inside larger circle; ratio of grey areas a/b*
-
-> In the figure, all the smaller circles have the same radius $r$ and the centres of the circles that touch the larger circle are the vertices of a square. Let $a$ and $b$ be the grey areas indicated in the figure. Then the ratio $\dfrac{a}{b}$ equals:
-> A) $\dfrac{1}{2}$ \quad B) $\dfrac{2}{3}$ \quad C) $1$ \quad D) $\dfrac{3}{2}$ \quad E) $2$
-
-![[src_obm_2005_n2_f1__Q19.png]]
-
-**Topic:** [[topic_geometria_piana|Geometria piana]]
-**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
-**Area:** [[Geometria]]
-**Risposta:** C
-**Fonte:** [apri PDF](https://drive.google.com/file/d/167dTgeiNJWCfw7mZFeAHtA0QE9-mHLFf/view)
-
 
 
 <span class="atom-split" id="q20" data-atom="q20" data-title="Quesito 20" data-tags="topic_combinatoria,topic_logica,method_cassetti,method_casework,skill_casework_accurato,skill_conteggio_sistematico"></span>

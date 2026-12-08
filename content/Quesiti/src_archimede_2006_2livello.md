@@ -604,28 +604,6 @@ level: 2 livello
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
 
 
-
-<span class="atom-split" id="q12 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q12 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 12" data-tags="topic_combinatoria,method_conteggio,skill_conteggio_sistematico"></span>
-
-*Numeri di 17 cifre (1 e 2) compatibili con max/min di colonna*
-
-> Sulla lavagna c’è scritto un numero di 17 cifre composto da soli 1 e 2. Paolo entra e riscrive il numero
-> in sequenza inversa, allineandolo sotto il precedente. Gianni entra e scrive sotto ogni colonna la
-> cifra massima che compare in quella colonna. Alberto entra e scrive sotto ogni colonna la cifra
-> minima che compare in quella colonna, poi cancella le prime due righe. Carla entra e trova scritti
-> i numeri 12212212221221221 e 11211111211111211 e le viene spiegato che cosa hanno fatto Paolo,
-> Gianni e Alberto. Quanti sono i diversi numeri che potevano essere scritti sulla lavagna come primo
-> numero?
-
-**Topic:** [[topic_combinatoria|Combinatoria]]
-**Metodo:** [[method_conteggio|Conteggio combinatorio]]
-**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]]
-**Area:** [[Combinatoria, Logica e Probabilita]]
-**Risposta:** 16
-**Fonte:** [apri PDF p.3](https://drive.google.com/file/d/16vwkUgnRKjkVvV3P1qOJAWPbhVOVwLlf/view)
-
-
-
 <span class="atom-split" id="q13" data-atom="q13" data-title="Quesito 13" data-tags="topic_geometria_piana,topic_trigonometria,method_coordinate,skill_ragionamento_geometrico"></span>
 
 <div class="qlang-switch" data-default="it"></div>

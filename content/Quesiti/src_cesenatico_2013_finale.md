@@ -48,28 +48,6 @@ level: nazionale
 **Area:** [[Geometria|Geometry]]
 
 
-
-<span class="atom-split" id="q01 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q01 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 1" data-tags="topic_geometria_piana,method_coordinate,skill_ragionamento_geometrico"></span>
-
-*Somma 10 aree di intersezioni triangoli (p+q)*
-
-> Un tranquillo pomeriggio di maggio
-> Radice è ormai annoiata di stare all’aria aperta senza far nulla, osservando sua sorella più grande Maggioret leggere un libro scritto fitto fitto.
-> “A cosa serve un libro senza figure né dialoghi?”, pensa. Per distrarsi, si immagina una graziosa figura con due rette parallele a e b, distanti tra
-> loro 1. Su a prende 11 punti distinti A−5,A−4,...,A4,A5, su b invece i punti distinti B−5,B−4,...,B4,B5, in modo che AiAi+1 = BiBi+1 = 1 per
-> i = −5,...,4, e che AiBi = 1 per i = −5,...,5. Considera poi, per ogni i = −5,...,4, l’intersezione dei triangoli AiAi+1B0 e BiBi+1A0. Quanto
-> vale la somma delle aree di queste 10 figure? Detta p/q la soluzione, espressa come frazione ridotta ai minimi termini, si risponda indicando
-> p+q.
-
-**Topic:** [[topic_geometria_piana|Geometria piana]]
-**Metodo:** [[method_coordinate|Metodo delle coordinate]]
-**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
-**Area:** [[Geometria]]
-**Risposta:** 1193
-**Fonte:** [apri PDF p.19](https://drive.google.com/file/d/1lznDZ0YJYwH6WTw1UhXN3rOaFBlnSIeX/view)
-
-
-
 <span class="atom-split" id="q02" data-atom="q02" data-title="Quesito 2" data-tags="topic_geometria_piana,method_trigonometria,method_simmetria,skill_ragionamento_geometrico,skill_lettura_attenta"></span>
 
 <div class="qlang-switch" data-default="it"></div>

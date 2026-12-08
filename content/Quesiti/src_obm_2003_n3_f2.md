@@ -292,17 +292,3 @@ level: OBM Nível 3
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1pVKqURzPw84tCEK8gfD_OWrWrg3t7l7s/view)
 
 
-
-<span class="atom-split" id="q06 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q06 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 6" data-tags="topic_algebra,topic_aritmetica,method_telescoping,method_induzione,skill_riconoscimento_pattern,skill_manipolazione_algebrica"></span>
-
-*Closed form for a telescoping sum involving powers of 3*
-
-> Compute the sum
-> $$\sum_{i=0}^{n} \frac{2^{i+1}}{3^{2^i}+1} = \frac{2}{3^1+1} + \frac{2^2}{3^2+1} + \frac{2^3}{3^{2^2}+1} + \cdots + \frac{2^{n+1}}{3^{2^n}+1}.$$
-
-**Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
-**Metodo:** [[method_telescoping|Telescoping]], [[method_induzione|Induzione]]
-**Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
-**Area:** [[Algebra e Analisi]], [[Aritmetica e Teoria dei Numeri]]
-**Risposta:** $1 - \dfrac{2^{n+1}}{3^{2^{n+1}}-1}$
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1pVKqURzPw84tCEK8gfD_OWrWrg3t7l7s/view)

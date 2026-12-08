@@ -787,22 +787,6 @@ level: Olympiades Première
 > [!warning] Estratto/tradotto da verificare con la fonte.
 
 
-
-<span class="atom-split" id="q14 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q14 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 14" data-tags="topic_aritmetica,skill_astrazione,skill_manipolazione_algebrica"></span>
-
-*Exercise 2, Q8: super primes form increasing sequence, prove pi(s_n)=s_n*
-
-> Exercise 2 - (8) One supposes that there exist infinitely many non-zero super prime natural integers. Suppose one constructs the smallest super prime integers $s_1 < \cdots < s_n$. Show that the smallest super prime $s_n$ verifies $\pi(s_n) = s_n$.
-
-**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
-**Abilita:** [[skill_astrazione|Astrazione]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
-**Area:** [[Aritmetica e Teoria dei Numeri]]
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1LLPTi5ufMEDVFp1I29WzXWLiM0F8_rKH/view)
-
-> [!warning] Estratto/tradotto da verificare con la fonte.
-
-
-
 <span class="atom-split" id="q15" data-atom="q15" data-title="Quesito 15" data-tags="topic_aritmetica,method_casework,method_ricorsione,method_conteggio,skill_conteggio_sistematico"></span>
 
 <div class="qlang-switch" data-default="fr"></div>

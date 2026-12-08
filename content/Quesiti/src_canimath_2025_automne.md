@@ -478,23 +478,6 @@ level: Coupe Animath Automne
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1AZenaJZqX78ODBfvmJ021SAV2IVlYOsG/view)
 
 
-
-<span class="atom-split" id="q10 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q10 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 10" data-tags="topic_algebra,topic_aritmetica,method_fattorizzazione,skill_manipolazione_algebrica,skill_lettura_attenta"></span>
-
-*Three distinct integers making x+n, x+m, x+l a geometric progression forces x rational*
-
-> Hadriel has chosen a real number $x$. He found three pairwise distinct positive integers $n$, $m$ and $l$ such that the numbers $x+n$, $x+m$ and $x+l$ are in geometric progression. Show that $x$ is a rational number, that is to say that it is written in the form $\frac{a}{b}$ where $a$ and $b$ are integers with $b \neq 0$.
-> 
-> *We say that real numbers $a$, $b$, $c$ are in geometric progression if there exists a non-zero real number $k$ such that $c = kb = k^2 a$.*
-
-**Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
-**Metodo:** [[method_fattorizzazione|Fattorizzazione]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]]
-**Area:** [[Algebra e Analisi]], [[Aritmetica e Teoria dei Numeri]]
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1AZenaJZqX78ODBfvmJ021SAV2IVlYOsG/view)
-
-
-
 <span class="atom-split" id="q11" data-atom="q11" data-title="Quesito 11" data-tags="topic_combinatoria,topic_combinatoria,method_grafi,method_doppio_conteggio,method_estremalita,skill_conteggio_sistematico,skill_stima,skill_modellizzazione"></span>
 
 <div class="qlang-switch" data-default="fr"></div>

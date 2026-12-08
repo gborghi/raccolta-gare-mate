@@ -17,7 +17,7 @@ level: biennio
 
 *Quante cifre ha il numero 2^3·5^4·10^5*
 
-> Quante cifre ha il numero $2^3$ · 54 · $10^5$?
+> Quante cifre ha il numero $2^3 \cdot 5^4 \cdot 10^5$?
 >
 > - **(A)** Sei,
 > - **(B)** sette,

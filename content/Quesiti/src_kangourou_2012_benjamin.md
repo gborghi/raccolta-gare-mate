@@ -1170,52 +1170,6 @@ level: kangourou
 **Area:** [[Algebra e Analisi|Algebra and analysis]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
 
 
-
-<span class="atom-split" id="q22 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-atom="q22 (desktop-l2ks9qk's conflicted copy 2026-11-27)" data-title="Quesito 22" data-tags="topic_algebra,topic_combinatoria,skill_manipolazione_algebrica"></span>
-
-*Numero da inserire nel cerchio superiore*
-
-![[src_kangourou_2012_benjamin__prob22.png]]
-
-```tikz
-\begin{document}
-\begin{tikzpicture}[scale=1.5]
-  \coordinate (T) at (1, 1.732);
-  \coordinate (BL) at (0, 0);
-  \coordinate (BR) at (2, 0);
-  \coordinate (ML) at (0.5, 0.866);
-  \coordinate (MR) at (1.5, 0.866);
-  \coordinate (MB) at (1, 0);
-  \coordinate (C) at (1, 0.577);
-  \draw (T) -- (BL) -- (BR) -- cycle;
-  \draw (C) -- (ML);
-  \draw (C) -- (MR);
-  \draw (C) -- (MB);
-  \foreach \p in {T, BL, BR, ML, MR, MB, C}
-    \draw (\p) circle (0.18);
-\end{tikzpicture}
-\end{document}
-```
-
-> In ognuno dei cerchi in figura va inserito uno e
-> uno solo dei numeri interi fra 1 e 7. Vuoi fare in modo
-> che la somma dei tre numeri che stanno su una linea
-> retta sia sempre la stessa qualunque sia la retta. Che
-> numero devi inserire nel cerchio superiore?
-> A) 1
-> B) 3
-> C) 4
-> D) 5
-> E) 6
-
-**Topic:** [[topic_algebra|Algebra]], [[topic_combinatoria|Combinatoria]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]]
-**Area:** [[Algebra e Analisi]], [[Combinatoria, Logica e Probabilita]]
-**Risposta:** C
-**Fonte:** [apri PDF p.5](https://drive.google.com/file/d/1Ra8ETKneanW8bXwsfiIH5bFIToo-rN0b/view)
-
-
-
 <span class="atom-split" id="q23" data-atom="q23" data-title="Quesito 23" data-tags="topic_aritmetica,topic_combinatoria,topic_probabilita,method_casework,skill_conteggio_sistematico,skill_lettura_attenta"></span>
 
 <div class="qlang-switch" data-default="it"></div>
