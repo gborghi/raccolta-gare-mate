@@ -130,9 +130,9 @@ level: 2 livello
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Digit sum of 2021 + (102021 + 21)2*
+*Digit sum of $20^{21}$ + ($10^{2021}$ + 21)2*
 
-> What is the sum of the digits of the number 2021 + (102021 + 21)2?
+> What is the sum of the digits of the number $20^{21}$ + ($10^{2021}$ + 21)2?
 >
 > - **(A)** 21
 > - **(B)** 30
@@ -383,8 +383,8 @@ level: 2 livello
 > (b) chooses three consecutive cells and, only in these, replaces every 0 with a 1 and vice versa.
 > How many different combinations of 0 and 1 can Boole obtain?
 >
-> - **(A)** 25
-> - **(B)** 26
+> - **(A)** $2^5$
+> - **(B)** $2^6$
 > - **(C)** $2^7$
 > - **(D)** $2^8$ −2
 > - **(E)** $2^8$
@@ -577,7 +577,7 @@ level: 2 livello
 
 *Remainder on division by 6 of the sextuples with a3+b3+c3+d3+e3+f3 = 168*
 
-> Let N be the number of ordered sextuples of integers (a,b,c,d,e,f) such that a3+b3+c3+d3+e3+f3 = 168 and −2021202120219 < abcdef < 2021202120219, where abcdef is the product of the six integers. Which of the following is the remainder of N on division by 6?
+> Let N be the number of ordered sextuples of integers (a,b,c,d,e,f) such that a3+b3+c3+d3+e3+f3 = 168 and −$202120212021^9$ < abcdef < $202120212021^9$, where abcdef is the product of the six integers. Which of the following is the remainder of N on division by 6?
 >
 > - **(A)** 0
 > - **(B)** 1
@@ -621,7 +621,7 @@ level: 2 livello
 *Numbers with a mirror property, counting up to 3 digits*
 
 > The number 144 is very special in that it has the mirror property: not only is it true that
-> 144 = 122 (that is, it is a perfect square), but it is also true that 441 = 212, that is, reversing the order
+> 144 = $12^2$ (that is, it is a perfect square), but it is also true that 441 = $21^2$, that is, reversing the order
 > of its digits gives precisely the square of the number obtained by reversing the digits of its square root. The number 100 also has the mirror property, as does the number 1,
 > while the number 49 does not. How many positive integers with at most 3 digits have the mirror property?
 

@@ -223,7 +223,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all triples of non-negative integers satisfying a²+b²+c²=abc+1*
+*Determine todas as triplas de inteiros não negativos $(a, b, c)$ tais que $$a^2 + b^2 + c^2 = abc + 1.*
 
 > Determine todas as triplas de inteiros não negativos $(a, b, c)$ tais que
 > $$a^2 + b^2 + c^2 = abc + 1.$$

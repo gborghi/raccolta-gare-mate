@@ -186,7 +186,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*One sub-triangle has area at most quarter of ABC*
+*Almeno uno dei triangoli AML, BKM, CLK ha area al più un quarto di ABC*
 
 > Nell'interno dei lati $BC$, $CA$, $AB$ del triangolo $ABC$ vengono scelti, rispettivamente, punti qualsiasi $K$, $L$, $M$. Dimostrare che l'area di almeno uno dei triangoli $AML$, $BKM$, $CLK$ è minore o uguale a un quarto dell'area del triangolo $ABC$.
 

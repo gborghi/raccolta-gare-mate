@@ -130,7 +130,7 @@ level: biennio
 
 *Pairs (m,n) with m^n = 2^12*
 
-> How many pairs of positive integers (m, n) are there such that mn = 212?
+> How many pairs of positive integers (m, n) are there such that $m^n$ = $2^{12}$?
 >
 > - **(A)** 2
 > - **(B)** 1

@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Which number is NOT a multiple of 15?*
+*Qual dos números a seguir não é múltiplo de $15$?*
 
 > Qual dos números a seguir não é múltiplo de $15$?
 >
@@ -273,7 +273,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Which option is a divisor of 3^3 times 4^4 times 5^5?*
+*Qual das alternativas apresenta um divisor de $3^{5} \cdot 4^{4} \cdot 5^{3}$?*
 
 > Qual das alternativas apresenta um divisor de $3^{5} \cdot 4^{4} \cdot 5^{3}$?
 >
@@ -436,7 +436,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count positive divisors of 120 that are multiples of 6*
+*Quantos divisores positivos de $120$ são múltiplos de $6$?*
 
 > Quantos divisores positivos de $120$ são múltiplos de $6$?
 >
@@ -489,7 +489,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Perimeter of figure formed by two overlapping squares*
+*O desenho mostra dois quadrados de papel sobrepostos, um de lado $5\,\text{cm}$ e outro de lado $6\,\text{cm}$. Qual é o perímetro da figura formada (linha grossa no contorno do desenho), em centímetros?*
 
 > O desenho mostra dois quadrados de papel sobrepostos, um de lado $5\,\text{cm}$ e outro de lado $6\,\text{cm}$. Qual é o perímetro da figura formada (linha grossa no contorno do desenho), em centímetros?
 >
@@ -597,7 +597,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of shaded polygonal region in a 1 cm dot grid*
+*No reticulado a seguir, pontos vizinhos na vertical ou na horizontal estão a $1\,\text{cm}$ de distância. Qual é a área da região sombreada?*
 
 > No reticulado a seguir, pontos vizinhos na vertical ou na horizontal estão a $1\,\text{cm}$ de distância. Qual é a área da região sombreada?
 >
@@ -827,7 +827,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Students liking both Math and Portuguese in class of 56*
+*Numa sala do 6º ano, todos gostam de pelo menos uma das duas matérias: Matemática ou Português. Sabe-se que $\dfrac{3}{4}$ dos alunos gostam de Matemática e $\dfrac{5}{7}$ dos alunos gostam de Português. A…*
 
 > Numa sala do 6º ano, todos gostam de pelo menos uma das duas matérias: Matemática ou Português. Sabe-se que $\dfrac{3}{4}$ dos alunos gostam de Matemática e $\dfrac{5}{7}$ dos alunos gostam de Português. A sala tem $56$ alunos. Quantos alunos gostam dessas duas matérias ao mesmo tempo?
 >

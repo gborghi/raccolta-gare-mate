@@ -6,8 +6,6 @@ family: archimede
 year: '2000'
 level: triennio
 ---
-**Data della gara:** 5 dicembre 2000
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2000_triennio"></div>
 
 
@@ -664,7 +662,7 @@ level: triennio
 
 *Divisors of 2^48-1 between 60 and 70*
 
-> It is known that the number 248 −1 has exactly two divisors between 60 and 70. What are they?
+> It is known that the number $2^{48}$ −1 has exactly two divisors between 60 and 70. What are they?
 >
 > - **(A)** 61 and 63
 > - **(B)** 61 and 65

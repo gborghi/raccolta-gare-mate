@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Expressão com potências de 2, contar dígitos*
+*Soma dos algarismos do valor de uma expressão com potências de 2*
 
 > Efetuando as operações indicadas na expressão
 > $$\frac{2^{2007}+2^{2005}}{2^{2006}+2^{2004}}\times 2006$$
@@ -34,11 +34,11 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Espressione con potenze di 2, conta le cifre*
+*Somma delle cifre del valore di un'espressione con potenze di 2*
 
 > Eseguendo le operazioni indicate nell'espressione
-> $$\frac{2^{2005}+2^{2005}}{2^{2006}+2^{2005}}\times 2006$$
-> Otteniamo un numero di quattro cifre. Quale delle seguenti è una delle cifre di questo numero?
+> $$\frac{2^{2007}+2^{2005}}{2^{2006}+2^{2004}}\times 2006$$
+> si ottiene un numero di quattro cifre. Qual è la somma delle cifre di questo numero?
 >
 > **A)** 4 \quad **B)** 5 \quad **C)** 6 \quad **D)** 7 \quad **E)** 8
 
@@ -52,12 +52,12 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Expression with powers of 2, count digits*
+*Sum of the digits of the value of an expression with powers of 2*
 
 > Performing the operations indicated in the expression
-> $$\frac{2^{2005}+2^{2005}}{2^{2006}+2^{2005}}\times 2006$$
-> we obtain a number of four digits. Which of the following is one of the digits of this number?
-> 
+> $$\frac{2^{2007}+2^{2005}}{2^{2006}+2^{2004}}\times 2006$$
+> we obtain a four-digit number. What is the sum of the digits of that number?
+>
 > **A)** 4 \quad **B)** 5 \quad **C)** 6 \quad **D)** 7 \quad **E)** 8
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -131,7 +131,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two-digit number, 5 times digit sum equals 6 times swapped digit sum*
+*Se um número de dois dígitos é $5$ vezes a soma de seus dígitos, então o número formado pela troca dos dígitos é a soma dos dígitos multiplicada por:*
 
 > Se um número de dois dígitos é $5$ vezes a soma de seus dígitos, então o número formado pela troca dos dígitos é a soma dos dígitos multiplicada por:
 >
@@ -184,7 +184,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two friends cycling a loop in opposite directions, find wait time*
+*Quanto tempo o amigo que chegar primeiro ao ponto de partida deverá esperar pelo outro?*
 
 > Ao redor de um grande lago existe uma ciclovia de $45$ quilômetros de comprimento, na qual sempre se retorna ao ponto de partida se for percorrida num único sentido. Dois amigos partem de um mesmo ponto com velocidades constantes de $20$ km por hora e $25$ km por hora, respectivamente, em sentidos opostos. Quando se encontram pela primeira vez, o que estava correndo a $20$ km por hora aumenta para $25$ km por hora e o que estava a $25$ km por hora diminui para $20$ km por hora. Quanto tempo o amigo que chegar primeiro ao ponto de partida deverá esperar pelo outro?
 >
@@ -237,7 +237,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Isosceles triangle with angle BAD=30 degrees, find angle x*
+*Então o ângulo $x$ mede:*
 
 > Na figura, $AB = AC$, $AE = AD$ e o ângulo $BAD$ mede $30^\circ$. Então o ângulo $x$ mede:
 >
@@ -294,7 +294,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sum of three consecutive naturals equals their product; find sum*
+*A soma dos quadrados desses números é:*
 
 > A soma de três números naturais consecutivos é igual ao produto desses três números. A soma dos quadrados desses números é:
 >
@@ -347,7 +347,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Neto's age in 2006 given his 1994 age and birth-year sum*
+*Idade de Neto em 2006, dada a idade no fim de 1994 e a soma dos anos de nascimento*
 
 > No fim de 1994, Neto tinha a metade da idade de sua avó. A soma dos anos de nascimento dos dois é $3844$. Em 2006 Neto fará:
 >
@@ -365,9 +365,9 @@ level: OBM Nível 2
 
 *L'età di Neto nel 2006, data la sua età nel 1994 e la somma dell'anno di nascita*
 
-> Alla fine del 1994, Neto aveva la metà dell'età di sua nonna. La somma dei loro anni di nascita è $3844$. Nel 2006, Neto avrà:
+> Alla fine del 1994, Neto aveva la metà dell'età di sua nonna. La somma dei loro anni di nascita è $3844$. Nel 2006 Neto compirà:
 >
-> **A)** 55 anni \quad **B)** 56 anni \quad **C)** 60 anni \quad **D)** 62 anni \quad **E)** 105 anni
+> **A)** 55 anni \quad **B)** 56 anni \quad **C)** 60 anni \quad **D)** 62 anni \quad **E)** 108 anni
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
@@ -380,9 +380,9 @@ level: OBM Nível 2
 
 *Neto's age in 2006 given his 1994 age and birth-year sum*
 
-> At the end of 1994, Neto was half the age of his grandmother. The sum of their birth years is $3844$. In 2006, Neto will be:
-> 
-> **A)** 55 years \quad **B)** 56 years \quad **C)** 60 years \quad **D)** 62 years \quad **E)** 105 years
+> At the end of 1994, Neto was half his grandmother's age. The sum of their years of birth is $3844$. In 2006 Neto will turn:
+>
+> **A)** 55 years \quad **B)** 56 years \quad **C)** 60 years \quad **D)** 62 years \quad **E)** 108 years
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]], [[skill_modellizzazione|Modelling / translating the text]]
@@ -451,7 +451,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Integer expression not representing 24*
+*Sejam $a$, $b$ e $c$ inteiros e positivos.*
 
 > Sejam $a$, $b$ e $c$ inteiros e positivos. Entre as opções abaixo, a expressão que não pode representar o número $24$ é:
 >
@@ -630,7 +630,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ratio of area of equilateral triangle to regular hexagon with same perimeter*
+*A razão entre a área do triângulo e a área do hexágono é:*
 
 > Um triângulo eqüilátero e um hexágono regular tem o mesmo perímetro. A razão entre a área do triângulo e a área do hexágono é:
 >
@@ -683,7 +683,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*GCD of all terms of sequence a_n = n^2 - n*
+*O máximo divisor comum de todos os termos da seqüência $a_n = n^3 - n$, $n = 1, 2, 3, \ldots$ é:*
 
 > O máximo divisor comum de todos os termos da seqüência $a_n = n^3 - n$, $n = 1, 2, 3, \ldots$ é:
 >
@@ -736,7 +736,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Samuel has 3 more brothers than sisters; siblings count*
+*O número de filhos (homens e mulheres) que possui o pai de Samuel e Samila é:*
 
 > Samuel possui três irmãos a mais do que irmãs. O número de irmãos de Samila, irmã de Samuel, é igual ao dobro do número de suas irmãs. O número de filhos (homens e mulheres) que possui o pai de Samuel e Samila é:
 >
@@ -843,7 +843,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*João writes all 4-digit numbers using only digits 1 and 2; find sum*
+*O valor obtido foi:*
 
 > João escreveu todos os números com menos de 4 dígitos usando apenas os algarismos 1 e 2 numa folha de papel e depois somou todos eles. O valor obtido foi:
 >
@@ -1031,7 +1031,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two-digit number called bonito if tens digit > units; count bonitos*
+*A quantidade de números bonitos é:*
 
 > Um número com dois dígitos distintos e não nulos é chamado de bonito se o dígito das dezenas é maior do que o dígito das unidades. A quantidade de números bonitos é:
 >
@@ -1084,7 +1084,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Spreadsheet computes running mean; find last note Piralão entered*
+*Se as notas dos cinco estudantes são, em ordem crescente, $71$, $76$, $80$, $82$ e $91$, a última nota que Piraldo digitou foi:*
 
 > O professor Piraldo aplicou uma prova para seus cinco alunos e, após corrigi-las, digitou as notas em uma planilha eletrônica que calcula automaticamente a média das notas à medida que elas são digitadas. Piraldo notou que após digitar cada nota a média calculada pela planilha era um número inteiro. Se as notas dos cinco estudantes são, em ordem crescente, $71$, $76$, $80$, $82$ e $91$, a última nota que Piraldo digitou foi:
 >
@@ -1196,7 +1196,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ludmilson numera as páginas de um livro com números de 4 dígitos, usando apenas 1 e 2.*
+*Páginas numeradas a partir da página 2 usam 2006 algarismos; quantas páginas tem o livro*
 
 > Ludmilson percebeu que para numerar as páginas de um livro, consecutivamente, a partir da página $2$, foram usados $2006$ algarismos. O número de páginas do livro de Ludmilson é:
 >
@@ -1213,11 +1213,11 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Ludmilson sfoglia un libro con numeri a 4 cifre composti solo da 1 e 2*
+*Pagine numerate a partire dalla pagina 2 usano 2006 cifre; quante pagine ha il libro*
 
-> Ludmilson numera le pagine di un libro in modo consecutivo a partire dalla pagina $2$, utilizzando solo le cifre $1$ e $2$ per scrivere i numeri di pagina composti da $4$ cifre. Il numero di pagine nel libro di Ludmilson è:
+> Ludmilson ha notato che, per numerare le pagine di un libro consecutivamente a partire dalla pagina $2$, sono state usate $2006$ cifre. Il numero di pagine del libro di Ludmilson è:
 >
-> **A)** 1701 \quad **B)** 702 \quad **C)** 703 \quad **D)** 704 \quad **E)** 705
+> A) 701 \quad B) 702 \quad C) 703 \quad D) 704 \quad E) 705
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -1229,11 +1229,11 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Ludmilson pages a book with 4-digit numbers using only 1 and 2*
+*Pages numbered from page 2 use 2006 digits; how many pages does the book have*
 
-> Ludmilson numbers the pages of a book consecutively starting from page $2$, using only the digits $1$ and $2$ to write $4$-digit page numbers. The number of pages in Ludmilson's book is:
-> 
-> **A)** 1701 \quad **B)** 702 \quad **C)** 703 \quad **D)** 704 \quad **E)** 705
+> Ludmilson noticed that, to number the pages of a book consecutively starting from page $2$, $2006$ digits were used. The number of pages in Ludmilson's book is:
+>
+> A) 701 \quad B) 702 \quad C) 703 \quad D) 704 \quad E) 705
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -1308,7 +1308,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Digital clock shows time to nearest minute; count even-digit displays*
+*Quantas vezes por dia os quatro algarismos mostrados são todos pares?*
 
 > Num relógio digital, as horas são exibidas por meio de quatro algarismos. Por exemplo, ao mostrar $00{:}00$ sabemos que é meia-noite e ao mostrar $23{:}59$ sabemos que falta um minuto para meia-noite. Quantas vezes por dia os quatro algarismos mostrados são todos pares?
 >

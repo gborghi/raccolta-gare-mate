@@ -60,7 +60,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count lines meeting four given parametric lines simultaneously*
+*Considere as retas de equações paramétricas $$(x,y,z)=(0,0,1)\cdot t,$$ $$(x,y,z)=(1,2,0)+(1,0,0)\cdot t,$$ $$(x,y,z)=(1,1,1)+(0,1,0)\cdot t,$$ $$(x,y,z)=(1,0,0)+(1,1,1)\cdot t.$$ Quantas retas intersectam…*
 
 > Considere as retas de equações paramétricas
 > $$(x,y,z)=(0,0,1)\cdot t,$$
@@ -161,7 +161,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find smallest k>0 with ABA^{-1}=B^k for n×n matrices A,B≠I*
+*Suponha que existem duas matrizes inversíveis $n \times n$, $A$ e $B$, diferentes da matriz identidade $I$ e satisfazendo as relações $$\begin{cases} A^{7} = I \\ ABA^{-1} = B^{2} \end{cases}.$$ Mostre que…*
 
 > Suponha que existem duas matrizes inversíveis $n \times n$, $A$ e $B$, diferentes da matriz identidade $I$ e satisfazendo as relações
 > $$\begin{cases} A^{7} = I \\ ABA^{-1} = B^{2} \end{cases}.$$
@@ -212,7 +212,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum number of hyperbolas to cover all plane points*
+*Dizemos que uma hipérbole cobre um ponto se este pertence a uma das duas regiões infinitas por ela determinada que contêm os focos. Qual o menor número de hipérboles necessárias para cobrir todos os pontos do plano?*
 
 > Dizemos que uma hipérbole cobre um ponto se este pertence a uma das duas regiões infinitas por ela determinada que contêm os focos. Qual o menor número de hipérboles necessárias para cobrir todos os pontos do plano?
 

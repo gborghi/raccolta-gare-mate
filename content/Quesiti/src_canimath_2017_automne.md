@@ -15,7 +15,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Write 225 as a sum of 5 or 4 consecutive positive integers*
+*Écrire 225 comme somme de 5, puis de 4, entiers consécutifs*
 
 > On peut écrire $225$ comme la somme de $3$ nombres entiers consécutifs : $225 = 74 + 75 + 76$.
 >

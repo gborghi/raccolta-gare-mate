@@ -172,7 +172,7 @@ level: BMO Round 1
 *Area della superficie curva di un cono obliquo con base ellittica*
 
 > Un piano taglia un cono circolare retto con vertice $V$ in un'ellisse $E$ e incontra l'asse del cono in $C$. $A$ è un'estremità dell'asse maggiore di $E$. Dimostrare che l'area della superficie curva del cono obliquo con vertice $V$ e base $E$ è
-> $$\frac{VA}{VC} \cdot \text{(area of } E\text{)}.$$
+> $$\frac{VA}{VC} \cdot \text{(area di } E\text{)}.$$
 
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]

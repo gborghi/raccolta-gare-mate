@@ -87,7 +87,7 @@ level: biennio
 
 *Value of a product in scientific notation*
 
-> What is the value of (12.5 · 10−3) · (8 · 10111) ?
+> What is the value of (12.5 · 10−3) · (8 · $10^{111}$) ?
 >
 > - **(A)** $10^{110}$
 > - **(B)** $1^{110}$
@@ -321,7 +321,7 @@ level: biennio
 
 *Units digit of 1999 to the power 1999*
 
-> What is the units digit of 19991999?
+> What is the units digit of $1999^{1999}$?
 >
 > - **(A)** 1
 > - **(B)** 3

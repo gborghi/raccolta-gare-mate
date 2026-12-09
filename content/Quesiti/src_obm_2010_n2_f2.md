@@ -154,7 +154,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Lottery tickets 100–999; prize = digit sum; minimum tickets to guarantee super-prize*
+*Em uma cidade arbitrária o prefeito organizou uma rifa com bilhetes numerados de $100$ a $999$. O prêmio de cada bilhete é determinado pela soma dos algarismos do número do bilhete. Para que ninguém leve três…*
 
 > Em uma cidade arbitrária o prefeito organizou uma rifa com bilhetes numerados de $100$ a $999$. O prêmio de cada bilhete é determinado pela soma dos algarismos do número do bilhete. Para que ninguém leve três prêmios iguais, estabeleceu-se que quem retirar três bilhetes com as três somas iguais tem direito a um superprêmio. Qual é o menor número de bilhetes que um cidadão deve comprar para ter a certeza de que vai receber um superprêmio?
 
@@ -250,7 +250,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count legal 2×2010 two-colorings avoiding monochromatic L-tromino*
+*Quantas colorações legais de um tabuleiro 2×2010 evitam um L-triminó monocromático*
 
 > Joãozinho deseja colorir um tabuleiro $2 \times 2010$ com duas cores $A$ e $B$. Uma coloração é dita legal se não é possível encontrar um L-triminó, como na figura abaixo, com todos os seus quadradinhos de mesma cor. Determine o número de colorações legais.
 >

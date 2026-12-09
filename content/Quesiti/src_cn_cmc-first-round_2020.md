@@ -230,6 +230,7 @@ level: China Mathematical Competition (First Round)
 **Area:** [[Geometria]], [[Algebra e Analisi]]
 
 
+
 <span class="atom-split" id="q08" data-atom="q08" data-title="Quesito 8" data-tags="topic_combinatoria,method_casework,method_conteggio,method_grafi,skill_casework_accurato,skill_conteggio_sistematico,skill_modellizzazione"></span>
 
 <div class="qlang-switch" data-default="en"></div>

@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Existence of positive integers making a weighted reciprocal sum equal 1*
+*Prove que existem inteiros positivos $a_1, a_2, \ldots, a_{2020}$ tais que $$\frac{1}{a_1} + \frac{1}{2a_2} + \frac{1}{3a_3} + \cdots + \frac{1}{2020\,a_{2020}} = 1.*
 
 > Prove que existem inteiros positivos $a_1, a_2, \ldots, a_{2020}$ tais que
 > $$\frac{1}{a_1} + \frac{1}{2a_2} + \frac{1}{3a_3} + \cdots + \frac{1}{2020\,a_{2020}} = 1.$$

@@ -59,7 +59,7 @@ Distribuire i pezzi 2018 nelle scatole b in n case; la scatola contiene almeno n
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Triangle ABC, interior point O, sum of three parallel-line ratios equals 1*
+*Triangle ABC, point intérieur O, parallèles aux côtés : la somme des trois rapports vaut 1*
 
 > Soit $ABC$ un triangle, $O$ un point à l'intérieur de ce triangle. La droite parallèle à $(BC)$ passant par $O$ coupe $[CA]$ en $D$, la parallèle à $(CA)$ passant par $O$ coupe $[AB]$ en $E$, la parallèle à $(AB)$ passant par $O$ coupe $[BC]$ en $F$. Que vaut la somme de rapports suivante :
 > $$\frac{BF}{BC} + \frac{AE}{AB} + \frac{CD}{AC}\,?$$
@@ -286,7 +286,7 @@ Distribuire i pezzi 2018 nelle scatole b in n case; la scatola contiene almeno n
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Fly vs k spiders on 2018×2018 grid; safe starting cells for fly*
+*Mouche et k araignées sur une grille 2018×2018 : pour quels k les araignées attrapent-elles sûrement la mouche ?*
 
 > Sur un quadrillage $2018 \times 2018$ se baladent une mouche et $k$ araignées. À chaque étape, la mouche se déplace sur une case adjacente (c'est-à-dire qui touche par un côté sa case de départ) ou décide de rester sur place, puis de même, chaque araignée se déplace sur une case adjacente ou décide de rester sur place.
 >
@@ -340,7 +340,7 @@ Distribuire i pezzi 2018 nelle scatole b in n case; la scatola contiene almeno n
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Trouver toutes les fonctions f: R∗→R satisfaisant af(x/y)+af(x/z)−f(x)f((y+z)/2)≥a²*
+*Pour a réel, trouver les fonctions f de R* dans R vérifiant l'inégalité af(x/y)+af(x/z)-f(x)f((y+z)/2) ≥ a^2*
 
 > Soit $a \in \mathbb{R}$. Quelles sont les fonctions $f : \mathbb{R}^* \to \mathbb{R}$ telles que, pour tous $x, y, z \in \mathbb{R}^*$, on a :
 > $$af\!\left(\frac{x}{y}\right) + af\!\left(\frac{x}{z}\right) - f(x)\,f\!\left(\frac{y + z}{2}\right) \geqslant a^2\,?$$

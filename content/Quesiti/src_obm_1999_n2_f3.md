@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of inner quadrilateral in regular pentagon of area 1*
+*Seja $ABCDE$ um pentágono regular tal que a estrela $ACEBD$ tem área $1$.*
 
 > Seja $ABCDE$ um pentágono regular tal que a estrela $ACEBD$ tem área $1$. Sejam $P$ interseção entre $AC$ e $BE$ e $Q$ a interseção entre $BD$ e $CE$. Determine a área de $APQD$.
 
@@ -160,7 +160,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove sqrt(2) has a nonzero decimal digit between positions 1,000,000 and 3,000,000*
+*Prove que há pelo menos um algarismo diferente de zero entre a $1.000.000^{\mathrm{a}}$ e a $3.000.000^{\mathrm{a}}$ casa decimal de $\sqrt{2}$ após a vírgula.*
 
 > Prove que há pelo menos um algarismo diferente de zero entre a $1.000.000^{\mathrm{a}}$ e a $3.000.000^{\mathrm{a}}$ casa decimal de $\sqrt{2}$ após a vírgula.
 

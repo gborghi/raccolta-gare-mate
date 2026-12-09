@@ -444,7 +444,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Climbing an 18-step staircase by 2s then by 1s, descending; minimum steps stepped on*
+*Ana brinca com um jogo no seu tablet que consiste, no início, em subir uma escada com $18$ degraus, pulando por cima de dois, três ou então seis degraus.*
 
 > Ana brinca com um jogo no seu tablet que consiste, no início, em subir uma escada com $18$ degraus, pulando por cima de dois, três ou então seis degraus. Ao pular dois ou três degraus, a escada aumenta seu tamanho em um degrau e, ao pular seis degraus, a escada diminui seu tamanho em um degrau. Por exemplo, no início, quando ela está no chão e pula dois degraus, ela vai para o degrau $3$ e, agora, a escada passa a ter $19$ degraus. Quando ela pisa no último degrau, a escada não aumenta e nem diminui e o jogo acaba.
 >
@@ -914,7 +914,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Marble game: Adao lost 5, Bernardo lost 4, Carlos gained them; minimum total*
+*Adão, Bernardo e Carlos jogaram uma partida com bolinhas de gude.*
 
 > Adão, Bernardo e Carlos jogaram uma partida com bolinhas de gude. Adão perdeu $5$ bolinhas, Bernardo perdeu $4$ e Carlos ganhou todas as bolinhas que eles perderam. Ao final do jogo, todos os meninos acabaram ficando com a mesma quantidade de bolinhas. Lembrando que sem bolinhas ninguém joga, pelo menos quantas bolinhas Adão e Bernardo tinham, juntos, quando começaram a jogar?
 >

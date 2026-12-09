@@ -6,8 +6,6 @@ family: archimede
 year: '2022'
 level: biennio
 ---
-**Data della gara:** 1 dicembre 2022
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2022_biennio"></div>
 
 
@@ -608,7 +606,7 @@ level: biennio
 
 *Probability of a cube with one painted face*
 
-> Laura paints the entire surface of a wooden cube blue, then cuts it by dividing it into 63 = 216 equal cubes. Mixing the cubes and drawing one at random, what is the probability that Laura finds one that has exactly one face painted blue?
+> Laura paints the entire surface of a wooden cube blue, then cuts it by dividing it into $6^3$ = 216 equal cubes. Mixing the cubes and drawing one at random, what is the probability that Laura finds one that has exactly one face painted blue?
 >
 > - **(A)** 9/24
 > - **(B)** 32/81

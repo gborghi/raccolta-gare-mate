@@ -359,7 +359,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count ordered quadruples of positive integers with product 2013*
+*Determine o número de quádruplas ordenadas de inteiros positivos $(x, y, z, w)$ que satisfazem $$x \cdot y \cdot z \cdot w = 2013.*
 
 > Determine o número de quádruplas ordenadas de inteiros positivos $(x, y, z, w)$ que satisfazem
 > $$x \cdot y \cdot z \cdot w = 2013.$$

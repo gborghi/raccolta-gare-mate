@@ -156,7 +156,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count adhesive tape pieces to border a staircase of positive integers up to 105*
+*Quantos pedaços de fita adesiva ela usou?*
 
 > Juliana foi escrevendo os números inteiros positivos em quadrados de papelão, colados lado a lado por fitas adesivas representadas pelos retângulos escuros no desenho abaixo. Note que cada fila de quadrados tem um quadrado a mais que a fila de cima. Ela escreveu até o número 105 e parou. Quantos pedaços de fita adesiva ela usou?
 >

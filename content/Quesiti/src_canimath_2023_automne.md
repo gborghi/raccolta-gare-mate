@@ -15,7 +15,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Evaluate a numeric fraction of a product of even numbers over a product of small integers*
+*Calculer (4×6×8×10×12)/(2×3×4×5×6)*
 
 > Calculer
 > $$\frac{4 \times 6 \times 8 \times 10 \times 12}{2 \times 3 \times 4 \times 5 \times 6}.$$
@@ -195,15 +195,15 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="it"></div>
 
 
-*20 nani attorno a una tavola rotonda; i conti di nugget vicini differiscono di 2 o 3 e sono tutti distinti; trovare la più grande diffusione possibile*
+*Venti nani intorno a un tavolo: i vicini differiscono di 2 o 3 pepite, tutti distinti; massima differenza possibile*
 
-> Un gruppo di nani che uscivano dalla miniera si sedette attorno a una tavola rotonda per contare le nugget d'oro che ognuno di loro aveva estratto. Essi fanno le seguenti osservazioni:
-> 
-> $\triangleright$ La differenza tra i numeri di nugget di due nani vicini è sempre $2$ o $3$.
-> 
-> Tutte le nane hanno un numero diverso di nugget.
-> 
-> Qual è la più grande differenza possibile tra la nana che ha trovato il maggior numero di nuggets e quella che ha trovato il minor numero di nuggets?
+> Un gruppo di $20$ nani usciti dalla miniera si siede intorno a un tavolo rotondo per contare le pepite d'oro che ciascuno ha estratto. Osservano quanto segue:
+>
+> $\triangleright$ La differenza tra il numero di pepite di due nani vicini è sempre $2$ o $3$.
+>
+> $\triangleright$ Tutti i nani hanno estratto un numero diverso di pepite.
+>
+> Qual è la massima differenza possibile di pepite tra il nano che ne ha trovate di più e quello che ne ha trovate di meno?
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Principio di estremalita]], [[method_casework|Analisi per casi]]
@@ -544,7 +544,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*20 dwarves around a round table; neighbouring nugget counts differ by 2 or 3 and all distinct; greatest possible spread (lycee)*
+*Vingt nains autour d'une table : voisins dont les pépites diffèrent de 2 ou 3, tous distincts ; plus grande différence possible*
 
 > Un groupe de $20$ nains sortant de la mine s’assoit autour d’une table ronde pour compter les pépites d’or que chacun a minées. Ils font les constats suivants :
 >
@@ -565,14 +565,14 @@ level: Coupe Animath Automne
 
 <div class="qlang-split" data-lang="it"></div>
 
-*Venti nani intorno a un tavolo rotondo; il numero di pepite dei vicini differisce di 2 o 3 e tutti i numeri sono distinti: massima differenza possibile.*
-> Un gruppo di nani che uscivano dalla miniera si sedette attorno a una tavola rotonda per contare le nugget d'oro che ognuno di loro aveva estratto. Essi fanno le seguenti osservazioni:
-> 
-> $\triangleright$ La differenza tra i numeri di nugget di due nani vicini è sempre $2$ o $3$.
-> 
-> Tutte le nane hanno un numero diverso di nugget.
-> 
-> Qual è la più grande differenza possibile tra la nana che ha trovato il maggior numero di nuggets e quella che ha trovato il minor numero di nuggets?
+*Venti nani intorno a un tavolo: i vicini differiscono di 2 o 3 pepite, tutti distinti; massima differenza possibile*
+> Un gruppo di $20$ nani usciti dalla miniera si siede intorno a un tavolo rotondo per contare le pepite d'oro che ciascuno ha estratto. Osservano quanto segue:
+>
+> $\triangleright$ La differenza tra il numero di pepite di due nani vicini è sempre $2$ o $3$.
+>
+> $\triangleright$ Tutti i nani hanno estratto un numero diverso di pepite.
+>
+> Qual è la massima differenza possibile di pepite tra il nano che ne ha trovate di più e quello che ne ha trovate di meno?
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Principio di estremalita]], [[method_casework|Analisi per casi]]

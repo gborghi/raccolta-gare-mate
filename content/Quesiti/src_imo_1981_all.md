@@ -15,7 +15,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Minimize BC/PD+CA/PE+AB/PF for interior point P*
+*Punto interno che rende minima la somma BC/PD + CA/PE + AB/PF*
 
 > Sia $P$ un punto interno al triangolo $ABC$. Siano $D$, $E$, $F$ i piedi delle perpendicolari condotte da $P$ alle rette $BC$, $CA$, $AB$ rispettivamente. Trovare tutti i punti $P$ per cui
 > $$\frac{BC}{PD} + \frac{CA}{PE} + \frac{AB}{PF}$$
@@ -50,7 +50,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Mean of smallest elements of r-subsets equals (n+1)/(r+1)*
+*La media degli elementi minimi dei sottoinsiemi di r elementi è (n+1)/(r+1)*
 
 > Siano $1 \leq r \leq n$ e si considerino tutti i sottoinsiemi di $r$ elementi dell'insieme $\{1, 2, \ldots, n\}$. Ognuno di questi sottoinsiemi ha un elemento minimo. Sia $F(n, r)$ la media aritmetica di questi elementi minimi; dimostrare che
 > $$F(n, r) = \frac{n+1}{r+1}.$$
@@ -114,7 +114,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*largest divides lcm of others*
+*Il maggiore di n interi consecutivi divide il minimo comune multiplo degli altri*
 
 > (a) Per quali valori di $n > 2$ esiste un insieme di $n$ interi positivi consecutivi tale che il numero più grande dell'insieme sia un divisore del minimo comune multiplo degli altri $n-1$ numeri?
 > 
@@ -149,7 +149,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*incenter, circumcenter, O collinear*
+*Incentro, circocentro e il punto comune O di tre cerchi congruenti sono allineati*
 
 > Tre cerchi congruenti hanno un punto comune $O$ e sono contenuti in un dato triangolo. Ciascun cerchio è tangente a una coppia di lati del triangolo. Dimostrare che l'incentro, il circumcentro del triangolo e il punto $O$ sono collineari.
 
@@ -179,7 +179,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Compute Ackermann-type function f(4,1981)*
+*Valore in (4, 1981) di una funzione di tipo Ackermann*
 
 > La funzione $f(x, y)$ soddisfa le condizioni:
 > 

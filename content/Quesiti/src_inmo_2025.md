@@ -34,13 +34,13 @@ level: INMO
 *Trovare tutti gli interi positivi n tali che u_n/n sia un numero intero*
 
 > Si consideri la successione definita da $u_1 = 2$, $u_2 = 3$ e
-> $$u_{2k+1} = 2 + u_k + u_{k+1} \quad \text{and} \quad u_{2k+2} = 2 + 2u_k$$
+> $$u_{2k+1} = 2 + u_k + u_{k+1} \quad \text{e} \quad u_{2k+2} = 2 + 2u_k$$
 > per tutti gli interi $k \ge 1$. Si determinino tutti gli interi positivi $n$ tali che $\frac{u_n}{n}$ sia un numero intero.
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]], [[topic_funzionali|Equazioni funzionali / successioni]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]]
-**Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_conteggio_sistematico|Conteggio sistematico]]
+**Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di schemi]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_conteggio_sistematico|Conteggio sistematico]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
 
 

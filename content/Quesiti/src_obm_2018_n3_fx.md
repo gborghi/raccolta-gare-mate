@@ -163,7 +163,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triângulo acutângulo, círculos passando por A e H e tangentes à circunferência circunscrita, reflexões de O em relação aos lados; prove que as três retas são concorrentes*
+*Seja $ABC$ um triângulo acutângulo de circuncentro $O$ e ortocentro $H$.*
 
 > Seja $ABC$ um triângulo acutângulo de circuncentro $O$ e ortocentro $H$. A circunferência de centro $X_A$ passa pelos pontos $A$ e $H$ e tangencia o circuncírculo do triângulo $ABC$. Defina de maneira análoga os pontos $X_B$ e $X_C$. Sejam $O_A$, $O_B$ e $O_C$ os simétricos de $O$ em relação aos lados $BC$, $CA$ e $AB$, respectivamente. Prove que as retas $O_A X_A$, $O_B X_B$ e $O_C X_C$ são concorrentes.
 
@@ -380,5 +380,3 @@ level: OBM Nível 3
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_astrazione|Astrazione]], [[skill_stima|Estimation and approximation]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Algebra e Analisi|Algebra and analysis]]
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1n-tmzEBlNIungaQ43-LsU9CzJBumtIxE/view)
-
-

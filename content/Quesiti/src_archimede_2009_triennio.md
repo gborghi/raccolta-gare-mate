@@ -6,8 +6,6 @@ family: archimede
 year: '2009'
 level: triennio
 ---
-**Data della gara:** 18 novembre 2009
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2009_triennio"></div>
 
 
@@ -468,7 +466,7 @@ level: triennio
 
 *Units digit of 66^66 divided by 2*
 
-> What is the units digit of the number: 6666
+> What is the units digit of the number: $66^{66}$
 > 2 ?
 >
 > - **(A)** 1,

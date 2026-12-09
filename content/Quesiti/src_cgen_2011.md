@@ -12,45 +12,70 @@ level: Concours Général
 
 <span class="atom-split" id="q01" data-atom="q01" data-title="Quesito 1" data-tags="topic_geometria_piana,topic_trigonometria,method_coordinate,method_trigonometria,skill_ragionamento_geometrico,skill_modellizzazione,skill_lettura_attenta,skill_manipolazione_algebrica"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="fr"></div>
 
 
-*A rectangular bar of length 7 and width a is placed diagonally inside a 6 by 5 rectangular box; find which widths a are admissible.*
+*Une barre rectangulaire ABCD, marquée 7, est posée en diagonale dans un rectangle GFEH marqué 6 et 5 ; a désigne la largeur de la barre. Quelles valeurs de a conviennent ?*
 
-> **Problem 1: It fits in the box.**
-> 
-> The figure shows a rectangular box, drawn as a rectangle $GFEH$ with $G$ at the top-left, $F$ at the top-right, $E$ at the bottom-right and $H$ at the bottom-left. The bottom side $HE$ has length $6$ and the right side $FE$ has length $5$.
-> 
-> Inside this box one places a rectangular bar $ABCD$ (a long thin rectangle of width $a$), leaning diagonally so that it touches the sides of the box: its corners $A$ and $D$ lie near the bottom-left corner $H$, and its corners $C$ and $B$ lie near the top-right corner $F$. The long side of the bar has length $7$, and its width is denoted $a$ (indicated by the labelled circle $a$ pointing to the short side of the bar near $A$ and $D$). The corners of the bar are right angles.
-> 
-> Which values of $a$ are admissible (i.e. for which widths $a$ does the bar fit in this way)?
+> **Problème 1 : C’est dans la boite**
+>
+> La figure représente un rectangle $GFEH$, avec $G$ en haut à gauche, $F$ en haut à droite, $E$ en bas à droite et $H$ en bas à gauche. Des angles droits sont marqués en $G$, en $H$ et en $E$.
+>
+> Une barre rectangulaire $ABCD$ est posée en diagonale dans ce rectangle, sans atteindre les coins. $D$ et $A$ sont à l’extrémité inférieure gauche de la barre, $C$ et $B$ à l’extrémité supérieure droite. Des angles droits sont marqués aux coins de la barre. Le nombre $7$ est inscrit sur la barre. Les nombres $6$ et $5$ sont inscrits à l’intérieur du rectangle, l’un le long du côté inférieur, l’autre le long du côté droit. Un cercle étiqueté $a$ désigne le petit côté de la barre, près de $A$ et de $D$.
+>
+> Quelles valeurs de $a$ conviennent ?
 
 ![[src_cgen_2011__Q01.png]]
 
-**Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
-**Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
-**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_modellizzazione|Modellizzazione]], [[skill_lettura_attenta|Lettura attenta]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
-**Area:** [[Geometria|Geometry]]
+**Topic:** [[topic_geometria_piana|Géométrie plane]], [[topic_trigonometria|Trigonométrie]]
+**Metodo:** [[method_coordinate|Coordonnées]], [[method_trigonometria|Trigonométrie]]
+**Abilita:** [[skill_ragionamento_geometrico|Raisonnement géométrique]], [[skill_modellizzazione|Modélisation]], [[skill_lettura_attenta|Lecture attentive]], [[skill_manipolazione_algebrica|Manipulation algébrique]]
+**Area:** [[Geometria|Géométrie]]
 **Fonte:** [apri PDF](https://drive.google.com/file/d/163UddjoW74HzYM11ncOycs88qAZ5uQV4/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-*Una sbarra rettangolare di lunghezza 7 e larghezza a è disposta in diagonale in una scatola rettangolare 6 per 5: determinare le larghezze a ammissibili.*
-> **Problema 1: Si inserisce nella scatola.**
-> 
-> La figura mostra una scatola rettangolare, disegnata come rettangolare $GFEH$ con $G$ in alto a sinistra, $F$ in alto a destra, $E$ in basso a destra e $H$ in basso a sinistra. Il lato inferiore $HE$ è lungo $6$ e il lato destro $FE$ è lungo $5$.
-> 
-> All'interno di questa scatola si colloca una barra rettangolare $ABCD$ (un lungo rettangolo sottile di larghezza $a$), inclinata diagonalmente in modo da toccare i lati della scatola: i suoi angoli $A$ e $D$ si trovano vicino all'angolo inferiore sinistro $H$, e i suoi angoli $C$ e $B$ si trovano vicino all'angolo superiore destro $F$. Il lato lungo della barra ha lunghezza $7$ e la sua larghezza è indicata come $a$ (indicato dal cerchio etichettato $a$ che indica il lato corto della barra vicino a $A$ e $D$). Gli angoli del bar sono angoli retti.
-> 
-> Quali valori di $a$ sono ammissibili (ad es. per quali larghezze $a$ la barra si adatta in questo modo)?
+
+*Una sbarra rettangolare ABCD, segnata 7, è posta in diagonale in un rettangolo GFEH segnato 6 e 5; a è la larghezza della sbarra. Quali valori di a vanno bene?*
+
+> **Problema 1: Ci sta nella scatola.**
+>
+> La figura mostra un rettangolo $GFEH$, con $G$ in alto a sinistra, $F$ in alto a destra, $E$ in basso a destra e $H$ in basso a sinistra. Gli angoli retti sono segnati in $G$, in $H$ e in $E$.
+>
+> Una sbarra rettangolare $ABCD$ è posta in diagonale in questo rettangolo, senza raggiungere gli angoli. $D$ e $A$ stanno all’estremità in basso a sinistra della sbarra, $C$ e $B$ all’estremità in alto a destra. Gli angoli retti sono segnati agli angoli della sbarra. Il numero $7$ è scritto sulla sbarra. I numeri $6$ e $5$ sono scritti dentro il rettangolo, uno lungo il lato inferiore e l’altro lungo il lato destro. Un cerchio etichettato $a$ indica il lato corto della sbarra, vicino ad $A$ e a $D$.
+>
+> Quali valori di $a$ vanno bene?
 
 ![[src_cgen_2011__Q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
-**Metodo:** [[method_coordinate|Metodo delle coordinate]], [[method_trigonometria|Tecniche trigonometriche]]
-**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_modellizzazione|Modellizzazione / traduzione del testo]], [[skill_lettura_attenta|Lettura attenta del testo]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
+**Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_modellizzazione|Modellizzazione]], [[skill_lettura_attenta|Lettura attenta]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/163UddjoW74HzYM11ncOycs88qAZ5uQV4/view)
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*A rectangular bar ABCD, marked 7, lies diagonally in a rectangle GFEH marked 6 and 5; a denotes the width of the bar. Which values of a work?*
+
+> **Problem 1: It fits in the box.**
+>
+> The figure shows a rectangle $GFEH$, with $G$ at the top left, $F$ at the top right, $E$ at the bottom right and $H$ at the bottom left. Right angles are marked at $G$, at $H$ and at $E$.
+>
+> A rectangular bar $ABCD$ lies diagonally in this rectangle, without reaching the corners. $D$ and $A$ are at the lower-left end of the bar, $C$ and $B$ at the upper-right end. Right angles are marked at the corners of the bar. The number $7$ is written on the bar. The numbers $6$ and $5$ are written inside the rectangle, one along the bottom side and the other along the right side. A circle labelled $a$ points to the short side of the bar, near $A$ and $D$.
+>
+> Which values of $a$ work?
+
+![[src_cgen_2011__Q01.png]]
+
+**Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_trigonometria|Trigonometry]]
+**Metodo:** [[method_coordinate|Coordinates]], [[method_trigonometria|Trigonometry]]
+**Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]], [[skill_modellizzazione|Modelling]], [[skill_lettura_attenta|Careful reading]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
+**Area:** [[Geometria|Geometry]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/163UddjoW74HzYM11ncOycs88qAZ5uQV4/view)
 
 
 

@@ -116,7 +116,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find all real pairs (a,b) satisfying two rational equations*
+*Déterminer tous les réels a et b, a+b et 3a−b non nuls, tels que a=2/(a+b) et b=2/(3a−b)*
 
 > Déterminer tous les réels $a$ et $b$ tels que $a + b \neq 0$, $3a - b \neq 0$ et les deux équations suivantes sont vérifiées :
 > $$a = \frac{2}{a + b} \qquad \text{et} \qquad b = \frac{2}{3a - b}.$$
@@ -133,7 +133,7 @@ level: Coupe Animath Printemps
 
 *Ricerca tutte le coppie reali (a,b) che soddisfano due equazioni razionali*
 
-> Trovare tutti i numeri reali $a$ e $b$ in modo tale che $a + b \neq 0$, $3a - b \neq 0$, e entrambe le seguenti equazioni siano valide: $$a = \frac{2}{a+b} \qquad \text{and} \qquad b = \frac{2}{3a-b}.$$
+> Trovare tutti i numeri reali $a$ e $b$ in modo tale che $a + b \neq 0$, $3a - b \neq 0$, e entrambe le seguenti equazioni siano valide: $$a = \frac{2}{a+b} \qquad \text{e} \qquad b = \frac{2}{3a-b}.$$
 
 **Topic:** [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -312,7 +312,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Max distinct values on board under a 2025-of-2027 divisibility condition*
+*2025 entiers strictement positifs au tableau : quels que soient les 2023 choisis, chacun des deux restants divise leur somme ; maximum de valeurs distinctes*
 
 > Sur un tableau sont écrits $2025$ nombres entiers strictement positifs, non nécessairement distincts. Quels que soient les $2023$ nombres que l'on choisit parmi ces $2025$ nombres, chacun des deux nombres restants divise la somme des nombres choisis.
 >
@@ -328,11 +328,11 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Maximi valori distinti a bordo secondo una condizione di divisibilità 2025-2027*
+*Numero massimo di valori distinti fra 2025 interi positivi, se comunque se ne scelgono 2023 ciascuno dei due restanti divide la loro somma*
 
-> Su una lavagna sono scritti 2027 enti strettamente positivi, non necessariamente distinti. Qualunque numero 2025 si scelga tra questi numeri 2027, ciascuno dei due numeri rimanenti divide la somma dei numeri 2025 scelti.
-> 
-> Qual è il numero massimo di valori distinti che possono apparire sulla tabella?
+> Su una lavagna sono scritti $2025$ interi strettamente positivi, non necessariamente distinti. Qualunque siano i $2023$ numeri che si scelgono tra questi $2025$, ciascuno dei due numeri rimanenti divide la somma dei numeri scelti.
+>
+> Qual è il numero massimo di numeri distinti scritti sulla lavagna?
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Principio di estremalita]], [[method_congruenze|Aritmetica modulare / congruenze]], [[method_casework|Analisi per casi]]
@@ -343,11 +343,11 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Max distinct values on board under a 2025-of-2027 divisibility condition*
+*Maximum number of distinct values on a board of 2025 positive integers if any 2023 of them leave two divisors of their sum*
 
-> On a board are written 2027 strictly positive integers, not necessarily distinct. Whatever 2025 numbers one chooses from these 2027 numbers, each of the two remaining numbers divides the sum of the 2025 chosen numbers.
-> 
-> What is the maximum number of distinct values that can appear on the board?
+> On a board are written $2025$ strictly positive integers, not necessarily distinct. Whatever $2023$ numbers one chooses among these $2025$ numbers, each of the two remaining numbers divides the sum of the chosen numbers.
+>
+> What is the maximum number of distinct numbers that can be written on the board?
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_congruenze|Congruenze]], [[method_casework|Casework]]
@@ -362,7 +362,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Compute nested radical expression involving square roots*
+*Calculer la racine de sqrt(27)·sqrt(75)+sqrt(3)·sqrt(8)·sqrt(54)*
 
 > Calculer
 > $$\sqrt{\sqrt{27} \cdot \sqrt{75} + \sqrt{3} \cdot \sqrt{8} \cdot \sqrt{54}}.$$
@@ -410,7 +410,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find angle PXQ in rectangle using two angle conditions (lycée)*
+*Rectangle, angle DCP de 30 degrés et angle DAQ de 45 degrés : mesure de l'angle PXQ*
 
 > Soit $ABCD$ un rectangle tel que $AB > AD$, soit $P$ le point de la demi-droite $[DA)$ tel que $\widehat{DCP} = 30^\circ$ et soit $Q$ le point du segment $[CD]$ tel que $\widehat{DAQ} = 45^\circ$. Soit $X$ le point d’intersection de la bissectrice de l’angle $\widehat{AQC}$ et de la droite $(CP)$.
 >
@@ -574,7 +574,7 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="it"></div>
 
 *Determinare tutti gli interi n≥2 per i quali esistono due insiemi di somme cicliche che coprono ciascuno n interi consecutivi.*
-> Determinare tutti gli enti strettamente positivi $n \geq 2$ per i quali esistono enti strettamente positivi $a_1, a_2, \ldots, a_n$ in modo tale che entrambe le serie $$\{a_1, a_2, \ldots, a_n\} \quad \text{and} \quad \{a_1+a_2,\, a_2+a_3,\, \ldots,\, a_{n-1}+a_n,\, a_n+a_1\}$$ siano ciascuna costituita da $n$ interi consecutivi.
+> Determinare tutti gli interi strettamente positivi $n \geq 2$ per i quali esistono interi strettamente positivi $a_1, a_2, \ldots, a_n$ in modo tale che entrambe le serie $$\{a_1, a_2, \ldots, a_n\} \quad \text{e} \quad \{a_1+a_2,\, a_2+a_3,\, \ldots,\, a_{n-1}+a_n,\, a_n+a_1\}$$ siano ciascuna costituita da $n$ interi consecutivi.
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_invarianti|Invarianti / monovarianti]], [[method_congruenze|Aritmetica modulare / congruenze]]
@@ -604,7 +604,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Max distinct values on board under 2023-of-2025 divisibility condition*
+*2025 entiers strictement positifs au tableau : quels que soient les 2023 choisis, chacun des deux restants divise leur somme ; maximum de valeurs distinctes*
 
 > Sur un tableau sont écrits $2025$ nombres entiers strictement positifs, non nécessairement distincts. Quels que soient les $2023$ nombres que l’on choisit parmi ces $2025$ nombres, chacun des deux nombres restants divise la somme des nombres choisis.
 >
@@ -654,7 +654,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Max and min of sum of consecutive absolute differences over n-permutations*
+*Maximum et minimum, selon n, de la somme des parties entières des écarts consécutifs sur les n-permutants*
 
 > Soit $n$ un entier vérifiant $n \geqslant 2$. On dit que $x_1, x_2, \ldots, x_n$ sont $n$-permutants si chaque élément de l’ensemble $\{1, 2, \ldots, n\}$ est égal à exactement un élément parmi $\lfloor x_1 \rfloor, \lfloor x_2 \rfloor, \ldots, \lfloor x_n \rfloor$.
 >
@@ -714,7 +714,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Min spies on 2025x2025 grid to identify any 1025x1025 sub-square*
+*Nombre minimal d'espions sur une grille 2025×2025 pour identifier tout carré 1025×1025*
 
 > Martin place des espions dans certaines cases d’une grille $2025 \times 2025$ (qui contient $2025^2$ cases). Aurélien choisit alors un carré $1025 \times 1025$ dans la grille, composé de $1025^2$ cases, et dit à Martin quels espions sont dans le carré qu’il a choisi.
 >

@@ -149,7 +149,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Football team: wins/draws from 31 matches*
+*Quantas partidas o time venceu?*
 
 > Um time de futebol ganhou 8 jogos mais do que perdeu e empatou 3 jogos menos do que ganhou, em 31 partidas jogadas. Quantas partidas o time venceu?
 >
@@ -211,7 +211,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Evaluate expression involving powers of 2 times 2006*
+*Qual é a soma dos algarismos desse número?*
 
 > Efetuando as operações indicadas na expressão
 > $$\left(\frac{2^{2007}+2^{2005}}{2^{2006}+2^{2004}}\right)\times 2006$$
@@ -368,9 +368,9 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Piano telefonico mobile: minuti necessari per risparmiare*
+*Risparmio se, parlando 140 minuti, si fosse scelto il piano da 100 minuti*
 
-> Una compagnia telefonica mobile offre piani mensili da 60 minuti al costo di R\$52.00, that is, your phone is free for up to 60 minutes per month and you pay R\$52,00 per tale servizio. Per ogni minuto in eccesso, si applica una tariffa di R\$1.20 per minute is charged. The same fee applies to the plan of 100 minutes, offered at a monthly cost of R\$87,00. Un utente del piano da 60 minuti che parla per 60 minuti al giorno è stato addebitato per 140 minuti nel mese precedente. Se invece avesse scelto il piano da 100 minuti, quanti reais avrebbe risparmiato?
+> Una compagnia di telefonia mobile offre piani mensili da 60 minuti al costo mensile di R$ 52,00, cioè si può parlare per 60 minuti e si pagano esattamente R$ 52,00. Per l'eccedenza si paga una tariffa di R$ 1,20 ogni minuto. La stessa tariffa al minuto eccedente vale per il piano da 100 minuti, offerto al costo mensile di R$ 87,00. Un utente ha scelto il piano da 60 minuti e nel primo mese ha parlato per 140 minuti. Se avesse scelto il piano da 100 minuti, quanti reais avrebbe risparmiato?
 >
 > - **(A)** 10
 > - **(B)** 11
@@ -412,7 +412,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Isosceles triangles with vertices of regular pentagon*
+*Quantos triângulos isósceles têm como vértices os vértices do pentágono regular desenhado ao lado?*
 
 > Quantos triângulos isósceles têm como vértices os vértices do pentágono regular desenhado ao lado?
 >
@@ -481,7 +481,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Unique number expressible as product of four consecutive naturals*
+*Dos números a seguir, qual é o único que pode ser escrito como produto de quatro naturais consecutivos?*
 
 > Dos números a seguir, qual é o único que pode ser escrito como produto de quatro naturais consecutivos?
 >
@@ -676,7 +676,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Perimeter of L-shape formed by two overlapping paper strips*
+*Qual é o perímetro dessa figura, em centímetros?*
 
 > São dadas duas tiras retangulares de papel com 20 cm de comprimento, uma com 5 cm de largura e outra com 11 cm de largura. Uma delas foi colada sobre a outra, perpendicularmente, de modo a formar a figura ilustrada ao lado. Qual é o perímetro dessa figura, em centímetros?
 >
@@ -807,7 +807,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count tiles in wall decoration using black ceramic tiles*
+*Quantas pastilhas foram empregadas em toda a decoração considerando-se que na última peça montada foram utilizadas 40 pastilhas?*
 
 > Usando pastilhas de cerâmica preta na forma de quadradinhos foi composta uma decoração numa parede, mostrada parcialmente abaixo. Quantas pastilhas foram empregadas em toda a decoração considerando-se que na última peça montada foram utilizadas 40 pastilhas?
 >
@@ -876,7 +876,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number Sara writes in table of multiples of 4 at position U*
+*$$\begin{array}{cccccccc} 4 & 8 & 12 & 16 & 20 & \cdots & 376 & 380 \\ 760 & 756 & 752 & 748 & 744 & \cdots & 388 & 384 \\ 764 & \to & \to & \to & \to & \cdots & \to…*
 
 > Sara foi escrevendo nas casas de um tabuleiro $95$ por $95$ os múltiplos positivos de $4$, em ordem crescente, conforme a figura a seguir.
 > $$\begin{array}{cccccccc} 4 & 8 & 12 & 16 & 20 & \cdots & 376 & 380 \\ 760 & 756 & 752 & 748 & 744 & \cdots & 388 & 384 \\ 764 & \to & \to & \to & \to & \cdots & \to & \to \\ \leftarrow & \leftarrow & \leftarrow & \leftarrow & \leftarrow & \cdots & \leftarrow & \leftarrow \end{array}$$
@@ -951,7 +951,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two small squares inside big square: area of unpainted region*
+*Qual é a área do quadrado maior?*
 
 > O desenho à direita representa dois quadrados menores congruentes de lado $20$ e um quadrado maior. O vértice $O$ é o único ponto comum aos dois quadrados menores e é o centro do quadrado maior. Os vértices $A$, $O$ e $B$ estão alinhados e a área da região do quadrado maior não pintada é igual a $36\%$ da área de toda a região pintada. Qual é a área do quadrado maior?
 >
@@ -1020,7 +1020,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Positive integer: sum of digits of remainder-3 and remainder-5 divisors*
+*Qual é a soma dos restos das divisões desse número por $3$ e por $5$?*
 
 > Um certo número inteiro positivo, quando dividido por $15$ dá resto $7$. Qual é a soma dos restos das divisões desse número por $3$ e por $5$?
 >
@@ -1213,7 +1213,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Alphabetical permutations of BRASIL: position of 361st word*
+*A 361ª palavra nessa lista é:*
 
 > As permutações da palavra BRASIL foram listadas em ordem alfabética, como se fossem palavras de seis letras em um dicionário. A 361ª palavra nessa lista é:
 >
@@ -1278,7 +1278,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Planet POT: weeks per month given unusual time units*
+*Sabendo que em POT há 4096 horas por ano, quantas semanas há num mês?*
 
 > No planeta POT o número de horas por dia é igual a número de dias por semana, que é igual ao número de semanas por mês, que é igual ao número de meses por ano. Sabendo que em POT há 4096 horas por ano, quantas semanas há num mês?
 >

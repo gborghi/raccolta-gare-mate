@@ -6,8 +6,6 @@ family: archimede
 year: '2023'
 level: biennio
 ---
-**Data della gara:** 30 novembre 2023
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2023_biennio"></div>
 
 
@@ -396,8 +394,8 @@ level: biennio
 > 3, including 0, are all marked blue and that there are no adjacent ticks of the same
 > colour. In how many different ways can Martina carry out the colouring?
 >
-> - **(A)** 21349
-> - **(B)** 32023
+> - **(A)** $2^{1349}$
+> - **(B)** $3^{2023}$
 > - **(C)** $2^{675}$
 > - **(D)** $3^{2024}$
 > - **(E)** $2^{674}$

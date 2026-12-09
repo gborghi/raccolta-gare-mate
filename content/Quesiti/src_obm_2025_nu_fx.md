@@ -140,7 +140,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum-modulus elements under invertible linear maps on R^2*
+*Dado um conjunto não vazio $X \subset \mathbb{R}^k$, $k \in \{2, 3\}$, dizemos que $q$ é de módulo mínimo em $X$ se $q \in X$ e $|q| \le |p|$, $\forall p \in X$.*
 
 > Dado um conjunto não vazio $X \subset \mathbb{R}^k$, $k \in \{2, 3\}$, dizemos que $q$ é de módulo mínimo em $X$ se $q \in X$ e $|q| \le |p|$, $\forall p \in X$.
 >

@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Jogo das pilhas de pedras: prove que o número final de pilhas é invariante*
+*Um jogo para uma pessoa tem as seguintes regras: inicialmente há dez pilhas de pedras, com $1, 2, 3, \ldots, 10$ pedras, respectivamente.*
 
 > Um jogo para uma pessoa tem as seguintes regras: inicialmente há dez pilhas de pedras, com $1, 2, 3, \ldots, 10$ pedras, respectivamente. Uma jogada consiste em fazer uma das duas seguintes operações:
 >
@@ -223,7 +223,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Função de soma de paridade igual: prove a cota de crescimento com constante c*
+*Sendo $n$ inteiro positivo, defina $S(n)$ como o menor inteiro positivo tal que $S(n)$ e $n$ têm a mesma paridade, $S(n) \ge n$ e tais que não existam inteiros positivos $k,*
 
 > Sendo $n$ inteiro positivo, defina $S(n)$ como o menor inteiro positivo tal que $S(n)$ e $n$ têm a mesma paridade, $S(n) \ge n$ e tais que não existam inteiros positivos $k, x_1, x_2, \ldots, x_k$ tais que $x_1 + x_2 + \cdots + x_k = n$ e $x_1^2 + x_2^2 + \cdots + x_k^2 = S(n)$. Prove que existem uma constante real $c > 0$ e um inteiro positivo $n_0$ tal que $S(n) \ge cn^{3/2}$ para todo $n > n_0$.
 
@@ -268,7 +268,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*10x10 red-painted table: maximum n cells in no special 6-cell set*
+*Algumas casinhas de um tabuleiro $10 \times 10$ são pintadas de roxo.*
 
 > Algumas casinhas de um tabuleiro $10 \times 10$ são pintadas de roxo. Um conjunto de seis casinhas é especial quando as casinhas são a interseção de três linhas e duas colunas, ou duas linhas e três colunas, e estão pintadas de roxo. Encontre o maior valor de $n$ para o qual é possível pintar $n$ casinhas do tabuleiro de roxo sem que apareça um conjunto especial.
 

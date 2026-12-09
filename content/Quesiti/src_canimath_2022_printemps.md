@@ -15,7 +15,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Compute a nested radical*
+*Calculer sqrt(32 sqrt(16 sqrt(8 sqrt(4))))*
 
 > Calculer
 > $$\sqrt{32\sqrt{16\sqrt{8\sqrt{4}}}}.$$
@@ -111,7 +111,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Twenty buildings in a circle, interesting buildings, bound on floor sum*
+*Vingt immeubles en cercle, étages de 1 à 20 tous distincts, six immeubles intéressants : borner la somme des étages*
 
 > On considère vingt immeubles arrangés autour d’un cercle. Chaque immeuble possède un nombre entier d’étages compris entre $1$ et $20$. On suppose que deux immeubles quelconques ont toujours un nombre d’étages différent. Un immeuble est dit intéressant s’il possède plus d’étages que l’un de ses voisins et moins d’étage que l’autre de ses voisins. Les immeubles sont arrangés de telle sorte qu’il y a six immeubles intéressants en tout.
 >
@@ -269,7 +269,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find all real triples satisfying three cyclic quadratic equations*
+*Triplets réels (a,b,c) tels que a^2+b=c^2, b^2+c=a^2 et c^2+a=b^2*
 
 > Déterminer tous les triplets de réels $(a, b, c)$ satisfaisant les trois équations
 > $$a^2 + b = c^2, \quad b^2 + c = a^2, \quad c^2 + a = b^2.$$
@@ -454,7 +454,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Twenty buildings in a circle, interesting buildings, bound on floor sum (lycee)*
+*Vingt immeubles en cercle, étages de 1 à 20 tous distincts, six immeubles intéressants : borner la somme des étages*
 
 > On considère vingt immeubles arrangés autour d'un cercle. Chaque immeuble possède un nombre entier d'étages compris entre $1$ et $20$. On suppose que deux immeubles quelconques ont toujours un nombre d'étages différent. Un immeuble est dit intéressant s'il possède plus d'étages que l'un de ses voisins et moins d'étage que l'autre de ses voisins. Les immeubles sont arrangés de telle sorte qu'il y a six immeubles intéressants en tout.
 >

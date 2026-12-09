@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Small truck: 50 bags or 400 bricks; how many bricks when 32 bags are loaded?*
+*Se foram colocados no caminhão 32 sacos de areia, quantos tijolos pode ainda ele carregar?*
 
 > Um pequeno caminhão pode carregar 50 sacos de areia ou 400 tijolos. Se foram colocados no caminhão 32 sacos de areia, quantos tijolos pode ainda ele carregar?
 >
@@ -65,7 +65,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Teclas da calculadora D (duplicar algarismo das unidades) e T (apagar algarismo das unidades); encontre o resultado para 1999.*
+*A tecla D duplica o número no visor e a tecla T apaga o algarismo das unidades; resultado a partir de 1999*
 
 > A calculadora de Juliana é bem diferente. Ela tem uma tecla $\mathbf{D}$, que duplica o número escrito no visor e a tecla $\mathbf{T}$, que apaga o algarismo das unidades do número escrito no visor. Assim, por exemplo, se estiver escrito 123 no visor e apertarmos $\mathbf{D}$, teremos 246; depois, apertando $\mathbf{T}$, teremos 24. Suponha que esteja escrito 1999. Se apertamos $\mathbf{D}$ depois $\mathbf{T}$, em seguida $\mathbf{D}$, depois $\mathbf{T}$, teremos o número:
 >
@@ -82,9 +82,9 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Tasti della calcolatrice D (duplica la cifra delle unità) e T (cancella la cifra delle unità); trova il risultato per 1999.*
+*Il tasto D raddoppia il numero sul visore e il tasto T cancella la cifra delle unità; risultato a partire da 1999*
 
-> La calcolatrice di Juliana è piuttosto insolita. Ha un tasto $\mathbf{T}$ che cancella la cifra delle unità del numero visualizzato, e un tasto $\mathbf{D}$ che duplica la cifra delle unità del numero visualizzato. Per esempio, se sul display c'è 123 e premiamo $\mathbf{D}$, otteniamo 1233; premendo $\mathbf{T}$ si ottiene 123; premendo di nuovo $\mathbf{D}$ si ottiene 1233; premendo ancora una volta $\mathbf{D}$ si ottiene 12333. Supponiamo che sul display ci sia 1999. Se premiamo in sequenza $\mathbf{D}$, $\mathbf{D}$, $\mathbf{T}$, $\mathbf{D}$, il numero visualizzato sarà:
+> La calcolatrice di Juliana è piuttosto insolita. Ha un tasto $\mathbf{D}$, che raddoppia il numero scritto sul visore, e un tasto $\mathbf{T}$, che cancella la cifra delle unità del numero scritto sul visore. Così, per esempio, se sul visore c'è 123 e premiamo $\mathbf{D}$, otteniamo 246; poi, premendo $\mathbf{T}$, otteniamo 24. Supponiamo che sul visore ci sia 1999. Se premiamo $\mathbf{D}$, poi $\mathbf{T}$, poi $\mathbf{D}$, poi $\mathbf{T}$, il numero visualizzato sarà:
 >
 > (A) 96 \quad (B) 98 \quad (C) 123 \quad (D) 79 \quad (E) 99
 
@@ -98,10 +98,10 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Calculator keys D (duplicate units digit) and T (erase units digit); find result for 1999.*
+*Key D doubles the number on the display and key T erases the units digit; result starting from 1999*
 
-> Juliana's calculator is rather unusual. It has a key $\mathbf{T}$ that erases the units digit of the number on the display, and a key $\mathbf{D}$ that duplicates the units digit of the number on the display. For example, if 123 is on the display and we press $\mathbf{D}$ we get 1233; pressing $\mathbf{T}$ gives 123; pressing $\mathbf{D}$ again gives 1233; pressing $\mathbf{D}$ once more gives 12333. Suppose 1999 is on the display. If we press in order $\mathbf{D}$, $\mathbf{D}$, $\mathbf{T}$, $\mathbf{D}$, the number shown will be:
-> 
+> Juliana's calculator is quite unusual. It has a key $\mathbf{D}$ that doubles the number on the display, and a key $\mathbf{T}$ that erases the units digit of the number on the display. Thus, for example, if 123 is on the display and we press $\mathbf{D}$, we get 246; then, pressing $\mathbf{T}$, we get 24. Suppose 1999 is on the display. If we press $\mathbf{D}$, then $\mathbf{T}$, then $\mathbf{D}$, then $\mathbf{T}$, the number shown will be:
+>
 > (A) 96 \quad (B) 98 \quad (C) 123 \quad (D) 79 \quad (E) 99
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
@@ -236,7 +236,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Simplify half of $2^{10} + 4^5$.*
+*A metade do número $2^{11} + 4^{8}$ é igual a:*
 
 > A metade do número $2^{11} + 4^{8}$ é igual a:
 >
@@ -342,7 +342,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*How many times per day do clock hands form a right angle?*
+*Quantas vezes num dia (24 horas) os ponteiros de um relógio formam ângulo reto?*
 
 > Quantas vezes num dia (24 horas) os ponteiros de um relógio formam ângulo reto?
 >
@@ -505,7 +505,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*100 coins (50c and R\$1) total 76 reais; find difference in count between the two types.*
+*Quantas moedas de um valor ele tem a mais do que a de outro valor?*
 
 > Ronaldo, sempre que pode, guarda moedas de 50 centavos ou 1 real. Atualmente, ele tem 100 moedas, num total de 76 reais. Quantas moedas de um valor ele tem a mais do que a de outro valor?
 >
@@ -555,7 +555,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count distinct figures formed by joining three congruent rhombuses side to side.*
+*$120^{\circ}$ $60^{\circ}$ Quantas figuras diferentes podemos formar com os três losangos, fazendo coincidir lados comuns?*
 
 > Juntando três quadrados congruentes e fazendo coincidir lados comuns, sem superposição, podemos formar duas figuras diferentes, como mostra a figura ao lado. Observe que uma figura obtida de outra por rotação, deslocamento ou reflexão, é congruente à mesma figura (muda apenas a posição). Por exemplo, temos abaixo figura iguais em 4 posições diferentes.
 >

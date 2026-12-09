@@ -560,14 +560,14 @@ level: 2 livello
 *Highest power of 5 dividing a combination of coefficients*
 
 > Given the polynomial
-> (x2 + 5x −19)50 = a0 + a1x + a2x2 + · · + a100x100,
+> $$(x^2 + 5x - 19)^{50} = a_0 + a_1x + a_2x^2 + \cdots + a_{100}x^{100},$$
 > consider the quantity
-> M = a0 −a1 + 4a2 −9a3 + 16a4 −81a5 + 64a6 −729a7 + · · + 298a98 −398a99 + 2100a100,
-> where the coefficient of a2k is 22k and the coefficient of a2k+1 is −32k. What is the highest power of
-> 5 that divides M?
+> $$M = a_0 - a_1 + 4a_2 - 9a_3 + 16a_4 - 81a_5 + 64a_6 - 729a_7 + \cdots + 2^{98}a_{98} - 3^{98}a_{99} + 2^{100}a_{100},$$
+> in which the coefficient of $a_{2k}$ is $2^{2k}$ and the coefficient of $a_{2k+1}$ is $-3^{2k}$. What is the highest power of
+> 5 that divides $M$?
 >
-> - **(A)** 50
-> - **(B)** 51
+> - **(A)** $5^0$
+> - **(B)** $5^1$
 > - **(C)** $5^5$
 > - **(D)** $5^{50}$
 > - **(E)** $5^{100}$
@@ -730,7 +730,7 @@ level: 2 livello
 
 > DEMONSTRATION EXERCISE
 > On a huge grid sheet, Marco considers a rectangle 2020 squares long and 2 high.
-> He then wants to join with 20202 segments each of the 2020 centres of the squares in the lower row of the rectangle to each of the centres of the squares in the upper row. Moreover, he wants that if two of these segments intersect (possibly even only at an endpoint) they be drawn with pens of different colour.
+> He then wants to join with $2020^2$ segments each of the 2020 centres of the squares in the lower row of the rectangle to each of the centres of the squares in the upper row. Moreover, he wants that if two of these segments intersect (possibly even only at an endpoint) they be drawn with pens of different colour.
 > (a) Prove that it is impossible to satisfy Marco's requests if only pens of 4038 different colours are available.
 > (b) Prove that it is instead possible to draw the segments according to Marco's requests using 4039 colours.
 

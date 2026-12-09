@@ -36,14 +36,14 @@ level: JMO Honsen
 *Trovare l'angolo BRC nel triangolo ABC con le condizioni di uguale lunghezza*
 
 > Sia $P$ un punto all'interno del triangolo $ABC$. Sia $Q$ l'intersezione della retta $BP$ con il lato $AC$, e sia $R$ l'intersezione della retta $CP$ con il lato $AB$. Si supponga che
-> $$AR = RB = CP \quad \text{and} \quad CQ = PQ.$$
+> $$AR = RB = CP \quad \text{e} \quad CQ = PQ.$$
 > Trova la misura di $\angle BRC$.
 >
 > (Qui, per due punti $X$ e $Y$, la lunghezza del segmento $XY$ è indicata con $XY$.)
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
-**Metodo:** [[method_trigonometria|Trigonometria]], [[method_casework|Casework]]
+**Metodo:** [[method_trigonometria|Trigonometria]], [[method_casework|Analisi per casi]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Geometria]]
 

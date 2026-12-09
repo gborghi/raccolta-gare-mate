@@ -6,8 +6,6 @@ family: archimede
 year: '2009'
 level: biennio
 ---
-**Data della gara:** 18 novembre 2009
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2009_biennio"></div>
 
 
@@ -582,8 +580,8 @@ level: biennio
 > never passing more than once through any point except the
 > common vertex of the three triangles?
 >
-> - **(A)** 24 3,
-> - **(B)** 23 3,
+> - **(A)** $2^4$ 3,
+> - **(B)** $2^3$ 3,
 > - **(C)** $2^4$,
 > - **(D)** $2^2$ 33,
 > - **(E)** $3^3$. P
@@ -886,7 +884,7 @@ level: biennio
 
 > Carla has forgotten the password for turning on her brand-new computer! She remembers, however, that it is a sequence of 4 vowels, not necessarily distinct, of which two are upper-case and two are lower-case. At most, how many different passwords must Carla try to turn on the computer?
 >
-> - **(A)** 3 · 54,
+> - **(A)** 3 · $5^4$,
 > - **(B)** $5^5$,
 > - **(C)** 6 · $5^4$,
 > - **(D)** $5^6$,

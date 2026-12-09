@@ -15,7 +15,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove integral inequality for increasing integrable function*
+*Seja $f : \mathbb{R} \to \mathbb{R}$ uma função integrável e crescente.*
 
 > Seja $f : \mathbb{R} \to \mathbb{R}$ uma função integrável e crescente. Prove que
 > $$\int_0^1 x f(x)\, dx \ge \frac{1}{2} \int_0^1 f(x)\, dx.$$
@@ -111,7 +111,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Bilhar em mesa elíptica: prove que a bola retorna a B após o percurso A-B-C-A*
+*Prove que se uma bola parte de um ponto $A$ da elipse e, após bater na mesa nos pontos $B$ e $C$, retorna a $A$, então ela baterá novamente em $B$.*
 
 > Uma mesa de bilhar tem o formato de elipse e não tem caçapas. Quando uma bola bate em um ponto $P$ na borda da mesa, ela segue uma direção simétrica em relação à reta normal à elipse em $P$. Prove que se uma bola parte de um ponto $A$ da elipse e, após bater na mesa nos pontos $B$ e $C$, retorna a $A$, então ela baterá novamente em $B$.
 
@@ -244,7 +244,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*No integer alternating product of A^a_i B^b_i equals identity for n>1*
+*Considere as matrizes $$A = \begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix} \quad \text{e} \quad B = \begin{pmatrix} 1 & 0 \\ 2 & 1 \end{pmatrix}.$$ Prove que, para $n >…*
 
 > Considere as matrizes
 > $$A = \begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix} \quad \text{e} \quad B = \begin{pmatrix} 1 & 0 \\ 2 & 1 \end{pmatrix}.$$

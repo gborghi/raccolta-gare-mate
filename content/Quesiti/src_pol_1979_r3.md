@@ -123,11 +123,11 @@ level: Olimpiade Polacca Round 3
 *Una successione in [1,A] con limite del rapporto implica una successione in [1,A]*
 
 > Siano $A > 1$ e $B > 1$ numeri reali e $(a_n)$ una successione di numeri nell'intervallo $[1, AB]$. Dimostrare che esiste una successione $(s_n)$ di numeri nell'intervallo $[1, A]$ tale che
-> $$\frac{a_m}{s_m} \le B \cdot \frac{a_n}{s_n} \quad \text{for all } m, n = 1, 2, \ldots$$
+> $$\frac{a_m}{s_m} \le B \cdot \frac{a_n}{s_n} \quad \text{per ogni } m, n = 1, 2, \ldots$$
 
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_insiemi_funzioni|Insiemi e funzioni]], [[topic_funzionali|Equazioni funzionali / successioni]]
-**Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]]
+**Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Analisi per casi]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_modellizzazione|Modellizzazione]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Algebra e Analisi]]
 

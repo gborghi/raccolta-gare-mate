@@ -109,7 +109,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Counting triangles on n points (no 3 collinear): maximal number t(n) under a shared-vertices condition, and minimal number s(n) under a chaining condition*
+*Comptage de triangles sur n points dont aucun triplet n’est aligné : nombre maximal t(n) sous une condition de sommets communs, et nombre minimal s(n) sous une condition d’enchaînement.*
 
 > Dans le plan, on considère $n$ points ($n \geqslant 3$) tels que 3 quelconques d'entre eux ne soient pas alignés. On construit des triangles de sommets choisis parmi ces points qui vérifient la condition suivante :
 >
@@ -217,7 +217,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Probabilistic/recursive model of three cell species evolving over generations: compatibility probability bound, and convergence of proportion sequences under two scenarios*
+*Modèle probabiliste de trois espèces de cellules au fil des générations : borne sur une probabilité de compatibilité, et convergence de suites de proportions dans deux scénarios.*
 
 > La dernière sonde, envoyée sur Mars par l'Union Européenne, a enfin réussi à observer ce que l'on attendait depuis longtemps : des traces de vie sur la Planète Rouge ! Il s'agit évidemment d'une forme primitive de vie, et les êtres observés ne mesurent pas plus d'un millième de millimètre, ce qui explique la difficulté que la sonde a eue à remarquer ce que nous appellerons des cellules.
 >

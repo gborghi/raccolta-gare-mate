@@ -66,7 +66,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove nonzero decimal digit of sqrt(2) in given range*
+*Prove que há pelo menos um algarismo diferente de zero entre a $1.000.000^{\mathrm{a}}$ e a $3.000.000^{\mathrm{a}}$ casa decimal de $\sqrt{2}$ após a vírgula.*
 
 > Prove que há pelo menos um algarismo diferente de zero entre a $1.000.000^{\mathrm{a}}$ e a $3.000.000^{\mathrm{a}}$ casa decimal de $\sqrt{2}$ após a vírgula.
 

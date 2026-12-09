@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest positive integer that is double a cube and quintuple a square*
+*Qual é o menor inteiro positivo que é o dobro de um cubo e o quíntuplo de um quadrado?*
 
 > Qual é o menor inteiro positivo que é o dobro de um cubo e o quíntuplo de um quadrado?
 
@@ -111,7 +111,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Determine o ângulo EGB no retângulo, sabendo que o ângulo FAE = 20°.*
+*Quanto vale o ângulo $\widehat{EGB}$?*
 
 > No retângulo $ABCD$, $E$ é o ponto médio do lado $BC$ e $F$ é o ponto médio do lado $CD$. A interseção de $DE$ com $FB$ é $G$.
 >

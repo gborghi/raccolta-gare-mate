@@ -117,6 +117,7 @@ level: kangourou
 **Answer:** a)F b)V c)V
 
 
+
 <span class="atom-split" id="q04" data-atom="q04" data-title="Quesito 4" data-tags="topic_combinatoria,method_conteggio,skill_conteggio_sistematico"></span>
 
 <div class="qlang-switch" data-default="it"></div>

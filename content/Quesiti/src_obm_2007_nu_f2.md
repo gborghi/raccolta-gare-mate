@@ -66,7 +66,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Large subset of {1,…,N} contains a shifted arithmetic-density subinterval*
+*Dado um inteiro positivo $n$, mostre que existe um inteiro positivo $N$ com a seguinte propriedade: se $A$ é um subconjunto de $\{1,2,\ldots,N\}$ com pelo menos $N/2$ elementos, então existe um inteiro…*
 
 > Dado um inteiro positivo $n$, mostre que existe um inteiro positivo $N$ com a seguinte propriedade: se $A$ é um subconjunto de $\{1,2,\ldots,N\}$ com pelo menos $N/2$ elementos, então existe um inteiro positivo $m\le N-n$ tal que
 > $$|A\cap\{m+1,m+2,\ldots,m+k\}|\ge\frac{k}{2}$$
@@ -117,7 +117,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Limit of supremum of largest root modulus over normalized monic polynomials*
+*Considere o conjunto $P_n$ dos polinômios mônicos de grau $n>0$ e coeficientes complexos $$p(x)=x^n+a_{n-1}x^{n-1}+\cdots+a_0$$ satisfazendo $|a_0|^2+|a_1|^2+\cdots+|a_{n-1}|^2=1$.*
 
 > Considere o conjunto $P_n$ dos polinômios mônicos de grau $n>0$ e coeficientes complexos
 > $$p(x)=x^n+a_{n-1}x^{n-1}+\cdots+a_0$$
@@ -231,7 +231,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count real symmetric square roots of a real symmetric matrix*
+*Seja $A$ uma matriz real simétrica de ordem $n$, e $\lambda_1\le\lambda_2\le\cdots\le\lambda_n$ seus autovalores (contados com multiplicidade).*
 
 > Seja $A$ uma matriz real simétrica de ordem $n$, e $\lambda_1\le\lambda_2\le\cdots\le\lambda_n$ seus autovalores (contados com multiplicidade). Determine, em função de $\lambda_1,\lambda_2,\ldots,\lambda_n$:
 >

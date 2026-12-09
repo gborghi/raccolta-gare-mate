@@ -80,7 +80,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Day of week 99 days after a Saturday*
+*Que dia da semana será daqui a 99 dias?*
 
 > Hoje é sábado. Que dia da semana será daqui a 99 dias?
 >
@@ -145,7 +145,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Cancelled problem*
+*Anulada.*
 
 > Anulada.
 
@@ -318,7 +318,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Units digit of 3 raised to the 1998th power*
+*Qual é o dígito das unidades do número $3^{1998}$?*
 
 > Qual é o dígito das unidades do número $3^{1998}$?
 >
@@ -383,7 +383,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Secret code: find a+b+c+d from digit equations*
+*Podemos concluir que $a + b + c + d$ é igual a:*
 
 > Num código secreto, as 10 primeiras letras do nosso alfabeto representam os algarismos de 0 a 9, sendo que a cada letra corresponde um único algarismo e vice-versa. Sabe-se que $d + d = f$, $d \cdot d = f$, $c + c = d$, $c + d = a$ e $a - a = b$. Podemos concluir que $a + b + c + d$ é igual a:
 >
@@ -448,7 +448,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find digit a so that 1234a6 is divisible by 7*
+*O algarismo $a$ vale:*
 
 > O número $1234a6$ é divisível por 7. O algarismo $a$ vale:
 >
@@ -718,7 +718,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum string length to tie 15 packages*
+*Pelo menos quantos metros de barbante são necessários para amarrar 15 pacotes, conforme a figura, sabendo que cada pacote mede $10\,\mathrm{cm} \times 20\,\mathrm{cm}…*
 
 > Pelo menos quantos metros de barbante são necessários para amarrar 15 pacotes, conforme a figura, sabendo que cada pacote mede $10\,\mathrm{cm} \times 20\,\mathrm{cm} \times 40\,\mathrm{cm}$, sendo reservados $20\,\mathrm{cm}$ para o laço?
 >
@@ -784,7 +784,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Determine o preço do ingresso por aluno, dado o total e as ausências.*
+*Como faltaram 3 alunos, cada um dos alunos presentes teve que pagar 2 reais a mais para cobrir o preço do frete.*
 
 > Para assistir ao filme Central do Brasil, cada um dos $x$ alunos de uma turma deveria pagar $y$ reais pelo frete do ônibus. Como faltaram 3 alunos, cada um dos alunos presentes teve que pagar 2 reais a mais para cobrir o preço do frete. Qual foi esse preço?
 >
@@ -1209,7 +1209,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Logic puzzle: one truth-teller among four suspects*
+*Sabendo que apenas um dos quatro disse a verdade, quem é o culpado?*
 
 > Um crime é cometido por uma pessoa e há quatro suspeitos: André, Eduardo, Rafael e João. Interrogados, eles fazem as seguintes declarações:
 > • André: Eduardo é o culpado.
@@ -1290,7 +1290,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Cancelled problem*
+*Anulada.*
 
 > Anulada.
 

@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Determine a área do quadrado BEFG, conhecendo as áreas dos quadrados ABCD e FHIJ.*
+*Calcule a área do quadrado $BEFG$.*
 
 > No desenho ao lado, o quadrado $ABCD$ tem área de $30\,\text{cm}^2$ e o quadrado $FHIJ$ tem área de $20\,\text{cm}^2$. Os vértices $A$, $D$, $E$, $H$ e $I$ dos três quadrados pertencem a uma mesma reta. Calcule a área do quadrado $BEFG$.
 

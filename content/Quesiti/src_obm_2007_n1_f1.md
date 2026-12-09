@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Pattern in products of 101 by repunits; digit sum for 2007 ones*
+*Observe as multiplicações a seguir: $$101\times 11=1111$$ $$101\times 111=11211$$ $$101\times 1111=112211$$ $$101\times 11111=1122211$$ $$\ldots$$ Qual é a soma dos algarismos do número obtido quando…*
 
 > Observe as multiplicações a seguir:
 > $$101\times 11=1111$$
@@ -169,12 +169,11 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Quadrato (due quadrati unitari hanno perimetro 18), poi 144 in fila; trova il perimetro*
+*Perimetro del rettangolo ottenuto accostando due rettangoli uguali, diverso dal quadrato di area 144 cm²*
 
-> Unendo due quadrati uguali fianco a fianco, si forma un rettangolo il cui perimetro è di $18$ cm. Ora, unendo $144$ di questi quadrati fianco a fianco, in un'unica riga, formiamo un rettangolo con larghezza e lunghezza diverse. Qual è il perimetro di quest'ultimo rettangolo, in cm?
+> Unendo due rettangoli uguali lato a lato, senza sovrapposizione, si possono formare due figure: un quadrato di area $144$ cm$^2$, oppure un rettangolo con larghezza diversa dalla lunghezza. Qual è il perimetro di quest'ultimo rettangolo, in cm?
 >
-> (A) 1300 \quad (B) 1308 \quad (C) 1400 \quad (D) 1500 \quad (E) 1512
-
+> A) $12$ $\quad$ B) $24$ $\quad$ C) $48$ $\quad$ D) $60$ $\quad$ E) $72$
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
 
@@ -264,7 +263,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sum of odd numbers up to 2007 minus sum of even numbers up to 2006*
+*Soma dos ímpares positivos até 2007 menos a soma dos pares positivos até 2007*
 
 > A soma de todos os números positivos ímpares até $2007$ menos a soma de todos os números positivos pares até $2007$ é igual a:
 >
@@ -323,7 +322,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two clocks one fast one slow set by Silvia's; find Cristina's time when Silvia's shows 10h*
+*Sílvia pensou que seu relógio estava atrasado $10$ min e o acertou, mas na verdade o relógio estava adiantado $5$ min. Cristina pensou que seu relógio estava adiantado $10$ min e o acertou, mas na verdade o…*
 
 > Sílvia pensou que seu relógio estava atrasado $10$ min e o acertou, mas na verdade o relógio estava adiantado $5$ min. Cristina pensou que seu relógio estava adiantado $10$ min e o acertou, mas na verdade o relógio estava atrasado $5$ min. Logo depois, as duas se encontraram, quando o relógio de Sílvia marcava $10$ horas. Neste momento, que horas o relógio de Cristina indicava?
 >
@@ -551,7 +550,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Equilateral triangle side parallel to square side; find angle x*
+*Na figura, o lado $AB$ do triângulo eqüilátero $ABC$ é paralelo ao lado $DG$ do quadrado $DEFG$. Qual é o valor do ângulo $x$?*
 
 > Na figura, o lado $AB$ do triângulo eqüilátero $ABC$ é paralelo ao lado $DG$ do quadrado $DEFG$. Qual é o valor do ângulo $x$?
 >
@@ -612,7 +611,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*CD store multiplies prices by 0.68; find discount percentage*
+*Uma loja de CD's realizará uma liquidação e, para isso, o gerente pediu para Anderlaine multiplicar todos os preços dos CD's por $0{,}68$.*
 
 > Uma loja de CD's realizará uma liquidação e, para isso, o gerente pediu para Anderlaine multiplicar todos os preços dos CD's por $0{,}68$. Nessa liquidação, a loja está oferecendo um desconto de:
 >
@@ -966,7 +965,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Guessing game: number 10-99, told tens digit; max attempts needed*
+*Lina e Lana brincam da seguinte maneira: a primeira a jogar pensa em um número de $10$ a $99$ e diz apenas a soma dos algarismos do número; a segunda tem então que adivinhar esse número. Qual é o maior número…*
 
 > Lina e Lana brincam da seguinte maneira: a primeira a jogar pensa em um número de $10$ a $99$ e diz apenas a soma dos algarismos do número; a segunda tem então que adivinhar esse número. Qual é o maior número de tentativas erradas que a segunda pessoa pode fazer?
 >
@@ -1138,7 +1137,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Units digit of 13^1+13^2+...+13^2007*
+*Ao efetuar a soma $13^1 + 13^2 + 13^3 + \cdots + 13^{2006} + 13^{2007}$ obtemos um número inteiro. Qual é o algarismo das unidades desse número?*
 
 > Ao efetuar a soma $13^1 + 13^2 + 13^3 + \cdots + 13^{2006} + 13^{2007}$ obtemos um número inteiro. Qual é o algarismo das unidades desse número?
 >

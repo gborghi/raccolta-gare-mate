@@ -241,7 +241,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum value of cryptarithm fraction (MATEM)/(ATJCA)*
+*Na expressão $\dfrac{M \times A \times T \times E \times M}{A \times T \times I \times C \times A}$, letras diferentes representam dígitos diferentes e letras iguais representam dígitos iguais. Qual é o maior…*
 
 > Na expressão $\dfrac{M \times A \times T \times E \times M}{A \times T \times I \times C \times A}$, letras diferentes representam dígitos diferentes e letras iguais representam dígitos iguais. Qual é o maior valor possível desta expressão?
 >
@@ -277,11 +277,11 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Maximum value of cryptarithm fraction (MATEM)/(ATJCA)*
+*Greatest value of the cryptarithm (M×A×T×E×M)/(A×T×I×C×A)*
 
-> In the expression $\dfrac{M \times A \times T \times E \times M}{A \times T \times J \times C \times A}$, different letters represent different digits and equal letters represent equal digits. What is the greatest possible value of this expression?
-> 
-> A) 38 \quad B) 96 \quad C) 159 \quad D) 358 \quad E) 648
+> In the expression $\dfrac{M \times A \times T \times E \times M}{A \times T \times I \times C \times A}$, different letters stand for different digits and equal letters stand for equal digits. What is the greatest possible value of this expression?
+>
+> A) $38$ $\quad$ B) $96$ $\quad$ C) $108$ $\quad$ D) $576$ $\quad$ E) $648$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_fattorizzazione|Factorisation / algebraic manipulation]], [[method_casework|Case analysis]]
@@ -359,7 +359,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find xy given x^3+y^3=5(x+y) and x^2+y^2=4*
+*Se $x$ e $y$ são números reais tais que $x^3 + y^3 = 5(x + y)$, $x^2 + y^2 = 4$ e $x + y \neq 0$, determine o valor de $xy$.*
 
 > Se $x$ e $y$ são números reais tais que $x^3 + y^3 = 5(x + y)$, $x^2 + y^2 = 4$ e $x + y \neq 0$, determine o valor de $xy$.
 >
@@ -481,7 +481,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Quantas vezes o dígito 7 se repete numa sequência para formar o menor múltiplo de 77?*
+*Quantas vezes, no mínimo, Fernando deve repetir o bloco 123456 para que o número seja múltiplo de 77*
 
 > Fernando escreveu uma sequência de números $123456123456123456\ldots$ Quantas vezes no mínimo ele deve repetir o $123456$ de modo que o número se torne múltiplo de $77$?
 >
@@ -499,12 +499,11 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Quante volte si ripete la cifra 7 in una sequenza per formare il più piccolo multiplo di 77?*
+*Quante volte, come minimo, va ripetuto il blocco 123456 perché il numero sia multiplo di 77*
 
-> Fernando scrive una sequenza di numeri $1234561234561234566\ldots$. Quante volte al massimo si ripete la cifra $7$ in $123456$ affinché il numero che otteniamo sia il più piccolo multiplo di $77$?
+> Fernando ha scritto una successione di numeri $123456123456123456\ldots$ Quante volte, come minimo, deve ripetere il blocco $123456$ perché il numero diventi un multiplo di $77$?
 >
-> A) 7 \quad B) 11 \quad C) 18 \quad D) 49 \quad E) 77
-
+> A) $7$ $\quad$ B) $11$ $\quad$ C) $18$ $\quad$ D) $49$ $\quad$ E) $77$
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
@@ -517,11 +516,11 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*How many times digit 7 repeats in a sequence to form smallest multiple of 77*
+*Least number of repetitions of the block 123456 so that the number is a multiple of 77*
 
-> Fernando writes a sequence of numbers $1234561234561234566\ldots$ How many times at most does the digit $7$ repeat in $123456$ so that the number we obtain is the smallest multiple of $77$?
-> 
-> A) 7 \quad B) 11 \quad C) 18 \quad D) 49 \quad E) 77
+> Fernando wrote a sequence of numbers $123456123456123456\ldots$ What is the least number of times he must repeat the block $123456$ so that the number becomes a multiple of $77$?
+>
+> A) $7$ $\quad$ B) $11$ $\quad$ C) $18$ $\quad$ D) $49$ $\quad$ E) $77$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_congruenze|Congruenze]], [[method_conteggio|Conteggio]]
@@ -599,7 +598,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest odd number with exactly 10 positive divisors*
+*Qual é o menor número ímpar que possui exatamente $10$ divisores positivos incluindo o $1$ e o próprio número?*
 
 > Qual é o menor número ímpar que possui exatamente $10$ divisores positivos incluindo o $1$ e o próprio número?
 >
@@ -658,7 +657,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count of positive integers equal to 3 times their number of divisors*
+*Quantos números inteiros positivos têm o número $9$ como seu maior divisor, diferente do próprio número?*
 
 > Quantos números inteiros positivos têm o número $9$ como seu maior divisor, diferente do próprio número?
 >
@@ -891,7 +890,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum cake pieces for equal sharing among either 4 or 6 people*
+*Esmeralda está organizando sua festa de aniversário e por um erro na distribuição dos convites, ela não sabe se a festa terá $4$ ou $6$ pessoas. Entretanto, ela planeja já deixar o bolo cortado em alguns…*
 
 > Esmeralda está organizando sua festa de aniversário e por um erro na distribuição dos convites, ela não sabe se a festa terá $4$ ou $6$ pessoas. Entretanto, ela planeja já deixar o bolo cortado em alguns pedaços não necessariamente iguais de tal forma que se vierem $4$ ou $6$ pessoas, cada delas receberá a mesma quantidade de bolo (o bolo inteiro deve ser distribuido em qualquer uma das duas situações). Qual o número mínimo de pedaços para ela atingir esse objetivo?
 >
@@ -942,12 +941,13 @@ level: OBM Nível 2
 > [!warning] Estratto/tradotto da verificare con la fonte.
 
 
+
 <span class="atom-split" id="q17" data-atom="q17" data-title="Quesito 17" data-tags="topic_geometria_piana,method_coordinate,method_simmetria,skill_ragionamento_geometrico,skill_manipolazione_algebrica"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Shaded area in parallelogram with sides divided into 4 and 3 parts*
+*Área sombreada no paralelogramo com lados divididos em 4 e em 3*
 
 > Os lados $AB$ e $DC$ do paralelogramo $ABCD$ foram divididos em $4$ segmentos iguais. Os lados $AD$ e $BC$ foram divididos em $3$ segmentos iguais. Os pontos de divisão foram conectados como indica a figura abaixo. Se a área de $ABCD$ é $84$, determine a área sombreada.
 >
@@ -1008,7 +1008,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count of axis-parallel squares in a 4x2012 grid generalizing 4x4 case*
+*Renan desenhou um tabuleiro $4 \times 4$, como mostra a figura abaixo, e contou todos os quadrados com lados paralelos aos lados do tabuleiro com vértices escolhidos dentre os vértices dos quadradinhos do…*
 
 > Renan desenhou um tabuleiro $4 \times 4$, como mostra a figura abaixo, e contou todos os quadrados com lados paralelos aos lados do tabuleiro com vértices escolhidos dentre os vértices dos quadradinhos do tabuleiro e obteve $30$ quadrados. Que número Renan teria obtido se ele tivesse feito o mesmo com um tabuleiro $4 \times 2012$?
 >
@@ -1026,12 +1026,11 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Conteggio dei quadrati assialmente paralleli in una griglia 4x2012, che generalizza il caso 4x4*
+*Quanti quadrati a lati paralleli conta Renan su una tavola 4×2012*
 
-> Renan ha disegnato una tavola $4 \times 4$, come mostrato nella figura sottostante, e ha contato tutti i quadrati i cui lati sono paralleli ai lati della tavola e i cui vertici sono scelti tra i vertici dei piccoli quadrati della tavola, ottenendo $30$ quadrati. Quale numero avrebbe ottenuto Renan se avesse fatto lo stesso con una tavola $4 \times 2012$?
+> Renan ha disegnato una tavola $4 \times 4$, come in figura, e ha contato tutti i quadrati con i lati paralleli a quelli della tavola e con i vertici scelti tra i vertici dei quadratini, ottenendo $30$ quadrati. Quale numero avrebbe ottenuto se avesse fatto lo stesso con una tavola $4 \times 2012$?
 >
-> A) 30180 \quad B) 32175 \quad C) 20110 \quad D) 25190 \quad E) 8048
-
+> A) $30180$ $\quad$ B) $30115$ $\quad$ C) $20110$ $\quad$ D) $15090$ $\quad$ E) $8048$
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]]
@@ -1132,10 +1131,10 @@ level: OBM Nível 2
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]], [[skill_casework_accurato|Careful case analysis]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
-**Risposta:** n.d. · chiave ufficiale: C (1fase_nivel2_gabarito_2012.pdf, p.5)
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1QmLl6pKPJ0iyeIc_sSzeQhOVFg9xOXOT/view)
 
 > [!warning] Estratto/tradotto da verificare con la fonte.
+**Risposta:** n.d. · chiave ufficiale: C (1fase_nivel2_gabarito_2012.pdf, p.5)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1174,6 +1173,7 @@ level: OBM Nível 2
 > [!warning] Estratto/tradotto da verificare con la fonte.
 
 
+
 <span class="atom-split" id="q21" data-atom="q21" data-title="Quesito 21" data-tags="topic_geometria_piana,method_coordinate,method_simmetria,skill_ragionamento_geometrico,skill_manipolazione_algebrica"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
@@ -1189,10 +1189,10 @@ level: OBM Nível 2
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Using symmetry]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria|Geometry]]
-**Risposta:** n.d. · chiave ufficiale: A (1fase_nivel2_gabarito_2012.pdf, p.6)
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1QmLl6pKPJ0iyeIc_sSzeQhOVFg9xOXOT/view)
 
 > [!warning] Estratto/tradotto da verificare con la fonte.
+**Risposta:** n.d. · chiave ufficiale: A (1fase_nivel2_gabarito_2012.pdf, p.6)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1235,12 +1235,13 @@ level: OBM Nível 2
 > [!warning] Estratto/tradotto da verificare con la fonte.
 
 
+
 <span class="atom-split" id="q22" data-atom="q22" data-title="Quesito 22" data-tags="topic_aritmetica,method_congruenze,method_fattorizzazione,skill_manipolazione_algebrica,skill_riconoscimento_pattern"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest power of 2 dividing 2011^2012 - 1*
+*Qual é a maior potência de $2$ que divide $2011^{2012} - 1$?*
 
 > Qual é a maior potência de $2$ que divide $2011^{2012} - 1$?
 >

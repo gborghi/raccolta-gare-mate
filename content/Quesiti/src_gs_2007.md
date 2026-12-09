@@ -571,12 +571,13 @@ level: squadre
 **Area:** [[Algebra e Analisi|Algebra and analysis]]
 
 
+
 <span class="atom-split" id="q13" data-atom="q13" data-title="Quesito 13" data-tags="topic_aritmetica,method_fattorizzazione,skill_stima,skill_manipolazione_algebrica"></span>
 
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Numero di cifre di 25^3007 moltiplicato per 8^2007*
+*Numero di cifre del prodotto di 253007 per 82007*
 
 > La voragine
 > 40 punti
@@ -596,11 +597,11 @@ level: squadre
 <div class="qlang-split" data-lang="en"></div>
 
 
-*The number of digits in 25^3007 multiplied by 8^2007*
+*Number of digits of the product of 253007 and 82007*
 
 > The Abyss
 > 40 points
-> In the Banana Republic, every government complains about the budget shortfalls left by the previous government. The previous government claimed to have found a debt of 253,007 euros. The current government, to rub it in further, claims to have found a debt equal to the debt complained about by the previous government multiplied by 82,007. Determine how many digits would be needed to write out in words the decimal representation of the number that indicates the debt estimated by the current government.
+> In the Banana Republic, every government complains about the budget shortfalls left by the previous government. The previous government claimed to have found a debt of 253007 euros. The current government, to rub it in further, claims to have found a debt equal to the debt complained about by the previous government multiplied by 82007. Determine how many digits would be needed to write out in full the decimal representation of the number that indicates the debt estimated by the current government.
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]

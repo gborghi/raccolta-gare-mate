@@ -34,7 +34,7 @@ level: Olimpiade Polacca Round 3
 *Tre polinomi di primo grado tali che le loro n-esime potenze soddisfano u1^n+u2^n=u3^n sono tutti proporzionali ad Ax+B.*
 
 > I polinomi $u_i(x) = a_i x + b_i$ ($a_i, b_i \in \mathbb{R}$, $i = 1, 2, 3$) soddisfano
-> $$u_1(x)^n + u_2(x)^n = u_3(x)^n \quad \text{for some integer } n \ge 2.$$
+> $$u_1(x)^n + u_2(x)^n = u_3(x)^n \quad \text{per qualche intero } n \ge 2.$$
 > Dimostrare che esistono numeri reali $A$, $B$, $c_1$, $c_2$, $c_3$ tali che $u_i(x) = c_i(Ax + B)$ per $i = 1, 2, 3$.
 
 **Topic:** [[topic_algebra|Algebra]]

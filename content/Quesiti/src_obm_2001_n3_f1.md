@@ -125,7 +125,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count composite numbers in {101, 1001, 10001, ..., 1000000000001}*
+*Sobre a quantidade de números compostos podemos afirmar que:*
 
 > No conjunto $\{101,\ 1\,001,\ 10\,001,\ \ldots,\ 1\,000\,000\,000\,001\}$ cada elemento é um número formado pelo algarismo 1 nas extremidades e por algarismos 0 entre eles. Alguns desses elementos são números primos e outros são compostos. Sobre a quantidade de números compostos podemos afirmar que:
 >
@@ -338,7 +338,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*3-digit number N times 7 ends in 171; find digit sum of N*
+*A soma dos algarismos de $N$ é:*
 
 > O número $N$ de três algarismos multiplicado por 7 deu como resultado um número que termina em 171. A soma dos algarismos de $N$ é:
 >
@@ -661,7 +661,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Raffle of 30 balls, first ball lost on floor; probability second drawn ball is Pedro's*
+*Qual a probabilidade de que o número de Pedro tenha sido o sorteado desta segunda vez?*
 
 > Uma rifa foi organizada entre os 30 alunos da turma do Pedro. Para tal, 30 bolinhas numeradas de 1 a 30 foram colocadas em uma urna. Uma delas foi, então, retirada da urna. No entanto, a bola caiu no chão e se perdeu e uma segunda bola teve que ser sorteada entre as 29 restantes. Qual a probabilidade de que o número de Pedro tenha sido o sorteado desta segunda vez?
 >
@@ -934,7 +934,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*f(x)=x^2-3x+4; count real solutions of f applied 2001 times equals 2*
+*Seja $f(x) = x^2 - 3x + 4$.*
 
 > Seja $f(x) = x^2 - 3x + 4$. Quantas soluções reais tem a equação $f(f(f(\ldots f(x)\ldots))) = 2$ (onde $f$ é aplicada 2001 vezes)?
 >
@@ -987,7 +987,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*How many digits has the smallest perfect square whose last four digits are 2001*
+*Quantos dígitos tem o menor quadrado perfeito cujos quatro últimos dígitos são 2001?*
 
 > Quantos dígitos tem o menor quadrado perfeito cujos quatro últimos dígitos são 2001?
 >
@@ -1093,7 +1093,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sum of real x with x^2+x+1 = 156/(x^2+x)*
+*A soma dos valores reais de $x$ tais que $x^2 + x + 1 = 156/(x^2 + x)$ é:*
 
 > A soma dos valores reais de $x$ tais que $x^2 + x + 1 = 156/(x^2 + x)$ é:
 >
@@ -1268,7 +1268,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Tangential hexagon ABCDEF; AB=1,BC=2,CD=3,DE=4,EF=5; find FA*
+*Se $AB = 1$, $BC = 2$, $CD = 3$, $DE = 4$ e $EF = 5$, quanto mede $FA$?*
 
 > O hexágono $ABCDEF$ é circunscritível. Se $AB = 1$, $BC = 2$, $CD = 3$, $DE = 4$ e $EF = 5$, quanto mede $FA$?
 >
@@ -1322,7 +1322,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triangle ABC, AB=5, BC=6; maximize angle C; find area*
+*Qual é a área do triângulo $ABC$, sabendo que o ângulo $\hat{C}$ tem a maior medida possível?*
 
 > No triângulo $ABC$, $AB = 5$ e $BC = 6$. Qual é a área do triângulo $ABC$, sabendo que o ângulo $\hat{C}$ tem a maior medida possível?
 >

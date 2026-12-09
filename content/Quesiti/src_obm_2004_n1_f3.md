@@ -72,7 +72,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count distinct tricolor equilateral-triangle pieces (side 2) up to rotation*
+*Quantas peças diferentes podem ser formadas nas condições apresentadas?*
 
 > Com quatro triângulos eqüiláteros de lado $1$ é possível formar uma peça, no formato de um triângulo eqüilátero de lado $2$, como mostra a figura ao lado.
 >
@@ -182,7 +182,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Determine a estratégia vencedora no jogo de colocação de dominós 2×n*
+*Quem não conseguir colocar uma peça no tabuleiro perde.*
 
 > Arnaldo e Bernaldo disputam um jogo num tabuleiro $2 \times n$:
 >
@@ -252,7 +252,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Determine se um polígono de 13 lados pode cobrir o plano por cópias por translação.*
+*Caso não seja, diga o porquê.*
 
 > Considere o polígono $P$ de $6$ lados.
 >

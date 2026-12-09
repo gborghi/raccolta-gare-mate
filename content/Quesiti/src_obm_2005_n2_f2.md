@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Skipping digits 1 and 3: last page number written*
+*Qual foi o número que Natasha escreveu na última página do seu diário?*
 
 > Natasha é supersticiosa e, ao numerar as 200 páginas de seu diário, começou do 1 mas pulou todos os números nos quais os algarismos 1 e 3 aparecem juntos, em qualquer ordem. Por exemplo, os números 31 e 137 não aparecem no diário, porém 103 aparece.
 >
@@ -113,7 +113,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Staircase grid of numbered squares; count tape strips used*
+*Quantos pedaços de fita adesiva ela usou?*
 
 > Juliana foi escrevendo os números inteiros positivos em quadrados de papelão, colados lado a lado por fitas adesivas representadas pelos retângulos escuros no desenho abaixo. Note que cada fila de quadrados tem um quadrado a mais que a fila de cima. Ela escreveu até o número $105$ e parou. Quantos pedaços de fita adesiva ela usou?
 
@@ -221,7 +221,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest positive integer satisfying four divisibility conditions*
+*Seja $a$ um número inteiro positivo tal que $a$ é múltiplo de $5$, $a + 1$ é múltiplo de $7$, $a + 2$ é múltiplo de $9$ e $a + 3$ é múltiplo de $11$.*
 
 > Seja $a$ um número inteiro positivo tal que $a$ é múltiplo de $5$, $a + 1$ é múltiplo de $7$, $a + 2$ é múltiplo de $9$ e $a + 3$ é múltiplo de $11$. Determine o menor valor que $a$ pode assumir.
 
@@ -369,7 +369,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Factor polynomial; find all integer pairs satisfying quadratic equation*
+*(b) Determine todos os pares de inteiros $(x; y)$ tais que $9xy - x^2 - 8y^2 = 2005$.*
 
 > (a) Fatore a expressão $x^2 - 9xy + 8y^2$.
 >

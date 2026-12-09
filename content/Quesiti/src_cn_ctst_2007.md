@@ -104,11 +104,11 @@ level: China National Team Selection Test
 
 > Trovare tutte le funzioni $f: \mathbf{Q}^+ \to \mathbf{Q}^+$ tali che
 > $$f(x) + f(y) + 2xyf(xy) = \frac{f(xy)}{f(x+y)},$$
-> dove $\mathbf{Q}^+ = \{q \mid q \text{ is a positive rational number}\}$.
+> dove $\mathbf{Q}^+ = \{q \mid q \text{ è un numero razionale positivo}\}$.
 
 **Topic:** [[topic_funzionali|Equazioni funzionali]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_induzione|Induzione]], [[method_backward|Backward]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]], [[skill_riconoscimento_pattern|Riconoscimento di schemi]]
 **Area:** [[Algebra e Analisi]]
 
 

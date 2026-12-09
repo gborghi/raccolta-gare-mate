@@ -15,9 +15,9 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Position of 2006 in a pyramid arrangement of naturals*
+*Em qual andar da pirâmide de naturais de 1 a 2006 está o número 2006*
 
-> Esmeralda ha disposto tutti i numeri naturali da 1 a 2006 nel seguente allestimento a forma di piramide:
+> Esmeralda posicionou todos os números naturais de 1 a 2006 no seguinte arranjo em forma de pirâmide:
 >
 > $$\begin{array}{ccccccccc}
 >  & & & & 21 & & & & \\
@@ -86,7 +86,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sum of squares of three consecutive integers equals 302*
+*Qual é a soma desses números?*
 
 > A soma dos quadrados de três inteiros consecutivos é igual a 302. Qual é a soma desses números?
 
@@ -180,7 +180,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum number of rectangles in an 8×8 chessboard decomposition*
+*Qual é o maior número de retângulos que pode ter a decomposição do tabuleiro?*
 
 > Um tabuleiro de xadrez $8 \times 8$ será decomposto em retângulos que satisfazem simultaneamente as seguintes propriedades:
 >
@@ -296,7 +296,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum houses mayor must demolish for equal street-side digit sums*
+*c) a rua tem $n = 2006$ casas?*
 
 > Na Rua do Gengibre, existem $n$ casas numeradas de 1 a $n$ ($n \in \mathbb{N}$). As casas de numeração par ficam todas de um mesmo lado da rua, com as casas de numeração ímpar do lado oposto. O prefeito Ludmilson Amottarim resolveu derrubar alguma(s) casa(s) a fim de que as somas dos números das casas fossem iguais dos dois lados da rua. Para atingir o seu objetivo, qual é o número mínimo de casas que o prefeito deve derrubar se:
 >
@@ -402,7 +402,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find a+b and ab given two real equations in a and b*
+*Sejam $a$ e $b$ números reais distintos tais que $a^2 = 6b + 5ab$ e $b^2 = 6a + 5ab$.*
 
 > Sejam $a$ e $b$ números reais distintos tais que $a^2 = 6b + 5ab$ e $b^2 = 6a + 5ab$.
 >
@@ -455,7 +455,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Most frequent digit after substituting integers 1–2006 digit by digit*
+*Dos números que restaram no quadro, qual aparece mais vezes: o 1 ou o 2?*
 
 > Todos os inteiros de 1 a 2006 são escritos num quadro. Então, cada um destes números é substituído pela soma de seus algarismos. Estas substituições são realizadas repetidas vezes até que tenhamos 2006 números com 1 algarismo cada. Dos números que restaram no quadro, qual aparece mais vezes: o 1 ou o 2?
 

@@ -237,7 +237,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Divisors sum alternating formula; find n with given alternating sum*
+*Seja $n$ um inteiro positivo e sejam $n = d_1 > d_2 > \cdots > d_k = 1$ seus divisores positivos.*
 
 > Seja $n$ um inteiro positivo e sejam $n = d_1 > d_2 > \cdots > d_k = 1$ seus divisores positivos.
 >

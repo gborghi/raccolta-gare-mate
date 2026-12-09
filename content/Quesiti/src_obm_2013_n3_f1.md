@@ -271,7 +271,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Value of (a+b)^2/(ab) given (a+2b)/b = (a+b)/a*
+*Sejam $a$, $b$ reais positivos tais que $\\dfrac{a+2b}{b} = \\dfrac{a+b}{a}$.*
 
 > Sejam $a$, $b$ reais positivos tais que $\\dfrac{a+2b}{b} = \\dfrac{a+b}{a}$. O valor de $\\dfrac{(a+b)^2}{ab}$ é:
 >
@@ -504,7 +504,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find x+y given x^3+y^3=9 and x^2 y + x y^2 = 6*
+*Determine $x + y$, onde $x$ e $y$ são reais, sabendo que $x^3 + y^3 = 9$ e $x y^2 + x^2 y = 6$.*
 
 > Determine $x + y$, onde $x$ e $y$ são reais, sabendo que $x^3 + y^3 = 9$ e $x y^2 + x^2 y = 6$.
 >
@@ -557,7 +557,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum number of equilateral triangles among five coplanar points*
+*Considere cinco pontos no plano. Qual é a quantidade máxima de triângulos equiláteros com vértices em três desses cinco pontos?*
 
 > Considere cinco pontos no plano. Qual é a quantidade máxima de triângulos equiláteros com vértices em três desses cinco pontos?
 >
@@ -993,7 +993,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number closest to the number of digits of 3^400*
+*Qual dos seguintes números é o mais próximo da quantidade de algarismos de $3^{400}$?*
 
 > Qual dos seguintes números é o mais próximo da quantidade de algarismos de $3^{400}$?
 >
@@ -1310,7 +1310,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Volume of the cube formed by eight vertices of a regular dodecahedron of edge 1*
+*Oito dos vértices de um dodecaedro regular de aresta $1$ são vértices de um cubo.*
 
 > Oito dos vértices de um dodecaedro regular de aresta $1$ são vértices de um cubo. Qual é o volume desse cubo?
 >

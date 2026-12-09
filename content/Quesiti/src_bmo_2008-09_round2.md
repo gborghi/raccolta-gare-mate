@@ -106,6 +106,7 @@ level: BMO Round 2
 **Area:** [[Algebra e Analisi]]
 
 
+
 <span class="atom-split" id="q04" data-atom="q04" data-title="Quesito 4" data-tags="topic_combinatoria,topic_aritmetica,method_conteggio,method_casework,method_induzione,skill_conteggio_sistematico,skill_riconoscimento_pattern,skill_lettura_attenta,skill_astrazione"></span>
 
 <div class="qlang-switch" data-default="en"></div>

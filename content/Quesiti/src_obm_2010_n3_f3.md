@@ -66,7 +66,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Polynomial with real coefficients: find n,k with k having n digits and more than P(n) divisors*
+*Seja $P(x)$ um polinômio com coeficientes reais.*
 
 > Seja $P(x)$ um polinômio com coeficientes reais. Prove que existem inteiros positivos $n$ e $k$ tais que $k$ tem $n$ dígitos e mais de $P(n)$ divisores positivos.
 
@@ -111,7 +111,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest shadow (orthogonal projection area) of a unit-edge solid cube*
+*Qual é a maior sombra que um cubo sólido de aresta $1$ pode ter, no sol a pino?*
 
 > Qual é a maior sombra que um cubo sólido de aresta $1$ pode ter, no sol a pino?
 >
@@ -255,7 +255,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all positive integer pairs (a,b) with 3^a = 2b^2 + 1*
+*Encontre todos os pares $(a, b)$ de inteiros positivos tais que $$3^{a}=2b^{2}+1.$$*
 
 > Encontre todos os pares $(a, b)$ de inteiros positivos tais que
 > $$3^{a}=2b^{2}+1.$$

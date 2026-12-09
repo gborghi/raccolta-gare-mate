@@ -730,6 +730,14 @@ details.cerca-facet > summary {
   height: auto;
   border-radius: 2px;
 }
+.qlang-btn.qlang-origin {
+  gap: 0.35rem;
+}
+.qlang-origin-label {
+  font-size: 0.72rem;
+  line-height: 1;
+  letter-spacing: 0.01em;
+}
 // structural marker only — never visible
 .qlang-split {
   display: none;

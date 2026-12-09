@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Divisibility by 13 from a product identity*
+*Sabendo-se que $9\,174\,532 \times 13 = 119\,268\,916$, pode-se concluir que é divisível por 13 o número:*
 
 > Sabendo-se que $9\,174\,532 \times 13 = 119\,268\,916$, pode-se concluir que é divisível por 13 o número:
 >
@@ -141,7 +141,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Percentage of pulp after mixing juice and water*
+*Depois de misturar tudo, que porcentagem do volume final é polpa?*
 
 > Diamantino colocou em um recipiente três litros de água e um litro de suco composto de 20% de polpa e 80% de água. Depois de misturar tudo, que porcentagem do volume final é polpa?
 >
@@ -191,7 +191,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Difference between one billion and one million of millions*
+*Qual é a diferença entre essas duas respostas?*
 
 > Perguntado, Arnaldo diz que 1 bilhão é o mesmo que um milhão de milhões. Professor Piraldo o corrigiu e disse que 1 bilhão é o mesmo que mil milhões. Qual é a diferença entre essas duas respostas?
 >
@@ -294,7 +294,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of bees if 10 gallons shared among 7 million km trips*
+*Quantas abelhas iguais a ela conseguiriam voar mil quilômetros se houvesse 10 galões de mel para serem compartilhados entre elas?*
 
 > Um galão de mel fornece energia suficiente para uma abelha voar 7 milhões de quilômetros. Quantas abelhas iguais a ela conseguiriam voar mil quilômetros se houvesse 10 galões de mel para serem compartilhados entre elas?
 >
@@ -451,7 +451,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Blank pages in a 600-page book printed in multiples of 3 and 5*
+*Quantas páginas estão impressas?*
 
 > Devido a um defeito de impressão, um livro de $600$ páginas apresenta em branco todas as páginas cujos números são múltiplos de $3$ ou de $4$. Quantas páginas estão impressas?
 >
@@ -504,7 +504,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of large rectangle formed by six identical small rectangles*
+*Qual é a área deste retângulo maior?*
 
 > Seis retângulos idênticos são reunidos para formar um retângulo maior conforme indicado na figura. Qual é a área deste retângulo maior?
 >
@@ -561,7 +561,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Mirror image of clock showing 2h23min*
+*Se você olhar no espelho o relógio quando ele estiver marcando 2h23min, qual das seguintes imagens você verá?*
 
 > O relógio do professor Piraldo, embora preciso, é diferente, pois seus ponteiros se movem no sentido anti-horário. Se você olhar no espelho o relógio quando ele estiver marcando 2h23min, qual das seguintes imagens você verá?
 >
@@ -618,7 +618,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Fraction of square decorative plate that is painted*
+*Qual é a fração da área da placa que foi pintada?*
 
 > Uma placa decorativa consiste num quadrado de $4$ metros de lado, pintada de forma simétrica com algumas faixas, conforme indicações no desenho ao lado. Qual é a fração da área da placa que foi pintada?
 >
@@ -725,7 +725,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Angle x between two equilateral triangles sharing a side*
+*Qual é o valor do ângulo $x$?*
 
 > Na figura, os dois triângulos são eqüiláteros. Qual é o valor do ângulo $x$?
 >
@@ -782,7 +782,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Final shape of a repeating metal-strip panel*
+*Qual dos desenhos abaixo representa o final do painel?*
 
 > Um serralheiro solda varetas de metal para produzir peças iguais que serão juntadas para formar o painel abaixo. O desenho ao lado apresenta as medidas, em centímetros, de uma dessas peças. O serralheiro usa exatamente $20$ metros de vareta para fazer o seu trabalho. Qual dos desenhos abaixo representa o final do painel?
 >
@@ -902,7 +902,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of squares needed to balance the last scale*
+*Quantos quadrados são necessários para que a última balança fique em equilíbrio?*
 
 > Figuras com mesma forma representam objetos de mesma massa. Quantos quadrados são necessários para que a última balança fique em equilíbrio?
 >
@@ -959,7 +959,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sum of two consecutive two-digit perfect-square numbered chairs*
+*Qual é a soma dos números dessas duas cadeiras?*
 
 > As $10$ cadeiras de uma mesa circular foram numeradas com números consecutivos de dois algarismos, entre os quais há dois que são quadrados perfeitos. Carlos sentou-se na cadeira com o maior número e Janaína, sua namorada, sentou-se na cadeira com o menor número. Qual é a soma dos números dessas duas cadeiras?
 >
@@ -1012,7 +1012,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum number of months in a year with five Sundays*
+*Em um ano, no máximo quantos meses têm cinco domingos?*
 
 > Em um ano, no máximo quantos meses têm cinco domingos?
 >

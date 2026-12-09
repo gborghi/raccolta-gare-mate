@@ -136,12 +136,12 @@ level: China Mathematical Olympiad
 
 *Trovare il minimo delle dimensioni della differenza simmetrica per cui la somma insiemistica è uguale a S*
 
-> Dato l'intero positivo $n$, si ponga $S = \{1, 2, \ldots, n\}$. Si determini il minimo di $|A \Delta S| + |B \Delta S| + |C \Delta S|$ per insiemi finiti non vuoti $A$ e $B$ di numeri reali, dove $C = \{a + b \mid a \in A, b \in B\}$, $X \Delta Y = \{x \mid x \text{ belongs to exactly one of } X \text{ and } Y\}$ e $|X|$ denotano il numero di elementi di un insieme finito $X$.
+> Dato l'intero positivo $n$, si ponga $S = \{1, 2, \ldots, n\}$. Si determini il minimo di $|A \Delta S| + |B \Delta S| + |C \Delta S|$ per insiemi finiti non vuoti $A$ e $B$ di numeri reali, dove $C = \{a + b \mid a \in A, b \in B\}$, $X \Delta Y = \{x \mid x \text{ appartiene a uno solo tra } X \text{ e } Y\}$ e $|X|$ denota il numero di elementi di un insieme finito $X$.
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
-**Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]], [[method_conteggio|Conteggio]]
-**Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_lettura_attenta|Lettura attenta]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_casework_accurato|Casework accurato]]
+**Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Analisi per casi]], [[method_conteggio|Conteggio]]
+**Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_lettura_attenta|Lettura attenta]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_casework_accurato|Analisi accurata per casi]]
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Aritmetica e Teoria dei Numeri]]
 
 

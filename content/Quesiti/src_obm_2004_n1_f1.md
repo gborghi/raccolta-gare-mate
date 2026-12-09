@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Compute the value of a sum of large numbers*
+*Calcule o valor de $1997 + 2004 + 2996 + 4003$.*
 
 > Calcule o valor de $1997 + 2004 + 2996 + 4003$.
 >
@@ -121,7 +121,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Which power equals 2 raised to several powers summed?*
+*Quanto é $2^{6} + 2^{6} + 2^{6} + 2^{6} - 4^{4}$?*
 
 > Quanto é $2^{6} + 2^{6} + 2^{6} + 2^{6} - 4^{4}$?
 >
@@ -221,7 +221,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Simplify a fraction with 2004 in numerator and denominator*
+*Simplificando a fração $\dfrac{2004 + 2004}{2004 + 2004 + 2004}$, obtemos:*
 
 > Simplificando a fração $\dfrac{2004 + 2004}{2004 + 2004 + 2004}$, obtemos:
 >
@@ -377,7 +377,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Fraction of shaded area in figure made of equal squares*
+*Qual fração da área total é sombreada?*
 
 > Dezoito quadrados iguais são construídos e sombreados como mostra a figura. Qual fração da área total é sombreada?
 >
@@ -450,11 +450,11 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Tariffa del taxi: trova la distanza massima del tragitto con il denaro disponibile*
+*Soldi per una corsa in taxi di al più quanti chilometri*
 
-> Il prezzo al chilometro di una corsa in taxi è di R\$2.50 (the "flag drop"), plus R\$0,10 per ogni $100$ metri percorsi. Hai anche R\$10,00 in tasca. Qual è la distanza massima che puoi percorrere?
+> Il prezzo di una corsa in taxi è R\$2,50 (la «bandeirada»), più R\$0,10 per ogni $100$ metri percorsi. Ho solo R\$10,00 in tasca. Dunque ho denaro per una corsa di al più:
 >
-> (A) $2.5$ km \quad (B) $5.0$ km \quad (C) $7.5$ km \quad (D) $10.0$ km \quad (E) $12.5$ km
+> (A) $2{,}5$ km \quad (B) $5{,}0$ km \quad (C) $7{,}5$ km \quad (D) $10{,}0$ km \quad (E) $12{,}5$ km
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -594,7 +594,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Coloring a map of 5 states so no two neighbors share a color*
+*De quantas maneiras diferentes o mapa pode ser pintado?*
 
 > O desenho ao lado mostra o mapa de um país (imaginário) constituído por cinco estados. Deseja-se colorir esse mapa com as cores verde, azul e amarela, de modo que dois estados vizinhos não possuam a mesma cor. De quantas maneiras diferentes o mapa pode ser pintado?
 >
@@ -701,7 +701,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Last digit of the product 1×3×5×…×97×99*
+*O algarismo das unidades do número $1 \times 3 \times 5 \times \cdots \times 97 \times 99$ é*
 
 > O algarismo das unidades do número $1 \times 3 \times 5 \times \cdots \times 97 \times 99$ é
 >
@@ -754,7 +754,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Perimeter of rectangle formed by two squares of area 25 cm²*
+*Qual é o perímetro do retângulo?*
 
 > Dois quadrados, cada um com área $25\,\text{cm}^{2}$, são colocados lado a lado para formar um retângulo. Qual é o perímetro do retângulo?
 >
@@ -1158,7 +1158,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum path visiting all nodes of an interconnected map*
+*Ele deixará de caminhar por quantas ruelas?*
 
 > O mapa ao lado mostra um conjunto residencial onde as casas, numeradas, são interligadas por $23$ ruelas. O vendedor Zé Ruela, que mora na casa $8$, planeja passar por todas as outras casas e retornar à sua, percorrendo o menor número possível de ruelas. Ele deixará de caminhar por quantas ruelas?
 >
@@ -1215,7 +1215,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum sticks to assemble a hexagonal arrangement of 32 hexagons*
+*Quantas varetas, no mínimo, são necessárias para montar o arranjo?*
 
 > O arranjo a seguir, composto por $32$ hexágonos, foi montado com varetas, todas com comprimento igual ao lado do hexágono. Quantas varetas, no mínimo, são necessárias para montar o arranjo?
 >
@@ -1337,7 +1337,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Height of a pile of 100 new notes after salary conversion*
+*Altura da pilha do salário de João, 640 reais, pago em notas de 1 cruzado*
 
 > Entre 1986 e 1989, época em que vocês ainda não tinham nascido, a moeda do país era o cruzado (Cz$). Com a imensa inflação que tivemos, a moeda foi mudada algumas vezes: tivemos o cruzado novo, o cruzeiro, o cruzeiro real e, finalmente, o real. A conversão entre o cruzado e o real é: $1\,\text{real} = 2.750.000.000\,\text{cruzados}$. Imagine que a moeda não tivesse mudado e que João, que ganha hoje $640$ reais por mês, tivesse que receber seu salário em notas novas de $1$ cruzado. Se uma pilha de $100$ notas novas tem $1{,}5$ cm de altura, o salário em cruzados de João faria uma pilha de altura:
 >
@@ -1353,11 +1353,11 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Altezza di una pila di 100 banconote nuove dopo la conversione dello stipendio*
+*Altezza della pila dello stipendio di João, 640 reais, pagato in banconote da 1 cruzado*
 
-> Tra il 1986 e il 1989, il Brasile ha vissuto un'inflazione massiccia e la valuta è stata cambiata (Cruzado, Crz\$). The conversion between the old cruzeiro and the real is: $1\,\text{real} = 2{,}750{,}000{,}000\,\text{cruzeiros}$. Imagine that João earns a salary of $264$ km per month in new notes and that he now receives his salary entirely in new notes of $1$ cruzeiro. If a pile of $100$ new notes has a height of $1.5$ cm, qual è l'altezza, in chilometri, della pila di stipendi di João?
+> Tra il 1986 e il 1989, quando voi non eravate ancora nati, la moneta del paese era il cruzado (Cz$). Con l'inflazione enorme di quegli anni la moneta è cambiata più volte: ci sono stati il cruzado nuovo, il cruzeiro, il cruzeiro real e, infine, il real. La conversione tra il cruzado e il real è: $1\,\text{real} = 2.750.000.000\,\text{cruzados}$. Immaginate che la moneta non fosse cambiata e che João, che oggi guadagna $640$ reais al mese, dovesse ricevere lo stipendio in banconote nuove da $1$ cruzado. Se una pila di $100$ banconote nuove è alta $1{,}5$ cm, lo stipendio di João in cruzados farebbe una pila alta:
 >
-> (A) $26.4$ km \quad (B) $264$ km \quad (C) $26{,}400$ km \quad (D) $264{,}000$ km \quad (E) $2{,}640{,}000$ km
+> (A) $26{,}4$ km \quad (B) $264$ km \quad (C) $26\,400$ km \quad (D) $264\,000$ km \quad (E) $2\,640\,000$ km
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_stima|Stima]]
@@ -1368,11 +1368,11 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Height of a pile of 100 new notes after salary conversion*
+*Height of the pile of João's salary, 640 reais, paid in 1-cruzado notes*
 
-> Between 1986 and 1989, Brazil experienced massive inflation and the currency was changed (Cruzado, Crz\$). The conversion between the old cruzeiro and the real is: $1\,\text{real} = 2{,}750{,}000{,}000\,\text{cruzeiros}$. Imagine that João earns a salary of $264$ km per month in new notes and that he now receives his salary entirely in new notes of $1$ cruzeiro. If a pile of $100$ new notes has a height of $1.5$ cm, what is the height, in kilometers, of João's salary pile?
-> 
-> (A) $26.4$ km \quad (B) $264$ km \quad (C) $26{,}400$ km \quad (D) $264{,}000$ km \quad (E) $2{,}640{,}000$ km
+> Between 1986 and 1989, when you had not yet been born, the country's currency was the cruzado (Cz$). With the huge inflation of those years the currency was changed several times: there were the new cruzado, the cruzeiro, the cruzeiro real and, finally, the real. The conversion between the cruzado and the real is: $1\,\text{real} = 2.750.000.000\,\text{cruzados}$. Imagine that the currency had not changed and that João, who today earns $640$ reais a month, had to receive his salary in new notes of $1$ cruzado. If a pile of $100$ new notes is $1{,}5$ cm high, João's salary in cruzados would make a pile of height:
+>
+> (A) $26{,}4$ km \quad (B) $264$ km \quad (C) $26\,400$ km \quad (D) $264\,000$ km \quad (E) $2\,640\,000$ km
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_stima|Stima]]

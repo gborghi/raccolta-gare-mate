@@ -193,7 +193,7 @@ level: Olimpiade Polacca Round 3
 *Una funzione crescente da N a R che è additiva sui prodotti di numeri naturali deve essere un logaritmo.*
 
 > Una funzione crescente $f:\mathbb{N}\to\mathbb{R}$ soddisfa
-> $$f(kl)=f(k)+f(l)\quad\text{for all }k,l\in\mathbb{N}.$$
+> $$f(kl)=f(k)+f(l)\quad\text{per ogni }k,l\in\mathbb{N}.$$
 > Mostra che esiste un numero reale $p>1$ tale che $f(n)=\log_p n$ per ogni $n$.
 
 

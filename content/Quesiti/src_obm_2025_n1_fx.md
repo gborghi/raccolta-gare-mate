@@ -202,7 +202,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Supersoma S(N): soma de todos os números distintos formados pelas permutações dos dígitos de N. Encontre um múltiplo de 9 tal que S(N) seja múltiplo de 9, prove a implicação e encontre o menor N para o qual S(N) seja múltiplo de 2025.*
+*Vamos chamar de *supersoma* de um número inteiro positivo $N$ a soma de todos os números formados pelas ordenações dos algarismos de $N$.*
 
 > Vamos chamar de *supersoma* de um número inteiro positivo $N$ a soma de todos os números formados pelas ordenações dos algarismos de $N$. Vamos denotar a supersoma por $S(N)$. Por exemplo, se $N=\overline{AB}$ tem dois algarismos ($A\neq 0$), então a supersoma de $N$ é dada por $S(N)=AB+BA$, e se $N=\overline{ABC}$ tem três algarismos ($A\neq 0$), então a supersoma de $N$ é dada por $S(N)=ABC+ACB+BAC+BCA+CAB+CBA$. Observe que mesmo que $N$ tenha algarismos repetidos fazemos todas as ordenações possíveis como se fossem algarismos todos distintos. Por exemplo, $100$ tem supersoma $S(100)=100+100+010+010+001+001=222$. Veja que não podemos considerar $N=010$ com três algarismos, pois se $N$ tem três algarismos, então é da forma $ABC$ com $A$ diferente de zero.
 >

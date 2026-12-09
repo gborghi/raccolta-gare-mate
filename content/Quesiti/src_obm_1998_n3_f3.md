@@ -158,7 +158,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two-player quadratic-coefficient game using two integers and 1998; first player forces two distinct rational roots*
+*Mostre que o primeiro jogador pode ganhar sempre.*
 
 > Dois meninos jogam o seguinte jogo. O primeiro escolhe dois números inteiros diferentes de zero e o segundo monta uma equação do segundo grau usando como coeficientes os dois números escolhidos pelo primeiro jogador e $1998$, na ordem que quiser (ou seja, se o primeiro jogador escolhe $a$ e $b$ o segundo jogador pode montar a equação $1998x^2 + ax + b = 0$, ou $bx^2 + 1998x + a = 0$, etc.).
 >

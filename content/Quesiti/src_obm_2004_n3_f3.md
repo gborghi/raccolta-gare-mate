@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Incircles of four triangles in convex quadrilateral share a point iff rhombus*
+*Seja $ABCD$ um quadrilátero convexo.*
 
 > Seja $ABCD$ um quadrilátero convexo. Prove que os incírculos de $ABC$, $BCD$, $CDA$ e $DAB$ têm um ponto em comum se, e somente se, $ABCD$ é um losango.
 

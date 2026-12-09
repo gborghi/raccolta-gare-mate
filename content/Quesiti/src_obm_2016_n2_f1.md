@@ -12,12 +12,14 @@ level: OBM Nível 2
 
 <span class="atom-split" id="q01" data-atom="q01" data-title="Quesito 1" data-tags="topic_aritmetica,topic_geometria_solida,topic_algebra,method_casework,skill_lettura_attenta,skill_ragionamento_geometrico,skill_manipolazione_algebrica"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Sum of numbers at vertices of a tetrahedron given face sums with 2 and 7*
+*Soma dos cinco números nos vértices, com 2 e 7 na figura*
 
-> Numbers are written at the vertices of a tetrahedron. It is given that on certain edges/faces appear the numbers $2$ and $7$ (as shown in the figure), and that the faces containing the number $2$ satisfy $2+x+7=2+7+y=x+2+7$, which forces $x=y=7$, so the sum of the numbers at the vertices of each face equals $2+7+7=16$, and the number at the lower vertex is found to be $2$. What is the sum of the numbers written at all the vertices of the tetrahedron? (Note: original multiple-choice options are not reproduced in the source gabarito.)
+> O sólido ao lado tem seis faces triangulares e um número escrito em cada vértice, dois dos quais mostrados na figura (os números $2$ e $7$). A soma dos números escritos nos vértices de cada face é a mesma para todas as faces. Qual é a soma de todos os cinco números escritos nos vértices?
+>
+> (A) $11$ \\quad (B) $20$ \\quad (C) $25$ \\quad (D) $28$ \\quad (E) $33$
 
 ![[src_obm_2016_n2_f1__Q01.png]]
 
@@ -28,19 +30,19 @@ level: OBM Nível 2
 **Risposta:** C
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
 
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Somma dei numeri nei vertici di un tetraedro, data la somma delle facce con 2 e 7*
+*Somma dei cinque numeri sui vertici, con 2 e 7 nella figura*
 
-> I numeri sono scritti sui vertici di un tetraedro. È dato che su alcuni spigoli/facce compaiono i numeri $2$ e $7$ (come mostrato nella figura), e che le facce che contengono il numero $2$ soddisfano $2+x+7=2+7+y=x+2+7$, il che implica $x=y=7$; pertanto la somma dei numeri ai vertici di ciascuna faccia è uguale a $2+7+7=16$, e si trova che il numero al vertice inferiore è $2$. Qual è la somma dei numeri scritti su tutti i vertici del tetraedro? (Nota: le opzioni originali a scelta multipla non sono riprodotte nel gabarito sorgente.)
+> Il solido a fianco ha sei facce triangolari e un numero su ogni vertice; nella figura si vedono $2$ e $7$. La somma dei numeri sui vertici di ogni faccia è la stessa per tutte le facce. Qual è la somma di tutti e cinque i numeri sui vertici?
+>
+> (A) $11$ \\quad (B) $20$ \\quad (C) $25$ \\quad (D) $28$ \\quad (E) $33$
 
 ![[src_obm_2016_n2_f1__Q01.png]]
 
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_solida|Geometria solida]], [[topic_algebra|Algebra]]
@@ -49,15 +51,34 @@ level: OBM Nível 2
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Geometria]], [[Algebra e Analisi]]
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Sum of the five vertex numbers, with 2 and 7 in the figure*
+
+> The solid beside has six triangular faces and a number at each vertex; the figure shows $2$ and $7$. The sum of the numbers on the vertices of each face is the same for every face. What is the sum of all five numbers on the vertices?
+>
+> (A) $11$ \\quad (B) $20$ \\quad (C) $25$ \\quad (D) $28$ \\quad (E) $33$
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_solida|Geometria solida]], [[topic_algebra|Algebra]]
+**Metodo:** [[method_casework|Casework]]
+**Abilita:** [[skill_lettura_attenta|Lettura attenta]], [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
+**Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Geometria|Geometry]], [[Algebra e Analisi|Algebra and analysis]]
+**Risposta:** C
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
+
+
 
 <span class="atom-split" id="q02" data-atom="q02" data-title="Quesito 2" data-tags="topic_algebra,topic_aritmetica,skill_modellizzazione"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Position of Josias in a line given people before and after*
+*Lugar de Josias numa maratona de 2016 participantes*
 
-> Let $x$ be the position of Josias in a line. Then $x-1$ people arrived before him and $2016-x$ people arrived after him. Determine $x$. (Note: original multiple-choice options are not reproduced in the source gabarito.)
+> Numa maratona com 2016 participantes, o número de corredores que chegaram antes de Josias foi igual a um quarto do número de corredores que chegaram depois de Josias. Em que lugar chegou Josias?
+>
+> (A) $402º$ \\quad (B) $403º$ \\quad (C) $404º$ \\quad (D) $1007º$ \\quad (E) $1008º$
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Abilita:** [[skill_modellizzazione|Modellizzazione]]
@@ -65,17 +86,17 @@ level: OBM Nível 2
 **Risposta:** C
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
 
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Posizione di Josias in una riga, con le persone che lo precedono e lo seguono*
+*Posto di Josias in una maratona di 2016 partecipanti*
 
-> Sia $x$ la posizione di Josias in una fila. Allora $x-1$ persone sono arrivate prima di lui e $2016-x$ persone sono arrivate dopo di lui. Determinare $x$. (Nota: le opzioni originali a scelta multipla non sono riprodotte nel gabarito sorgente.)
+> In una maratona con 2016 partecipanti, il numero di corridori arrivati prima di Josias era uguale a un quarto di quelli arrivati dopo di lui. In che posto è arrivato Josias?
+>
+> (A) $402º$ \\quad (B) $403º$ \\quad (C) $404º$ \\quad (D) $1007º$ \\quad (E) $1008º$
 
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Abilita:** [[skill_modellizzazione|Modellizzazione]]
@@ -83,14 +104,33 @@ level: OBM Nível 2
 
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Josias's place in a marathon of 2016 runners*
+
+> In a marathon with 2016 runners, the number who finished before Josias equalled one quarter of the number who finished after him. In which place did Josias finish?
+>
+> (A) $402$th \\quad (B) $403$th \\quad (C) $404$th \\quad (D) $1007$th \\quad (E) $1008$th
+
+**Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
+**Abilita:** [[skill_modellizzazione|Modellizzazione]]
+**Area:** [[Algebra e Analisi]], [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** C
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
+
+
+
 <span class="atom-split" id="q03" data-atom="q03" data-title="Quesito 3" data-tags="topic_combinatoria,topic_aritmetica,method_conteggio,skill_conteggio_sistematico"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Households not receiving a newspaper, two-digit odd-digit codes*
+*Máximo de casas com dois algarismos ímpares que não receberam jornal*
 
-> There are $5$ odd digits: $1$, $3$, $5$, $7$, $9$. Therefore there are $5\cdot 5=25$ two-digit numbers using only these digits. Consequently at most $25-18=7$ households did not receive the newspaper. How many households did not receive the newspaper? (Note: original multiple-choice options are not reproduced in the source gabarito.)
+> Jaci entrega jornais numa rua na qual os números das casas têm exatamente dois algarismos, sendo todos eles ímpares, como por exemplo, o número 37. No domingo passado ela entregou jornais em 18 casas. No máximo, quantas casas não receberam o jornal?
+>
+> (A) $1$ \\quad (B) $3$ \\quad (C) $5$ \\quad (D) $7$ \\quad (E) $9$
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -99,17 +139,17 @@ level: OBM Nível 2
 **Risposta:** D
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
 
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Unità familiari che non ricevono un giornale, codici a due cifre con cifra dispari*
+*Massimo di case con due cifre dispari rimaste senza giornale*
 
-> Ci sono $5$ cifre dispari: $1$, $3$, $5$, $7$, $9$. Pertanto, ci sono $5\cdot 5=25$ numeri di due cifre che utilizzano solo queste cifre. Di conseguenza, al massimo $25-18=7$ nuclei familiari non hanno ricevuto il giornale. Quanti nuclei familiari non hanno ricevuto il giornale? (Nota: le opzioni originali a scelta multipla non sono riprodotte nel gabarito sorgente.)
+> Jaci consegna giornali in una via in cui i numeri delle case hanno esattamente due cifre, tutte dispari, per esempio il 37. Domenica scorsa ha consegnato i giornali in 18 case. Al massimo, quante case non hanno ricevuto il giornale?
+>
+> (A) $1$ \\quad (B) $3$ \\quad (C) $5$ \\quad (D) $7$ \\quad (E) $9$
 
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -118,14 +158,34 @@ level: OBM Nível 2
 
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Maximum of two-odd-digit houses that got no newspaper*
+
+> Jaci delivers newspapers on a street where house numbers have exactly two digits, all of them odd, for example 37. Last Sunday she delivered to 18 houses. At most, how many houses did not receive a newspaper?
+>
+> (A) $1$ \\quad (B) $3$ \\quad (C) $5$ \\quad (D) $7$ \\quad (E) $9$
+
+**Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
+**Metodo:** [[method_conteggio|Conteggio]]
+**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]]
+**Area:** [[Combinatoria, Logica e Probabilita]], [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** D
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
+
+
+
 <span class="atom-split" id="q04" data-atom="q04" data-title="Quesito 4" data-tags="topic_combinatoria,topic_logica,method_casework,skill_casework_accurato,skill_lettura_attenta"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Which letter can occupy the grey cell of a 3x3 grid of O, B, M*
+*Letra possível na casa cinzenta de um tabuleiro 3×3*
 
-> The grid is filled with the letters O, B, M (as shown). The following examples show that any one of the letters can occupy the grey cell. Which letter can be placed in the grey cell? (Note: original multiple-choice options are not reproduced in the source gabarito; the answer key indicates all three letters O, B and M are possible.)
+> Lena quer completar as casas do tabuleiro $3 \times 3$ ao lado, usando as mesmas letras já escritas, de modo que casas vizinhas (casas com um lado comum) não tenham a mesma letra. Que letra poderá ser escrita na casa cinzenta?
+>
+> (A) somente O \\quad (B) somente B \\quad (C) somente M \\quad (D) somente O ou M \\quad (E) qualquer uma
 
 ![[src_obm_2016_n2_f1__Q04.png]]
 
@@ -136,19 +196,19 @@ level: OBM Nível 2
 **Risposta:** E
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
 
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Quale lettera può occupare la cella grigia di una griglia 3x3 di O, B, M?*
+*Lettera possibile nella casella grigia di una griglia 3×3*
 
-> La griglia è riempita con le lettere O, B, M (come mostrato). Gli esempi seguenti dimostrano che una qualsiasi delle lettere può occupare la cella grigia. Quale lettera può essere inserita nella cella grigia? (Nota: le opzioni originali a scelta multipla non sono riprodotte nel gabarito di partenza; la chiave di risposta indica che tutte e tre le lettere, O, B e M, sono possibili.)
+> Lena vuole completare la griglia $3 \times 3$ a fianco, usando le lettere già scritte, in modo che caselle con un lato in comune non abbiano la stessa lettera. Quale lettera si può scrivere nella casella grigia?
+>
+> (A) soltanto O \\quad (B) soltanto B \\quad (C) soltanto M \\quad (D) soltanto O o M \\quad (E) una qualunque
 
 ![[src_obm_2016_n2_f1__Q04.png]]
 
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]]
@@ -157,14 +217,34 @@ level: OBM Nível 2
 
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Letter that may go in the grey cell of a 3×3 board*
+
+> Lena wants to fill the $3 \times 3$ board beside, using the letters already written, so that cells sharing a side do not have the same letter. Which letter may be written in the grey cell?
+>
+> (A) only O \\quad (B) only B \\quad (C) only M \\quad (D) only O or M \\quad (E) any of them
+
+**Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
+**Metodo:** [[method_casework|Casework]]
+**Abilita:** [[skill_casework_accurato|Casework accurato]], [[skill_lettura_attenta|Lettura attenta]]
+**Area:** [[Combinatoria, Logica e Probabilita]]
+**Risposta:** E
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
+
+
+
 <span class="atom-split" id="q05" data-atom="q05" data-title="Quesito 5" data-tags="topic_aritmetica,method_conteggio,skill_riconoscimento_pattern"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of equal candies divisible among groups of 2, 3 or 4*
+*Menor número de pedaços iguais de pizza para 2, 3 ou 5 filhos*
 
-> Since the candies are equal and can be divided into groups of $2$, $3$ or $4$ people, the number of candies must be a multiple of the least common multiple of $2$, $3$ and $4$, namely $12$. Among the options only one is a multiple of $12$ (with $30$ pieces such a division is verified to be possible). How many candies are there? (Note: original multiple-choice options are not reproduced in the source gabarito.)
+> Dona Maria fez uma grande pizza para seus filhos no Dia das Mães, mas não tinha certeza se a visitariam dois, três ou cinco filhos. Ela quer deixar a pizza dividida em pedaços iguais antes da chegada dos filhos e faz questão de que aqueles que vierem comam a mesma quantidade de pizza. Qual é o menor número de pedaços em que ela deve dividir a pizza?
+>
+> (A) $12$ \\quad (B) $18$ \\quad (C) $24$ \\quad (D) $30$ \\quad (E) $60$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -173,17 +253,17 @@ level: OBM Nível 2
 **Risposta:** D
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
 
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Numero di caramelle uguali divisibili tra gruppi di 2, 3 o 4*
+*Minimo numero di pezzi uguali di pizza per 2, 3 o 5 figli*
 
-> Poiché le caramelle sono tutte uguali e si possono dividere in gruppi di $2$, $3$ o $4$ persone, il numero di caramelle deve essere un multiplo del minimo comune multiplo di $2$, $3$ e $4$, cioè $12$. Tra le opzioni, solo una è un multiplo di $12$ (con $30$ pezzi, si è verificato che una tale divisione è possibile). Quante caramelle ci sono? (Nota: le opzioni originali a scelta multipla non sono riprodotte nel gabarito sorgente.)
+> Donna Maria ha preparato una pizza grande per i figli il giorno della festa della mamma, ma non era sicura se l'avrebbero visitata in due, in tre o in cinque. Vuole lasciare la pizza divisa in pezzi uguali prima del loro arrivo, e quelli che vengono devono mangiare la stessa quantità. Qual è il minimo numero di pezzi?
+>
+> (A) $12$ \\quad (B) $18$ \\quad (C) $24$ \\quad (D) $30$ \\quad (E) $60$
 
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -192,14 +272,34 @@ level: OBM Nível 2
 
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Least number of equal pizza pieces for 2, 3 or 5 children*
+
+> Dona Maria made a large pizza for her children on Mother's Day, but she was not sure whether two, three or five children would visit her. She wants the pizza cut into equal pieces before they arrive, and those who come must eat the same amount. What is the least number of pieces?
+>
+> (A) $12$ \\quad (B) $18$ \\quad (C) $24$ \\quad (D) $30$ \\quad (E) $60$
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
+**Metodo:** [[method_conteggio|Conteggio]]
+**Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
+**Area:** [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** D
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
+
+
+
 <span class="atom-split" id="q06" data-atom="q06" data-title="Quesito 6" data-tags="topic_algebra,method_fattorizzazione,skill_manipolazione_algebrica"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Evaluate (x^3-1)/(1+x^2+(x+1)^2) for x=2015*
+*Valor de (2015^3-1)/(1+2015^2+2016^2)*
 
-> Let $x=2015$. The given expression can be rewritten as $$\frac{x^3-1^3}{1^2+x^2+(x+1)^2}=\frac{(x-1)(x^2+x+1)}{2(x^2+x+1)}=\frac{x-1}{2}.$$ Thus the value sought is $\frac{2015-1}{2}=1007$. What is the value of the expression? (Note: original multiple-choice options are not reproduced in the source gabarito.)
+> Determine o valor da expressão $$\frac{2015^{3}-1^{3}}{1^{2}+2015^{2}+2016^{2}}.$$
+>
+> (A) $1006$ \\quad (B) $1007$ \\quad (C) $1008$ \\quad (D) $2014$ \\quad (E) $2015$
 
 **Topic:** [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]]
@@ -208,17 +308,17 @@ level: OBM Nível 2
 **Risposta:** B
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
 
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Evaluate (x^3-1)/(1+x^2+(x+1)^2) for x=2015*
+*Valore di (2015^3-1)/(1+2015^2+2016^2)*
 
-> Sia $x=2015$. The given expression can be rewritten as $$\frac{x^3-1^3}{1^2+x^2+(x+1)^2}=\frac{(x-1)(x^2+x+1)}{2(x^2+x+1)}=\frac{x-1}{2}.$$ Thus the value sought is $\frac{2015-1}{2}=1007$. What is the value of the expression? (Note: original multiple-choice options are not reproduced in the source gabarito.)
+> Determina il valore dell'espressione $$\frac{2015^{3}-1^{3}}{1^{2}+2015^{2}+2016^{2}}.$$
+>
+> (A) $1006$ \\quad (B) $1007$ \\quad (C) $1008$ \\quad (D) $2014$ \\quad (E) $2015$
 
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 **Topic:** [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]]
@@ -227,14 +327,34 @@ level: OBM Nível 2
 
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Value of (2015^3-1)/(1+2015^2+2016^2)*
+
+> Find the value of the expression $$\frac{2015^{3}-1^{3}}{1^{2}+2015^{2}+2016^{2}}.$$
+>
+> (A) $1006$ \\quad (B) $1007$ \\quad (C) $1008$ \\quad (D) $2014$ \\quad (E) $2015$
+
+**Topic:** [[topic_algebra|Algebra]]
+**Metodo:** [[method_fattorizzazione|Fattorizzazione]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]]
+**Area:** [[Algebra e Analisi]]
+**Risposta:** B
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
+
+
+
 <span class="atom-split" id="q07" data-atom="q07" data-title="Quesito 7" data-tags="topic_geometria_piana,method_disuguaglianze,skill_ragionamento_geometrico"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Which value cannot be the variable side of triangles ABC and ABD*
+*Quantos valores inteiros pode ter o lado AB*
 
-> By the triangle inequality applied to triangles $ABC$ and $ABD$, respectively, $x<4+3=7$ and $8+x>10$, that is $2<x<7$. In principle the possible values of $x$ are $3$, $4$, $5$ or $6$. By the converse of the triangle inequality, three positive numbers are side lengths of a triangle only if the largest is less than the sum of the other two; the four found values satisfy the conditions. Which value of $x$ is not admissible? (Note: original multiple-choice options are not reproduced in the source gabarito.)
+> Três medidas positivas são lados de um triângulo se qualquer uma delas é menor que a soma das outras duas. Na figura ao lado, os triângulos $ABC$ e $ABD$ possuem os três lados de comprimentos inteiros. Sabendo que $AC=3$, $BC=4$, $AD=8$ e $BD=10$, determine a quantidade de valores inteiros possíveis para a medida do lado $AB$.
+>
+> (A) $2$ \\quad (B) $3$ \\quad (C) $4$ \\quad (D) $5$ \\quad (E) $6$
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_disuguaglianze|Disuguaglianze]]
@@ -243,17 +363,17 @@ level: OBM Nível 2
 **Risposta:** C
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
 
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Quale valore non può essere il lato variabile dei triangoli ABC e ABD?*
+*Quanti valori interi può assumere il lato AB*
 
-> Per l'ineguaglianza triangolare applicata rispettivamente ai triangoli $ABC$ e $ABD$, $x<4+3=7$ e $8+x>10$, si ha $2<x<7$. In retta di principio, i valori possibili di $x$ sono $3$, $4$, $5$ oppure $6$. Per la reciproca dell'ineguaglianza triangolare, tre numeri positivi sono lunghezze dei lati di un triangolo solo se il più grande è minore della somma degli altri due; i quattro valori trovati soddisfano le condizioni. Quale valore di $x$ non è ammissibile? (Nota: le opzioni originali a scelta multipla non sono riprodotte nel gabarito sorgente.)
+> Tre misure positive sono lati di un triangolo se ciascuna è minore della somma delle altre due. Nella figura i triangoli $ABC$ e $ABD$ hanno i tre lati di lunghezza intera. Sapendo che $AC=3$, $BC=4$, $AD=8$ e $BD=10$, quanti valori interi può assumere la misura del lato $AB$?
+>
+> (A) $2$ \\quad (B) $3$ \\quad (C) $4$ \\quad (D) $5$ \\quad (E) $6$
 
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_disuguaglianze|Disuguaglianze]]
@@ -262,14 +382,38 @@ level: OBM Nível 2
 
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*How many integer values the side AB can take*
+
+> Three positive lengths are the sides of a triangle if each is less than the sum of the other two. In the figure, triangles $ABC$ and $ABD$ have integer side lengths. Given $AC=3$, $BC=4$, $AD=8$ and $BD=10$, how many integer values are possible for the length of $AB$?
+>
+> (A) $2$ \\quad (B) $3$ \\quad (C) $4$ \\quad (D) $5$ \\quad (E) $6$
+
+**Topic:** [[topic_geometria_piana|Geometria piana]]
+**Metodo:** [[method_disuguaglianze|Disuguaglianze]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
+**Area:** [[Geometria]]
+**Risposta:** C
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
+
+
+
 <span class="atom-split" id="q08" data-atom="q08" data-title="Quesito 8" data-tags="topic_aritmetica,topic_probabilita,method_conteggio,skill_lettura_attenta,skill_stima"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Which statement about average grades of two classes is true*
+*Qual afirmação sobre as médias das salas A e B é verdadeira*
 
-> The table shows the sum of the grades of the students of classes A and B on the Mathematics and Portuguese tests: Class A Mathematics $6\cdot 20=120$, Class B Mathematics $9\cdot 30=270$, Class A Portuguese $8\cdot 20=160$, Class B Portuguese $5\cdot 30=150$. Analysing the data shows items (a) and (b) are false; the joint Mathematics average of the two classes is $\frac{120+270}{50}$, so (c) is false; the averages of the two tests are $280/40=7$ and $420/60=7$, making (d) false; and (e) is true since the overall average is $$\frac{120+160+270+150}{20+20+30+30}=7.$$ Which statement is correct? (Note: original multiple-choice options are not reproduced in the source gabarito.)
+> Numa escola, 20 alunos da sala A e 30 alunos da sala B fizeram a mesma prova de Matemática e a mesma de Português. As médias das notas obtidas nessas provas encontram-se no gráfico ao lado. Qual das afirmações a seguir é verdadeira?
+>
+> (A) A média de Português dos alunos da sala A é maior do que a média de Matemática dos alunos da sala B.
+> (B) A média de Português é maior do que a média de Matemática em ambas as salas.
+> (C) A média de Matemática dos alunos das duas salas juntas é menor do que $7{,}5$.
+> (D) A média das notas das duas provas na sala A é menor do que a da sala B.
+> (E) A média geral das notas de todos os alunos nas duas matérias é $7$.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_probabilita|Probability and statistics]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -278,17 +422,21 @@ level: OBM Nível 2
 **Risposta:** E
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
 
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Which of the statements about the average grades of two classes is true?*
+*Quale affermazione sulle medie delle classi A e B è vera*
 
-> The table shows the sum of the grades of the students of classes A and B on the Mathematics and Portuguese tests: Class A Mathematics $6\cdot 20=120$, Class B Mathematics $9\cdot 30=270$, Class A Portuguese $8\cdot 20=160$, Class B Portuguese $5\cdot 30=150$. Analysing the data shows items (a) and (b) are false; the joint Mathematics average of the two classes is $\frac{120+270}{50}$, so (c) is false; the averages of the two tests are $280/40=7$ and $420/60=7$, making (d) false; and (e) is true since the overall average is $$\frac{120+160+270+150}{20+20+30+30}=7.$$ Which statement is correct? (Note: original multiple-choice options are not reproduced in the source gabarito.)
+> In una scuola, 20 alunni della classe A e 30 della classe B hanno fatto la stessa prova di matematica e la stessa di portoghese. Le medie sono nel grafico a fianco. Quale affermazione è vera?
+>
+> (A) La media di portoghese della classe A è maggiore della media di matematica della classe B.
+> (B) La media di portoghese è maggiore della media di matematica in entrambe le classi.
+> (C) La media di matematica delle due classi insieme è minore di $7{,}5$.
+> (D) La media delle due prove nella classe A è minore di quella della classe B.
+> (E) La media generale di tutti gli alunni nelle due materie è $7$.
 
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_probabilita|Probabilita e statistica]]
@@ -297,15 +445,38 @@ level: OBM Nível 2
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Which statement about the averages of classes A and B is true*
+
+> At a school, 20 pupils in class A and 30 in class B took the same Mathematics test and the same Portuguese test. The averages are in the graph beside. Which statement is true?
+>
+> (A) The Portuguese average of class A is greater than the Mathematics average of class B.
+> (B) The Portuguese average is greater than the Mathematics average in both classes.
+> (C) The Mathematics average of the two classes together is less than $7{,}5$.
+> (D) The average of the two tests in class A is less than that in class B.
+> (E) The overall average of all pupils in the two subjects is $7$.
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_probabilita|Probability and statistics]]
+**Metodo:** [[method_conteggio|Conteggio]]
+**Abilita:** [[skill_lettura_attenta|Lettura attenta]], [[skill_stima|Stima]]
+**Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+**Risposta:** E
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
+
+
 
 <span class="atom-split" id="q09" data-atom="q09" data-title="Quesito 9" data-tags="topic_geometria_piana,method_simmetria,skill_ragionamento_geometrico"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Inscribed angle ECF with parallel chords CD and AB, arc CA=44 degrees*
+*Medida do ângulo x, com BC diâmetro e ângulo ABC de 22 graus*
 
-> Since arc $CA$ measures $44^\circ$ and $CD$ and $AB$ are parallel, the arcs $DB$, $CE$ and $FD$ are congruent and also measure $44^\circ$. Since $CB$ is a diameter, arc $EF$ measures $180^\circ-44^\circ-44^\circ=48^\circ$. Finally $\angle ECF$ is the inscribed angle determined by arc $EF$, so its value is $48^\circ/2=24^\circ$. What is the value of $\angle ECF$? (Note: original multiple-choice options are not reproduced in the source gabarito.)
+> Na figura ao lado, os pontos $A$, $B$, $C$, $D$, $E$ e $F$ estão sobre uma circunferência de centro $O$, com $AB$, $CD$ e $EF$ paralelos entre si e o segmento $BC$ paralelo ao segmento $DE$. Sabendo que o segmento $BC$ é diâmetro e que o ângulo $\angle ABC$ mede $22^{\circ}$, determine a medida do ângulo $\angle ECF$, representado na figura pela letra $x$.
+>
+> (A) $20^{\circ}$ \\quad (B) $22^{\circ}$ \\quad (C) $24^{\circ}$ \\quad (D) $26^{\circ}$ \\quad (E) $28^{\circ}$
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -314,17 +485,17 @@ level: OBM Nível 2
 **Risposta:** C
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
 
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Angolo al centro ECF con corde parallele CD e AB, arco CA=\1°*
+*Misura dell'angolo x, con BC diametro e angolo ABC di 22 gradi*
 
-> Poiché l'arco $CA$ misura $44^\circ$ e $CD$ e $AB$ sono paralleli, gli archi $DB$, $CE$ e $FD$ sono congruenti e misurano anch'essi $44^\circ$. Poiché $CB$ è un diametro, l'arco $EF$ misura $180^\circ-44^\circ-44^\circ=48^\circ$. Infine, $\angle ECF$ è l'angolo inscritto determinato dall'arco $EF$, quindi il suo valore è $48^\circ/2=24^\circ$. Qual è il valore di $\angle ECF$? (Nota: le opzioni originali a scelta multipla non sono riprodotte nel gabarito sorgente.)
+> Nella figura i punti $A$, $B$, $C$, $D$, $E$ e $F$ stanno su una circonferenza di centro $O$. I segmenti $AB$, $CD$ e $EF$ sono paralleli, e $BC$ è parallelo a $DE$. Il segmento $BC$ è un diametro e $\angle ABC=22^{\circ}$. Determina la misura di $\angle ECF$, indicato nella figura con $x$.
+>
+> (A) $20^{\circ}$ \\quad (B) $22^{\circ}$ \\quad (C) $24^{\circ}$ \\quad (D) $26^{\circ}$ \\quad (E) $28^{\circ}$
 
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -333,15 +504,34 @@ level: OBM Nível 2
 **Area:** [[Geometria]]
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Measure of angle x, with BC a diameter and angle ABC equal to 22 degrees*
+
+> In the figure, the points $A$, $B$, $C$, $D$, $E$ and $F$ lie on a circle with centre $O$. The segments $AB$, $CD$ and $EF$ are parallel, and $BC$ is parallel to $DE$. The segment $BC$ is a diameter and $\angle ABC=22^{\circ}$. Find the measure of $\angle ECF$, marked $x$ in the figure.
+>
+> (A) $20^{\circ}$ \\quad (B) $22^{\circ}$ \\quad (C) $24^{\circ}$ \\quad (D) $26^{\circ}$ \\quad (E) $28^{\circ}$
+
+**Topic:** [[topic_geometria_piana|Geometria piana]]
+**Metodo:** [[method_simmetria|Using symmetry]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
+**Area:** [[Geometria|Geometry]]
+**Risposta:** C
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
+
+
 
 <span class="atom-split" id="q10" data-atom="q10" data-title="Quesito 10" data-tags="topic_aritmetica,method_fattorizzazione,skill_riconoscimento_pattern"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest n with n! a multiple of 2016*
+*Menor inteiro positivo n tal que n! é múltiplo de 2016*
 
-> Factoring $2016$ into primes gives $2016=2^5\cdot 3^2\cdot 7$. Thus $n!$ must contain at least these prime powers as divisors. For the factor $7$ to appear we need $n\ge 7$; from $7!=5040$ the next candidate is $8!=40320=20\cdot 2016$. Therefore the smallest value is $n=8$. What is the smallest $n$ such that $n!$ is a multiple of $2016$? (Note: original multiple-choice options are not reproduced in the source gabarito.)
+> Determine o menor inteiro positivo $n$ tal que $n!$ é múltiplo de $2016$.
+>
+> (A) $7$ \\quad (B) $8$ \\quad (C) $9$ \\quad (D) $10$ \\quad (E) $2016$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]]
@@ -350,17 +540,17 @@ level: OBM Nível 2
 **Risposta:** B
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
 
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Il più piccolo n tale che n! sia un multiplo di 2016*
+*Minimo intero positivo n tale che n! è multiplo di 2016*
 
-> La scomposizione in fattori primi di $2016$ dà $2016=2^5\cdot 3^2\cdot 7$. Pertanto, $n!$ deve contenere almeno queste potenze di numeri primi come divisori. Affinché compaia il fattore $7$, abbiamo bisogno di $n\ge 7$; a partire da $7!=5040$, il candidato successivo è $8!=40320=20\cdot 2016$. Quindi il valore minimo è $n=8$. Qual è il più piccolo $n$ tale che $n!$ sia un multiplo di $2016$? (Nota: le opzioni originali a scelta multipla non sono riprodotte nel gabarito sorgente.)
+> Determina il minimo intero positivo $n$ tale che $n!$ è multiplo di $2016$.
+>
+> (A) $7$ \\quad (B) $8$ \\quad (C) $9$ \\quad (D) $10$ \\quad (E) $2016$
 
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]]
@@ -369,14 +559,34 @@ level: OBM Nível 2
 
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Least positive integer n such that n! is a multiple of 2016*
+
+> Find the least positive integer $n$ such that $n!$ is a multiple of $2016$.
+>
+> (A) $7$ \\quad (B) $8$ \\quad (C) $9$ \\quad (D) $10$ \\quad (E) $2016$
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
+**Metodo:** [[method_fattorizzazione|Fattorizzazione]]
+**Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
+**Area:** [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** B
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
+
+
+
 <span class="atom-split" id="q11" data-atom="q11" data-title="Quesito 11" data-tags="topic_geometria_analitica,topic_combinatoria,method_coordinate,skill_astrazione,skill_ragionamento_geometrico,skill_modellizzazione"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum video-game distance from centre to a corner of the screen*
+*Maior distância de videogame numa tela de medidas 3 e 4*
 
-> Divide the video-game screen into four equal rectangles $A$, $B$, $C$, $D$, and consider the rectangle $R$ formed by the centres of these four rectangles. The video-game distance is always less than or equal to the usual Euclidean distance on the screen, and swapping the positions of two of these rectangles sharing a common side does not change the video-game distance between the others (a rotated figure keeps its Euclidean distance). One can suppose there are two points whose distance equals the diagonal of a video-game rectangle. Since the largest distance in $R$ is its diagonal, measuring $\frac{\sqrt{2^2+4^2}}{2}=2.5$, no minimal video-game distance exceeds $2.5$; moreover the video-game distance between the centre of the screen and any corner is $2.5$. What is this distance? (Note: original multiple-choice options are not reproduced in the source gabarito.)
+> Em um jogo de videogame, um personagem, o OBMario, se desloca em uma tela de medidas $3$ e $4$; quando ele chega no limite da tela, ele reaparece no lado oposto (se sai pela esquerda, volta à direita, à mesma altura, e vice-versa; se sai por cima, volta por baixo, à mesma distância do lado esquerdo da tela, e vice-versa). Chamamos o menor trajeto de OBMario entre dois pontos de distância de videogame. Qual é a maior distância de videogame possível entre dois pontos da tela?
+>
+> (A) $2$ \\quad (B) $2{,}5$ \\quad (C) $3$ \\quad (D) $4$ \\quad (E) $5$
 
 ![[src_obm_2016_n2_f1__Q11.png]]
 
@@ -387,19 +597,19 @@ level: OBM Nível 2
 **Risposta:** B
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
 
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Distanza massima, nel videogioco, dal centro a un angolo dello schermo*
+*Massima distanza da videogioco su uno schermo di misure 3 e 4*
 
-> Dividi lo schermo del videogioco in quattro rettangoli uguali $A$, $B$, $C$, $D$, e considera il rettangolo $R$ formato dai centri di questi quattro rettangoli. La distanza del videogioco è sempre minore o uguale alla consueta distanza euclidea sullo schermo, e lo scambio delle posizioni di due di questi rettangoli che condividono un lato comune non modifica la distanza del videogioco tra gli altri (una figura ruotata conserva la propria distanza euclidea). Si può supporre che esistano due punti la cui distanza sia uguale alla diagonale di un rettangolo del videogioco. Poiché la distanza massima in $R$ è la sua diagonale, di misura $\frac{\sqrt{2^2+4^2}}{2}=2.5$, nessuna distanza del videogioco minima supera $2.5$; inoltre, la distanza del videogioco tra il centro dello schermo e qualsiasi angolo è $2.5$. Qual è questa distanza? (Nota: le opzioni originali a scelta multipla non sono riprodotte nel gabarito sorgente.)
+> In un videogioco un personaggio, OBMario, si muove su uno schermo di misure $3$ e $4$. Quando arriva al bordo, ricompare dal lato opposto (se esce a sinistra, rientra a destra alla stessa altezza, e viceversa; se esce in alto, rientra in basso alla stessa distanza dal bordo sinistro, e viceversa). La distanza da videogioco fra due punti è il suo percorso minimo. Qual è la massima distanza da videogioco possibile fra due punti dello schermo?
+>
+> (A) $2$ \\quad (B) $2{,}5$ \\quad (C) $3$ \\quad (D) $4$ \\quad (E) $5$
 
 ![[src_obm_2016_n2_f1__Q11.png]]
 
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_combinatoria|Combinatoria]]
@@ -408,15 +618,34 @@ level: OBM Nível 2
 **Area:** [[Geometria]], [[Combinatoria, Logica e Probabilita]]
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Greatest video-game distance on a screen of size 3 by 4*
+
+> In a video game, a character, OBMario, moves on a screen of size $3$ by $4$. When he reaches the edge, he reappears on the opposite side (leaving on the left, he returns on the right at the same height, and conversely; leaving at the top, he returns at the bottom at the same distance from the left edge, and conversely). The video-game distance between two points is his shortest path. What is the greatest possible video-game distance between two points of the screen?
+>
+> (A) $2$ \\quad (B) $2{,}5$ \\quad (C) $3$ \\quad (D) $4$ \\quad (E) $5$
+
+**Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_combinatoria|Combinatoria]]
+**Metodo:** [[method_coordinate|Coordinate]]
+**Abilita:** [[skill_astrazione|Astrazione]], [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_modellizzazione|Modelling / translating the text]]
+**Area:** [[Geometria|Geometry]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+**Risposta:** B
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
+
+
 
 <span class="atom-split" id="q12" data-atom="q12" data-title="Quesito 12" data-tags="topic_aritmetica,method_congruenze,method_casework,skill_manipolazione_algebrica,skill_casework_accurato"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Digits a, b so that ab2016 is divisible by 11 (and 9)*
+*Dígito a do número ab2016, múltiplo de 99*
 
-> By the divisibility criterion for $11$, for $\overline{ab2016}$ to be divisible by $11$ we need $11\mid (a+2+1)-(b+0+6)=a-b-3$. Also, since the number has many digits, $9\mid a+b+2+0+1+6=a+b+9$. As $a+b\le 18$, the possibilities are $a+b=9$ or $a+b=18$, leading to $a-b=3$. Determine the digits $a$ and $b$. (Note: original multiple-choice options are not reproduced in the source gabarito; the answer key gives $(a,b)=(6,3)$.)
+> O número de seis dígitos $ab2016$ é múltiplo de $99$. Determine o valor do dígito $a$.
+>
+> (A) $2$ \\quad (B) $3$ \\quad (C) $6$ \\quad (D) $8$ \\quad (E) $9$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_congruenze|Congruenze]], [[method_casework|Case analysis]]
@@ -425,17 +654,17 @@ level: OBM Nível 2
 **Risposta:** C
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
 
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Trovare le cifre a, b tali che ab2016 sia divisibile per 11 (e per 9)*
+*Cifra a del numero ab2016, multiplo di 99*
 
-> Secondo il criterio di divisibilità per $11$, affinché $\overline{ab2016}$ sia divisibile per $11$, occorre $11\mid (a+2+1)-(b+0+6)=a-b-3$. Inoltre, poiché il numero ha molte cifre, $9\mid a+b+2+0+1+6=a+b+9$. Dato che $a+b\le 18$, le possibilità sono $a+b=9$ o $a+b=18$, il che porta a $a-b=3$. Determinare le cifre $a$ e $b$. (Nota: le opzioni originali a scelta multipla non sono riprodotte nel gabarito sorgente; la chiave di risposta fornisce $(a,b)=(6,3)$.)
+> Il numero di sei cifre $ab2016$ è multiplo di $99$. Determina la cifra $a$.
+>
+> (A) $2$ \\quad (B) $3$ \\quad (C) $6$ \\quad (D) $8$ \\quad (E) $9$
 
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -444,15 +673,34 @@ level: OBM Nível 2
 **Area:** [[Aritmetica e Teoria dei Numeri]]
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Digit a of the number ab2016, a multiple of 99*
+
+> The six-digit number $ab2016$ is a multiple of $99$. Find the digit $a$.
+>
+> (A) $2$ \\quad (B) $3$ \\quad (C) $6$ \\quad (D) $8$ \\quad (E) $9$
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
+**Metodo:** [[method_congruenze|Congruenze]], [[method_casework|Case analysis]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_casework_accurato|Careful case analysis]]
+**Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Risposta:** C
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
+
+
 
 <span class="atom-split" id="q13" data-atom="q13" data-title="Quesito 13" data-tags="topic_geometria_piana,method_simmetria,skill_ragionamento_geometrico"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Find x via congruent triangles BAD, EAC and Pythagoras*
+*Medida do ângulo DAE no triângulo 3-4-5*
 
-> Let $p$ and $q$ be the measures of angles $\angle BAD$ and $\angle EAC$ respectively. Since $BA=DE$, $\angle ABE=\angle BAE=p$; analogously since $AC=DC$, $\angle DAC=\angle ADC=x+q$. By the converse of the Pythagorean Theorem, since $BC^2=AB^2+AC^2$, one gets $p+q+x=90^\circ$. Analysing the angle sum of triangle $DAE$, $180^\circ=(p+x)+(q+x)=90^\circ+2x$, so $x=45^\circ$. What is the value of $x$? (Note: original multiple-choice options are not reproduced in the source gabarito.)
+> Considere o triângulo $ABC$ a seguir tal que $AB=3$, $AC=4$ e $BC=5$. Sobre o lado $BC$, são marcados os pontos $D$ e $E$ de modo que $BD=1$, $DE=2$ e $EC=2$. Determine a medida do ângulo $\angle DAE$.
+>
+> (A) $30^{\circ}$ \\quad (B) $35^{\circ}$ \\quad (C) $40^{\circ}$ \\quad (D) $45^{\circ}$ \\quad (E) $50^{\circ}$
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -461,17 +709,17 @@ level: OBM Nível 2
 **Risposta:** D
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
 
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Trovare x tramite i triangoli congruenti BAD, EAC e il teorema di Pitagora*
+*Misura dell'angolo DAE nel triangolo 3-4-5*
 
-> Siano $p$ e $q$ le misure degli angoli $\angle BAD$ e $\angle EAC$ rispettivamente. Poiché $BA=DE$, $\angle ABE=\angle BAE=p$; analogamente, poiché $AC=DC$, $\angle DAC=\angle ADC=x+q$. Per il teorema inverso di Pitagora, poiché $BC^2=AB^2+AC^2$, si ottiene $p+q+x=90^\circ$. Analizzando la somma degli angoli del triangolo $DAE$, $180^\circ=(p+x)+(q+x)=90^\circ+2x$, quindi $x=45^\circ$. Qual è il valore di $x$? (Nota: le opzioni originali a scelta multipla non sono riprodotte nel gabarito sorgente.)
+> Considera il triangolo $ABC$ con $AB=3$, $AC=4$ e $BC=5$. Sul lato $BC$ sono segnati i punti $D$ ed $E$ in modo che $BD=1$, $DE=2$ e $EC=2$. Determina la misura dell'angolo $\angle DAE$.
+>
+> (A) $30^{\circ}$ \\quad (B) $35^{\circ}$ \\quad (C) $40^{\circ}$ \\quad (D) $45^{\circ}$ \\quad (E) $50^{\circ}$
 
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -480,15 +728,34 @@ level: OBM Nível 2
 **Area:** [[Geometria]]
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Measure of angle DAE in the 3-4-5 triangle*
+
+> Consider the triangle $ABC$ with $AB=3$, $AC=4$ and $BC=5$. On the side $BC$ the points $D$ and $E$ are marked so that $BD=1$, $DE=2$ and $EC=2$. Find the measure of $\angle DAE$.
+>
+> (A) $30^{\circ}$ \\quad (B) $35^{\circ}$ \\quad (C) $40^{\circ}$ \\quad (D) $45^{\circ}$ \\quad (E) $50^{\circ}$
+
+**Topic:** [[topic_geometria_piana|Geometria piana]]
+**Metodo:** [[method_simmetria|Using symmetry]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
+**Area:** [[Geometria|Geometry]]
+**Risposta:** D
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
+
+
 
 <span class="atom-split" id="q14" data-atom="q14" data-title="Quesito 14" data-tags="topic_logica,method_invarianti,skill_ragionamento_geometrico,skill_lettura_attenta,skill_riconoscimento_pattern"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of liars among 2016 people each speaking about the next*
+*Quantas pessoas mentirosas há numa fila de 2016*
 
-> The first person to answer cannot be telling the truth, since then the next behind would also be telling the truth, and so on, making everyone truthful, a contradiction. A truthful person makes the next a liar, and a liar makes the next truthful, so honest and lying people alternate. Thus there are $2016/2=1008$ liars. How many of the people are lying? (Note: original multiple-choice options are not reproduced in the source gabarito.)
+> Num país imaginário, vivem somente duas espécies de pessoas: os honestos, que sempre dizem a verdade e os mentirosos, que só dizem mentira. Numa fila de 2016 pessoas da ilha, o primeiro da fila diz que todos atrás dele são mentirosos e todas as demais pessoas da fila dizem que quem está à sua frente é mentiroso. Quantas pessoas mentirosas estão nessa fila?
+>
+> (A) nenhuma \\quad (B) $1007$ \\quad (C) $1008$ \\quad (D) $2015$ \\quad (E) todas
 
 **Topic:** [[topic_logica|Logica]]
 **Metodo:** [[method_invarianti|Invarianti]]
@@ -497,17 +764,17 @@ level: OBM Nível 2
 **Risposta:** E
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
 
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Numero di bugiardi tra 2016 persone, ciascuna delle quali parla di quella successiva*
+*Quante persone bugiarde ci sono in una fila di 2016*
 
-> La prima persona a rispondere non può dire la verità, poiché in tal caso anche la persona successiva direbbe la verità, e così via, il che renderebbe tutti veritieri, il che è una contraddizione. Una persona veritiera rende bugiarda la persona successiva, e un bugiardo rende veritiera la persona successiva, perciò le persone oneste e quelle bugiarde si alternano. Dunque ci sono $2016/2=1008$ bugiardi. Quante delle persone mentono? (Nota: nelle risposte ufficiali non sono riprodotte le opzioni originali a scelta multipla.)
+> In un paese immaginario vivono soltanto gli onesti, che dicono sempre la verità, e i bugiardi, che dicono solo bugie. In una fila di 2016 persone, il primo dice che tutti quelli dietro di lui sono bugiardi, e ogni altra persona dice che chi le sta davanti è bugiardo. Quante persone bugiarde ci sono in quella fila?
+>
+> (A) nessuna \\quad (B) $1007$ \\quad (C) $1008$ \\quad (D) $2015$ \\quad (E) tutte
 
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 
 **Topic:** [[topic_logica|Logica]]
@@ -516,15 +783,34 @@ level: OBM Nível 2
 **Area:** [[Combinatoria, Logica e Probabilita]]
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*How many liars are in a queue of 2016 people*
+
+> In an imaginary country there are only honest people, who always tell the truth, and liars, who only lie. In a queue of 2016 people, the first says that everyone behind him is a liar, and every other person says that the person in front is a liar. How many liars are in the queue?
+>
+> (A) none \\quad (B) $1007$ \\quad (C) $1008$ \\quad (D) $2015$ \\quad (E) all of them
+
+**Topic:** [[topic_logica|Logica]]
+**Metodo:** [[method_invarianti|Invarianti]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Careful reading of the text]], [[skill_riconoscimento_pattern|Pattern recognition]]
+**Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+**Risposta:** E
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
+
+
 
 <span class="atom-split" id="q15" data-atom="q15" data-title="Quesito 15" data-tags="topic_aritmetica,topic_algebra,method_ricorsione,skill_modellizzazione,skill_manipolazione_algebrica"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Extra meetings of the hands of Esmeralda's clock vs a normal clock*
+*Relação entre as sobreposições dos ponteiros do relógio normal e do de Esmeralda*
 
-> The point where the hands of a clock meet rotates faster than the hour hand. For Esmeralda's clock, where the hour hand makes a complete turn faster, the encounters occur at instants corresponding to hour-hand displacements of sizes $\tfrac{l}{13},\tfrac{2l}{13},\dots,\tfrac{12l}{13}$. For a normal clock the next encounter occurs when $12k-k=l$, i.e. $k=\tfrac{l}{11}$, giving encounters at $\tfrac{l}{11},\tfrac{2l}{11},\dots,\tfrac{10l}{11}$. Thus in $12$ hours there are $2$ more encounters in Esmeralda's clock than in a normal one, and over a full day $y=x+4$. Determine the relation between the numbers of encounters. (Note: original multiple-choice options are not reproduced in the source gabarito.)
+> O relógio de ponteiros de Esmeralda está quebrado: o ponteiro dos minutos anda na velocidade correta, mas no sentido contrário; o ponteiro das horas funciona corretamente. Por exemplo, quando são 09h20 o relógio é mostrado na figura ao lado. O relógio de Esmeralda quebrou exatamente às 00h00 e, no intervalo de 00h00 às 23h59 de um mesmo dia, os ponteiros de um relógio normal se sobrepõem $x$ vezes. Se $y$ é o número de vezes que os ponteiros do relógio de Esmeralda se sobrepõem no intervalo das 00h00 às 23h59 de um mesmo dia, então:
+>
+> (A) $x=y$ \\quad (B) $x=y+2$ \\quad (C) $y=x+2$ \\quad (D) $y=x+4$ \\quad (E) $x=y+4$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_ricorsione|Ricorsione]]
@@ -533,17 +819,17 @@ level: OBM Nível 2
 **Risposta:** D
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
 
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Incontri aggiuntivi delle lancette dell'orologio di Esmeralda rispetto a un orologio normale*
+*Relazione fra le sovrapposizioni delle lancette di un orologio normale e di quello di Esmeralda*
 
-> Il punto in cui le lancette di un orologio si incontrano ruota più velocemente della lancetta delle ore. Per l'orologio di Esmeralda, in cui la lancetta delle ore compie una rotazione completa più rapidamente, gli incontri avvengono in istanti corrispondenti a spostamenti della lancetta delle ore di entità $\tfrac{l}{13},\tfrac{2l}{13},\dots,\tfrac{12l}{13}$. Per un orologio normale, il prossimo incontro avviene quando $12k-k=l$, cioè $k=\tfrac{l}{11}$, con incontri che si verificano in corrispondenza di $\tfrac{l}{11},\tfrac{2l}{11},\dots,\tfrac{10l}{11}$. Pertanto, in $12$ ore, nell'orologio di Esmeralda si verificano $2$ incontri in più rispetto a un orologio normale, e nell'arco di un'intera giornata $y=x+4$. Determinare la relazione tra i numeri di incontri. (Nota: le opzioni originali a scelta multipla non sono riprodotte nel gabarito sorgente.)
+> L'orologio a lancette di Esmeralda è rotto: la lancetta dei minuti va alla velocità giusta, ma in senso contrario; la lancetta delle ore funziona correttamente. Per esempio, alle 09:20 l'orologio appare come nella figura. Si è rotto esattamente alle 00:00. Fra le 00:00 e le 23:59 dello stesso giorno, le lancette di un orologio normale si sovrappongono $x$ volte. Se $y$ è il numero di sovrapposizioni delle lancette di Esmeralda in quell'intervallo, allora:
+>
+> (A) $x=y$ \\quad (B) $x=y+2$ \\quad (C) $y=x+2$ \\quad (D) $y=x+4$ \\quad (E) $x=y+4$
 
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
@@ -552,15 +838,34 @@ level: OBM Nível 2
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Relation between the overlaps of a normal clock and Esmeralda's clock*
+
+> Esmeralda's clock is broken: the minute hand moves at the correct speed, but backwards; the hour hand works correctly. For example, at 09:20 the clock looks as in the figure. It broke at exactly 00:00. Between 00:00 and 23:59 of the same day, the hands of a normal clock overlap $x$ times. If $y$ is the number of overlaps of Esmeralda's hands in that interval, then:
+>
+> (A) $x=y$ \\quad (B) $x=y+2$ \\quad (C) $y=x+2$ \\quad (D) $y=x+4$ \\quad (E) $x=y+4$
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
+**Metodo:** [[method_ricorsione|Ricorsione]]
+**Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
+**Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Algebra e Analisi|Algebra and analysis]]
+**Risposta:** D
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
+
+
 
 <span class="atom-split" id="q16" data-atom="q16" data-title="Quesito 16" data-tags="topic_geometria_piana,method_simmetria,skill_ragionamento_geometrico"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Angle x with a regular polygon and isosceles triangles LBC, CBI*
+*Medida do ângulo x entre octógono, pentágono e quadrado regulares*
 
-> The interior angle of any regular polygon with $n$ sides is $\frac{180^\circ(n-2)}{n}$. Consequently $\angle ABL=90^\circ$, $\angle LBC=135^\circ$, $\angle ABC=135^\circ$, $\angle CBI=27^\circ$. Since $LB=BC=BI$, the triangles $LBC$ and $CBI$ are isosceles with bases $LC$ and $CI$. Hence $$x=\angle LCB+\angle BCI=\frac{180^\circ-135^\circ}{2}+\frac{180^\circ-27^\circ}{2}=99^\circ.$$ What is the value of $x$? (Note: original multiple-choice options are not reproduced in the source gabarito.)
+> Na figura a seguir sabe-se que $ABCDEFGH$ é um octógono regular, $ABIJK$ é um pentágono regular e $ABLM$ é um quadrado. Determine a medida em graus do ângulo $\angle LCI$, denotado na figura pela letra $x$.
+>
+> (A) $81^{\circ}$ \\quad (B) $90^{\circ}$ \\quad (C) $92^{\circ}$ \\quad (D) $99^{\circ}$ \\quad (E) $102^{\circ}$
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -569,17 +874,17 @@ level: OBM Nível 2
 **Risposta:** D
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
 
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Angolo x con un poligono regolare e i triangoli isosceli LBC, CBI*
+*Misura dell'angolo x fra ottagono, pentagono e quadrato regolari*
 
-> The interior angle of any regular polygon with $n$ sides is $\frac{180^\circ(n-2)}{n}$. Consequently $\angle ABL=90^\circ$, $\angle LBC=135^\circ$, $\angle ABC=135^\circ$, $\angle CBI=27^\circ$. Since $LB=BC=BI$, the triangles $LBC$ and $CBI$ are isosceles with bases $LC$ and $CI$. dunque $$x=\angle LCB+\angle BCI=\frac{180^\circ-135^\circ}{2}+\frac{180^\circ-27^\circ}{2}=99^\circ.$$ What is the value of $x$? (Note: original multiple-choice options are not reproduced in the source gabarito.)
+> Nella figura $ABCDEFGH$ è un ottagono regolare, $ABIJK$ è un pentagono regolare e $ABLM$ è un quadrato. Determina la misura in gradi dell'angolo $\angle LCI$, indicato nella figura con $x$.
+>
+> (A) $81^{\circ}$ \\quad (B) $90^{\circ}$ \\quad (C) $92^{\circ}$ \\quad (D) $99^{\circ}$ \\quad (E) $102^{\circ}$
 
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -588,15 +893,34 @@ level: OBM Nível 2
 **Area:** [[Geometria]]
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Measure of angle x formed by a regular octagon, pentagon and square*
+
+> In the figure, $ABCDEFGH$ is a regular octagon, $ABIJK$ is a regular pentagon and $ABLM$ is a square. Find the degree measure of $\angle LCI$, marked $x$ in the figure.
+>
+> (A) $81^{\circ}$ \\quad (B) $90^{\circ}$ \\quad (C) $92^{\circ}$ \\quad (D) $99^{\circ}$ \\quad (E) $102^{\circ}$
+
+**Topic:** [[topic_geometria_piana|Geometria piana]]
+**Metodo:** [[method_simmetria|Using symmetry]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
+**Area:** [[Geometria|Geometry]]
+**Risposta:** D
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
+
+
 
 <span class="atom-split" id="q17" data-atom="q17" data-title="Quesito 17" data-tags="topic_combinatoria,topic_aritmetica,method_conteggio,method_fattorizzazione,method_casework,skill_conteggio_sistematico"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum merge operations to equalize piles 1,2,...,9,11 summing to 56*
+*Mínimo de junções de pilhas de pedras para igualar as quantidades*
 
-> The total sum of the stones is $1+2+3+\dots+9+11=56$. For the piles to have a common value $k$, this must divide $56$; and since some piles already have $11$ stones, each final pile has at least $11$, so the possible values are $14$, $28$ or $56$. Obtaining piles of $28$ takes two operations, piles of $56$ fewer, and piles of $14$ take $6$ operations, which can be executed as $$(11+3),(9+5),(8+6),(7+4+2+1).$$ What is the minimum number of operations? (Note: original multiple-choice options are not reproduced in the source gabarito.)
+> Pedroso tem pilhas com 1, 2, 3, 4, 5, 6, 7, 8, 9 e 11 pedras (sim, ele não tem uma pilha com 10 pedras). Ele pode juntar duas pilhas de pedras. Quantas vezes, no mínimo, ele deve fazer essa operação para ter pilhas com as mesmas quantidades de pedras?
+>
+> (A) $1$ \\quad (B) $2$ \\quad (C) $3$ \\quad (D) $6$ \\quad (E) $8$
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_fattorizzazione|Fattorizzazione]], [[method_casework|Case analysis]]
@@ -605,17 +929,17 @@ level: OBM Nível 2
 **Risposta:** D
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
 
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Minimal merging operations to make piles 1,2,...,9,11 equal, whose sum is 56*
+*Minimo di unioni di mucchi di pietre per uguagliare le quantità*
 
-> The total sum of the stones is $1+2+3+\dots+9+11=56$. For the piles to have a common value $k$, this must divide $56$; and since some piles already have $11$ stones, each final pile has at least $11$, so the possible values are $14$, $28$ or $56$. Obtaining piles of $28$ takes two operations, piles of $56$ fewer, and piles of $14$ take $6$ operations, which can be executed as $$(11+3),(9+5),(8+6),(7+4+2+1).$$ What is the minimum number of operations? (Note: original multiple-choice options are not reproduced in the source gabarito.)
+> Pedroso ha mucchi con 1, 2, 3, 4, 5, 6, 7, 8, 9 e 11 pietre (non ha un mucchio da 10). Può unire due mucchi. Qual è il minimo numero di volte in cui deve farlo per avere mucchi con la stessa quantità di pietre?
+>
+> (A) $1$ \\quad (B) $2$ \\quad (C) $3$ \\quad (D) $6$ \\quad (E) $8$
 
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -624,15 +948,34 @@ level: OBM Nível 2
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Aritmetica e Teoria dei Numeri]]
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Least number of pile merges to equalise the amounts*
+
+> Pedroso has piles of 1, 2, 3, 4, 5, 6, 7, 8, 9 and 11 stones (he has no pile of 10). He may merge two piles. What is the least number of times he must do this to have piles with equal numbers of stones?
+>
+> (A) $1$ \\quad (B) $2$ \\quad (C) $3$ \\quad (D) $6$ \\quad (E) $8$
+
+**Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
+**Metodo:** [[method_conteggio|Conteggio]], [[method_fattorizzazione|Fattorizzazione]], [[method_casework|Case analysis]]
+**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]]
+**Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Risposta:** D
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
+
+
 
 <span class="atom-split" id="q18" data-atom="q18" data-title="Quesito 18" data-tags="topic_aritmetica,topic_geometria_piana,method_casework,skill_casework_accurato"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest square root of product of rectangle dimensions, perimeter 58*
+*Lado do quadrado de área inteira igual à de um retângulo de perímetro 58*
 
-> Let $x$ and $y$ be the dimensions of the rectangle and $n$ the side of the square. Since $2x+2y=58$, $x+y=29$. Assuming $x\le y$, the possible dimensions are $(x,y)\in\{(1,28),(2,27),(3,26),\dots,(14,15)\}$. Of these, only $(4,25)$ has product a perfect square, so $n=\sqrt{4\cdot 25}=10$. What is the value of $n$? (Note: original multiple-choice options are not reproduced in the source gabarito.)
+> A área de um quadrado é um número inteiro de metros quadrados e é igual à área de um retângulo cujo perímetro é 58 metros. Além disso, ambos possuem lados cujos comprimentos são números inteiros. Qual é a medida do lado do quadrado em metros?
+>
+> (A) $8$ \\quad (B) $9$ \\quad (C) $10$ \\quad (D) $11$ \\quad (E) $12$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -641,17 +984,17 @@ level: OBM Nível 2
 **Risposta:** C
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
 
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Radice quadrata più piccola del prodotto delle dimensioni del rettangolo, perimetro 58*
+*Lato del quadrato di area intera uguale a un rettangolo di perimetro 58*
 
-> Siano $x$ e $y$ le dimensioni del rettangolo e $n$ il lato del quadrato. Poiché $2x+2y=58$, $x+y=29$. Ipotizzando $x\le y$, le dimensioni possibili sono $(x,y)\in\{(1,28),(2,27),(3,26),\dots,(14,15)\}$. Tra queste, solo $(4,25)$ ha un prodotto che è un quadrato perfetto, quindi $n=\sqrt{4\cdot 25}=10$. Qual è il valore di $n$? (Nota: le opzioni originali a scelta multipla non sono riprodotte nel gabarito sorgente.)
+> L'area di un quadrato è un numero intero di metri quadrati ed è uguale all'area di un rettangolo di perimetro 58 metri. Entrambi hanno lati di lunghezza intera. Qual è la misura del lato del quadrato, in metri?
+>
+> (A) $8$ \\quad (B) $9$ \\quad (C) $10$ \\quad (D) $11$ \\quad (E) $12$
 
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -660,14 +1003,34 @@ level: OBM Nível 2
 
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Side of the integer-area square equal to a rectangle of perimeter 58*
+
+> The area of a square is an integer number of square metres and equals the area of a rectangle of perimeter 58 metres. Both have sides of integer length. What is the side of the square, in metres?
+>
+> (A) $8$ \\quad (B) $9$ \\quad (C) $10$ \\quad (D) $11$ \\quad (E) $12$
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_piana|Geometria piana]]
+**Metodo:** [[method_casework|Casework]]
+**Abilita:** [[skill_casework_accurato|Casework accurato]]
+**Area:** [[Aritmetica e Teoria dei Numeri]], [[Geometria]]
+**Risposta:** C
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
+
+
+
 <span class="atom-split" id="q19" data-atom="q19" data-title="Quesito 19" data-tags="topic_geometria_piana,topic_trigonometria,method_trigonometria,skill_ragionamento_geometrico"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Compute SR=1 in a circle with similar triangles RSA and XYA*
+*Comprimento de RS, interseção de BF com os lados do quadrado inscrito*
 
-> Let $I$ be the intersection of $AD$ and $BF$ and $O$ the centre of the circle. Since $FA=AB=AY=AX$, $FB$ is parallel to $XY$, so triangles $RSA$ and $XYA$ are similar and $$\frac{SR}{2}=\frac{SR}{XY}=\frac{AI}{AO}=\frac{1\cdot(\sin\angle ABI)}{1}=\frac12,$$ since $\angle ABI=30^\circ$ and $AB=AO=OB$. Thus $SR=1$. What is the value of $SR$? (Note: original multiple-choice options are not reproduced in the source gabarito.)
+> Em uma circunferência de raio $1$, estão inscritos um hexágono regular $ABCDEF$ e um quadrado $AXDY$. O segmento $BF$ intersecta os lados $AX$ e $AY$ do quadrado nos pontos $R$ e $S$, respectivamente. Determine o comprimento do segmento $RS$.
+>
+> (A) $1$ \\quad (B) $\sqrt{3}$ \\quad (C) $\dfrac{1}{2}$ \\quad (D) $\dfrac{\sqrt{3}}{2}$ \\quad (E) $\dfrac{\sqrt{3}}{3}$
 
 ![[src_obm_2016_n2_f1__Q19.png]]
 
@@ -678,19 +1041,19 @@ level: OBM Nível 2
 **Risposta:** A
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
 
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Calcola SR=1 in un cerchio con i triangoli simili RSA e XYA*
+*Lunghezza di RS, intersezione di BF con i lati del quadrato inscritto*
 
-> Sia $I$ be the intersection of $AD$ and $BF$ and $O$ the centre of the circle. Since $FA=AB=AY=AX$, $FB$ is parallel to $XY$, so triangles $RSA$ and $XYA$ are similar and $$\frac{SR}{2}=\frac{SR}{XY}=\frac{AI}{AO}=\frac{1\cdot(\sin\angle ABI)}{1}=\frac12,$$ since $\angle ABI=30^\circ$ and $AB=AO=OB$. Thus $SR=1$. What is the value of $SR$? (Note: original multiple-choice options are not reproduced in the source gabarito.)
+> In una circonferenza di raggio $1$ sono inscritti un esagono regolare $ABCDEF$ e un quadrato $AXDY$. Il segmento $BF$ interseca i lati $AX$ e $AY$ del quadrato nei punti $R$ e $S$. Determina la lunghezza del segmento $RS$.
+>
+> (A) $1$ \\quad (B) $\sqrt{3}$ \\quad (C) $\dfrac{1}{2}$ \\quad (D) $\dfrac{\sqrt{3}}{2}$ \\quad (E) $\dfrac{\sqrt{3}}{3}$
 
 ![[src_obm_2016_n2_f1__Q19.png]]
 
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
@@ -699,15 +1062,34 @@ level: OBM Nível 2
 **Area:** [[Geometria]]
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Length of RS, where BF meets the sides of the inscribed square*
+
+> A regular hexagon $ABCDEF$ and a square $AXDY$ are inscribed in a circle of radius $1$. The segment $BF$ meets the sides $AX$ and $AY$ of the square at $R$ and $S$ respectively. Find the length of $RS$.
+>
+> (A) $1$ \\quad (B) $\sqrt{3}$ \\quad (C) $\dfrac{1}{2}$ \\quad (D) $\dfrac{\sqrt{3}}{2}$ \\quad (E) $\dfrac{\sqrt{3}}{3}$
+
+**Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
+**Metodo:** [[method_trigonometria|Trigonometria]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
+**Area:** [[Geometria|Geometry]]
+**Risposta:** A
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
+
+
 
 <span class="atom-split" id="q20" data-atom="q20" data-title="Quesito 20" data-tags="topic_combinatoria,topic_algebra,method_casi_conteggio,method_conteggio,skill_manipolazione_algebrica,skill_conteggio_sistematico"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest x with x+y=10 satisfying a parity-counting equation*
+*Maior quantidade de números pares numa lista de 10 inteiros*
 
-> In a set with $n$ elements the number of two-element subsets is $\frac{n(n-1)}{2}$. Let $x$ and $y$ be the quantities of even and odd numbers in Janaina's list, with $x+y=10$. The stated condition gives $\frac{x(x-1)}{2}+\frac{y(y-1)}{2}=4xy$. Substituting $y=10-x$ yields $x^2-9x+10=0$, with solutions $x=1$ or $x=9$. Since $(x,y)=(9,1)$ satisfies the condition, the maximum value of $x$ is $9$. What is the maximum value of $x$? (Note: original multiple-choice options are not reproduced in the source gabarito.)
+> Janaína escreveu uma lista de 10 números inteiros positivos no quadro-negro e obteve todas as somas possíveis de dois desses números, verificando que todas eram diferentes. O número de somas pares que ela obteve era igual a quatro vezes o número de somas ímpares. Qual é a maior quantidade de números pares que poderia haver na lista de Janaína?
+>
+> (A) $1$ \\quad (B) $3$ \\quad (C) $5$ \\quad (D) $7$ \\quad (E) $9$
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_casi_conteggio|Casi e conteggio]], [[method_conteggio|Conteggio]]
@@ -716,17 +1098,17 @@ level: OBM Nível 2
 **Risposta:** E
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
 
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Il più grande x tale che x+y=10 e che soddisfi un'equazione di conteggio della parità*
+*Massima quantità di numeri pari in una lista di 10 interi*
 
-> In un insieme con $n$ elementi, il numero di sottoinsiemi di due elementi è $\frac{n(n-1)}{2}$. Siano $x$ e $y$ le quantità di numeri pari e dispari nell'elenco di Janaina, con $x+y=10$. La condizione enunciata dà $\frac{x(x-1)}{2}+\frac{y(y-1)}{2}=4xy$. Sostituendo $y=10-x$ si ottiene $x^2-9x+10=0$, con soluzioni $x=1$ o $x=9$. Poiché $(x,y)=(9,1)$ soddisfa la condizione, il valore massimo di $x$ è $9$. Qual è il valore massimo di $x$? (Nota: le opzioni originali a scelta multipla non sono riprodotte nel gabarito sorgente.)
+> Janaína ha scritto una lista di 10 interi positivi e ha calcolato tutte le somme di due di essi: erano tutte diverse. Il numero di somme pari era quattro volte il numero di somme dispari. Qual è la massima quantità di numeri pari che poteva esserci nella lista?
+>
+> (A) $1$ \\quad (B) $3$ \\quad (C) $5$ \\quad (D) $7$ \\quad (E) $9$
 
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_casi_conteggio|Casi e conteggio]], [[method_conteggio|Conteggio]]
@@ -735,14 +1117,34 @@ level: OBM Nível 2
 
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Greatest number of even integers in a list of 10*
+
+> Janaína wrote a list of 10 positive integers and formed every sum of two of them; all the sums were different. The number of even sums equalled four times the number of odd sums. What is the greatest number of even integers her list could contain?
+>
+> (A) $1$ \\quad (B) $3$ \\quad (C) $5$ \\quad (D) $7$ \\quad (E) $9$
+
+**Topic:** [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]]
+**Metodo:** [[method_casi_conteggio|Casi e conteggio]], [[method_conteggio|Conteggio]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_conteggio_sistematico|Conteggio sistematico]]
+**Area:** [[Combinatoria, Logica e Probabilita]], [[Algebra e Analisi]]
+**Risposta:** E
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
+
+
+
 <span class="atom-split" id="q21" data-atom="q21" data-title="Quesito 21" data-tags="topic_geometria_piana,skill_ragionamento_geometrico,skill_manipolazione_algebrica"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Ratio of areas [CHAM]/[AEFG] with a square of side 6*
+*Razão entre as áreas do quadrilátero CHAM e do quadrado AEFG*
 
-> With square side $6$, $DM=MC=CE=3$. Triangles $CEH$ and $DEA$ are similar, so $\frac{CH}{DA}=\frac{CE}{DE}=\frac{3}{9}=\frac13$, giving $CH=2$ and $HB=CB-CH=4$. The area $[CHAM]=[ACH]+[ACM]=\frac{3\cdot 6}{2}+\frac{2\cdot 6}{2}=15$. By the Pythagorean Theorem in triangle $ADE$, $[AEFG]=AE^2=AD^2+DE^2=117$. Hence $\frac{[CHAM]}{[AEFG]}=\frac{15}{117}=\frac{5}{39}$. What is this ratio? (Note: original multiple-choice options are not reproduced in the source gabarito.)
+> Na figura ao lado, $AEFG$ e $ABCD$ são quadrados e o ponto $E$ está na reta $CD$. Além disso, $M$ é o ponto médio do segmento $CD$ e $C$ é o ponto médio do segmento $ME$. Sabendo que o quadrado $ABCD$ possui lado $6$, determine a razão entre as áreas do quadrilátero $CHAM$ e do quadrado $AEFG$.
+>
+> (A) $\dfrac{5}{39}$ \\quad (B) $\dfrac{5}{27}$ \\quad (C) $\dfrac{3}{8}$ \\quad (D) $\dfrac{3}{13}$ \\quad (E) $\dfrac{2}{13}$
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
@@ -750,17 +1152,17 @@ level: OBM Nível 2
 **Risposta:** A
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
 
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Rapporto tra le aree [CHAM]/[AEFG] con un quadrato di lato 6*
+*Rapporto fra l'area del quadrilatero CHAM e l'area del quadrato AEFG*
 
-> Con lato del quadrato $6$, $DM=MC=CE=3$. I triangoli $CEH$ e $DEA$ sono simili, quindi $\frac{CH}{DA}=\frac{CE}{DE}=\frac{3}{9}=\frac13$, il che dà $CH=2$ e $HB=CB-CH=4$. L'area è $[CHAM]=[ACH]+[ACM]=\frac{3\cdot 6}{2}+\frac{2\cdot 6}{2}=15$. Per il teorema di Pitagora nel triangolo $ADE$, $[AEFG]=AE^2=AD^2+DE^2=117$. Pertanto $\frac{[CHAM]}{[AEFG]}=\frac{15}{117}=\frac{5}{39}$. Qual è questo rapporto? (Nota: le opzioni originali a scelta multipla non sono riprodotte nel gabarito sorgente.)
+> Nella figura $AEFG$ e $ABCD$ sono quadrati e il punto $E$ sta sulla retta $CD$. Inoltre $M$ è il punto medio di $CD$ e $C$ è il punto medio di $ME$. Il quadrato $ABCD$ ha lato $6$. Determina il rapporto fra l'area del quadrilatero $CHAM$ e l'area del quadrato $AEFG$.
+>
+> (A) $\dfrac{5}{39}$ \\quad (B) $\dfrac{5}{27}$ \\quad (C) $\dfrac{3}{8}$ \\quad (D) $\dfrac{3}{13}$ \\quad (E) $\dfrac{2}{13}$
 
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -768,15 +1170,33 @@ level: OBM Nível 2
 **Area:** [[Geometria]]
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Ratio of the area of quadrilateral CHAM to the area of square AEFG*
+
+> In the figure, $AEFG$ and $ABCD$ are squares and the point $E$ lies on the line $CD$. Moreover $M$ is the midpoint of $CD$ and $C$ is the midpoint of $ME$. The square $ABCD$ has side $6$. Find the ratio of the area of quadrilateral $CHAM$ to the area of square $AEFG$.
+>
+> (A) $\dfrac{5}{39}$ \\quad (B) $\dfrac{5}{27}$ \\quad (C) $\dfrac{3}{8}$ \\quad (D) $\dfrac{3}{13}$ \\quad (E) $\dfrac{2}{13}$
+
+**Topic:** [[topic_geometria_piana|Geometria piana]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
+**Area:** [[Geometria|Geometry]]
+**Risposta:** A
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
+
+
 
 <span class="atom-split" id="q22" data-atom="q22" data-title="Quesito 22" data-tags="topic_combinatoria,method_casi_conteggio,method_conteggio,skill_conteggio_sistematico,skill_casework_accurato"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Count distinct products in a cryptarithm-style multiplication table*
+*Quantos valores pode ter o produto SEIS na igualdade dada*
 
-> Since all the digits are nonzero, the repeated terms can be cancelled. In the first case $I^2=4$ so $I=2$, with possibilities $(S,I)=(1,2),(1,3),(2,1)$. Since $E$ differs from $I$ and $S$, there are $7$ choices for it. Building the table of resulting products $P$ and values $Z$ and excluding combinations where $Z$ equals an already chosen letter, there are $12$ distinct values for $P$: $6,10,12,14,15,16,18,20,21,24,28,36$. How many distinct values are there? (Note: original multiple-choice options are not reproduced in the source gabarito.)
+> Na igualdade $\dfrac{D\times O\times Z\times E}{D\times O\times I\times S}=S\times E\times I\times S$, letras iguais representam algarismos iguais e letras diferentes representam algarismos diferentes. Se os algarismos são todos diferentes de zero, quantos valores diferentes o produto $S\times E\times I\times S$ pode ter?
+>
+> (A) $12$ \\quad (B) $18$ \\quad (C) $22$ \\quad (D) $28$ \\quad (E) $36$
 
 ![[src_obm_2016_n2_f1__Q22.png]]
 
@@ -787,19 +1207,19 @@ level: OBM Nível 2
 **Risposta:** A
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
 
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Conta i prodotti distinti in una tabella di moltiplicazione in stile crittoaritmetico*
+*Quanti valori può assumere il prodotto SEIS*
 
-> Poiché tutte le cifre sono diverse da zero, i termini ripetuti possono essere cancellati. Nel primo caso $I^2=4$ quindi $I=2$, con possibilità $(S,I)=(1,2),(1,3),(2,1)$. Poiché $E$ differisce da $I$ e da $S$, per esso ci sono $7$ scelte. Costruendo la tabella dei prodotti risultanti $P$ e dei valori $Z$ e escludendo le combinazioni in cui $Z$ è uguale a una lettera già scelta, ci sono $12$ valori distinti per $P$: $6,10,12,14,15,16,18,20,21,24,28,36$. Quanti valori distinti ci sono? (Nota: le opzioni originali a scelta multipla non sono riprodotte nel gabarito sorgente.)
+> Nell'uguaglianza $\dfrac{D\times O\times Z\times E}{D\times O\times I\times S}=S\times E\times I\times S$, lettere uguali sono cifre uguali e lettere diverse sono cifre diverse. Se le cifre sono tutte diverse da zero, quanti valori diversi può assumere il prodotto $S\times E\times I\times S$?
+>
+> (A) $12$ \\quad (B) $18$ \\quad (C) $22$ \\quad (D) $28$ \\quad (E) $36$
 
 ![[src_obm_2016_n2_f1__Q22.png]]
 
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casi_conteggio|Casi e conteggio]], [[method_conteggio|Conteggio]]
@@ -808,14 +1228,34 @@ level: OBM Nível 2
 
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*How many values the product SEIS can take*
+
+> In the equality $\dfrac{D\times O\times Z\times E}{D\times O\times I\times S}=S\times E\times I\times S$, equal letters are equal digits and different letters are different digits. If every digit is nonzero, how many different values can the product $S\times E\times I\times S$ take?
+>
+> (A) $12$ \\quad (B) $18$ \\quad (C) $22$ \\quad (D) $28$ \\quad (E) $36$
+
+**Topic:** [[topic_combinatoria|Combinatoria]]
+**Metodo:** [[method_casi_conteggio|Casi e conteggio]], [[method_conteggio|Conteggio]]
+**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_casework_accurato|Casework accurato]]
+**Area:** [[Combinatoria, Logica e Probabilita]]
+**Risposta:** A
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
+
+
+
 <span class="atom-split" id="q23" data-atom="q23" data-title="Quesito 23" data-tags="topic_aritmetica,topic_logica,topic_algebra,method_congruenze,method_casework,skill_casework_accurato,skill_lettura_attenta,skill_manipolazione_algebrica"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Next year after 2016 with 53 Saturdays*
+*Próximo ano sabadoso depois de 2016, com cinco meses de cinco sábados*
 
-> Note a month has $4$ or $5$ Saturdays and $365=7\cdot 52+1$, so a year has $52$ complete weeks plus $1$ or $2$ extra days, depending on whether it is a leap year. Calling $x$ a counting variable, $5x+4(12-x)=52\Rightarrow x=4$ and $5x+4(12-x)=53\Rightarrow x=5$. A year has $53$ Saturdays when $1$ January is a Saturday, or when $2$ January is a Saturday and the year is a leap year (as in $2016$). Tabulating $1$ January of successive years: 2016 Saturday, 2017 Sunday, 2018 Monday, 2019 Tuesday, 2020 Wednesday, 2021 Friday, 2022 Saturday. Therefore the next year with $53$ Saturdays is $2022$. What is the next year with $53$ Saturdays? (Note: original multiple-choice options are not reproduced in the source gabarito.)
+> O ano de 2016 é sabadoso, pois há cinco meses com cinco sábados. Qual será o próximo ano sabadoso?
+>
+> (A) $2017$ \\quad (B) $2019$ \\quad (C) $2020$ \\quad (D) $2021$ \\quad (E) $2022$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_congruenze|Congruenze]], [[method_casework|Casework]]
@@ -824,17 +1264,17 @@ level: OBM Nível 2
 **Risposta:** E
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
 
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*L'anno prossimo, dopo il 2016, con 53 sabati*
+*Prossimo anno sabadoso dopo il 2016, con cinque mesi da cinque sabati*
 
-> Nota: un mese ha $4$ o $5$ sabati e $365=7\cdot 52+1$, quindi un anno ha $52$ settimane complete più $1$ o $2$ giorni in più, a seconda che sia un anno bisestile. Chiamando $x$ una variabile di conteggio, $5x+4(12-x)=52\Rightarrow x=4$ e $5x+4(12-x)=53\Rightarrow x=5$. Un anno ha $53$ sabati quando $1$ gennaio è un sabato, oppure quando $2$ gennaio è un sabato e l'anno è bisestile (come in $2016$). Tabulando $1$ gennaio degli anni successivi: 2016 sabato, 2017 domenica, 2018 lunedì, 2019 martedì, 2020 mercoledì, 2021 venerdì, 2022 sabato. Pertanto, il prossimo anno con $53$ sabati è $2022$. Qual è il prossimo anno con $53$ sabati? (Nota: le opzioni originali a scelta multipla non sono riprodotte nel gabarito sorgente.)
+> L'anno 2016 è sabadoso, perché ci sono cinque mesi con cinque sabati. Quale sarà il prossimo anno sabadoso?
+>
+> (A) $2017$ \\quad (B) $2019$ \\quad (C) $2020$ \\quad (D) $2021$ \\quad (E) $2022$
 
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]], [[topic_algebra|Algebra]]
@@ -843,15 +1283,34 @@ level: OBM Nível 2
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]], [[Algebra e Analisi]]
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Next sabadoso year after 2016, with five months of five Saturdays*
+
+> The year 2016 is sabadoso, because five months have five Saturdays. What will the next sabadoso year be?
+>
+> (A) $2017$ \\quad (B) $2019$ \\quad (C) $2020$ \\quad (D) $2021$ \\quad (E) $2022$
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]], [[topic_algebra|Algebra]]
+**Metodo:** [[method_congruenze|Congruenze]], [[method_casework|Casework]]
+**Abilita:** [[skill_casework_accurato|Casework accurato]], [[skill_lettura_attenta|Lettura attenta]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
+**Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Algebra e Analisi|Algebra and analysis]]
+**Risposta:** E
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
+
+
 
 <span class="atom-split" id="q24" data-atom="q24" data-title="Quesito 24" data-tags="topic_aritmetica,topic_combinatoria,method_casi_conteggio,method_congruenze,method_fattorizzazione,skill_manipolazione_algebrica,skill_conteggio_sistematico,skill_casework_accurato"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Count of four-digit numbers abcd with abcd-(sum of digits) a multiple of 1000*
+*Quantos números sagazes há entre 1 e 1000*
 
-> Consider a number of at most four digits $\overline{abcd}$ and the difference $\overline{abcd}-(a+b+c+d)=999a+99b+9c$. Analysing the possible digit choices and counting those for which the difference is the same value modulo the required condition, one finds there are exactly $100$ such numbers. How many such numbers are there? (Note: the source solution text for this item is partly garbled; statement reconstructed from context. Original multiple-choice options are not reproduced; the answer key gives $100$.)
+> Juca gosta de brincar com um número e a soma dos seus dígitos. Ele decidiu chamar um número inteiro $s$ de sagaz se existe algum número $n$ tal que $s$ é a diferença entre $n$ e a soma dos dígitos de $n$. Por exemplo, $18$ é sagaz, pois ele é $28-(2+8)$. Existem quantos números sagazes maiores que $1$ e menores que $1000$?
+>
+> (A) $90$ \\quad (B) $91$ \\quad (C) $100$ \\quad (D) $111$ \\quad (E) $998$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casi_conteggio|Casi e conteggio]], [[method_congruenze|Congruenze]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]
@@ -860,17 +1319,17 @@ level: OBM Nível 2
 **Risposta:** C
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
 
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Numero di numeri a quattro cifre abcd tali che abcd meno la somma delle cifre sia un multiplo di 1000*
+*Quanti numeri sagaci ci sono fra 1 e 1000*
 
-> Si consideri un numero di al più quattro cifre $\overline{abcd}$ e la differenza $\overline{abcd}-(a+b+c+d)=999a+99b+9c$. Analizzando le possibili scelte delle cifre e contando quelle per cui la differenza assume lo stesso valore modulo la condizione richiesta, si trova che esistono esattamente $100$ tali numeri. Quanti sono tali numeri? (Nota: il testo della soluzione di partenza per questo quesito è parzialmente illeggibile; l'enunciato è stato ricostruito dal contesto. Le opzioni originali a scelta multipla non vengono riprodotte; la chiave di risposta indica $100$.)
+> Juca chiama sagace un intero $s$ se esiste un intero $n$ tale che $s$ è la differenza fra $n$ e la somma delle cifre di $n$. Per esempio $18$ è sagace, perché è $28-(2+8)$. Quanti numeri sagaci sono maggiori di $1$ e minori di $1000$?
+>
+> (A) $90$ \\quad (B) $91$ \\quad (C) $100$ \\quad (D) $111$ \\quad (E) $998$
 
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
@@ -879,15 +1338,34 @@ level: OBM Nível 2
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*How many sagaz numbers lie between 1 and 1000*
+
+> Juca calls an integer $s$ sagaz if there is an integer $n$ such that $s$ is the difference between $n$ and the sum of the digits of $n$. For example, $18$ is sagaz, because it equals $28-(2+8)$. How many sagaz numbers are greater than $1$ and less than $1000$?
+>
+> (A) $90$ \\quad (B) $91$ \\quad (C) $100$ \\quad (D) $111$ \\quad (E) $998$
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
+**Metodo:** [[method_casi_conteggio|Casi e conteggio]], [[method_congruenze|Congruenze]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_casework_accurato|Careful case analysis]]
+**Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+**Risposta:** C
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
+
+
 
 <span class="atom-split" id="q25" data-atom="q25" data-title="Quesito 25" data-tags="topic_combinatoria,topic_logica,method_casework,method_cassetti,skill_casework_accurato,skill_conteggio_sistematico"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Every necklace of 9 two-colour pearls contains two equivalent 5-pearl sequences*
+*Mínimo de pérolas para garantir duas sequências equivalentes de três*
 
-> The sequence $BBBPBPPP$ possesses no two equivalent subsequences. Consider any sequence of $9$ pearls (each pearl black $B$ or white $P$). Case 1: if there are no three consecutive pearls of the same colour, then either the pearls strictly alternate (and any block of $5$ consecutive pearls contains two equivalent sequences), or there are two adjacent equal pearls and some neighbouring block of $5$ contains a sequence of type $PBBP$, giving two equivalent sequences. Case 2: if there are three consecutive pearls $BBB$ and a continuation at one extreme is not the opposite colour, two equivalent sequences appear immediately; if both continuations are the opposite colour and not at an extreme, the block $PBBBP$ contains two equivalent sequences; if $BBB$ sits at one extreme (say the left) with no three equal letters outside the extremes, the possible continuations $BBBPPB$, $BBBPBB$ give three equivalent sequences, while the only continuation avoiding two equivalent sequences is $BBBPBPPP$, after which any added pearl at the right extreme generates two equivalent sequences. Hence any sequence of $9$ pearls possesses two equivalent sequences. Prove this. (Note: original multiple-choice options are not reproduced in the source gabarito.)
+> Um colar é constituído por dois tipos de pérolas: as brancas e as pretas. Ele está aberto e disposto em uma mesa formando uma linha de pérolas consecutivas. Duas sequências de três pérolas consecutivas são equivalentes se elas possuem exatamente as mesmas pérolas dispostas na mesma ordem ou em ordem inversa. Por exemplo, se P e B indicam as cores das pérolas pretas e brancas, respectivamente, a sequência PBBP contém duas sequências de três pérolas equivalentes: as primeiras três, com a combinação PBB; e as últimas três, com a combinação BBP. Qual a quantidade mínima de pérolas que o colar deve possuir para termos certeza de que existem duas sequências equivalentes, independente de como elas estejam distribuídas?
+>
+> (A) $6$ \\quad (B) $7$ \\quad (C) $8$ \\quad (D) $9$ \\quad (E) $10$
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_cassetti|Principio dei cassetti]]
@@ -896,19 +1374,37 @@ level: OBM Nível 2
 **Risposta:** D
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)
 
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Ogni collana composta da 9 perle bicolori contiene due sequenze equivalenti di 5 perle*
+*Minimo di perle che garantisce due sequenze equivalenti di tre*
 
-> La sequenza $BBBPBPPP$ non possiede due sottosequenze equivalenti. Si consideri qualsiasi sequenza di $9$ perle (ogni perla è nera $B$ o bianca $P$). Caso 1: se non ci sono tre perle consecutive dello stesso colore, allora o le perle si alternano strettamente (e ogni blocco di $5$ perle consecutive contiene due sequenze equivalenti), oppure ci sono due perle uguali adiacenti e qualche blocco vicino di $5$ contiene una sequenza di tipo $PBBP$, il che produce due sequenze equivalenti. Caso 2: se ci sono tre perle consecutive $BBB$ e il proseguimento a un estremo non è del colore opposto, compaiono subito due sequenze equivalenti; se entrambi i proseguimenti sono del colore opposto e non si trovano a un estremo, il blocco $PBBBP$ contiene due sequenze equivalenti; se $BBB$ si trova a un estremo (diciamo a sinistra) e non ci sono tre lettere uguali al di fuori degli estremi, i possibili proseguimenti $BBBPPB$, $BBBPBB$ danno tre sequenze equivalenti, mentre l'unico proseguimento che evita due sequenze equivalenti è $BBBPBPPP$; dopo di ciò, qualsiasi perla aggiunta all'estremo destro genera due sequenze equivalenti. Pertanto, qualsiasi sequenza di $9$ perle possiede due sequenze equivalenti. Dimostralo. (Nota: le opzioni originali a scelta multipla non sono riprodotte nel gabarito sorgente.)
+> Una collana è fatta di perle bianche e nere, aperta in fila sul tavolo. Due sequenze di tre perle consecutive sono equivalenti se hanno le stesse perle nello stesso ordine o nell'ordine inverso. Per esempio, se P e B indicano il nero e il bianco, la sequenza PBBP contiene due sequenze equivalenti di tre: PBB e BBP. Qual è il minimo numero di perle che garantisce due sequenze equivalenti, comunque siano disposte?
+>
+> (A) $6$ \\quad (B) $7$ \\quad (C) $8$ \\quad (D) $9$ \\quad (E) $10$
 
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_cassetti|Principio dei cassetti]]
 **Abilita:** [[skill_casework_accurato|Casework accurato]], [[skill_conteggio_sistematico|Conteggio sistematico]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
+
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Least number of pearls that forces two equivalent sequences of three*
+
+> A necklace is made of black and white pearls, laid open in a line. Two sequences of three consecutive pearls are equivalent if they have the same pearls in the same order or in reverse order. For example, if P and B are black and white, the sequence PBBP contains two equivalent sequences of three: PBB and BBP. What is the least number of pearls that guarantees two equivalent sequences, however they are arranged?
+>
+> (A) $6$ \\quad (B) $7$ \\quad (C) $8$ \\quad (D) $9$ \\quad (E) $10$
+
+**Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
+**Metodo:** [[method_casework|Casework]], [[method_cassetti|Principio dei cassetti]]
+**Abilita:** [[skill_casework_accurato|Casework accurato]], [[skill_conteggio_sistematico|Conteggio sistematico]]
+**Area:** [[Combinatoria, Logica e Probabilita]]
+**Risposta:** D
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1vTnBrvEyoyPE0zha1bHWQNy2kvb2rFLt/view)

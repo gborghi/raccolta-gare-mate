@@ -135,7 +135,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sequência infinita de inteiros positivos com a condição de que a diferença mínima seja uma potência de 2025; prove que é sobrejetiva sobre os inteiros positivos.*
+*Seja $(a_n)_{n \ge 1}$ uma sequência infinita de inteiros positivos tal que: (i) $a_1, a_2, \ldots, a_{10000}$ são inteiros positivos distintos dois a dois; (ii) para $n >*
 
 > Seja $(a_n)_{n \ge 1}$ uma sequência infinita de inteiros positivos tal que:
 >
@@ -257,7 +257,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Polygon triangulation: minimum size of obstructive diagonal set*
+*Seja $\mathcal{P}$ um polígono convexo de $n$ vértices, $n \ge 4$.*
 
 > Seja $\mathcal{P}$ um polígono convexo de $n$ vértices, $n \ge 4$. Podemos particionar $\mathcal{P}$ em triângulos, traçando diagonais que não se intersectam no interior de $\mathcal{P}$. Uma partição desse tipo é chamada de *triangulação*. Um conjunto $X$ de diagonais de $\mathcal{P}$ é dito *obstrutivo* se tem a seguinte propriedade:
 >

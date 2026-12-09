@@ -68,7 +68,7 @@ level: Olimpiade Polacca Round 3
 
 > La successione di Fibonacci $(F_n)$ è data da $F_0 = F_1 = 1$ e da $F_{n+2} = F_{n+1} + F_n$ per $n \ge 0$. Per un intero $n \ge 4$, si consideri la successione definita da
 >
-> $$a_0 = \frac{F_0}{F_n}, \quad a_{k+1} = \begin{cases} \dfrac{2a_k}{1 - a_k} & \text{for } a_k \ne 1, \\ a_k & \text{for } a_k = 1, \end{cases} \quad k = 0, 1, 2, \ldots$$
+> $$a_0 = \frac{F_0}{F_n}, \quad a_{k+1} = \begin{cases} \dfrac{2a_k}{1 - a_k} & \text{per } a_k \ne 1, \\ a_k & \text{per } a_k = 1, \end{cases} \quad k = 0, 1, 2, \ldots$$
 >
 > Trovare tutti gli interi $n \ge 4$ per cui il numero $1$ appartiene alla successione $(a_k)$.
 

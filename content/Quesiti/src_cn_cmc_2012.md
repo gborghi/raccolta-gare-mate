@@ -180,6 +180,7 @@ level: China Mathematical Competition
 **Area:** [[Geometria]]
 
 
+
 <span class="atom-split" id="q21" data-atom="q21" data-title="Quesito 21" data-tags="topic_algebra,topic_disuguaglianze,topic_insiemi_funzioni,method_casework,method_disuguaglianze,method_fattorizzazione,skill_manipolazione_algebrica,skill_ragionamento_geometrico,skill_lettura_attenta"></span>
 
 <div class="qlang-switch" data-default="en"></div>

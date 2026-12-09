@@ -81,7 +81,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find reals a,b,c from three symmetric product equations*
+*Sendo $a$, $b$, $c$ reais tais que $ab(a+b+c)=1001$, $bc(a+b+c)=2002$ e $ca(a+b+c)=3003$, encontre $abc$.*
 
 > Sendo $a$, $b$, $c$ reais tais que $ab(a+b+c)=1001$, $bc(a+b+c)=2002$ e $ca(a+b+c)=3003$, encontre $abc$.
 
@@ -296,7 +296,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Quadrática com duas raízes; prove que b<0*
+*Mostre que $b+c<0$.*
 
 > Considere a equação $ax^2+bx+c=0$, em que $a$, $b$ e $c$ são reais e $a>0$. Suponha que esta equação tenha duas raízes reais $r$ e $s$ tais que $0<r<1$ e $0<s<1$. Mostre que $b+c<0$.
 

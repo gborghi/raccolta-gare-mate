@@ -164,13 +164,13 @@ level: Olimpiade Polacca Round 3
 *Per la successione definita per ricorrenza, dimostrare che essa contiene infiniti termini non positivi.*
 
 > Per un dato numero reale $a$, si definisca la successione $(a_n)$ mediante $a_1=a$ e
-> $$a_{n+1}=\begin{cases} \frac{1}{2}\left(a_n-\frac{1}{a_n}\right) & \text{if } a_n\ne 0, \\ 0 & \text{if } a_n=0. \end{cases}$$
+> $$a_{n+1}=\begin{cases} \frac{1}{2}\left(a_n-\frac{1}{a_n}\right) & \text{se } a_n\ne 0, \\ 0 & \text{se } a_n=0. \end{cases}$$
 > Dimostrare che la successione $(a_n)$ contiene infiniti termini non positivi.
 
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_trigonometria|Trigonometria]], [[topic_funzionali|Equazioni funzionali / successioni]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_ricorsione|Ricorsione]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di schemi]]
 **Area:** [[Algebra e Analisi]], [[Geometria]]
 
 

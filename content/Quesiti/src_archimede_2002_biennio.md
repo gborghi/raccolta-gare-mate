@@ -6,8 +6,6 @@ family: archimede
 year: '2002'
 level: biennio
 ---
-**Data della gara:** 20 novembre 2002
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2002_biennio"></div>
 
 
@@ -581,7 +579,7 @@ level: biennio
 
 *Which statements about 3^10 as a cube, odd, and a square*
 
-> Of the following statements: (i) 310 is a cube; (ii) 310 is odd; (iii) 310 is a square; which are correct?
+> Of the following statements: (i) $3^{10}$ is a cube; (ii) $3^{10}$ is odd; (iii) $3^{10}$ is a square; which are correct?
 >
 > - **(A)** only (i)
 > - **(B)** only (ii)

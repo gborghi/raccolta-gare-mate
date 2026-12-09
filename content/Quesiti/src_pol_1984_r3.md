@@ -62,11 +62,12 @@ level: Olimpiade Polacca Round 3
 
 *Dimostrare un limite inferiore di n/2 per una somma di somme parziali assolute sotto qualsiasi permutazione di una matrice speciale.*
 
-> Sia $n$ be a positive intero. For all $i,j\in\{1,2,\ldots,n\}$ define $a_{j,i}=1$ if $j=i$ and $a_{j,i}=0$ altrimenti. Also, for $i=n+1,\ldots,2n$ define $a_{j,i}=-\frac{1}{n}$. Dimostrare che for any permutation $p$ of the set $\{1,2,\ldots,2n\}$ the following inequality holds: $$\sum_{j=1}^{n}\left|\sum_{k=1}^{n}a_{j,p(k)}\right|\ge\frac{n}{2}.$$
+> Sia $n$ un intero positivo. Per ogni $i,j\in\{1,2,\ldots,n\}$ si ponga $a_{j,i}=1$ se $j=i$ e $a_{j,i}=0$ altrimenti. Inoltre, per $i=n+1,\ldots,2n$ si ponga $a_{j,i}=-\frac{1}{n}$. Dimostrare che, per ogni permutazione $p$ dell'insieme $\{1,2,\ldots,2n\}$, vale la disuguaglianza
+> $$\sum_{j=1}^{n}\left|\sum_{k=1}^{n}a_{j,p(k)}\right|\ge\frac{n}{2}.$$
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_disuguaglianze|Disuguaglianze]], [[topic_combinatoria|Combinatoria]]
-**Metodo:** [[method_disuguaglianze|Disuguaglianze]], [[method_casework|Casework]], [[method_estremalita|Estremalità]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_casework_accurato|Casework accurato]], [[skill_astrazione|Astrazione]]
+**Metodo:** [[method_disuguaglianze|Disuguaglianze]], [[method_casework|Analisi per casi]], [[method_estremalita|Estremalità]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_casework_accurato|Analisi accurata per casi]], [[skill_astrazione|Astrazione]]
 **Area:** [[Algebra e Analisi]], [[Combinatoria, Logica e Probabilita]]
 
 

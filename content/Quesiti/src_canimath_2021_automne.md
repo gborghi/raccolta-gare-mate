@@ -15,7 +15,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Compute sum of two arithmetic progressions*
+*Calculer (1+11+⋯+91)+(9+19+⋯+99)*
 
 > Calculer le nombre
 > $$(1+11+21+31+41+51+61+71+81+91)+(9+19+29+39+49+59+69+79+89+99).$$
@@ -326,7 +326,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Compute 1000^7 divided by 252²−248²*
+*Calculer 1000^2 divisé par 252^2−248^2*
 
 > Calculer le nombre
 > $$\frac{1000^{2}}{252^{2}-248^{2}}.$$
@@ -343,9 +343,9 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Calcola 1000^7 diviso per 2522−2482*
+*Calcolare 1000^2 diviso per 252^2−248^2*
 
-> Calcolare il numero $$\frac{1000^{7}}{252^{2}-248^{2}}.$$ Qui si aspetta solo una risposta numerica.
+> Calcolare il numero $$\frac{1000^{2}}{252^{2}-248^{2}}.$$ Qui si aspetta solo una risposta numerica.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -357,10 +357,10 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Compute 1000^7 divided by 252²−248²*
+*Compute 1000^2 divided by 252^2−248^2*
 
 > Compute the number
-> $$\frac{1000^{7}}{252^{2}-248^{2}}.$$
+> $$\frac{1000^{2}}{252^{2}-248^{2}}.$$
 > Only a numerical answer is expected here.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
@@ -551,7 +551,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*100-digit number N; product of 100×99 pairwise digit sums equals N?*
+*Nombre N à 100 chiffres : le produit des 100×99 sommes de couples de chiffres peut-il égaler N ?*
 
 > Anna a écrit un nombre $N$ à 100 chiffres au tableau, dont le premier chiffre est non nul. Ces 100 chiffres forment $100 \times 99$ couples, et Anna calcule la somme des deux chiffres dans chacun de ces couples. Enfin, elle calcule le produit des $100 \times 99$ sommes ainsi obtenues. Est-il possible que ce produit soit égal au nombre $N$ de départ ?
 
@@ -595,7 +595,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Non-empty balanced subsets of {1,...,n} are odd in number*
+*Les sous-ensembles non vides équilibrés de {1,...,n} sont en nombre impair*
 
 > Soit $n$ un entier strictement positif et soit $T$ un sous-ensemble non vide de $\{1, \ldots, n\}$. On dit qu’un nombre $m$ (non nécessairement entier) est un nombre médian de $T$ s’il y a autant d’éléments de $T$ inférieurs ou égaux à $m$ que d’éléments de $T$ supérieurs ou égaux à $m$. Enfin, on dit que $T$ est équilibré si la moyenne des éléments de $T$ est un nombre médian de $T$. Montrer que le nombre de sous-ensembles équilibrés non vides de $\{1, \ldots, n\}$ est impair.
 
@@ -639,7 +639,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Épreuve de 3 problèmes, notation de 0 à 7 ; 61 ou 40 élèves ; déterminer si A domine B sur tous les problèmes.*
+*Test de trois problèmes notés de 0 à 7 par un entier ; avec 64 élèves, puis avec 49, montrer qu'un élève domine un autre à chaque problème*
 
 > Tristan organise un test. Ce test est constitué de trois problèmes et chacun de ces problèmes est noté de $0$ à $7$, la note étant toujours un entier.
 >
@@ -657,13 +657,13 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Test con 3 problemi ottenuto 07; 61 o 40 studenti; trovare A dominante B su tutti i problemi*
+*Prova di tre problemi, ciascuno con voto intero da 0 a 7; con 64 studenti, poi con 49, dimostrare che uno domina l'altro su ogni problema*
 
-> Tristan organizza un test. Il test è composto da tre problemi, e ciascuno dei tre problemi viene valutato da $0$ a $7$; il punteggio totale è sempre un numero intero.
-> 
-> a) Supponiamo che 61 studenti facciano l'esame. Mostrare che Tristan può trovare uno studente $A$ e uno studente $B$ in modo tale che $A$ abbia ricevuto un punteggio superiore o uguale a quello di $B$ su ciascuno dei tre problemi.
-> 
-> b) Supponiamo invece che solo 40 studenti facciano l'esame. Mostrare che Tristan può ancora trovare uno studente $A$ e uno studente $B$ in modo tale che $A$ abbia ricevuto un punteggio superiore o uguale a quello di $B$ su ciascuno dei tre problemi.
+> Tristan organizza un test. Il test è costituito da tre problemi e ciascuno di questi problemi riceve un voto da $0$ a $7$; il voto è sempre un intero.
+>
+> a) Si supponga che 64 studenti partecipino al test. Dimostrare che Tristan può trovare uno studente $A$ e uno studente $B$ tali che $A$ abbia ottenuto voti maggiori o uguali a quelli di $B$ in ciascuno dei tre problemi.
+>
+> b) Si supponga semplicemente che 49 studenti partecipino al test. Dimostrare che Tristan può ancora trovare uno studente $A$ e uno studente $B$ tali che $A$ abbia ottenuto voti maggiori o uguali a quelli di $B$ in ciascuno dei tre problemi.
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_cassetti|Principio dei cassetti]], [[method_casework|Analisi per casi]]
@@ -674,13 +674,13 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Test with 3 problems scored 0–7; 61 or 40 students; find A dominating B on all problems*
+*Test of three problems scored from 0 to 7 by an integer; with 64 pupils, then with 49, show that one pupil dominates another on every problem*
 
-> Tristan organizes a test. The test consists of three problems, and each of the three problems is scored from $0$ to $7$; the total score is always a whole number.
-> 
-> a) Suppose that 61 students take the test. Show that Tristan can find a student $A$ and a student $B$ such that $A$ has received a score greater than or equal to that of $B$ on each of the three problems.
-> 
-> b) Suppose instead that only 40 students take the test. Show that Tristan can still find a student $A$ and a student $B$ such that $A$ has received a score greater than or equal to that of $B$ on each of the three problems.
+> Tristan organises a test. The test consists of three problems, and each of these problems is scored from $0$ to $7$, the score always being an integer.
+>
+> a) Suppose that 64 pupils take the test. Show that Tristan can find a pupil $A$ and a pupil $B$ such that $A$ has scores greater than or equal to those of $B$ on each of the three problems.
+>
+> b) Suppose simply that 49 pupils take the test. Show that Tristan can still find a pupil $A$ and a pupil $B$ such that $A$ has scores greater than or equal to those of $B$ on each of the three problems.
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_cassetti|Principio dei cassetti]], [[method_casework|Casework]]

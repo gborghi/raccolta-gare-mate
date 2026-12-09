@@ -359,6 +359,7 @@ level: squadre
 **Area:** [[Geometria|Geometry]]
 
 
+
 <span class="atom-split" id="q11" data-atom="q11" data-title="Quesito 11" data-tags="topic_probabilita,topic_combinatoria,method_simmetria,method_conteggio,skill_conteggio_sistematico"></span>
 
 <div class="qlang-switch" data-default="it"></div>

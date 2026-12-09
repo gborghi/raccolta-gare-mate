@@ -154,7 +154,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum boxes to store 2015 water bottles and 2015 orange juice cartons*
+*Uma fábrica possui várias caixas, cada uma com capacidade de $31$ litros.*
 
 > Uma fábrica possui várias caixas, cada uma com capacidade de $31$ litros. Ela fabricou $2015$ garrafas de água, cada uma com $3$ litros, e $2015$ garrafas de suco de laranja, cada uma com $5$ litros. Cada caixa acomoda qualquer quantidade de garrafas, desde que seu volume total não ultrapasse a sua capacidade. Não é permitido abrir as garrafas. Qual é a quantidade mínima de caixas que a fábrica deve usar para armazenar todas as garrafas fabricadas?
 
@@ -250,7 +250,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Length of AB given two tangent circles through A and B with PB=QB=1000*
+*Comprimento de AB, dadas duas circunferências secantes em A e B, com PB = 640 e QB = 1000*
 
 > Duas circunferências $C_1$ e $C_2$ se intersectam nos pontos $A$ e $B$. A tangente a $C_1$ por $A$ corta $C_2$ novamente no ponto $P$ e a tangente a $C_2$ por $A$ corta $C_1$ novamente no ponto $Q$. Sabendo que $PB = 640$ e $QB = 1000$, determine o comprimento do segmento $AB$.
 
@@ -264,9 +264,9 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Lunghezza di AB, dati due cerchi tangenti che passano per A e B, con PB=QB=1000*
+*Lunghezza di AB, date due circonferenze secanti in A e B, con PB = 640 e QB = 1000*
 
-> Due cerchi $C_1$ e $C_2$ si intersecano nei punti $A$ e $B$. La tangente a $C_1$ in $A$ incontra nuovamente $C_2$ in $P$; la tangente a $C_2$ in $A$ incontra nuovamente $C_1$ in $Q$. Dato che $PB = QB = 1000$, determina la lunghezza del segmento $AB$.
+> Due cerchi $C_1$ e $C_2$ si intersecano nei punti $A$ e $B$. La tangente a $C_1$ in $A$ incontra nuovamente $C_2$ in $P$; la tangente a $C_2$ in $A$ incontra nuovamente $C_1$ in $Q$. Sapendo che $PB = 640$ e $QB = 1000$, determina la lunghezza del segmento $AB$.
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -278,9 +278,9 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Length of AB given two tangent circles through A and B with PB=QB=1000*
+*Length of AB given two circles through A and B, with PB = 640 and QB = 1000*
 
-> Two circles $C_1$ and $C_2$ intersect at points $A$ and $B$. The tangent to $C_1$ at $A$ meets $C_2$ again at $P$; the tangent to $C_2$ at $A$ meets $C_1$ again at $Q$. Given that $PB = QB = 1000$, determine the length of segment $AB$.
+> Two circles $C_1$ and $C_2$ intersect at points $A$ and $B$. The tangent to $C_1$ at $A$ meets $C_2$ again at $P$; the tangent to $C_2$ at $A$ meets $C_1$ again at $Q$. Given that $PB = 640$ and $QB = 1000$, determine the length of segment $AB$.
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -362,7 +362,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count positive integers n<100 making (8n+5)/(5n+8) irreducible*
+*Determine o número de inteiros positivos $n$ menores que $100$ de modo que a fração $\dfrac{8n+5}{5n+8}$ não seja irredutível.*
 
 > Determine o número de inteiros positivos $n$ menores que $100$ de modo que a fração $\dfrac{8n+5}{5n+8}$ não seja irredutível.
 >

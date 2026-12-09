@@ -197,7 +197,7 @@ level: RMO
 
 > $ABCD$ è un quadrilatero e $P$, $Q$ sono i punti medi di $CD$ e $AB$ rispettivamente. Le rette $AP$ e $DQ$ si incontrano in $X$, e le rette $BP$ e $CQ$ si incontrano in $Y$. Dimostrare che
 >
-> $$\text{area of } ADX + \text{area of } BCY = \text{area of quadrilateral } PXQY.$$
+> $$\text{area di } ADX + \text{area di } BCY = \text{area del quadrilatero } PXQY.$$
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]

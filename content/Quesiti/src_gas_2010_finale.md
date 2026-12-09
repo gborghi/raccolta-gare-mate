@@ -15,7 +15,7 @@ level: squadre
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Anni multipli auto-referenziale fino al 2010*
+*Quanti anni dal 1726 al 2010 sono multipli della risposta*
 
 > Il Bar ScummTM
 > All’alba dell’8 maggio 1726, Jack Disparrow, Bourbakossa e Elizabeth Somm siedono sbronzi al tavolo di un bar,
@@ -34,7 +34,7 @@ level: squadre
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Self-referential multiples of years up to 2010*
+*How many years from 1726 to 2010 are multiples of the answer*
 
 > The Bar ScummTM
 > At dawn on May 8, 1726, Jack Disparrow, Bourbakossa, and Elizabeth Somm are sitting drunk at a bar table when a young man with an innocent air shows up and says he has heard that, to become a π-rat, he must approach the three π-rats with imposing looks at that bar. Half-seriously and half-jokingly, the three friends put a pirate-style question to him: "How many years from now until 2010 are multiples of the answer to this question?"
@@ -44,6 +44,7 @@ level: squadre
 **Metodo:** [[method_casework|Case analysis]]
 **Abilita:** [[skill_lettura_attenta|Careful reading]], [[skill_modellizzazione|Modelling / translating the text]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+
 
 
 <span class="atom-split" id="q02" data-atom="q02" data-title="Quesito 2" data-tags="topic_algebra,method_fattorizzazione,skill_manipolazione_algebrica"></span>

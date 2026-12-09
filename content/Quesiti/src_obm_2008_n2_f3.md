@@ -92,7 +92,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Intersection point of two circles is circumcenter of ABC*
+*Seja $A$ um dos pontos de interseção de dois círculos com centros $X$ e $Y$.*
 
 > Seja $A$ um dos pontos de interseção de dois círculos com centros $X$ e $Y$. As tangentes aos círculos em $A$ intersectam novamente os círculos em $B$ e $C$. Seja $P$ o ponto de plano tal que $PXAY$ é um paralelogramo. Prove que $P$ é o circuncentro do triângulo $ABC$.
 
@@ -182,7 +182,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Solve real system with cyclic reciprocals and xyz=1*
+*Resolva em reais o sistema x+1/y = y+1/z = z+1/x com xyz = 1*
 
 > Resolva, em números reais, o sistema
 > $$x + \frac{1}{y} = y + \frac{1}{z} = z + \frac{1}{x}$$

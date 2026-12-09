@@ -232,6 +232,7 @@ level: China Southeastern Mathematical Olympiad
 **Area:** [[Geometria]]
 
 
+
 <span class="atom-split" id="q07" data-atom="q07" data-title="Quesito 7" data-tags="topic_combinatoria,topic_logica,method_invarianti,method_casework,method_estremalita,skill_ragionamento_geometrico,skill_casework_accurato,skill_modellizzazione,skill_lettura_attenta"></span>
 
 <div class="qlang-switch" data-default="en"></div>

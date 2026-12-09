@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum of e^{x/e}-x; compare e^pi and pi^e*
+*(a) Encontre o valor mínimo da função $f:\mathbb{R}\to\mathbb{R}$ dada por $f(x)=e^{(x/e)}-x$ (Aqui $e=2{,}71828\ldots$ é a base do logaritmo natural). (b) Qual destes números é maior: $e^\pi$ ou $\pi^e$?*
 
 > (a) Encontre o valor mínimo da função $f:\mathbb{R}\to\mathbb{R}$ dada por $f(x)=e^{(x/e)}-x$ (Aqui $e=2{,}71828\ldots$ é a base do logaritmo natural).
 >
@@ -168,7 +168,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count positive integers n <= 31! with 3^n + n divisible by 31*
+*Determine a quantidade de números inteiros positivos $n$ menores ou iguais a $31!$ tais que $3^n+n$ é divisível por $31$.*
 
 > Determine a quantidade de números inteiros positivos $n$ menores ou iguais a $31!$ tais que $3^n+n$ é divisível por $31$.
 
@@ -270,7 +270,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Convolution recurrence with a_0=0, a_1=pi/3; compute the sum of a_k/2^k*
+*Considere a sequência $a_0,a_1,a_2,\ldots$ definida por $a_0=0$, $a_1=\pi/3$ e, para $n\geq 1$, $$a_{n+1}=\frac{\pi\,(a_0 a_n+a_1 a_{n-1}+a_2 a_{n-2}+\cdots+a_n a_0)}{3(n+1)}.$$ Calcule…*
 
 > Considere a sequência $a_0,a_1,a_2,\ldots$ definida por $a_0=0$, $a_1=\pi/3$ e, para $n\geq 1$,
 > $$a_{n+1}=\frac{\pi\,(a_0 a_n+a_1 a_{n-1}+a_2 a_{n-2}+\cdots+a_n a_0)}{3(n+1)}.$$

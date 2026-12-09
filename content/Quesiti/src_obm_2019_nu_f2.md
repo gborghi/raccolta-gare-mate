@@ -192,7 +192,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all functions f:R->R with f(xf(y)+f(x))+f(y^2)=f(x)+yf(x+y)*
+*Determine todas as funções $f : \mathbb{R} \to \mathbb{R}$ tais que para quaisquer $x, y \in \mathbb{R}$ vale que $$f(xf(y) + f(x)) + f(y^2) = f(x) + yf(x + y).*
 
 > Determine todas as funções $f : \mathbb{R} \to \mathbb{R}$ tais que para quaisquer $x, y \in \mathbb{R}$ vale que
 > $$f(xf(y) + f(x)) + f(y^2) = f(x) + yf(x + y).$$

@@ -323,9 +323,9 @@ level: OBM Nível 2
 
 *Trovare quale numero ha esattamente 2014 divisori positivi*
 
-> Per trovare il numero di divisori positivi di un numero intero positivo $n$, basta prendere la sua scomposizione in fattori primi e calcolare il prodotto degli esponenti dei numeri primi, ciascuno incrementato di 1. Ad esempio, $2880 = 2^5 \cdot 3^2 \cdot 5 \cdot 7$ ha $(5+1)(2+1)(1+1)(1+1) = 5 \cdot 3 \cdot 2 \cdot 2 = 36$ divisori. Qual è il minimo numero intero positivo che ha esattamente 2014 divisori positivi?
+> Per trovare il numero di divisori positivi di un numero intero positivo $n$, basta prendere la sua scomposizione in fattori primi e calcolare il prodotto degli esponenti dei numeri primi, ciascuno incrementato di 1. Per esempio, $2800 = 2^4 \cdot 5^2 \cdot 7$ ha $(4+1)(2+1)(1+1) = 5 \cdot 3 \cdot 2 = 30$ divisori positivi. Qual è il minimo numero intero positivo che ha esattamente 2014 divisori positivi?
 >
-> (A) $2^{2^3 \cdot 19} \cdot 5^3$ $\quad$ (B) $2^{53} 3^{18} 5^2$ $\quad$ (C) $2^{52} 3^{18} 5$ $\quad$ (D) $2^{18} 5^3$ $\quad$ (E) $2^{27} 5^2$
+> (A) $2^{2^3 \cdot 19} \cdot 5^3$ $\quad$ (B) $2^{53} \cdot 3^{18} \cdot 5^2$ $\quad$ (C) $2^{52} \cdot 3^{18} \cdot 5$ $\quad$ (D) $2^{18} \cdot 5^3$ $\quad$ (E) $2^{27} \cdot 5^2$
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -339,9 +339,9 @@ level: OBM Nível 2
 
 *Find which number has exactly 2014 positive divisors*
 
-> To find the number of positive divisors of a positive integer $n$, it suffices to take its prime factorization and compute the product of the exponents of the primes each increased by 1. For example, $2880 = 2^5 \cdot 3^2 \cdot 5 \cdot 7$ has $(5+1)(2+1)(1+1)(1+1) = 5 \cdot 3 \cdot 2 \cdot 2 = 36$ divisors. What is the least positive integer with exactly 2014 positive divisors?
+> To find the number of positive divisors of a positive integer $n$, it suffices to take its prime factorization and compute the product of the exponents of the primes each increased by 1. For example, $2800 = 2^4 \cdot 5^2 \cdot 7$ has $(4+1)(2+1)(1+1) = 5 \cdot 3 \cdot 2 = 30$ positive divisors. What is the least positive integer with exactly 2014 positive divisors?
 > 
-> (A) $2^{2^3 \cdot 19} \cdot 5^3$ $\quad$ (B) $2^{53} 3^{18} 5^2$ $\quad$ (C) $2^{52} 3^{18} 5$ $\quad$ (D) $2^{18} 5^3$ $\quad$ (E) $2^{27} 5^2$
+> (A) $2^{2^3 \cdot 19} \cdot 5^3$ $\quad$ (B) $2^{53} \cdot 3^{18} \cdot 5^2$ $\quad$ (C) $2^{52} \cdot 3^{18} \cdot 5$ $\quad$ (D) $2^{18} \cdot 5^3$ $\quad$ (E) $2^{27} \cdot 5^2$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_estremalita|Extremal principle]]
@@ -484,7 +484,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum button presses on calculator to display 100*
+*Em uma calculadora muito simples, não é possível apertar dois dígitos sem apertar algumas das operações $+$, $-$, $\times$ ou $\div$ entre as apertadas dos dígitos.*
 
 > Em uma calculadora muito simples, não é possível apertar dois dígitos sem apertar algumas das operações $+$, $-$, $\times$ ou $\div$ entre as apertadas dos dígitos. Também não é possível apertar duas operações seguidas. Ao apertar o dígito a calculadora faz a operação imediatamente. A calculadora começa com o 0 no visor e a primeira apertada tem que ser uma operação. Ou seja, primeiro se aperta uma operação, depois um dígito, depois uma operação, e assim por diante. Por exemplo, um jeito para aparecer 29 no visor é apertar $[+]$ e depois $[7]$, fazendo aparecer $0+7=7$ no visor; em seguida, apertar $[\times]$ e $[5]$, passando a ter $7\times 5=35$ no visor, e concluir apertando $[-]$ e $[6]$ tendo $35-6=29$ como resultado. Assim, é possível obter 29 com 6 apertadas de botão. Pedro quer que apareça o número 100 no visor. Qual o número mínimo de apertadas, contando operações e dígitos, que Pedro tem que fazer na calculadora?
 >
@@ -764,7 +764,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*5-digit number xy26c divisible by 8, 9, 11; find x*
+*O número de 5 dígitos $\overline{xy26z}$, em que cada uma das letras representa um dígito, é divisível por 8, 9 e 11.*
 
 > O número de 5 dígitos $\overline{xy26z}$, em que cada uma das letras representa um dígito, é divisível por 8, 9 e 11. Qual o valor de $x$?
 >
@@ -1055,7 +1055,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Which of the five numbers is largest?*
+*Assinale a alternativa que apresenta o maior dos cinco números.*
 
 > Assinale a alternativa que apresenta o maior dos cinco números.
 >
@@ -1214,7 +1214,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count ordered pairs (a,b) of positive integers with 2014/(a+b) integer*
+*Quantos pares ordenados $(a, b)$ de inteiros positivos existem tais que $\dfrac{2014}{a+b}$ é inteiro?*
 
 > Quantos pares ordenados $(a, b)$ de inteiros positivos existem tais que $\dfrac{2014}{a+b}$ é inteiro?
 >
@@ -1267,7 +1267,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Given sqrt(x-y)=a and sqrt(x)+sqrt(y)=b, find sqrt(xy)*
+*Se $x$, $y$, $a$ e $b$ são reais positivos tais que $\sqrt{x - y} = a$ e $\sqrt{x} + \sqrt{y} = b$, determine o valor de $\sqrt{xy}$.*
 
 > Se $x$, $y$, $a$ e $b$ são reais positivos tais que $\sqrt{x - y} = a$ e $\sqrt{x} + \sqrt{y} = b$, determine o valor de $\sqrt{xy}$.
 >

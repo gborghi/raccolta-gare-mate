@@ -811,6 +811,7 @@ level: gara del pubblico
 **Area:** [[Geometria|Geometry]]
 
 
+
 <span class="atom-split" id="q14" data-atom="q14" data-title="Quesito 14" data-tags="topic_aritmetica,topic_combinatoria,topic_algebra,method_fattorizzazione,method_casework,skill_modellizzazione,skill_manipolazione_algebrica,skill_casework_accurato"></span>
 
 <div class="qlang-switch" data-default="it"></div>

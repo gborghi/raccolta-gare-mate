@@ -85,7 +85,7 @@ level: PUMaC Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Polinomi di secondo grado «sparsi»*
+*Sparse quadratics with coefficients from 0 to 10: how many*
 
 > A quadratic polynomial $f(x)$ is called sparse if its degree is exactly 2, if it has integer coefficients, and if there exists a nonzero polynomial $g(x)$ with integer coefficients such that $f(x)g(x)$ has degree at most 3 and $f(x)g(x)$ has at most two nonzero coefficients. Find the number of sparse quadratics whose coefficients lie between 0 and 10, inclusive.
 
@@ -120,7 +120,7 @@ level: PUMaC Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Due coefficienti binomiali dispari*
+*Largest integer below 1000 for which two given binomial coefficients are both odd*
 
 > Find the largest integer $x < 1000$ such that $\binom{1515}{x}$ and $\binom{1975}{x}$ are both odd.
 
@@ -155,7 +155,7 @@ level: PUMaC Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Somma di φ(q)/q² su numeri 11-lisci*
+*Sum of φ(q)/q² over integers with prime factors in {2, 3, 5, 7, 11}: a + b*
 
 > Let $S$ denote the set of all positive integers whose prime factors are elements of $\{2, 3, 5, 7, 11\}$. (We include 1 in the set $S$.) If
 > $$\sum_{q \in S} \frac{\varphi(q)}{q^2}$$
@@ -194,7 +194,7 @@ level: PUMaC Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Tuple con congruenze e somma 2022*
+*Ordered p-tuples of non-negative integers summing to 2022 with congruences: remainder modulo 1000 of a sum over primes*
 
 > Let $f(p)$ denote the number of ordered tuples $(x_1, x_2, \ldots, x_p)$ of nonnegative integers satisfying $\sum_{i=1}^{p} x_i = 2022$, where $x_i \equiv i \pmod{p}$ for all $1 \le i \le p$. Find the remainder when $\sum_{p \in S} f(p)$ is divided by 1000, where $S$ denotes the set of all primes less than 2022.
 
@@ -229,7 +229,7 @@ level: PUMaC Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Polinomio con radici date da tre dadi*
+*Three independent dice rolls as roots of a cubic: expected sum of squares of coefficients, then the remainder of m + n modulo 1000*
 
 > Alice, Bob, and Carol each independently roll a fair six-sided die and obtain the numbers $a$, $b$, $c$, respectively. They then compute the polynomial $f(x) = x^3 + px^2 + qx + r$ with roots $a$, $b$, $c$. If the expected value of the sum of the squares of the coefficients of $f(x)$ is $\frac{m}{n}$ for relatively prime positive integers $m$, $n$, find the remainder when $m + n$ is divided by 1000.
 
@@ -299,7 +299,7 @@ level: PUMaC Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Quartica con quattro radici positive*
+*Real quartic with four distinct positive roots: square of the least real z that keeps an expression positive*
 
 > The real quartic $Px^4+Ux^3+Mx^2+Ax+C$ has four different positive real roots. Find the square of the smallest real number $z$ for which the expression $M^2-2UA+zPC$ is always positive, regardless of what the roots of the quartic are.
 
@@ -334,7 +334,7 @@ level: PUMaC Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Somma di k cos(4kπ/4041)*
+*A sum of k cos(4kπ/4041) in closed form: a + b + c + p + q*
 
 > The sum $\displaystyle\sum_{k=1}^{2020}k\cos\left(\frac{4k\pi}{4041}\right)$ can be written in the form
 > $$\frac{a\cos\left(\frac{p\pi}{q}\right)-b}{c\sin^2\left(\frac{p\pi}{q}\right)},$$
@@ -373,7 +373,7 @@ level: PUMaC Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Trasformazione di Möbius e potenze di i*
+*A Möbius transformation with f(1) = i, f(2) = i² and f(3) = i³: m² + n² for the real part of f(4)*
 
 > Let $f(z)=\frac{az+b}{cz+d}$ for $a, b, c, d\in\mathbb{C}$. Suppose that $f(1)=i$, $f(2)=i^2$, and $f(3)=i^3$. If the real part of $f(4)$ can be written as $\frac{m}{n}$ for relatively prime positive integers $m, n$, find $m^2+n^2$.
 
@@ -408,7 +408,7 @@ level: PUMaC Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Somma di coefficienti binomiali vincolati*
+*Sum of all binomial coefficients C(i, j) with i ≥ 10, j ≥ 0 and i + j ≤ 20, counting distinct pairs separately*
 
 > What is the sum of all possible $\binom{i}{j}$ subject to the restrictions that $i\ge 10$, $j\ge 0$, and $i+j\le 20$? Count different $i, j$ that yield the same value separately - for example, count both $\binom{10}{1}$ and $\binom{10}{9}$.
 
@@ -478,7 +478,7 @@ level: PUMaC Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Kelvin nel primo quadrante*
+*A frog jumping in the first quadrant: ways to return to the origin on the 14th jump*
 
 > Kelvin the frog is hopping on the coordinate plane $\mathbb{R}^2$. He starts at the origin, and every second, he hops one unit to the right, left, up, or down, such that he always remains in the first quadrant $\{(x, y): x\ge 0, y\ge 0\}$. In how many ways can Kelvin make his first 14 jumps such that his 14th jump lands at the origin?
 
@@ -513,7 +513,7 @@ level: PUMaC Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Stringhe ternarie senza bordi*
+*Ternary strings with no proper prefix equal to the corresponding suffix: the highest power of 3 dividing a_2023*
 
 > Let $a_n$ denote the number of ternary strings of length $n$ so that there does not exist a $k<n$ such that the first $k$ digits of the string equals the last $k$ digits. What is the largest integer $m$ such that $3^m\mid a_{2023}$?
 

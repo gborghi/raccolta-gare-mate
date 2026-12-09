@@ -60,7 +60,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ten children in line; minimum neighbor swaps to move tallest to position of shortest*
+*Dez crianças formam uma fila da menor criança para a maior.*
 
 > Dez crianças formam uma fila da menor criança para a maior. Sabe-se que nessa fila não existem duas crianças com a mesma altura. Por algum motivo, a fila tem que ser refeita da maior criança para a menor, através da troca de posição somente entre crianças vizinhas. No mínimo, quantas trocas de posição deverão ser feitas?
 

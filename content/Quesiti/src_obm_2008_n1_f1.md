@@ -207,7 +207,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Quotient and remainder of 26097 divided by 25*
+*O quociente e o resto na divisão de $26097$ por $25$ são, respectivamente:*
 
 > O quociente e o resto na divisão de $26097$ por $25$ são, respectivamente:
 >
@@ -260,7 +260,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*People numbered 1–125; multiples of 3 listed; some names appear twice*
+*Numa reunião da comunidade do bairro, cada uma das 125 pessoas presentes recebeu um número diferente, a partir do número 1 até o 125. Em dado momento, foi feita uma lista das pessoas com número par e das…*
 
 > Numa reunião da comunidade do bairro, cada uma das 125 pessoas presentes recebeu um número diferente, a partir do número 1 até o 125. Em dado momento, foi feita uma lista das pessoas com número par e das pessoas com número múltiplo de 3, que deveriam participar de um projeto. Algumas pessoas reclamaram, dizendo que o seu nome aparecia duas vezes na lista. Quantas pessoas apareceram duas vezes na lista?
 >
@@ -418,7 +418,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Cards numbered 1–2008; draw two and sum; count distinct odd sums*
+*Uma urna contém 2008 cartões. Cada cartão recebeu um número diferente, a partir do número 1 até o 2008. Retiram-se dois cartões ao acaso e somam-se os números dos cartões. Quantos números ímpares diferentes…*
 
 > Uma urna contém 2008 cartões. Cada cartão recebeu um número diferente, a partir do número 1 até o 2008. Retiram-se dois cartões ao acaso e somam-se os números dos cartões. Quantos números ímpares diferentes podem ser obtidos dessa maneira?
 >
@@ -525,7 +525,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Three-digit numbers with exactly two odd digits*
+*Quantos números pares de três algarismos têm dois algarismos ímpares?*
 
 > Quantos números pares de três algarismos têm dois algarismos ímpares?
 >
@@ -578,7 +578,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Fractions: 2/9 of bottle fills cup to 5/6; bottles needed for 15 full cups*
+*Sabe-se que $\dfrac{2}{9}$ do conteúdo de uma garrafa enchem $\dfrac{5}{6}$ de um copo. Para encher 15 copos iguais a esse, quantas garrafas deverão ser usadas?*
 
 > Sabe-se que $\dfrac{2}{9}$ do conteúdo de uma garrafa enchem $\dfrac{5}{6}$ de um copo. Para encher 15 copos iguais a esse, quantas garrafas deverão ser usadas?
 >
@@ -628,7 +628,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count squares with vertices on 4x4 dot grid*
+*Quantos quadrados têm como vértices os pontos do reticulado ao lado?*
 
 > Quantos quadrados têm como vértices os pontos do reticulado ao lado?
 >

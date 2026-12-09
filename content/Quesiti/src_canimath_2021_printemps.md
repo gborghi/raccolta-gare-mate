@@ -15,7 +15,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Compute a factorial-based fraction*
+*Calculer (6!−5!)/4!*
 
 > Calculer
 > $$\frac{6\times 5\times 4\times 3\times 2\times 1 - 5\times 4\times 3\times 2\times 1}{4\times 3\times 2\times 1}.$$
@@ -167,7 +167,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Proper divisors of a multiple of 2020: sum of odd divisors below sum of even divisors*
+*Diviseurs propres d'un multiple de 2020 : la somme des impairs est inférieure à la somme des pairs*
 
 > Aline choisit un entier $n$ divisible par $2020$ au tableau. Elle écrit ensuite au tableau tous les entiers $d$ qui divisent $n$ et tels que $1 \le d < n$. Démontrer que la somme des nombres impairs écrits au tableau est inférieure à la somme des entiers pairs écrits au tableau.
 
@@ -259,7 +259,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Perimeter of triangle AMC at least perimeter of quadrilateral ABME*
+*Quadrilatère convexe, AD parallèle à BC, AB=CD, AD<BC : le périmètre de AMC est au moins celui de ABME*
 
 > Soit $ABCD$ un quadrilatère convexe dans lequel les côtés $(AD)$ et $(BC)$ sont parallèles, $AB = CD$ et $AD < BC$. Soit $M$ le milieu du segment $[BC]$ et soit $E$ le point d'intersection des droites $(MD)$ et $(AC)$. Démontrer que le périmètre du triangle $AMC$ est supérieur ou égal au périmètre du quadrilatère $ABME$.
 
@@ -399,7 +399,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Card deck ratio: black twice red, then add 4 black to make triple (lycee)*
+*Paquet avec deux fois plus de cartes noires que de rouges ; après 4 cartes noires, trois fois plus : combien de cartes au départ ?*
 
 > Dans un paquet de cartes composé uniquement de cartes rouges et de cartes noires, il y a $2$ fois plus de cartes noires que de cartes rouges. Si l'on rajoute $4$ cartes noires, il y a alors $3$ fois plus de cartes noires que de cartes rouges. Combien le paquet de cartes comportait-il de cartes avant de rajouter les $4$ cartes noires ?
 >
@@ -492,7 +492,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Proper divisors of a multiple of 2020: sum of odd divisors below sum of even divisors (lycee)*
+*Diviseurs propres d'un multiple de 2020 : la somme des impairs est inférieure à la somme des pairs*
 
 > Aline choisit un entier $n$ divisible par $2020$ au tableau. Elle écrit ensuite au tableau tous les entiers $d$ qui divisent $n$ et tels que $1 \leqslant d < n$. Démontrer que la somme des nombres impairs écrits au tableau est inférieure à la somme des entiers pairs écrits au tableau.
 
@@ -631,7 +631,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Two parts: cevian-intersection inequality in a triangle; sum of distances in an isosceles trapezoid*
+*Inégalité MY+MZ ≤ XY+XZ dans un triangle ; puis somme des distances dans un trapèze isocèle*
 
 > 1. Soit $XYZ$ un triangle. Soit $L$ un point sur le segment $[XY]$ et $N$ un point sur le segment $[XZ]$. Soit $M$ le point d'intersection des segments $[ZL]$ et $[YN]$. Démontrer que
 > $$MY + MZ \leqslant XY + XZ.$$

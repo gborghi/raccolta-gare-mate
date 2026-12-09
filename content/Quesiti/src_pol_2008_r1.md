@@ -99,7 +99,7 @@ level: Olimpiade Polacca Round 1
 
 > Una successione $(a_n)$ di interi è definita da $a_1 = 1$, $a_2 = 2$ e
 >
-> $$a_n = 3a_{n-1} + 5a_{n-2} \quad \text{for } n = 3, 4, 5, \ldots .$$
+> $$a_n = 3a_{n-1} + 5a_{n-2} \quad \text{per } n = 3, 4, 5, \ldots .$$
 >
 > Esiste un intero $k \ge 2$ per cui $k$ divide $a_n$ per ogni $n = 1, 2, \ldots$?
 
@@ -166,14 +166,14 @@ level: Olimpiade Polacca Round 1
 
 > Trovare tutte le terne $(p, q, r)$ di numeri primi per cui
 >
-> $$pq + qr + rp \quad \text{and} \quad p^3 + q^3 + r^3 - 2pqr$$
+> $$pq + qr + rp \quad \text{e} \quad p^3 + q^3 + r^3 - 2pqr$$
 >
 > sono divisibili per $p + q + r$.
 
 
 **Topic:** [[topic_aritmetica|Aritmetica e teoria dei numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_congruenze|Congruenze]], [[method_casework|Analisi per casi]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_casework_accurato|Casework accurato]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_casework_accurato|Analisi accurata per casi]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
 
 
@@ -326,7 +326,7 @@ level: Olimpiade Polacca Round 1
 
 > È dato un numero primo $p$. Una successione di interi positivi $a_1, a_2, \ldots$ soddisfa la relazione
 >
-> $$a_{n+1} = a_n + p \left\lfloor \sqrt[p]{a_n} \right\rfloor \quad \text{for } n = 1, 2, 3 \ldots$$
+> $$a_{n+1} = a_n + p \left\lfloor \sqrt[p]{a_n} \right\rfloor \quad \text{per } n = 1, 2, 3 \ldots$$
 >
 > Dimostrare che in questa successione c'è un termine che è la $p$-esima potenza di un intero.
 

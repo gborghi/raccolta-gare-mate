@@ -380,7 +380,7 @@ level: Olimpiade Polacca Round 1
 
 > Sia $n\ge 5$ un intero. Trovare il numero di soluzioni in numeri reali $x_1,\dots,x_n$ del sistema
 >
-> $$x_{i-2}^3+x_{i-1}^3+x_i^3=x_i^4+x_{i+1}^3+x_{i+2}^2\quad\text{for }i=1,2,\dots,n,$$
+> $$x_{i-2}^3+x_{i-1}^3+x_i^3=x_i^4+x_{i+1}^3+x_{i+2}^2\quad\text{per }i=1,2,\dots,n,$$
 >
 > dove $x_{-1}=x_{n-1}$, $x_0=x_n$, $x_1=x_{n+1}$, $x_2=x_{n+2}$.
 

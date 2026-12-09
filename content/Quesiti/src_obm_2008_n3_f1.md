@@ -70,7 +70,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*For x = 10^(-2008), find the option with the largest value*
+*Sendo $x = 10^{-2008}$, assinale a alternativa que apresenta o maior valor.*
 
 > Sendo $x = 10^{-2008}$, assinale a alternativa que apresenta o maior valor.
 >
@@ -186,7 +186,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Company employees: how many speak both Portuguese and English*
+*Uma grande empresa possui $84$ funcionários, e sabe-se que cada funcionário fala pelo menos uma das línguas entre Português e Inglês. Além disso, $20\%$ dos que falam Português também falam Inglês e $80\%$ dos…*
 
 > Uma grande empresa possui $84$ funcionários, e sabe-se que cada funcionário fala pelo menos uma das línguas entre Português e Inglês. Além disso, $20\%$ dos que falam Português também falam Inglês e $80\%$ dos que falam Inglês também falam Português. Quantos funcionários falam as duas línguas?
 >
@@ -274,11 +274,13 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Rafael chooses cards from an arithmetic set summing to 100*
+*Smallest number of cards from {3,8,13,18,23,28,33,48,53,68} summing to 100*
 
-> Rafael has $10$ cards. On each one of them is written one of the numbers $3, 8, 13, 18, 23, 28, 33, 38, 43, 48$, and all of these numbers appear (each exactly once). Rafael wants to choose some cards in such a way that the sum of the numbers written on the chosen cards is exactly $100$. How many cards must he choose?
-> 
-> (A) $2$ (B) $3$ (C) $4$ (D) $5$ (E) It is not possible to obtain $100$ with these cards.
+> Rafael has $10$ cards. Each bears one of the numbers $3$, $8$, $13$, $18$, $23$, $28$, $33$, $48$, $53$, $68$, and all ten numbers appear. What is the smallest number of cards Rafael can choose so that the sum of the numbers on the chosen cards is exactly $100$?
+>
+> (A) $2$ (B) $3$ (C) $4$ (D) $5$
+>
+> (E) it is not possible to obtain the sum $100$ with these cards.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_congruenze|Congruenze]], [[method_casework|Casework]]
@@ -551,7 +553,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*How many of 2,3,5,7,11 divide 371^4 - 41^4*
+*Quantos dos números $2, 3, 5, 7, 11$ são divisores de $371^4 - 41^4$?*
 
 > Quantos dos números $2, 3, 5, 7, 11$ são divisores de $371^4 - 41^4$?
 >
@@ -918,7 +920,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triangle ABC (3,4,5): ratio of inradius to radius of circle centered on BC tangent to AC*
+*No triângulo de lados 3, 4 e 5, razão entre o inraio e o raio da circunferência de centro em BC tangente a AC*
 
 > Dado um triângulo $ABC$ de lados $AB = 3$, $BC = 4$ e $AC = 5$. Sejam $R_1$ e $R_2$, respectivamente, os raios da circunferência inscrita e da circunferência com centro sobre o lado $BC$ que passa por $B$ e é tangente ao lado $AC$. A razão $\dfrac{R_1}{R_2}$ vale:
 >
@@ -969,7 +971,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of real solutions of x|x|+y|y|=1 and floor(x)+floor(y)=1*
+*Qual o número de soluções reais do sistema $$x \cdot |x| + y \cdot |y| = 1 \quad \text{e} \quad \lfloor x \rfloor + \lfloor y \rfloor = 1,$$ onde $\lfloor x \rfloor$ representa a parte inteira de $x$?*
 
 > Qual o número de soluções reais do sistema
 > $$x \cdot |x| + y \cdot |y| = 1 \quad \text{e} \quad \lfloor x \rfloor + \lfloor y \rfloor = 1,$$
@@ -1026,7 +1028,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count 4-digit 'paladino' numbers: multiples of 9 with no zero digit*
+*Um número de quatro dígitos é dito paladino se é múltiplo de $9$ e nenhum de seus dígitos é nulo. Quantos números paladinos existem?*
 
 > Um número de quatro dígitos é dito paladino se é múltiplo de $9$ e nenhum de seus dígitos é nulo. Quantos números paladinos existem?
 >
@@ -1291,7 +1293,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Five positive integers >1 with cyclic product conditions; find a+b+c+d+e*
+*Cinco inteiros positivos $a, b, c, d, e$ maiores que um satisfazem as seguintes condições: $$a(b + c + d + e) = 128$$ $$b(a + c + d + e) = 155$$ $$c(a + b + d + e) = 203$$ $$d(a + b + c + e) = 243$$ $$e(a + b…*
 
 > Cinco inteiros positivos $a, b, c, d, e$ maiores que um satisfazem as seguintes condições:
 > $$a(b + c + d + e) = 128$$

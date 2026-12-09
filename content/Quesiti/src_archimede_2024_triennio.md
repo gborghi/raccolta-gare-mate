@@ -6,8 +6,6 @@ family: archimede
 year: '2024'
 level: triennio
 ---
-**Data della gara:** 28 novembre 2024
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2024_triennio"></div>
 
 
@@ -17,7 +15,7 @@ level: triennio
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Somma 1..2024 con un numero saltato, multiplo di 5*
+*Angolo convesso delle lancette alle ore 1:20*
 
 > Quale angolo convesso formano le due lancette di un orologio alle ore 1 : 20
 > (supponendo che si muovano entrambe a velocità costante)?
@@ -39,7 +37,7 @@ level: triennio
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sum 1..2024 with a skipped number, multiple of 5*
+*Convex angle of the clock hands at 1:20*
 
 > What convex angle do the two hands of a clock form at 1:20
 > (assuming both move at constant speed)?
@@ -63,7 +61,7 @@ level: triennio
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Cavalieri e furfanti, voti di vantaggio minimo del vincitore*
+*Bustine minime per avere tre biglietti di due colori diversi*
 
 > Roberta ha molti biglietti colorati, ciascuno contenuto dentro una bustina: si sa
 > che 22 sono rossi, 17 verdi, 13 gialli, 20 azzurri. Prende alcune bustine a caso, senza
@@ -88,7 +86,7 @@ level: triennio
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Knights and villains, minimum winning margin of votes*
+*Fewest envelopes that guarantee three tickets of each of two colours*
 
 > Roberta has many coloured tickets, each contained inside an envelope: it is known that 22 are red, 17 green, 13 yellow, 20 blue. She takes some envelopes at random, without opening them (the colours of the tickets cannot be seen from the outside). How many must she take, at minimum, to be certain of finding at least 3 tickets of one colour and another 3 of a different colour?
 >
@@ -111,7 +109,7 @@ level: triennio
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Coppie (m,n) intere che risolvono n^2+2024n+2024m=2024*
+*Cifre da scrivere per il numero 1000300 + 759*
 
 > Carla, con molta pazienza, sta scrivendo per esteso il numero
 > 1000300 + 759.
@@ -133,7 +131,7 @@ level: triennio
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Integer pairs (m,n) solving n^2+2024n+2024m=2024*
+*Digits needed to write the number 1000300 + 759*
 
 > Carla, with great patience, is writing out in full the number
 > 1000300 + 759.
@@ -157,7 +155,7 @@ level: triennio
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Triangolo rettangolo, circonferenza circoscritta, misura PA*
+*Angolo DIF nel triangolo isoscele con angolo in E di 32°*
 
 > Nel triangolo isoscele DEF, dove DE = EF, l’angolo “
 > E è di 32°.
@@ -181,7 +179,7 @@ level: triennio
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Right triangle, circumscribed circle, measure PA*
+*Angle DIF in the isosceles triangle with a 32° angle at E*
 
 > In the isosceles triangle DEF, where DE = EF, the angle “E is 32°.
 > The altitude from D and the bisector from F intersect at point I.
@@ -205,7 +203,7 @@ level: triennio
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Interi k con q(k)=0 per composizione 2024 volte di p(x)*
+*Millesima cifra decimale della frazione 8/13*
 
 > Filippo vorrebbe scrivere sotto forma di numero decimale la frazione 8
 > 13 .
@@ -228,7 +226,7 @@ level: triennio
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Integers k with q(k)=0 for 2024-fold composition of p(x)*
+*Thousandth decimal digit of the fraction 8/13*
 
 > Filippo would like to write the fraction 8/13 as a decimal number. Which digit will occupy the thousandth place after the decimal point?
 >
@@ -251,7 +249,7 @@ level: triennio
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Somma divisori di 18000 la cui scrittura termina per 50*
+*Somma dei reali che annullano il prodotto dell'enunciato*
 
 > Indicare qual è la somma di tutti i numeri reali x per i quali vale l’uguaglianza
 > 2x + 1 · 4x2 −7x −10
@@ -277,7 +275,7 @@ level: triennio
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sum of divisors of 18000 whose decimal representation ends in 50*
+*Sum of the reals that make the product in the statement zero*
 
 > State what is the sum of all real numbers x for which the equality
 > 2x + 1 · 4x2 −7x −10
@@ -303,7 +301,7 @@ level: triennio
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Tre punti nello spazio, esistenza P con rette perpendicolari*
+*Differenza tra il massimo e il minimo in cima alla piramide di somme*
 
 > Elisa ha disegnato una piramide come quella qui a fianco.
 > Nelle caselle in basso scriverà cinque numeri scelti tra 1,
@@ -331,7 +329,7 @@ level: triennio
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Three points in space, existence of P with perpendicular lines*
+*Difference between the largest and the smallest number at the top of the sum pyramid*
 
 > Elisa has drawn a pyramid like the one beside.
 > In the boxes at the bottom she will write five numbers chosen from 1,
@@ -361,7 +359,7 @@ level: triennio
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Massimo b con forma quadratica a/x^2+b/xy+c/y^2 non negativa*
+*Interi da 1 a 2024 multipli di 21 e di 28, ma non di 15*
 
 > Quanti sono, tra i numeri interi che vanno da 1 a 2024, quelli che sono, al tempo
 > stesso, multipli sia di 21 che di 28, ma non sono multipli di 15?
@@ -383,7 +381,7 @@ level: triennio
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Massimo b con forma quadratica a/x^2+b/xy+c/y^2 non negativa*
+*Integers from 1 to 2024 divisible by 21 and by 28, but not by 15*
 
 > How many of the integers from 1 to 2024 are, at the same time, multiples of both 21 and 28, but are not multiples of 15?
 >
@@ -406,7 +404,7 @@ level: triennio
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Colorazioni 5x5 rosso/blu con vincolo sui lati condivisi*
+*Somma degli interi n per cui il valore assoluto di (n−2)(n−20) è primo*
 
 > Giulio sta cercando i numeri interi n tali che il valore assoluto di
 > (n −2)(n −20)
@@ -429,7 +427,7 @@ level: triennio
 <div class="qlang-split" data-lang="en"></div>
 
 
-*5x5 red/blue colourings with a shared-side constraint*
+*Sum of the integers n for which the absolute value of (n−2)(n−20) is prime*
 
 > Giulio is looking for the integers n such that the absolute value of
 > (n −2)(n −20)
@@ -454,7 +452,7 @@ level: triennio
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Cifre 0 finali del massimo prodotto di interi distinti somma 2024*
+*Pin di quattro cifre con esattamente due cifre distinte*
 
 > Paola deve reimpostare il pin del suo cellulare, costituito da una sequenza di 4 cifre
 > (ciascuna delle quali può essere una qualsiasi cifra da 0 a 9). Per memorizzarlo,
@@ -478,7 +476,7 @@ level: triennio
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Final 0 digits of the maximum product of distinct integers summing to 2024*
+*Four-digit pins that use exactly two distinct digits*
 
 > Paola must reset her cell phone pin, consisting of a sequence of 4 digits
 > (each of which can be any digit from 0 to 9). To memorize it,
@@ -504,7 +502,7 @@ level: triennio
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Inserire 1..10 in 13 caselle con vincolo di ordine verticale*
+*Area del triangolo OGH nel rettangolo ABCD*
 
 > Nel rettangolo ABCD, i punti E, F, G, H, I, L
 > suddividono i lati in 2 oppure 3 parti uguali, come
@@ -544,7 +542,7 @@ level: triennio
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Insert 1..10 in 13 boxes with a vertical ordering constraint*
+*Area of triangle OGH in rectangle ABCD*
 
 > In rectangle ABCD, the points E, F, G, H, I, L
 > divide the sides into 2 or 3 equal parts, as
@@ -586,7 +584,7 @@ level: triennio
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Area regione entro 3 dal perimetro di quadrilatero circoscritto*
+*Distretti delle isole unite se un numero divide l'altro*
 
 > In un grande lago ci sono 50 isole, numerate da 2 a 51. Due diverse isole sono
 > collegate da un ponte se e solo se uno dei rispettivi numeri divide l’altro.
@@ -611,7 +609,7 @@ level: triennio
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Area regione entro 3 dal perimetro di quadrilatero circoscritto*
+*Districts of islands joined when one number divides the other*
 
 > In a large lake there are 50 islands, numbered from 2 to 51. Two different islands are connected by a bridge if and only if one of their respective numbers divides the other. For each island, its district consists of the island itself and all those reachable from it via a sequence of bridges. How many districts are there in total?
 >
@@ -634,7 +632,7 @@ level: triennio
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Area dell'unione di due esagoni regolari con diagonali coincidenti*
+*Area del rettangolo con la circonferenza tangente in P e in Q*
 
 > La circonferenza ω passa per il vertice D del rettangolo
 > ABCD ed è tangente ai lati AB e BC nei punti P e Q.
@@ -665,7 +663,7 @@ level: triennio
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Area of the union of two regular hexagons with coincident diagonals*
+*Area of the rectangle whose circle is tangent at P and at Q*
 
 > The circle ω passes through vertex D of rectangle ABCD and is tangent to sides AB and BC at points P and Q.
 > The segments AP and CQ measure, in order, 3 m and 4 m.
@@ -697,7 +695,7 @@ level: triennio
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Massimo numero di dadi a 14 facce distinti per rotazione*
+*Probabilità di chiudere la camminata di 4 km nel vertice di partenza*
 
 > Sara vuole fare una camminata lungo il bordo di un parco di forma quadrata, i cui
 > lati misurano 1 km ciascuno. Partendo da un vertice V , con un lancio di moneta
@@ -724,7 +722,7 @@ level: triennio
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Maximum number of distinct 14-faced dice up to rotation*
+*Probability that a 4 km walk ends at the starting vertex*
 
 > Sara wants to take a walk along the edge of a square park, whose sides measure 1 km each. Starting from a vertex V, with a coin toss she randomly chooses which direction to go and walks along a whole side of the square. Each time she reaches a vertex, she makes a new coin toss to choose the direction. If the walk is 4 km long, what is the probability that it ends exactly at the vertex V from which it started?
 >
@@ -747,7 +745,7 @@ level: triennio
 <div class="qlang-switch" data-default="it"></div>
 
 
-*a|b e a+1|b+1, dimostrazione*
+*Punteggio possibile di Alberto, se Barbara ha 9000 punti*
 
 > Alberto e Barbara fanno una gara di braccio di ferro in questo modo: all’inizio
 > hanno entrambi 1 punto; ad ogni sfida, chi vince guadagna tanti punti quanti ne
@@ -765,14 +763,14 @@ level: triennio
 **Metodo:** [[method_invarianti|Invarianti / monovarianti]], [[method_backward|Ragionamento all'indietro]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
 **Area:** [[Aritmetica e Teoria dei Numeri]]
-**Risposta:** n.d. · chiave ufficiale: E (Archimede2024.zip, chiave versione 311 (gara 28/11/2024))
 **Fonte:** [apri PDF p.5](https://drive.google.com/file/d/143YPNmeWeZZbsXCwBGxRCZGJVSX0Jrxx/view)
+**Risposta:** n.d. · chiave ufficiale: E (Archimede2024.zip, chiave versione 311 (gara 28/11/2024))
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*a|b and a+1|b+1, proof*
+*A possible score for Alberto when Barbara has 9000 points*
 
 > Alberto and Barbara have a tug-of-war contest in this way: at the start they both have 1 point; at each challenge, the winner gains as many points as the opponent has at that moment, while the loser keeps the score they had. After a certain number of challenges, Barbara has 9000 points. Which of the following could be Alberto's score?
 >
@@ -820,8 +818,8 @@ level: triennio
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria]]
-**Risposta:** n.d. · chiave ufficiale: B (Archimede2024.zip, chiave versione 311 (gara 28/11/2024))
 **Fonte:** [apri PDF p.7](https://drive.google.com/file/d/143YPNmeWeZZbsXCwBGxRCZGJVSX0Jrxx/view)
+**Risposta:** n.d. · chiave ufficiale: B (Archimede2024.zip, chiave versione 311 (gara 28/11/2024))
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -849,3 +847,58 @@ level: triennio
 **Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]]
 **Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
 **Area:** [[Geometria|Geometry]]
+
+
+
+<span class="atom-split" id="q17" data-atom="q17" data-title="Quesito 17" data-tags="topic_combinatoria,method_conteggio,method_induzione,skill_casework_accurato,skill_astrazione,skill_riconoscimento_pattern"></span>
+
+<div class="qlang-switch" data-default="it"></div>
+
+
+*Suddivisione di stringhe 0/1 in blocchi, conteggio stringhe*
+
+> **ESERCIZIO DIMOSTRATIVO**
+> 
+> Data una stringa di cifre 0 e 1, Giacomo vorrebbe dividerla in blocchi da 2 o 3 cifre consecutive in modo da soddisfare una delle seguenti due condizioni:
+> 
+> (1) in ogni blocco, ogni (eventuale) cifra 0 compare a sinistra di ogni (eventuale) cifra 1. I blocchi consentiti sono cioè $00, 01, 11, 000, 001, 011, 111$;
+> 
+> (2) in ogni blocco, ogni (eventuale) cifra 0 compare a destra di ogni (eventuale) cifra 1. I blocchi consentiti sono cioè $00, 10, 11, 000, 100, 110, 111$.
+> 
+> Per esempio, per la stringa $011011$ la suddivisione $01 \mid 10 \mid 11$ non va bene, perché i blocchi non sono né tutti del tipo (1), né tutti del tipo (2). La suddivisione $011 \mid 011$ invece va bene, perché tutti i blocchi sono del tipo (1).
+> 
+> (a) Siano $m, n$ interi maggiori o uguali a 0, con $m + n \geq 2$. Dimostrare che la stringa costituita da $m$ cifre 0 seguite da $n$ cifre 1 si può dividere in blocchi come affermato da Giacomo.
+> 
+> (b) Sia $l \geq 4$ un intero. Dimostrare che il numero di stringhe di cifre 0 e 1 di lunghezza $l$ per cui Giacomo **non** può effettuare una suddivisione come sopra è $2^{l-3}$.
+
+**Topic:** [[topic_combinatoria|Combinatoria]]
+**Metodo:** [[method_conteggio|Conteggio combinatorio]], [[method_induzione|Induzione]]
+**Abilita:** [[skill_casework_accurato|Casework accurato]], [[skill_astrazione|Astrazione / generalizzazione]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
+**Area:** [[Combinatoria, Logica e Probabilita]]
+**Fonte:** [apri PDF p.9](https://drive.google.com/file/d/143YPNmeWeZZbsXCwBGxRCZGJVSX0Jrxx/view)
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Splitting 0/1 strings into blocks, counting strings*
+
+> **DEMONSTRATION EXERCISE**
+>
+> Given a string of digits 0 and 1, Giacomo would like to split it into blocks of 2 or 3 consecutive digits so as to satisfy one of the following two conditions:
+>
+> (1) in each block, every (eventual) digit 0 appears to the left of every (eventual) digit 1. The allowed blocks are namely $00, 01, 11, 000, 001, 011, 111$;
+>
+> (2) in each block, every (eventual) digit 0 appears to the right of every (eventual) digit 1. The allowed blocks are namely $00, 10, 11, 000, 100, 110, 111$.
+>
+> For example, for the string $011011$ the split $01 \mid 10 \mid 11$ does not work, because the blocks are neither all of type (1) nor all of type (2). The split $011 \mid 011$ instead works, because all the blocks are of type (1).
+>
+> (a) Let $m, n$ be integers greater than or equal to 0, with $m + n \geq 2$. Prove that the string consisting of $m$ digits 0 followed by $n$ digits 1 can be split into blocks as Giacomo says.
+>
+> (b) Let $l \geq 4$ be an integer. Prove that the number of strings of digits 0 and 1 of length $l$ for which Giacomo **cannot** carry out a split as above is $2^{l-3}$.
+
+
+**Topic:** [[topic_combinatoria|Combinatorics]]
+**Metodo:** [[method_conteggio|Combinatorial counting]], [[method_induzione|Induction]]
+**Abilita:** [[skill_casework_accurato|Careful casework]], [[skill_astrazione|Abstraction / generalisation]], [[skill_riconoscimento_pattern|Pattern recognition]]
+**Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]

@@ -273,7 +273,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sliding pieces on grid: minimum moves to swap two circular and two square pieces*
+*Determine a menor quantidade total de movimentos necessários para terminar o jogo.*
 
 > A partir do tabuleiro mostrado nas figuras abaixo e quatro peças, duas circulares cinzas e duas quadradas pretas, Esmeraldinho inventou o seguinte jogo:
 >

@@ -99,7 +99,7 @@ level: Olimpiade Polacca Round 3
 
 > Si consideri la successione $(x_n)$ definita da
 >
-> $$x_1 = a, \quad x_2 = b, \quad x_{n+2} = x_{n+1} + x_n \quad \text{for } n = 1, 2, 3, \ldots,$$
+> $$x_1 = a, \quad x_2 = b, \quad x_{n+2} = x_{n+1} + x_n \quad \text{per } n = 1, 2, 3, \ldots,$$
 >
 > dove $a$ e $b$ sono numeri reali. Un numero $c$ si dice valore multiplo della successione $(x_n)$ se esistono interi positivi $k \ne l$ tali che $x_k = x_l = c$. Dimostrare che esistono $a$ e $b$ per cui $(x_n)$ ha più di $2000$ valori multipli distinti. Inoltre, dimostrare che $(x_n)$ non può avere infiniti valori multipli distinti.
 

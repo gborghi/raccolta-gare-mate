@@ -65,7 +65,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Count 8-digit numbers ab2019cd divisible by 360*
+*Combien de nombres à 8 chiffres de la forme ab2019cd, a>0, sont divisibles par 360 ?*
 
 > Combien y a-t-il de nombres à 8 chiffres dont l’écriture décimale est de la forme $ab2019cd$ avec $a > 0$, et qui sont divisibles par $360$ ?
 

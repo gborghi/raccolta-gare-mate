@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*How many two-digit numbers are neither prime nor multiples of 2, 3 or 5*
+*Quantos números de dois algarismos não são primos nem múltiplos de $2$, $3$ ou $5$?*
 
 > Quantos números de dois algarismos não são primos nem múltiplos de $2$, $3$ ou $5$?
 >
@@ -273,7 +273,7 @@ level: OBM Nível 2
 
 *Quante volte compare il gruppo 89 scrivendo in sequenza gli interi da 1 a 1000*
 
-> I numeri interi positivi da $1$ a $1000$ sono scritti uno accanto all'altro in ordine crescente, formando la successione $1234567891011121314\ldots\,9991000$. In questa successione, quante volte compare il gruppo "$89$"?
+> I numeri interi positivi da $1$ a $1000$ sono scritti uno accanto all'altro in ordine crescente, formando la successione $123456789101112131415\ldots\,9991000$. In questa successione, quante volte compare il gruppo "$89$"?
 >
 > (A) $98$ \quad (B) $32$ \quad (C) $22$ \quad (D) $89$ \quad (E) $21$
 
@@ -291,7 +291,7 @@ level: OBM Nível 2
 
 *How many times the group 89 appears writing the integers 1 to 1000 in a row*
 
-> The positive integers from $1$ to $1000$ are written side by side, in increasing order, forming the sequence $1234567891011121314\ldots\,9991000$. In this sequence, how many times does the group ``$89$'' appear?
+> The positive integers from $1$ to $1000$ are written side by side, in increasing order, forming the sequence $123456789101112131415\ldots\,9991000$. In this sequence, how many times does the group ``$89$'' appear?
 > 
 > (A) $98$ \quad (B) $32$ \quad (C) $22$ \quad (D) $89$ \quad (E) $21$
 
@@ -311,7 +311,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum minutes to join ten three-link chains into a single 30-link chain*
+*Quantos minutos no mínimo ele levará para fazer a corrente?*
 
 > Um serralheiro tem $10$ pedaços de $3$ elos de ferro cada um, mostrados abaixo. Ele quer fazer uma única corrente de $30$ elos. Para abrir e depois soldar um elo o serralheiro leva $5$ minutos. Quantos minutos no mínimo ele levará para fazer a corrente?
 >
@@ -430,7 +430,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Last digit of the sum of 70 consecutive positive integers*
+*Qual é o último algarismo da soma de $70$ números inteiros positivos consecutivos?*
 
 > Qual é o último algarismo da soma de $70$ números inteiros positivos consecutivos?
 >
@@ -548,7 +548,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sum of digits of a three-digit number N given 7N ends in 171*
+*A soma dos algarismos de $N$ é:*
 
 > O número $N$ de três algarismos multiplicado por $7$ deu como resultado um número que termina em $171$. A soma dos algarismos de $N$ é:
 >
@@ -852,7 +852,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum number of regions of a circle divided by 2n+1 radii and one line*
+*Qual é o número máximo de regiões do círculo determinadas por estes raios e por uma reta?*
 
 > Um círculo é dividido, por $2n + 1$ raios, em $2n + 1$ setores congruentes. Qual é o número máximo de regiões do círculo determinadas por estes raios e por uma reta?
 >
@@ -930,11 +930,11 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Difference in the initial amounts of Paulo and Cezar, with both ending up with R$ 18*
+*Differenza tra le somme iniziali di Paulo e di Cezar, che finiscono entrambi con R$ 18*
 
-> Paulo and Cezar have some money. Paulo gives Cezar R\$$55{,}00$ and, next, Cezar gives Paulo $\frac{1}{3}$ of what he has. Thus, both end up with R\$$18{,}00$. The difference between the amounts each one had initially is:
+> Paulo e Cezar hanno del denaro. Paulo dà a Cezar R\$ $5{,}00$ e, subito dopo, Cezar dà a Paulo $\frac{1}{3}$ di quello che ha. Così entrambi restano con R\$ $18{,}00$. La differenza tra le somme che ciascuno aveva all'inizio è:
 >
-> (A) R\$$7{,}00$ \quad (B) R\$$8{,}00$ \quad (C) R\$$9{,}00$ \quad (D) R\$$10{,}00$ \quad (E) R\$$11{,}00$
+> (A) R\$ $7{,}00$ \quad (B) R\$ $8{,}00$ \quad (C) R\$ $9{,}00$ \quad (D) R\$ $10{,}00$ \quad (E) R\$ $11{,}00$
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -950,7 +950,7 @@ level: OBM Nível 2
 
 *Difference in initial amounts of Paulo and Cezar ending both with R\$18*
 
-> Paulo and Cezar have some money. Paulo gives Cezar R\$$55{,}00$ and, next, Cezar gives Paulo $\frac{1}{3}$ of what he has. Thus, both end up with R\$$18{,}00$. The difference between the amounts each one had initially is:
+> Paulo and Cezar have some money. Paulo gives Cezar R\$$5{,}00$ and, next, Cezar gives Paulo $\frac{1}{3}$ of what he has. Thus, both end up with R\$$18{,}00$. The difference between the amounts each one had initially is:
 > 
 > (A) R\$$7{,}00$ \quad (B) R\$$8{,}00$ \quad (C) R\$$9{,}00$ \quad (D) R\$$10{,}00$ \quad (E) R\$$11{,}00$
 
@@ -970,7 +970,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Days remaining rations feed cattle after buying and selling cows*
+*Por mais quantos dias após esta última compra ele pode alimentar o gado com a ração restante?*
 
 > Um fazendeiro tinha $24$ vacas e ração para alimentá-las por $60$ dias. Entretanto, $10$ dias depois, ele comprou mais $6$ vacas e $10$ dias depois dessa compra ele vendeu $20$ vacas. Por mais quantos dias após esta última compra ele pode alimentar o gado com a ração restante?
 >
@@ -1085,7 +1085,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum corridor width to push a rectangular table around a right-angle turn*
+*Se as dimensões da mesa são $a$ e $b$ (com $2a < b$), qual deve ser a largura mínima do corredor para que a mesa possa ser empurrada através dele?*
 
 > Uma mesa retangular, cujos pés têm rodas, deve ser empurrada por um corredor de largura constante, que forma um ângulo reto.
 >
@@ -1209,7 +1209,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of digits of the smallest perfect square ending in 2001*
+*Quantos dígitos tem o menor quadrado perfeito cujos quatro últimos dígitos são $2001$?*
 
 > Quantos dígitos tem o menor quadrado perfeito cujos quatro últimos dígitos são $2001$?
 >
@@ -1410,7 +1410,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of wolves among five animals where dogs tell truth and wolves lie*
+*Quantos lobos há entre os cinco animais?*
 
 > Cinco animais $A$, $B$, $C$, $D$, e $E$, são cães ou são lobos. Cães sempre contam a verdade e lobos sempre mentem. $A$ diz que $B$ é um cão. $B$ diz que $C$ é um lobo. $C$ diz que $D$ é um lobo. $D$ diz que $B$ e $E$ são animais de espécies diferentes. $E$ diz que $A$ é um cão. Quantos lobos há entre os cinco animais?
 >
@@ -1469,7 +1469,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Length FA in a circumscribable hexagon given five consecutive side lengths*
+*Se $AB = 1$, $BC = 2$, $CD = 3$, $DE = 4$ e $EF = 5$, quanto mede $FA$?*
 
 > O hexágono $ABCDEF$ é circunscritível. Se $AB = 1$, $BC = 2$, $CD = 3$, $DE = 4$ e $EF = 5$, quanto mede $FA$?
 >

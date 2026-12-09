@@ -15,7 +15,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 1 (all candidates): ten short, mostly independent problems on percentages, grading, weighings, glass shape, golden ratio, articulated quadrilateral, corner mirrors, tape roll, and sorting a table.*
+*Exercice 1, tous les candidats, Plus fort ! : questions largement indépendantes, de difficulté croissante à partir de la 7*
 
 > Exercice 1 (tous les candidats)
 >
@@ -243,7 +243,7 @@ level: Olympiades Première
 
 > **Esercizio 2 (candidati del percorso generale che seguono l'opzione « spé maths »)**
 >
-> *Sommiamo tutti i numeri distinti (Siamo tutte distinte).*
+> *Siamo tutte distinte.*
 >
 > In questo esercizio, il simbolo $n$ denota un numero intero naturale con $n\ge 1$; tutti gli insiemi considerati sono non vuoti, finiti e costituiti da numeri reali distinti; inoltre, ogni insieme finito $A=\{a_1,a_2,\ldots,a_n\}$ di $n$ elementi reali distinti sarà scritto con i suoi elementi ordinati come $a_1<a_2<\cdots<a_n$. Dato un tale insieme, indichiamo con $S(A)$ la somma dei suoi elementi, cioè $S(A)=a_1+\cdots+a_n$. In particolare, quando $n=1$ e $A=\{a_1\}$ è un insieme unitario, $S(A)=a_1$.
 >
@@ -327,9 +327,9 @@ level: Olympiades Première
 
 *Exercise 2 (general track, maths speciality): STD sets (all subset sums distinct) — examples/counterexamples, a recursive sequence shown to be geometric, and lower bounds for STD sequences using a probabilistic (variance) argument.*
 
-> **Exercice 2 (candidats de la filière générale suivant l'option « spé maths »)**
+> **Exercise 2 (candidates of the general track following the mathematics specialty)**
 > 
-> *We sum all distinct numbers (Nous sommes toutes distinctes).*
+> *We are all distinct.*
 > 
 > In this exercise, the symbol $n$ denotes a natural integer with $n\ge 1$; all sets considered are non-empty, finite, and consist of distinct real numbers; moreover, every finite set $A=\{a_1,a_2,\ldots,a_n\}$ of $n$ distinct real elements will be written with its elements ordered as $a_1<a_2<\cdots<a_n$. Given such a set, we write $S(A)$ for the sum of its elements, that is $S(A)=a_1+\cdots+a_n$. In particular, when $n=1$ and $A=\{a_1\}$ is a singleton, $S(A)=a_1$.
 > 
@@ -481,7 +481,7 @@ level: Olympiades Première
 
 > **Esercizio 3 (candidati del percorso generale CHE NON seguono l'opzione « spé maths » E TUTTI i candidati del percorso tecnologico)**
 >
-> *Piramidi di Pascal (Pyramides de Pascal)*
+> *Piramidi di Pascal*
 >
 > Una **piramide di Pascal** è un array triangolare di numeri interi naturali costruito nel modo seguente: la sua riga superiore contiene un numero, le due righe successive ne contengono due ciascuna, e così via. Inoltre, in ogni riga tranne l'ultima (quella in fondo), ciascun numero deve essere uguale alla distanza tra i due numeri collocati subito al di sotto di esso, uno alla sua sinistra e l'altro alla sua destra (ossia la differenza assoluta). Qui sotto è rappresentata, in pochi passaggi, la costruzione di un tale triangolo con $4$ righe (per esempio, partendo dalla riga di base $8,\ 4,\ 10,\ 7$ si ottiene $4,\ 6,\ 3$, poi $2,\ 3$, poi $1$).
 >
@@ -529,9 +529,9 @@ level: Olympiades Première
 
 *Exercise 3 (general track without maths speciality, and all technological track): Pascal pyramids of absolute differences — construction, counting entries, perfect pyramids, and where the largest entry must lie via a greatest-neighbour path argument.*
 
-> **Exercice 3 (candidats de la filière générale NE suivant PAS l'option « spé maths » ET TOUS les candidats de la filière technologique)**
+> **Exercise 3 (candidates of the general track NOT following the mathematics specialty, AND ALL candidates of the technological track)**
 > 
-> *Pascal Pyramids (Pyramides de Pascal)*
+> *Pascal pyramids*
 > 
 > A **Pascal pyramid** is a triangular array of natural integers formed in the following manner: its top line contains one number, the next two numbers, etc. Moreover, on every line except the last (the one at the bottom), each number must equal the distance between the two numbers situated just below it, one to its left and the other to its right (i.e. the absolute difference). Below is represented, in a few steps, the construction of such a triangle with $4$ lines (for instance, from the base line $8,\ 4,\ 10,\ 7$ one obtains $4,\ 6,\ 3$, then $2,\ 3$, then $1$).
 > 

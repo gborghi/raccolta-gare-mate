@@ -72,7 +72,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count distinct Somos sequences containing 2012*
+*Muitas pessoas conhecem a famosa sequência de Fibonacci, mas o que muita gente não sabe é que na mesma época um matemático brasileiro criou as sequências de Somanacci. Essas sequências são geradas a partir de…*
 
 > Muitas pessoas conhecem a famosa sequência de Fibonacci, mas o que muita gente não sabe é que na mesma época um matemático brasileiro criou as sequências de Somanacci. Essas sequências são geradas a partir de três termos iniciais inteiros positivos menores que $2012$. Diferente do que acontece na sequência de Fibonacci, cada termo de uma sequência de Somanacci é a soma de todos os termos anteriores. Quantas sequências de Somanacci distintas possuem o número $\mathbf{2012}$ em alguma posição?
 
@@ -117,7 +117,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Concurrence of XY, WZ and BC in triangle configuration*
+*Seja $ABC$ um triângulo, $M$ o ponto médio do lado $AC$ e $N$ o ponto médio do lado $AB$.*
 
 > Seja $ABC$ um triângulo, $M$ o ponto médio do lado $AC$ e $N$ o ponto médio do lado $AB$. Sejam $r$ e $z$ as reflexões das retas $BM$ e $CN$ sobre a reta $BC$, respectivamente. Defina também $D$ e $E$ como a interseção das retas $r$ e $z$ com a reta $MN$, respectivamente. Sejam $X$ e $Y$ os pontos de interseção entre os circuncírculos dos triângulos $BDM$ e $CEN$, $W$ a interseção das retas $BE$ e $CD$ e $Z$ a interseção entre as retas $XY$ e $WZ$. Prove que $XY$, $WZ$ e $BC$ são concorrentes.
 
@@ -211,7 +211,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find a+b given two equations in real numbers a and b*
+*Considere os números reais $a$ e $b$ tais que $(a + b)(a + 1)(b + 1) = 2$ e $a^2 + b^2 = 1$.*
 
 > Considere os números reais $a$ e $b$ tais que $(a + b)(a + 1)(b + 1) = 2$ e $a^2 + b^2 = 1$. Encontre o valor de $a + b$.
 

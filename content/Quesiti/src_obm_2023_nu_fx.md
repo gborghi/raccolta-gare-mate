@@ -62,7 +62,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Power series satisfying a differential equation; evaluate a series*
+*Seja $a_n = \dfrac{1}{\binom{2n}{n}}$, $\forall n \ge 1$.*
 
 > Seja $a_n = \dfrac{1}{\binom{2n}{n}}$, $\forall n \ge 1$.
 >

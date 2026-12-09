@@ -79,7 +79,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Among eighteen consecutive three-digit integers one is divisible by its digit sum*
+*Mostre que, entre dezoito inteiros consecutivos de três algarismos, sempre existe algum que é divisível pela soma de seus algarismos.*
 
 > Mostre que, entre dezoito inteiros consecutivos de três algarismos, sempre existe algum que é divisível pela soma de seus algarismos.
 
@@ -283,7 +283,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Totiente de Euler phi: prove que, para todo m, existe n tal que phi(n) = m!.*
+*Seja $n$ um inteiro positivo.*
 
 > Seja $n$ um inteiro positivo. Definimos $\varphi(n) = \left(1 - \dfrac{1}{p_1}\right) \cdot \left(1 - \dfrac{1}{p_2}\right) \cdot \ldots \cdot \left(1 - \dfrac{1}{p_k}\right) \cdot n$, onde $p_1, p_2, \ldots, p_k$ são os fatores primos distintos de $n$. Prove que para todo $m \ge 1$, existe $n$ tal que $\varphi(n) = m!$.
 >

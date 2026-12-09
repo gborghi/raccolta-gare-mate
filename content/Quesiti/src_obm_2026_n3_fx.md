@@ -143,7 +143,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Permutations of 1..2026 and the 2026 cyclic weighted sums; least number of distinct values.*
+*Para cada permutação $a=(a_1,a_2,a_3,\ldots,a_{2026})$ de $(1,2,3,\ldots,2026)$, considere os números a seguir:*
 
 > Para cada permutação $a=(a_1,a_2,a_3,\ldots,a_{2026})$ de $(1,2,3,\ldots,2026)$, considere os números a seguir:
 >

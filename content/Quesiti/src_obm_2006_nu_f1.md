@@ -61,7 +61,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Volume of solid defined by floor sum condition*
+*Seja $N$ um inteiro positivo.*
 
 > Seja $N$ um inteiro positivo. Calcule, em função de $N$, o volume do sólido definido por:
 > $$x,\, y,\, z \in [0,+\infty), \quad \lfloor x \rfloor + \lfloor y \rfloor + \lfloor z \rfloor \le N.$$
@@ -109,7 +109,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Bound f(x)<3/2 from ODE with initial conditions*
+*Dada $f:\mathbb{R}\to[0,+\infty)$ duas vezes diferenciável com $f(0)=0$, $f'(0)=1$, $1+f(x)=\dfrac{1}{f''(x)}$, mostre que $\forall x\in[0,1]$, $f(1)<\dfrac{3}{2}$.*
 
 > Dada $f:\mathbb{R}\to[0,+\infty)$ duas vezes diferenciável com $f(0)=0$, $f'(0)=1$, $1+f(x)=\dfrac{1}{f''(x)}$, mostre que $\forall x\in[0,1]$, $f(1)<\dfrac{3}{2}$.
 
@@ -156,7 +156,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Locus of midpoints of chords of a hyperbola parallel to a line*
+*Obs: Uma corda de uma hipérbole é um segmento cujos extremos pertencem à hipérbole.*
 
 > Dada uma hipérbole e uma reta não paralela às assíntotas, determine o lugar geométrico dos pontos médios das cordas da hipérbole paralelas à reta dada.
 >
@@ -267,7 +267,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Probability that minimum pairwise distance exceeds m*
+*Determine, em função do número positivo $m$, a probabilidade de que $$\min\{|x_{1}-x_{2}|,|x_{1}-x_{3}|,|x_{2}-x_{3}|\}>m.$$*
 
 > Escolha três pontos $x_{1}$, $x_{2}$, $x_{3}$ aleatoriamente, independentemente e com distribuição uniforme no intervalo $[0,1]$. Determine, em função do número positivo $m$, a probabilidade de que
 > $$\min\{|x_{1}-x_{2}|,|x_{1}-x_{3}|,|x_{2}-x_{3}|\}>m.$$

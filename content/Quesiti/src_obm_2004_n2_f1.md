@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Value of 2^6+2^6+2^6+2^6-4^4*
+*Quanto é $2^6 + 2^6 + 2^6 + 2^6 - 4^4$?*
 
 > Quanto é $2^6 + 2^6 + 2^6 + 2^6 - 4^4$?
 >
@@ -68,7 +68,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Value of ratio of two consecutive-integer-sum expressions*
+*O valor numérico de $\dfrac{22 \nabla 26}{4 \nabla 6}$ é:*
 
 > Se $m$ e $n$ são inteiros não negativos com $m < n$, definimos $m \nabla n$ como a soma dos inteiros entre $m$ e $n$, incluindo $m$ e $n$. Por exemplo, $5 \nabla 8 = 5 + 6 + 7 + 8 = 26$.
 >
@@ -127,7 +127,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Height of banknote pile for monthly salary converted to cruzados*
+*Se uma pilha de 100 notas novas tem 1,5 cm de altura, o salário em cruzados de João faria uma pilha de altura:*
 
 > Entre 1986 e 1989, época em que vocês ainda não tinham nascido, a moeda do país era o cruzado (Cz$). Com a imensa inflação que tivemos, a moeda foi mudada algumas vezes: tivemos o cruzado novo, o cruzeiro, o cruzeiro real e, finalmente, o real. A conversão entre o cruzado e o real é:
 > $$1 \text{ real} = 2{.}750{.}000{.}000 \text{ cruzados}$$
@@ -183,7 +183,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum rods to build a strip of 32 hexagons*
+*Quantas varetas, no mínimo, são necessárias para montar o arranjo?*
 
 > O arranjo a seguir, composto por 32 hexágonos, foi montado com varetas, todas com comprimento igual ao lado do hexágono. Quantas varetas, no mínimo, são necessárias para montar o arranjo?
 >
@@ -240,7 +240,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Units digit of product of odd numbers from 1 to 99*
+*O algarismo das unidades do número $1 \times 3 \times 5 \times \cdots \times 97 \times 99$ é:*
 
 > O algarismo das unidades do número $1 \times 3 \times 5 \times \cdots \times 97 \times 99$ é:
 >
@@ -401,7 +401,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of a rectangle with perimeter 100 and diagonal x*
+*Qual é a área do retângulo?*
 
 > O perímetro de um retângulo é 100 e a diagonal mede $x$. Qual é a área do retângulo?
 >
@@ -454,7 +454,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Missing units digit of a 4-digit sum of five consecutive numbers*
+*Este algarismo só pode ser:*
 
 > Ao somar cinco números consecutivos em sua calculadora, Esmeralda encontrou um número de 4 algarismos: $2\,0\,0\,*$. O último algarismo não está nítido, pois o visor da calculadora está arranhado, mas ela sabe que ele não é zero. Este algarismo só pode ser:
 >
@@ -560,7 +560,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Value of x^2+6xy+y^2 given x+y=8 and xy=15*
+*Se $x + y = 8$ e $xy = 15$, qual é o valor de $x^2 + 6xy + y^2$?*
 
 > Se $x + y = 8$ e $xy = 15$, qual é o valor de $x^2 + 6xy + y^2$?
 >
@@ -672,7 +672,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find angle x in a zigzag/star figure with marked angles*
+*Na figura, quanto vale $x$?*
 
 > Na figura, quanto vale $x$?
 >
@@ -780,7 +780,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum digit-sum of the digit-sum of a three-digit number*
+*Qual é o maior valor da soma dos algarismos da soma dos algarismos de um número de três algarismos?*
 
 > Qual é o maior valor da soma dos algarismos da soma dos algarismos de um número de três algarismos?
 >
@@ -996,7 +996,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Determine PQ no triângulo retângulo em que a altura PF resulta em QF=9, RF=5, PR=13.*
+*Se $PR = 13$, qual é a medida de $PQ$?*
 
 > No triângulo $PQR$, a altura $PF$ divide o lado $QR$ em dois segmentos de medidas $QF = 9$ e $RF = 5$. Se $PR = 13$, qual é a medida de $PQ$?
 >
@@ -1175,7 +1175,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Side of square sheet cut into 41 unit squares plus one larger square*
+*Qual é a medida do lado da folha?*
 
 > Uma folha quadrada foi cortada em 42 quadrados menores, dos quais um tem área maior do que $1 \text{ cm}^2$ e os demais têm área de $1 \text{ cm}^2$. Qual é a medida do lado da folha?
 >

@@ -170,7 +170,7 @@ level: Olimpiade Polacca Round 3
 
 > Per un numero naturale $k$, indichiamo con $p(k)$ il più piccolo numero primo che non divide $k$. Definiamo $q(k)$ come il prodotto di tutti i primi minori di $p(k)$ se $p(k) > 2$, e come 1 altrimenti. La successione $(x_n)$ è data da $x_0 = 1$ e
 >
-> $$x_{n+1} = \frac{x_n\, p(x_n)}{q(x_n)} \qquad \text{for } n = 0, 1, 2, \ldots.$$
+> $$x_{n+1} = \frac{x_n\, p(x_n)}{q(x_n)} \qquad \text{per } n = 0, 1, 2, \ldots.$$
 >
 > Determinare tutti gli interi positivi $n$ tali che $x_n = 111111$.
 

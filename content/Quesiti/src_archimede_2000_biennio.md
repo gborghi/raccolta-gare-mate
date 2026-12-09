@@ -6,8 +6,6 @@ family: archimede
 year: '2000'
 level: biennio
 ---
-**Data della gara:** 5 dicembre 2000
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2000_biennio"></div>
 
 

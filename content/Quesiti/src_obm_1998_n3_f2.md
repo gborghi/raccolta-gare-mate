@@ -107,7 +107,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Line through midpoints of opposite sides of convex quadrilateral bisects both diagonals*
+*Mostre que as duas diagonais têm o mesmo comprimento.*
 
 > Uma reta que passa pelos pontos médios de dois lados opostos de um quadrilátero convexo forma ângulos iguais com ambas as diagonais. Mostre que as duas diagonais têm o mesmo comprimento.
 
@@ -197,7 +197,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Determine f(1998) para uma função que satisfaz uma equação funcional dada.*
+*Seja $f: \mathbb{N} \to \mathbb{R}$ uma função tal que $f(1) = 999$ e $$f(1) + f(2) + \cdots + f(n) = n^2 f(n)$$ para todo $n$ inteiro positivo.*
 
 > Seja $f: \mathbb{N} \to \mathbb{R}$ uma função tal que $f(1) = 999$ e
 > $$f(1) + f(2) + \cdots + f(n) = n^2 f(n)$$

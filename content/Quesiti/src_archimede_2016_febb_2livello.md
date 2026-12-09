@@ -188,7 +188,7 @@ level: 2 livello
 
 > Cecilia has a die with six faces (numbered from 1 to 6) and 4 colours available. In how many ways can she colour the six faces of the die, using at least three different colours in all, so that opposite faces have different colours?
 >
-> - **(A)** 43 · 33
+> - **(A)** $4^3$ · $3^3$
 > - **(B)** $3^6$ −$2^6$
 > - **(C)** $2^6$ · $3^2$
 > - **(D)** $2^4$ · 3 · 5 · 7
@@ -520,11 +520,11 @@ level: 2 livello
 
 > Alberto and Barbara are playing table football. Before they start, they decide that the match will end as soon as one of them has scored 3 goals more than the other. Given that, for every ball played, both Alberto and Barbara have a 50% chance of scoring, what is the probability that the match does not end before the twenty-first goal?
 >
-> - **(A)** 39 218
+> - **(A)** 39 $2^{18}$
 > - **(B)** 310 $2^{20}$
 > - **(C)** 320 $2^{40}$
 > - **(D)** 13 · 17 · 19 · 31 $2^{18}$
-> - **(E)** 3 · 7 · 13 · 17 · 19 218
+> - **(E)** 3 · 7 · 13 · 17 · 19 $2^{18}$
 
 
 **Topic:** [[topic_probabilita|Probability and statistics]]

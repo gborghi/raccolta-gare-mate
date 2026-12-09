@@ -53,7 +53,7 @@ level: squadre
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Somma numeri 2 cifre uguali a quadrato decine piu cubo unita*
+*Somma dei numeri di due cifre uguali al quadrato delle decine più il cubo delle unità*
 
 > Cocktail di Benvenuto
 > Finalmente si parte per la crociera, e tutto inizia nel migliore dei modi: con un aperitivo inaugurale. S-Higgs e
@@ -72,9 +72,9 @@ level: squadre
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sum of two-digit numbers equal to the square of the tens digit plus the cube of the units digit*
+*Sum of the two-digit numbers equal to the square of the tens digit plus the cube of the units digit*
 
-> Welcome Cocktail Finally, the cruise is about to begin, and everything starts in the best possible way: with an inaugural aperitif. S-Higgs and Scoobe-Zout are already salivating, but they discover that, to be able to take part in the buffet, one must find an n-digit two-digit number equal to the sum of the square of the tens digit and the cube of the units digit. Determine the sum of all numbers with these properties.
+> Welcome Cocktail Finally, the cruise is about to begin, and everything starts in the best possible way: with an inaugural aperitif. S-Higgs and Scoobe-Zout are already salivating, but they discover that, to be able to take part in the buffet, one must find a two-digit number n equal to the sum of the square of the tens digit and the cube of the units digit. Determine the sum of all numbers with these properties.
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]

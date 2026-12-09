@@ -62,7 +62,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count 4-digit biquadrate numbers*
+*Encontre um outro número biquadrado.*
 
 > Dizemos que um número $N$ de quatro algarismos é biquadrado quando é igual à soma dos quadrados de dois números: um é formado pelos dois primeiros algarismos de $N$, na ordem em que aparecem em $N$ e o outro, pelos dois últimos algarismos de $N$, também na ordem em que aparecem em $N$.
 >
@@ -156,7 +156,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Point on perimeter of right triangle minimizing sum of distances*
+*Dentre os pontos $P$ pertencentes ao perímetro do triângulo, encontre aquele que minimiza a soma $AP + BP + CP$.*
 
 > O triângulo $ABC$ é retângulo em $A$. Dentre os pontos $P$ pertencentes ao perímetro do triângulo, encontre aquele que minimiza a soma $AP + BP + CP$.
 
@@ -248,7 +248,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Closed form for a telescoping sum involving powers of 3*
+*Calcule a soma $$\sum_{k=0}^{n} \frac{2^{k+1}}{3^{2^{k}}+1} = \frac{2^{1}}{3^{1}+1} + \frac{2^{2}}{3^{2}+1} + \frac{2^{3}}{3^{4}+1} + \frac{2^{4}}{3^{8}+1} + \cdots +…*
 
 > Calcule a soma
 > $$\sum_{k=0}^{n} \frac{2^{k+1}}{3^{2^{k}}+1} = \frac{2^{1}}{3^{1}+1} + \frac{2^{2}}{3^{2}+1} + \frac{2^{3}}{3^{4}+1} + \frac{2^{4}}{3^{8}+1} + \cdots + \frac{2^{n+1}}{3^{2^{n}}+1}.$$
@@ -290,5 +290,3 @@ level: OBM Nível 3
 **Area:** [[Algebra e Analisi|Algebra and analysis]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
 **Risposta:** $1 - \dfrac{2^{n+1}}{3^{2^{n+1}}-1}$
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1pVKqURzPw84tCEK8gfD_OWrWrg3t7l7s/view)
-
-

@@ -135,7 +135,7 @@ level: Olimpiade Polacca Round 2
 
 > Dato un numero naturale $c$, si definisca la successione $(a_n)$ mediante $a_1=1$ e
 >
-> $$a_{n+1}=d(a_n)+c \quad \text{for } n=1,2,\ldots,$$
+> $$a_{n+1}=d(a_n)+c \quad \text{per } n=1,2,\ldots,$$
 >
 > dove $d(m)$ indica il numero dei divisori positivi di $m\in\mathbb{N}$. Dimostrare che esiste un intero positivo $k$ tale che la successione $a_k, a_{k+1}, a_{k+2}, \ldots$ sia periodica.
 

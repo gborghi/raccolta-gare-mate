@@ -6,8 +6,6 @@ family: archimede
 year: '2010'
 level: triennio
 ---
-**Data della gara:** 17 novembre 2010
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2010_triennio"></div>
 
 
@@ -512,7 +510,7 @@ level: triennio
 
 > Valeria must choose the combination of her safe, which must be a five-digit number, all of whose digits are different from zero, divisible by three, and such that of the first four digits (from left) two are even and two are odd. How many possibilities does she have?
 >
-> - **(A)** 25 · 52,
+> - **(A)** $2^5$ · $5^2$,
 > - **(B)** $2^5$ · 52 · $3^2$,
 > - **(C)** $2^2$ · 53 · $3^2$,
 > - **(D)** $5^2$ · $3^4$,

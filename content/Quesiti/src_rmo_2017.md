@@ -182,9 +182,9 @@ level: RMO
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Dimostrazioni della disuguaglianza ciclica per numeri reali maggiori di 1*
+*Dimostrare la disuguaglianza ciclica per numeri reali maggiori di 1*
 
-> Sia $x, y, z$ be real numbers, each greater than $1$. Dimostrare che $$\frac{x+1}{y+1} + \frac{y+1}{z+1} + \frac{z+1}{x+1} \le \frac{x-1}{y-1} + \frac{y-1}{z-1} + \frac{z-1}{x-1}.$$
+> Siano $x, y, z$ numeri reali, ciascuno maggiore di $1$. Dimostrare che $$\frac{x+1}{y+1} + \frac{y+1}{z+1} + \frac{z+1}{x+1} \le \frac{x-1}{y-1} + \frac{y-1}{z-1} + \frac{z-1}{x-1}.$$
 
 
 **Topic:** [[topic_disuguaglianze|Disuguaglianze]], [[topic_algebra|Algebra]]

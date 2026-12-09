@@ -153,7 +153,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count distinct paths from A to B on unit-segment figure without revisiting a point*
+*![[src_obm_2001_nu_f2__Q04.png]]*
 
 > Caminhando sobre os segmentos unitários da figura abaixo, determine quantos percursos distintos existem de $A$ até $B$ sem passar duas vezes por um mesmo ponto.
 >

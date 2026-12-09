@@ -63,7 +63,7 @@ level: Olimpiade Polacca Round 3
 *Dati un numero irrazionale a in (0,1) e un intero positivo N, trovare interi positivi p, q, r, s tali che p/q < a < r/s, r/s - p/q < 1/N e rq - ps = 1.*
 
 > Sia dato un numero irrazionale $a$ nell'intervallo $(0,1)$ e un numero intero positivo $N$. Dimostrare che esistono numeri interi positivi $p,q,r,s$ tali che
-> $$\frac{p}{q} < a < \frac{r}{s}, \quad \frac{r}{s} - \frac{p}{q} < \frac{1}{N}, \quad \text{and} \quad rq - ps = 1.$$
+> $$\frac{p}{q} < a < \frac{r}{s}, \quad \frac{r}{s} - \frac{p}{q} < \frac{1}{N}, \quad \text{e} \quad rq - ps = 1.$$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_cassetti|Principio dei cassetti]], [[method_estremalita|Estremalità]]

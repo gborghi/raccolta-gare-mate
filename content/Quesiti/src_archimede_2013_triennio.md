@@ -6,8 +6,6 @@ family: archimede
 year: '2013'
 level: triennio
 ---
-**Data della gara:** 27 novembre 2013
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2013_triennio"></div>
 
 
@@ -487,9 +485,9 @@ level: triennio
 
 *Increasing order of 3^33, 4^30, 5^25*
 
-> How are the three numbers 333, 430, 525 ordered in increasing size?
+> How are the three numbers $3^{33}$, 430, $5^{25}$ ordered in increasing size?
 >
-> - **(A)** 333 < 430 < 525
+> - **(A)** $3^{33}$ < 430 < $5^{25}$
 > - **(B)** $3^{33}$ < 525 < $4^{30}$
 > - **(C)** $4^{30}$ < 333 < $5^{25}$
 > - **(D)** $4^{30}$ < 525 < $3^{33}$

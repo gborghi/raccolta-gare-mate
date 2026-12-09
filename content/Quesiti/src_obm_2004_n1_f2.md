@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Digit sum of a sum of fractions with powers of 2*
+*Qual é a soma dos algarismos do número $$\frac{2^{2}+2^{3}+2^{4}+\cdots+2^{2005}+2^{2006}}{2^{2}+2^{2}+2^{3}+\cdots+2^{2004}+2^{2005}}?*
 
 > Qual é a soma dos algarismos do número
 > $$\frac{2^{2}+2^{3}+2^{4}+\cdots+2^{2005}+2^{2006}}{2^{2}+2^{2}+2^{3}+\cdots+2^{2004}+2^{2005}}?$$
@@ -156,7 +156,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Numbers 1–99 written side by side; erase even-position digits 4 times*
+*Repetindo essa operação mais 4 vezes, quantos algarismos irão sobrar?*
 
 > Os números de 1 a 99 são escritos lado a lado: $123456789101112\ldots9899$. Então aplicamos a seguinte operação: apagamos os algarismos que aparecem nas posições pares, obtendo $13579012\ldots89$. Repetindo essa operação mais 4 vezes, quantos algarismos irão sobrar?
 
@@ -301,7 +301,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Card game: count cards used and minimum draws to guarantee two blue*
+*Quantos cartões Jade deverá retirar para ter certeza de que há dois cartões azuis entre os retirados?*
 
 > Jade escreveu todos os números de 3 algarismos em cartões amarelos, um por cartão e escreveu todos os números de 4 algarismos em cartões azuis, um por cartão. Os cartões são todos do mesmo tamanho.
 >

@@ -145,7 +145,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Splitting pile of 100 stones; sum of products written in squares*
+*Quais são os possíveis valores da soma de todos os produtos escritos no quadro?*
 
 > Esmeralda tem uma pilha com $100$ pedras. Ela divide essa pilha em duas novas pilhas e em seguida multiplica as quantidades de pedras nessas duas novas pilhas e escreve o produto em um quadro. Ela então escolhe uma pilha com mais de uma pedra e repete esse procedimento: a pilha é dividida em duas, as quantidades de pedras nessas duas pilhas são multiplicadas e o produto escrito no quadro. Esta operação é realizada até se obter apenas pilhas com $1$ pedra cada.
 >
@@ -196,7 +196,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two-player game: alternately pick integer greater than double previous; who reaches 2004?*
+*Qual dos dois tem estratégia vencedora, ou seja, consegue escolher o número $2004$ independentemente das jogadas do adversário?*
 
 > Em um jogo para dois participantes, Arnaldo e Bernaldo alternadamente escolhem um número inteiro positivo. A cada jogada, deve-se escolher um número maior que o último número escolhido e menor que o dobro do último número escolhido.
 >
@@ -247,7 +247,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Midpoint of hypotenuse; circumcenters of sub-triangles; tangency*
+*Seja $D$ o ponto médio da hipotenusa $AB$ de um triângulo retângulo $ABC$.*
 
 > Seja $D$ o ponto médio da hipotenusa $AB$ de um triângulo retângulo $ABC$. Sejam $O_1$ e $O_2$ os circuncentros dos triângulos $ADC$ e $DBC$, respectivamente.
 >

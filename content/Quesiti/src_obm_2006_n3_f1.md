@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Age word problem: Neto was half his grandfather's age at end of 1994; sum of birth years is 3844; find Neto's age in 2006.*
+*Quantos anos Neto completa em 2006?*
 
 > No fim de 1994, Neto tinha a metade da idade de sua avó. A soma dos anos de nascimento dos dois é 3844. Quantos anos Neto completa em 2006?
 >
@@ -71,7 +71,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count distinct sums of pairs of distinct numbers from {1,2,...,2006}.*
+*Quantos resultados diferentes podemos obter somando pares de números distintos do conjunto $\{1, 2, \ldots, 2006\}$?*
 
 > Quantos resultados diferentes podemos obter somando pares de números distintos do conjunto $\{1, 2, \ldots, 2006\}$?
 >
@@ -231,7 +231,13 @@ level: OBM Nível 3
 
 *Three squares glued by their vertices to one another and to two vertical sticks; find angle x.*
 
-> Three squares are glued by their vertices to one another and to two vertical sticks, as the figure shows. What is the measure of angle $x$?
+> Three squares are glued by their vertices to one another and to two vertical sticks, as the figure shows.
+>
+> $75^\circ$
+>
+> $30^\circ$ \quad $126^\circ$
+>
+> What is the measure of angle $x$?
 > 
 > (A) $39^\circ$ \quad (B) $41^\circ$ \quad (C) $43^\circ$ \quad (D) $44^\circ$ \quad (E) $46^\circ$
 
@@ -308,7 +314,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Place digits 4,5,6,7,8,9 in spaces forming three two-digit numbers in strictly decreasing order; count arrangements.*
+*$\_\_ > \_\_ > \_\_$*
 
 > De quantas maneiras podemos colocar, em cada espaço abaixo, um entre os algarismos 4, 5, 6, 7, 8, 9, de modo que todos os seis algarismos apareçam e formem, em cada membro, números de dois algarismos que satisfazem a dupla desigualdade?
 >
@@ -371,7 +377,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Identify which monomial expression cannot equal 24 for suitable positive integers a,b,c.*
+*Que expressão não pode representar o número 24 para valores inteiros positivos convenientes de $a$, $b$ e $c$?*
 
 > Que expressão não pode representar o número 24 para valores inteiros positivos convenientes de $a$, $b$ e $c$?
 >
@@ -428,7 +434,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*For how many values of a is 2a^2+2a+19 not prime.*
+*Qual dos valores abaixo de $x$ é tal que $2x^2 + 2x + 19$ não é um número primo?*
 
 > Qual dos valores abaixo de $x$ é tal que $2x^2 + 2x + 19$ não é um número primo?
 >
@@ -485,7 +491,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Positive reals a,b,c summing to 1 and being sides of a triangle; pick correct set of inequalities.*
+*Sejam $a$, $b$ e $c$ números reais positivos cuja soma é 1.*
 
 > Sejam $a$, $b$ e $c$ números reais positivos cuja soma é 1. Se $a$, $b$ e $c$ são as medidas dos lados de um triângulo, podemos concluir que
 >
@@ -613,7 +619,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count real triples (x,y,z) satisfying x(x+y+z)=2005, y(x+y+z)=2006, z(x+y+z)=2007.*
+*Quantos ternos de números reais $x$, $y$, $z$ satisfazem o sistema abaixo?*
 
 > Quantos ternos de números reais $x$, $y$, $z$ satisfazem o sistema abaixo?
 > $$\begin{cases} x(x + y + z) = 2005 \\ y(x + y + z) = 2006 \\ z(x + y + z) = 2007 \end{cases}$$
@@ -1363,7 +1369,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Among the 2161 products 0·2160, 1·2159, ..., 2160·0, count how many are multiples of 2160.*
+*Quantos deles são múltiplos de 2160?*
 
 > Considere os 2161 produtos $0 \cdot 2160$, $1 \cdot 2159$, $2 \cdot 2158$, $\ldots$, $2160 \cdot 0$. Quantos deles são múltiplos de 2160?
 >

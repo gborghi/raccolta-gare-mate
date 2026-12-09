@@ -661,13 +661,13 @@ level: IOQM
 *f(n)=resto della divisione di n^n per 7; periodo minimo T*
 
 > Sia $f$ la funzione definita da
-> $$f(n) = \text{remainder when } n^n \text{ is divided by } 7,$$
+> $$f(n) = \text{resto di } n^n \text{ diviso per } 7,$$
 > per tutti gli interi positivi $n$. Trovare il più piccolo intero positivo $T$ tale che $f(n + T) = f(n)$ per tutti gli interi positivi $n$.
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_congruenze|Congruenze]], [[method_ricorsione|Ricorsione]], [[method_casework|Analisi per casi]]
-**Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
+**Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di schemi]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
 
 

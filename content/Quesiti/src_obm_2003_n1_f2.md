@@ -67,7 +67,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count integers less than 2003^2 and 2004^2 that are multiples of 100*
+*Quantos números inteiros maiores do que $2003^2$ e menores do que $2004^2$ são múltiplos de $100$?*
 
 > Quantos números inteiros maiores do que $2003^2$ e menores do que $2004^2$ são múltiplos de $100$?
 
@@ -119,7 +119,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count triangles formed by segments in a figure*
+*Quantos triângulos existem cujos lados estão sobre alguns dos segmentos traçados na figura ao lado?*
 
 > Quantos triângulos existem cujos lados estão sobre alguns dos segmentos traçados na figura ao lado?
 
@@ -336,7 +336,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Dice tower: minimize visible face dots sum*
+*Qual é o menor número de pontos que Beatriz pode obter somando todos os pontos das dezoito faces da superfície da torre?*
 
 > Em um dado comum a soma dos pontos sobre faces opostas é sempre $7$. Beatriz construiu uma torre com $4$ dados comuns iguais, colando as faces como mostrado na figura. Qual é o menor número de pontos que Beatriz pode obter somando todos os pontos das dezoito faces da superfície da torre?
 
@@ -392,7 +392,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Multiplication 45 times a3 equals 3bcd; find b+c+d*
+*$$\begin{array}{r} 45 \\ \times\; a3 \\ \hline 3bcd \end{array}$$ Calcule $b + c + d$.*
 
 > Na multiplicação a seguir $a$, $b$, $c$ e $d$ são algarismos.
 > $$\begin{array}{r} 45 \\ \times\; a3 \\ \hline 3bcd \end{array}$$
@@ -562,7 +562,7 @@ $$\begin{array}{r} 45 \\ \times\; a3 \\ \hline 3bcd \end{array}$$
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Positive integers less than 120 expressible as sum of two or more distinct powers of 3*
+*Quais números inteiros positivos menores que $120$ podem ser escritos como soma de duas ou mais potências distintas de base $3$ e exponente positivo?*
 
 > Quais números inteiros positivos menores que $120$ podem ser escritos como soma de duas ou mais potências distintas de base $3$ e exponente positivo? Por exemplo, $12 = 3^{2} + 3^{1}$ é um número deste tipo mas $18 = 3^{2} + 3^{2}$ não é.
 
@@ -610,7 +610,7 @@ $$\begin{array}{r} 45 \\ \times\; a3 \\ \hline 3bcd \end{array}$$
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two squares ABCD and FHIJ share a side line; find area of square BEFG*
+*Calcule a área do quadrado $BEFG$.*
 
 > No desenho ao lado, o quadrado $ABCD$ tem área de $64\text{ cm}^2$ e o quadrado $FHIJ$ tem área de $36\text{ cm}^2$. Os vértices $A$, $D$, $E$, $H$ e $I$ dos três quadrados pertencem a uma mesma reta. Calcule a área do quadrado $BEFG$.
 

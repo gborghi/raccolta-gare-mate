@@ -62,7 +62,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Right triangle, midpoint of hypotenuse, perpendicularity and quadrilateral area*
+*Seja $M$ o ponto médio da hipotenusa $AC$ e seja $D$ um ponto, distinto de $A$, tal que $BM = MD$ e $AB = BD$.*
 
 > No triângulo retângulo $ABC$, os catetos $AB$ e $BC$ medem, respectivamente, 3 cm e 4 cm. Seja $M$ o ponto médio da hipotenusa $AC$ e seja $D$ um ponto, distinto de $A$, tal que $BM = MD$ e $AB = BD$.
 >
@@ -133,9 +133,9 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Since the ratio of the products equals 1/11, determine the cyclic sum of a/(a+b).*
+*Dato un rapporto di prodotti uguale a 1/11, qual è il valore della somma ciclica*
 
-> Given that $$\frac{(a-b)(b-c)(c-a)}{(a+b)(b+c)(c+a)} = \frac{1}{11},$$ what is the value of $$\frac{a}{a+b} + \frac{b}{b+c} + \frac{c}{c+a}\,?$$
+> Dato che $$\frac{(a-b)(b-c)(c-a)}{(a+b)(b+c)(c+a)} = \frac{1}{11},$$ qual è il valore di $$\frac{a}{a+b} + \frac{b}{b+c} + \frac{c}{c+a}\,?$$
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_simmetria|Simmetria]]
@@ -147,7 +147,7 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Given product ratio equals 1/11, find cyclic sum of a/(a+b)*
+*Given a ratio of products equal to 1/11, what is the value of the cyclic sum*
 
 > Given that $$\frac{(a-b)(b-c)(c-a)}{(a+b)(b+c)(c+a)} = \frac{1}{11},$$ what is the value of $$\frac{a}{a+b} + \frac{b}{b+c} + \frac{c}{c+a}\,?$$
 
@@ -209,7 +209,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove 1^2005 + 2^2005 + ... + 2005^2005 is divisible by 1+2+...+2005*
+*Prove que o número $1^{2005} + 2^{2005} + 3^{2005} + \cdots + 2005^{2005}$ é múltiplo de $1 + 2 + 3 + \cdots + 2005$.*
 
 > Prove que o número $1^{2005} + 2^{2005} + 3^{2005} + \cdots + 2005^{2005}$ é múltiplo de $1 + 2 + 3 + \cdots + 2005$.
 

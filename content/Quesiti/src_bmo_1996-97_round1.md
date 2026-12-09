@@ -66,10 +66,10 @@ level: BMO Round 1
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Successione con a_{n+1} definita mediante la somma delle cifre; trovare a_{1997}*
+*Successione con a_{n+1} definita mediante il massimo fattore primo di n+1; trovare a_{1997}*
 
 > Per gli interi positivi $n \geq 1$, si definisca la successione $a_1, a_2, a_3, \ldots$ mediante
-> $$a_1 = 1, \quad a_{n+1} = a_n + \frac{n+1}{\text{largest prime factor of }(n+1)}, \quad n \geq 1.$$
+> $$a_1 = 1, \quad a_{n+1} = a_n + \frac{n+1}{\text{massimo fattore primo di }(n+1)}, \quad n \geq 1.$$
 > Determinare il valore di $a_{1997}$.
 
 

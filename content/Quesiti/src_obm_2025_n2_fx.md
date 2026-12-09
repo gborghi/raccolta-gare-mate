@@ -105,7 +105,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove que o quadrilátero KDMR é cíclico num triângulo acutângulo com ortocentro.*
+*Seja $ABC$ um triângulo acutângulo com $AB < AC$.*
 
 > Seja $ABC$ um triângulo acutângulo com $AB < AC$. Sejam $D$, $E$, $F$ os pés das alturas de $A$, $B$, $C$, respectivamente, e seja $M$ o ponto médio de $BC$. Seja $P$ o ponto de interseção das retas $EF$ e $BC$. Seja $H$ o ortocentro de $ABC$. A reta $PH$ intersecta o círculo de diâmetro $AH$ novamente no ponto $J$. Seja $R$ a reflexão de $A$ por $BC$. As retas $JD$ e $PR$ se encontram em $K$. Prove que o quadrilátero $KDMR$ é cíclico.
 
@@ -276,7 +276,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum size of an obstructive diagonal set in triangulations of convex n-gon*
+*Seja $\mathcal{P}$ um polígono convexo de $n$ vértices, $n \ge 4$.*
 
 > Seja $\mathcal{P}$ um polígono convexo de $n$ vértices, $n \ge 4$. Podemos particionar $\mathcal{P}$ em triângulos, traçando diagonais que não se intersectam no interior de $\mathcal{P}$. Uma partição desse tipo é chamada de triangulação. Um conjunto $X$ de diagonais de $\mathcal{P}$ é dito obstrutivo se tem a seguinte propriedade: qualquer triangulação de $\mathcal{P}$ utiliza ao menos uma diagonal que pertence ao conjunto $X$.
 >

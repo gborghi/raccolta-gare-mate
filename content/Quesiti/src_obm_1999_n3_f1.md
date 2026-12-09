@@ -65,7 +65,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Hotel guests: maximum eating none of three meats*
+*Qual é o maior número possível de pessoas que não comem nenhum desses dois tipos de carne?*
 
 > Em um hotel há 100 pessoas. 30 comem porco, 60 comem galinha e 80 comem alface. Qual é o maior número possível de pessoas que não comem nenhum desses dois tipos de carne?
 >
@@ -169,7 +169,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Raízes de equação quadrática: determine a-b a partir das condições de produto e soma*
+*Então, $a - b$ é igual a:*
 
 > Sendo $a \neq b$ e $b \neq 0$, sabe-se que as raízes da equação $x^2 + ax + b = 0$ são exatamente $a$ e $b$. Então, $a - b$ é igual a:
 >
@@ -334,7 +334,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Larger root minus smaller root of given quadratic*
+*A diferença entre a maior raiz e a menor raiz da equação $(2x - 45)^2 - (x - 21)^2 = 0$ é:*
 
 > A diferença entre a maior raiz e a menor raiz da equação $(2x - 45)^2 - (x - 21)^2 = 0$ é:
 >
@@ -440,7 +440,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Range of x satisfying cos x = 1/4 with 0 < x < 90*
+*Se $0^\circ < x < 90^\circ$ e $\cos x = \dfrac{1}{4}$ então $x$ está entre:*
 
 > Se $0^\circ < x < 90^\circ$ e $\cos x = \dfrac{1}{4}$ então $x$ está entre:
 >
@@ -493,7 +493,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Gastos de Pedro em quatro lojas: determine o valor inicial*
+*Se no final ainda tinha R$ 8,00, que quantia tinha Pedro ao sair de casa?*
 
 > Pedro saiu de casa e fez compras em quatro lojas, cada uma num bairro diferente. Em cada uma gastou a metade do que possuía e a seguir, ainda pagou R$ 2,00 de estacionamento. Se no final ainda tinha R$ 8,00, que quantia tinha Pedro ao sair de casa?
 >
@@ -512,7 +512,7 @@ level: OBM Nível 3
 
 *Pedro spende in quattro negozi: determina l'importo iniziale*
 
-> Pedro uscì di casa e andò in quattro negozi, ciascuno in un quartiere diverso. In ciascun negozio spese la metà di quanto aveva più $\mathrm{R}\$\,2.00$. At the end he had $\mathrm{R}\$\,8.00$. Quanto aveva Pedro quando uscì di casa?
+> Pedro uscì di casa e andò in quattro negozi, ciascuno in un quartiere diverso. In ciascun negozio spese la metà di quanto aveva più $\mathrm{R}\$\,2.00$. Alla fine gli restavano $\mathrm{R}\$\,8.00$. Quanto aveva Pedro quando uscì di casa?
 >
 > A) $\mathrm{R}\$\,220{,}00$ \quad B) $\mathrm{R}\$\,204{,}00$ \quad C) $\mathrm{R}\$\,196{,}00$ \quad D) $\mathrm{R}\$\,188{,}00$ \quad E) $\mathrm{R}\$\,180{,}00$
 
@@ -605,7 +605,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Remainder of 11111...1 (1999 digits) divided by 7*
+*O resto da divisão de $N$ por 7 é:*
 
 > O número $N = 11111\ldots11$ possui 1999 dígitos, todos iguais a 1. O resto da divisão de $N$ por 7 é:
 >
@@ -624,7 +624,7 @@ level: OBM Nível 3
 
 *Resto della divisione di 11111...1 (1999 cifre) per 7*
 
-> Il numero $N = \underbrace{11111\ldots1}_{1999\text{ digits}}$ è composto da 1999 cifre, tutte uguali a 1. Qual è il resto della divisione di $N$ per 7?
+> Il numero $N = \underbrace{11111\ldots1}_{1999\text{ cifre}}$ è composto da 1999 cifre, tutte uguali a 1. Qual è il resto della divisione di $N$ per 7?
 >
 > A) 1 \quad B) 2 \quad C) 4 \quad D) 5 \quad E) 6
 
@@ -711,7 +711,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Tangent points on incircle of triangle, arc ratio gives angle*
+*Sabendo que os comprimentos dos arcos $TU$, $ST$ e $US$ estão na razão $TU : ST : US = 5 : 8 : 11$, a razão $\angle TPU : \angle SRT : \angle UQS$ é igual a:*
 
 > Os pontos $S$, $T$ e $U$ são os pontos de tangência do círculo inscrito no triângulo $PQR$ sobre os lados $RQ$, $RP$ e $PQ$ respectivamente. Sabendo que os comprimentos dos arcos $TU$, $ST$ e $US$ estão na razão $TU : ST : US = 5 : 8 : 11$, a razão $\angle TPU : \angle SRT : \angle UQS$ é igual a:
 >
@@ -764,7 +764,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Integer x forming acute triangle with sides 12, 10, x*
+*Para quantos valores inteiros de $x$ existe um triângulo acutângulo de lados 12, 10 e $x$?*
 
 > Para quantos valores inteiros de $x$ existe um triângulo acutângulo de lados 12, 10 e $x$?
 >
@@ -817,7 +817,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of region bounded by two chords and arc in unit circle*
+*A área da região limitada pelas cordas $AB$ e $AC$ e pelo arco $BC$ mede:*
 
 > A circunferência abaixo tem raio 1, o arco $AB$ mede $70^\circ$ e o arco $BC$ mede $40^\circ$. A área da região limitada pelas cordas $AB$ e $AC$ e pelo arco $BC$ mede:
 >
@@ -1079,7 +1079,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Determine a idade atual de Maria, dada a relação entre as idades em 1996 e 2002.*
+*Quantos anos Maria está fazendo hoje?*
 
 > Hoje, 12/6/1999, Pedro e Maria fazem aniversário. No mesmo dia em 1996, a idade de Pedro era $\frac{3}{4}$ da idade de Maria. No mesmo dia em 2002, a idade de Pedro será igual à de Maria quando ele tinha 20 anos. Quantos anos Maria está fazendo hoje?
 >
@@ -1129,7 +1129,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Midpoint geometry in square: triangle AEF area as percentage*
+*Aproximadamente, que porcentagem a área do triângulo $AEF$ representa da área do quadrado?*
 
 > No quadrado $ABCD$ o ponto $E$ é médio de $BC$ e o ponto $F$ do lado $CD$ é tal que o ângulo $\angle AEF$ é reto. Aproximadamente, que porcentagem a área do triângulo $AEF$ representa da área do quadrado?
 >
@@ -1236,7 +1236,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Total digits when writing 2^1999 and 5^1999 side by side*
+*O número de algarismos escritos é igual a:*
 
 > As representações decimais dos números $2^{1999}$ e $5^{1999}$ são escritas lado a lado. O número de algarismos escritos é igual a:
 >

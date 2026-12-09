@@ -203,7 +203,7 @@ level: Olimpiade Polacca Round 3
 
 > È dato un intero positivo $k$. La successione $(a_n)$ è definita da
 >
-> $$a_1 = k + 1, \quad a_{n+1} = a_n^2 - 4a_n + 1 \quad \text{for } n \ge 1.$$
+> $$a_1 = k + 1, \quad a_{n+1} = a_n^2 - 4a_n + 1 \quad \text{per } n \ge 1.$$
 >
 > Dimostrare che, per $m \ne n$, i numeri $a_m, a_n$ sono coprimi.
 

@@ -118,14 +118,14 @@ level: JJMO Yosen
 *Crittoaritmetica a moltiplicazione lunga con numeri sbavati; trova il prodotto finale*
 
 > Taro ha preparato un problema di moltiplicazione in colonna, ma poiché alcune cifre scritte sono state sbavate e sono diventate illeggibili, ha sostituito ciascuna cifra illeggibile con uno dei simboli sottostanti. Un dato simbolo può rappresentare una delle due cifre, secondo la legenda:
-> $$\bigcirc \Rightarrow 0 \text{ or } 6,\qquad \ulcorner \Rightarrow 1 \text{ or } 7,\qquad \varphi \Rightarrow 4 \text{ or } 9.$$
+> $$\bigcirc \Rightarrow 0 \text{ o } 6,\qquad \ulcorner \Rightarrow 1 \text{ o } 7,\qquad \varphi \Rightarrow 4 \text{ o } 9.$$
 > La moltiplicazione è scritta nel formato standard della moltiplicazione in colonna (un numero di due cifre per un numero di due cifre, con due prodotti parziali che vengono poi sommati). Ci sono esattamente $2$ modi per ricostruire la moltiplicazione originale; determina le moltiplicazioni originali e, per ciascuna, il numero scritto nella riga inferiore (il prodotto finale). Nota: una casella vuota può contenere qualsiasi cifra da $0$ a $9$, e la cifra iniziale (della posizione più significativa) di ciascuna riga non deve essere $0$.
 
 ![[src_jjmo13yq_yosen__Q03.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
-**Metodo:** [[method_casework|Casework]], [[method_congruenze|Congruenze]]
-**Abilita:** [[skill_lettura_attenta|Lettura attenta]], [[skill_casework_accurato|Casework accurato]]
+**Metodo:** [[method_casework|Analisi per casi]], [[method_congruenze|Congruenze]]
+**Abilita:** [[skill_lettura_attenta|Lettura attenta]], [[skill_casework_accurato|Analisi accurata per casi]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
 
 
@@ -159,6 +159,7 @@ level: JJMO Yosen
 **Metodo:** [[method_casework|Casework]], [[method_congruenze|Aritmetica modulare / congruenze]]
 **Abilita:** [[skill_casework_accurato|Casework accurato]], [[skill_conteggio_sistematico|Conteggio sistematico]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
+
 
 
 <span class="atom-split" id="q05" data-atom="q05" data-title="Quesito 5" data-tags="topic_geometria_piana,method_coordinate,method_trigonometria,method_simmetria,skill_ragionamento_geometrico,skill_manipolazione_algebrica"></span>

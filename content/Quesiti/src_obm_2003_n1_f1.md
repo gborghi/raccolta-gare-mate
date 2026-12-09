@@ -178,7 +178,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum sticks to form a 2-metre row of sticks*
+*Para fazer uma fila de palitos com comprimento total de 2 metros, o número mínimo de palitos que você precisa utilizar é:*
 
 > Você possui muitos palitos com 6 cm e 7 cm de comprimento. Para fazer uma fila de palitos com comprimento total de 2 metros, o número mínimo de palitos que você precisa utilizar é:
 >
@@ -236,7 +236,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Missing value x in a magic square*
+*No quadrado mágico a seguir, o valor de $x$ é: $$\begin{array}{|c|c|c|} \hline 1 & 14 & x \\ \hline 26 & & 13 \\ \hline \end{array}$$*
 
 > Em um quadrado mágico, a soma dos números de cada linha, coluna ou diagonal é sempre a mesma. No quadrado mágico a seguir, o valor de $x$ é:
 >
@@ -325,7 +325,7 @@ $$\begin{array}{|c|c|c|}
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Integer operations leading to 220; identify property of x*
+*Se o resultado for 220, o valor de $x$ é:*
 
 > Considere um número inteiro $x$ e faça com ele as seguintes operações sucessivas: multiplique por 2, some 1, multiplique por 3 e subtraia 5. Se o resultado for 220, o valor de $x$ é:
 >
@@ -456,7 +456,7 @@ $$\begin{array}{|c|c|c|}
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Rectangle divided into 7 squares; area of smallest given area of whole*
+*Se a área do menor quadrado é igual a 1, a área do retângulo é igual a:*
 
 > O retângulo da figura a seguir está dividido em 7 quadrados. Se a área do menor quadrado é igual a 1, a área do retângulo é igual a:
 >
@@ -580,7 +580,7 @@ $$\begin{array}{|c|c|c|}
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Determine o valor inicial de Maria, dada a oferta de fração de João.*
+*Juntos, os dois possuem:*
 
 > João disse para Maria: “Se eu lhe der um quarto do que tenho, você ficará com metade do que vai me sobrar”. Maria acrescentou: “E eu lhe daria 5 reais, se lhe desse a metade do que tenho”. Juntos, os dois possuem:
 >
@@ -698,7 +698,7 @@ $$\begin{array}{|c|c|c|}
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count distinct colourings of 2×2 grid up to rotation*
+*De quantos modos diferentes é possível colorir as casas de um tabuleiro $2 \\times 2$ de branco ou preto de modo que não existam dois tabuleiros que coincidam por…*
 
 > As 4 colorações a seguir são consideradas iguais por coincidirem por rotação.
 >
@@ -828,7 +828,7 @@ $$\begin{array}{|c|c|c|}
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of pentagon ABCDE on a 1 cm dot grid*
+*A área do pentágono $ABCDE$ é, em $\\text{cm}^2$, é igual a:*
 
 > Na organização retangular de pontos da figura abaixo, a distância entre pontos vizinhos em uma mesma linha ou coluna é igual a 1 cm.
 >
@@ -958,7 +958,7 @@ $$\begin{array}{|c|c|c|}
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Surface area of trophy made of 5 stacked cubes (10, 20, 30, 40, 50 cm)*
+*Quantos metros quadrados desse revestimento serão necessários?*
 
 > Um troféu formado por cinco recipientes cúbicos foi construído da seguinte maneira: sob o cubo de lado 10 cm foi soldado o cubo de lado 20 cm, sob este foi soldado o cubo de lado 30 cm, e assim por diante. Toda a superfície externa desse troféu deverá ser coberta com um certo tipo de revestimento. Quantos metros quadrados desse revestimento serão necessários?
 >
@@ -1019,7 +1019,7 @@ $$\begin{array}{|c|c|c|}
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Time for Nelly to reach end of 210 m moving walkway*
+*Se Gugu ficar parado nesta esteira, quanto tempo levará para ser transportado?*
 
 > Num certo aeroporto, Nelly caminhava calmamente à razão de um metro por segundo; ao tomar uma esteira rolante de 210 metros, Nelly continuou andando no mesmo passo e notou ter levado um minuto para chegar ao fim da esteira. Se Gugu ficar parado nesta esteira, quanto tempo levará para ser transportado?
 >
@@ -1310,7 +1310,7 @@ $$\begin{array}{|c|c|c|c|}
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Estimate height of a stack of 100 million sheets of paper*
+*Assinale a alternativa mais próxima da altura da pilha.*
 
 > Imagine uma pilha com cem milhões de folhas de papel sulfite, cada uma com 0,1 milímetro de espessura. Assinale a alternativa mais próxima da altura da pilha.
 >

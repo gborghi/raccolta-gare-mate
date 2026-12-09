@@ -87,7 +87,7 @@ level: HMMT February Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Numeri complessi con lo stesso modulo*
+*Complex numbers of equal modulus*
 
 > [30] Let $\alpha$ and $\beta$ be complex numbers such that $\alpha\beta+\alpha+\beta+100=0$. Suppose that $|\alpha|=|\beta|=M$ for some nonnegative real number $M$. Determine, with proof, all possible values of $M$.
 

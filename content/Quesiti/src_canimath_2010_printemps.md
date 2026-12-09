@@ -32,7 +32,7 @@ level: Coupe Animath Printemps
 
 *Ricerca tutti i numeri interi 1<x<y<z la cui somma simmetrica è uguale a 2009*
 
-> Trova tutti gli interi $x$, $y$, $z$ che soddisfano: $$1 < x < y < z \quad \text{and} \quad x + y + z + xy + yz + zx + xyz = 2009.$$
+> Trova tutti gli interi $x$, $y$, $z$ che soddisfano: $$1 < x < y < z \quad \text{e} \quad x + y + z + xy + yz + zx + xyz = 2009.$$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]], [[method_casework|Analisi per casi]]
@@ -117,7 +117,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*sqrt(n) has its first k decimals all equal to v; bound sqrt(n) below by 10^k/2 and 10^k/144*
+*Si les k premières décimales de sqrt(n) valent toutes v, minorer sqrt(n) par 10^k/2 si v vaut 0 ou 9, et par 10^k/144 sinon*
 
 > Soit $n$ un entier strictement positif, qui n'est pas un carré parfait (c'est-à-dire : qui n'est pas le carré d'un entier). En regardant l'écriture décimale de $\sqrt{n}$, on constate que les $k$ premières décimales ont toutes la même valeur $v$ (par exemple, si $n = 48273160$, dans $\sqrt{n} = 6947{,}88888800044067\ldots$, les six premières décimales sont égales à $8$, donc $k = 6$ et $v = 8$).
 >

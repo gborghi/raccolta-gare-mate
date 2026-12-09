@@ -720,7 +720,7 @@ level: IOQM
 *Ceviane uscenti da un punto interno P; BP/PE=5/2, CP/PF=7/3; determina p+q, dove AP/PD=p/q*
 
 > Sia $P$ un punto nell'interno di un triangolo $ABC$ e siano $AP$, $BP$, $CP$ tali che intersecano i lati $BC$, $CA$, $AB$ rispettivamente nei punti $D$, $E$, $F$. Se
-> $$\frac{BP}{PE} = \frac{5}{2}, \quad \frac{CP}{PF} = \frac{7}{3}, \quad \text{and} \quad \frac{AP}{PD} = \frac{p}{q}$$
+> $$\frac{BP}{PE} = \frac{5}{2}, \quad \frac{CP}{PF} = \frac{7}{3}, \quad \text{e} \quad \frac{AP}{PD} = \frac{p}{q}$$
 > dove $p, q$ sono numeri naturali e $\gcd(p, q) = 1$, trova $p + q$.
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -843,9 +843,9 @@ level: IOQM
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Ordered pairs (a,b): ab=406+11·lcm(a,b)+7·gcd(a,b); find the minimum of a+b*
+*Coppie ordinate di interi positivi con ab = 406 + 11·lcm(a,b) + 7·gcd(a,b): minimo di a+b*
 
-> Consider the collection $M$ of all ordered pairs $(a, b)$ of positive integers $a$ and $b$ that satisfy
+> Si consideri l'insieme $M$ di tutte le coppie ordinate $(a, b)$ di interi positivi $a$ e $b$ che soddisfano
 > $$ab = 406 + 11 \cdot \text{lcm}(a, b) + 7 \cdot \gcd(a, b).$$
 > Qual è il valore minimo possibile di $a + b$?
 

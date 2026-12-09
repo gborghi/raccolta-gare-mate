@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest prime dividing x^2+5x+23 for some integer x*
+*Determine o menor número primo positivo que divide $x^2 + 5x + 23$ para algum inteiro $x$.*
 
 > Determine o menor número primo positivo que divide $x^2 + 5x + 23$ para algum inteiro $x$.
 
@@ -60,7 +60,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest k so k subsets cover S via signed unions*
+*Seja $S$ um conjunto de $n$ elementos.*
 
 > Seja $S$ um conjunto de $n$ elementos. Determine o menor inteiro positivo $k$ com a seguinte propriedade: dados quaisquer $k$ subconjuntos distintos $A_1, A_2, \ldots, A_k$ de $S$, existe uma escolha adequada dos sinais $+$ e $-$ de modo que
 > $$S = A_1^{\pm} \cup A_2^{\pm} \cup \cdots \cup A_k^{\pm},$$
@@ -156,7 +156,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Points on circle maximizing quadrilateral ABCD area*
+*Determine os pontos $B$, $C$ e $D$ sobre a circunferência de forma que a área do quadrilátero $ABCD$ seja a maior possível.*
 
 > São dados: uma circunferência $K$ e um ponto $A$ interior, fixo, distinto do centro. Determine os pontos $B$, $C$ e $D$ sobre a circunferência de forma que a área do quadrilátero $ABCD$ seja a maior possível.
 
@@ -261,7 +261,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum n_0 so n>=n_0 implies no bacana graph exists*
+*Mostre que existe $n_0 \in N$ tal que para todo $n \ge n_0$ existem grafos com $n$ vértices que não são bacanas.*
 
 > Um grafo cujo conjunto de vértices $V$ tem $n$ elementos é bacana se existir um conjunto $D \subset N$ e uma função injetiva $f: V \to \lfloor 1, n^2/4 \rfloor \cap N$ tal que os vértices $p$ e $q$ são ligados por uma aresta se e somente se $f(p) - f(q) \in D$.
 >

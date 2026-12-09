@@ -78,7 +78,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Encontre inteiros positivos n tais que floor(sqrt(n))=2013; prove a condição de quadrado perfeito*
+*a) Encontre todos os inteiros positivos $n$ tais que $\lfloor \sqrt{n} \rfloor = 2013$.*
 
 > a) Encontre todos os inteiros positivos $n$ tais que $\lfloor \sqrt{n} \rfloor = 2013$.
 >
@@ -127,6 +127,7 @@ level: OBM Nível 2
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]], [[skill_stima|Stima]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Algebra e Analisi|Algebra and analysis]]
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1VmF6cRGRwHnU6LZqHAbDQ8RpHge5JFX2/view)
+
 
 
 <span class="atom-split" id="q03" data-atom="q03" data-title="Quesito 3" data-tags="topic_geometria_piana,method_coordinate,method_trigonometria,skill_ragionamento_geometrico,skill_manipolazione_algebrica,skill_modellizzazione"></span>

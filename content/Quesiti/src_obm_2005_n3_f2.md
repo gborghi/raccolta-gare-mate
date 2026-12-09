@@ -64,7 +64,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest positive integer multiple conditions modulo 5,7,9,11*
+*Seja $a$ um número inteiro positivo tal que $a$ é múltiplo de $5$, $a+1$ é múltiplo de $7$, $a+2$ é múltiplo de $9$ e $a+3$ é múltiplo de $11$.*
 
 > Seja $a$ um número inteiro positivo tal que $a$ é múltiplo de $5$, $a+1$ é múltiplo de $7$, $a+2$ é múltiplo de $9$ e $a+3$ é múltiplo de $11$. Determine o menor valor que $a$ pode assumir.
 
@@ -248,7 +248,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*All integer pairs (x,y) satisfying 9xy - x^2 - 8y^2 = 2005*
+*Determine todos os pares de inteiros $(x; y)$ tais que $9xy-x^2-8y^2=2005$.*
 
 > Determine todos os pares de inteiros $(x; y)$ tais que $9xy-x^2-8y^2=2005$.
 

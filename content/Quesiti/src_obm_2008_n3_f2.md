@@ -60,7 +60,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Compute sum of floor(sqrt(k)) for k=1 to 2008*
+*Se $x$ é um número real, denotamos por $\lfloor x \rfloor$ o maior inteiro que é menor ou igual a $x$.*
 
 > Se $x$ é um número real, denotamos por $\lfloor x \rfloor$ o maior inteiro que é menor ou igual a $x$. Por exemplo, $\lfloor 2 \rfloor = 2$, $\lfloor \pi \rfloor = 3$ e $\lfloor -2{,}1 \rfloor = -3$. Calcule o valor da soma
 > $$\left\lfloor \sqrt{1} \right\rfloor + \left\lfloor \sqrt{2} \right\rfloor + \left\lfloor \sqrt{3} \right\rfloor + \left\lfloor \sqrt{4} \right\rfloor + \cdots + \left\lfloor \sqrt{2008} \right\rfloor.$$
@@ -108,7 +108,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sum of all 4-digit autoreplicating numbers (last digits of n² equal n)*
+*Um inteiro positivo $n$ é chamado de auto-replicante se os últimos dígitos de $n^2$ formam o número $n$.*
 
 > Um inteiro positivo $n$ é chamado de auto-replicante se os últimos dígitos de $n^2$ formam o número $n$. Por exemplo, $25$ é auto-replicante pois $25^2 = 625$. Determine a soma de todos os números auto-replicantes com exatamente $4$ dígitos (isto é, números auto-replicantes $n$ com $1000 \le n \le 9999$).
 
@@ -198,7 +198,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Product of nonzero coefficients of minimal polynomial of a nested cube-root expression*
+*Suponha que $\alpha \in \mathbb{R}$ é raiz de algum polinômio não-nulo com coeficientes racionais.*
 
 > Suponha que $\alpha \in \mathbb{R}$ é raiz de algum polinômio não-nulo com coeficientes racionais. O polinômio minimal de $\alpha$ é o polinômio de menor grau $m(x)$ tal que:
 > - $m(\alpha) = 0$;
@@ -258,7 +258,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all positive integers m, n with m²+161=3^n*
+*Determine todos os inteiros positivos $m$ e $n$ tais que $$m^2 + 161 = 3^n.$$*
 
 > Determine todos os inteiros positivos $m$ e $n$ tais que
 > $$m^2 + 161 = 3^n.$$
@@ -306,7 +306,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count idempotent functions f:{1,2,3,4,5}→{1,2,3,4,5}*
+*Determine a quantidade de funções $f : \{1,2,3,4,5\} \to \{1,2,3,4,5\}$ tais que $f(f(x)) = f(x)$ para todo $x \in \{1,2,3,4,5\}$.*
 
 > Determine a quantidade de funções $f : \{1,2,3,4,5\} \to \{1,2,3,4,5\}$ tais que $f(f(x)) = f(x)$ para todo $x \in \{1,2,3,4,5\}$.
 
@@ -351,7 +351,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Trapezoid inscribed in circle of radius 25, CD diameter, height 24, compute AF·BG/FG*
+*Um trapézio $ABCD$, com lados paralelos $AB$ e $CD$, está inscrito em uma circunferência de raio $25$.*
 
 > Um trapézio $ABCD$, com lados paralelos $AB$ e $CD$, está inscrito em uma circunferência de raio $25$. Sabe-se que $CD$ é um diâmetro e a altura desse trapézio é $24$. Seja $E$ um ponto no arco menor determinado por $A$ e $B$ e sejam $F$ e $G$ os pontos de interseção de $ED$ e $EC$ com $AB$, respectivamente. Calcule
 > $$\frac{AF \cdot BG}{FG}.$$

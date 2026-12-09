@@ -154,6 +154,9 @@ level: IMO
 
 <span class="atom-split" id="q05" data-atom="q05" data-title="Quesito 5" data-tags="topic_trigonometria,topic_algebra,method_trigonometria,method_fattorizzazione,skill_manipolazione_algebrica,skill_riconoscimento_pattern"></span>
 
+<div class="qlang-switch" data-default="en"></div>
+
+
 *Provare cos(pi/7)-cos(2pi/7)+cos(3pi/7)=1/2*
 
 > Prove that $\cos \dfrac{\pi}{7} - \cos \dfrac{2\pi}{7} + \cos \dfrac{3\pi}{7} = \dfrac{1}{2}$.
@@ -163,6 +166,19 @@ level: IMO
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
 **Area:** [[Geometria]], [[Algebra e Analisi]]
 **Fonte:** [apri PDF p.1](https://drive.google.com/file/d/1jEsSiQhMHXCUUGLKyyw7FLzx9w1-rAC8/view)
+
+
+<div class="qlang-split" data-lang="it"></div>
+
+
+*Dimostrare che cos(π/7) - cos(2π/7) + cos(3π/7) = 1/2*
+
+> Dimostrare che $\cos \dfrac{\pi}{7} - \cos \dfrac{2\pi}{7} + \cos \dfrac{3\pi}{7} = \dfrac{1}{2}$.
+
+**Topic:** [[topic_trigonometria|Trigonometria]], [[topic_algebra|Algebra]]
+**Metodo:** [[method_trigonometria|Tecniche trigonometriche]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
+**Area:** [[Geometria]], [[Algebra e Analisi]]
 
 
 

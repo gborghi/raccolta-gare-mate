@@ -6,8 +6,6 @@ family: archimede
 year: '1999'
 level: 2 livello
 ---
-**Data della gara:** 24 febbraio 1999
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_1999_2livello"></div>
 
 

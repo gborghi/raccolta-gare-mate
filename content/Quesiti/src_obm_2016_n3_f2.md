@@ -199,7 +199,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum number of positive divisors of P(n) for degree-10 integer-root polynomial*
+*As raízes de um polinômio $P$, de coeficientes inteiros e grau $10$, são todas inteiras e distintas.*
 
 > As raízes de um polinômio $P$, de coeficientes inteiros e grau $10$, são todas inteiras e distintas. Então todo valor não nulo de $P(n)$, $n$ inteiro, tem no mínimo quantos divisores positivos?
 

@@ -66,27 +66,6 @@ level: IMO
 > (b) the remaining coefficients are negative numbers;
 > (c) in each equation, the sum of the coefficients is positive.
 > Prove that the given system has only the solution x1 = x2 = x3 = 0.
-> 1965/3.
-> Given the tetrahedron ABCD whose edges AB and CD have lengths a and
-> b respectively. The distance between the skew lines AB and CD is d, and
-> the angle between them is ω. Tetrahedron ABCD is divided into two solids
-> by plane ε, parallel to lines AB and CD. The ratio of the distances of ε from
-> AB and CD is equal to k. Compute the ratio of the volumes of the two solids
-> obtained.
-> 1965/4.
-> Find all sets of four real numbers x1, x2, x3, x4 such that the sum of any one
-> and the product of the other three is equal to 2.
-> 1965/5.
-> Consider ∆OAB with acute angle AOB. Through a point M ̸= O perpendiculars are drawn to OA and OB, the feet of which are P and Q respectively.
-> The point of intersection of the altitudes of ∆OPQ is H. What is the locus
-> of H if M is permitted to range over (a) the side AB, (b) the interior of
-> ∆OAB?
-> 
-> 1965/6.
-> In a plane a set of n points (n ≥3) is given. Each pair of points is connected
-> by a segment. Let d be the length of the longest of these segments. We define
-> a diameter of the set to be any connecting segment of length d. Prove that
-> the number of diameters of the given set is at most n.
 
 **Topic:** [[topic_algebra|Algebra]]
 **Metodo:** [[method_disuguaglianze|Disuguaglianze classiche]], [[method_estremalita|Extremal principle]]
@@ -104,10 +83,7 @@ level: IMO
 > (a) a11, a22, a33 sono numeri positivi;
 > (b) i coefficienti rimanenti sono numeri negativi;
 > (c) in ciascuna equazione, la somma dei coefficienti è positiva.
-> Dimostrare che il sistema dato ammette unicamente la soluzione x1 = x2 = x3 = 0. 1965/3. Sia dato il tetraedro ABCD i cui spigoli AB e CD hanno lunghezze a e b rispettivamente. La distanza tra le rette sghembe AB e CD è d, e l'angolo tra esse è ω. Il tetraedro ABCD viene diviso in due solidi dal piano ε, parallelo alle rette AB e CD. Il rapporto tra le distanze di ε da AB e da CD è uguale a k. Calcola il rapporto tra i volumi dei due solidi ottenuti. 1965/4. Trovare tutti gli insiemi di quattro numeri reali x1, x2, x3, x4 tali che la somma di uno qualsiasi di essi e il prodotto degli altri tre sia uguale a 2. 1965/5. Si consideri il triangolo ∆OAB con angolo AOB acuto. Per un punto M diverso da O si tracciano le perpendicolari a OA e a OB; i piedi di tali perpendicolari sono rispettivamente P e Q. Il punto di intersezione delle altezze del triangolo ∆OPQ è H. Qual è il luogo geometrico di H se M può variare in (a) il lato AB, (b) l'interno del triangolo ∆OAB?
->
-> 1965/6. In un piano è dato un insieme di n punti (n ≥ 3). Ogni coppia di punti è congiunta da un segmento. Sia d la lunghezza del più lungo di questi segmenti. Definiamo diametro dell'insieme qualsiasi segmento di congiunzione di lunghezza d. Dimostrare che il numero dei diametri dell'insieme dato è al più n.
-
+> Dimostrare che il sistema dato ammette unicamente la soluzione x1 = x2 = x3 = 0.
 
 **Topic:** [[topic_algebra|Algebra]]
 **Metodo:** [[method_disuguaglianze|Disuguaglianze classiche]], [[method_estremalita|Principio di estremalita]]

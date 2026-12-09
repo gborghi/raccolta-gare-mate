@@ -159,7 +159,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest possible gcd of two distinct numbers in {1,...,2011}*
+*Qual é o maior valor possível do mdc de dois números distintos pertencentes ao conjunto $\{1, 2, 3, \ldots, 2011\}$?*
 
 > Qual é o maior valor possível do mdc de dois números distintos pertencentes ao conjunto $\{1, 2, 3, \ldots, 2011\}$?
 
@@ -313,7 +313,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all real solutions of a cyclic system 2y=x+1/x, etc.*
+*Encontre todas as soluções reais $(x, y, z)$ do sistema \[ \begin{cases} 2y = x + \dfrac{1}{x} \\ 2z = y + \dfrac{1}{y} \\ 2x = z + \dfrac{1}{z} \end{cases} \]*
 
 > Encontre todas as soluções reais $(x, y, z)$ do sistema
 > \[

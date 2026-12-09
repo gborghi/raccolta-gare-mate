@@ -72,7 +72,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum number of equal small cubes to add to a 2 cm red cube to obtain a cube of volume (12/5)^3.*
+*Temos um cubo vermelho de aresta $2$ cm. Qual é o número mínimo de cubinhos iguais que devemos juntar ao vermelho para obter um cubo de volume $\left(\frac{12}{5}\right)^3$ cm$^3$?*
 
 > Temos um cubo vermelho de aresta $2$ cm. Qual é o número mínimo de cubinhos iguais que devemos juntar ao vermelho para obter um cubo de volume $\left(\frac{12}{5}\right)^3$ cm$^3$?
 

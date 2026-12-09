@@ -427,7 +427,7 @@ level: triennio
 
 *Number of real roots of an exponential equation*
 
-> How many real roots does the equation 9 −2x = 23−x have?
+> How many real roots does the equation 9 −$2^x$ = $2^3$−x have?
 >
 > - **(A)** two
 > - **(B)** more than two, but finitely many

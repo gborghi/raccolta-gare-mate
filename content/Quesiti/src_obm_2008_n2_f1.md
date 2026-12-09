@@ -69,7 +69,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*How many of given radical numbers are greater than 10*
+*Quantos dos números abaixo são maiores que $10$?*
 
 > Quantos dos números abaixo são maiores que $10$?
 > $$3\sqrt{11},\ 4\sqrt{7},\ 5\sqrt{5},\ 6\sqrt{3},\ 7\sqrt{2}$$
@@ -173,7 +173,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of employees speaking both of two languages*
+*Uma grande empresa possui $84$ funcionários e sabe-se que cada funcionário fala pelo menos uma das línguas entre Português e Inglês. Além disso, $20\%$ dos que falam Português também falam Inglês e $80\%$ dos…*
 
 > Uma grande empresa possui $84$ funcionários e sabe-se que cada funcionário fala pelo menos uma das línguas entre Português e Inglês. Além disso, $20\%$ dos que falam Português também falam Inglês e $80\%$ dos que falam Inglês também falam Português. Quantos funcionários falam as duas línguas?
 >
@@ -319,7 +319,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count squares with vertices on a dot grid*
+*Quantos quadrados têm como vértices os pontos do reticulado ao lado?*
 
 > Quantos quadrados têm como vértices os pontos do reticulado ao lado?
 >
@@ -470,7 +470,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Five positive integers with given product-sum conditions, find total*
+*Cinco inteiros positivos $a$, $b$, $c$, $d$, $e$ maiores que um satisfazem as seguintes condições: $$a(b+c+d+e)=128$$ $$b(a+c+d+e)=155$$ $$c(a+b+d+e)=203$$ $$d(a+b+c+e)=243$$ $$e(a+b+c+d)=275$$ Quanto vale a…*
 
 > Cinco inteiros positivos $a$, $b$, $c$, $d$, $e$ maiores que um satisfazem as seguintes condições:
 > $$a(b+c+d+e)=128$$
@@ -592,7 +592,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count integers below 500 with exactly 15 divisors*
+*Quantos números inteiros positivos menores que $500$ têm exatamente $15$ divisores inteiros positivos?*
 
 > Quantos números inteiros positivos menores que $500$ têm exatamente $15$ divisores inteiros positivos?
 >
@@ -641,7 +641,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sum of digit-sums P(1)+...+P(1000)*
+*Soma P(1)+…+P(100), onde P(n) é a soma dos algarismos pares de n*
 
 > Seja $P(n)$ a soma dos algarismos pares do número $n$. Por exemplo, $P(1234)=2+4=6$. Qual o valor de $P(1)+P(2)+P(3)+\ldots+P(100)$?
 >
@@ -657,10 +657,10 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Somma delle somme delle cifre P(1)+...+P(1000)*
+*Somma di P(1)+…+P(100), dove P(n) è la somma delle cifre pari di n*
 
-> Sia $P(n)$ la somma delle cifre del numero $n$. Ad esempio, $P(1234)=1+2+3+4=10$. Qual è il valore di $P(1)+P(2)+P(3)+\ldots+P(1000)$?
-> (A) $200$ \quad (B) $500$ \quad (C) $400$ \quad (D) $900$ \quad (E) $2250$
+> Sia $P(n)$ la somma delle cifre pari del numero $n$. Per esempio, $P(1234)=2+4=6$. Qual è il valore di $P(1)+P(2)+P(3)+\ldots+P(100)$?
+> (A) $200$ $\quad$ (B) $360$ $\quad$ (C) $400$ $\quad$ (D) $900$ $\quad$ (E) $2250$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_simmetria|Simmetria]]
@@ -672,10 +672,10 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Sum of digit-sums P(1)+...+P(1000)*
+*Sum of P(1)+…+P(100), where P(n) is the sum of the even digits of n*
 
-> Let $P(n)$ be the sum of the digits of the number $n$. For example, $P(1234)=1+2+3+4=10$. What is the value of $P(1)+P(2)+P(3)+\ldots+P(1000)$?
-> (A) $200$ \quad (B) $500$ \quad (C) $400$ \quad (D) $900$ \quad (E) $2250$
+> Let $P(n)$ be the sum of the even digits of the number $n$. For example, $P(1234)=2+4=6$. What is the value of $P(1)+P(2)+P(3)+\ldots+P(100)$?
+> (A) $200$ $\quad$ (B) $360$ $\quad$ (C) $400$ $\quad$ (D) $900$ $\quad$ (E) $2250$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_simmetria|Simmetria]]
@@ -739,7 +739,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest possible a given chained inequalities and d<40*
+*Sejam $a$, $b$, $c$, $d$ números inteiros tais que $a<2b$, $b<3c$, $c<4d$.*
 
 > Sejam $a$, $b$, $c$, $d$ números inteiros tais que $a<2b$, $b<3c$, $c<4d$. Se $d<40$, o maior valor possível de $a$ será:
 >
@@ -846,7 +846,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest x+y making a sum of powers a perfect square*
+*Observe que: $$3^{2}+4^{2}=5^{2},$$ $$3^{3}+4^{3}+12^{2}=13^{2},$$ $$3^{4}+4^{4}+12^{2}+84^{2}=85^{2}.$$ Qual o menor valor possível da soma $x+y$ com $x$, $y$ inteiros positivos tais que…*
 
 > Observe que:
 > $$3^{2}+4^{2}=5^{2},$$
@@ -907,7 +907,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Three-digit number 629 times smaller than sum of all others*
+*Um número de três algarismos é $629$ vezes menor que a soma de todos os outros números de três algarismos.*
 
 > Um número de três algarismos é $629$ vezes menor que a soma de todos os outros números de três algarismos. Este número é:
 > (A) $450$   (B) $785$   (C) $630$   (D) $471$   (E) $525$
@@ -955,7 +955,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Número de colorações distintas de cubos com 5 cores, a menos de rotação*
+*Quantos cartões diferentes Soninha produz pintando cinco partes de um mesmo desenho com cinco cores, a menos de rotação*
 
 > Soninha tem muitos cartões, todos com o mesmo desenho em uma das faces. Ela vai usar cinco cores diferentes (verde, amarelo, azul, vermelho e laranja) para pintar cada uma das cinco partes do desenho, cada parte com uma cor diferente, de modo que não haja dois cartões pintados da mesma forma. Na figura abaixo, por exemplo, os cartões são iguais, pois um deles pode ser girado para se obter o outro. Quantos cartões diferentes Soninha conseguirá produzir?
 > (A) $16$   (B) $25$   (C) $30$   (D) $60$   (E) $120$
@@ -970,10 +970,10 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Numero di colorazioni distinte di un cubo con 5 colori, a meno di rotazioni*
+*Quanti cartoncini diversi può produrre Soninha, cinque colori su uno stesso disegno, a meno di rotazione*
 
-> Soninha ha delle carte a forma di cubo, tutte uguali, con un motivo diverso su ciascuna delle sei facce. Userà cinque colori (verde, giallo, blu, vermiglio e arancione) per dipingere ogni carta, in modo che nessuna delle due facce di una stessa carta sia dipinta dello stesso colore. La figura sottostante, ad esempio, mostra due carte uguali, ma che appaiono diverse perché una di esse è stata ruotata per ottenere l'altra. Quante carte diverse può produrre Soninha?
-> (A) $16$ \quad (B) $25$ \quad (C) $30$ \quad (D) $60$ \quad (E) $90$
+> Soninha ha molti cartoncini, tutti con lo stesso disegno su una faccia. Userà cinque colori diversi (verde, giallo, blu, rosso e arancione) per colorare ciascuna delle cinque parti del disegno, ogni parte con un colore diverso, in modo che non ci siano due cartoncini colorati allo stesso modo. Nella figura, per esempio, i cartoncini sono uguali, perché uno si può ruotare fino a ottenere l'altro. Quanti cartoncini diversi riuscirà a produrre Soninha?
+> (A) $16$ $\quad$ (B) $25$ $\quad$ (C) $30$ $\quad$ (D) $60$ $\quad$ (E) $120$
 
 ![[src_obm_2008_n2_f1__Q19.png]]
 
@@ -987,10 +987,10 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Number of distinct cube colorings with 5 colors up to rotation*
+*How many different cards Soninha can paint, five colours on one design, up to rotation*
 
-> Soninha has cards in the shape of cubes, all equal, with a different design on each of the six faces. She will use five colors (green, yellow, blue, vermilion and orange) to paint each card, in such a way that no two faces of the same card are painted the same color. The figure below, for example, shows two cards that are equal, but appear different because one of them was rotated to be obtained from the other. How many different cards can Soninha produce?
-> (A) $16$ \quad (B) $25$ \quad (C) $30$ \quad (D) $60$ \quad (E) $90$
+> Soninha has many cards, all with the same design on one face. She will use five different colours (green, yellow, blue, red and orange) to paint each of the five parts of the design, each part a different colour, so that no two cards are painted the same way. In the figure below, for example, the cards are the same, because one of them can be rotated to obtain the other. How many different cards can Soninha produce?
+> (A) $16$ $\quad$ (B) $25$ $\quad$ (C) $30$ $\quad$ (D) $60$ $\quad$ (E) $120$
 
 ![[src_obm_2008_n2_f1__Q19.png]]
 
@@ -1052,7 +1052,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum number of girls among 60% of class doing community work*
+*Uma classe tem $22$ alunos e $18$ alunas. Durante as férias, $60\%$ de todos os alunos dessa classe foram prestar trabalho comunitário. No mínimo, quantas alunas participaram desse trabalho?*
 
 > Uma classe tem $22$ alunos e $18$ alunas. Durante as férias, $60\%$ de todos os alunos dessa classe foram prestar trabalho comunitário. No mínimo, quantas alunas participaram desse trabalho?
 > (A) $1$   (B) $2$   (C) $4$   (D) $6$   (E) $8$

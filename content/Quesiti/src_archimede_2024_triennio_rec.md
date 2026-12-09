@@ -164,7 +164,7 @@ level: triennio
 > 4 + 1
 > 2
 > 2025
-> 32024
+> $3^{2024}$
 > 2 + 1
 > 4
 > 1013
@@ -186,13 +186,13 @@ level: triennio
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Value of the expression 4 + 1, 2, 2025, 32024 ·, 2 + 1, 4, 1013*
+*Value of the expression 4 + 1, 2, 2025, $3^{2024}$ ·, 2 + 1, 4, 1013*
 
 > Find the value of
 > 4 + 1
 > 2
 > 2025
-> 32024
+> $3^{2024}$
 > 2 + 1
 > 4
 > 1013

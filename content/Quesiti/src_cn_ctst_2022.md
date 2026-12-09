@@ -97,7 +97,7 @@ level: China National Team Selection Test
 
 *Gioco multidimensionale con pedine: trova il numero iniziale minimo*
 
-> Siano dati gli interi positivi $n$, $p_1, p_2, \ldots, p_n$ (ciascuno $p_i \ge 2$) e $b_1, b_2, \ldots, b_n$. Sia $Q = \{(x_1, x_2, \ldots, x_n) \in \mathbb{Z}_{\ge 0}^n \mid 0 \le x_i \le p_i^{b_i} - 1 \text{ for each } i\}$ la scacchiera del gioco. Inizialmente, colloca $M$ pedine sulle $Q$ (senza restrizioni sul numero di pedine per posizione). Ci sono $n$ tipi di mosse legali: il $i$-esimo tipo rimuove $p_i$ pedine dalla posizione $(x_1, \ldots, x_n) \in Q$ (con $x_i \ge 1$) e colloca una pedina in $(x_1, \ldots, x_i - 1, \ldots, x_n)$. Trovare il valore minimo di $M$ tale che, indipendentemente da come vengono inizialmente collocate le $M$ pedine, si possa sempre eseguire una sequenza di mosse per ottenere almeno una pedina nell'origine $(0, 0, \ldots, 0)$.
+> Siano dati gli interi positivi $n$, $p_1, p_2, \ldots, p_n$ (ciascuno $p_i \ge 2$) e $b_1, b_2, \ldots, b_n$. Sia $Q = \{(x_1, x_2, \ldots, x_n) \in \mathbb{Z}_{\ge 0}^n \mid 0 \le x_i \le p_i^{b_i} - 1 \text{ per ogni } i\}$ la scacchiera del gioco. Inizialmente, colloca $M$ pedine sulle $Q$ (senza restrizioni sul numero di pedine per posizione). Ci sono $n$ tipi di mosse legali: il $i$-esimo tipo rimuove $p_i$ pedine dalla posizione $(x_1, \ldots, x_n) \in Q$ (con $x_i \ge 1$) e colloca una pedina in $(x_1, \ldots, x_i - 1, \ldots, x_n)$. Trovare il valore minimo di $M$ tale che, indipendentemente da come vengono inizialmente collocate le $M$ pedine, si possa sempre eseguire una sequenza di mosse per ottenere almeno una pedina nell'origine $(0, 0, \ldots, 0)$.
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
@@ -775,7 +775,7 @@ level: China National Team Selection Test
 > Sia $n$ un intero positivo fisso. Siano $x_1, x_2, \ldots, x_{2n}$ numeri reali non negativi tali che
 > $$x_1 + x_2 + \cdots + x_{2n} = 4.$$
 > Dimostrare che esistono interi non negativi $p$ e $q$ tali che $q \le n - 1$ e
-> $$x_{2p+1} + x_{2p+3} + \cdots + x_{2p+2q-1} \le 1 \quad \text{and} \quad x_{2p+2} + x_{2p+4} + \cdots + x_{2p+2q} \le 1,$$
+> $$x_{2p+1} + x_{2p+3} + \cdots + x_{2p+2q-1} \le 1 \quad \text{e} \quad x_{2p+2} + x_{2p+4} + \cdots + x_{2p+2q} \le 1,$$
 > dove gli indici sono presi modulo $2n$ (cioè $x_{2n+k} = x_k$ per ogni $k$).
 >
 > (Nota 1: gli indici sono modulo $2n$, quindi $x_k = x_1$ quando $k \equiv 1 \pmod{2n}$. Nota 2: se $q = 0$, la prima somma è $0$; se $q = n - 1$, la seconda somma è $0$.)

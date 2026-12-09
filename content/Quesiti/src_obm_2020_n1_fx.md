@@ -219,7 +219,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Identifique os números primos rotulados como A, B, C, D na lista; números primadoidos (cada dois dígitos consecutivos formam um número primo, todos os dígitos são distintos); prove que não existe nenhum primadoido de 6 dígitos e encontre o maior.*
+*Os números primos são aqueles inteiros positivos que possuem exatamente dois divisores positivos distintos: $1$ e ele mesmo.*
 
 > Os números primos são aqueles inteiros positivos que possuem exatamente dois divisores positivos distintos: $1$ e ele mesmo. Os primeiros números primos positivos são
 > $$

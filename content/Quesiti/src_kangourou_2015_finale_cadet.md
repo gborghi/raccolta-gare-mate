@@ -145,6 +145,7 @@ level: kangourou
 **Area:** [[Geometria|Geometry]], [[Algebra e Analisi|Algebra and analysis]]
 
 
+
 <span class="atom-split" id="qc5" data-atom="qc5" data-title="Quesito C5" data-tags="topic_combinatoria,method_bigezione,skill_astrazione"></span>
 
 <div class="qlang-switch" data-default="it"></div>

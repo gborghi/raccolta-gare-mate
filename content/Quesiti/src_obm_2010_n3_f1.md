@@ -513,7 +513,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Greatest common divisor of all products of three consecutive odd positive numbers.*
+*O máximo divisor comum de todos os números que são o produto de cinco ímpares positivos consecutivos é - **(A)** $1$ - **(B)** $3$ - **(C)** $5$ - **(D)** $15$ - **(E)** $105$*
 
 > O máximo divisor comum de todos os números que são o produto de cinco ímpares positivos consecutivos é
 >
@@ -747,7 +747,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Esmeralda draws y=2x+6 but swaps the axes; identify the resulting graph.*
+*Como fica o gráfico de y = 2x+6 se os eixos são trocados*
 
 > Esmeralda ia desenhar o gráfico de $y=2x+6$ mas trocou os eixos de lugar. Como fica o desenho dessa relação com os eixos trocados de lugar?
 >
@@ -1099,7 +1099,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Non-negative reals a, b with a^3 + a < b - b^3; deduce the ordering.*
+*Os números $a$ e $b$ são reais não negativos tais que $a^3+a<b-b^3$.*
 
 > Os números $a$ e $b$ são reais não negativos tais que $a^3+a<b-b^3$. Então
 >
@@ -1170,7 +1170,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count ordered pairs (x,y) of positive integers with x^2 - y^2 = 2^2010.*
+*Quantos são os pares $(x, y)$ de inteiros positivos tais que $x^2 - y^2 = 2^{2010}$?*
 
 > Quantos são os pares $(x, y)$ de inteiros positivos tais que $x^2 - y^2 = 2^{2010}$?
 >
@@ -1387,7 +1387,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sum of products p(A) over all subsets A of {1,...,10}.*
+*Para cada subconjunto $A$ de $\{1;2;3;4;5;6;7;8;9;10\}$, seja $p(A)$ o produto de seus elementos.*
 
 > Para cada subconjunto $A$ de $\{1;2;3;4;5;6;7;8;9;10\}$, seja $p(A)$ o produto de seus elementos. Por exemplo, $p(\{1;2;4;5\}) = 40$ e $p(A) = 10! = 1 \cdot 2 \cdot 3 \cdot \ldots \cdot 10$. Por convenção, adote $p(\varnothing) = 1$. A soma de todos os $2^{10}$ produtos $p(A)$ é igual a:
 >
@@ -1596,7 +1596,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest value of x^2+x+1 (or similar) under a condition on real x (statement garbled).*
+*Qual é o maior valor de $xy^2$ se $x$ e $y$ são reais positivos cuja soma é $3$?*
 
 > Qual é o maior valor de $xy^2$ se $x$ e $y$ são reais positivos cuja soma é $3$?
 >
@@ -1740,7 +1740,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest positive value of 21 m^2 - n^2 for positive integers m, n.*
+*Qual é o menor valor positivo de $21m^2-n^2$ para $m$ e $n$ inteiros positivos?*
 
 > Qual é o menor valor positivo de $21m^2-n^2$ para $m$ e $n$ inteiros positivos?
 >

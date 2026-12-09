@@ -15,7 +15,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all continuous f satisfying f(x)+f(ax)=x*
+*Dado $0 < a < 1$, determine todas as funções $f : \mathbb{R} \to \mathbb{R}$ contínuas em $x = 0$ tais que $$f(x) + f(ax) = x, \quad \forall x \in \mathbb{R}.*
 
 > Dado $0 < a < 1$, determine todas as funções $f : \mathbb{R} \to \mathbb{R}$ contínuas em $x = 0$ tais que
 > $$f(x) + f(ax) = x, \quad \forall x \in \mathbb{R}.$$

@@ -36,15 +36,15 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Il commerciante vende due auto; il costo totale d'acquisto è R\$27000, guadagno R\$750; determina i prezzi individuali*
+*Prezzi di due auto, guadagno del 10% e perdita del 5%*
 
-> Un commerciante acquista due auto per un totale di R$\$27{,}000.00$. He sold the first one at a discount of $10\%$ and the second one at a markup of $5\%$. The overall gain was R$\$750.00$. I prezzi d'acquisto delle due auto erano rispettivamente:
+> Un commerciante ha comprato due auto per un totale di R$ $27.000{,}00$. Ha venduto la prima con un guadagno del $10\%$ e la seconda con una perdita del $5\%$. In totale ha guadagnato R$ $750{,}00$. I prezzi di acquisto erano, rispettivamente,
 >
-> - **(A)** R$\$18{,}000.00$ and R$\$12{,}000.00$
-> - **(B)** R$\$13{,}000.00$ and R$\$14{,}000.00$
-> - **(C)** R$\$14{,}000.00$ and R$\$13{,}000.00$
-> - **(D)** R$\$15{,}000.00$ and R$\$12{,}000.00$
-> - **(E)** R$\$18{,}000.00$ and R$\$9{,}000.00$
+> - **(A)** R$ $10.000{,}00$ e R$ $17.000{,}00$
+> - **(B)** R$ $13.000{,}00$ e R$ $14.000{,}00$
+> - **(C)** R$ $14.000{,}00$ e R$ $13.000{,}00$
+> - **(D)** R$ $15.000{,}00$ e R$ $12.000{,}00$
+> - **(E)** R$ $18.000{,}00$ e R$ $9.000{,}00$
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -80,7 +80,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Billiard ball on 5×7 table shot at 45°; count side hits before corner pocket*
+*Se você tiver uma mesa de bilhar retangular cuja razão entre a largura e o comprimento seja $\dfrac{5}{7}$ e bater uma bola que está em um canto, de modo que ela saia…*
 
 > Se você tiver uma mesa de bilhar retangular cuja razão entre a largura e o comprimento seja $\dfrac{5}{7}$ e bater uma bola que está em um canto, de modo que ela saia na direção da bissetriz do ângulo desse canto, quantas vezes ela baterá nos lados antes de bater em um dos cantos?
 >
@@ -276,7 +276,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Pedro and João race; 2 João steps = 3 Pedro steps; João has 60-step head start; how many steps for Pedro to catch up*
+*Como Pedro é mais velho, enquanto João dá $6$ passos, Pedro dá apenas $5$.*
 
 > Dois irmãos, Pedro e João, decidiram brincar de pega-pega. Como Pedro é mais velho, enquanto João dá $6$ passos, Pedro dá apenas $5$. No entanto, $2$ passos de Pedro equivalem à distância que João percorre com $3$ passos. Para começar a brincadeira, João dá $60$ passos antes de Pedro começar a persegui-lo. Depois de quantos passos Pedro alcança João?
 >
@@ -338,7 +338,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Difference of squares of two consecutive integers is always equal to their sum*
+*A diferença entre os quadrados de dois números inteiros consecutivos é sempre:*
 
 > A diferença entre os quadrados de dois números inteiros consecutivos é sempre:
 >
@@ -403,7 +403,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Marcelo walks to school; what fraction of path done when he spots magazine*
+*Que fração do caminho já tinha percorrido neste ponto?*
 
 > Marcelo leva exatamente vinte minutos para ir de sua casa até a escola. Uma certa vez, durante o caminho, percebeu que esquecera em casa a revista Eureka! que ia mostrar para a classe; ele sabia que se continuasse a andar, chegaria à escola 8 minutos antes do sinal, mas se voltasse para pegar a revista, no mesmo passo, chegaria atrasado 10 minutos. Que fração do caminho já tinha percorrido neste ponto?
 >
@@ -465,7 +465,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Write 1–9 in 3×3 grid so four-number propeller arm sums are equal and maximal*
+*Esse valor é:*
 
 > Escreva os números inteiros de 1 a 9 nos nove quadradinhos, de forma que as somas dos quatro números em cada uma das pás da “hélice” sejam iguais e de maior valor possível. Esse valor é:
 >
@@ -554,15 +554,15 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Patrícia guida da San Paolo a Rio; calcola il risparmio pro capite rispetto al biglietto aereo*
+*Viaggio in auto contro l'autobus da 80 reais, 900 km e due amiche*
 
-> Patrícia vive a San Paolo e vuole visitare Rio de Janeiro durante un lungo ponte. Un biglietto aereo di andata e ritorno costa R$\$580.00$, but Patrícia prefers to travel by car, which gets on average $12$ km per litre of fuel. The fuel price is R$\$1.60$ al litro, e Patrícia stima R$\$48.00$ in road tolls for the round trip (São Paulo–Rio is approximately $450$ km per tratta). Intende dividere tutte le spese in parti uguali con due amici. Usando la propria auto invece dell'aereo, ciascuna persona:
+> Patrícia abita a San Paolo e vuole andare a Rio de Janeiro in un fine settimana lungo. L'andata e il ritorno in autobus costano R$\$80{,}00$, ma Patrícia vuole andare con la sua auto, che fa in media $12$ chilometri con un litro di benzina. Il litro di benzina costa in media R$\$1{,}60$ e Patrícia calcola che dovrà percorrere circa $900$ chilometri e pagare $48$ reais di pedaggio. Andrà in auto e, per ridurre le spese, chiama due amiche, che divideranno con lei tutte le spese. Così, senza contare l'usura dell'auto e altre spese impreviste, Patrícia:
 >
-> - **(A)** salva R$\$20.00$.
-> - **(B)** spende R$\$2.00$ in più.
-> - **(C)** salva R$\$24.00$.
-> - **(D)** spende quanto l'opzione dell'autobus.
-> - **(E)** salva R$\$14.00$.
+> - **(A)** risparmierà R$\$20{,}00$.
+> - **(B)** spenderà solo R$\$2{,}00$ in più.
+> - **(C)** risparmierà R$\$24{,}00$.
+> - **(D)** spenderà quanto se prendesse l'autobus.
+> - **(E)** spenderà R$\$14{,}00$ in più.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_lettura_attenta|Lettura attenta]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -737,7 +737,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Product of one million natural numbers equals one million; find maximum sum*
+*Qual é o maior valor possível para a soma desses números?*
 
 > O produto de um milhão de números naturais é igual a um milhão. Qual é o maior valor possível para a soma desses números?
 >
@@ -942,7 +942,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count positive integers less than 900 that are multiples of 7 ending in digit 7*
+*Quantos números inteiros positivos menores que $900$ são múltiplos de $7$ e terminam em $7$?*
 
 > Quantos números inteiros positivos menores que $900$ são múltiplos de $7$ e terminam em $7$?
 >
@@ -1069,7 +1069,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triangle ABC on 30 cm square grid; find its area*
+*A área do triângulo $ABC$ é:*
 
 > Na malha quadrada abaixo, há $6$ quadrados de lado $30\,\text{cm}$. A área do triângulo $ABC$ é:
 >
@@ -1138,7 +1138,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Polygonal line AB with repeating staircase pattern; total length with 6 segments*
+*Seu comprimento total é igual a:*
 
 > A linha poligonal $AB$ é desenhada mantendo-se sempre o mesmo padrão mostrado na figura. Seu comprimento total é igual a:
 >
@@ -1207,7 +1207,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count occurrences of digit 5 in all integers from 100 to 999*
+*Escrevendo todos os números inteiros de 100 a 999 quantas vezes escrevemos o algarismo 5?*
 
 > Escrevendo todos os números inteiros de 100 a 999 quantas vezes escrevemos o algarismo 5?
 >
@@ -1272,7 +1272,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Given xy=2 and x²+y²+x²y²=5, find x²/y²+2+y²/x²*
+*Se $xy = 2$ e $x^2 + y^2 = 5$, então $\dfrac{x^2}{y^2} + \dfrac{y^2}{x^2} + 2$ vale:*
 
 > Se $xy = 2$ e $x^2 + y^2 = 5$, então $\dfrac{x^2}{y^2} + \dfrac{y^2}{x^2} + 2$ vale:
 >
@@ -1358,9 +1358,9 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Gita scolastica allo zoo; due compagnie di autobus; trovare il numero minimo di bambini N che preferiscono la compagnia 2*
+*Numero minimo di bambini per preferire i pullman*
 
-> Una scuola vuole organizzare una gita allo zoo. Ci sono due opzioni di trasporto: l'opzione 1 prevede il noleggio di furgoni che possono trasportare fino a $6$ bambini ciascuno al prezzo di R$\$60.00$ per van; option 2 is to hire a bus company with buses holding up to $48$ children each, charging R$\$237.00$ più R$\$120.00$ per bus used. The school should prefer the option that uses buses when the number of children $N$ is such that using buses is cheaper than using vans (assuming no fewer than $5$ vans would otherwise be needed). The value of $N$:
+> Una scuola organizza una gita allo zoo. Ci sono due possibilità di trasporto. La prima è noleggiare delle «van»: ogni van porta al massimo $6$ bambini e il noleggio costa R$$60,00$. La seconda è affidare il servizio a un'azienda: l'azienda usa pullman da $48$ bambini e chiede R$$237,00$ più R$$120,00$ per ogni pullman usato. La scuola deve preferire l'azienda dei pullman se alla gita vanno almeno $N$ bambini. Il valore di $N$ è:
 >
 > - **(A)** $28$
 > - **(B)** $31$
@@ -1402,7 +1402,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Alice grows and shrinks successively; net height change after four steps*
+*Após quatro mudanças de altura, a última de 20% a menos, o que se pode dizer da altura de Alice*
 
 > Durante sua viagem ao país das Maravilhas a altura de Alice sofreu quatro mudanças sucessivas da seguinte forma: primeiro ela tomou um gole de um líquido que estava numa garrafa em cujo rótulo se lia: "beba-me e fique $25\%$ mais alta". A seguir, comeu um pedaço de uma torta onde estava escrito: "prove-me e fique $10\%$ mais baixa"; logo após tomou um gole do líquido de outra garrafa cujo rótulo estampava a mensagem: "beba-me e fique $10\%$ mais alta". Finalmente, comeu um pedaço de outra torta na qual estava escrito:"prove-me e fique $20\%$ mais baixa". Após a viagem de Alice, podemos afirmar que ela:
 >
@@ -1422,15 +1422,15 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Alice cresce e si restringe in successione; variazione netta dell'altezza dopo quattro passi*
+*Dopo quattro cambiamenti di altezza, l'ultimo del 20% in meno, che cosa si può dire dell'altezza di Alice*
 
-> Durante un viaggio nel Paese delle Meraviglie, Alice ha subito le seguenti quattro variazioni in successione: prima è diventata $25\%$ più alta; poi è diventata $10\%$ più bassa; poi è diventata $10\%$ più alta; infine è diventata $25\%$ più bassa. Dopo tutte e quattro le variazioni, possiamo dire che Alice:
+> Durante il viaggio nel Paese delle Meraviglie l'altezza di Alice ha subito quattro cambiamenti successivi, così. Prima ha bevuto un sorso di un liquido che stava in una bottiglia con l'etichetta «bevi e diventa il $25\%$ più alta». Poi ha mangiato un pezzo di una torta su cui c'era scritto «assaggia e diventa il $10\%$ più bassa»; subito dopo ha bevuto un sorso da un'altra bottiglia con l'etichetta «bevi e diventa il $10\%$ più alta». Infine ha mangiato un pezzo di un'altra torta su cui c'era scritto «assaggia e diventa il $20\%$ più bassa». Dopo il viaggio possiamo dire che Alice:
 >
-> - **(A)** era $1\%$ più alto.
-> - **(B)** era $1\%$ più alto.
-> - **(C)** era $1\%$ più breve.
-> - **(D)** era $5\%$ più breve.
-> - **(E)** era $5\%$ più alto.
+> - **(A)** è dell'$1\%$ più bassa
+> - **(B)** è dell'$1\%$ più alta
+> - **(C)** è del $5\%$ più bassa
+> - **(D)** è del $5\%$ più alta
+> - **(E)** è del $10\%$ più alta
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]]
@@ -1441,15 +1441,15 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Alice grows and shrinks successively; net height change after four steps*
+*After four height changes, the last a 20% decrease, what can be said of Alice's height*
 
-> During a trip to the country of Wonders, Alice experienced the following four changes in succession: first, she grew $25\%$ taller; next, she became $10\%$ shorter; then she became $10\%$ taller; finally, she became $25\%$ shorter. After all four changes, we can say that Alice:
+> During her trip to Wonderland, Alice's height underwent four successive changes, as follows. First she drank a sip of a liquid in a bottle whose label read: "drink me and become $25\%$ taller". Next she ate a piece of a pie on which was written: "taste me and become $10\%$ shorter"; then she drank a sip from another bottle whose label said: "drink me and become $10\%$ taller". Finally she ate a piece of another pie on which was written: "taste me and become $20\%$ shorter". After Alice's trip, we can say that she:
 >
-> - **(A)** was $1\%$ taller.
-> - **(B)** was $1\%$ taller.
-> - **(C)** was $1\%$ shorter.
-> - **(D)** was $5\%$ shorter.
-> - **(E)** was $5\%$ taller.
+> - **(A)** became $1\%$ shorter
+> - **(B)** became $1\%$ taller
+> - **(C)** became $5\%$ shorter
+> - **(D)** became $5\%$ taller
+> - **(E)** became $10\%$ taller
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]]
@@ -1591,7 +1591,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Self-referential: total number of letters in all wrong answers to this question*
+*Qual é a quantidade total de letras de todas as respostas incorretas desta questão?*
 
 > Qual é a quantidade total de letras de todas as respostas incorretas desta questão?
 >

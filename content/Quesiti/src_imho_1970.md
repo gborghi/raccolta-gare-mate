@@ -73,7 +73,7 @@ level: IMO
 > $$B_n = x_n x_{n-1} \cdots x_1 x_0, \quad B_{n-1} = x_{n-1} x_{n-2} \cdots x_1 x_0,$$
 > $$x_n \neq 0, \quad x_{n-1} \neq 0.$$
 > Dimostrare che
-> $$\frac{A_{n-1}}{A_n} < \frac{B_{n-1}}{B_n} \text{ if and only if } a > b.$$
+> $$\frac{A_{n-1}}{A_n} < \frac{B_{n-1}}{B_n} \text{ se e solo se } a > b.$$
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_disuguaglianze|Disuguaglianze]], [[method_induzione|Induzione]]

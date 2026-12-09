@@ -95,7 +95,18 @@ level: squadre
 ![[src_gs_2017__prob2.png]]
 
 > The Festrunks Brothers
-> Yortuk The bill for the pizzas is 45.10$. Georg La mia pizza costava meno della sua. Fox Ma non mi offrite nemmeno la pizza?!? Yortuk Facciamo così: Fox paga 1\$ per person wearing a black T-shirt and present in the bar, 0.50$ per ogni persona con una maglietta rossa; Georg paga 1, 30\$ per person wearing a red T-shirt and present in the bar, and 0.50$ per ogni persona con una maglietta nera; io pago 0, 50\$ per every other person (that is, a person present in the bar who is wearing neither a red nor a black T-shirt). They pay and leave the bar. Fox How did you know we would pay exactly the bill? Yortuk Because there were 50 people in the bar. (Together with Georg) We're two spontaneous, crazy guys! Off-screen voice How many cents did Fox pay?
+> Yortuk The bill for the pizzas is 45.10\$.
+> Georg My pizza cost less than his.
+> Fox But you won't even treat me to the pizza?!?
+> Yortuk Let's do it this way: Fox pays 1\$ for each person in the bar wearing a black T-shirt
+> and 0.50\$ for each person wearing a red T-shirt; Georg pays 1.30\$ for each person wearing
+> a red T-shirt and 0.50\$ for each person wearing a black T-shirt; I pay 0.50\$ for every
+> other person (that is, without a red or a black T-shirt) in the bar.
+> They pay and leave the bar.
+> Fox How did you know that we would pay exactly the bill?
+> Yortuk Because there were 50 people in the bar. (Together with Georg) We're two spontaneous and
+> crazy guys!
+> Off-screen voice How many cents did Fox pay?
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_congruenze|Modular arithmetic / congruences]]

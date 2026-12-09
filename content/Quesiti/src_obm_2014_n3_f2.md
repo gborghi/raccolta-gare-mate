@@ -199,7 +199,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum shadow area of a 3x4x6 box under 45-degree parallel light*
+*Uma caixa de madeira em forma de paralelepípedo retângulo possui dimensões $3 \times 4 \times 6$.*
 
 > Uma caixa de madeira em forma de paralelepípedo retângulo possui dimensões $3 \times 4 \times 6$. Ela está sobre o chão com uma de suas faces completamente apoiada sobre o chão. Uma fonte de luz emite raios paralelos de luz formando $45^\circ$ com o chão. Considerando apenas essa fonte de luz, qual a área da maior sombra possível da caixa no chão? Não inclua a base da caixa na sombra.
 
@@ -244,7 +244,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum size of completely divisible set containing 2016, elements below 2 million*
+*Um conjunto é dito completamente divisível se para quaisquer elementos $a < b$ temos que $a$ divide $b$.*
 
 > Um conjunto é dito completamente divisível se para quaisquer elementos $a < b$ temos que $a$ divide $b$. Um conjunto $A$ de inteiros positivos é completamente divisível e possui $2016$ como um de seus elementos. Sabendo que todos os elementos de $A$ são menores que $2$ milhões, qual o máximo número de elementos que $A$ pode ter?
 

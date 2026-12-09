@@ -299,12 +299,12 @@ level: China Southeastern Mathematical Olympiad
 *Primi p>=5; calcola il residuo modulo p della somma ponderata dei piani inferiori*
 
 > Sia $p \ge 5$ un numero primo, $M = \{1, 2, \ldots, p-1\}$. Si definisca
-> $$T = \{(n, x_n) : p \mid (nx_n - 1) \text{ with } n, x_n \in M\}.$$
+> $$T = \{(n, x_n) : p \mid (nx_n - 1) \text{ con } n, x_n \in M\}.$$
 > Si determini il resto non negativo minimo di $\displaystyle\sum_{(n,x_n)\in T} n\left[\frac{nx_n}{p}\right]$ modulo $p$, dove $[x]$ denota il più grande intero minore o uguale a $x$.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_congruenze|Congruenze]], [[method_simmetria|Simmetria]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_astrazione|Astrazione]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di schemi]], [[skill_astrazione|Astrazione]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
 
 

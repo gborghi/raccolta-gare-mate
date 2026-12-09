@@ -359,7 +359,7 @@ level: Purple Comet Middle School
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Esattamente due cifre prime*
+*A random four-digit integer: the probability that exactly two of its digits are prime, as m + n*
 
 > Lazar picks a four-digit positive integer at random. The probability that exactly two of the digits in the number Lazar picks are prime numbers is $\frac{m}{n}$, where $m$ and $n$ are relatively prime positive integers. Find $m + n$.
 

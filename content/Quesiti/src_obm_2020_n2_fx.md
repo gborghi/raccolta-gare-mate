@@ -237,7 +237,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove a igualdade de ângulos usando as circunferências circunscritas de dois triângulos em um triângulo acutângulo.*
+*Seja $ABC$ um triângulo acutângulo de circuncentro $O$.*
 
 > Seja $ABC$ um triângulo acutângulo de circuncentro $O$. Seja $M$ o ponto médio de $AB$ e $K \ne C$ o segundo ponto de interseção dos circuncírculos dos triângulos $ABC$ e $CMO$. As retas $CK$ e $OM$ encontram-se em $P$. Prove que $\angle KAP = \angle MCB$.
 

@@ -205,7 +205,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Compute telescoping product of (n^4+n^2+1) for even over odd indices*
+*Calcule $$\frac{(2^4+2^2+1)(4^4+4^2+1)(6^4+6^2+1)\cdots(32^4+32^2+1)}{(1^4+1^2+1)(3^4+3^2+1)(5^4+5^2+1)\cdots(31^4+31^2+1)}.$$*
 
 > Calcule
 > $$\frac{(2^4+2^2+1)(4^4+4^2+1)(6^4+6^2+1)\cdots(32^4+32^2+1)}{(1^4+1^2+1)(3^4+3^2+1)(5^4+5^2+1)\cdots(31^4+31^2+1)}.$$
@@ -298,7 +298,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Diamantino's football schedule: how many ways to choose 2 of 10 days avoiding two consecutive*
+*Diamantino gosta de jogar futebol, mas se jogar dois dias seguidos ele fica com dores musculares. De quantas maneiras Diamantino pode escolher em quais de dez dias seguidos ele vai jogar bola sem ter dores musculares?*
 
 > Diamantino gosta de jogar futebol, mas se jogar dois dias seguidos ele fica com dores musculares. De quantas maneiras Diamantino pode escolher em quais de dez dias seguidos ele vai jogar bola sem ter dores musculares? Uma maneira é não jogar futebol em nenhum dos dias.
 
@@ -394,7 +394,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Billiard ball on ABCD square table; find angles for ball to return to vertex after 2010 bounces*
+*Uma mesa de bilhar tem o formato de um quadrado $ABCD$. SuperPablo tem uma missão especial: ele deve dar uma tacada em uma bola de bilhar, inicialmente colocada no vértice $A$, de modo que, após bater…*
 
 > Uma mesa de bilhar tem o formato de um quadrado $ABCD$. SuperPablo tem uma missão especial: ele deve dar uma tacada em uma bola de bilhar, inicialmente colocada no vértice $A$, de modo que, após bater exatamente $2010$ vezes nos lados do quadrado, a bola chegue, pela primeira vez, a um vértice do quadrado.
 >

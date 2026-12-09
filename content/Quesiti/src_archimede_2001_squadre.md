@@ -344,11 +344,11 @@ level: squadre
 <div class="qlang-split" data-lang="en"></div>
 
 
-*in quanti modi*
+*In how many ways*
 
-> **Abbonamenti** (45 punti)
+> **Subscriptions** (45 points)
 >
-> Per abbonarsi a «Contestazione» bisogna pagare 50 Scudi all'Associazione Liberi Studenti Imesi. Nella confederazione si possono trovare banconote di ogni valore da 1 a 100 Scudi. In quanti modi un Imese può pagare l'abbonamento a «Contestazione» usando tre banconote diverse tra loro?
+> To subscribe to «Contestazione» one must pay 50 Scudi to the Associazione Liberi Studenti Imesi. In the confederation one can find banknotes of every value from 1 to 100 Scudi. In how many ways can an Imese pay the subscription to «Contestazione» using three banknotes, all different from one another?
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]]
@@ -427,6 +427,7 @@ level: squadre
 **Metodo:** [[method_estremalita|Extremal principle]], [[method_invarianti|Invariants / monovariants]]
 **Abilita:** [[skill_casework_accurato|Careful casework]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+
 
 
 <span class="atom-split" id="q10" data-atom="q10" data-title="Quesito 10" data-tags="topic_algebra,topic_aritmetica,method_estremalita,method_fattorizzazione,method_casework,skill_manipolazione_algebrica,skill_casework_accurato"></span>

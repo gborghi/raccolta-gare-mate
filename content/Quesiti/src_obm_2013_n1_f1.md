@@ -63,7 +63,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count the triangles in the figure*
+*Quantos triângulos há na figura a seguir?*
 
 > Quantos triângulos há na figura a seguir?
 >
@@ -675,9 +675,9 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Minimum number of paying adults in a stadium, given the total revenue*
+*Numero minimo di adulti paganti in uno stadio, data la raccolta*
 
-> The prices for entrance to a soccer stadium are R\$$7.50$ for adults and R\$$2.50$ for children. In the last Sunday's game, the stadium collected R\$$3000.00$ from an audience of fewer than $600$ paying spectators. At least how many paying adults were there in the stadium?
+> I prezzi d'ingresso a uno stadio di calcio sono di R\$$7{,}50$ per gli adulti e di R\$$2{,}50$ per i bambini. Nell'ultima partita di domenica lo stadio ha incassato R\$$3.000{,}00$ da un pubblico di meno di $600$ paganti. Quanti adulti paganti c'erano almeno nello stadio?
 >
 > (A) $299$ \quad (B) $301$ \quad (C) $310$ \quad (D) $361$ \quad (E) $450$
 

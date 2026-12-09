@@ -809,7 +809,7 @@ level: TFJM²
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Moving objects in Chambord forest of integer-lattice trees via translations and rotations*
+*Déplacer souches et troncs dans la forêt de Chambord, un réseau d’arbres aux points entiers, par translations et rotations.*
 
 > 7. De joyeux bûcherons
 >

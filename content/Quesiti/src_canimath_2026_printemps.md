@@ -71,7 +71,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Square and circle centred at A through C: angle PCB*
+*Carré ABCD, cercle de centre A passant par C : mesure de l'angle PCB*
 
 > Soit $ABCD$ un carré. Soit $P$ le point d'intersection de la demi-droite $[AB)$ avec le cercle de centre $A$ et passant par $C$.
 >
@@ -301,7 +301,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Integer solutions of x² = yz + 1 and cyclic*
+*Triplets d'entiers, non nécessairement positifs, tels que x^2=yz+1 et cycliquement*
 
 > Déterminer tous les triplets $(x, y, z)$ de nombres entiers (non nécessairement positifs) tels que
 > $$\begin{cases} x^2 = yz + 1,\\ y^2 = zx + 1,\\ z^2 = xy + 1. \end{cases}$$
@@ -412,7 +412,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Number of digits of 2^2026 × 5^2021*
+*Nombre de chiffres de l'écriture décimale de 2^2026×5^2021*
 
 > Combien de chiffres composent l’écriture décimale du nombre $2^{2026} \times 5^{2021}$ ?
 >

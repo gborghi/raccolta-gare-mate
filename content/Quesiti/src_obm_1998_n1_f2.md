@@ -166,7 +166,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Houses around a square: find positions of João and Pedro*
+*Como não começaram a contar da mesma casa, a 5ª.*
 
 > Existem casas em volta de uma praça. João e Pedro dão uma volta na praça, caminhando no mesmo sentido e contando as casas. Como não começaram a contar da mesma casa, a 5ª. casa de João é a 12ª. de Pedro e a 5ª. casa de Pedro é a 30ª. de João. Quantas casas existem em volta da praça?
 

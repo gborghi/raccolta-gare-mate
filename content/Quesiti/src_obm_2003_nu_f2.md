@@ -60,7 +60,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Coprime complex-coefficient polynomials: dependence and functional identity*
+*a) Sejam $p$ e $q \in \mathbb{C}[x]$ polinômios primos entre si com coeficientes complexos.*
 
 > a) Sejam $p$ e $q \in \mathbb{C}[x]$ polinômios primos entre si com coeficientes complexos. Suponha que existam 4 vetores $(a, b) \in \mathbb{C}^2$, dois a dois linearmente independentes (sobre $\mathbb{C}$), tais que $ap + bq$ é o quadrado de um polinômio em $\mathbb{C}[x]$. Prove que $p$ e $q$ são constantes.
 >
@@ -233,7 +233,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*C-infinity lacunary functions closed under addition and product*
+*Prove que se $f$ e $g$ são bacanas então $f + g$ e $f \cdot g$ também são bacanas.*
 
 > Uma função $f : (-1,1) \to \mathbb{R}$ de classe $C^\infty$ é bacana se existem um inteiro positivo $n$ e polinômios $P_j \in \mathbb{R}[t]$, $0 \le j \le n$, com $P_n$ não identicamente nulo tais que
 > $$\sum_{j=0}^{n} P_j(t)\, f^{(j)}(t) = 0,$$
@@ -251,13 +251,13 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Funzioni lacunari C-infinito chiuse rispetto alla somma e al prodotto*
+*Funzioni con la proprietà bacana, chiuse rispetto alla somma e al prodotto*
 
-> Una funzione $f : (-1,1) \to \mathbb{R}$ di classe $C^\infty$ è detta *lacunare* se esistono un intero positivo $n$ e dei polinomi $P_j \in \mathbb{R}[t]$, $0 \le j \le n$, con $P_n$ non identicamente nullo, tali che
-> $$\sum_{j=0}^{n} P_j(t) f^{(j)}(t) = 0 \quad \text{for all } t \in (-1,1).$$
-> Dimostrare che, se $f$ e $g$ sono lacunari, allora anche $f + g$ e $f \cdot g$ sono lacunari.
+> Una funzione $f : (-1,1) \to \mathbb{R}$ di classe $C^\infty$ è detta *bacana* se esistono un intero positivo $n$ e dei polinomi $P_j \in \mathbb{R}[t]$, $0 \le j \le n$, con $P_n$ non identicamente nullo, tali che
+> $$\sum_{j=0}^{n} P_j(t) f^{(j)}(t) = 0 \quad \text{per ogni } t \in (-1,1).$$
+> Dimostrare che, se $f$ e $g$ hanno la proprietà bacana, allora anche $f + g$ e $f \cdot g$ hanno la proprietà bacana.
 >
-> **Osservazioni.** Definiamo $f^{(m)} = f$ per $m \ge 0$ (il che significa $f^{(0)} = f$), e $(f^{(m)})' = f^{(m+1)}$.
+> **Osservazione.** Definiamo $f^{(0)} = f$ e, per ogni intero $m \ge 0$, $f^{(m+1)} = \bigl(f^{(m)}\bigr)'$.
 
 **Topic:** [[topic_insiemi_funzioni|Insiemi e funzioni]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_induzione|Induzione]]
@@ -310,14 +310,15 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Limite inferiore della traccia di A^k per matrici i cui elementi appartengono a [0,1]*
+*Dimostrare la disuguaglianza sulla traccia, con la soglia della madre*
 
-> Sia $A = (a_{ij})_{1 \le i,j \le n}$ una matrice $n \times n$ tale che $a_{ij} \in [0,1]$ per ogni $i, j$, e
-> $$|(G, J)| = \left\| a_{ij} \right\| \ge \frac{99}{100} \cdot n^2.$$
+> Sia $A = (a_{ij})_{1 \le i, j \le n}$ una matrice tale che $a_{ij} \in \{0,1\}$, per qualunque $i$, $j$ e
+> $$\bigl|\{(i,j) \mid a_{ij} = 1\}\bigr| \ge \frac{99}{100} \cdot n^2.$$
 > Dimostrare che
-> $$\operatorname{tr}(A^k) \ge \left(\frac{9}{10}\right)^k n, \quad \text{for all } k \ge 2.$$
+> $$\operatorname{tr}(A^k) \ge \left(\frac{n}{2}\right)^k,$$
+> per ogni $k \ge 2$.
 >
-> **Osservazione.** Se $B = (b_{ij})_{1 \le i,j \le n}$ è una matrice quadrata, allora $\operatorname{tr}(B) = \displaystyle\sum_{i=1}^{n} b_{ii}$ denota la traccia di $B$.
+> **Osservazione.** Se $B = (b_{ij})_{1 \le i, j \le n}$ è una matrice quadrata, allora $\operatorname{tr}(B) = \displaystyle\sum_{i=1}^{n} b_{ii}$ denota la traccia di $B$.
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_disuguaglianze|Disuguaglianze]]
 **Metodo:** [[method_disuguaglianze|Disuguaglianze]], [[method_induzione|Induzione]]

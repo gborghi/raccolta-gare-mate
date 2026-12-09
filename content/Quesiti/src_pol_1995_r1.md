@@ -383,11 +383,11 @@ level: Olimpiade Polacca Round 1
 *Successione ricorsiva; dimostrare che tutte le somme parziali sono minori di 1*
 
 > La successione $(x_n)$ è data da
-> $$x_1 = \frac{1}{2}, \qquad x_n = \frac{2n-3}{2n}\, x_{n-1} \text{ for all } n \ge 2.$$
+> $$x_1 = \frac{1}{2}, \qquad x_n = \frac{2n-3}{2n}\, x_{n-1} \text{ per ogni } n \ge 2.$$
 > Dimostrare che per ogni $n \in \mathbb{N}$ vale $x_1 + x_2 + \cdots + x_n < 1$.
 
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_funzionali|Equazioni funzionali / successioni]]
-**Metodo:** [[method_induzione|Induzione]], [[method_telescoping|Telescoping]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
+**Metodo:** [[method_induzione|Induzione]], [[method_telescoping|Somme telescopiche]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_riconoscimento_pattern|Riconoscimento di schemi]]
 **Area:** [[Algebra e Analisi]], [[Aritmetica e Teoria dei Numeri]]

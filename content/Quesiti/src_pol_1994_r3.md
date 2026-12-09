@@ -96,13 +96,13 @@ level: Olimpiade Polacca Round 3
 *Mappature su sottoinsiemi che rispettano l'intersezione-min, limite della radice n-esima*
 
 > Dato un intero fisso $c \ge 1$, si ponga $a(n)$ uguale al numero di applicazioni $w$ dai sottoinsiemi di $\{1, 2, \ldots, n\}$ agli interi $1, 2, \ldots, c$ tali che
-> $$w(A \cap B) = \min\{w(A), w(B)\} \quad \text{for any two subsets } A, B \text{ of } \{1, \ldots, n\}.$$
+> $$w(A \cap B) = \min\{w(A), w(B)\} \quad \text{per ogni coppia di sottoinsiemi } A, B \text{ di } \{1, \ldots, n\}.$$
 > Calcola $\lim_{n \to \infty} \sqrt[n]{a(n)}$.
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_insiemi_funzioni|Insiemi e funzioni]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]], [[method_conteggio|Conteggio]]
-**Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_astrazione|Astrazione]], [[skill_conteggio_sistematico|Conteggio sistematico]]
+**Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di schemi]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_astrazione|Astrazione]], [[skill_conteggio_sistematico|Conteggio sistematico]]
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Algebra e Analisi]]
 **Risposta:** **c** · *risposta dedotta, non ufficiale*
 

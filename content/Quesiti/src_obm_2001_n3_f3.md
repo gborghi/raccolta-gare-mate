@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove an inequality between a product and a geometric-mean term for three positive reals*
+*Prove que $(a+b)(a+c) \ge 2\sqrt{abc(a+b+c)}$ para quaisquer números reais positivos $a$, $b$ e $c$.*
 
 > Prove que $(a+b)(a+c) \ge 2\sqrt{abc(a+b+c)}$ para quaisquer números reais positivos $a$, $b$ e $c$.
 

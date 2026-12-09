@@ -35,14 +35,14 @@ level: Olimpiade Polacca Round 2
 
 > Sia $A_n = \{1, 2, \ldots, n\}$. Dimostrare o confutare l'affermazione seguente: per ogni intero $n \ge 2$ esistono funzioni $f, g : A_n \to A_n$ che soddisfano
 >
-> $$f(f(k)) = g(g(k)) = k \quad \text{for } 1 \le k \le n, \quad \text{and}$$
+> $$f(f(k)) = g(g(k)) = k \quad \text{per } 1 \le k \le n, \quad \text{e}$$
 >
-> $$g(f(k)) = k + 1 \quad \text{for } 1 \le k \le n - 1.$$
+> $$g(f(k)) = k + 1 \quad \text{per } 1 \le k \le n - 1.$$
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_insiemi_funzioni|Insiemi e funzioni]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_invarianti|Invarianti / monovarianti]]
-**Abilita:** [[skill_astrazione|Astrazione]], [[skill_riconoscimento_pattern|Riconoscimento di schemi]], [[skill_lettura_attenta|Lettura attenta]], [[skill_casework_accurato|Casework accurato]]
+**Abilita:** [[skill_astrazione|Astrazione]], [[skill_riconoscimento_pattern|Riconoscimento di schemi]], [[skill_lettura_attenta|Lettura attenta]], [[skill_casework_accurato|Analisi accurata per casi]]
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Algebra e Analisi]]
 
 

@@ -88,7 +88,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*How many years this century have digit-mean equal to 2*
+*A média aritmética dos algarismos do ano 2015 é igual a 2, pois $\frac{2+0+1+5}{4}=\frac{8}{4}=2$.*
 
 > A média aritmética dos algarismos do ano 2015 é igual a 2, pois $\frac{2+0+1+5}{4}=\frac{8}{4}=2$. Quantas vezes em nosso século isto irá acontecer com os algarismos dos próximos anos?
 >
@@ -811,7 +811,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum number of square tiles covering a 7-meter wall without overlap*
+*A artista Juliana quer recobrir um mural quadrado de 7 metros de lado com placas retangulares, sem superposição dessas placas.*
 
 > A artista Juliana quer recobrir um mural quadrado de 7 metros de lado com placas retangulares, sem superposição dessas placas. Ela não quer usar nenhuma placa quadrada. Além disso, as medidas das placas são números inteiros de metros. Na figura, um modelo do que poderia ser feito. Entretanto, Renata quer fazer o revestimento com o maior número possível de placas. Quantas placas ela irá usar?
 >
@@ -1161,7 +1161,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*How many positive integers divide 2032 leaving remainder 17*
+*Existem quantos números inteiros positivos tais que ao dividir 2032 por $n$ temos resto 17?*
 
 > Existem quantos números inteiros positivos tais que ao dividir 2032 por $n$ temos resto 17?
 >

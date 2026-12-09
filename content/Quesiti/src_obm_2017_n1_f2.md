@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove que um polinômio não constante com coeficientes não negativos, cuja potência é positiva, é ele mesmo positivo.*
+*Dizemos que um polinômio é positivista se ele pode ser escrito como o produto de dois polinômios não constantes com coeficientes reais maiores ou iguais a $0$.*
 
 > Dizemos que um polinômio é positivista se ele pode ser escrito como o produto de dois polinômios não constantes com coeficientes reais maiores ou iguais a $0$. Seja $f(x)$ um polinômio não nulo tal que $f(x^n)$ é positivista para algum inteiro positivo $n$. Prove que $f(x)$ é positivista.
 >

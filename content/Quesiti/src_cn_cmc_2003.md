@@ -449,7 +449,7 @@ level: China Mathematical Competition
 
 *Calcola il limite del rapporto tra la somma e il numero di elementi di un insieme di frazioni decimali.*
 
-> Sia $M_n = \{0.\overline{a_1 a_2 \cdots a_n} \mid a_i = 0 \text{ or } 1, 1 \le i \le n-1, a_n = 1\}$ un insieme di frazioni decimali. Siano $T_n$ e $S_n$ rispettivamente il numero e la somma degli elementi in $M_n$. Allora $\lim_{n \to \infty} \frac{S_n}{T_n} = $ ___.
+> Sia $M_n = \{0.\overline{a_1 a_2 \cdots a_n} \mid a_i = 0 \text{ o } 1, 1 \le i \le n-1, a_n = 1\}$ un insieme di frazioni decimali. Siano $T_n$ e $S_n$ rispettivamente il numero e la somma degli elementi in $M_n$. Allora $\lim_{n \to \infty} \frac{S_n}{T_n} = $ ___.
 
 > [!warning] Estratto da verificare con la fonte.
 

@@ -61,7 +61,9 @@ level: Olimpiade Polacca Round 3
 
 *Cerchi e poligoni annidati; dimostrare che i raggi convergono a zero*
 
-> Sia $n \ge 3$ be a given intero. A sequence $K_0, K_1, K_2, \ldots$ of circles and a sequence $W_1, W_2, \ldots$ of convex $n$-gons satisfy $$K_0 \supset W_1 \supset K_1 \supset W_2 \supset K_2 \supset \cdots$$ for all $i = 1, 2, \ldots$. Dimostrare che the sequence of the radii of the circles $K_n$ converges to zero.
+> Sia $n \ge 3$ un intero dato. Una successione $K_0, K_1, K_2, \ldots$ di cerchi e una successione $W_1, W_2, \ldots$ di $n$-goni convessi soddisfano
+> $$K_0 \supset W_1 \supset K_1 \supset W_2 \supset K_2 \supset \cdots$$
+> per ogni $i = 1, 2, \ldots$. Dimostrare che la successione dei raggi dei cerchi $K_n$ converge a zero.
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_estremalita|Estremalità]]
@@ -89,13 +91,15 @@ level: Olimpiade Polacca Round 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Bitwise complement function on binary integers; the AP input yields a non-increasing output.*
+*Complemento delle cifre in base 2: su una progressione aritmetica l'immagine non è crescente*
 
-> Consider the set $A = \{0, 1, 2, \ldots, 2^n - 1\}$. A function $f: A \to A$ is given by $$f(x_0 + 2x_1 + 2^2 x_2 + \cdots + 2^{n-1} x_{n-1}) = (1 - x_0) + 2(1 - x_1) + 2^2(1 - x_2) + \cdots + 2^{n-1}(1 - x_{n-1})$$ for every $0$-$1$ sequence $(x_0, x_1, \ldots, x_{n-1})$. Dimostrare che if $a_1, a_2, \ldots, a_m$ are consecutive terms of an arithmetic progression, then the sequence $f(a_1), f(a_2), \ldots, f(a_m)$ is not increasing.
+> Si consideri l'insieme $A = \{0, 1, 2, \ldots, 2^n - 1\}$. La funzione $f: A \to A$ è data da
+> $$f(x_0 + 2x_1 + 2^2 x_2 + \cdots + 2^{n-1} x_{n-1}) = (1 - x_0) + 2(1 - x_1) + 2^2(1 - x_2) + \cdots + 2^{n-1}(1 - x_{n-1})$$
+> per ogni successione $(x_0, x_1, \ldots, x_{n-1})$ di zeri e di uni. Dimostrare che, se $a_1, a_2, \ldots, a_m$ sono termini consecutivi di una progressione aritmetica, allora la successione $f(a_1), f(a_2), \ldots, f(a_m)$ non è crescente.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_congruenze|Congruenze]], [[method_induzione|Induzione]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_lettura_attenta|Lettura attenta]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di schemi]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
 
 

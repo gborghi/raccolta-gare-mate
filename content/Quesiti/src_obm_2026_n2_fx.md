@@ -119,7 +119,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triângulo acutângulo com ortocentro H, ângulo PHQ = 90°, BX ∥ PH, CX ∥ QH; prove que HX ⊥ PQ.*
+*Seja $ABC$ um triângulo acutângulo com ortocentro $H$.*
 
 > Seja $ABC$ um triângulo acutângulo com ortocentro $H$. Sejam $P$ e $Q$ pontos nos interiores dos lados $AB$ e $AC$, respectivamente, tais que $\angle PHQ=90^\circ$. Seja $X$ um ponto tal que $BX$ é paralelo a $PH$ e $CX$ é paralelo a $QH$. Mostre que $HX$ e $PQ$ são perpendiculares.
 
@@ -278,7 +278,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*√(12x+13) ≥ ax + a + 1 em [−1, 1]; então prove que √(12x+13) + √(12y+13) − 1 ≥ (x+y+1)².*
+*(a) Determine todos os números reais $a$ para os quais vale a desigualdade $$\sqrt{12x+13}\ge ax+a+1$$ para qualquer $x$ real com $-1\le x\le 1$.*
 
 > (a) Determine todos os números reais $a$ para os quais vale a desigualdade
 >

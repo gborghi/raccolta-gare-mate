@@ -154,7 +154,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum number of squares when cutting a 24x13 rectangle*
+*Jade quer cortar uma folha retangular de papel de $24 \text{ cm}$ por $13 \text{ cm}$ em quadrados menores, não necessariamente do mesmo tamanho. No mínimo, quantos quadrados ela irá obter?*
 
 > Jade quer cortar uma folha retangular de papel de $24 \text{ cm}$ por $13 \text{ cm}$ em quadrados menores, não necessariamente do mesmo tamanho. No mínimo, quantos quadrados ela irá obter?
 
@@ -199,7 +199,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum value of expression 1-2+3-4+5-6+7-8+9-10 using parentheses*
+*Colocando apenas parêntesis, tantos quantos necessários, mas usando apenas as adições e subtrações já indicadas, podemos fazer com que a expressão $$1 - 2 + 3 - 4 + 5 - 6 + 7 - 8 + 9 - 10$$ represente o maior…*
 
 > Colocando apenas parêntesis, tantos quantos necessários, mas usando apenas as adições e subtrações já indicadas, podemos fazer com que a expressão
 > $$1 - 2 + 3 - 4 + 5 - 6 + 7 - 8 + 9 - 10$$
@@ -250,7 +250,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count girls at Esmeralda school after 10%/20% enrollment increase*
+*Na escola de Esmeralda, neste ano, o aumento do número de alunos em relação ao ano passado foi de $10\%$ para os meninos e $20\%$ para as meninas. Há atualmente $230$ alunos, exatamente $30$ a mais do que no…*
 
 > Na escola de Esmeralda, neste ano, o aumento do número de alunos em relação ao ano passado foi de $10\%$ para os meninos e $20\%$ para as meninas. Há atualmente $230$ alunos, exatamente $30$ a mais do que no ano passado. Quantas meninas há na escola?
 
@@ -447,7 +447,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Diamantino's digit-sum reduction game: trace, max 3-digit, count under 2012*
+*Diamantino brinca com números de dois ou mais algarismos, transformando-os em números de um único algarismo da seguinte maneira: ele soma os dois algarismos da direita e coloca o número obtido no lugar desses…*
 
 > Diamantino brinca com números de dois ou mais algarismos, transformando-os em números de um único algarismo da seguinte maneira: ele soma os dois algarismos da direita e coloca o número obtido no lugar desses dois algarismos, repetindo o processo até obter o que quer. Por exemplo, partindo do número $367$ ele escreve $313$, depois escreve $34$ e termina escrevendo $7$.
 >

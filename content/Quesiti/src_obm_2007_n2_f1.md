@@ -294,7 +294,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest N/12 where N is a fourth power divisible by 12*
+*Se $N$ é o quadrado do quadrado de um número inteiro e tem $12$ como fator, o menor valor para $\dfrac{N}{12}$ é:*
 
 > Se $N$ é o quadrado do quadrado de um número inteiro e tem $12$ como fator, o menor valor para $\dfrac{N}{12}$ é:
 >
@@ -401,7 +401,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of possible values of k in cyclic equal-ratio system*
+*Sejam $a$, $b$, $c$ e $k$ números reais diferentes de zero satisfazendo as relações $k = \dfrac{a}{b+c} = \dfrac{b}{c+a} = \dfrac{c}{a+b}$. Qual é o número de possíveis valores que $k$ pode assumir?*
 
 > Sejam $a$, $b$, $c$ e $k$ números reais diferentes de zero satisfazendo as relações $k = \dfrac{a}{b+c} = \dfrac{b}{c+a} = \dfrac{c}{a+b}$. Qual é o número de possíveis valores que $k$ pode assumir?
 >
@@ -454,7 +454,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of convex polygons from 12 points on a circle*
+*Doze pontos estão sobre um círculo. Quantos polígonos convexos podemos formar com vértices nesses $12$ pontos?*
 
 > Doze pontos estão sobre um círculo. Quantos polígonos convexos podemos formar com vértices nesses $12$ pontos?
 >
@@ -507,7 +507,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of ways to write 2007 as sum of consecutive positive integers*
+*De quantas maneiras diferentes podemos escrever o número $2007$ como soma de dois ou mais números inteiros positivos e consecutivos?*
 
 > De quantas maneiras diferentes podemos escrever o número $2007$ como soma de dois ou mais números inteiros positivos e consecutivos?
 >
@@ -613,7 +613,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum value of a(b+c)-b(a+c) for digits-bounded integers*
+*Qual é o máximo valor que o número $a(b + c) - b(a + c)$ pode assumir se $a$, $b$ e $c$ são inteiros satisfazendo $1 \le a \le 10$, $1 \le b \le 10$ e $1 \le c \le 10$?*
 
 > Qual é o máximo valor que o número $a(b + c) - b(a + c)$ pode assumir se $a$, $b$ e $c$ são inteiros satisfazendo $1 \le a \le 10$, $1 \le b \le 10$ e $1 \le c \le 10$?
 >
@@ -666,7 +666,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count of 3-digit x with 6x and 7x having the same digit count*
+*A quantidade de inteiros $x$ com três dígitos tais que $6x$ e $7x$ possuem a mesma quantidade de dígitos é:*
 
 > A quantidade de inteiros $x$ com três dígitos tais que $6x$ e $7x$ possuem a mesma quantidade de dígitos é:
 >
@@ -719,7 +719,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of rectangle surrounding three unit squares*
+*A figura abaixo é formada por três quadrados de lado $1$ e um retângulo que os contorna.*
 
 > A figura abaixo é formada por três quadrados de lado $1$ e um retângulo que os contorna. A área do retângulo é:
 >
@@ -773,7 +773,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Given 1+(x^2+x)(x^2+5x+6)=181^2, find x(x+3)*
+*Se x é real positivo e 1+(x^2+x)(x^2+5x+6)=181^2, qual é o valor de x(x+3)*
 
 > Se $x$ é real positivo e $1 + (x^2 + x)(x^2 + 5x + 6) = 181^2$, então o valor de $x(x + 3)$ é:
 >
@@ -826,7 +826,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Figure of rectangle, pentagon, triangle, circle: black minus gray area*
+*Diferença entre a área preta e a área cinza numa figura com retângulo, pentágono, triângulo e círculo*
 
 > A figura abaixo mostra um retângulo, um pentágono, um triângulo e um círculo, com áreas respectivamente $121$, $81$, $49$ e $25$ centímetros quadrados. A diferença entre a área preta e a área cinza, em centímetros quadrados, é:
 >
@@ -1118,7 +1118,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Which clock time gives the smallest angle between the hands*
+*Determine em qual dos horários abaixo o ângulo determinado pelos ponteiros de um relógio é o menor.*
 
 > Determine em qual dos horários abaixo o ângulo determinado pelos ponteiros de um relógio é o menor.
 >
@@ -1171,7 +1171,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*GCD of the palindromic numbers 1221, 2332, 3443, ..., 8998*
+*O máximo divisor comum entre os números $1221, 2332, 3443, 4554, \ldots, 8998$ é:*
 
 > O máximo divisor comum entre os números $1221, 2332, 3443, 4554, \ldots, 8998$ é:
 >
@@ -1332,7 +1332,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sequência a_{n+1}=2×(soma dos dígitos de a_n)+1, soma dos termos de 31 a 35*
+*Seja $\{a_n\}$ uma seqüência na qual cada termo é definido como o dobro da soma dos algarismos do termo anterior, mais uma unidade.*
 
 > Seja $\{a_n\}$ uma seqüência na qual cada termo é definido como o dobro da soma dos algarismos do termo anterior, mais uma unidade. Por exemplo, se $a_n = 234$, então $a_{n+1} = 2(2 + 3 + 4) + 1$. Se $a_1 = 1$, o valor de $a_{31} + a_{32} + a_{33} + a_{34} + a_{35}$ é igual a:
 >

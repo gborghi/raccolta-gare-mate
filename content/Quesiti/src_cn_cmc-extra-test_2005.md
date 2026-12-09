@@ -104,10 +104,10 @@ level: China Mathematical Competition (Extra Test)
 *Somma di funzioni parte intera che coinvolgono la parte frazionaria della radice quadrata*
 
 > Per ogni intero positivo $n$, si definisca una funzione
-> $$f(n) = \begin{cases} 0, & \text{if } n \text{ is the square of an integer,} \\ \left[\dfrac{1}{\{\sqrt{n}\}}\right], & \text{if } n \text{ is not the square of an integer.} \end{cases}$$
+> $$f(n) = \begin{cases} 0, & \text{se } n \text{ è il quadrato di un intero,} \\ \left[\dfrac{1}{\{\sqrt{n}\}}\right], & \text{se } n \text{ non è il quadrato di un intero.} \end{cases}$$
 > (Qui $[x]$ denota il massimo intero non superiore a $x$, e $\{x\} = x - [x]$.) Si determini il valore di $\displaystyle\sum_{k=1}^{200} f(k)$.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
-**Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_telescoping|Telescoping]]
-**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
+**Metodo:** [[method_casework|Analisi per casi]], [[method_conteggio|Conteggio]], [[method_telescoping|Somme telescopiche]]
+**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di schemi]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]

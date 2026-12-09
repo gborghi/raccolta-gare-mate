@@ -101,13 +101,13 @@ level: INMO
 *Successione di funzioni definite ricorsivamente; dimostrare che ciascuna è un polinomio a coefficienti interi*
 
 > Definisci una successione $\{f_0(x), f_1(x), f_2(x), \ldots\}$ di funzioni mediante
-> $$f_0(x) = 1, \quad f_1(x) = x, \quad (f_n(x))^2 - 1 = f_{n+1}(x)f_{n-1}(x), \quad \text{for } n \ge 1.$$
+> $$f_0(x) = 1, \quad f_1(x) = x, \quad (f_n(x))^2 - 1 = f_{n+1}(x)f_{n-1}(x), \quad \text{per } n \ge 1.$$
 > Dimostrare che ciascuna $f_n(x)$ è un polinomio a coefficienti interi.
 
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_funzionali|Equazioni funzionali / successioni]]
 **Metodo:** [[method_induzione|Induzione]], [[method_ricorsione|Ricorsione]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di schemi]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
 **Area:** [[Algebra e Analisi]]
 
 

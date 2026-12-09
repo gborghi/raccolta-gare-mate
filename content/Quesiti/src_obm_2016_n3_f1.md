@@ -223,12 +223,14 @@ level: OBM Nível 3
 
 <span class="atom-split" id="q05" data-atom="q05" data-title="Quesito 5" data-tags="topic_logica,topic_combinatoria,method_casework,skill_lettura_attenta,skill_ragionamento_geometrico,skill_riconoscimento_pattern"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*People in a line who alternately tell the truth and lie; counting the liars among 2016*
+*Quantas pessoas mentirosas há na fila, se cada um acusa o imediatamente à frente*
 
-> There are people standing in a line, each making a statement (about those behind them). The first person tells the truth; the second lies; analysis shows the statements alternate true/false down the line, with $2016$ people in total. The truth-tellers and liars alternate. How many of the people are lying? The solution concludes there are $2016/2=1008$ liars. [Answer key value: $1008$.]
+> Num país imaginário vivem somente duas espécies de pessoas: os honestos, que sempre dizem a verdade e os mentirosos, que só dizem mentira. Numa fila de 2016 pessoas da ilha, o primeiro da fila diz que todos atrás dele são mentirosos e todas as demais pessoas da fila dizem que a pessoa imediatamente à sua frente é mentirosa. Quantas pessoas mentirosas estão nessa fila?
+>
+> (A) nenhuma \\quad (B) $1007$ \\quad (C) $1008$ \\quad (D) $2015$ \\quad (E) todas
 
 **Topic:** [[topic_logica|Logica]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]]
@@ -241,10 +243,11 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Persone in fila che dicono alternativamente la verità e mentono; contare i bugiardi tra 2016*
+*Quante persone bugiarde ci sono nella fila, se ciascuno accusa chi gli sta immediatamente davanti*
 
-> Ci sono delle persone in fila, ciascuna delle quali fa un'affermazione (riguardo a quelle che ha dietro). La prima persona dice la verità; la seconda mente; l'analisi mostra che le affermazioni alternano verità e falsità lungo la fila, con un totale di $2016$ persone. I veritieri e i bugiardi si alternano. Quante di queste persone stanno mentendo? La soluzione conclude che ci sono $2016/2=1008$ bugiardi. [Valore della chiave di risposta: $1008$.]
-
+> In un paese immaginario vivono soltanto gli onesti, che dicono sempre la verità, e i bugiardi, che dicono solo bugie. In una fila di 2016 persone, il primo dice che tutti quelli dietro di lui sono bugiardi, e ogni altra persona dice che chi le sta immediatamente davanti è bugiardo. Quante persone bugiarde ci sono in quella fila?
+>
+> (A) nessuna \\quad (B) $1007$ \\quad (C) $1008$ \\quad (D) $2015$ \\quad (E) tutte
 
 **Topic:** [[topic_logica|Logica]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]]
@@ -252,15 +255,34 @@ level: OBM Nível 3
 **Area:** [[Combinatoria, Logica e Probabilita]]
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*How many liars are in the queue if each accuses the person immediately in front*
+
+> In an imaginary country there are only honest people, who always tell the truth, and liars, who only lie. In a queue of 2016 people, the first says that everyone behind him is a liar, and every other person says that the person immediately in front is a liar. How many liars are in the queue?
+>
+> (A) none \\quad (B) $1007$ \\quad (C) $1008$ \\quad (D) $2015$ \\quad (E) all of them
+
+**Topic:** [[topic_logica|Logica]], [[topic_combinatoria|Combinatoria]]
+**Metodo:** [[method_casework|Casework]]
+**Abilita:** [[skill_lettura_attenta|Lettura attenta]], [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_riconoscimento_pattern|Pattern recognition]]
+**Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+**Risposta:** C
+**Fonte:** [apri PDF](https://drive.google.com/file/d/19mt7EhamL2gVLi7gx84kZ8Z24_w7FKcy/view)
+
+
 
 <span class="atom-split" id="q06" data-atom="q06" data-title="Quesito 6" data-tags="topic_combinatoria,topic_algebra,topic_aritmetica,method_conteggio,method_casework,skill_manipolazione_algebrica,skill_conteggio_sistematico"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximizing x+9 where x,y count odd/even numbers in a 10-number list satisfying a parity-pair equation*
+*Maior quantidade de números pares numa lista de 10 inteiros*
 
-> Janaina has a list of $10$ numbers; let $x$ and $y$ be, respectively, how many are odd and how many are even, so $x+y=10$. The number of unordered pairs with equal parity is $\frac{x(x-1)}{2}+\frac{y(y-1)}{2}$ and the number of pairs whose sum is even is set equal to $4xy$, giving $\frac{x(x-1)}{2}+\frac{y(y-1)}{2}=4xy\;(\ast)$ (the left side counts pairs of equal parity and the right side counts pairs giving an even sum, both having the same parity). Substituting $y=10-x$ yields the equation $x^2-x+9=0$ in the analysis, whose relevant solutions are $x=1$ or $x=9$; since $(x,y)=(9,1)$ satisfies the condition $(\ast)$, the maximum value of $x+9$ is sought. [Answer key value corresponds to option E.]
+> Janaína escreveu uma lista de 10 números inteiros positivos no quadro-negro e obteve todas as somas possíveis de dois desses números, verificando que todas eram diferentes. O número de somas pares que ela obteve era igual a quatro vezes o número de somas ímpares. Qual é a maior quantidade de números pares que poderia haver na lista de Janaína?
+>
+> (A) $1$ \\quad (B) $3$ \\quad (C) $5$ \\quad (D) $7$ \\quad (E) $9$
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]], [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -273,10 +295,11 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Massimizzare x+9, dove x e y contano i numeri dispari/pari in una lista di 10 numeri che soddisfa un'equazione a coppie di parità*
+*Massima quantità di numeri pari in una lista di 10 interi*
 
-> Janaina ha una lista di $10$ numeri; siano $x$ e $y$, rispettivamente, il numero di numeri dispari e il numero di numeri pari, quindi $x+y=10$. Il numero di coppie non ordinate con parità uguale è $\frac{x(x-1)}{2}+\frac{y(y-1)}{2}$ e il numero di coppie la cui somma è pari è posto uguale a $4xy$, il che dà $\frac{x(x-1)}{2}+\frac{y(y-1)}{2}=4xy\;(\ast)$ (il membro di sinistra conta le coppie di uguale parità e il membro di destra conta le coppie che danno una somma pari; entrambi hanno la stessa parità). Sostituendo $y=10-x$ si ottiene l'equazione $x^2-x+9=0$ nell'analisi, le cui soluzioni rilevanti sono $x=1$ oppure $x=9$; poiché $(x,y)=(9,1)$ soddisfa la condizione $(\ast)$, si cerca il valore massimo di $x+9$. [Il valore della chiave di risposta corrisponde all'opzione E.]
-
+> Janaína ha scritto una lista di 10 interi positivi e ha calcolato tutte le somme di due di essi: erano tutte diverse. Il numero di somme pari era quattro volte il numero di somme dispari. Qual è la massima quantità di numeri pari che poteva esserci nella lista?
+>
+> (A) $1$ \\quad (B) $3$ \\quad (C) $5$ \\quad (D) $7$ \\quad (E) $9$
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -284,15 +307,36 @@ level: OBM Nível 3
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Algebra e Analisi]], [[Aritmetica e Teoria dei Numeri]]
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Greatest number of even integers in a list of 10*
+
+> Janaína wrote a list of 10 positive integers and formed every sum of two of them; all the sums were different. The number of even sums equalled four times the number of odd sums. What is the greatest number of even integers her list could contain?
+>
+> (A) $1$ \\quad (B) $3$ \\quad (C) $5$ \\quad (D) $7$ \\quad (E) $9$
+
+**Topic:** [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]], [[topic_aritmetica|Arithmetic / Number theory]]
+**Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_conteggio_sistematico|Conteggio sistematico]]
+**Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Algebra e Analisi|Algebra and analysis]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Risposta:** E
+**Fonte:** [apri PDF](https://drive.google.com/file/d/19mt7EhamL2gVLi7gx84kZ8Z24_w7FKcy/view)
+
+
 
 <span class="atom-split" id="q07" data-atom="q07" data-title="Quesito 7" data-tags="topic_algebra,topic_aritmetica,method_fattorizzazione,skill_manipolazione_algebrica,skill_modellizzazione"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Original number of people sharing a 6000 cost when 3 drop out and each remaining pays 100 more*
+*Qual equação resolve o problema dos amigos e da despesa de 6000 reais*
 
-> A total cost of $6000$ reais is to be split equally among the participants, each paying $\frac{6000}{x}$ reais. Then $3$ people drop out and the remaining each pay $100$ reais more, i.e. $\frac{6000}{x-3}$ reais. Thus $\frac{6000}{x}+100=\frac{6000}{x-3}$, which simplifies to $60x(x-3)=60\cdot 6000$ giving $x^2-3x-180=0$. Find the original number $x$ of people. [Answer key value corresponds to option B.]
+> Qual das equações abaixo resolve o problema a seguir?
+>
+> «Uma quantidade $x$ de amigos resolveu fazer uma viagem juntos, dividindo igualmente suas despesas, no total de 6000 reais. Entretanto, na última hora, três dos amigos desistiram e cada um dos que foram viajar teve que arcar com uma despesa extra de 100 reais. Quantos amigos eram?»
+>
+> (A) $x^{2}-12x=0$ \\quad (B) $x^{2}-3x-180=0$ \\quad (C) $x^{2}=144$ \\quad (D) $x^{2}-5x+6=0$ \\quad (E) $x^{2}-100x+6000=0$
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]]
@@ -305,10 +349,13 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Número original de pessoas que compartilhavam uma despesa total de 6000, quando 3 se retiraram e cada um dos restantes pagou 100 a mais*
+*Quale equazione risolve il problema degli amici e della spesa di 6000 reais*
 
-> Un costo totale di $6000$ reais sarà ripartito equamente tra i partecipanti, ciascuno pagherà $\frac{6000}{x}$ reais. Poi $3$ persone si ritirano e ciascuna delle restanti paga $100$ reais in più, ossia $\frac{6000}{x-3}$ reais. Pertanto $\frac{6000}{x}+100=\frac{6000}{x-3}$, che si semplifica in $60x(x-3)=60\cdot 6000$, dà $x^2-3x-180=0$. Determinare il numero originale $x$ di persone. [Il valore della chiave di risposta corrisponde all'opzione B.]
-
+> Quale delle equazioni seguenti risolve il problema?
+>
+> «Un numero $x$ di amici ha deciso di fare un viaggio insieme, dividendo in parti uguali le spese, per un totale di 6000 reais. All'ultimo momento tre amici hanno rinunciato, e ciascuno di quelli che sono partiti ha dovuto pagare 100 reais in più. Quanti amici erano?»
+>
+> (A) $x^{2}-12x=0$ \\quad (B) $x^{2}-3x-180=0$ \\quad (C) $x^{2}=144$ \\quad (D) $x^{2}-5x+6=0$ \\quad (E) $x^{2}-100x+6000=0$
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -316,15 +363,36 @@ level: OBM Nível 3
 **Area:** [[Algebra e Analisi]], [[Aritmetica e Teoria dei Numeri]]
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Which equation solves the problem of the friends and the cost of 6000 reais*
+
+> Which of the equations below solves the following problem?
+>
+> «A number $x$ of friends decided to travel together, sharing the expenses equally, for a total of 6000 reais. At the last moment three friends dropped out, and each of those who travelled had to pay an extra 100 reais. How many friends were there?»
+>
+> (A) $x^{2}-12x=0$ \\quad (B) $x^{2}-3x-180=0$ \\quad (C) $x^{2}=144$ \\quad (D) $x^{2}-5x+6=0$ \\quad (E) $x^{2}-100x+6000=0$
+
+**Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
+**Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_modellizzazione|Modellizzazione]]
+**Area:** [[Algebra e Analisi|Algebra and analysis]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Risposta:** B
+**Fonte:** [apri PDF](https://drive.google.com/file/d/19mt7EhamL2gVLi7gx84kZ8Z24_w7FKcy/view)
+
+
 
 <span class="atom-split" id="q08" data-atom="q08" data-title="Quesito 8" data-tags="topic_geometria_piana,method_casework,skill_ragionamento_geometrico,skill_manipolazione_algebrica"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Finding angle x from configuration with regular polygons (square, pentagon, octagon) and isosceles triangles*
+*Medida do ângulo x entre octógono, pentágono e quadrado regulares*
 
-> The interior angle of a regular polygon with $n$ sides is $\frac{180^\circ(n-2)}{n}$. In the configuration one has $\angle ABL=90^\circ$, $\angle ABI=108^\circ$ and $\angle ABC=135^\circ$ (angles of a square, a regular pentagon and a regular octagon), hence $\angle CBI=27^\circ$ and $\angle LBC=360^\circ-90^\circ-135^\circ=135^\circ$. Since $LB=BC=BI$, triangles $LBC$ and $CBI$ are isosceles with bases $LC$ and $CI$, giving $x=\angle LCB+\angle BCI=\frac{180^\circ-135^\circ}{2}+\frac{180^\circ-27^\circ}{2}=99^\circ$. Find $x$. [Answer key value: $x=99^\circ$.]
+> Na figura a seguir sabe-se que $ABCDEFGH$ é um octógono regular, $ABIJK$ é um pentágono regular e $ABLM$ é um quadrado. Determine a medida em graus do ângulo $\angle LCI$, representado na figura pela letra $x$.
+>
+> (A) $81^{\circ}$ \\quad (B) $90^{\circ}$ \\quad (C) $92^{\circ}$ \\quad (D) $99^{\circ}$ \\quad (E) $102^{\circ}$
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -337,25 +405,47 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Trovare l'angolo x a partire da una configurazione con poligoni regolari (quadrato, pentagono, ottagono) e triangoli isosceli*
+*Misura dell'angolo x fra ottagono, pentagono e quadrato regolari*
 
-> L'angolo interno di un poligono regolare con $n$ lati è $\frac{180^\circ(n-2)}{n}$. Nella configurazione si hanno $\angle ABL=90^\circ$, $\angle ABI=108^\circ$ e $\angle ABC=135^\circ$ (angoli di un quadrato, di un pentagono regolare e di un ottagono regolare), quindi $\angle CBI=27^\circ$ e $\angle LBC=360^\circ-90^\circ-135^\circ=135^\circ$. Poiché $LB=BC=BI$, i triangoli $LBC$ e $CBI$ sono isosceli con basi $LC$ e $CI$, il che dà $x=\angle LCB+\angle BCI=\frac{180^\circ-135^\circ}{2}+\frac{180^\circ-27^\circ}{2}=99^\circ$. Trovare $x$. [Valore della chiave di risposta: $x=99^\circ$.]
+> Nella figura $ABCDEFGH$ è un ottagono regolare, $ABIJK$ è un pentagono regolare e $ABLM$ è un quadrato. Determina la misura in gradi dell'angolo $\angle LCI$, indicato con $x$.
+>
+> (A) $81^{\circ}$ \\quad (B) $90^{\circ}$ \\quad (C) $92^{\circ}$ \\quad (D) $99^{\circ}$ \\quad (E) $102^{\circ}$
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria]]
+
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Measure of angle x formed by a regular octagon, pentagon and square*
+
+> In the figure, $ABCDEFGH$ is a regular octagon, $ABIJK$ is a regular pentagon and $ABLM$ is a square. Find the degree measure of $\angle LCI$, marked $x$.
+>
+> (A) $81^{\circ}$ \\quad (B) $90^{\circ}$ \\quad (C) $92^{\circ}$ \\quad (D) $99^{\circ}$ \\quad (E) $102^{\circ}$
+
+**Topic:** [[topic_geometria_piana|Geometria piana]]
+**Metodo:** [[method_casework|Casework]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
+**Area:** [[Geometria]]
+**Risposta:** D
+**Fonte:** [apri PDF](https://drive.google.com/file/d/19mt7EhamL2gVLi7gx84kZ8Z24_w7FKcy/view)
 
 
 
 <span class="atom-split" id="q09" data-atom="q09" data-title="Quesito 9" data-tags="topic_combinatoria,topic_logica,method_casework,method_conteggio,skill_casework_accurato,skill_conteggio_sistematico"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Counting sequences of 9 pearls (two colors) with respect to having equivalent sequences*
+*Mínimo de pérolas para garantir duas sequências equivalentes de três*
 
-> Consider strings of pearls in two colors B and P, with an equivalence relation between strings. The string $BBBPBPPP$ has eight pearls and no equivalent sequence. The problem analyzes strings of $9$ pearls: by cases (whether or not there exist three consecutive pearls of the same color), it is shown that any sequence of $9$ pearls has exactly two equivalent sequences, the only sequence admitting an extension keeping a single equivalent being $BBBPBPPP$. Determine the relevant count for sequences of $9$ pearls. [Answer key value corresponds to option D.]
+> Um colar é constituído por dois tipos de pérolas: as brancas e as pretas. Ele está aberto e disposto em uma mesa formando uma linha de pérolas consecutivas. Duas sequências de três pérolas consecutivas são equivalentes se elas possuem exatamente as mesmas pérolas dispostas na mesma ordem ou em ordem inversa. Por exemplo, se P e B indicam as cores das pérolas pretas e brancas, respectivamente, a sequência PBBP contém duas sequências de três pérolas equivalentes: as primeiras três, com a combinação PBB; e as últimas três, com a combinação BBP. Qual a quantidade mínima de pérolas que o colar deve possuir para termos certeza de que existem duas sequências equivalentes, independentemente de como elas estejam distribuídas?
+>
+> (A) $6$ \\quad (B) $7$ \\quad (C) $8$ \\quad (D) $9$ \\quad (E) $10$
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -368,9 +458,11 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Conteggio delle sequenze di 9 perle (due colori) considerando le sequenze equivalenti*
+*Minimo di perle che garantisce due sequenze equivalenti di tre*
 
-> Si considerino catene di perle in due colori B e P, con una relazione di equivalenza tra le catene. La catena $BBBPBPPP$ ha otto perle e non ha alcuna sequenza equivalente. Il problema analizza le catene di $9$ perle: per casi (a seconda che esistano o meno tre perle consecutive dello stesso colore), si dimostrare che ogni sequenza di $9$ perle ha esattamente due sequenze equivalenti; l'unica sequenza che ammette un'estensione mantenendo una sola sequenza equivalente è $BBBPBPPP$. Determinare il conteggio rilevante per le sequenze di $9$ perle. [Il valore della chiave di risposta corrisponde all'opzione D.]
+> Una collana di perle bianche e nere è aperta in fila. Due sequenze di tre perle consecutive sono equivalenti se hanno le stesse perle nello stesso ordine o nell'ordine inverso. Per esempio PBBP contiene le sequenze equivalenti PBB e BBP. Qual è il minimo numero di perle che garantisce due sequenze equivalenti, comunque siano disposte?
+>
+> (A) $6$ \\quad (B) $7$ \\quad (C) $8$ \\quad (D) $9$ \\quad (E) $10$
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -379,14 +471,36 @@ level: OBM Nível 3
 
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Least number of pearls that forces two equivalent sequences of three*
+
+> A necklace of black and white pearls is laid open in a line. Two sequences of three consecutive pearls are equivalent if they have the same pearls in the same order or in reverse. For example, PBBP contains the equivalent sequences PBB and BBP. What is the least number of pearls that guarantees two equivalent sequences, however they are arranged?
+>
+> (A) $6$ \\quad (B) $7$ \\quad (C) $8$ \\quad (D) $9$ \\quad (E) $10$
+
+**Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
+**Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
+**Abilita:** [[skill_casework_accurato|Casework accurato]], [[skill_conteggio_sistematico|Conteggio sistematico]]
+**Area:** [[Combinatoria, Logica e Probabilita]]
+**Risposta:** D
+**Fonte:** [apri PDF](https://drive.google.com/file/d/19mt7EhamL2gVLi7gx84kZ8Z24_w7FKcy/view)
+
+
+
 <span class="atom-split" id="q10" data-atom="q10" data-title="Quesito 10" data-tags="topic_geometria_piana,topic_trigonometria,method_trigonometria,skill_ragionamento_geometrico"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Length SR in a circle configuration of chords with equal arcs and similar triangles*
+*Distância RS na figura do hexágono e do quadrado inscritos*
 
-> Points lie on a circle with center $O$. Let $I$ be the intersection of $AD$ and $BF$. Since $FA=AB$ and $AY=AX$, the arcs $FX$ and $BX$ are equal, so $FB\parallel XY$. Then triangles $RSA$ and $XYA$ are similar, and $\frac{SR}{2}=\frac{SR}{XY}=\frac{AI}{AO}=\frac{1\cdot(\operatorname{sen}\angle ABI)}{1}=\frac12$, since $\angle ABI=30^\circ$ and $AB=AO=OB$. Hence $SR=1$. Find $SR$. [Answer key value: $SR=1$.]
+> Em uma circunferência de raio $1$ estão inscritos um hexágono regular $ABCDEF$ e um quadrado $AXDY$. O segmento $BF$ intersecta os lados $AX$ e $AY$ do quadrado nos pontos $R$ e $S$, respectivamente. A reta $BD$ intersecta as retas $AX$ e $AY$ em $T$ e $U$, respectivamente.
+>
+> A distância $RS$ é
+>
+> (A) $1$ \\quad (B) $\sqrt{3}$ \\quad (C) $\dfrac{1}{2}$ \\quad (D) $\dfrac{\sqrt{3}}{2}$ \\quad (E) $\dfrac{\sqrt{3}}{3}$
 
 ![[src_obm_2016_n3_f1__Q10.png]]
 
@@ -401,9 +515,13 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Lunghezza SR in una configurazione circolare di corde con archi uguali e triangoli simili*
+*Distanza RS nella figura dell'esagono e del quadrato inscritti*
 
-> I punti giacciono su una circonferenza di centro $O$. Sia $I$ l'intersezione di $AD$ e $BF$. Poiché $FA=AB$ e $AY=AX$, gli archi $FX$ e $BX$ sono uguali, quindi $FB\parallel XY$. Allora i triangoli $RSA$ e $XYA$ sono simili, e $\frac{SR}{2}=\frac{SR}{XY}=\frac{AI}{AO}=\frac{1\cdot(\operatorname{sen}\angle ABI)}{1}=\frac12$, poiché $\angle ABI=30^\circ$ e $AB=AO=OB$. Pertanto $SR=1$. Trovare $SR$. [Valore della chiave di risposta: $SR=1$.]
+> In una circonferenza di raggio $1$ sono inscritti un esagono regolare $ABCDEF$ e un quadrato $AXDY$. Il segmento $BF$ interseca i lati $AX$ e $AY$ del quadrato nei punti $R$ e $S$. La retta $BD$ interseca le rette $AX$ e $AY$ in $T$ e $U$.
+>
+> La distanza $RS$ è
+>
+> (A) $1$ \\quad (B) $\sqrt{3}$ \\quad (C) $\dfrac{1}{2}$ \\quad (D) $\dfrac{\sqrt{3}}{2}$ \\quad (E) $\dfrac{\sqrt{3}}{3}$
 
 ![[src_obm_2016_n3_f1__Q10.png]]
 
@@ -414,14 +532,38 @@ level: OBM Nível 3
 
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Distance RS in the figure of the inscribed hexagon and square*
+
+> A regular hexagon $ABCDEF$ and a square $AXDY$ are inscribed in a circle of radius $1$. The segment $BF$ meets the sides $AX$ and $AY$ of the square at $R$ and $S$ respectively. The line $BD$ meets the lines $AX$ and $AY$ at $T$ and $U$ respectively.
+>
+> The distance $RS$ is
+>
+> (A) $1$ \\quad (B) $\sqrt{3}$ \\quad (C) $\dfrac{1}{2}$ \\quad (D) $\dfrac{\sqrt{3}}{2}$ \\quad (E) $\dfrac{\sqrt{3}}{3}$
+
+**Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
+**Metodo:** [[method_trigonometria|Trigonometria]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
+**Area:** [[Geometria]]
+**Risposta:** A
+**Fonte:** [apri PDF](https://drive.google.com/file/d/19mt7EhamL2gVLi7gx84kZ8Z24_w7FKcy/view)
+
+
+
 <span class="atom-split" id="q11" data-atom="q11" data-title="Quesito 11" data-tags="topic_geometria_piana,topic_trigonometria,method_trigonometria,skill_ragionamento_geometrico,skill_ragionamento_geometrico,skill_manipolazione_algebrica"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Computing TU in a configuration with a square, a regular hexagon side, and a 15-degree angle*
+*Distância TU na figura do hexágono e do quadrado inscritos*
 
-> In the figure $XAYD$ is a square, so $m(\widehat{TAU})=90^\circ$. Also $m(\widehat{TUA})=\frac{m(\widehat{DY})-m(\widehat{AB})}{2}=15^\circ$ and $m(\widehat{UA})=m(\widehat{AYD})=90^\circ$, so $ABDY$ is cyclic. $AB$ is the side of a regular hexagon inscribed in the circle of radius $1$, hence $AB=1$. In right triangle $UBA$, $AT=\frac{1}{\operatorname{sen}15^\circ}$, and in right triangle $TAU$, $\frac{AU}{TU}=\cos15^\circ$, so $TU=\frac{1}{\operatorname{sen}15^\circ\cos15^\circ}=\frac{2}{\operatorname{sen}30^\circ}=4$, using $\operatorname{sen}2x=2\operatorname{sen}x\cos x$. Find $TU$. [Answer key value: $TU=4$.]
+> Em uma circunferência de raio $1$ estão inscritos um hexágono regular $ABCDEF$ e um quadrado $AXDY$. O segmento $BF$ intersecta os lados $AX$ e $AY$ do quadrado nos pontos $R$ e $S$, respectivamente. A reta $BD$ intersecta as retas $AX$ e $AY$ em $T$ e $U$, respectivamente.
+>
+> A distância $TU$ é
+>
+> (A) $3$ \\quad (B) $\sqrt{10}$ \\quad (C) $2\sqrt{3}$ \\quad (D) $2+\sqrt{3}$ \\quad (E) $4$
 
 ![[src_obm_2016_n3_f1__Q11.png]]
 
@@ -436,9 +578,13 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Calcolo del TU in una configurazione con un quadrato, il lato di un esagono regolare e un angolo di \1°*
+*Distanza TU nella figura dell'esagono e del quadrato inscritti*
 
-> Nella figura, $XAYD$ è un quadrato, quindi $m(\widehat{TAU})=90^\circ$. Inoltre, $m(\widehat{TUA})=\frac{m(\widehat{DY})-m(\widehat{AB})}{2}=15^\circ$ e $m(\widehat{UA})=m(\widehat{AYD})=90^\circ$, quindi $ABDY$ è ciclico. $AB$ è il lato di un esagono regolare inscritto nella circonferenza di raggio $1$, pertanto $AB=1$. Nel triangolo rettangolo $UBA$, $AT=\frac{1}{\operatorname{sen}15^\circ}$, e nel triangolo rettangolo $TAU$, $\frac{AU}{TU}=\cos15^\circ$, quindi $TU=\frac{1}{\operatorname{sen}15^\circ\cos15^\circ}=\frac{2}{\operatorname{sen}30^\circ}=4$, utilizzando $\operatorname{sen}2x=2\operatorname{sen}x\cos x$. Determinare $TU$. [Valore della chiave di risposta: $TU=4$.]
+> In una circonferenza di raggio $1$ sono inscritti un esagono regolare $ABCDEF$ e un quadrato $AXDY$. Il segmento $BF$ interseca i lati $AX$ e $AY$ del quadrato nei punti $R$ e $S$. La retta $BD$ interseca le rette $AX$ e $AY$ in $T$ e $U$.
+>
+> La distanza $TU$ è
+>
+> (A) $3$ \\quad (B) $\sqrt{10}$ \\quad (C) $2\sqrt{3}$ \\quad (D) $2+\sqrt{3}$ \\quad (E) $4$
 
 ![[src_obm_2016_n3_f1__Q11.png]]
 
@@ -449,15 +595,36 @@ level: OBM Nível 3
 **Area:** [[Geometria]]
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Distance TU in the figure of the inscribed hexagon and square*
+
+> A regular hexagon $ABCDEF$ and a square $AXDY$ are inscribed in a circle of radius $1$. The segment $BF$ meets the sides $AX$ and $AY$ of the square at $R$ and $S$ respectively. The line $BD$ meets the lines $AX$ and $AY$ at $T$ and $U$ respectively.
+>
+> The distance $TU$ is
+>
+> (A) $3$ \\quad (B) $\sqrt{10}$ \\quad (C) $2\sqrt{3}$ \\quad (D) $2+\sqrt{3}$ \\quad (E) $4$
+
+**Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
+**Metodo:** [[method_trigonometria|Trigonometria]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
+**Area:** [[Geometria|Geometry]]
+**Risposta:** E
+**Fonte:** [apri PDF](https://drive.google.com/file/d/19mt7EhamL2gVLi7gx84kZ8Z24_w7FKcy/view)
+
+
 
 <span class="atom-split" id="q12" data-atom="q12" data-title="Quesito 12" data-tags="topic_algebra,topic_aritmetica,method_casework,method_conteggio,skill_manipolazione_algebrica,skill_conteggio_sistematico"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Counting solutions of an equation involving the floor of x over [38,2053]*
+*Quantas soluções tem a equação com parte inteira e parte fracionária*
 
-> Rewrite the given equation as $\lfloor x\rfloor=\frac{\lfloor x\rfloor-38}{2016}$ (the source writes $\{x\}=\frac{\lfloor x\rfloor-38}{2016}$). Since $0\le\{x\}<1$, we need $0\le\frac{\lfloor x\rfloor-38}{2016}<1$, i.e. $38\le\lfloor x\rfloor\le 2054$, so $1<\lfloor x\rfloor\le\dots\le 2054$. As $\lfloor x\rfloor$ is an integer it ranges over $38,\dots,2053$, a total of $2016$ values, and for each value there is exactly one $x$; therefore there are $2016$ solutions. How many solutions does the equation have? [Answer key value: $2016$.]
+> Dado um real $x$, sua parte inteira $\lfloor x\rfloor$ é o maior inteiro menor ou igual a $x$ e sua parte fracionária é dada por $\{x\}=x-\lfloor x\rfloor$. Quantas soluções tem a equação $\lfloor x\rfloor-2016\{x\}=38$?
+>
+> (A) $11$ \\quad (B) $36$ \\quad (C) $1008$ \\quad (D) $2016$ \\quad (E) $2017$
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -470,9 +637,11 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Conteggio delle soluzioni di un'equazione che coinvolge la parte intera di x sull'intervallo [38,2053]*
+*Quante soluzioni ha l'equazione con parte intera e parte frazionaria*
 
-> Riscrivi l'equazione data come $\lfloor x\rfloor=\frac{\lfloor x\rfloor-38}{2016}$ (la fonte scrive $\{x\}=\frac{\lfloor x\rfloor-38}{2016}$). Poiché $0\le\{x\}<1$, abbiamo bisogno di $0\le\frac{\lfloor x\rfloor-38}{2016}<1$, cioè $38\le\lfloor x\rfloor\le 2054$, quindi $1<\lfloor x\rfloor\le\dots\le 2054$. Poiché $\lfloor x\rfloor$ è un numero intero, esso varia in $38,\dots,2053$, per un totale di $2016$ valori, e per ogni valore c'è esattamente un $x$; pertanto ci sono $2016$ soluzioni. Quante soluzioni ha l'equazione? [Valore della chiave di risposta: $2016$.]
+> Dato un reale $x$, la parte intera $\lfloor x\rfloor$ è il massimo intero minore o uguale a $x$ e la parte frazionaria è $\{x\}=x-\lfloor x\rfloor$. Quante soluzioni ha l'equazione $\lfloor x\rfloor-2016\{x\}=38$?
+>
+> (A) $11$ \\quad (B) $36$ \\quad (C) $1008$ \\quad (D) $2016$ \\quad (E) $2017$
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -481,14 +650,34 @@ level: OBM Nível 3
 
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*How many solutions the equation with integer and fractional parts has*
+
+> For a real number $x$, the integer part $\lfloor x\rfloor$ is the greatest integer less than or equal to $x$, and the fractional part is $\{x\}=x-\lfloor x\rfloor$. How many solutions does the equation $\lfloor x\rfloor-2016\{x\}=38$ have?
+>
+> (A) $11$ \\quad (B) $36$ \\quad (C) $1008$ \\quad (D) $2016$ \\quad (E) $2017$
+
+**Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
+**Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_conteggio_sistematico|Conteggio sistematico]]
+**Area:** [[Algebra e Analisi]], [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** D
+**Fonte:** [apri PDF](https://drive.google.com/file/d/19mt7EhamL2gVLi7gx84kZ8Z24_w7FKcy/view)
+
+
+
 <span class="atom-split" id="q13" data-atom="q13" data-title="Quesito 13" data-tags="topic_combinatoria,method_conteggio,method_casework,skill_conteggio_sistematico,skill_modellizzazione"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Counting ways to form committees over n people with day-by-day restrictions*
+*Modos de escolher n casas de um tabuleiro n×n sem os quatro cantos*
 
-> One chooses, on the first day, two of the $n$ people in $\binom{n}{2}$ ways; on subsequent days the remaining $n-2$ people can be chosen in $(n-2)$ ways each (subject to the imposed restrictions), and the final count of ways to form the committees is $(n-2)(n-3)$ (as stated in the solution). Determine the number of ways to choose the committees. [Answer key value corresponds to option A.]
+> De quantas maneiras podemos escolher $n$ casas de um tabuleiro $n\times n$, $n>3$, sem escolher duas casas na mesma linha ou na mesma coluna, sabendo que os quatro cantos do tabuleiro não podem ser escolhidos?
+>
+> (A) $(n-2)(n-3)(n-2)!$ \\quad (B) $(n-4)(n-1)!$ \\quad (C) $(n^{2}-5n+2)(n-2)!$ \\quad (D) $(n-2)(n-1)!$ \\quad (E) $(n-2)(n-2)!$
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -501,9 +690,11 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Contare i modi di formare comitati tra n persone con vincoli giorno per giorno*
+*Modi di scegliere n caselle di una griglia n×n senza i quattro angoli*
 
-> Il primo giorno si scelgono due delle $n$ persone in $\binom{n}{2}$ modi; nei giorni successivi, le restanti $n-2$ persone possono essere scelte in $(n-2)$ modi ciascuna (fatti salvi i vincoli imposti), e il numero finale di modi per formare i comitati è $(n-2)(n-3)$ (come indicato nella soluzione). Determinare il numero di modi per scegliere i comitati. [Il valore chiave della risposta corrisponde all'opzione A.]
+> In quanti modi si possono scegliere $n$ caselle di una griglia $n\times n$, con $n>3$, senza prenderne due nella stessa riga o nella stessa colonna, se i quattro angoli della griglia non si possono scegliere?
+>
+> (A) $(n-2)(n-3)(n-2)!$ \\quad (B) $(n-4)(n-1)!$ \\quad (C) $(n^{2}-5n+2)(n-2)!$ \\quad (D) $(n-2)(n-1)!$ \\quad (E) $(n-2)(n-2)!$
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -512,14 +703,34 @@ level: OBM Nível 3
 
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Ways to choose n cells of an n×n board avoiding the four corners*
+
+> In how many ways can one choose $n$ cells of an $n\times n$ board, $n>3$, with no two in the same row or the same column, if the four corners of the board may not be chosen?
+>
+> (A) $(n-2)(n-3)(n-2)!$ \\quad (B) $(n-4)(n-1)!$ \\quad (C) $(n^{2}-5n+2)(n-2)!$ \\quad (D) $(n-2)(n-1)!$ \\quad (E) $(n-2)(n-2)!$
+
+**Topic:** [[topic_combinatoria|Combinatoria]]
+**Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
+**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_modellizzazione|Modellizzazione]]
+**Area:** [[Combinatoria, Logica e Probabilita]]
+**Risposta:** A
+**Fonte:** [apri PDF](https://drive.google.com/file/d/19mt7EhamL2gVLi7gx84kZ8Z24_w7FKcy/view)
+
+
+
 <span class="atom-split" id="q14" data-atom="q14" data-title="Quesito 14" data-tags="topic_combinatoria,topic_aritmetica,method_casework,method_casi_conteggio,method_fattorizzazione,skill_casework_accurato,skill_conteggio_sistematico,skill_manipolazione_algebrica"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of distinct products P=S×E×I×Z in a SEIPZ-type cryptarithm with nonzero digits*
+*Quantos valores pode ter o produto SEIS na igualdade dada*
 
-> All the digit-letters are non-null. Cancelling repeated terms gives $Z=S^3\times I^2$. Since $Z$ is a single digit, $I^2=4$ or $I^2=9$; the second case is impossible (it would force $5\cdot I=1$), so the only possibilities are $(S,I)=(1,2),(1,3)$ or $(2,1)$. With $E$ different from $I$ and $S$ there are $7$ options for $E$ in each case. Building a table of possible products $P=S\times E\times I\times Z$ and excluding combinations giving $Z$ equal to a letter already chosen, the distinct possible values of $P$ are $6,10,12,14,15,16,18,20,21,24,28$ and $36$, that is $12$ distinct values. How many distinct values can $P$ take? [Answer key value: $12$.]
+> Na igualdade $\dfrac{D\times O\times Z\times E}{D\times O\times I\times S}=S\times E\times I\times S$, letras iguais representam algarismos iguais e letras diferentes representam algarismos diferentes. Se os algarismos são todos diferentes de zero, quantos valores diferentes o produto $S\times E\times I\times S$ pode ter?
+>
+> (A) $12$ \\quad (B) $18$ \\quad (C) $22$ \\quad (D) $28$ \\quad (E) $36$
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_casi_conteggio|Casi e conteggio]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]
@@ -532,10 +743,11 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Numero di prodotti distinti P=S*E*I*Z in un crittoaritmeto di tipo SEIPZ con cifre non nulle*
+*Quanti valori può assumere il prodotto SEIS*
 
-> Tutte le lettere-cifra sono non nulle. Cancellando i termini ripetuti si ottiene $Z=S^3\times I^2$. Poiché $Z$ è una singola cifra, si ha $I^2=4$ oppure $I^2=9$; il secondo caso è impossibile (obbligherebbe a $5\cdot I=1$), quindi le uniche possibilità sono $(S,I)=(1,2),(1,3)$ oppure $(2,1)$. Con $E$ diverso da $I$ e $S$, in ciascun caso ci sono $7$ opzioni per $E$. Costruendo una tabella dei possibili prodotti $P=S\times E\times I\times Z$ ed escludendo le combinazioni che danno $Z$ uguale a una lettera già scelta, i valori possibili distinti di $P$ sono $6,10,12,14,15,16,18,20,21,24,28$ e $36$, cioè $12$ valori distinti. Quanti valori distinti può assumere $P$? [Valore chiave della risposta: $12$.]
-
+> Nell'uguaglianza $\dfrac{D\times O\times Z\times E}{D\times O\times I\times S}=S\times E\times I\times S$, lettere uguali sono cifre uguali e lettere diverse sono cifre diverse. Se le cifre sono tutte diverse da zero, quanti valori diversi può assumere il prodotto $S\times E\times I\times S$?
+>
+> (A) $12$ \\quad (B) $18$ \\quad (C) $22$ \\quad (D) $28$ \\quad (E) $36$
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_casi_conteggio|Casi e conteggio]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -543,15 +755,34 @@ level: OBM Nível 3
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Aritmetica e Teoria dei Numeri]]
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*How many values the product SEIS can take*
+
+> In the equality $\dfrac{D\times O\times Z\times E}{D\times O\times I\times S}=S\times E\times I\times S$, equal letters are equal digits and different letters are different digits. If every digit is nonzero, how many different values can the product $S\times E\times I\times S$ take?
+>
+> (A) $12$ \\quad (B) $18$ \\quad (C) $22$ \\quad (D) $28$ \\quad (E) $36$
+
+**Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
+**Metodo:** [[method_casework|Casework]], [[method_casi_conteggio|Casi e conteggio]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]
+**Abilita:** [[skill_casework_accurato|Casework accurato]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
+**Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
+**Risposta:** A
+**Fonte:** [apri PDF](https://drive.google.com/file/d/19mt7EhamL2gVLi7gx84kZ8Z24_w7FKcy/view)
+
+
 
 <span class="atom-split" id="q15" data-atom="q15" data-title="Quesito 15" data-tags="topic_probabilita,topic_combinatoria,method_conteggio,method_casi_conteggio,skill_conteggio_sistematico,skill_stima"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Ordering probabilities p1, p2, p3 of obtaining large sums with 1, 2 and 3 dice*
+*Comparação das probabilidades de médias de dados maiores ou iguais a 5*
 
-> Let $p_1=\frac{2}{6}=\frac13$ be the probability of getting a result equal to $5$ or $6$ with one die. For two dice ($6^2=36$ outcomes), the favorable outcomes are sums equal to $10,11,12$: $2+1+2+1=6$ favorable, so $p_2=\frac{6}{36}=\frac16$. For three dice ($6^3=216$ outcomes), counting sums $15,16,17,18$ gives $20$ favorable outcomes, so $p_3=\frac{20}{216}=\frac{5}{54}$. Hence $p_3<p_2<p_1$. Order $p_1$, $p_2$, $p_3$. [Answer key value: $p_3<p_2<p_1$.]
+> Humberto joga um dado honesto e obtém $x_1$ pontos; Doisberto joga dois dados honestos e tira a média aritmética $x_2$ dos resultados; Tresberto joga três dados honestos e tira a média aritmética $x_3$ dos resultados. Todos os dados têm faces numeradas de 1 a 6. Sendo $p_1$, $p_2$ e $p_3$ as probabilidades de obter $x_1\geq 5$, $x_2\geq 5$ e $x_3\geq 5$, respectivamente, então
+>
+> (A) $p_1<p_2<p_3$ \\quad (B) $p_1<p_3<p_2$ \\quad (C) $p_2<p_1<p_3$ \\quad (D) $p_2<p_3<p_1$ \\quad (E) $p_3<p_2<p_1$
 
 **Topic:** [[topic_probabilita|Probabilità]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casi_conteggio|Casi e conteggio]]
@@ -564,9 +795,11 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Probabilità p1, p2, p3, in ordine, di ottenere somme elevate con 1, 2 e 3 dadi*
+*Confronto delle probabilità che le medie dei dadi siano almeno 5*
 
-> Sia $p_1=\frac{2}{6}=\frac13$ la probabilità di ottenere un risultato uguale a $5$ o $6$ con un dado. Con due dadi ($6^2=36$ esiti), gli esiti favorevoli sono le somme uguali a $10,11,12$: $2+1+2+1=6$ favorevoli, quindi $p_2=\frac{6}{36}=\frac16$. Con tre dadi ($6^3=216$ esiti), contando le somme $15,16,17,18$ si ottengono $20$ esiti favorevoli, quindi $p_3=\frac{20}{216}=\frac{5}{54}$. Pertanto $p_3<p_2<p_1$. Ordina $p_1$, $p_2$, $p_3$. [Valore della chiave di risposta: $p_3<p_2<p_1$.]
+> Humberto lancia un dado equilibrato e ottiene $x_1$ punti; Doisberto ne lancia due e prende la media aritmetica $x_2$; Tresberto ne lancia tre e prende la media aritmetica $x_3$. I dadi hanno facce da 1 a 6. Se $p_1$, $p_2$ e $p_3$ sono le probabilità di $x_1\geq 5$, $x_2\geq 5$ e $x_3\geq 5$, allora
+>
+> (A) $p_1<p_2<p_3$ \\quad (B) $p_1<p_3<p_2$ \\quad (C) $p_2<p_1<p_3$ \\quad (D) $p_2<p_3<p_1$ \\quad (E) $p_3<p_2<p_1$
 
 **Topic:** [[topic_probabilita|Probabilità]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casi_conteggio|Casi e conteggio]]
@@ -575,14 +808,34 @@ level: OBM Nível 3
 
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Comparison of the probabilities that dice averages are at least 5*
+
+> Humberto rolls one fair die and scores $x_1$; Doisberto rolls two fair dice and takes their average $x_2$; Tresberto rolls three fair dice and takes their average $x_3$. Every die is numbered from 1 to 6. If $p_1$, $p_2$ and $p_3$ are the probabilities that $x_1\geq 5$, $x_2\geq 5$ and $x_3\geq 5$ respectively, then
+>
+> (A) $p_1<p_2<p_3$ \\quad (B) $p_1<p_3<p_2$ \\quad (C) $p_2<p_1<p_3$ \\quad (D) $p_2<p_3<p_1$ \\quad (E) $p_3<p_2<p_1$
+
+**Topic:** [[topic_probabilita|Probabilità]], [[topic_combinatoria|Combinatoria]]
+**Metodo:** [[method_conteggio|Conteggio]], [[method_casi_conteggio|Casi e conteggio]]
+**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_stima|Stima]]
+**Area:** [[Combinatoria, Logica e Probabilita]]
+**Risposta:** E
+**Fonte:** [apri PDF](https://drive.google.com/file/d/19mt7EhamL2gVLi7gx84kZ8Z24_w7FKcy/view)
+
+
+
 <span class="atom-split" id="q16" data-atom="q16" data-title="Quesito 16" data-tags="topic_geometria_analitica,topic_geometria_piana,method_coordinate,method_estremalita,skill_ragionamento_geometrico,skill_stima"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest possible 'video-game' distance between points placed in four equal sub-rectangles of a screen*
+*Maior distância de videogame numa tela de medidas 3 e 4*
 
-> The video-game screen is divided by the perpendicular bisectors of its sides into four equal rectangles $A,B,C,D$. Consider the rectangle $R$ formed by the centers of these four rectangles. The 'video-game distance' between two points is always less than or equal to the usual Euclidean distance on the screen; whatever positions inside the rectangles are chosen, the maximal video-game distance equals the diagonal of $R$, which measures $\frac{\sqrt{2^2+s^2}}{2}=2.5$. Conclude that no video-game distance between two points is greater than $2.5$, and the largest possible video-game distance is $2.5$. What is the largest possible video-game distance? [Answer key value: $2.5$.]
+> Em um jogo de videogame, um personagem, o OBMario, se desloca em uma tela de medidas $3$ e $4$; quando ele chega no limite da tela, ele reaparece no lado oposto (se sai pela esquerda, volta à direita, à mesma altura, e vice-versa; se sai por cima, volta por baixo, à mesma distância do lado esquerdo da tela, e vice-versa). Chamamos o menor trajeto de OBMario entre dois pontos de distância de videogame. Qual é a maior distância de videogame possível entre dois pontos da tela?
+>
+> (A) $2$ \\quad (B) $2{,}5$ \\quad (C) $3$ \\quad (D) $4$ \\quad (E) $5$
 
 ![[src_obm_2016_n3_f1__Q16.png]]
 
@@ -597,9 +850,11 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*La distanza 'da videogioco' massima possibile tra punti collocati in quattro sottorettangoli uguali di uno schermo*
+*Massima distanza da videogioco su uno schermo di misure 3 e 4*
 
-> Lo schermo del videogioco è diviso, mediante le mediatrici dei suoi lati, in quattro rettangoli uguali $A,B,C,D$. Si consideri il rettangolo $R$ formato dai centri di questi quattro rettangoli. La "distanza da videogioco" tra due punti è sempre minore o uguale della consueta distanza euclidea sullo schermo; qualunque siano le posizioni scelte all'interno dei rettangoli, la distanza da videogioco massima è uguale alla diagonale di $R$, che misura $\frac{\sqrt{2^2+s^2}}{2}=2.5$. Si concluda che nessuna distanza da videogioco tra due punti è maggiore di $2.5$, e che la distanza da videogioco massima possibile è $2.5$. Qual è la distanza da videogioco massima possibile? [Valore chiave della risposta: $2.5$.]
+> In un videogioco OBMario si muove su uno schermo di misure $3$ e $4$ e, uscito da un bordo, ricompare dal lato opposto. La distanza da videogioco è il suo percorso minimo. Qual è la massima distanza da videogioco possibile fra due punti dello schermo?
+>
+> (A) $2$ \\quad (B) $2{,}5$ \\quad (C) $3$ \\quad (D) $4$ \\quad (E) $5$
 
 ![[src_obm_2016_n3_f1__Q16.png]]
 
@@ -610,12 +865,30 @@ level: OBM Nível 3
 
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Greatest video-game distance on a screen of size 3 by 4*
+
+> In a video game, OBMario moves on a screen of size $3$ by $4$ and reappears on the opposite side when he leaves an edge. The video-game distance is his shortest path. What is the greatest possible video-game distance between two points of the screen?
+>
+> (A) $2$ \\quad (B) $2{,}5$ \\quad (C) $3$ \\quad (D) $4$ \\quad (E) $5$
+
+**Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_geometria_piana|Geometria piana]]
+**Metodo:** [[method_coordinate|Coordinate]], [[method_estremalita|Estremalità]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_stima|Stima]]
+**Area:** [[Geometria]]
+**Risposta:** B
+**Fonte:** [apri PDF](https://drive.google.com/file/d/19mt7EhamL2gVLi7gx84kZ8Z24_w7FKcy/view)
+
+
+
 <span class="atom-split" id="q17" data-atom="q17" data-title="Quesito 17" data-tags="topic_algebra,topic_aritmetica,method_casework,method_simmetria,skill_manipolazione_algebrica,skill_casework_accurato"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of solutions of abc=b^2+c^2=c^2+a^2=a^2+b^2 with a,b,c nonzero*
+*O sistema pode ser reescrito como $abc=b^{2}+c^{2}=c^{2}+a^{2}=a^{2}+b^{2}$, com $a$, $b$, $c$ não nulos.*
 
 > O sistema pode ser reescrito como $abc=b^{2}+c^{2}=c^{2}+a^{2}=a^{2}+b^{2}$, com $a$, $b$, $c$ não nulos. Quantas soluções possui o sistema?
 >
@@ -664,7 +937,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*First year after 2016 in which a given date is again a Saturday*
+*Próximo ano sabadoso, isto é, com 53 sábados*
 
 > Um ano é chamado sabadoso quando possui $53$ sábados. O próximo ano sabadoso será
 >
@@ -681,9 +954,11 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Primo anno successivo al 2016 in cui una data specifica ricade di nuovo di sabato*
+*Prossimo anno sabadoso, cioè con 53 sabati*
 
-> Si noti che ogni mese ha $4$ o $5$ sabati e che $365=7\cdot 52+1$. Un anno non bisestile ha $52$ settimane complete e $1$ giorni in più, mentre un anno bisestile ha $52$ settimane e $2$ giorni in più. Ponendo $x$ come numero di anni bisestili, l'analisi utilizza $5x+4(12-x)=52\Rightarrow x=8$ e $5x+4(12-x)=53\Rightarrow x=5$. Il 1° gennaio era un sabato in $2016$ (aspetta: la tabella inizia con sexta per il 2016); la tabella del giorno della settimana del 1° gennaio recita: 2016 sexta, 2017 domingo, 2018 segunda, 2019 terca, 2020 quarta, 2021 sexta, 2022 sabado. Pertanto, il prossimo anno in cui la data sarà di nuovo un sabato (sabado) è $2022$. In quale prossimo anno la data sarà di nuovo un sabato? [Valore della chiave di risposta: $2022$.]
+> Un anno si dice sabadoso quando ha $53$ sabati. Il prossimo anno sabadoso sarà
+>
+> (A) $2020$ (B) $2021$ (C) $2024$ (D) $2027$ (E) $2022$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
 **Metodo:** [[method_congruenze|Congruenze]], [[method_casework|Casework]]
@@ -695,9 +970,11 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*First year after 2016 in which a given date is again a Saturday*
+*Next sabadoso year, that is, a year with 53 Saturdays*
 
-> Note that every month has $4$ or $5$ Saturdays and that $365=7\cdot 52+1$. A non-leap year has $52$ complete weeks and $1$ extra day, while a leap year has $52$ weeks and $2$ extra days. Letting $x$ be the number of leap years, the analysis uses $5x+4(12-x)=52\Rightarrow x=8$ and $5x+4(12-x)=53\Rightarrow x=5$. January 1 was a Saturday in $2016$ (wait: the table starts with sexta for 2016); the table of the weekday of 1 January reads: 2016 sexta, 2017 domingo, 2018 segunda, 2019 terca, 2020 quarta, 2021 sexta, 2022 sabado. Thus the next year in which the date is again a Saturday (sabado) is $2022$. In which next year is the date again a Saturday? [Answer key value: $2022$.]
+> A year is called sabadoso when it has $53$ Saturdays. The next sabadoso year will be
+>
+> (A) $2020$ (B) $2021$ (C) $2024$ (D) $2027$ (E) $2022$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
 **Metodo:** [[method_congruenze|Congruenze]], [[method_casework|Casework]]
@@ -732,7 +1009,9 @@ level: OBM Nível 3
 
 *Dimensione massima di un insieme in {1,...,2016} i cui elementi soddisfano la proprietà a_i | a_j+1 / di coprimalità*
 
-> L'insieme $\{1,2,3,5,29,869\}$ ha la proprietà descritta nell'enunciato (ha $6$ elementi). Si dimostrare che $X$ ha al più $7$ elementi. Si supponga, per assurdo, che $X=\{a_1,a_2,a_3,a_4,a_5,a_6,a_7\}$ con $a_1<a_2<\dots$. Si mostra che $\gcd(a_i,a_j)=1$ per $i\neq j$: se un numero primo $p\mid a_i$ e $p\mid a_j$ con $i<j$, allora $a_i\mid a_j+1$ implica $p\nmid a_j$, il che è una contraddizione. Allora $a_2$ è un multiplo del prodotto $a_3a_4a_5a_6a_7\geq 1\cdot 2\cdot 3\cdot 5\cdot 7\cdot 11=2310$, quindi $a_2\geq 2309$, assurdo poiché $a_2\leq 2016$. Si determini il numero massimo di elementi di un tale insieme. [Il valore della risposta chiave corrisponde all'opzione D.]
+> Sia $X$ un sottoinsieme di $\{1,2,\ldots,2016\}$ con la proprietà seguente: se $a,b\in X$ e $a<b$, allora $a$ divide $b+1$. Qual è il massimo numero di elementi che $X$ può avere?
+>
+> (A) $4$ (B) $5$ (C) $6$ (D) $7$ (E) $8$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_insiemi_funzioni|Insiemi e funzioni]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_fattorizzazione|Fattorizzazione]]
@@ -746,7 +1025,9 @@ level: OBM Nível 3
 
 *Maximum size of a set in {1,...,2016} whose elements satisfy a_i | a_j+1 / coprimality property*
 
-> The set $\{1,2,3,5,29,869\}$ has the property described in the statement (it has $6$ elements). One proves $X$ has at most $7$ elements. Suppose by contradiction $X=\{a_1,a_2,a_3,a_4,a_5,a_6,a_7\}$ with $a_1<a_2<\dots$. One shows $\gcd(a_i,a_j)=1$ for $i\neq j$: if a prime $p\mid a_i$ and $p\mid a_j$ with $i<j$ then $a_i\mid a_j+1$ forces $p\nmid a_j$, a contradiction. Then $a_2$ is a multiple of the product $a_3a_4a_5a_6a_7\geq 1\cdot 2\cdot 3\cdot 5\cdot 7\cdot 11=2310$, so $a_2\geq 2309$, absurd since $a_2\leq 2016$. Find the maximum number of elements of such a set. [Answer key value corresponds to option D.]
+> Let $X$ be a subset of $\{1,2,\ldots,2016\}$ with the following property: if $a,b\in X$ and $a<b$, then $a$ divides $b+1$. What is the maximum number of elements that $X$ can have?
+>
+> (A) $4$ (B) $5$ (C) $6$ (D) $7$ (E) $8$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_insiemi_funzioni|Insiemi e funzioni]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_fattorizzazione|Fattorizzazione]]
@@ -779,10 +1060,11 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Contagem dos números 'sagaz' abcd tais que o número menos a soma de suas cifras seja no máximo 999*
+*Quanti numeri sagaci esistono: la differenza fra il numero e la somma delle cifre è positiva e minore di 1000*
 
-> Si consideri un numero di al massimo quattro cifre $\overline{abcd}$ e si noti $\overline{abcd}-(a+b+c+d)=999a+99b+9c$. Se $a\geq 1$, il risultato è almeno $1000$, e qualsiasi numero con $5$ o più cifre dà una differenza di almeno $1000$. Dunque un numero 'sagaz' deve soddisfare $a=0$, il che fornisce $10$ opzioni per $b$, ecc.; l'analisi mostra che il termine minore è $b=c=0$, con il prodotto inferiore a $1000$, e, contando con attenzione, ci sono $99+1=100$ numeri sagaz minori di $1000$. Quanti numeri sagaz ci sono? [Valore della chiave di risposta: $100$.]
-
+> Un numero naturale $n$ si dice sagace quando la differenza fra $n$ e la somma delle sue cifre è maggiore di $0$ e minore di $1000$. Quanti numeri sagaci esistono?
+>
+> (A) $90$ (B) $100$ (C) $110$ (D) $120$ (E) $130$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -795,7 +1077,9 @@ level: OBM Nível 3
 
 *Counting 'sagaz' numbers abcd where the number minus its digit sum is at most 999*
 
-> Consider a number of up to four digits $\overline{abcd}$ and note $\overline{abcd}-(a+b+c+d)=999a+99b+9c$. If $a\geq 1$ the result is at least $1000$, and any number with $5$ or more digits gives a difference at least $1000$. So a 'sagaz' number must satisfy $a=0$, giving $10$ options for $b$ etc.; the analysis shows the smaller term is $b=c=0$ with the product less than $1000$, and counting carefully there are $99+1=100$ sagaz numbers less than $1000$. How many sagaz numbers are there? [Answer key value: $100$.]
+> A natural number $n$ is called sagaz when the difference between $n$ and the sum of its digits is greater than $0$ and less than $1000$. How many sagaz numbers are there?
+>
+> (A) $90$ (B) $100$ (C) $110$ (D) $120$ (E) $130$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -808,12 +1092,14 @@ level: OBM Nível 3
 
 <span class="atom-split" id="q21" data-atom="q21" data-title="Quesito 21" data-tags="topic_combinatoria,topic_aritmetica,method_casework,method_fattorizzazione,skill_conteggio_sistematico,skill_casework_accurato"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum number of merge operations to split piles 1,2,...,9,11 into equal piles*
+*Mínimo de junções de pilhas de pedras para igualar as quantidades*
 
-> There are piles of stones containing $1,2,3,\dots,9$ and $11$ stones (no pile of $10$), with total $1+2+3+\dots+9+11=56$. For all piles to have the same amount $k$, $k$ must be a divisor of $56$. Analyzing the divisors, the possibilities are $14,28$ or $56$ stones per pile. Each merge of piles is one operation; to make piles of $28$ requires more operations, and to obtain $4$ piles of $14$ requires $6$ operations, realized explicitly as $(11+3),(9+5),(8+6),(7+4+2+1)$. What is the minimum number of operations? [Answer key value corresponds to option D.]
+> Pedroso tem pilhas com 1, 2, 3, 4, 5, 6, 7, 8, 9 e 11 pedras (sim, ele não tem uma pilha com 10 pedras). Ele pode juntar duas pilhas de pedras. Quantas vezes, no mínimo, ele deve fazer essa operação para ter pilhas com as mesmas quantidades de pedras?
+>
+> (A) $1$ \\quad (B) $2$ \\quad (C) $3$ \\quad (D) $6$ \\quad (E) $8$
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_fattorizzazione|Fattorizzazione]]
@@ -826,9 +1112,11 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Numero minimo di operazioni di unione necessarie per suddividere i mucchi 1,2,...,9,11 in mucchi uguali*
+*Minimo di unioni di mucchi di pietre per uguagliare le quantità*
 
-> Ci sono cumuli di pietre che contengono $1,2,3,\dots,9$ e $11$ pietre (nessun cumulo di $10$), con un totale di $1+2+3+\dots+9+11=56$. Affinché tutti i cumuli abbiano la stessa quantità $k$, $k$ deve essere un divisore di $56$. Analizzando i divisori, le possibilità sono $14,28$ o $56$ pietre per cumulo. Ogni fusione di cumuli costituisce un'operazione; per creare cumuli di $28$ occorrono più operazioni, e per ottenere $4$ cumuli di $14$ occorrono $6$ operazioni, realizzate esplicitamente come $(11+3),(9+5),(8+6),(7+4+2+1)$. Qual è il numero minimo di operazioni? [Il valore della chiave di risposta corrisponde all'opzione D.]
+> Pedroso ha mucchi con 1, 2, 3, 4, 5, 6, 7, 8, 9 e 11 pietre (non ha un mucchio da 10). Può unire due mucchi. Qual è il minimo numero di unioni per avere mucchi con la stessa quantità di pietre?
+>
+> (A) $1$ \\quad (B) $2$ \\quad (C) $3$ \\quad (D) $6$ \\quad (E) $8$
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_fattorizzazione|Fattorizzazione]]
@@ -837,14 +1125,34 @@ level: OBM Nível 3
 
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Least number of pile merges to equalise the amounts*
+
+> Pedroso has piles of 1, 2, 3, 4, 5, 6, 7, 8, 9 and 11 stones (no pile of 10). He may merge two piles. What is the least number of merges needed to have piles with equal numbers of stones?
+>
+> (A) $1$ \\quad (B) $2$ \\quad (C) $3$ \\quad (D) $6$ \\quad (E) $8$
+
+**Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
+**Metodo:** [[method_casework|Casework]], [[method_fattorizzazione|Fattorizzazione]]
+**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_casework_accurato|Casework accurato]]
+**Area:** [[Combinatoria, Logica e Probabilita]], [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** D
+**Fonte:** [apri PDF](https://drive.google.com/file/d/19mt7EhamL2gVLi7gx84kZ8Z24_w7FKcy/view)
+
+
+
 <span class="atom-split" id="q22" data-atom="q22" data-title="Quesito 22" data-tags="topic_geometria_piana,method_casework,skill_ragionamento_geometrico,skill_manipolazione_algebrica"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Ratio of areas [CHAM]/[AEFG] in a square of side 6 with similar triangles*
+*Razão entre as áreas do quadrilátero CHAM e do quadrado AEFG*
 
-> In a square of side $6$ one has $DM=MC=CE=3$. The triangles $CEH$ and $DEA$ are similar, so $\frac{CH}{DA}=\frac{CE}{DE}=\frac{3}{9}=\frac13$. Hence $CH=6/3=2$ and $HB=CB-CH=4$. The area of quadrilateral $CHAM$ is $[CHAM]=[ACM]+[ACH]=\frac{9}{2}+\frac{6}{2}=\frac{15}{2}$. By the Pythagorean theorem in triangle $ADE$, $[AEFG]=AE^2=AD^2+DE^2=117$. Therefore $\frac{[CHAM]}{[AEFG]}=\frac{15/2}{117}=\frac{5}{39}$. Find the ratio $\frac{[CHAM]}{[AEFG]}$. [Answer key value: $\frac{5}{39}$.]
+> Na figura abaixo, $AEFG$ e $ABCD$ são quadrados e o ponto $E$ está na reta $CD$. Além disso, $M$ é o ponto médio do segmento $CD$ e $C$ é o ponto médio do segmento $ME$. Sabendo que o quadrado $ABCD$ possui lado $6$, determine a razão entre as áreas do quadrilátero $CHAM$ e do quadrado $AEFG$.
+>
+> (A) $\dfrac{5}{39}$ \\quad (B) $\dfrac{5}{27}$ \\quad (C) $\dfrac{3}{8}$ \\quad (D) $\dfrac{3}{13}$ \\quad (E) $\dfrac{2}{13}$
 
 ![[src_obm_2016_n3_f1__Q22.png]]
 
@@ -859,9 +1167,11 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Rapporto tra le aree [CHAM]/[AEFG] in un quadrato di lato 6 con triangoli simili*
+*Rapporto fra l'area del quadrilatero CHAM e l'area del quadrato AEFG*
 
-> In un quadrato di lato $6$ si ha $DM=MC=CE=3$. I triangoli $CEH$ e $DEA$ sono simili, quindi $\frac{CH}{DA}=\frac{CE}{DE}=\frac{3}{9}=\frac13$. Pertanto $CH=6/3=2$ e $HB=CB-CH=4$. L'area del quadrilatero $CHAM$ è $[CHAM]=[ACM]+[ACH]=\frac{9}{2}+\frac{6}{2}=\frac{15}{2}$. Per il teorema di Pitagora nel triangolo $ADE$, $[AEFG]=AE^2=AD^2+DE^2=117$. Dunque $\frac{[CHAM]}{[AEFG]}=\frac{15/2}{117}=\frac{5}{39}$. Trovare il rapporto $\frac{[CHAM]}{[AEFG]}$. [Valore della chiave di risposta: $\frac{5}{39}$.]
+> Nella figura $AEFG$ e $ABCD$ sono quadrati e $E$ sta sulla retta $CD$. $M$ è il punto medio di $CD$ e $C$ è il punto medio di $ME$. Il quadrato $ABCD$ ha lato $6$. Determina il rapporto fra l'area del quadrilatero $CHAM$ e l'area del quadrato $AEFG$.
+>
+> (A) $\dfrac{5}{39}$ \\quad (B) $\dfrac{5}{27}$ \\quad (C) $\dfrac{3}{8}$ \\quad (D) $\dfrac{3}{13}$ \\quad (E) $\dfrac{2}{13}$
 
 ![[src_obm_2016_n3_f1__Q22.png]]
 
@@ -872,14 +1182,34 @@ level: OBM Nível 3
 
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Ratio of the area of quadrilateral CHAM to the area of square AEFG*
+
+> In the figure, $AEFG$ and $ABCD$ are squares and $E$ lies on the line $CD$. $M$ is the midpoint of $CD$ and $C$ is the midpoint of $ME$. The square $ABCD$ has side $6$. Find the ratio of the area of quadrilateral $CHAM$ to the area of square $AEFG$.
+>
+> (A) $\dfrac{5}{39}$ \\quad (B) $\dfrac{5}{27}$ \\quad (C) $\dfrac{3}{8}$ \\quad (D) $\dfrac{3}{13}$ \\quad (E) $\dfrac{2}{13}$
+
+**Topic:** [[topic_geometria_piana|Geometria piana]]
+**Metodo:** [[method_casework|Casework]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
+**Area:** [[Geometria]]
+**Risposta:** A
+**Fonte:** [apri PDF](https://drive.google.com/file/d/19mt7EhamL2gVLi7gx84kZ8Z24_w7FKcy/view)
+
+
+
 <span class="atom-split" id="q23" data-atom="q23" data-title="Quesito 23" data-tags="topic_aritmetica,topic_insiemi_funzioni,method_fattorizzazione,method_induzione,skill_manipolazione_algebrica,skill_astrazione"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Function f summing prime exponents; comparing values and evaluating f(2016)*
+*Menor valor possível de f(2016) para uma função crescente nos múltiplos*
 
-> Consider the function $f$ such that if $n=p_1^{a_1}\cdots p_k^{a_k}$ is the prime factorization of $n$, then $f(n)=a_1+\dots+a_k$, with the convention used in the proof. The function satisfies: for $m>n$ with $m$ a multiple of $n$, $f(m)>f(n)$. By induction, if $\frac{n}{p}$ has $t$ prime factors then $f(\frac{n}{p})\geq t$ and $f(n)>f(\frac{n}{p})\geq t$, so $f(n)\geq t+1$. Using this, compute $f(2016)=f(2^5\cdot 3^2\cdot 7)=5+2+1+1=9$. Determine the required value (i.e. $f(2016)$ or the related bound). [Answer key value: $9$.]
+> Uma função $f$ dos inteiros positivos nos inteiros positivos é tal que se $m$ é múltiplo de $n$ e $m>n$ então $f(m)>f(n)$. O menor valor possível de $f(2016)$ é
+>
+> (A) $2$ \\quad (B) $8$ \\quad (C) $9$ \\quad (D) $12$ \\quad (E) $2016$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_insiemi_funzioni|Insiemi e funzioni]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_induzione|Induzione]]
@@ -892,9 +1222,11 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Funzione f che somma gli esponenti primi; confronto dei valori e valutazione di f(2016)*
+*Minimo valore possibile di f(2016) per una funzione crescente sui multipli*
 
-> Si consideri la funzione $f$ tale che, se $n=p_1^{a_1}\cdots p_k^{a_k}$ è la scomposizione in fattori primi di $n$, allora $f(n)=a_1+\dots+a_k$, con la convenzione utilizzata nella dimostrazione. La funzione soddisfa: per $m>n$ con $m$ multiplo di $n$, $f(m)>f(n)$. Per induzione, se $\frac{n}{p}$ ha $t$ fattori primi, allora $f(\frac{n}{p})\geq t$ e $f(n)>f(\frac{n}{p})\geq t$, quindi $f(n)\geq t+1$. Usando ciò, si calcoli $f(2016)=f(2^5\cdot 3^2\cdot 7)=5+2+1+1=9$. Si determini il valore richiesto (ossia $f(2016)$ o il limite correlato). [Valore della chiave di risposta: $9$.]
+> Una funzione $f$ dagli interi positivi agli interi positivi è tale che, se $m$ è multiplo di $n$ e $m>n$, allora $f(m)>f(n)$. Il minimo valore possibile di $f(2016)$ è
+>
+> (A) $2$ \\quad (B) $8$ \\quad (C) $9$ \\quad (D) $12$ \\quad (E) $2016$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_insiemi_funzioni|Insiemi e funzioni]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_induzione|Induzione]]
@@ -903,14 +1235,34 @@ level: OBM Nível 3
 
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Least possible value of f(2016) for a function increasing on multiples*
+
+> A function $f$ from the positive integers to the positive integers satisfies $f(m)>f(n)$ whenever $m$ is a multiple of $n$ and $m>n$. The least possible value of $f(2016)$ is
+>
+> (A) $2$ \\quad (B) $8$ \\quad (C) $9$ \\quad (D) $12$ \\quad (E) $2016$
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_insiemi_funzioni|Insiemi e funzioni]]
+**Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_induzione|Induzione]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_astrazione|Astrazione]]
+**Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
+**Risposta:** C
+**Fonte:** [apri PDF](https://drive.google.com/file/d/19mt7EhamL2gVLi7gx84kZ8Z24_w7FKcy/view)
+
+
+
 <span class="atom-split" id="q24" data-atom="q24" data-title="Quesito 24" data-tags="topic_algebra,topic_disuguaglianze,method_estremalita,method_disuguaglianze,method_casework,skill_manipolazione_algebrica,skill_stima,skill_casework_accurato"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Showing a sequence of 2016 positive integers with a sum/product property has at least 2006 ones*
+*Quantos dos 2016 inteiros positivos são iguais a 1*
 
-> Consider $2016$ positive integers with $n=p_1^{a_1}\cdots p_k^{a_k}$ (the factorization framework). A construction with $2006$ numbers equal to $1$ and ten numbers equal to $2$ gives sum $2006+10\cdot 2=2026$ and product $2^{10}=1024$, so sum exceeds product. One proves there must be at least $2006$ numbers equal to $1$: ordering $x_1\le x_2\le\dots\le x_{2016}$, if fewer than $2006$ were equal to $1$ one obtains $k+(2016-k)x_{2016}\ge 2^{2016-k}x_{2016}$, leading to $2^{2015-k}+k-2016>0$ and then $2^{2016-k}+k\le 4032$; for $k\le 2004$, $2^{2016-k}\ge 2^{12}=4096$ is absurd, and for $k=2005$, $2^{11}=2048$ also gives a contradiction ($4043\le 4032$ false). Hence there are at least $2006$ numbers equal to $1$. Determine the answer. [Answer key value corresponds to option C.]
+> A soma de 2016 números inteiros positivos é maior ou igual ao produto dos mesmos 2016 números inteiros positivos. Pelo menos quantos desses números são iguais a 1?
+>
+> (A) $2004$ \\quad (B) $2005$ \\quad (C) $2006$ \\quad (D) $2007$ \\quad (E) $2008$
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_disuguaglianze|Disuguaglianze]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_disuguaglianze|Disuguaglianze]], [[method_casework|Case analysis]]
@@ -923,10 +1275,11 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Mostrare una sequenza di 2016 interi positivi con una proprietà della somma/del prodotto implica che vi siano almeno 2006 uni*
+*Quanti dei 2016 interi positivi sono uguali a 1*
 
-> Si considerino $2016$ numeri interi positivi con $n=p_1^{a_1}\cdots p_k^{a_k}$ (il quadro della fattorizzazione). Una costruzione con $2006$ numeri uguali a $1$ e dieci numeri uguali a $2$ dà somma $2006+10\cdot 2=2026$ e prodotto $2^{10}=1024$, quindi la somma supera il prodotto. Si dimostrare che devono esserci almeno $2006$ numeri uguali a $1$: ordinando $x_1\le x_2\le\dots\le x_{2016}$, se meno di $2006$ fossero uguali a $1$ si ottiene $k+(2016-k)x_{2016}\ge 2^{2016-k}x_{2016}$, il che porta a $2^{2015-k}+k-2016>0$ e poi a $2^{2016-k}+k\le 4032$; per $k\le 2004$, $2^{2016-k}\ge 2^{12}=4096$ è assurdo, e per $k=2005$, anche $2^{11}=2048$ porta a una contraddizione ($4043\le 4032$ falso). Pertanto ci sono almeno $2006$ numeri uguali a $1$. Determinare la risposta. [Il valore della chiave di risposta corrisponde all'opzione C.]
-
+> La somma di 2016 interi positivi è maggiore o uguale al loro prodotto. Almeno quanti di questi numeri sono uguali a 1?
+>
+> (A) $2004$ \\quad (B) $2005$ \\quad (C) $2006$ \\quad (D) $2007$ \\quad (E) $2008$
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_disuguaglianze|Disuguaglianze]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_disuguaglianze|Disuguaglianze]], [[method_casework|Analisi per casi]]
@@ -934,15 +1287,34 @@ level: OBM Nível 3
 **Area:** [[Algebra e Analisi]]
 
 
+<div class="qlang-split" data-lang="en"></div>
+
+
+*How many of the 2016 positive integers equal 1*
+
+> The sum of 2016 positive integers is greater than or equal to their product. At least how many of these numbers equal 1?
+>
+> (A) $2004$ \\quad (B) $2005$ \\quad (C) $2006$ \\quad (D) $2007$ \\quad (E) $2008$
+
+**Topic:** [[topic_algebra|Algebra]], [[topic_disuguaglianze|Disuguaglianze]]
+**Metodo:** [[method_estremalita|Estremalità]], [[method_disuguaglianze|Disuguaglianze]], [[method_casework|Case analysis]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_stima|Stima]], [[skill_casework_accurato|Careful case analysis]]
+**Area:** [[Algebra e Analisi|Algebra and analysis]]
+**Risposta:** C
+**Fonte:** [apri PDF](https://drive.google.com/file/d/19mt7EhamL2gVLi7gx84kZ8Z24_w7FKcy/view)
+
+
 
 <span class="atom-split" id="q25" data-atom="q25" data-title="Quesito 25" data-tags="topic_geometria_piana,topic_trigonometria,method_trigonometria,skill_ragionamento_geometrico"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Ratio CO/CD where O is circumcenter of triangle ABD, with right angle at B and 60-degree angle at C*
+*Razão entre a distância de C ao circuncentro de ABD e o segmento CD*
 
-> $O$ is the circumcenter of triangle $ABD$, with a right angle marked at $B$ and a $60^\circ$ angle at $C$ (figure). Since $O$ is the circumcenter of triangle $ABD$, $m(\widehat{BOD})=120^\circ$, so quadrilateral $BCDO$ is cyclic. Then $m(\widehat{COD})=m(\widehat{CBD})=90^\circ$ and $m(\widehat{OCD})=m(\widehat{OBD})=30^\circ$. In right triangle $DOC$, the required ratio is $\frac{CO}{CD}=\cos 30^\circ=\frac{\sqrt3}{2}$. Find $\frac{CO}{CD}$. [Answer key value: $\frac{\sqrt3}{2}$.]
+> No quadrilátero convexo $ABCD$, $m(\angle BAD)=m(\angle BCD)=60^{\circ}$ e $BC\perp BD$. A razão entre a distância de $C$ ao circuncentro de $ABD$ e a medida do segmento de reta $CD$ é
+>
+> (A) $\sqrt{2}$ \\quad (B) $\sqrt{3}$ \\quad (C) $1$ \\quad (D) $\dfrac{\sqrt{2}}{2}$ \\quad (E) $\dfrac{\sqrt{3}}{2}$
 
 ![[src_obm_2016_n3_f1__Q25.png]]
 
@@ -957,9 +1329,11 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Rapporto CO/CD, dove O è il circocentro del triangolo ABD, con angolo retto in B e angolo di 60° in C*
+*Rapporto fra la distanza di C dal circocentro di ABD e il segmento CD*
 
-> $O$ è il circocentro del triangolo $ABD$, con un angolo retto segnato in $B$ e un angolo $60^\circ$ in $C$ (figura). Poiché $O$ è il circocentro del triangolo $ABD$, $m(\widehat{BOD})=120^\circ$, quindi il quadrilatero $BCDO$ è ciclico. Poi $m(\widehat{COD})=m(\widehat{CBD})=90^\circ$ e $m(\widehat{OCD})=m(\widehat{OBD})=30^\circ$. Nel triangolo rettangolo $DOC$, il rapporto richiesto è $\frac{CO}{CD}=\cos 30^\circ=\frac{\sqrt3}{2}$. Trovare $\frac{CO}{CD}$. [Valore della chiave di risposta: $\frac{\sqrt3}{2}$.]
+> Nel quadrilatero convesso $ABCD$, $m(\angle BAD)=m(\angle BCD)=60^{\circ}$ e $BC\perp BD$. Il rapporto fra la distanza di $C$ dal circocentro di $ABD$ e la misura del segmento $CD$ è
+>
+> (A) $\sqrt{2}$ \\quad (B) $\sqrt{3}$ \\quad (C) $1$ \\quad (D) $\dfrac{\sqrt{2}}{2}$ \\quad (E) $\dfrac{\sqrt{3}}{2}$
 
 ![[src_obm_2016_n3_f1__Q25.png]]
 
@@ -967,3 +1341,21 @@ level: OBM Nível 3
 **Metodo:** [[method_trigonometria|Trigonometria]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
 **Area:** [[Geometria]]
+
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Ratio of the distance from C to the circumcentre of ABD to the segment CD*
+
+> In the convex quadrilateral $ABCD$, $m(\angle BAD)=m(\angle BCD)=60^{\circ}$ and $BC\perp BD$. The ratio of the distance from $C$ to the circumcentre of $ABD$ to the length of the segment $CD$ is
+>
+> (A) $\sqrt{2}$ \\quad (B) $\sqrt{3}$ \\quad (C) $1$ \\quad (D) $\dfrac{\sqrt{2}}{2}$ \\quad (E) $\dfrac{\sqrt{3}}{2}$
+
+**Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
+**Metodo:** [[method_trigonometria|Trigonometria]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
+**Area:** [[Geometria]]
+**Risposta:** E
+**Fonte:** [apri PDF](https://drive.google.com/file/d/19mt7EhamL2gVLi7gx84kZ8Z24_w7FKcy/view)

@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of small cubes needed to form a single face of a large hollow cube*
+*Qual é o número de cubinhos de que ele precisará?*
 
 > Esmeraldinho tem alguns cubinhos de madeira de $2$ cm de aresta. Ele quer construir um grande cubo de aresta $10$ cm, mas como não tem cubinhos suficientes, ele cola os cubinhos de $2$ cm de aresta de modo a formar apenas as faces do cubo, que fica oco.
 >

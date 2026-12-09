@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Equivalent percentage discount of a buy-one-get-one-half-price offer*
+*Outra promoção que a loja poderia fazer oferecendo o mesmo desconto percentual é*
 
 > Uma loja de sabonetes realiza uma promoção com o anúncio "Compre um e leve outro pela metade do preço”. Outra promoção que a loja poderia fazer oferecendo o mesmo desconto percentual é
 >
@@ -82,7 +82,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Film of 70% transparency over glass of 90%: total reduction of radiation*
+*Colocando-se uma película de $70\%$ de transparência sobre um vidro com $90\%$ de transparência, obtém-se uma redução de radiação solar igual a:*
 
 > Películas de insulfilm são utilizadas em janelas de edifícios e vidros de veículos para reduzir a radiação solar. As películas são classificadas de acordo com seu grau de transparência, ou seja, com o percentual da radiação solar que ela deixa passar. Colocando-se uma película de $70\%$ de transparência sobre um vidro com $90\%$ de transparência, obtém-se uma redução de radiação solar igual a:
 >
@@ -130,7 +130,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Six identical rectangles form a larger rectangle of height 21 cm; find area*
+*Qual é a área deste retângulo maior?*
 
 > Seis retângulos idênticos são reunidos para formar um retângulo maior conforme indicado na figura. Qual é a área deste retângulo maior?
 >
@@ -280,12 +280,13 @@ level: OBM Nível 2
 **Fonte:** [apri PDF](https://drive.google.com/file/d/167dTgeiNJWCfw7mZFeAHtA0QE9-mHLFf/view)
 
 
+
 <span class="atom-split" id="q06" data-atom="q06" data-title="Quesito 6" data-tags="topic_geometria_solida,topic_aritmetica,skill_stima,skill_modellizzazione"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Volume of all platinum produced in 50 years (density 21.45 g/cm3, 110 t/year); closest object*
+*Assinale a alternativa com o objeto cujo volume é mais próximo do volume de platina produzido no mundo em toda a história.*
 
 > Platina é um metal muito raro, mais raro até do que ouro. Sua densidade é $21{,}45\,\text{g/cm}^3$. Suponha que a produção mundial de platina foi de cerca de $110$ toneladas em cada um dos últimos $50$ anos e desprezível antes disso. Assinale a alternativa com o objeto cujo volume é mais próximo do volume de platina produzido no mundo em toda a história.
 >
@@ -720,7 +721,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Integers O,B,M with three product/sum equations; find O+B+M*
+*Se $O\times B\times M=240$, $O\times B+M=46$ e $O+B\times M=64$, quanto vale $O+B+M$?*
 
 > As letras $O$, $B$ e $M$ representam números inteiros. Se $O\times B\times M=240$, $O\times B+M=46$ e $O+B\times M=64$, quanto vale $O+B+M$?
 >
@@ -825,7 +826,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum number of months in a year that can have five Sundays*
+*Em um ano, no máximo quantos meses têm cinco domingos?*
 
 > Em um ano, no máximo quantos meses têm cinco domingos?
 >
@@ -986,7 +987,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smaller circles of equal radius r, centres at vertices of a square, inside larger circle; ratio of grey areas a/b*
+*Sejam $a$ e $b$ as áreas cinzas indicadas na figura.*
 
 > Na figura, todas as circunferências menores têm o mesmo raio $r$ e os centros das circunferências que tocam a circunferência maior são vértices de um quadrado. Sejam $a$ e $b$ as áreas cinzas indicadas na figura. Então a razão $\dfrac{a}{b}$ é igual a:
 > A) $\dfrac{1}{2}$ \quad B) $\dfrac{2}{3}$ \quad C) $1$ \quad D) $\dfrac{3}{2}$ \quad E) $2$
@@ -1034,12 +1035,13 @@ level: OBM Nível 2
 **Fonte:** [apri PDF](https://drive.google.com/file/d/167dTgeiNJWCfw7mZFeAHtA0QE9-mHLFf/view)
 
 
+
 <span class="atom-split" id="q20" data-atom="q20" data-title="Quesito 20" data-tags="topic_combinatoria,topic_logica,method_cassetti,method_casework,skill_casework_accurato,skill_conteggio_sistematico"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Class of 9 students, >=1 Brazilian; any 4 share a nationality, any 5 have <=3 of one; how many Brazilians*
+*Quantos brasileiros existem na classe?*
 
 > Um professor de Inglês dá aula particular para uma classe de $9$ alunos, dos quais pelo menos um é brasileiro. Se o professor escolher $4$ alunos para fazer uma apresentação, terá no grupo pelo menos dois alunos de mesma nacionalidade; se escolher $5$ alunos, terá no máximo três alunos de mesma nacionalidade. Quantos brasileiros existem na classe?
 > A) $1$ \quad B) $2$ \quad C) $3$ \quad D) $4$ \quad E) $5$
@@ -1190,7 +1192,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Positive integers x,y satisfying a nested-radical equation; find a possible value of y*
+*Os inteiros positivos $x$ e $y$ satisfazem a equação $$\sqrt{x+\tfrac{1}{2}\sqrt{y}}-\sqrt{x-\tfrac{1}{2}\sqrt{y}}=1.$$ Qual das alternativas apresenta um possível…*
 
 > Os inteiros positivos $x$ e $y$ satisfazem a equação
 > $$\sqrt{x+\tfrac{1}{2}\sqrt{y}}-\sqrt{x-\tfrac{1}{2}\sqrt{y}}=1.$$

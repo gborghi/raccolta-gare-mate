@@ -70,7 +70,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Angle LMN where L, M, N are midpoints of edges of a cube*
+*Quanto mede o ângulo $L\hat{M}N$?*
 
 > Os pontos $L$, $M$ e $N$ são pontos médios de arestas do cubo, como mostra a figura. Quanto mede o ângulo $L\hat{M}N$?
 >
@@ -185,7 +185,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find O+B+M given OBM=240, OB+M=46, O+BM=64*
+*Se $O \times B \times M = 240$, $O \times B + M = 46$ e $O + B \times M = 64$, quanto vale $O + B + M$?*
 
 > As letras $O$, $B$ e $M$ representam números inteiros. Se $O \times B \times M = 240$, $O \times B + M = 46$ e $O + B \times M = 64$, quanto vale $O + B + M$?
 >
@@ -295,7 +295,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Possible value of y in nested-radical equation equal to 1*
+*Os inteiros positivos $x$ e $y$ satisfazem a equação $$\sqrt{x + \tfrac{1}{2}\sqrt{y}} - \sqrt{x - \tfrac{1}{2}\sqrt{y}} = 1.$$ Qual das alternativas apresenta um…*
 
 > Os inteiros positivos $x$ e $y$ satisfazem a equação
 > $$\sqrt{x + \tfrac{1}{2}\sqrt{y}} - \sqrt{x - \tfrac{1}{2}\sqrt{y}} = 1.$$
@@ -356,7 +356,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count distinct board squares touched by a 1x2x3 block rolled around an 8x8 board*
+*Quantos quadradinhos diferentes do tabuleiro estiveram em contato com o bloco?*
 
 > Um bloco de dimensões $1 \times 2 \times 3$ é colocado sobre um tabuleiro $8 \times 8$, como mostra a figura, com a face $X$, de dimensões $1 \times 2$, virada para baixo. Giramos o bloco em torno de uma de suas arestas de modo que a face $Y$ fique virada para baixo. Em seguida, giramos novamente o bloco, mas desta vez de modo que a face $Z$ fique virada para baixo. Giramos o bloco mais três vezes, fazendo com que as faces $X$, $Y$ e $Z$ fiquem viradas para baixo, nessa ordem. Quantos quadradinhos diferentes do tabuleiro estiveram em contato com o bloco?
 >
@@ -470,7 +470,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Estimate volume of all platinum produced in history via density and tonnage*
+*Assinale a alternativa com o objeto cujo volume é mais próximo do volume de platina produzido no mundo em toda a história.*
 
 > Platina é um metal muito raro, mais raro até do que ouro. Sua densidade é $21{,}45\ \text{g/cm}^3$. Suponha que a produção mundial de platina foi de cerca de $110$ toneladas em cada um dos últimos $50$ anos e desprezível antes disso. Assinale a alternativa com o objeto cujo volume é mais próximo do volume de platina produzido no mundo em toda a história.
 >
@@ -581,7 +581,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum number of edges of a polyhedron having a regular hexagon face*
+*Qual é a quantidade mínima de arestas que esse poliedro pode ter?*
 
 > Uma das faces de um poliedro é um hexágono regular. Qual é a quantidade mínima de arestas que esse poliedro pode ter?
 >
@@ -636,7 +636,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum number of months in a year having five Sundays*
+*Em um ano, no máximo quantos meses têm cinco domingos?*
 
 > Em um ano, no máximo quantos meses têm cinco domingos?
 >
@@ -1303,7 +1303,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count/timing of overlaps of clock hands within a day (statement garbled)*
+*O número de plins registrados em um certo dia no período entre as $12$ horas e $1$ segundo e as $23$ horas, $59$ minutos e $59$ segundos é:*
 
 > Um relógio, com ponteiros de horas, minutos e segundos, faz plim toda vez que um ponteiro ultrapassa outro no mostrador. O número de plins registrados em um certo dia no período entre as $12$ horas e $1$ segundo e as $23$ horas, $59$ minutos e $59$ segundos é:
 >
@@ -1358,7 +1358,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum number of Brazilian students in a class of 9 under grouping constraints (statement garbled)*
+*Quantos brasileiros existem na classe?*
 
 > Um professor de inglês dá aula particular para uma classe de $9$ alunos, dos quais pelo menos um é brasileiro. Se o professor escolher $4$ alunos para fazer uma apresentação, terá no grupo pelo menos dois alunos de mesma nacionalidade; se escolher $5$ alunos, terá no máximo três alunos de mesma nacionalidade. Quantos brasileiros existem na classe?
 >

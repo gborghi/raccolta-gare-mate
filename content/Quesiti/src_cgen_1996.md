@@ -99,7 +99,7 @@ level: Concours Général
 
 *Sequenza reale periodica definita da ricorrenza a pezzi*
 
-> $a$ sia un intero positivo e $b$ un intero strettamente positivo. Considera la sequenza reale $(u_n)_{n \in \mathbb{N}}$ definita come segue: $$\begin{cases} u_0 = b \\ u_{n+1} = \dfrac{1}{2} u_n & \text{if } u_n \text{ is an even integer,} \\ u_{n+1} = a + u_n & \text{otherwise.} \end{cases}$$
+> $a$ sia un intero naturale dispari e $b$ un intero strettamente positivo. Considera la sequenza reale $(u_n)_{n \in \mathbb{N}}$ definita come segue: $$\begin{cases} u_0 = b \\ u_{n+1} = \dfrac{1}{2} u_n & \text{se } u_n \text{ è un intero pari,} \\ u_{n+1} = a + u_n & \text{altrimenti.} \end{cases}$$
 > 
 > 1. Mostrare che si può trovare un intero positivo $n$ tale che $u_n \le a$. 2. Mostrare che la sequenza è alla fine periodica.
 

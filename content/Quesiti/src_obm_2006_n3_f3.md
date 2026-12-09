@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Angle bisector foot and incenter give isosceles triangle*
+*Seja $ABC$ um triângulo, $P$ o pé da bissetriz interna relativa ao lado $AC$ e $I$ seu incentro.*
 
 > Seja $ABC$ um triângulo, $P$ o pé da bissetriz interna relativa ao lado $AC$ e $I$ seu incentro. Se $AP + AB = CB$, prove que $API$ é um triângulo isósceles.
 
@@ -119,9 +119,9 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Find all functions f:R->R that satisfy the functional equation*
+*Determinare tutte le funzioni reali che soddisfano l'equazione funzionale*
 
-> Determine all functions $f : \mathbb{R} \to \mathbb{R}$ tale che $$f\bigl(x f(y) + f(x)\bigr) = 2f(x) + xy$$ for all real $x, y$.
+> Determinare tutte le funzioni $f : \mathbb{R} \to \mathbb{R}$ tali che $$f\bigl(x f(y) + f(x)\bigr) = 2f(x) + xy$$ per tutti gli $x, y$ reali.
 
 **Topic:** [[topic_funzionali|Equazioni funzionali]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_backward|Backward]], [[method_simmetria|Simmetria]]
@@ -133,7 +133,7 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find all f:R->R satisfying functional equation*
+*Determine all real functions satisfying the functional equation*
 
 > Determine all functions $f : \mathbb{R} \to \mathbb{R}$ such that $$f\bigl(x f(y) + f(x)\bigr) = 2f(x) + xy$$ for all real $x, y$.
 
@@ -195,7 +195,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Opposite sides of convex 1003-gon are parallel and congruent*
+*Seja $P$ um polígono convexo de 2006 lados.*
 
 > Seja $P$ um polígono convexo de 2006 lados. As 1003 diagonais ligando vértices opostos e os 1003 segmentos que ligam os pontos médios dos lados opostos são concorrentes, ou seja, todos os 2006 segmentos possuem um ponto em comum. Prove que os lados opostos de $P$ são paralelos e congruentes.
 

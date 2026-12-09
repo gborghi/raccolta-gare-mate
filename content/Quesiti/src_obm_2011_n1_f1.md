@@ -33,12 +33,11 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="it"></div>
 
 
-*The mobile phone bill is split between calls, internet, and messaging.*
+*Quanto ha speso Esmeralda in chiamate, tolta internet e i messaggi dalla bolletta*
 
-> A maggio, l'importo totale della bolletta del cellulare di Esmeralda era di R$$119.76, without taxes. This amount corresponds to the following items: calls, internet access, and message sending. She spent R\$29,90 per l'accesso a Internet e di R$15,50 per il servizio di invio di messaggi. Quanto ha speso per le chiamate?
+> A maggio il totale della bolletta del cellulare di Esmeralda è stato di R\$119,76, senza le imposte. Quell'importo corrisponde alle voci: chiamate, accesso a internet, invio di messaggi. Se ha speso R\$29,90 per l'accesso a internet e R\$15,50 per il servizio di invio di messaggi, quanto ha speso per le chiamate?
 >
-> (A) R\$74.36 \quad (B) R\$74.46 \quad (C) R\$84.36 \quad (D) R\$89.86 \quad (E) R\$104.26
-
+> (A) R\$74,36 $\quad$ (B) R\$74,46 $\quad$ (C) R\$84,36 $\quad$ (D) R\$89,86 $\quad$ (E) R\$104,26
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -71,7 +70,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Cheapest way to buy 1.2 kg of CHOCOBM*
+*Numa padaria, uma lata de 200g de achocolatado em pó CHOCOBM custa R\$3,00, uma lata de 400g custa R\$5,00 e a de 800g custa R\$9,00. Lara precisa de 1,2kg de CHOCOBM para fazer um enorme bolo. Qual das opções…*
 
 > Numa padaria, uma lata de 200g de achocolatado em pó CHOCOBM custa R\$3,00, uma lata de 400g custa R\$5,00 e a de 800g custa R\$9,00. Lara precisa de 1,2kg de CHOCOBM para fazer um enorme bolo. Qual das opções a seguir é a maneira mais econômica de comprar 1,2kg de CHOCOBM nessa padaria?
 >
@@ -347,7 +346,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Percentage of cancelled flights (volcano then rain)*
+*Por conta de uma erupção de um vulcão, $10\%$ dos voos de um aeroporto foram cancelados. Dos voos restantes, $20\%$ foram cancelados pela chuva. Que porcentagem do total de voos deste aeroporto foram cancelados?*
 
 > Por conta de uma erupção de um vulcão, $10\%$ dos voos de um aeroporto foram cancelados. Dos voos restantes, $20\%$ foram cancelados pela chuva. Que porcentagem do total de voos deste aeroporto foram cancelados?
 >
@@ -403,7 +402,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Three natural numbers with product 105 and largest possible sum*
+*O produto de três números naturais é $105$ e a sua soma é a maior possível. Qual é essa soma?*
 
 > O produto de três números naturais é $105$ e a sua soma é a maior possível. Qual é essa soma?
 >
@@ -640,7 +639,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of ways to give 37 cents change in 1,5,10,25-cent coins*
+*Luca comprou uma revista por R$9,63 e deu uma nota de R$10,00 para pagar. De quantas maneiras ele pode receber o troco de 37 centavos em moedas, se as moedas disponíveis no caixa são as de $1, 5, 10$ e $25$ centavos?*
 
 > Luca comprou uma revista por R$9,63 e deu uma nota de R$10,00 para pagar. De quantas maneiras ele pode receber o troco de 37 centavos em moedas, se as moedas disponíveis no caixa são as de $1, 5, 10$ e $25$ centavos? Suponha que há muitas moedas de cada tipo.
 >
@@ -697,7 +696,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Perimeter of hexagon formed by two overlapping equilateral triangles*
+*Dois triângulos equiláteros de perímetro $36$ cm cada um são sobrepostos de modo que sua interseção forme um hexágono com pares de lados paralelos, conforme ilustrado no desenho. Qual é o perímetro desse hexágono?*
 
 > Dois triângulos equiláteros de perímetro $36$ cm cada um são sobrepostos de modo que sua interseção forme um hexágono com pares de lados paralelos, conforme ilustrado no desenho. Qual é o perímetro desse hexágono?
 >
@@ -760,7 +759,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Dido's finishing place: ahead of quadruple of those ahead of him*
+*Numa corrida com 2011 participantes, Dido chegou à frente do quádruplo do número de pessoas que chegaram à sua frente. Em que lugar chegou o Dido?*
 
 > Numa corrida com 2011 participantes, Dido chegou à frente do quádruplo do número de pessoas que chegaram à sua frente. Em que lugar chegou o Dido?
 >
@@ -819,7 +818,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Positive integers less than 30 with exactly four divisors*
+*Quantos números inteiros positivos menores do que $30$ têm exatamente quatro divisores positivos?*
 
 > Quantos números inteiros positivos menores do que $30$ têm exatamente quatro divisores positivos?
 >
@@ -876,7 +875,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ratio of red to white painted area of a cube cut into 27 small cubes*
+*Um cubo de madeira, pintado de vermelho, foi serrado em 27 cubos menores iguais e as faces desses cubos ainda não pintadas o foram de branco. Qual é a razão entre a área da superfície total pintada em vermelho…*
 
 > Um cubo de madeira, pintado de vermelho, foi serrado em 27 cubos menores iguais e as faces desses cubos ainda não pintadas o foram de branco. Qual é a razão entre a área da superfície total pintada em vermelho e a área da superfície total pintada de branco?
 >
@@ -939,7 +938,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Possible total number of pieces after three tears into n pieces*
+*Esmeralda rasgou uma folha de papel em $n$ pedaços e, em seguida, pegou uma dessas partes e rasgou-a também em $n$ pedaços. Não satisfeita, pegou uma destas últimas partes e também a rasgou em $n$ partes. Qual…*
 
 > Esmeralda rasgou uma folha de papel em $n$ pedaços e, em seguida, pegou uma dessas partes e rasgou-a também em $n$ pedaços. Não satisfeita, pegou uma destas últimas partes e também a rasgou em $n$ partes. Qual dos números a seguir poderia ser a quantidade total de pedaços obtida por Esmeralda?
 >
@@ -1177,7 +1176,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum number of notes changing hands so three girls have equal amounts*
+*Esmeralda tem 11 notas de dois reais, Rosa tem 7 notas de cinco reais e Nelly tem 3 notas de dez reais. Qual é o menor número possível do total de notas que devem mudar de mãos de forma que todas as moças…*
 
 > Esmeralda tem 11 notas de dois reais, Rosa tem 7 notas de cinco reais e Nelly tem 3 notas de dez reais. Qual é o menor número possível do total de notas que devem mudar de mãos de forma que todas as moças fiquem com a mesma quantia?
 >

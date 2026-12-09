@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two overlapping squares; find x+y in degrees*
+*A figura mostra dois quadrados sobrepostos. Qual é o valor de $x+y$, em graus?*
 
 > A figura mostra dois quadrados sobrepostos. Qual é o valor de $x+y$, em graus?
 >
@@ -72,7 +72,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count 4-digit 'peroba' numbers: at least two neighboring digits of same parity*
+*Um número de quatro dígitos é dito peroba se possui pelo menos dois dígitos vizinhos com a mesma paridade. Quantos números perobas existem?*
 
 > Um número de quatro dígitos é dito peroba se possui pelo menos dois dígitos vizinhos com a mesma paridade. Quantos números perobas existem?
 >
@@ -125,7 +125,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*If 1+(x^2+x)(x^2+5x+6)=181^2 find x(x+3)*
+*Se x é real positivo e 1+(x^2+x)(x^2+5x+6)=181^2, qual é o valor de x(x+3)*
 
 > Se $x$ é real positivo e $1+(x^2+x)(x^2+5x+6)=181^2$, então o valor de $x(x+3)$ é:
 >
@@ -453,7 +453,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Semicircle and isosceles triangle of same area; find tan(x)*
+*O desenho abaixo mostra um semicírculo e um triângulo isósceles de mesma área. Qual é o valor de $\operatorname{tg} x^\circ$?*
 
 > O desenho abaixo mostra um semicírculo e um triângulo isósceles de mesma área. Qual é o valor de $\operatorname{tg} x^\circ$?
 >
@@ -510,7 +510,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest positive integer = sum of two positive squares in two ways*
+*Um episódio muito conhecido na Matemática foi quando ao visitar o grande matemático Ramanujam no hospital, o outro grande matemático Hardy disse que o número do táxi que o trouxe, $1729$, era um número sem…*
 
 > Um episódio muito conhecido na Matemática foi quando ao visitar o grande matemático Ramanujam no hospital, o outro grande matemático Hardy disse que o número do táxi que o trouxe, $1729$, era um número sem graça; Ramanujam respondeu prontamente: “Não diga isso, Hardy! $1729$ é o menor número inteiro positivo que pode ser escrito como soma de dois cubos perfeitos positivos de duas maneiras diferentes!” De fato, $1729 = 10^3 + 9^3 = 12^3 + 1^3$.
 >
@@ -634,7 +634,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Right-triangle road network; detour 24% longer; bound tan of smallest angle*
+*As cidades Aópolis, Beópolis e Ceópolis são ligadas por estradas retas.*
 
 > As cidades Aópolis, Beópolis e Ceópolis são ligadas por estradas retas. Sabe-se a estrada que liga Aópolis e Beópolis é perpendicular à estrada que liga Aópolis e Ceópolis. Rubens mora em Beópolis e tem um compromisso em Ceópolis. Todavia, a estrada que liga Beópolis a Ceópolis está interditada, de modo que Rubens é obrigado a fazer o trajeto Beópolis-Aópolis-Ceópolis. Para chegar ao compromisso na hora certa, Rubens trafega com uma velocidade $24\%$ maior do que trafegaria se utilizasse a estrada interditada.
 >
@@ -811,7 +811,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Set of c for which sqrt(x)=sqrt(sqrt(x)+c) has a real solution*
+*O conjunto dos valores de $c$ para os quais a equação $\sqrt{x} = \sqrt{\sqrt{x} + c}$ possui solução real está contido em:*
 
 > O conjunto dos valores de $c$ para os quais a equação $\sqrt{x} = \sqrt{\sqrt{x} + c}$ possui solução real está contido em:
 >
@@ -1155,7 +1155,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*At which listed time is the angle between clock hands smallest*
+*Determine em qual dos horários abaixo o ângulo determinado pelos ponteiros de um relógio é o menor.*
 
 > Determine em qual dos horários abaixo o ângulo determinado pelos ponteiros de um relógio é o menor.
 >
@@ -1208,7 +1208,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Greatest common divisor of 1221,2332,3443,...,8998*
+*O máximo divisor comum entre os números $1221$, $2332$, $3443$, $4554$, $\ldots$, $8998$ é:*
 
 > O máximo divisor comum entre os números $1221$, $2332$, $3443$, $4554$, $\ldots$, $8998$ é:
 >
@@ -1377,7 +1377,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Recorrência a_{n+1}=2×digitsum(a_n)+1, a_1=1; encontre a_31+...+a_35*
+*Seja $\{a_n\}$ uma seqüência na qual cada termo é definido como o dobro da soma dos algarismos do termo anterior, mais uma unidade.*
 
 > Seja $\{a_n\}$ uma seqüência na qual cada termo é definido como o dobro da soma dos algarismos do termo anterior, mais uma unidade. Por exemplo, se $a_n = 234$, então $a_{n+1} = 2(2 + 3 + 4) + 1$.
 >

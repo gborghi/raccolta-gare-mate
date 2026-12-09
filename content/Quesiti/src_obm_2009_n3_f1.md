@@ -109,7 +109,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*If x^2=x+3, find x^3.*
+*Se x^2 = x+3, quanto vale x^3*
 
 > Se $x^2 = x + 3$ então $x^3$ é igual a:
 >
@@ -631,9 +631,15 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*A test with 6 questions for 18 students; each student had exactly 4 correct answers, and each question had the same number m of correct answers; determine m.*
+*Prova di 6 quesiti per 18 studenti: ogni studente ne azzecca 4 e ogni quesito ha m risposte giuste; trovare m*
 
-> Professor Piraldo applied a test of $6$ questions to $18$ students. Each question is worth $0$ or $1$ point; there are no partial scores. After the test, Piraldo made a table like the one below to organize the grades, in which each row represents a student and each column represents a question. $$\begin{array}{c|cccccc} \text{Students} & 1 & 2 & 3 & 4 & 5 & 6 \\ \hline \text{Arnaldo} & 0 & 1 & 1 & 1 & 1 & 0 \\ \text{Bernaldo} & 1 & 1 & 1 & 0 & 0 & 1 \\ \text{Cernaldo} & 0 & 1 & 1 & 1 & 1 & 0 \\ \vdots & & & & & & \end{array}$$ Piraldo found that each student got exactly $4$ questions correct and that each question had the same number $m$ of correct answers. What is the value of $m$? (A) $8$ (B) $9$ (C) $10$ (D) $12$ (E) $14$
+> Il professor Piraldo ha dato una prova di $6$ quesiti a $18$ studenti. Ogni quesito vale $0$ o $1$ punto; non ci sono punteggi parziali. Dopo la prova ha preparato una tabella come la seguente per ordinare i voti: ogni riga è uno studente e ogni colonna un quesito.
+>
+> $$\begin{array}{c|cccccc} \text{Quesiti} \to & 1 & 2 & 3 & 4 & 5 & 6 \\ \hline \text{Studenti} \downarrow & & & & & & \\ \text{Arnaldo} & 0 & 1 & 1 & 1 & 1 & 0 \\ \text{Bernaldo} & 1 & 1 & 1 & 0 & 0 & 1 \\ \text{Cernaldo} & 0 & 1 & 1 & 1 & 1 & 0 \\ \vdots & & & & & & \end{array}$$
+>
+> Piraldo ha constatato che ogni studente ha risposto esattamente a $4$ quesiti e che ogni quesito ha avuto lo stesso numero $m$ di risposte giuste. Qual è il valore di $m$?
+>
+> (A) $8$ (B) $9$ (C) $10$ (D) $12$ (E) $14$
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_doppio_conteggio|Doppio conteggio]]
@@ -709,7 +715,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Semicircle on diameter AB, center O, with CD=BC and angle BAD=72 degrees; find angle DEC.*
+*Semicírculo de diâmetro AB, CD = BC e ângulo BAD = 72°; medida do ângulo DEC*
 
 > Na figura, $CD = BC$, $\angle BAD = 72^\circ$, $AB$ é o diâmetro e $O$ o centro do semicírculo. Determine a medida do ângulo $\angle DEC$.
 >
@@ -760,7 +766,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest real k such that 2x^2-12xy+ky^2>=0 for all real x,y.*
+*Sabe-se que $2x^2 - 12xy + ky^2 \ge 0$ para todos $x$, $y$ reais.*
 
 > Sabe-se que $2x^2 - 12xy + ky^2 \ge 0$ para todos $x$, $y$ reais. O menor valor real de $k$ é
 >

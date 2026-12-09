@@ -352,18 +352,11 @@ level: squadre
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Valore di a^4+1/a^4 dato (a-1/a)^2=3*
+*Valore di a^6+1/a^6 dato (a-1/a)^2=3*
 
-> La somma  
-> Di un numero a sapete che  
-> 
-> 
-> 
->  3. Quanto vale  
->  
-> 
-> ?  
-> Nel caso in cui la risposta non fosse indipendente dai valori del parametro a rispondete 0000.
+> La somma
+> Di un numero $a$ sapete che $\left(a-\frac{1}{a}\right)^{2}=3$. Quanto vale $a^{6}+\frac{1}{a^{6}}$?
+> Nel caso in cui la risposta non fosse indipendente dai valori del parametro $a$ rispondete 0000.
 
 **Topic:** [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -376,21 +369,11 @@ level: squadre
 <div class="qlang-split" data-lang="en"></div>
 
 
-*What is its value?*
+*Value of a^6+1/a^6 given (a-1/a)^2=3*
 
 > The sum
->
-> Of a number a you know that  
-> 
-> 
-> 
->  3. Quanto vale  
->
-> 
-> 
-> Nel caso in cui la risposta non fosse indipendente dai valori del parametro a rispondete 0000.
->
-> If the answer is not independent of the values of the parameter a, answer 0000.
+> Of a number $a$ you know that $\left(a-\frac{1}{a}\right)^{2}=3$. What is the value of $a^{6}+\frac{1}{a^{6}}$?
+> If the answer is not independent of the values of the parameter $a$, answer 0000.
 
 **Topic:** [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]]
@@ -477,21 +460,8 @@ level: squadre
 
 *Ultime 4 cifre di n nella differenza da 1/18*
 
-> Differenza da 1/18  
-> Per ogni k intero positivo da 1 in poi sia 
- 
-> 
-> 
-
-
-
-. La somma  a1 + a2 + … + a100  
-> differisce da  
-> 
->  per  
-> 
->   con n intero positivo opportuno. Scrivete le ultime 4 cifre (migliaia, centinaia, 
-> decine, unità) di n.
+> Differenza da 1/18
+> Per ogni $k$ intero positivo da 1 in poi sia $a_k=\frac{1}{k(k+1)(k+2)(k+3)}$. La somma $a_1+a_2+\ldots+a_{100}$ differisce da $\frac{1}{18}$ per $\frac{1}{n}$ con $n$ intero positivo opportuno. Scrivete le ultime 4 cifre (migliaia, centinaia, decine, unità) di $n$.
 
 **Topic:** [[topic_funzionali|Equazioni funzionali / successioni]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_telescoping|Somme telescopiche]]
@@ -504,19 +474,10 @@ level: squadre
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Write the last 4 digits of n.*
+*Last four digits of n in the difference from 1/18*
 
 > Difference from 1/18
->
-> For every positive integer k from 1 onwards, let 
-> 
->
-> differisce da  
-> 
->  per  
-> 
->   con n intero positivo opportuno. Scrivete le ultime 4 cifre (migliaia, centinaia, 
-> decine, unità) di n.
+> For every positive integer $k$ from 1 onwards, let $a_k=\frac{1}{k(k+1)(k+2)(k+3)}$. The sum $a_1+a_2+\ldots+a_{100}$ differs from $\frac{1}{18}$ by $\frac{1}{n}$, for a suitable positive integer $n$. Write the last 4 digits (thousands, hundreds, tens, units) of $n$.
 
 **Topic:** [[topic_funzionali|Functional equations / sequences]], [[topic_algebra|Algebra]]
 **Method:** [[method_telescoping|Telescoping sums]]

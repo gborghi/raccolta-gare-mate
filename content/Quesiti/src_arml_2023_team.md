@@ -15,7 +15,7 @@ level: ARML Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Numeri «quasi decrescenti»*
+*Number of sort-of-decreasing six-digit numbers*
 
 > A six-digit natural number is “sort-of-decreasing” if its first three digits are in strictly decreasing order and its last three digits are in strictly decreasing order. For example, 821950 and 631631 are sort-of-decreasing but 853791 and 911411 are not. Compute the number of sort-of-decreasing six-digit natural numbers.
 
@@ -124,7 +124,7 @@ level: ARML Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Due triangoli non congruenti*
+*Two non-congruent triangles*
 
 > Suppose that noncongruent triangles $ABC$ and $XYZ$ are given such that $AB=XY=10$, $BC=YZ=9$, and $m\angle CAB=m\angle ZXY=30^\circ$. Compute $[ABC]+[XYZ]$.
 
@@ -159,7 +159,7 @@ level: ARML Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Media, mediana e moda consecutive*
+*Consecutive mean, median and mode*
 
 > The mean, median, and unique mode of a list of positive integers are three consecutive integers in some order. Compute the least possible sum of the integers in the original list.
 
@@ -194,7 +194,7 @@ level: ARML Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Il tavolo rotondo di David*
+*The round table of David*
 
 > David builds a circular table; he then carves one or more positive integers into the table at points equally spaced around its circumference. He considers two tables to be the same if one can be rotated so that it has the same numbers in the same positions as the other. For example, a table with the numbers 8, 4, 5 (in clockwise order) is considered the same as a table with the numbers 4, 5, 8 (in clockwise order), but both tables are different from a table with the numbers 8, 5, 4 (in clockwise order). Given that the numbers he carves sum to 17, compute the number of different tables he can make.
 
@@ -264,7 +264,7 @@ level: ARML Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*I percorsi di Xena*
+*Xena's paths*
 
 > Suppose that Xena traces a path along the segments in the figure shown, starting and ending at point $A$. The path passes through each of the eleven vertices besides $A$ exactly once, and only visits $A$ at the beginning and end of the path. Compute the number of possible paths Xena could trace.
 
@@ -301,7 +301,7 @@ level: ARML Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Fattorizzazioni di un numero complesso*
+*Factorisations of a complex number*
 
 > Let $i=\sqrt{-1}$. The complex number $z=-142+333\sqrt{5}\,i$ can be expressed as a product of two complex numbers in multiple different ways, two of which are $(57-8\sqrt{5}\,i)(-6+5\sqrt{5}\,i)$ and $(24+\sqrt{5}\,i)(-3+14\sqrt{5}\,i)$. Given that $z=-142+333\sqrt{5}\,i$ can be written as $(a+b\sqrt{5}\,i)(c+d\sqrt{5}\,i)$, where $a$, $b$, $c$, and $d$ are positive integers, compute the lesser of $a+b$ and $c+d$.
 
@@ -336,7 +336,7 @@ level: ARML Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Parallelogramma ruotato*
+*Rotated parallelogram*
 
 > Parallelogram $ABCD$ is rotated about $A$ in the plane, resulting in $AB'C'D'$, with $D$ on $AB'$. Suppose that $[B'CD]=[ABD']=[BCC']$. Compute $\tan\angle ABD$.
 

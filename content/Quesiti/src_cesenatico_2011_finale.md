@@ -49,6 +49,7 @@ level: nazionale
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
 
 
+
 <span class="atom-split" id="q02" data-atom="q02" data-title="Quesito 2" data-tags="topic_aritmetica,method_congruenze,method_casework,skill_manipolazione_algebrica,skill_riconoscimento_pattern"></span>
 
 <div class="qlang-switch" data-default="it"></div>

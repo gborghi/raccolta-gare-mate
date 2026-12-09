@@ -201,7 +201,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*x irracional em (0,1): conte os blocos distintos de k dígitos na expansão decimal, prove p(k)>=k+1*
+*Seja $x$ um número irracional entre $0$ e $1$ e $x=0,a_1a_2a_3\ldots$ sua representação decimal.*
 
 > Seja $x$ um número irracional entre $0$ e $1$ e $x=0,a_1a_2a_3\ldots$ sua representação decimal. Para cada $k\ge 1$, seja $p(k)$ a quantidade de sequências distintas $a_{j+1}a_{j+2}\ldots a_{j+k}$ de $k$ algarismos consecutivos na representação decimal de $x$. Prove que $p(k)\ge k+1$ para todo $k$ inteiro positivo.
 

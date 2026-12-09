@@ -534,7 +534,7 @@ level: PRMO
 
 > Qual è il valore di
 >
-> $$\sum_{\substack{1 \le i < j \le 10 \\ i+j=\text{odd}}} (i+j) - \sum_{\substack{1 \le i < j \le 10 \\ i+j=\text{even}}} (i+j)\,?$$
+> $$\sum_{\substack{1 \le i < j \le 10 \\ i+j=\text{dispari}}} (i+j) - \sum_{\substack{1 \le i < j \le 10 \\ i+j=\text{pari}}} (i+j)\,?$$
 
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_combinatoria|Combinatoria]]

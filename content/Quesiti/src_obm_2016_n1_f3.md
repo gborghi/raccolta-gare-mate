@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Bissetrizes de ângulos, condições de paralelismo; prove que AB=AC a partir da colinearidade*
+*Seja $ABC$ um triângulo. As retas $r$ e $s$ são as bissetrizes internas de $\angle ABC$ e $\angle BCA$, respectivamente.*
 
 > Seja $ABC$ um triângulo. As retas $r$ e $s$ são as bissetrizes internas de $\angle ABC$ e $\angle BCA$, respectivamente. Os pontos $E$ sobre $r$ e $D$ sobre $s$ são tais que $AD \parallel BE$ e $AE \parallel CD$. As retas $BD$ e $CE$ se cortam em $F$. Seja $I$ o incentro do triângulo $ABC$. Mostre que se os pontos $A$, $F$ e $I$ são colineares então $AB = AC$.
 

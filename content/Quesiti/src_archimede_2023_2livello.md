@@ -197,10 +197,10 @@ level: 2 livello
 
 > Marina fills the cells of a 4 × 4 grid by writing in each the number 1, the number 2, or the number 3. How many ways are there to fill the grid so that the sum of every row and the sum of every column are divisible by 3?
 >
-> - **(A)** 38 −1
+> - **(A)** $3^8$ −1
 > - **(B)** $3^8$
 > - **(C)** 2 · $3^8$
-> - **(D)** 39
+> - **(D)** $3^9$
 > - **(E)** none of the above
 
 

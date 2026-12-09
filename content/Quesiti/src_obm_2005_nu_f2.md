@@ -15,7 +15,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count possible determinant values of matrix satisfying cubic equation*
+*Determine, em função de $n$, o número de possíveis valores para o determinante de $A$, dado que $A$ é uma matriz real $n \times n$ tal que $A^3 - A^2 - 3A + 2I = 0$,…*
 
 > Determine, em função de $n$, o número de possíveis valores para o determinante de $A$, dado que $A$ é uma matriz real $n \times n$ tal que $A^3 - A^2 - 3A + 2I = 0$, onde $I$ representa a matriz identidade $n \times n$, e $0$ representa a matriz nula $n \times n$.
 
@@ -63,7 +63,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove que uma sequência de integrais é crescente e divergente*
+*Sejam $f$ e $g$ funções contínuas distintas de $[0, 1]$ em $(0, +\infty)$ tais que $\int_0^1 f(x)\,dx = \int_0^1 g(x)\,dx$.*
 
 > Sejam $f$ e $g$ funções contínuas distintas de $[0, 1]$ em $(0, +\infty)$ tais que $\int_0^1 f(x)\,dx = \int_0^1 g(x)\,dx$. Para $n \ge 0$, seja $$y_n = \int_0^1 \frac{f(x)^{n+1}}{g(x)^n}\,dx.$$ Prove que $(y_n)_{n \ge 0}$ é uma seqüência crescente e divergente.
 
@@ -77,9 +77,9 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Dimostrare che una successione di integrali è crescente e divergente*
+*Dimostrare che la successione degli integrali è crescente e divergente*
 
-> Sia $f$ and $g$ be distinct continuous functions from $[0,1]$ to $(0,+\infty)$ tale che $\int_0^1 f(x)\,dx = \int_0^1 g(x)\,dx$. For $n \ge 0$, define $$y_n = \int_0^1 \frac{f(x)^{n+1}}{g(x)^n}\,dx.$$ Dimostrare che the sequence $(y_n)_{n \ge 0}$ is increasing and divergent.
+> Siano $f$ e $g$ funzioni continue distinte da $[0, 1]$ in $(0, +\infty)$ tali che $\int_0^1 f(x)\,dx = \int_0^1 g(x)\,dx$. Per $n \ge 0$, sia $$y_n = \int_0^1 \frac{f(x)^{n+1}}{g(x)^n}\,dx.$$ Dimostrare che $(y_n)_{n \ge 0}$ è una successione crescente e divergente.
 
 
 **Topic:** [[topic_insiemi_funzioni|Insiemi e funzioni]], [[topic_algebra|Algebra]], [[topic_disuguaglianze|Disuguaglianze]]
@@ -124,9 +124,11 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Trovare una permutazione che delimiti tutti i sommi parziali dei vettori entro sqrt(5)*
+*Dimostrare che esiste una permutazione con norme delle somme parziali al più sqrt(5)*
 
-> Sia $v_1, v_2, \ldots, v_n$ be vectors in $\mathbb{R}^2$ tale che $|v_i| \le 1$ for $1 \le i \le n$ and $\sum_{i=1}^n v_i = 0$. Dimostrare che there exists a permutation $\sigma$ of $\{1, 2, \ldots, n\}$ tale che $$\left|\sum_{j=1}^k v_{\sigma(j)}\right| \le \sqrt{5}$$ for every $k$ with $1 \le k \le n$. (Note: if $v = (x,y) \in \mathbb{R}^2$, then $|v| = \sqrt{x^2+y^2}$ denotes the Euclidean norm of $v$.)
+> Siano $v_1, v_2, \ldots, v_n$ vettori in $\mathbb{R}^2$ tali che $|v_i| \le 1$ para $1 \le i \le n$ e $\sum_{i=1}^n v_i = 0$. Dimostrare che esiste una permutazione $\sigma$ di $\{1, 2, \ldots, n\}$ tale che $$\left|\sum_{j=1}^k v_{\sigma(j)}\right| \le \sqrt{5}$$ per ogni $k$ con $1 \le k \le n$.
+>
+> Oss. Se $v = (x, y) \in \mathbb{R}^2$, $|v| = \sqrt{x^2 + y^2}$ denota la norma euclidea di $v$.
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
@@ -155,7 +157,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove a convergência de séries que envolvem uma sequência definida recursivamente*
+*Prove que a série $\displaystyle\sum_{n=1}^{\infty} \dfrac{1}{n \cdot a_n}$ converge.*
 
 > Considere a seqüência $(a_n)_{n \ge 1}$ dada por $a_1 = 1$, $a_{n+1} = a_n + \dfrac{1}{a_n^{2005}}$, $\forall\, n \ge 1$. Prove que a série $\displaystyle\sum_{n=1}^{\infty} \dfrac{1}{n \cdot a_n}$ converge.
 
@@ -200,7 +202,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove that sum of 1/n^n equals integral of x^{-x}*
+*Prove que $$\sum_{n=1}^{\infty} \frac{1}{n^n} = \int_0^1 x^{-x}\,dx.$$*
 
 > Prove que $$\sum_{n=1}^{\infty} \frac{1}{n^n} = \int_0^1 x^{-x}\,dx.$$
 
@@ -245,7 +247,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove invertibility of binomial coefficient matrix for two index sequences*
+*Prove que para quaisquer naturais $0 \le i_1 < i_2 < \cdots < i_k$ e $0 \le j_1 < j_2 < \cdots < j_k$, a matriz $A = (a_{rs})_{1 \le r, s \le k}$ dada por $$a_{rs} =…*
 
 > Prove que para quaisquer naturais $0 \le i_1 < i_2 < \cdots < i_k$ e $0 \le j_1 < j_2 < \cdots < j_k$, a matriz $A = (a_{rs})_{1 \le r, s \le k}$ dada por $$a_{rs} = \binom{i_r + j_s}{i_r} = \frac{(i_r + j_s)!}{i_r!\, j_s!} \quad (1 \le r, s \le k)$$ é invertível.
 
@@ -259,9 +261,9 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Dimostrazione dell'invertibilità della matrice dei coefficienti binomiali per due successioni di indici*
+*Dimostrare che la matrice dei binomiali è invertibile, per numeri naturali*
 
-> Dimostrare che for any non-negative interi $0 \le i_1 < i_2 < \cdots < i_k$ and $0 \le j_1 < j_2 < \cdots < j_k$, the $k \times k$ matrix $A = (a_{rs})_{1 \le r,s \le k}$ defined by $$a_{rs} = \binom{i_r + j_s}{i_r} = \frac{(i_r + j_s)!}{i_r!\, j_s!}, \quad 1 \le r, s \le k,$$ is invertible.
+> Dimostrare che per qualunque scelta di numeri naturali $0 \le i_1 < i_2 < \cdots < i_k$ e $0 \le j_1 < j_2 < \cdots < j_k$, la matrice $A = (a_{rs})_{1 \le r, s \le k}$ data da $$a_{rs} = \binom{i_r + j_s}{i_r} = \frac{(i_r + j_s)!}{i_r!\, j_s!} \quad (1 \le r, s \le k)$$ è invertibile.
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_induzione|Induzione]], [[method_doppio_conteggio|Doppio conteggio]]
@@ -273,9 +275,9 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Prove invertibility of binomial coefficient matrix for two index sequences*
+*Prove that the binomial matrix is invertible, for natural numbers*
 
-> Prove that for any non-negative integers $0 \le i_1 < i_2 < \cdots < i_k$ and $0 \le j_1 < j_2 < \cdots < j_k$, the $k \times k$ matrix $A = (a_{rs})_{1 \le r,s \le k}$ defined by $$a_{rs} = \binom{i_r + j_s}{i_r} = \frac{(i_r + j_s)!}{i_r!\, j_s!}, \quad 1 \le r, s \le k,$$ is invertible.
+> Prove that for any natural numbers $0 \le i_1 < i_2 < \cdots < i_k$ e $0 \le j_1 < j_2 < \cdots < j_k$, the matrix $A = (a_{rs})_{1 \le r, s \le k}$ given by $$a_{rs} = \binom{i_r + j_s}{i_r} = \frac{(i_r + j_s)!}{i_r!\, j_s!} \quad (1 \le r, s \le k)$$ is invertible.
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_induzione|Induzione]], [[method_doppio_conteggio|Doppio conteggio]]

@@ -145,7 +145,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove que apenas um número finito de triângulos de lados inteiros possuem uma altura inteira h, relativa ao lado c, dada.*
+*Dado um inteiro positivo $h$ demonstre que existe um número finito de triângulos de lados inteiros $a$, $b$, $c$ e altura relativa ao lado $c$ igual a $h$.*
 
 > Dado um inteiro positivo $h$ demonstre que existe um número finito de triângulos de lados inteiros $a$, $b$, $c$ e altura relativa ao lado $c$ igual a $h$.
 
@@ -194,7 +194,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove que nenhum par de inteiros a, b satisfaz (a+b)(a^2+b^2)=2001*
+*Mostre que não existem dois números inteiros $a$ e $b$ tais que $(a+b)(a^2+b^2)=2001$.*
 
 > Mostre que não existem dois números inteiros $a$ e $b$ tais que $(a+b)(a^2+b^2)=2001$.
 
@@ -239,7 +239,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all possible values of a symmetric expression in a, b, c given a+b+c=0*
+*Sejam $a$, $b$ e $c$ números reais não nulos tais que $a+b+c=0$.*
 
 > Sejam $a$, $b$ e $c$ números reais não nulos tais que $a+b+c=0$. Calcule os possíveis valores de
 > $$\frac{(a^3+b^3+c^3)^2(a^4+b^4+c^4)}{(a^5+b^5+c^5)^2}.$$
@@ -287,7 +287,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove que as quatro alturas de um quadrilátero convexo são concorrentes se, e somente se, o quadrilátero for cíclico.*
+*Prove que as quatro alturas têm um ponto comum se e somente se o quadrilátero é inscritível, isto é, se e somente se existe uma circunferência que contém seus quatro…*
 
 > Em um quadrilátero convexo, a altura em relação a um lado é definida como a perpendicular a esse lado passando pelo ponto médio do lado oposto. Prove que as quatro alturas têm um ponto comum se e somente se o quadrilátero é inscritível, isto é, se e somente se existe uma circunferência que contém seus quatro vértices.
 

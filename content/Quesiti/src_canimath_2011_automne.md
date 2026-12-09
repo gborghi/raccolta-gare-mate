@@ -110,8 +110,8 @@ level: Coupe Animath Automne
 **Metodo:** [[method_casework|Casework]]
 **Abilita:** [[skill_lettura_attenta|Lettura attenta]], [[skill_casework_accurato|Casework accurato]], [[skill_modellizzazione|Modelling / translating the text]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
-**Risposta:** n.d. · chiave ufficiale: 11 (coupe_automne_2011_corrige.pdf, p.3)
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1RNbKxAOZfG-sQiSBuoqFicWeAHpoWhNB/view)
+**Risposta:** n.d. · chiave ufficiale: 11 (coupe_automne_2011_corrige.pdf, p.3)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -140,6 +140,7 @@ level: Coupe Animath Automne
 **Abilita:** [[skill_lettura_attenta|Lettura attenta]], [[skill_casework_accurato|Casework accurato]], [[skill_modellizzazione|Modelling / translating the text]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1RNbKxAOZfG-sQiSBuoqFicWeAHpoWhNB/view)
+
 
 
 <span class="atom-split" id="q04" data-atom="q04" data-title="Quesito 4" data-tags="topic_funzionali,method_simmetria,skill_manipolazione_algebrica,skill_riconoscimento_pattern"></span>
@@ -191,7 +192,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Right triangle, midpoint, perpendiculars; triangles AEM and MCA similar iff angle ABC=60*
+*Triangle rectangle en A, milieu M, perpendiculaires : AEM et MCA semblables si et seulement si l'angle ABC vaut 60 degrés*
 
 > Soit $ABC$ un triangle rectangle en $A$ avec $AB < AC$, $M$ le milieu de $[BC]$, $D$ l’intersection de $(AC)$ avec la droite perpendiculaire à $(BC)$ passant par $M$ et $E$ le point d’intersection de la droite parallèle à $(AC)$ passant par $M$ avec la droite perpendiculaire à $(BD)$ passant par $B$.
 >

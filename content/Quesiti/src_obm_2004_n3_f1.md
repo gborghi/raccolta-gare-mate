@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Iterated function application 2004 times from a table.*
+*Quanto vale $\underbrace{f(f(\ldots(f(f(4))\ldots))}_{2004\text{ vezes}}$?*
 
 > A função $f$ é dada pela tabela a seguir.
 >
@@ -147,7 +147,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest interior angle of a triangle with sides 12, 15, 20.*
+*O maior ângulo interno do triângulo mede*
 
 > As alturas de um triângulo medem 12, 15 e 20. O maior ângulo interno do triângulo mede
 >
@@ -320,7 +320,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest n so that any n-subset of {1,...,20} contains two numbers differing by 8.*
+*Qual é o menor inteiro positivo $n$ para o qual qualquer subconjunto de $n$ elementos de $\{1,2,3,\ldots,20\}$ contém dois números cuja diferença é 8?*
 
 > Qual é o menor inteiro positivo $n$ para o qual qualquer subconjunto de $n$ elementos de $\{1,2,3,\ldots,20\}$ contém dois números cuja diferença é 8?
 >
@@ -377,7 +377,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Integer closest to a-b for two finite sums of squares over odd denominators.*
+*Sejam $$a=\frac{1^2}{1}+\frac{2^2}{3}+\frac{3^2}{5}+\cdots+\frac{1001^2}{2001}$$ e $$b=\frac{1^2}{3}+\frac{2^2}{5}+\frac{3^2}{7}+\cdots+\frac{1001^2}{2003}.$$ Qual é…*
 
 > Sejam
 > $$a=\frac{1^2}{1}+\frac{2^2}{3}+\frac{3^2}{5}+\cdots+\frac{1001^2}{2001}$$
@@ -446,7 +446,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Tempo para que a areia no cone superior atinja uma fração de altura determinada num relógio de areia de cone duplo.*
+*Tempo até a altura da areia no cone inferior ser metade da altura da areia no cone superior*
 
 > Uma ampulheta é formada por dois cones idênticos. Inicialmente, o cone superior está cheio de areia e o cone inferior está vazio. A areia flui do cone superior para o inferior com vazão constante. O cone superior se esvazia em exatamente uma hora e meia. Quanto tempo demora até que a altura da areia no cone inferior seja metade da altura da areia no cone superior?
 >
@@ -468,11 +468,15 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Tempo necessario affinché la sabbia nel cono superiore raggiunga una data frazione di altezza in una clessidra a doppio cono.*
+*Tempo finché l'altezza della sabbia nel cono inferiore è metà dell'altezza della sabbia nel cono superiore*
 
-> Una clessidra è formata da due coni identici. Inizialmente, il cono superiore è pieno di sabbia e quello inferiore è vuoto. La sabbia poi scorre dal cono superiore a quello inferiore a un ritmo costante. Il cono superiore si svuota completamente in esattamente un'ora e mezza. Quanto tempo occorre perché l'altezza della sabbia nel cono superiore diventi la metà dell'altezza del cono (intero)?
+> Una clessidra è formata da due coni identici. All'inizio il cono superiore è pieno di sabbia e il cono inferiore è vuoto. La sabbia scorre dal cono superiore a quello inferiore con portata costante. Il cono superiore si svuota in un'ora e mezza esatta. Quanto tempo passa finché l'altezza della sabbia nel cono inferiore è metà dell'altezza della sabbia nel cono superiore?
 >
-> (A) 30 min (B) 10 h (C) 1 h 03 min 26 s (D) 1 h 31 min 12 s (E) 1 h 34 min 30 s
+> A) 30min
+> B) 10h
+> C) 1h03min20s
+> D) 1h10min12s
+> E) 1h14min30s
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -486,11 +490,15 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Time for sand in upper cone to reach a given height fraction in a double-cone hourglass.*
+*Time until the sand height in the lower cone is half the sand height in the upper cone*
 
-> An hourglass is formed by two identical cones. Initially, the upper cone is full of sand and the lower one is empty. The sand then flows from the upper cone to the lower one at a constant rate. The upper cone empties completely in exactly one and a half hours. How long does it take for the height of the sand in the upper cone to become half the height of the (whole) cone?
-> 
-> (A) 30min (B) 10h (C) 1h03min26s (D) 1h31min12s (E) 1h34min30s
+> An hourglass is formed by two identical cones. Initially the upper cone is full of sand and the lower cone is empty. Sand flows from the upper cone to the lower one at a constant rate. The upper cone empties in exactly one and a half hours. How long does it take until the height of the sand in the lower cone is half the height of the sand in the upper cone?
+>
+> A) 30min
+> B) 10h
+> C) 1h03min20s
+> D) 1h10min12s
+> E) 1h14min30s
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_casework|Casework]]
@@ -507,7 +515,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Value f(0) of an integer function satisfying f(n)-(n+1)(2-n)=(n+3)^2.*
+*Quanto vale $f(0)$?*
 
 > A função real $f$, definida nos inteiros, satisfaz $f(n)-(n+1)f(2-n)=(n+3)^2$, para todo $n$ inteiro. Quanto vale $f(0)$?
 >
@@ -678,7 +686,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*For how many positive integers m is 2004/(m^2-2) a positive integer.*
+*Para quantos inteiros positivos $m$ o número $$\frac{2004}{m^2-2}$$ é um inteiro positivo?*
 
 > Para quantos inteiros positivos $m$ o número
 > $$\frac{2004}{m^2-2}$$
@@ -859,7 +867,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Measure (in radians) of angle BXC for a square built externally on a side of a regular heptagon.*
+*Determine a medida do ângulo $B\hat{X}C$, em radianos.*
 
 > Constrói-se o quadrado $ABXY$ sobre o lado $AB$ do heptágono regular $ABCDEFG$, exteriormente ao heptágono. Determine a medida do ângulo $B\hat{X}C$, em radianos.
 >
@@ -913,7 +921,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Set of real roots of an equation with nested square roots.*
+*O conjunto das raízes reais da equação $\sqrt{x+2\sqrt{x-1}}+\sqrt{x-2\sqrt{x-1}}=2$ é*
 
 > O conjunto das raízes reais da equação $\sqrt{x+2\sqrt{x-1}}+\sqrt{x-2\sqrt{x-1}}=2$ é
 >
@@ -970,7 +978,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of triangle ABM where M is on AD and BMC is a non-isosceles right triangle; AB=2, CD=4, BC=6.*
+*$AB=2$, $CD=4$, $BC=6$.*
 
 > No desenho ao lado, os segmentos $AB$ e $CD$ são perpendiculares ao segmento $BC$. Sabendo que o ponto $M$ pertence ao segmento $AD$ e que o triângulo $BMC$ é retângulo não isósceles, qual é a área do triângulo $ABM$?
 >
@@ -1099,7 +1107,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum number of 0.8m cubes stacked in a corner that a 1.80m person outside can see through a glass door.*
+*Quantos blocos no máximo, uma pessoa de $1{,}80\text{ m}$ de altura que está do lado de fora da loja pode enxergar?*
 
 > O dono de uma loja empilhou vários blocos medindo $0{,}8\text{ m}\times 0{,}8\text{ m}\times 0{,}8\text{ m}$ no canto da loja e encostados numa parede de vidro que dá para a rua, conforme mostra a figura abaixo. Quantos blocos no máximo, uma pessoa de $1{,}80\text{ m}$ de altura que está do lado de fora da loja pode enxergar?
 >
@@ -1166,7 +1174,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum number of matchsticks to build an arrangement of 32 hexagons.*
+*Quantas varetas, no mínimo, são necessárias para montar o arranjo?*
 
 > O arranjo a seguir, composto por 32 hexágonos, foi montado com varetas, todas com comprimento igual ao lado do hexágono. Quantas varetas, no mínimo, são necessárias para montar o arranjo?
 >
@@ -1284,7 +1292,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Quebra-cabeça lógico: determine qual caixa contém a moeda com base nas pistas posicionais da esquerda e da direita.*
+*Em que caixa está a moeda?*
 
 > Sobre uma mesa estão três caixas e três objetos, cada um em uma caixa diferente: uma moeda, um grampo e uma borracha. Sabe-se que
 >
@@ -1423,7 +1431,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of times the string '21' appears when the integers 1 to 999 are concatenated.*
+*Esmeralda escreveu (corretamente!) todos os números de 1 a 999, um atrás do outro: $$12345678910111213\dots 997998999.$$ Quantas vezes aparece o agrupamento “21”,…*
 
 > Esmeralda escreveu (corretamente!) todos os números de 1 a 999, um atrás do outro:
 > $$12345678910111213\dots 997998999.$$
@@ -1446,7 +1454,7 @@ level: OBM Nível 3
 *Numero di volte in cui compare la stringa '21' quando gli interi da 1 a 999 vengono concatenati.*
 
 > Esmeralda ha scritto (correttamente!) tutti i numeri da 1 a 999, uno dopo l'altro:
-> $$1234567891011213\dots 997998999.$$
+> $$12345678910111213\dots 997998999.$$
 > Quante volte compare il gruppo "21", in questo ordine?
 >
 > (A) 11 (B) 21 (C) 31 (D) 41 (E) 51
@@ -1466,7 +1474,7 @@ level: OBM Nível 3
 *Number of times the string '21' appears when the integers 1 to 999 are concatenated.*
 
 > Esmeralda wrote (correctly!) all the numbers from 1 to 999, one after the other:
-> $$1234567891011213\dots 997998999.$$
+> $$12345678910111213\dots 997998999.$$
 > How many times does the grouping "21" appear, in this order?
 > 
 > (A) 11 (B) 21 (C) 31 (D) 41 (E) 51

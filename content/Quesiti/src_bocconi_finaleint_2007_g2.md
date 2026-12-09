@@ -120,6 +120,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 **Answer:** **1449** · *deduced answer, not official*
 
 
+
 <span class="atom-split" id="q04" data-atom="q04" data-title="Quesito 4" data-tags="topic_aritmetica,topic_combinatoria,method_casework,method_conteggio,skill_conteggio_sistematico,skill_lettura_attenta,skill_casework_accurato"></span>
 
 <div class="qlang-switch" data-default="it"></div>

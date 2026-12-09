@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Knight minimum moves to reach any square on 5x5 board*
+*João gosta de verificar propriedades do jogo de xadrez em um tabuleiro $5 \times 5$. Num de seus experimentos, João coloca um cavalo na casa inferior esquerda do tabuleiro $5 \times 5$. Qual o número mínimo de…*
 
 > João gosta de verificar propriedades do jogo de xadrez em um tabuleiro $5 \times 5$. Num de seus experimentos, João coloca um cavalo na casa inferior esquerda do tabuleiro $5 \times 5$. Qual o número mínimo de movimentos do cavalo para que ele possa chegar a qualquer casa do tabuleiro $5 \times 5$?
 >
@@ -64,12 +64,13 @@ level: OBM Nível 2
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1eh3-XUlx8DQIfyrafQYPn3K5T8QkbX4r/view)
 
 
+
 <span class="atom-split" id="q02" data-atom="q02" data-title="Quesito 2" data-tags="topic_algebra,topic_aritmetica,method_fattorizzazione,skill_manipolazione_algebrica,skill_lettura_attenta"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find a minus b given real non-zero a,b satisfying two joint equalities*
+*Dados os reais não-nulos $a$ e $b$, sabe-se que: $$\frac{1}{a} + \frac{1}{b} = \frac{a-4}{2012} \text{ e } ab = 4024.$$ Qual o valor de $a - b$?*
 
 > Dados os reais não-nulos $a$ e $b$, sabe-se que:
 > $$\frac{1}{a} + \frac{1}{b} = \frac{a-4}{2012} \text{ e } ab = 4024.$$
@@ -168,7 +169,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest n for polygon interior angle sum greater than 2012 degrees*
+*Qual o menor valor de $n$ para que um polígono com $n$ lados tenha a soma de seus ângulos internos maior que $2012$ graus?*
 
 > Qual o menor valor de $n$ para que um polígono com $n$ lados tenha a soma de seus ângulos internos maior que $2012$ graus?
 
@@ -349,7 +350,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sum of hexadecimal numbers (1)_16 through (100)_16 evaluated in base 10*
+*Valor na base 10 da soma dos hexadecimais de (1)_16 a (100)_16*
 
 > No planeta Hexaterra, a base mais usada é a hexadecimal, base $16$, ao invés da base decimal, mais usada na terra. Para compensar a diferença de dígitos entre a base $10$ e a base $16$, usamos letras como dígitos: $A, B, C, D, E$ e $F$ (escritas em ordem crescente). Assim, por exemplo, $(10)_{16}$ é na verdade $(16)_{10}$, $(AB)_{16} = 10 \times 16 + 11 \times 1 = 176$ e $(F0E)_{16} = 15 \times 16^{2} + 0 \times 16 + 14 \times 1 = 3854$. Determine o valor da soma:
 > $$(1)_{16} + (2)_{16} + \cdots + (D)_{16} + (E)_{16} + (F)_{16} + (10)_{16} + \cdots + (100)_{16}$$
@@ -400,7 +401,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count non-crossing Hamiltonian routes through 20 cities on a circle*
+*Existem 20 cidades marcadas em uma circunferência. Um comerciante deseja percorrer as 20 cidades através de um caminho que passe por cada cidade apenas uma vez, que sempre una duas cidades através de um…*
 
 > Existem 20 cidades marcadas em uma circunferência. Um comerciante deseja percorrer as 20 cidades através de um caminho que passe por cada cidade apenas uma vez, que sempre una duas cidades através de um segmento de reta e que esses segmentos de reta percorridos entre as cidades nunca se cruzem. De quantas formas esse comerciante pode estabelecer sua rota?
 

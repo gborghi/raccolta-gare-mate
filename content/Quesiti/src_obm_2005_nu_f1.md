@@ -110,7 +110,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximize volume of tetrahedron inscribed in an ellipsoid*
+*Determine o maior valor possível para o volume de um tetraedro inscrito no elipsóide de equação $$\frac{x^2}{9} + \frac{y^2}{16} + \frac{z^2}{25} = 1.$$*
 
 > Determine o maior valor possível para o volume de um tetraedro inscrito no elipsóide de equação
 > $$\frac{x^2}{9} + \frac{y^2}{16} + \frac{z^2}{25} = 1.$$
@@ -152,12 +152,13 @@ level: OBM Nível Universitário
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1t1VifBoLdIYTQCp9KTilPVmufvuvo00a/view)
 
 
+
 <span class="atom-split" id="q04" data-atom="q04" data-title="Quesito 4" data-tags="topic_algebra,method_induzione,method_fattorizzazione,skill_manipolazione_algebrica,skill_ragionamento_geometrico,skill_lettura_attenta,skill_riconoscimento_pattern"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Real square matrices satisfying (A+B)^k = A^k + B^k for all positive integers k*
+*Sejam $A$ e $B$ matrizes reais quadradas de mesma dimensão tais que, para todo inteiro positivo $k$, $$(A +*
 
 > Sejam $A$ e $B$ matrizes reais quadradas de mesma dimensão tais que, para todo inteiro positivo $k$,
 > $$(A + B)^k = A^k + B^k.$$
@@ -259,7 +260,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove que, para qualquer permutação de dígitos, existem menos de 2005 potências de grau 27 distintas com n dígitos.*
+*Prove que existem pelo menos $2005$ potências $27$-ésimas distintas (isto é, números da forma $n^{27}$, com $n$ inteiro positivo), todas com exatamente $2005$…*
 
 > Prove que existem pelo menos $2005$ potências $27$-ésimas distintas (isto é, números da forma $n^{27}$, com $n$ inteiro positivo), todas com exatamente $2005$ algarismos, tais que qualquer uma pode ser obtida de qualquer outra a partir de uma permutação de seus algarismos.
 

@@ -247,7 +247,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest positive integer that is double a cube and quintuple a square*
+*Qual é o menor inteiro positivo que é o dobro de um cubo e o quíntuplo de um quadrado?*
 
 > Qual é o menor inteiro positivo que é o dobro de um cubo e o quíntuplo de um quadrado?
 
@@ -294,7 +294,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest n giving equal remainders for 154, 238, 334*
+*Qual é o maior inteiro positivo $n$ tal que os restos das divisões de $154$, $238$ e $334$ por $n$ são iguais?*
 
 > Qual é o maior inteiro positivo $n$ tal que os restos das divisões de $154$, $238$ e $334$ por $n$ são iguais?
 

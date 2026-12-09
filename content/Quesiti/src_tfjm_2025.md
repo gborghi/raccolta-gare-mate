@@ -15,7 +15,7 @@ level: TFJM²
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Propagation de la bonne humeur parmi les leprechauns sur un graphe d'amitié ; un nombre j est réalisable si la bonne humeur peut se propager à tous les leprechauns à partir d'un seul.*
+*Propagation de la bonne humeur parmi les lutins : un entier j est réalisable si, en partant d'un seul lutin de bonne humeur, tous le sont à partir du jour j ; on étudie les ensembles réalisables, puis l'espérance du jour τ pour p dans ]0,1] et k ≥ n−1.*
 
 > 1. Une bonne humeur contagieuse
 >
@@ -83,86 +83,137 @@ level: TFJM²
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Propagation of good mood among leprechauns on a friendship graph; a number j is realizable if good mood can spread to all leprechauns starting from one.*
+*Il buon umore si propaga tra i folletti: un intero j è realizzabile se, partendo da un solo folletto di buon umore, tutti lo sono a partire dal giorno j; poi il valor medio del giorno τ per p in ]0,1] e k ≥ n−1.*
 
-> Problem 1 - A contagious good mood.
-> 
-> In the Marvels, the leprechauns know good and bad mood. Will a single leprechaun manage to make everyone smile?
-> 
-> The country of the Marvels, denoted $M$, consists of $n \ge 3$ leprechauns who can each be in good or bad mood. Each pair of leprechauns either knows each other or not, this knowledge being mutual and unchanging. Each day, a leprechaun in good mood makes a certain number of his friends smile simultaneously (the number being specified more precisely below); the others stay in their mood, good or bad. We want to put everyone in good mood. Initially, only one leprechaun is in good mood.
-> 
-> We say that a number $j \in \mathbb{N}$ is realizable if it is possible that all the good-mood leprechauns make exactly $j$ of their bad-mood friends smile each day, so that, starting from a single leprechaun in good mood (placed wherever we want), everyone ends up in good mood. If at some moment a good-mood leprechaun cannot make $j$ leprechauns smile, then good mood never arrives.
-> 
-> For example, if each leprechaun knows exactly $3$ other leprechauns (no matter who) and $M$ consists of $3$ leprechauns, then the only realizable numbers are $2$ and $3$ (the numbers $0$ and $1$ are not realizable). We denote $A(M, \ell)$ the set of realizable numbers, where $\ell$ is the starting leprechaun.
-> 
-> 1. From now on in this problem, a leprechaun smiles at exactly two of his friends, with priority to leprechauns in bad mood (that is, he only puts in good mood the leprechauns in bad mood if possible). Determine $A(M, \ell)$ (denoted $A_1(M, \ell)$ for question 1) when each leprechaun knows the same number $\ell$ of leprechauns and $M$ has $a \cdot b$ leprechauns arranged in a grid. Distinguish the cases: a) the leprechaun $\ell$ is at a corner; b) the leprechaun $\ell$ is on a side; c) the leprechaun $\ell$ is in the interior (neither corner nor side). (See Figure 2, the country of the Marvels for question 1, with $a = 3$ and $b = 6$.)
-> 
-> 2. Which sets $E$ are tale che there exists a configuration $M$ and a starting leprechaun $\ell \in M$ with $A_1(M, \ell) = E$?
-> 
-> 3. Which sets $E$ are tale che there exists a configuration $M$ tale che the union over all $\ell \in M$ of $A_1(M, \ell)$ equals $E$?
-> 
-> 4. For this question, replace the rule of question 1 by the following: a leprechaun smiles at exactly two of his friends, with priority to those already in good mood. We denote $A_2(M, \ell)$. Answer questions 1, 2 and 3 in this case.
-> 
-> From now on, we drop the rules of questions 1 and 4. We fix $p \in [0, 1]$. If $\ell \in M$ is in good mood, then for any $\ell' \in M$ tale che $\ell$ and $\ell'$ know each other, $\ell$ makes $\ell'$ smile with probability $p$. Sia $\tau$ be the random variable equal to the number of the first day when everyone is in good mood (and $\tau = +\infty$ if it never arrives).
-> 
-> 5. Compute, as a function of $n$ and $p$, the expectation of $\tau$: a) if each leprechaun knows the two others; b) if the leprechauns are numbered $1$ to $n$, each leprechaun $\ell_k$ knowing $\ell_{k-1}$ and $\ell_{k+1}$ (with $\ell_1$ and $\ell_n$ also acquainted); c) if $n$ is large and the population is separated into two classes of size $n/2$, each leprechaun knowing two friends in its own class and two friends in the other class; for this question, with $p$ fixed, also determine the limit of the expectation of $\tau$ as $n \to \infty$; d) if $M$ is the country of question 1 (here the result must depend on $a$, $b$ and the starting leprechaun).
-> 
-> 6. For $p \in [0, 1]$, $n \ge 3$ and $k \le n - 1$, consider the country $M$ with $n$ leprechauns and $k$ pairs of friends. How large can the expectation of $\tau$ be at maximum: a) if $p = 1$? b) if $0 < p < 1$ and $k = n - 1$? c) in the general case?
-> 
-> 7. Repeat question 6 replacing 'maximum' with 'minimum'.
-> 
-> 8. Propose and study other lines of research.
+> 1. Un buon umore contagioso
+>
+> Nel Paese delle Meraviglie i folletti sono di cattivo umore. Un solo folletto riuscirà a farli sorridere tutti?
+>
+> Il Paese delle Meraviglie, indicato con $M$, è formato da $n \ge 3$ folletti, ciascuno dei quali può essere di buon o di cattivo umore. Ogni coppia di folletti è o amica o estranea. Ogni giorno, ogni folletto di buon umore sorride contemporaneamente ad alcuni dei suoi amici (il numero è precisato sotto). Un folletto di cattivo umore che riceve almeno un sorriso diventa di buon umore, e potrà sorridere a partire dal giorno successivo.
+>
+> Partendo da un folletto $\ell$ dato, si dice che un intero $j \in \mathbb{N}$ è realizzabile se è possibile che tutti i folletti siano di buon umore a partire dal giorno $j$, quando all’inizio $\ell$ è l’unico di buon umore. Si dice che il numero $\infty$ è realizzabile se è possibile che una situazione in cui tutti i folletti sono di buon umore non arrivi mai.
+>
+> Per esempio, si supponga che ogni folletto sorrida a esattamente $1$ dei suoi amici (uno qualunque), che il Paese delle Meraviglie $M$ sia formato da $3$ folletti, di cui uno è amico degli altri due, e che si parta dal folletto amico degli altri due. Allora tutti gli interi maggiori o uguali a $2$ sono realizzabili. Si veda la figura 1.
+>
+> Figura 1. Un esempio di propagazione, che mostra che il numero $3$ è realizzabile. I dischi sono i folletti, pieni se sono di buon umore. Due folletti sono uniti se sono amici. Le frecce indicano a chi ciascuno sorride.
+>
+> Si indica con $A(M, \ell)$ l’insieme dei numeri realizzabili. Nell’esempio precedente si ha dunque $A(M, \ell) = \{\infty, 2, 3, 4, \ldots\}$.
+>
+> 1. Dapprima un folletto sorride a esattamente due dei suoi amici, con priorità ai folletti di cattivo umore (non può sorridere a un folletto di buon umore se non sorride a tutti i suoi amici di cattivo umore). Determinare $A(M, \ell)$ (che si indicherà con $A_1(M, \ell)$, per evitare ambiguità) se il Paese delle Meraviglie è una griglia di amicizie con $a \in \mathbb{N}$ righe e $b \in \mathbb{N}$ colonne, con $a, b \ge 2$, come nella figura 2. I vertici sono i folletti e gli spigoli le amicizie. Distinguere i casi:
+>
+> a) il folletto iniziale $\ell$ ha $2$ amici (in un angolo);
+>
+> b) il folletto iniziale $\ell$ ha $3$ amici (su un lato);
+>
+> c) il folletto iniziale $\ell$ ha $4$ amici (né in un angolo né su un lato).
+>
+> Figura 2. Il Paese delle Meraviglie per la domanda 1, con $a = 3$ e $b = 6$.
+>
+> 2. Quali sono gli insiemi $E$ tali che esistano una disposizione $M$ dei folletti e un folletto di partenza $\ell \in M$ con $A_1(M, \ell) = E$?
+>
+> 3. Quali sono gli insiemi $E$ tali che esista una disposizione $M$ per cui l’unione, su tutti gli $\ell \in M$, degli insiemi $A_1(M, \ell)$ sia uguale a $E$?
+>
+> 4. In questa domanda si sostituisce la regola della domanda 1 con la seguente: un folletto sorride a esattamente due dei suoi amici, con priorità ai folletti di buon umore. Si indica allora $A_2(M, \ell)$. Riprendere le domande 1 e 2.
+>
+> D’ora in poi si tolgono le regole delle domande 1 e 4. Si fissa $p \in \, ]0, 1]$. Se $\ell \in M$ è di buon umore, allora per ogni $\ell' \in M$ tale che $\ell$ e $\ell'$ sono amici, $\ell$ sorride a $\ell'$ con probabilità $p$. Sia $\tau$ la variabile aleatoria uguale al numero del primo giorno in cui tutti i folletti sono di buon umore (e $\tau = +\infty$ se quel giorno non esiste).
+>
+> 5. Calcolare, in funzione di $n$ e di $p$, il valor medio di $\tau$:
+>
+> a) se ogni folletto è amico di tutti gli altri;
+>
+> b) se i folletti sono numerati da $1$ a $n$, e ogni folletto $\ell_k$ ha due amici, i folletti $\ell_{k-1}$ e $\ell_{k+1}$ (anche i folletti $\ell_1$ e $\ell_n$ sono amici);
+>
+> c) se $n$ è pari e i folletti sono divisi in due clan di taglia $n/2$, in modo che ogni folletto di un clan sia amico di tutti i folletti dell’altro clan, e soltanto di quelli. Per questa domanda, a $p$ fissato, determinare anche il limite del valor medio di $\tau$ quando $n \to \infty$;
+>
+> d) se $M$ è il paese della domanda 1 (qui il risultato può dipendere da $a$, da $b$ e dal folletto di partenza).
+>
+> 6. Si fissano $p \in \, ]0, 1]$, $n \ge 3$ e $k \ge n - 1$. Si considerano i Paesi delle Meraviglie $M$ con $n$ folletti, $k$ coppie di amici, e tali che per ogni coppia di folletti $\ell$ e $\ell'$ esista una catena di amicizie che li unisce. Tra questi paesi, quanto può valere, al massimo, il valor medio di $\tau$:
+>
+> a) se $p = 1$?
+>
+> b) se $0 < p < 1$ e $k = n - 1$?
+>
+> c) nel caso generale?
+>
+> 7. Riprendere la domanda 6 sostituendo «massimo» con «minimo».
+>
+> 8. Proporre e studiare altre piste di ricerca.
 
 ![[src_tfjm_2025__Q01.png]]
 
-**Topic:** [[topic_probabilita|Probabilita e statistica]], [[topic_combinatoria|Combinatoria]]
-**Metodo:** [[method_grafi|Teoria dei grafi]], [[method_casework|Analisi per casi]], [[method_ricorsione|Ricorsione]]
-**Abilita:** [[skill_modellizzazione|Modellizzazione / traduzione del testo]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
+**Topic:** [[topic_probabilita|Probabilità]], [[topic_combinatoria|Combinatoria]]
+**Metodo:** [[method_grafi|Grafi]], [[method_casework|Analisi per casi]], [[method_ricorsione|Ricorsione]]
+**Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1lHouVzMpsDZ0eOZtTQ2RMXik8VTIniH-/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Propagation of good mood among leprechauns on a friendship graph; a number j is realizable if good mood can spread to all leprechauns starting from one.*
+*Good mood spreads among lutins: an integer j is realizable if, starting from one lutin in a good mood, all of them are in a good mood from day j onward; then the expectation of the day τ for p in ]0,1] and k ≥ n−1.*
 
-> Problem 1 - A contagious good mood.
-> 
-> In the Marvels, the leprechauns know good and bad mood. Will a single leprechaun manage to make everyone smile?
-> 
-> The country of the Marvels, denoted $M$, consists of $n \ge 3$ leprechauns who can each be in good or bad mood. Each pair of leprechauns either knows each other or not, this knowledge being mutual and unchanging. Each day, a leprechaun in good mood makes a certain number of his friends smile simultaneously (the number being specified more precisely below); the others stay in their mood, good or bad. We want to put everyone in good mood. Initially, only one leprechaun is in good mood.
-> 
-> We say that a number $j \in \mathbb{N}$ is realizable if it is possible that all the good-mood leprechauns make exactly $j$ of their bad-mood friends smile each day, so that, starting from a single leprechaun in good mood (placed wherever we want), everyone ends up in good mood. If at some moment a good-mood leprechaun cannot make $j$ leprechauns smile, then good mood never arrives.
-> 
-> For example, if each leprechaun knows exactly $3$ other leprechauns (no matter who) and $M$ consists of $3$ leprechauns, then the only realizable numbers are $2$ and $3$ (the numbers $0$ and $1$ are not realizable). We denote $A(M, \ell)$ the set of realizable numbers, where $\ell$ is the starting leprechaun.
-> 
-> 1. From now on in this problem, a leprechaun smiles at exactly two of his friends, with priority to leprechauns in bad mood (that is, he only puts in good mood the leprechauns in bad mood if possible). Determine $A(M, \ell)$ (denoted $A_1(M, \ell)$ for question 1) when each leprechaun knows the same number $\ell$ of leprechauns and $M$ has $a \cdot b$ leprechauns arranged in a grid. Distinguish the cases: a) the leprechaun $\ell$ is at a corner; b) the leprechaun $\ell$ is on a side; c) the leprechaun $\ell$ is in the interior (neither corner nor side). (See Figure 2, the country of the Marvels for question 1, with $a = 3$ and $b = 6$.)
-> 
-> 2. Which sets $E$ are such that there exists a configuration $M$ and a starting leprechaun $\ell \in M$ with $A_1(M, \ell) = E$?
-> 
-> 3. Which sets $E$ are such that there exists a configuration $M$ such that the union over all $\ell \in M$ of $A_1(M, \ell)$ equals $E$?
-> 
-> 4. For this question, replace the rule of question 1 by the following: a leprechaun smiles at exactly two of his friends, with priority to those already in good mood. We denote $A_2(M, \ell)$. Answer questions 1, 2 and 3 in this case.
-> 
-> From now on, we drop the rules of questions 1 and 4. We fix $p \in [0, 1]$. If $\ell \in M$ is in good mood, then for any $\ell' \in M$ such that $\ell$ and $\ell'$ know each other, $\ell$ makes $\ell'$ smile with probability $p$. Let $\tau$ be the random variable equal to the number of the first day when everyone is in good mood (and $\tau = +\infty$ if it never arrives).
-> 
-> 5. Compute, as a function of $n$ and $p$, the expectation of $\tau$: a) if each leprechaun knows the two others; b) if the leprechauns are numbered $1$ to $n$, each leprechaun $\ell_k$ knowing $\ell_{k-1}$ and $\ell_{k+1}$ (with $\ell_1$ and $\ell_n$ also acquainted); c) if $n$ is large and the population is separated into two classes of size $n/2$, each leprechaun knowing two friends in its own class and two friends in the other class; for this question, with $p$ fixed, also determine the limit of the expectation of $\tau$ as $n \to \infty$; d) if $M$ is the country of question 1 (here the result must depend on $a$, $b$ and the starting leprechaun).
-> 
-> 6. For $p \in [0, 1]$, $n \ge 3$ and $k \le n - 1$, consider the country $M$ with $n$ leprechauns and $k$ pairs of friends. How large can the expectation of $\tau$ be at maximum: a) if $p = 1$? b) if $0 < p < 1$ and $k = n - 1$? c) in the general case?
-> 
-> 7. Repeat question 6 replacing 'maximum' with 'minimum'.
-> 
+> 1. A contagious good mood
+>
+> In Wonderland the lutins are in a bad mood. Will a single lutin manage to make them all smile again?
+>
+> Wonderland, denoted $M$, consists of $n \ge 3$ lutins, each of whom may be in a good or a bad mood. Each pair of lutins is either friends or strangers. Each day, each lutin in a good mood smiles at once at some of his friends (the number is specified below). A lutin in a bad mood who receives at least one smile becomes cheerful, and may start smiling from the next day on.
+>
+> Starting from a given lutin $\ell$, an integer $j \in \mathbb{N}$ is said to be realizable if it is possible that all the lutins are in a good mood from the $j$-th day onward, when initially $\ell$ is the only one in a good mood. The number $\infty$ is said to be realizable if it is possible that a situation in which every lutin is in a good mood never occurs.
+>
+> For example, suppose each lutin smiles at exactly $1$ of his friends (any one), that Wonderland $M$ consists of $3$ lutins, one of whom is friends with the other two, and that one starts from the lutin who is friends with the other two. Then every integer greater than or equal to $2$ is realizable. See Figure 1.
+>
+> Figure 1. An example of propagation, showing that the number $3$ is realizable. Disks are lutins, filled when they are in a good mood. Two lutins are joined if they are friends. Arrows show whom each one smiles at.
+>
+> Write $A(M, \ell)$ for the set of realizable numbers. In the example above, $A(M, \ell) = \{\infty, 2, 3, 4, \ldots\}$.
+>
+> 1. At first, a lutin smiles at exactly two of his friends, giving priority to lutins in a bad mood (he may not smile at a lutin in a good mood unless he smiles at all his friends who are in a bad mood). Determine $A(M, \ell)$ (written $A_1(M, \ell)$, to avoid ambiguity) if Wonderland is a friendship grid with $a \in \mathbb{N}$ rows and $b \in \mathbb{N}$ columns, $a, b \ge 2$, as in Figure 2. Vertices are lutins and edges are friendships. Distinguish:
+>
+> a) the initial lutin $\ell$ has $2$ friends (a corner);
+>
+> b) the initial lutin $\ell$ has $3$ friends (on a side);
+>
+> c) the initial lutin $\ell$ has $4$ friends (neither a corner nor a side).
+>
+> Figure 2. Wonderland for question 1, with $a = 3$ and $b = 6$.
+>
+> 2. Which sets $E$ are such that there exist an arrangement $M$ of the lutins and a starting lutin $\ell \in M$ with $A_1(M, \ell) = E$?
+>
+> 3. Which sets $E$ are such that there exists an arrangement $M$ for which the union, over all $\ell \in M$, of the sets $A_1(M, \ell)$ equals $E$?
+>
+> 4. In this question the rule of question 1 is replaced by the following: a lutin smiles at exactly two of his friends, giving priority to lutins in a good mood. Write $A_2(M, \ell)$. Answer questions 1 and 2 again.
+>
+> From now on the rules of questions 1 and 4 are dropped. Fix $p \in \, ]0, 1]$. If $\ell \in M$ is in a good mood, then for each $\ell' \in M$ such that $\ell$ and $\ell'$ are friends, $\ell$ smiles at $\ell'$ with probability $p$. Let $\tau$ be the random variable equal to the number of the first day on which every lutin is in a good mood (and $\tau = +\infty$ if that day does not exist).
+>
+> 5. Compute, as a function of $n$ and $p$, the expectation of $\tau$:
+>
+> a) if each lutin is friends with all the others;
+>
+> b) if the lutins are numbered from $1$ to $n$, and each lutin $\ell_k$ has two friends, the lutins $\ell_{k-1}$ and $\ell_{k+1}$ (the lutins $\ell_1$ and $\ell_n$ are friends as well);
+>
+> c) if $n$ is even and the lutins are split into two clans of size $n/2$, so that each lutin of one clan is friends with every lutin of the other clan, and with no one else. For this question, with $p$ fixed, also find the limit of the expectation of $\tau$ as $n \to \infty$;
+>
+> d) if $M$ is the country of question 1 (here the result may depend on $a$, $b$ and the starting lutin).
+>
+> 6. Fix $p \in \, ]0, 1]$, $n \ge 3$ and $k \ge n - 1$. Consider the Wonderlands $M$ with $n$ lutins, $k$ pairs of friends, and such that for any lutins $\ell$ and $\ell'$ there is a chain of friendships joining them. Among these countries, what is the largest possible expectation of $\tau$:
+>
+> a) if $p = 1$?
+>
+> b) if $0 < p < 1$ and $k = n - 1$?
+>
+> c) in the general case?
+>
+> 7. Answer question 6 again, replacing “maximum” by “minimum”.
+>
 > 8. Propose and study other lines of research.
 
 ![[src_tfjm_2025__Q01.png]]
 
-**Topic:** [[topic_probabilita|Probabilità]], [[topic_combinatoria|Combinatoria]]
-**Metodo:** [[method_grafi|Grafi]], [[method_casework|Casework]], [[method_ricorsione|Ricorsione]]
-**Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
+**Topic:** [[topic_probabilita|Probability]], [[topic_combinatoria|Combinatorics]]
+**Metodo:** [[method_grafi|Graphs]], [[method_casework|Casework]], [[method_ricorsione|Recursion]]
+**Abilita:** [[skill_modellizzazione|Modelling]], [[skill_conteggio_sistematico|Systematic counting]], [[skill_riconoscimento_pattern|Pattern recognition]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1lHouVzMpsDZ0eOZtTQ2RMXik8VTIniH-/view)
-
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 
@@ -239,38 +290,67 @@ level: TFJM²
 <div class="qlang-split" data-lang="it"></div>
 
 
-*L'acqua scorre attraverso una rete triangolare di tubi scivoli (tipi I, X, Z) che si dividono e si fondono; determinare quali distribuzioni di ingresso/uscita sono raggiungibili.*
+*L’acqua scende in una tubatura di scivoli di tipi I, Z e X; mezzo litro entra nel tubo 1 e mezzo litro nel tubo N. Quali ripartizioni sono realizzabili.*
 
-> Il problema 2 e' che le scivoli sono divertenti.
-> 
-> Nel suo tempo libero acquatico, il direttore affidò all'ingegnere Emmy la costruzione di una nuova pipa di toboggan di altezza $H \in \mathbb{N}$ metri. In alto ci sono le voci $N \ge 2$ allineate e numerate da $1$ a $N$, e in basso ci saranno le uscite $N$ allineate e numerate da $1$ a $N$. Per ogni metro, Emmy ha a sua disposizione i seguenti tubi:
-> 
-> - coppie di coppie vicine che attraversano senza incontrarsi e scambiare le loro uscite, chiamate coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppie di coppe di coppe di coppe di coppe di coppe di coppe A ogni metro Emmy mette una fila composta da una combinazione di tali tubi.
-> 
-> Per la mostra, deve inserire nelle voci una quantità totale di $1$ litri di acqua, seguendo una ripartizione fissata in anticipo. Poi l'acqua scende attraverso i toboggan seguendo le regole sopra. Infine, l'acqua esce attraverso i tubi di uscita. Un esempio è riportato nella figura 3. (Figura 3: Tubo di altezza $H = 3$ con voci $N = 5$. Le quantità di acqua in ciascuna fase sono indicate in blu e il tipo di tubo è indicato a destra di ciascun tubo o coppia di tubi.)
-> 
-> Per lo spettacolo, Emmy vorrebbe che uscisse l'acqua da tutte le uscite.
-> 
-> 1. Come funzione di $N$ e $H$, è possibile costruire le slitterie in modo che l'acqua esci da tutte le uscite se: a) l'acqua entra a un singolo ingresso, ma Emmy può scegliere quale; b) l'acqua entra nella stessa quantità a tutti gli ingressi; c) l'acqua entra a ingresso $1$; d) il litro d'acqua entra a ingresso $1$ e il litro d'acqua entra a ingresso $N$.
-> 
-> 2. Emmy vorrebbe che la serie fosse grandiosa: vuole che l'acqua esci nella stessa quantità da tutti i prodotti. Per i quali i valori di $N$ e $H$ è possibile costruire le toboggan in modo che l'acqua esce nella stessa quantità da tutte le uscite se: a) l'acqua entra all'ingresso $1$; b) la ripartizione dell'acqua che entra è arbitraria e la costruzione della toboggan è indipendente dalla ripartizione. Inoltre, Emmy vorrebbe costruire un tubo in modo tale che, per qualsiasi scelta di ripartizione dell'acqua all'ingresso, faccia uscire l'acqua nella stessa quantità da tutte le uscite.
-> 
-> 3. Solo per questa questione, l'arredamento cambia leggermente: quando si attraversa un paio di tubi di tipo $X$, l'acqua rientra nella posizione $K$ in proporzione $P$ e nella posizione $K + 1$ in proporzione $(1 - P)$, con $0 \le P \le 1$. Ripeti la domanda 2 in questo quadro.
-> 
-> 4. Emmy sceglie di lasciare che l'acqua entri solo all'ingresso $1$. Chiamiamo spettacolo l'elenco delle quantità d'acqua $(x_1, \ldots, x_N)$ che escono da ogni uscita. Per esempio, lo spettacolo corrispondente alla figura 3 è $\left(\frac{3}{8}, \frac{3}{16}, \frac{3}{16}, \frac{1}{8}, \frac{1}{8}\right)$. a) Come funzione di $N$ o $H$, quanti diversi spettacoli può realizzare Emmy? b) Emmy realizza uno spettacolo che trova molto bello, e decide di mescolare le voci (l'acqua può entrare da qualsiasi ingresso vogliamo), dopo la costruzione del tubo; è possibile ricostruire un tubo realizzando questo spettacolo, in funzione di $N$ e $H$?
-> 
-> 5. Emmy osserva che, se gli spettatori sono troppo lontani dalle lampadine, non possono distinguere i diversi tubi. Lei vorrebbe sapere se uno spettacolo è realizzabile quando, da lontano, sembra lo stesso: diciamo che uno spettacolo $(y_1, \ldots, y_N)$ che esce effettivamente dalle toboggan verifica $|x_i - y_i| \le \varepsilon$ per tutti $i \in \{1, \ldots, N\}$. Supponiamo sempre che Emmy faccia entrare l'acqua all'input $1$. a) Fissare $\varepsilon > 0$ e $N$: quante occhiali può realizzare Emmy in apparenza? b) La stessa domanda.
-> 
-> 6. La collega di Emmy vuole anche realizzare lo show; qui di nuovo prevede di mescolare le voci prima dello show, ma le voci possono essere parzialmente bloccate. Ha una slitta di tipo $Y$ a sinistra (indicato $\mathcal{Y}$) e a destra (indicato $\mathcal{Y}$), che blocca rispettivamente l'entrata $K$ o l'entrata $K + 1$ (vedi figura 4, parti di tubi con i tubi $\mathcal{Y}$ e $\mathcal{Y}$). Quanti spettacoli può realizzare Emmy (esattamente) come funzione di $N$ e $H$?
-> 
-> 7. Proporre e studiare altre linee di ricerca.
-
-![[src_tfjm_2025__Q02.png]]
+> 2. Strani scivoli
+>
+> In un centro di svago acquatico, la direzione ha affidato all’ingegnera Emmy la costruzione di un’alta tubatura di scivoli di altezza $H \in \mathbb{N}$ metri. In alto, i tubi presentano $N \geqslant 2$ entrate allineate e numerate da $1$ a $N$, e in basso ci sono $N$ uscite allineate e numerate da $1$ a $N$. Perché sia più divertente, Emmy dispone dei tubi seguenti:
+>
+> — tubi diritti, detti di tipo $I$, tali che ciò che entra in posizione $K$ esce anch’esso in posizione $K$;
+>
+> — coppie di scivoli vicini che si incrociano senza incontrarsi e si scambiano le uscite, dette coppia di tubi di tipo $Z$: ciò che entra in posizione $K$ esce in posizione $K + 1$, e ciò che entra in posizione $K + 1$ esce in posizione $K$;
+>
+> — coppie di scivoli vicini che si fondono in uno solo e poi si separano, dette coppia di tubi di tipo $X$: ciò che entra in posizione $K$ si somma a ciò che entra in posizione $K + 1$, e il totale esce in parti uguali in $K$ e in $K + 1$.
+>
+> A ogni metro, Emmy pone una fila composta da una combinazione a sua scelta di tali tubi.
+>
+> Figura 3. Una tubatura di scivoli di altezza $H = 3$ con $N = 5$ entrate. Le quantità d’acqua a ogni piano sono indicate in blu, e il tipo di tubo è indicato a destra di ogni tubo o coppia di tubi.
+>
+> Per lo spettacolo, si fa entrare una quantità totale di $1$ litro d’acqua nelle entrate, secondo una ripartizione da fissare in seguito. Poi l’acqua scende negli scivoli seguendo le regole sopra. Infine l’acqua sbocca nei tubi di uscita. Un esempio è nella figura 3.
+>
+> 1. Emmy vorrebbe che uscisse acqua da tutti gli scivoli. Per quali valori di $N$ e $H$ è possibile costruire scivoli che fanno uscire acqua da tutte le uscite se
+>
+> a) tutta l’acqua entra in un solo tubo, e Emmy può scegliere in quale;
+>
+> b) fa entrare la stessa quantità d’acqua in tutti i tubi;
+>
+> c) tutta l’acqua entra nel tubo $1$;
+>
+> d) $1/2$ litro d’acqua entra nel tubo $1$ e $1/2$ litro d’acqua entra nel tubo $N$.
+>
+> 2. Perché lo spettacolo sia grandioso, Emmy vorrebbe che uscisse la stessa quantità d’acqua da tutti gli scivoli, e questo da tutte le uscite. Per quali valori di $N$ e $H$ è possibile costruire scivoli che fanno uscire la stessa quantità d’acqua da tutte le uscite se
+>
+> a) l’acqua entra nel tubo $1$;
+>
+> b) la ripartizione dell’acqua è arbitraria, e la costruzione dello scivolo è indipendente dalla ripartizione. In altre parole, Emmy vuole costruire una tubatura tale che, per ogni scelta della ripartizione in entrata, la tubatura faccia uscire la stessa quantità d’acqua da tutte le uscite.
+>
+> 3. Solo in questa domanda, la scenografia pende leggermente e, attraversando una coppia di tubi di tipo $X$, l’acqua che entra in posizione $K$ o $K + 1$ esce in proporzione $P$ nella posizione $K$ e $(1 - P)$ nella posizione $K + 1$, con $0 \leqslant P \leqslant 1$. Riprendere la domanda 2 in questo quadro.
+>
+> 4. Emmy sceglie che tutta l’acqua entri soltanto nel tubo $1$. Si chiama spettacolo la lista delle quantità d’acqua $(x_1, \ldots, x_N)$ che escono da ogni tubo, dove $x_i$ è la quantità d’acqua che esce dal tubo numerato $i$. Per esempio, lo spettacolo corrispondente alla figura 1 è $\left(\frac{3}{8} ; \frac{3}{16} ; \frac{3}{16} ; \frac{1}{8} ; \frac{1}{8}\right)$.
+>
+> a) In funzione di $N$ e $H$, quanti spettacoli diversi può realizzare Emmy?
+>
+> b) Emmy ha saputo che un collega faceto ha deciso di mescolare le entrate appena prima dello spettacolo, dopo la costruzione della tubatura (l’acqua potrebbe quindi entrare da un tubo qualunque, non necessariamente l’$1$). Vuole costruire una tubatura che realizzi lo spettacolo che ha scelto, indipendentemente dal tubo da cui il collega farà entrare l’acqua. Quanti spettacoli può realizzare in queste condizioni, sempre in funzione di $N$ e $H$?
+>
+> c) A seguito di una penuria di materiale, Emmy dispone soltanto di una quantità limitata $M$ di coppie di tubi di tipo $X$. In cambio, può scegliere $H$ grande quanto vuole, i tubi (o le coppie di tubi) $I$ e $Z$ essendo disponibili in abbondanza. Quanti spettacoli diversi può realizzare in queste condizioni, in funzione di $M$ e $N$? (Per fortuna, il collega ha deciso di lasciarla in pace questa volta.)
+>
+> 5. Emmy si accorge che, se gli spettatori sono troppo lontani, non possono distinguere due spettacoli che differiscono per una quantità d’acqua abbastanza piccola. Più precisamente, dato un $\varepsilon > 0$ fissato, si dice che Emmy realizza lo spettacolo $(x_1, \ldots, x_N)$ in apparenza quando la quantità d’acqua $(y_1, \ldots, y_N)$ che esce effettivamente dai tubi verifica $|x_i - y_i| \leqslant \varepsilon$ per ogni $i \in \{1, \ldots, N\}$. Si suppone sempre che Emmy faccia entrare tutta l’acqua nel tubo $1$.
+>
+> a) In funzione di $\varepsilon > 0$ e di $N$, quali spettacoli Emmy può realizzare in apparenza, se può scegliere $H$ come vuole?
+>
+> b) Riprendere il punto a) se si fissa anche $H$.
+>
+> 6. Il collega di Emmy è tornato per infastidirla. Anche questa volta prevede di mescolare le entrate appena prima dello spettacolo, ma ora Emmy dispone di tubi nuovi. Più precisamente, dispone di tubi a $Y$ a sinistra, detti di tipo $\mathcal{Y}$ (rispettivamente a destra, detti di tipo $\reflectbox{$\mathcal{Y}$}$), che raccolgono l’acqua che entra in posizione $K$ e $K + 1$ per farla uscire interamente in $K$ (rispettivamente in $K + 1$). Un’illustrazione è nella figura 4. Quanti spettacoli Emmy può realizzare (in modo esatto) in queste condizioni, in funzione di $N$ e $H$?
+>
+> Figura 4. Porzioni di tubature con tubi $\mathcal{Y}$ e $\reflectbox{$\mathcal{Y}$}$.
+>
+> 7. Proporre e studiare altre piste di ricerca.
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]]
-**Metodo:** [[method_conteggio|Conteggio combinatorio]], [[method_invarianti|Invarianti / monovarianti]], [[method_ricorsione|Ricorsione]]
-**Abilita:** [[skill_modellizzazione|Modellizzazione / traduzione del testo]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_conteggio_sistematico|Conteggio sistematico]]
+**Metodo:** [[method_conteggio|Conteggio]], [[method_invarianti|Invarianti]], [[method_ricorsione|Ricorsione]]
+**Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_conteggio_sistematico|Conteggio sistematico]]
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Algebra e Analisi]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1lHouVzMpsDZ0eOZtTQ2RMXik8VTIniH-/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -280,7 +360,7 @@ level: TFJM²
 
 > Problem 2 - Funny toboggans.
 > 
-> In his aquatic free time, the director entrusted engineer Emmy with the construction of a new pipework of toboggans of height $H \in \mathbb{N}$ meters. At the top there are $N \ge 2$ entries aligned and numbered from $1$ to $N$, and at the bottom there will be $N$ outputs aligned and numbered from $1$ to $N$. For each meter, Emmy has at her disposal the following pipes:
+> In an aquatic leisure centre, the management entrusted the engineer Emmy with the construction of a tall pipework of toboggans of height $H \in \mathbb{N}$ meters. At the top there are $N \ge 2$ entries aligned and numbered from $1$ to $N$, and at the bottom there will be $N$ outputs aligned and numbered from $1$ to $N$. For each meter, Emmy has at her disposal the following pipes:
 > 
 > - the straight toboggans, called pipes of type $I$: such a pipe drains the water from input $K$ and re-drains it at output $K$;
 > - pairs of neighboring toboggans that cross without meeting and exchange their outputs, called a pair of pipes of type $Z$: such a pipe takes the water in position $K$ and that in position $K + 1$, and re-drains the water of position $K$ into position $K + 1$ and the water of position $K + 1$ into position $K$;
@@ -298,7 +378,11 @@ level: TFJM²
 > 
 > 4. Emmy chooses to let all the water enter only at input $1$. We call spectacle the list of quantities of water $(x_1, \ldots, x_N)$ that come out of each output. For example, the spectacle corresponding to Figure 3 is $\left(\frac{3}{8}, \frac{3}{16}, \frac{3}{16}, \frac{1}{8}, \frac{1}{8}\right)$. a) As a function of $N$ or $H$, how many different spectacles can Emmy realize? b) Emmy realizes a spectacle she finds very pretty, and decides to mix the entries (the water can enter from whichever input we want), after the construction of the pipework; is it possible to reconstruct a pipework realizing this spectacle, in function of $N$ and $H$?
 > 
-> 5. Emmy notices that, if the spectators are too far from the toboggans, they cannot distinguish the different pipes. She would like to know whether a spectacle is realizable when, from afar, it appears the same: we say a spectacle $(y_1, \ldots, y_N)$ effectively coming out of the toboggans verifies $|x_i - y_i| \le \varepsilon$ for all $i \in \{1, \ldots, N\}$. We always suppose Emmy makes the water enter at input $1$. a) Fix $\varepsilon > 0$ and $N$: how many spectacles can Emmy realize in appearance? b) Same question.
+> 5. Emmy notices that, if the spectators are placed too far away, they cannot tell apart two spectacles that differ by a sufficiently small quantity of water. More precisely, given a fixed $\varepsilon > 0$, one says that Emmy realizes the spectacle $(x_1, \ldots, x_N)$ in appearance when the quantity of water $(y_1, \ldots, y_N)$ that actually comes out of the pipes satisfies $|x_i - y_i| \leqslant \varepsilon$ for every $i \in \{1, \ldots, N\}$. One still assumes that Emmy sends all the water into pipe $1$.
+>
+> a) As a function of $\varepsilon > 0$ and $N$, which spectacles can Emmy realize in appearance, if she may choose $H$ as she wishes?
+>
+> b) Answer a) again if $H$ is also fixed.
 > 
 > 6. Emmy's colleague also wants to realize the show; here again she foresees mixing the entries before the show, but the entries can be partly blocked. She has toboggans of type $Y$ to the left (denoted $\mathcal{Y}$) and to the right (denoted $\mathcal{Y}$), respectively blocking entry $K$ or entry $K + 1$ (see Figure 4, portions of pipework with the pipes $\mathcal{Y}$ and $\mathcal{Y}$). How many spectacles can Emmy realize (exactly) as a function of $N$ and $H$?
 > 
@@ -533,62 +617,37 @@ level: TFJM²
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Le larghezza delle ali delle farfalle si trasformano dimezzando o scalare (selezione media/massimale, duplicazione di ramificazione); studiare se le dimensioni rimangono limitate o crescono, e dedurre la legge di scalazione casuale.*
+*Le aperture alari delle farfalle cambiano dimezzandosi o riscalandosi; si studia se le taglie restano limitate, e se si può ritrovare una legge di scala aleatoria.*
 
-> Il problema 4 - Trasformazione delle farfalle.
-> 
-> Per i diversi tornei del TFJM2, il comitato organizzativo nazionale decide di allevare le farfalle $N$. All'origine, il numero di farfalla $i$ ha una larghezza delle ali pari a $x_i$ centimetri. Ogni giorno, alcune farfalle subiscono una trasformazione che modifica la loro larghezza delle ali.
-> 
-> 1. Solo in questa domanda, supponiamo di avere farfalle $2$ di larghezza iniziale $1$ cm. a) Ogni giorno, una delle due farfalle di larghezza massima ha la sua larghezza divisoria per due. Quanto tempo ci vorrà affinché entrambe le farfalle abbiano una larghezza delle ali strettamente inferiore a $0.5$ cm? E per $0.1$ cm? b) Supponiamo che $N$ sia strano. Cosa succede se la trasformazione divide per due la larghezza delle ali di una delle farfalle di larghezza media?
-> 
-> 2. Supponiamo che $N$ sia strano. D'ora in poi, supponiamo che le due trasformazioni si alternino: - La prima trasformazione si applica a una delle farfalle con l'ala media, che perde la metà della sua ala. - La seconda trasformazione si applica a una delle farfalle con l'apertura media delle ali, che ottiene la metà della sua apertura. È vero che, per tutti $M \in \mathbb{R}$, una delle farfalle supererà alla fine la dimensione $M$?
-> 
-> 3. Ripetere la domanda precedente, in cui la seconda trasformazione moltiplica invece l'espansione delle ali della farfalla di $2$.
-> 
-> D'ora in poi facciamo l'ipotesi che tutte le farfalle si trasformino contemporaneamente.
-> 
-> 4. Ogni giorno, ogni farfalla si trasforma in due farfalla: la prima eredita $80\%$ della larghezza delle ali del genitore e la seconda $125\%$. Sia $x \in \mathbb{R}_+$. Calcolare la percentuale di farfalle con larghezza delle ali superiore a $x$ il giorno $n$.
-> 
-> 5. Ogni giorno, ogni farfalla si trasforma in due farfalla. La prima eredita $80\%$ della larghezza delle ali del genitore e la seconda $125\%$ della larghezza delle ali del nonno. Dato che non c'è nonno alla prima trasformazione, supponiamo che il nonno abbia la stessa larghezza delle ali del genitore. Sia $x \in \mathbb{R}_+$. Qual è la percentuale di farfalle con una larghezza delle ali rigorosamente superiore a $x$ il giorno $n$? (Si può iniziare esaminando i casi particolari di $x$.)
-> 
-> 6. Ogni giorno, ogni farfalla si trasforma in due farfalla. La percentuale di evoluzione della larghezza delle ali delle nuove farfalle rispetto ai loro genitori è tracciata a caso seguendo una legge di probabilità fissa discreta. Si può recuperare questa legge di probabilità osservando l'evoluzione delle farfalle abbastanza a lungo?
-> 
-> 7. Proporre e studiare altre linee di ricerca.
-
-![[src_tfjm_2025__Q04.png]]
-
-**Topic:** [[topic_algebra|Algebra]], [[topic_probabilita|Probabilita e statistica]], [[topic_disuguaglianze|Disuguaglianze]]
-**Metodo:** [[method_ricorsione|Ricorsione]], [[method_disuguaglianze|Disuguaglianze classiche]], [[method_estremalita|Principio di estremalita]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_stima|Stima e approssimazione]], [[skill_modellizzazione|Modellizzazione / traduzione del testo]]
-**Area:** [[Algebra e Analisi]], [[Combinatoria, Logica e Probabilita]]
-
-
-<div class="qlang-split" data-lang="en"></div>
-
-
-*Butterfly wingspans transform by halving or scaling (median/maximal selection, branching duplication); study whether sizes stay bounded or grow, and inferring the random scaling law.*
-
-> Problem 4 - Transformation of butterflies.
-> 
-> For the different tournaments of TFJM2, the national organizing committee decides to raise $N$ butterflies. At the origin, butterfly number $i$ has a wingspan equal to $x_i$ centimeters. Each day, certain butterflies undergo a transformation that modifies their wingspan.
-> 
-> 1. In this question only, suppose we have $2$ butterflies of initial wingspan $1$ cm. a) Each day, one of the two butterflies of maximal wingspan has its wingspan divided by two. How much time will it take for both butterflies to have a wingspan strictly inferior to $0.5$ cm? And for $0.1$ cm? b) Suppose $N$ is odd. What happens if the transformation divides by two the wingspan of one of the butterflies of median wingspan?
-> 
-> 2. Suppose $N$ is odd. From now on, suppose the two transformations alternate: - The first transformation applies to one of the butterflies having the median wingspan, which loses half of its wingspan. - The second transformation applies to one of the butterflies having the median wingspan, which gains half of its wingspan. Is it true that, for all $M \in \mathbb{R}$, one of the butterflies will eventually surpass the size $M$?
-> 
-> 3. Repeat the previous question where the second transformation instead multiplies the wingspan of the butterfly by $2$.
-> 
-> From now on we make the hypothesis that all the butterflies transform at the same time.
-> 
-> 4. Each day, each butterfly transforms into two butterflies: the first inherits $80\%$ of the wingspan of the parent, and the second $125\%$. Let $x \in \mathbb{R}_+$. Estimate the proportion of butterflies having a wingspan superior to $x$ on the $n$-th day.
-> 
-> 5. Each day, each butterfly transforms into two butterflies. The first inherits $80\%$ of the wingspan of the parent, and the second $125\%$ of the wingspan of the grandparent. Since there is no grandparent at the first transformation, suppose the grandparent has the same wingspan as the parent. Let $x \in \mathbb{R}_+$. What is the proportion of butterflies having a wingspan strictly superior to $x$ on the $n$-th day? (One may begin by looking at particular cases of $x$.)
-> 
-> 6. Each day, each butterfly transforms into two butterflies. The percentage of evolution of the wingspan of the new butterflies relative to their parents is drawn at random following a fixed discrete probability law. Can one recover this probability law by observing the evolution of the butterflies long enough?
-> 
-> 7. Propose and study other lines of research.
-
-![[src_tfjm_2025__Q04.png]]
+> 4. Trasformazione di farfalle
+>
+> Per abbellire i vari tornei del TFJM$^2$, il comitato nazionale di organizzazione decide di allevare $N$ farfalle. All’inizio, la farfalla numero $i$ ha apertura alare $x_i$ centimetri. Ogni giorno, alcune farfalle subiscono una trasformazione che modifica la loro apertura.
+>
+> 1. Solo in questa domanda, si suppone che tutte le farfalle abbiano apertura iniziale di $1$ cm.
+>
+> a) Ogni giorno, una delle farfalle di apertura massima vede la propria apertura divisa per due. Quanto tempo ci vorrà perché tutte le farfalle abbiano apertura strettamente inferiore a $0{,}5$ cm? E a $0{,}1$ cm?
+>
+> b) Si supponga che $N$ sia dispari. Che cosa succede se la trasformazione divide per due l’apertura di una delle farfalle di apertura mediana?
+>
+> 2. Si supponga che $N$ sia dispari. D’ora in poi le trasformazioni si alternano:
+>
+> — La prima trasformazione si applica a una delle farfalle di apertura mediana, che perde allora la metà della propria apertura.
+>
+> — La seconda trasformazione si applica a una delle farfalle di apertura mediana, che guadagna allora la metà della propria apertura.
+>
+> È vero che, per ogni $M \in \mathbb{R}$, una delle farfalle finisce per superare la taglia $M$?
+>
+> 3. Riprendere la domanda precedente se la seconda trasformazione moltiplica l’apertura per $2$ al posto di quel guadagno.
+>
+> Si fa ora l’ipotesi che tutte le farfalle si trasformino nello stesso momento.
+>
+> 4. Ogni giorno, ogni farfalla si trasforma in due farfalle: la prima eredita l’$80\%$ dell’apertura del genitore, e la seconda il $125\%$. Sia $x \in \mathbb{R}_+$. Stimare la proporzione di farfalle con apertura superiore a $x$ il giorno $n$.
+>
+> 5. Ogni giorno, ogni farfalla si trasforma in due farfalle, il che aumenta. La prima eredita l’$80\%$ dell’apertura del genitore, e la seconda il $125\%$ dell’apertura del nonno. Poiché alla prima trasformazione non c’è un nonno, si suppone che il nonno abbia la stessa apertura del genitore. Sia $x \in \mathbb{R}_+$. Qual è la proporzione di farfalle con apertura strettamente superiore a $x$ il giorno $n$? (Si può cominciare da valori particolari di $x$.)
+>
+> 6. Ogni giorno, ogni farfalla si trasforma in due farfalle. La percentuale di variazione dell’apertura delle nuove farfalle rispetto ai genitori è estratta a caso secondo una legge di probabilità discreta fissata. Si può ritrovare questa legge osservando le farfalle abbastanza a lungo?
+>
+> 7. Proporre e studiare altre piste di ricerca.
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_probabilita|Probabilità]], [[topic_disuguaglianze|Disuguaglianze]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_disuguaglianze|Disuguaglianze]], [[method_estremalita|Estremalità]]
@@ -596,7 +655,47 @@ level: TFJM²
 **Area:** [[Algebra e Analisi]], [[Combinatoria, Logica e Probabilita]]
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1lHouVzMpsDZ0eOZtTQ2RMXik8VTIniH-/view)
 
-> [!warning] Estratto/tradotto da verificare con la fonte.
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Butterfly wingspans change by halving or by scaling; study whether the sizes stay bounded, and whether a random scaling law can be recovered.*
+
+> 4. Transformation of butterflies
+>
+> To embellish the various TFJM$^2$ tournaments, the national organising committee decides to breed $N$ butterflies. At the start, butterfly number $i$ has wingspan $x_i$ centimetres. Each day, some butterflies undergo a transformation that changes their wingspan.
+>
+> 1. In this question only, suppose that all the butterflies have an initial wingspan of $1$ cm.
+>
+> a) Each day, one of the butterflies of maximal wingspan has its wingspan divided by two. How long will it take until all the butterflies have wingspan strictly less than $0.5$ cm? And until $0.1$ cm?
+>
+> b) Suppose that $N$ is odd. What happens if the transformation divides by two the wingspan of one of the butterflies of median wingspan?
+>
+> 2. Suppose that $N$ is odd. From now on the transformations alternate:
+>
+> — The first transformation applies to one of the butterflies of median wingspan, which then loses half its wingspan.
+>
+> — The second transformation applies to one of the butterflies of median wingspan, which then gains half its wingspan.
+>
+> Is it true that, for every $M \in \mathbb{R}$, one of the butterflies eventually exceeds size $M$?
+>
+> 3. Answer the previous question again if the second transformation multiplies the wingspan by $2$ instead.
+>
+> One now assumes that all the butterflies transform at the same time.
+>
+> 4. Each day, each butterfly turns into two butterflies: the first inherits $80\%$ of the parent’s wingspan, and the second $125\%$. Let $x \in \mathbb{R}_+$. Estimate the proportion of butterflies with wingspan greater than $x$ on the $n$-th day.
+>
+> 5. Each day, each butterfly turns into two butterflies, which increases. The first inherits $80\%$ of its parent’s wingspan, and the second $125\%$ of its grandparent’s wingspan. Since there is no grandparent at the first transformation, one assumes that the grandparent has the same wingspan as the parent. Let $x \in \mathbb{R}_+$. What is the proportion of butterflies with wingspan strictly greater than $x$ on the $n$-th day? (One may begin with particular values of $x$.)
+>
+> 6. Each day, each butterfly turns into two butterflies. The percentage change in the wingspan of the new butterflies, relative to their parents, is drawn at random according to a fixed discrete probability law. Can one recover this probability law by watching the butterflies long enough?
+>
+> 7. Propose and study other lines of research.
+
+**Topic:** [[topic_algebra|Algebra]], [[topic_probabilita|Probability]], [[topic_disuguaglianze|Inequalities]]
+**Metodo:** [[method_ricorsione|Recursion]], [[method_disuguaglianze|Inequalities]], [[method_estremalita|Extremality]]
+**Abilita:** [[skill_manipolazione_algebrica|Algebraic manipulation]], [[skill_stima|Estimation]], [[skill_modellizzazione|Modelling]]
+**Area:** [[Algebra e Analisi]], [[Combinatoria, Logica e Probabilita]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1lHouVzMpsDZ0eOZtTQ2RMXik8VTIniH-/view)
 
 
 

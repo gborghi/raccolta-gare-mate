@@ -197,7 +197,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*One-player 2048-style game on a 3 × 3 board; minimum and maximum final sum.*
+*Nesse problema vamos estudar um jogo para um jogador.*
 
 > Nesse problema vamos estudar um jogo para um jogador. Nesse jogo há um tabuleiro $3\times3$ inicialmente vazio e cada turno é composto por duas ou três etapas, com exceção do último turno, que só tem uma etapa. Antes do último turno, as duas primeiras sempre acontecem e a terceira depende dos números no tabuleiro. As etapas são descritas a seguir.
 >

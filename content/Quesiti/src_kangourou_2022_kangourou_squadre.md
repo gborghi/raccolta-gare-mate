@@ -461,13 +461,8 @@ level: squadre
 \end{document}
 ```
 
-> L’angolo 
-> Nel triangolo ABC in figura il lato AB è più lungo di ciascuno 
-> degli altri due. M e N sono due punti sul lato AB tali che AN sia 
-> lungo quanto AC e BM sia lungo quanto BC. L’angolo 
-> 	 
->  misura 40 gradi. Quanti gradi misura l’angolo 
-> ?
+> L’angolo
+> Nel triangolo ABC in figura il lato AB è più lungo di ciascuno degli altri due. M e N sono due punti sul lato AB tali che AN sia lungo quanto AC e BM sia lungo quanto BC. L’angolo $\widehat{MCN}$ misura 40 gradi. Quanti gradi misura l’angolo $\widehat{ACB}$?
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
@@ -479,17 +474,12 @@ level: squadre
 <div class="qlang-split" data-lang="en"></div>
 
 
-*How many degrees does the angle measure?*
+*Degrees in angle ACB, given that angle MCN measures 40 degrees*
 
 ![[src_kangourou_2022_kangourou_squadre__prob11.png]]
 
 > The angle
->
-> In the triangle ABC in the picture the side AB is longer than each of the other two. M and N are two points on the side AB such that AN is as long as AC and BM is as long as BC. The angle Nel triangolo ABC in figura il lato AB è più lungo di ciascuno 
-> degli altri due. M e N sono due punti sul lato AB tali che AN sia 
-> lungo quanto AC e BM sia lungo quanto BC. L’angolo 
-> 	 
->  measures 40 degrees. How many degrees does the angle  measure?
+> In the triangle ABC in the picture the side AB is longer than each of the other two. M and N are two points on the side AB such that AN is as long as AC and BM is as long as BC. The angle $\widehat{MCN}$ measures 40 degrees. How many degrees does the angle $\widehat{ACB}$ measure?
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]], [[skill_riconoscimento_pattern|Pattern recognition]]

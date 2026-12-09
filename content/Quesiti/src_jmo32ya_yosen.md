@@ -363,8 +363,8 @@ level: JMO Yosen
 *Massimo intero non negativo m tale che 5^m divide S; è dato che S è diverso da zero*
 
 > Per ogni intero positivo $n$, si definisca
-> $$f(n) = \begin{cases} n^{100} & \text{if the sum of the digits of } n \text{ is even,} \\ -n^{100} & \text{if the sum of the digits of } n \text{ is odd.} \end{cases}$$
-> . Sia $S = f(1) + f(2) + \cdots + f(10^{100} - 1)$. Trovare il massimo intero non negativo $m$ tale che $5^m$ divide $S$ (è dato che $S \ne 0$).
+> $$f(n) = \begin{cases} n^{100} & \text{se la somma delle cifre di } n \text{ è pari,} \\ -n^{100} & \text{se la somma delle cifre di } n \text{ è dispari.} \end{cases}$$
+> Sia $S = f(1) + f(2) + \cdots + f(10^{100} - 1)$. Trovare il massimo intero non negativo $m$ tale che $5^m$ divide $S$ (è dato che $S \ne 0$).
 
 **Argomento:** [[topic_aritmetica|Aritmetica / Teoria dei numeri]], [[topic_algebra|Algebra]]
 

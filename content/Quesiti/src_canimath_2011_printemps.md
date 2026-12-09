@@ -15,7 +15,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Circumscribed circle intersections and hexagon area ratio*
+*Triangle acutangle, centre du cercle circonscrit : l'hexagone AC'BA'CB' a une aire double de celle de ABC*
 
 > Soit $ABC$ un triangle ayant trois angles aigus, et soit $O$ le centre de son cercle circonscrit $\Gamma$. Les droites $(AO)$, $(BO)$, $(CO)$ rencontrent $\Gamma$ une seconde fois en $A'$, $B'$, $C'$ respectivement. Démontrer que l'aire de l'hexagone $AC'BA'CB'$ est deux fois plus grande que l'aire du triangle $ABC$.
 

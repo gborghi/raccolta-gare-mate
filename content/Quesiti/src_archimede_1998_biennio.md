@@ -758,7 +758,7 @@ level: biennio
 
 > Which of the following numbers ends with the greatest number of zeros?
 >
-> - **(A)** 22 · 33 · 55
+> - **(A)** $2^2$ · 33 · $5^5$
 > - **(B)** $2^3$ · 35 · $5^2$
 > - **(C)** $2^5$ · 53 · $3^2$
 > - **(D)** $4^4$ · 56 · $6^4$

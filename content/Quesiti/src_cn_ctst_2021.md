@@ -639,14 +639,14 @@ level: China National Team Selection Test
 > Dato l'intero $n \ge 2$, si determini il minimo intero positivo $m$ tale che esistano $n^2$ numeri reali positivi distinti $x_{i,j}$ ($1 \le i, j \le n$) che soddisfino le seguenti condizioni:
 > \begin{enumerate}
 > \item[(1)] Per ogni $i$, $j$:
-> $$x_{i,j} = \max\{x_{i,1}, x_{i,2}, \ldots, x_{i,j}\} \quad \text{or} \quad x_{i,j} = \max\{x_{1,j}, x_{2,j}, \ldots, x_{i,j}\};$$
+> $$x_{i,j} = \max\{x_{i,1}, x_{i,2}, \ldots, x_{i,j}\} \quad \text{o} \quad x_{i,j} = \max\{x_{1,j}, x_{2,j}, \ldots, x_{i,j}\};$$
 > \item[(2)] Per ogni $i$, esistono al più $m$ indici $k$ con $x_{i,k} = \max\{x_{i,1}, x_{i,2}, \ldots, x_{i,k}\}$; \item[(3)] Per ogni $j$, esistono al più $m$ indici $k$ con $x_{k,j} = \max\{x_{1,j}, x_{2,j}, \ldots, x_{k,j}\}$.
 > \end{enumerate}
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
-**Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]], [[method_conteggio|Conteggio]]
-**Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_casework_accurato|Casework accurato]]
+**Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Analisi per casi]], [[method_conteggio|Conteggio]]
+**Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_casework_accurato|Analisi accurata per casi]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
 
 

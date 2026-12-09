@@ -135,7 +135,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count Camila's marked cells in 4x4 Minesweeper-style board*
+*Após marcar algumas casas, Camila passou para Lara o seguinte tabuleiro: $$\begin{array}{|c|c|c|c|}\hline 1 & 2 & 1 & 1 \\ \hline 0 & 2 & 1 & 2 \\ \hline 2 & 3 & 3 &…*
 
 > Camila e Lara estão disputando o seguinte jogo num tabuleiro $4 \times 4$: Camila marca algumas casas do tabuleiro e informa à Lara o número de casas marcadas na vizinhança de cada casa do tabuleiro. Neste jogo, duas casas distintas são consideradas vizinhas se possuem um lado ou um canto (vértice) em comum. Lara deve descobrir quais casas foram marcadas por Camila. Após marcar algumas casas, Camila passou para Lara o seguinte tabuleiro:
 >
@@ -265,7 +265,7 @@ $$\begin{array}{|c|c|c|c|}\hline 1 & 2 & 1 & 1 \\ \hline 0 & 2 & 1 & 2 \\ \hline
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Estimate order of magnitude of Earth's volume in cubic meters*
+*Obs.: Nesta questão você pode querer utilizar a fórmula do volume $V$ da esfera, $$V = \frac{4}{3}\pi R^3,$$ onde $R$ é o raio da esfera.*
 
 > A Revolução Francesa, em 1789, trouxe muitas mudanças na humanidade. Em 1791, após a Revolução Francesa, a Academia Francesa de Ciências propôs um novo sistema de medidas. Esse sistema era baseado numa medida “natural” de comprimento, chamada metro, que foi definida como um décimo de milionésimo da distância do Pólo Norte ao Equador, medida em torno da circunferência do meridiano que passa por Paris. Tal sistema foi efetivamente adotado em 1795. A definição atual do metro é diferente mas o valor é aproximadamente o mesmo.
 >
@@ -339,7 +339,7 @@ $$V = \frac{4}{3}\pi R^3,$$
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Evaluate infinite sum of Fibonacci numbers divided by powers of 2*
+*Quanto vale a soma infinita $$\frac{1}{2} + \frac{1}{4} + \frac{2}{8} + \frac{3}{16} + \frac{5}{32} + \frac{8}{64} + \frac{13}{128} + \frac{21}{256} + \frac{34}{512}…*
 
 > Na seqüência de Fibonacci $1, 1, 2, 3, 5, 8, 13, 21, 34, 55, \ldots$, cada termo, a partir do terceiro, é igual à soma dos dois termos anteriores.
 >
@@ -415,7 +415,7 @@ $$S = \frac{1}{2} + \frac{1}{4} + \frac{2}{8} + \frac{3}{16} + \frac{5}{32} + \f
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find equation of y=x^2-5x+9 after 180-degree rotation about origin*
+*Qual é a equação da nova curva obtida?*
 
 > O gráfico de $y = x^2 - 5x + 9$ é rodado $180^\circ$ em torno da origem. Qual é a equação da nova curva obtida?
 >
@@ -1179,7 +1179,7 @@ $$f(x;\, x) = x, \quad f(x;\, y) = f(y;\, x), \quad (x + y)\,f(x;\, y) = (2x + y
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Determine a velocidade do trem, sabendo que Augusto e Eduardo mal conseguem escapar da ponte.*
+*O valor de $x$ é:*
 
 > Dois amigos, Augusto e Eduardo, atravessavam uma ponte onde passava uma linha férrea. Quando tinham percorrido dois quintos da ponte, ouviram o barulho de um trem que se aproximava por trás deles. Apavorados, começaram a correr, cada um para o seu lado. Tiveram sorte: Augusto, que tinha voltado, conseguiu sair da ponte no exato instante em que o trem nela ia entrar. Por sua vez, Eduardo, que continuou para a frente, conseguiu sair da ponte no instante em que o trem também ia fazê-lo. Refeitos do susto, quando se encontraram, comentaram que isto só foi possível porque correram a $15\,\text{km/h}$ e o trem estava a $x\,\text{km/h}$. O valor de $x$ é:
 >
@@ -1383,7 +1383,7 @@ $$\frac{3^{2001} + 2^{2001}}{3^{2000} + 2^{2000}}$$
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count true statements about triangle T and derived triangles T' and sqrt(T)*
+*Seja $T=(a,b,c)$ tal que existe um triângulo $ABC$ cujas medidas dos lados sejam $BC=a$, $CA=b$ e $AB=c$ satisfazendo $c\geq b\geq a>0$ e $a+b>c$.*
 
 > Seja $T=(a,b,c)$ tal que existe um triângulo $ABC$ cujas medidas dos lados sejam $BC=a$, $CA=b$ e $AB=c$ satisfazendo $c\geq b\geq a>0$ e $a+b>c$. Definimos $T^{2}=(a^{2},b^{2},c^{2})$ e $\sqrt{T}=(\sqrt{a},\sqrt{b},\sqrt{c})$ como sendo, respectivamente, o quadrado e a raiz quadrada do "triângulo" $T$. Considere então as afirmativas:
 >
@@ -1460,7 +1460,7 @@ $$\frac{3^{2001} + 2^{2001}}{3^{2000} + 2^{2000}}$$
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Max number after 2003 operations: replace digit by its square or double (choose max)*
+*Qual é o maior número que pode ser obtido após efetuarmos $2003$ alterações?*
 
 > Em um quadro negro escreve-se o número $1$. As únicas alterações permitidas são substituí-lo pelo seu dobro ou pelo seu quadrado. Qual é o maior número que pode ser obtido após efetuarmos $2003$ alterações?
 >
@@ -1582,7 +1582,7 @@ $$\frac{3^{2001} + 2^{2001}}{3^{2000} + 2^{2000}}$$
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Determine o ângulo DAE no triângulo ABC, com AB=20, AC=21, BC=29 e D, E em BC.*
+*A medida do ângulo $\widehat{DAE}$, em graus, é igual a:*
 
 > No triângulo $ABC$, $AB = 20$, $AC = 21$ e $BC = 29$. Os pontos $D$ e $E$ sobre o lado $BC$ são tais que $BD = 8$ e $EC = 9$. A medida do ângulo $\widehat{DAE}$, em graus, é igual a:
 >

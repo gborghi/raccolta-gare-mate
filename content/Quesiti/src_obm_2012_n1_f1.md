@@ -68,7 +68,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Compute $0.1^2 + 0.2^2$*
+*Podemos afirmar que $0{,}1^{2}+0{,}2^{2}$ é igual a*
 
 > Podemos afirmar que $0{,}1^{2}+0{,}2^{2}$ é igual a
 >
@@ -171,7 +171,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Perimeter of hexagon cut into triangle, two rectangles, parallelogram*
+*Carla recortou o hexágono representado ao lado nas quatro partes abaixo: um triângulo, dois retângulos e um paralelogramo. As medidas dessas figuras são dadas em centímetros. Qual é o perímetro do hexágono?*
 
 > Carla recortou o hexágono representado ao lado nas quatro partes abaixo: um triângulo, dois retângulos e um paralelogramo. As medidas dessas figuras são dadas em centímetros. Qual é o perímetro do hexágono? Nota: perímetro de uma figura é a medida do comprimento da linha que contorna a figura.
 >
@@ -275,7 +275,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum boxes of 20 pills to last a full year (Mon/Wed/Fri dosage)*
+*Ricardo toma um comprimido às segundas, quartas e sextas-feiras, toda semana. O comprimido é vendido em caixas de 20 unidades cada. Pelo menos quantas caixas desse remédio ele deverá comprar num ano?*
 
 > Ricardo toma um comprimido às segundas, quartas e sextas-feiras, toda semana. O comprimido é vendido em caixas de 20 unidades cada. Pelo menos quantas caixas desse remédio ele deverá comprar num ano?
 >
@@ -796,7 +796,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Min sum of attractive numbers (1,3,13,31) to express 2012*
+*Para Mariazinha, existem somente quatro números que ela considera atraentes: 1, 3, 13 e 31. Qualquer outro número será quase atraente somente se puder ser expresso como soma de pelo menos um de cada um dos…*
 
 > Para Mariazinha, existem somente quatro números que ela considera atraentes: 1, 3, 13 e 31. Qualquer outro número será quase atraente somente se puder ser expresso como soma de pelo menos um de cada um dos quatro números atraentes. Por exemplo, $1 + 3 + 3 + 3 + 13 + 31 = 54$ é quase atraente. No mínimo, quantos números atraentes devem ser somados para mostrarmos que 2012 é um número quase atraente?
 >
@@ -1069,7 +1069,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest central circle value when four 3-circle segments have equal sums*
+*Na figura, cada um dos 4 segmentos contém três círculos. Os círculos devem ser numerados de 1 a 9, de modo que a soma dos números nos três círculos de cada segmento seja igual para todos os segmentos. Qual é o…*
 
 > Na figura, cada um dos 4 segmentos contém três círculos. Os círculos devem ser numerados de 1 a 9, de modo que a soma dos números nos três círculos de cada segmento seja igual para todos os segmentos. Qual é o menor número que pode ser escrito no círculo cinza?
 >

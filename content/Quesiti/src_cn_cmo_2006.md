@@ -98,12 +98,12 @@ level: China Mathematical Olympiad
 *Dimostrare che una delle due equazioni diofantinee ammette una soluzione dispari*
 
 > Supponiamo che gli interi positivi $m$, $n$, $k$ soddisfino $mn = k^2 + k + 3$. Dimostrare che almeno una delle seguenti equazioni diofantine
-> $$x^2 + 11y^2 = 4m \quad \text{and} \quad x^2 + 11y^2 = 4n$$
+> $$x^2 + 11y^2 = 4m \quad \text{e} \quad x^2 + 11y^2 = 4n$$
 > ammette una soluzione $(x_0, y_0)$ tale che $x_0$, $y_0$ siano numeri dispari.
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
-**Metodo:** [[method_congruenze|Congruenze]], [[method_casework|Casework]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
+**Metodo:** [[method_congruenze|Congruenze]], [[method_casework|Analisi per casi]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
 **Area:** [[Aritmetica e Teoria dei Numeri]]
 

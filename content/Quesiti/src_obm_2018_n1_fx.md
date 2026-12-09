@@ -222,7 +222,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ball-passing game among four players; how many throws after n passes return to Ana*
+*Ana, Bruno, Célia e Dirce estão num parque e resolvem brincar com uma bola.*
 
 > Ana, Bruno, Célia e Dirce estão num parque e resolvem brincar com uma bola. Cada criança que recebe a bola deve passá-la para outra criança. De quantas maneiras diferentes Ana pode ser a primeira a jogar a bola e a bola voltar para ela após:
 >

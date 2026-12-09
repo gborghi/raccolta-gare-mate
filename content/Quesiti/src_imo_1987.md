@@ -118,7 +118,7 @@ level: IMO
 
 > Siano x1, x2, . . . , xn numeri reali tali che x2
 > 1 + x2 2 + · · + x2 n = 1. Dimostrare che per ogni intero k ≥ 2 esistono interi a1, a2, . . . , an, non tutti nulli, tali che
-> |ai| ≤k −1 for all i and
+> |ai| ≤k −1 per ogni i, e
 > |a1x1 + a1x2 + · · + anxn| ≤(k −1)√n
 > kn −1 .
 >

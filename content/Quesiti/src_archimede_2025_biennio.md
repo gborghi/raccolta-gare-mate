@@ -6,8 +6,6 @@ family: archimede
 year: '2025'
 level: biennio
 ---
-**Data della gara:** 27 novembre 2025
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2025_biennio"></div>
 
 

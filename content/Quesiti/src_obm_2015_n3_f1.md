@@ -447,7 +447,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count positive integers n dividing 2032 with remainder 17*
+*Existem quantos números inteiros positivos $n$ tais que ao dividir 2032 por $n$ temos resto 17?*
 
 > Existem quantos números inteiros positivos $n$ tais que ao dividir 2032 por $n$ temos resto 17?
 >
@@ -963,11 +963,11 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*How many digits does the smallest m have such that the digit-sum function f(m) equals 2015?*
+*Quante cifre ha il minimo m tale che la somma delle cifre f(m) vale 2015*
 
-> The floor function $\lfloor x \rfloor$ denotes the largest intero less than or equal to $x$. For example, $\lfloor 3.45 \rfloor = 3$ and $\lfloor 41 \rfloor = 41$. Si consideri la funzione $f$ defined on non-negative interi by $f(0) = 0$ and $$f(n) = f\!\left(\left\lfloor \frac{n}{10} \right\rfloor\right) + n - 10\left\lfloor \frac{n}{10} \right\rfloor$$ for all positive interi $n$. How many digits does the smallest positive intero $m$ with $f(m) = 2015$ have?
+> La parte intera $\lfloor x \rfloor$ indica il massimo intero minore o uguale a $x$. Per esempio, $\lfloor 3{,}45 \rfloor = 3$ e $\lfloor 41 \rfloor = 41$. Si consideri la funzione $f$, definita sugli interi non negativi, tale che $f(0) = 0$ e $$f(n) = f\!\left(\left\lfloor \frac{n}{10} \right\rfloor\right) + n - 10\left\lfloor \frac{n}{10} \right\rfloor.$$ Quante cifre ha il minimo intero positivo $m$ tale che $f(m) = 2015$?
 >
-> (A) 201 \quad (B) 202 \quad (C) 222 \quad (D) 223 \quad (E) 224
+> (A) $201$ \quad (B) $202$ \quad (C) $222$ \quad (D) $223$ \quad (E) $224$
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
@@ -1211,7 +1211,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest side of triangle formed by tangents through bisector–circumcircle intersections*
+*Menor lado do triângulo formado pelas tangentes que passam pelas interseções das bissetrizes com a circunferência circunscrita*
 
 > No triângulo $ABC$, $AB = 40$, $AC = 42$ e $BC = 58$. As bissetrizes internas de $\hat{A}$, $\hat{B}$ e $\hat{C}$ cortam novamente a circunferência circunscrita de $ABC$ em $K$, $L$ e $M$, respectivamente. As retas tangentes à circunferência circunscrita de $ABC$ que passam por $K$, $L$ e $M$ determinam um triângulo cujo menor lado é:
 >
@@ -1232,7 +1232,7 @@ level: OBM Nível 3
 
 > Nel triangolo $ABC$, $AB = 40$, $AC = 42$, $BC = 58$, le bisettrici degli angoli interni condotte da $A$, $B$, $C$ intersecano nuovamente la circonferenza circoscritta di $ABC$ rispettivamente nei punti $K$, $L$, $M$. Le rette tangenti alla circonferenza circoscritta nei punti $K$, $L$, $M$ formano un triangolo. Determinare il lato più piccolo di questo triangolo.
 >
-> (A) $\dfrac{280}{3}$ \quad (B) $58$ \quad (C) $145$ \quad (D) $\dfrac{145}{7}$ \quad (E) $\dfrac{2900}{17}$
+> (A) $\dfrac{290}{3}$ \quad (B) $58$ \quad (C) $145$ \quad (D) $\dfrac{145}{2}$ \quad (E) $\dfrac{2900}{17}$
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]
@@ -1248,7 +1248,7 @@ level: OBM Nível 3
 
 > In triangle $ABC$, $AB = 40$, $AC = 42$, $BC = 58$. The internal angle bisectors from $A$, $B$, $C$ meet the circumscribed circle of $ABC$ again at $K$, $L$, $M$, respectively. The lines tangent to the circumscribed circle at $K$, $L$, $M$ form a triangle. Determine the smallest side of this triangle.
 > 
-> (A) $\dfrac{280}{3}$ \quad (B) $58$ \quad (C) $145$ \quad (D) $\dfrac{145}{7}$ \quad (E) $\dfrac{2900}{17}$
+> (A) $\dfrac{290}{3}$ \quad (B) $58$ \quad (C) $145$ \quad (D) $\dfrac{145}{2}$ \quad (E) $\dfrac{2900}{17}$
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]
@@ -1264,7 +1264,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum x+y for positive integers satisfying a given rational equation*
+*Menor valor de x+y para inteiros positivos que satisfazem 1/2015 = 1/x - 1/y*
 
 > Os inteiros positivos $x$ e $y$ são tais que $$\frac{1}{2015} = \frac{1}{x} - \frac{1}{y}.$$ Qual é o menor valor possível para $x + y$?
 >
@@ -1281,11 +1281,11 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Minimum of x+y for positive integers satisfying a given rational equation*
+*Minimo di x+y per interi positivi che soddisfano 1/2015 = 1/x - 1/y*
 
-> The positive interi $x$ and $y$ satisfy $$\frac{1}{x} - \frac{1}{2015} = \frac{1}{y} - \frac{1}{x}.$$ What is the minimum possible value of $x + y$?
+> Gli interi positivi $x$ e $y$ soddisfano $$\frac{1}{2015} = \frac{1}{x} - \frac{1}{y}.$$ Qual è il minimo valore possibile di $x + y$?
 >
-> (A) 2015 \quad (B) 2016 \quad (C) 3264 \quad (D) 4836 \quad (E) 9672
+> (A) $2015$ \quad (B) $2016$ \quad (C) $3264$ \quad (D) $4836$ \quad (E) $9672$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_estremalita|Estremalità]]
@@ -1299,7 +1299,7 @@ level: OBM Nível 3
 
 *Minimum x+y for positive integers satisfying a given rational equation*
 
-> The positive integers $x$ and $y$ satisfy $$\frac{1}{x} - \frac{1}{2015} = \frac{1}{y} - \frac{1}{x}.$$ What is the minimum possible value of $x + y$?
+> The positive integers $x$ and $y$ satisfy $$\frac{1}{2015} = \frac{1}{x} - \frac{1}{y}.$$ What is the minimum possible value of $x + y$?
 > 
 > (A) 2015 \quad (B) 2016 \quad (C) 3264 \quad (D) 4836 \quad (E) 9672
 
@@ -1338,11 +1338,11 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Evaluate the sum of 1/[n²(n+1)²] using the identity for the Basel series.*
+*Somma di 1/[n²(n+1)²] a partire dall'identità della serie di Basilea*
 
-> Knowing that $$\sum_{n=1}^{\infty} \frac{1}{n^2} = \frac{1}{1^2} + \frac{1}{2^2} + \frac{1}{3^2} + \cdots = \frac{\pi^2}{6},$$ the value of $$\sum_{n=1}^{\infty} \frac{1}{n^2(n+1)^2} = \frac{1}{1^2 \cdot 2^2} + \frac{1}{2^2 \cdot 3^2} + \frac{1}{3^2 \cdot 4^2} + \cdots$$ is equal to:
+> Sapendo che $$\sum_{n\geq 1}\frac{1}{n^2}=\frac{1}{1^2}+\frac{1}{2^2}+\frac{1}{3^2}+\cdots=\frac{\pi^2}{6},$$ allora $$\sum_{n\geq 1}\frac{1}{n^2(n+1)^2}=\frac{1}{1^2\cdot 2^2}+\frac{1}{2^2\cdot 3^2}+\frac{1}{3^2\cdot 4^2}+\cdots$$ è uguale a:
 >
-> (A) $\dfrac{\pi^2}{6} - 1$ \quad (B) $\dfrac{\pi^2}{4}\!\left(\dfrac{\pi^2}{6} - 1\right)$ \quad (C) $\dfrac{\pi^2}{3} - 1$ \quad (D) $\dfrac{\pi^2}{3} + 1$ \quad (E) $\dfrac{\pi^2}{6} - 2$
+> (A) $\dfrac{\pi^2}{6}-1$ \quad (B) $\dfrac{\pi^2}{6}\left(\dfrac{\pi^2}{6}-1\right)$ \quad (C) $\dfrac{\pi^2}{3}-3$ \quad (D) $\dfrac{\pi^2}{3}+1$ \quad (E) $\dfrac{\pi^4}{9}-2$
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_telescoping|Telescoping]]
@@ -1358,7 +1358,7 @@ level: OBM Nível 3
 
 > Knowing that $$\sum_{n=1}^{\infty} \frac{1}{n^2} = \frac{1}{1^2} + \frac{1}{2^2} + \frac{1}{3^2} + \cdots = \frac{\pi^2}{6},$$ the value of $$\sum_{n=1}^{\infty} \frac{1}{n^2(n+1)^2} = \frac{1}{1^2 \cdot 2^2} + \frac{1}{2^2 \cdot 3^2} + \frac{1}{3^2 \cdot 4^2} + \cdots$$ is equal to:
 > 
-> (A) $\dfrac{\pi^2}{6} - 1$ \quad (B) $\dfrac{\pi^2}{4}\!\left(\dfrac{\pi^2}{6} - 1\right)$ \quad (C) $\dfrac{\pi^2}{3} - 1$ \quad (D) $\dfrac{\pi^2}{3} + 1$ \quad (E) $\dfrac{\pi^2}{6} - 2$
+> (A) $\dfrac{\pi^2}{6}-1$ \quad (B) $\dfrac{\pi^2}{6}\left(\dfrac{\pi^2}{6}-1\right)$ \quad (C) $\dfrac{\pi^2}{3}-3$ \quad (D) $\dfrac{\pi^2}{3}+1$ \quad (E) $\dfrac{\pi^4}{9}-2$
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_telescoping|Telescoping]]

@@ -174,7 +174,8 @@ level: OBM Nível 1
 
 *Moltiplicazione lunga AAB × CC con le cifre 2,3,5,7 come A,B,C,D; trova ABCD*
 
-> In the multiplication below, the prime digits $2, 3, 5, 7$ are represented by the letters $A$, $B$, $C$, $D$ (not necessarily in that order). What is the number $ABCD$?\n$$\begin{array}{r} A\;A\;B \\ \times\quad C\;C \\ \hline D\;C\;D\;B \\ D\;B\;A\;B\;\phantom{0} \\ \hline D\;B\;A\;B\;\phantom{00} \end{array}$$
+> Nella moltiplicazione seguente i numeri primi $2$, $3$, $5$ e $7$ sono rappresentati dalle lettere $A$, $B$, $C$, $D$, non necessariamente in quest'ordine. Qual è il numero $ABCD$?
+> $$\begin{array}{r} A\;A\;B \\ \times\quad C\;C \\ \hline D\;C\;D\;B \\ D\;C\;D\;B \\ \hline D\;B\;B\;A\;B \end{array}$$
 
 ![[src_obm_2016_n1_f2__Q04.png]]
 
@@ -190,7 +191,8 @@ level: OBM Nível 1
 
 *Long multiplication AAB × CC with digits 2,3,5,7 as A,B,C,D; find ABCD*
 
-> In the multiplication below, the prime digits $2, 3, 5, 7$ are represented by the letters $A$, $B$, $C$, $D$ (not necessarily in that order). What is the number $ABCD$?\n$$\begin{array}{r} A\;A\;B \\ \times\quad C\;C \\ \hline D\;C\;D\;B \\ D\;B\;A\;B\;\phantom{0} \\ \hline D\;B\;A\;B\;\phantom{00} \end{array}$$
+> In the multiplication below, the prime digits $2$, $3$, $5$ and $7$ are represented by the letters $A$, $B$, $C$, $D$, not necessarily in that order. What is the number $ABCD$?
+> $$\begin{array}{r} A\;A\;B \\ \times\quad C\;C \\ \hline D\;C\;D\;B \\ D\;C\;D\;B \\ \hline D\;B\;B\;A\;B \end{array}$$
 
 ![[src_obm_2016_n1_f2__Q04.png]]
 
@@ -352,7 +354,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Perimeter segments vs interior segments quotient for n×n grid; pattern and extremal questions*
+*Quociente entre segmentos do perímetro e do interior num quadriculado; perguntas sobre 5×5, 1/4 e 1/190*
 
 > Associamos a cada quadriculado $2 \times 2$, $3 \times 3$, $4 \times 4$, $\ldots$, o quociente do número de segmentos unitários do perímetro pelo número de segmentos unitários no interior do quadriculado. A figura mostra os três primeiros quadriculados e seus quocientes associados.
 > (a) Qual é o quociente associado ao quadriculado $5 \times 5$?
@@ -369,9 +371,12 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Quotient of perimeter segments to interior segments for an n×n grid; issues concerning patterns and extremes*
+*Quoziente fra segmenti del perimetro e segmenti interni di una quadrettatura; domande su 5×5, 1/4 e 1/190*
 
-> [Part B] We associate to each $n \times n$ square (divided into unit squares) the quotient of the number of unit segments on its perimeter by the number of unit segments strictly in its interior. The first three values are:\n$$\frac{8}{4} = 2, \qquad \frac{12}{12} = 1, \qquad \frac{16}{24} = \frac{2}{3}.$$\n(a) What is the quotient associated to the $5 \times 5$ square?\n(b) How many values of $n$ give a quotient equal to $\dfrac{1}{2}$?\n(c) The absolute difference between the quotients of two consecutive squares in the sequence is always $\dfrac{1}{k}$ for some fixed value of $k$. What is $k$? How many unit segments are on the perimeter of the smallest square whose associated quotient is less than $\dfrac{1}{10}$?
+> A ogni quadrettatura $2 \times 2$, $3 \times 3$, $4 \times 4$, $\ldots$ associamo il quoziente fra il numero di segmenti unitari del perimetro e il numero di segmenti unitari interni alla quadrettatura. La figura mostra le prime tre quadrettature e i quozienti associati.
+> (a) Qual è il quoziente associato alla quadrettatura $5 \times 5$?
+> (b) Quanti segmenti unitari ha la quadrettatura il cui quoziente associato vale $\dfrac{1}{4}$?
+> (c) Il valore assoluto della differenza fra i quozienti associati a due quadrettature consecutive della sequenza vale $\dfrac{1}{190}$. Quanti segmenti unitari ha ciascun lato della quadrettatura più piccola?
 
 ![[src_obm_2016_n1_f2__Q08.png]]
 
@@ -385,9 +390,12 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Perimeter segments vs interior segments quotient for n×n grid; pattern and extremal questions*
+*Quotient of perimeter segments to interior segments on a grid; questions on 5×5, 1/4 and 1/190*
 
-> [Part B] We associate to each $n \times n$ square (divided into unit squares) the quotient of the number of unit segments on its perimeter by the number of unit segments strictly in its interior. The first three values are:\n$$\frac{8}{4} = 2, \qquad \frac{12}{12} = 1, \qquad \frac{16}{24} = \frac{2}{3}.$$\n(a) What is the quotient associated to the $5 \times 5$ square?\n(b) How many values of $n$ give a quotient equal to $\dfrac{1}{2}$?\n(c) The absolute difference between the quotients of two consecutive squares in the sequence is always $\dfrac{1}{k}$ for some fixed value of $k$. What is $k$? How many unit segments are on the perimeter of the smallest square whose associated quotient is less than $\dfrac{1}{10}$?
+> To each grid $2 \times 2$, $3 \times 3$, $4 \times 4$, $\ldots$ we associate the quotient of the number of unit segments on the perimeter by the number of unit segments in the interior of the grid. The figure shows the first three grids and their associated quotients.
+> (a) What is the quotient associated with the $5 \times 5$ grid?
+> (b) How many unit segments does the grid have whose associated quotient equals $\dfrac{1}{4}$?
+> (c) The absolute difference between the quotients associated with two consecutive grids in the sequence equals $\dfrac{1}{190}$. How many unit segments does each side of the smaller grid have?
 
 ![[src_obm_2016_n1_f2__Q08.png]]
 

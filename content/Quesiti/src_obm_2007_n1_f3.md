@@ -317,7 +317,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Digit sum of 9 times product of 2007-digit repunit fives and twos*
+*Sendo $A = \underbrace{555\!\cdots\!5}_{2007 \text{ cincos}} \times \underbrace{222\!\cdots\!2}_{2007 \text{ dois}}$, calcule a soma dos algarismos de $9 \times A$.*
 
 > Sendo $A = \underbrace{555\!\cdots\!5}_{2007 \text{ cincos}} \times \underbrace{222\!\cdots\!2}_{2007 \text{ dois}}$, calcule a soma dos algarismos de $9 \times A$. Não se esqueça de justificar a sua resposta.
 

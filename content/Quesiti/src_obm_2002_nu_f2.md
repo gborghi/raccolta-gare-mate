@@ -15,7 +15,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Line cuts graph of degree-4 polynomial at 4 equally spaced points*
+*Seja $y = P(x)$ um polinômio de grau 4.*
 
 > Seja $y = P(x)$ um polinômio de grau 4. Mostre que se existe uma reta (em $\mathbb{R}^2$) que corta o gráfico de $P$ em 4 pontos então existe uma reta que corta o gráfico em 4 pontos igualmente espaçados.
 
@@ -110,7 +110,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sets with large size and small pairwise intersections; lower bound on union size*
+*Sejam $A_1, A_2, \ldots, A_k \subset \{1, 2, \ldots, n\}$ conjuntos com $|A_i| \ge \dfrac{n}{2}$ e $|A_i \cap A_j| \le \dfrac{n}{4}$ para todo $i, j$ com $i \ne j$.*
 
 > Sejam $A_1, A_2, \ldots, A_k \subset \{1, 2, \ldots, n\}$ conjuntos com $|A_i| \ge \dfrac{n}{2}$ e $|A_i \cap A_j| \le \dfrac{n}{4}$ para todo $i, j$ com $i \ne j$. Prove que $\displaystyle\left|\bigcup_{i=1}^{k} A_i\right| \ge \dfrac{k}{k+1} \cdot n$.
 
@@ -157,7 +157,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all real solutions of a nested radical equation*
+*Determine todas as soluções reais da equação $$x = \sqrt{2 + \sqrt{2 - \sqrt{2 + x}}}.$$*
 
 > Determine todas as soluções reais da equação
 > $$x = \sqrt{2 + \sqrt{2 - \sqrt{2 + x}}}.$$

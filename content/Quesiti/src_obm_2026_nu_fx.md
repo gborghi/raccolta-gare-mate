@@ -281,7 +281,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two distinct roots of the truncated exponential series of degree p: their difference is irrational.*
+*Seja $p$ um número primo e sejam $\alpha,\beta\in\mathbb C$ duas raízes distintas da equação $$1+x+\frac{x^2}{2!}+\cdots+\frac{x^p}{p!}=0.*
 
 > Seja $p$ um número primo e sejam $\alpha,\beta\in\mathbb C$ duas raízes distintas da equação
 >

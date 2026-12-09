@@ -6,8 +6,6 @@ family: archimede
 year: '2001'
 level: triennio
 ---
-**Data della gara:** 5 dicembre 2001
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2001_triennio"></div>
 
 
@@ -819,7 +817,7 @@ level: triennio
 
 *Initial number after 2000 iterations doubles and minus 1*
 
-> A number is first doubled and then decreased by one. Applying this procedure 2000 times in succession, the result is 22001 + 1. What is the starting number?
+> A number is first doubled and then decreased by one. Applying this procedure 2000 times in succession, the result is $2^{2001}$ + 1. What is the starting number?
 >
 > - **(A)** 1
 > - **(B)** 2

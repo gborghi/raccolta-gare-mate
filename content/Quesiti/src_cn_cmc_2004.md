@@ -258,6 +258,7 @@ level: China Mathematical Competition
 **Area:** [[Geometria]], [[Algebra e Analisi]]
 
 
+
 <span class="atom-split" id="q08" data-atom="q08" data-title="Quesito 8" data-tags="topic_insiemi_funzioni,topic_funzionali,method_backward,skill_manipolazione_algebrica,skill_lettura_attenta"></span>
 
 <div class="qlang-switch" data-default="en"></div>

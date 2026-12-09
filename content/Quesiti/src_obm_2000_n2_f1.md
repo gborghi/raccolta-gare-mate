@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count positive integers less than 1,000,000 whose perfect cube ends in digit 1*
+*Quantos números inteiros e positivos menores do que $1.000.000$ existem cujos cubos terminam em $1$?*
 
 > Quantos números inteiros e positivos menores do que $1.000.000$ existem cujos cubos terminam em $1$?
 >
@@ -68,7 +68,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of palm-heart cans fitting in a wooden crate*
+*O número de latas de palmito em cada caixote é:*
 
 > Uma fábrica embala latas de palmito em caixas de papelão cúbicas de $20\text{ cm}$ de lado, de modo que cada caixa contém $8$ latas. Para poderem ser melhor transportadas, essas caixas são colocadas, da melhor maneira possível, em caixotes de madeira de $80\text{ cm}$ de largura por $120\text{ cm}$ de comprimento por $60\text{ cm}$ de altura. O número de latas de palmito em cada caixote é:
 >
@@ -317,7 +317,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Determine o ângulo A no triângulo ABC, dado o ângulo C e o ângulo da bissetriz-altura.*
+*A medida do ângulo $\hat{A}$ é:*
 
 > No triângulo $ABC$ representado ao lado, a medida do ângulo $\hat{C}$ é $60^\circ$ e a bissetriz do ângulo $\hat{B}$ forma $70^\circ$ com a altura relativa ao vértice $A$. A medida do ângulo $\hat{A}$ é:
 >
@@ -370,7 +370,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Shaded area inside rectangle of area 12*
+*Se a área do retângulo dado é $12$, qual é a área da figura sombreada?*
 
 > Se a área do retângulo dado é $12$, qual é a área da figura sombreada?
 >
@@ -530,7 +530,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two-digit integers equal to twice the product of their digits*
+*Quantos são os números inteiros de $2$ algarismos que são iguais ao dobro do produto de seus algarismos?*
 
 > Quantos são os números inteiros de $2$ algarismos que são iguais ao dobro do produto de seus algarismos?
 >
@@ -583,7 +583,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*100th positive multiple of 7 or 8 in increasing order*
+*O $100^\circ$ número escrito é:*
 
 > Escrevem-se, em ordem crescente, os números inteiros e positivos que sejam múltiplos de $7$ ou de $8$ (ou de ambos), obtendo-se $7, 8, 14, 16, \ldots$. O $100^\circ$ número escrito é:
 >
@@ -636,7 +636,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum cards to remove to guarantee three equal smallest digit-sums*
+*Qual é a menor quantidade de cartões que devem ser retirados da caixa, para garantirmos que pelo menos três destas somas sejam iguais?*
 
 > Uma caixa contém $900$ cartões, numerados de $100$ a $999$. Retiram-se ao acaso (sem reposição) cartões da caixa e anotamos a soma dos seus algarismos. Qual é a menor quantidade de cartões que devem ser retirados da caixa, para garantirmos que pelo menos três destas somas sejam iguais?
 >
@@ -689,7 +689,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Which expression is always largest for positive reals x and y*
+*Se $x$ e $y$ são números reais positivos, qual dos números a seguir é o maior?*
 
 > Se $x$ e $y$ são números reais positivos, qual dos números a seguir é o maior?
 >
@@ -742,7 +742,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of intersection of triangle and square on unit lattice*
+*A região comum ao triângulo e ao quadrado tem área:*
 
 > Na figura, as distâncias entre dois pontos horizontais consecutivos e as distâncias entre dois pontos verticais consecutivos são iguais a $1$. A região comum ao triângulo e ao quadrado tem área:
 >

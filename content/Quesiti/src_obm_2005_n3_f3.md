@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Palindrome products of repunit numbers*
+*Determine todos os pares de inteiros positivos $(m, n)$ tais que $$\underbrace{111\ldots1}_{m\text{ uns}}\cdot\underbrace{111\ldots1}_{n\text{ uns}}$$ é palíndromo.*
 
 > Um número natural é palíndromo quando se obtém o mesmo número ao escrevermos os seus dígitos na ordem inversa. Por exemplo, 481184, 131 e 2 são palíndromos.
 >
@@ -72,7 +72,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest constant C in symmetric power inequality for five variables*
+*Determine o menor número real $C$ para o qual a desigualdade $$C\left(x_1^{2005}+x_2^{2005}+x_3^{2005}+x_4^{2005}+x_5^{2005}\right)\ge x_1 x_2 x_3 x_4…*
 
 > Determine o menor número real $C$ para o qual a desigualdade
 > $$C\left(x_1^{2005}+x_2^{2005}+x_3^{2005}+x_4^{2005}+x_5^{2005}\right)\ge x_1 x_2 x_3 x_4 x_5\left(x_1^{125}+x_2^{125}+x_3^{125}+x_4^{125}+x_5^{125}\right)^{16}$$
@@ -123,7 +123,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest square fitting inside a unit cube*
+*Determine o maior $\ell > 0$ tal que existe um quadrado de lado $\ell$ contido num cubo de aresta $1$.*
 
 > Dizemos que um quadrado está contido em um cubo quando todos os seus pontos estão nas faces ou no interior do cubo. Determine o maior $\ell > 0$ tal que existe um quadrado de lado $\ell$ contido num cubo de aresta $1$.
 
@@ -254,6 +254,7 @@ level: OBM Nível 3
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_modellizzazione|Modellizzazione]]
 **Area:** [[Geometria|Geometry]]
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1F9lkwsgi8APknl_B1NzisX_Ji9AXA7h5/view)
+
 
 
 <span class="atom-split" id="q06" data-atom="q06" data-title="Quesito 6" data-tags="topic_aritmetica,topic_algebra,method_congruenze,method_induzione,method_ricorsione,method_casework,skill_manipolazione_algebrica,skill_ragionamento_geometrico,skill_astrazione"></span>

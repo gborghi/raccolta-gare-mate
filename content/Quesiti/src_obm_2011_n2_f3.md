@@ -117,7 +117,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Game: Jade recovers product of Esmeralda's 2011-number list*
+*Esmeralda e Jade participam de um jogo: Esmeralda faz uma lista de $2011$ números inteiros positivos, mas não mostra para Jade. Jade deve descobrir o produto dos números. Para isso, ela pode perguntar qual é o…*
 
 > Esmeralda e Jade participam de um jogo: Esmeralda faz uma lista de $2011$ números inteiros positivos, mas não mostra para Jade. Jade deve descobrir o produto dos números. Para isso, ela pode perguntar qual é o mdc ou o mmc dos números de qualquer subconjunto com mais de um elemento dos $2011$ números (por exemplo, “qual é o mdc do $1$º, $2$º, $10$º e $2000$º números da sua lista?” ou “qual é o mmc de todos os números da lista?”). Jade pode fazer quantas perguntas quiser, mas só obtém as respostas (corretas) de Esmeralda após fazer todas as suas perguntas (Esmeralda é generosa e também diz qual é a resposta de cada pergunta). Jade então pode fazer qualquer uma das quatro operações fundamentais (soma, subtração, multiplicação e divisão) com os números que obtiver de Esmeralda. Jade consegue uma estratégia para obter o produto dos $2011$ números de Esmeralda? Justifique sua resposta.
 
@@ -207,7 +207,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Equilateral triangle of side 2√3 covers at least 16 of 1000 points in unit square*
+*No interior de um quadrado de lado $16$ são colocados $1000$ pontos.*
 
 > No interior de um quadrado de lado $16$ são colocados $1000$ pontos. Mostre que é possível colocar um triângulo equilátero de lado $2\sqrt{3}$ no plano de modo que ele cubra pelo menos $16$ destes pontos.
 

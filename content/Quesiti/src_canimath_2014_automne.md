@@ -114,7 +114,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Divisibility by 81 of 2016, of 20162016, and of '2016' repeated 2016 times*
+*Divisibilité par 81 de 2016, de 20162016, et de 2016 écrit 2016 fois*
 
 > a) Est-ce que $2016$ est divisible par $81$ ? Est-ce que $20162016$ est divisible par $81$ ?
 >
@@ -287,7 +287,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Triangle équilatéral de même périmètre qu'un carré ; comparer les aires*
+*Sur un cercle de périmètre p, trois sommets d'un triangle équilatéral et quatre d'un carré : un des sept arcs mesure au plus p/24*
 
 > Sur un cercle de périmètre $p$, on marque les trois sommets d'un triangle équilatéral ainsi que les quatres sommets d'un carré. Ces sept points divisent le cercle en $7$ arcs.
 >
@@ -305,9 +305,11 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Triangolo equilaterale dello stesso perimetro di un quadrato; confronta le aree*
+*Su un cerchio di perimetro p, tre vertici di un triangolo equilatero e quattro di un quadrato: uno dei sette archi misura al più p/24*
 
-> Lasciate che $C$ sia quadrato. Costruciamo un triangolo equilaterale dello stesso perimetro del quadrato. Quanto differiscono l'area del triangolo equilaterale e l'area del quadrato?
+> Su un cerchio di perimetro $p$ si segnano i tre vertici di un triangolo equilatero e i quattro vertici di un quadrato. Questi sette punti dividono il cerchio in $7$ archi.
+>
+> Dimostrare che uno di questi archi ha lunghezza al più $\dfrac{p}{24}$.
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Tecniche trigonometriche]]
@@ -318,17 +320,17 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Equilateral triangle of same perimeter as a square; compare the areas*
+*On a circle of perimeter p, three vertices of an equilateral triangle and four of a square: one of the seven arcs has length at most p/24*
 
-> Let $C$ be a square. We construct an equilateral triangle of the same perimeter as the square. By how much do the area of the equilateral triangle and the area of the square differ?
+> On a circle of perimeter $p$, one marks the three vertices of an equilateral triangle and the four vertices of a square. These seven points divide the circle into $7$ arcs.
+>
+> Prove that one of these arcs has length at most $\dfrac{p}{24}$.
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria]]
 **Fonte:** [apri PDF](https://drive.google.com/file/d/15vtKOtQa9ehL1Qp64ICOkTx6pQqg0n_e/view)
-
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 
@@ -501,7 +503,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*22 numbered cards; players alternate, units digit of card-sum wins*
+*Vingt-deux cartes numérotées de 1 à 22 : Alcindor et Benoît jouent au chiffre des unités de la somme ; l'un gagne-t-il à coup sûr ?*
 
 > $22$ cartes portant les numéros $1, 2, \ldots, 22$ sont sur la table. Alcindor et Benoît retirent à tour de rôle une carte de leur choix de la table, jusqu’à ce qu’il n’en reste plus. C’est Alcindor qui commence. Ensuite, chacun calcule le chiffre des unités de la somme de ses cartes. La personne qui gagne est celle qui a le résultat le plus élevé.
 >

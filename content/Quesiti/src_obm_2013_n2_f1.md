@@ -946,7 +946,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find x+y given x^3+y^3=9 and x^2×y+xy^2=6*
+*Determine $x + y$, onde $x$ e $y$ são reais, sabendo que $x^3 + y^3 = 9$ e $xy^2 + x^2 y = 6$.*
 
 > Determine $x + y$, onde $x$ e $y$ são reais, sabendo que $x^3 + y^3 = 9$ e $xy^2 + x^2 y = 6$.
 >
@@ -1330,7 +1330,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum board length to prop a cylinder of radius 1 in a corner*
+*Um cilindro de raio $R = 1$ deve ser colocado no canto de uma sala e preso com uma tábua de mesma altura e comprimento $L$, conforme a figura ao lado.*
 
 > Um cilindro de raio $R = 1$ deve ser colocado no canto de uma sala e preso com uma tábua de mesma altura e comprimento $L$, conforme a figura ao lado. Sabe-se que o ângulo entre as duas paredes é de $90º$. Qual o comprimento mínimo de $L$ de modo que a tábua toque as duas paredes?
 >
@@ -1387,7 +1387,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of digits of 3^1000 closest to which value*
+*Qual dos seguintes números é o mais próximo da quantidade de algarismos de $3^{400}$?*
 
 > Qual dos seguintes números é o mais próximo da quantidade de algarismos de $3^{400}$?
 >

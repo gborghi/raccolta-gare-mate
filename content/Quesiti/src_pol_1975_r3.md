@@ -33,7 +33,7 @@ level: Olimpiade Polacca Round 3
 *Successione i cui primi n termini hanno somma nulla e che è periodica con periodo n; dimostrare che esiste un certo indice iniziale N tale che tutte le somme parziali a partire da N sono non negative*
 
 > Una successione $(a_k)_{k=1}^{\infty}$ ha la proprietà che esiste un numero naturale $n$ tale che $a_1 + a_2 + \cdots + a_n = 0$ e $a_{n+k} = a_k$ per ogni $k$. Dimostrare che esiste un numero naturale $N$ tale che
-> $$\sum_{i=N}^{N+k} a_i \ge 0 \quad \text{for } k = 0, 1, 2, \ldots.$$
+> $$\sum_{i=N}^{N+k} a_i \ge 0 \quad \text{per } k = 0, 1, 2, \ldots.$$
 
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_combinatoria|Combinatoria]], [[topic_funzionali|Equazioni funzionali / successioni]]

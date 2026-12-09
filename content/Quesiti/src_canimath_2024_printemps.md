@@ -107,7 +107,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Smallest n so product of n consecutive positives always divisible by 45*
+*Plus petit entier n tel que le produit de n entiers positifs consécutifs est toujours divisible par 45*
 
 > Déterminer le plus petit entier $n$ tel que le produit de $n$ entiers positifs consécutifs est toujours divisible par 45.
 
@@ -379,9 +379,9 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Calcolare un'espressione semplice con potenze di 3*
+*Calcolare (3^3+3^5)/54*
 
-> Calcolo $$\frac{3^3 + 3^3}{54}.$$
+> Calcolare $$\frac{3^3 + 3^5}{54}.$$
 > 
 > *Solo una risposta numerica è prevista.*
 
@@ -395,10 +395,10 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Compute a simple expression with powers of 3*
+*Compute (3^3+3^5)/54*
 
 > Compute
-> $$\frac{3^3 + 3^3}{54}.$$
+> $$\frac{3^3 + 3^5}{54}.$$
 > 
 > *Only a numerical answer is expected.*
 
@@ -504,7 +504,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Color n positive reals blue/green/red so each color's sum is less than sum of others (lycee)*
+*Colorier n réels strictement positifs, chacun inférieur à la somme des autres, en trois couleurs dont chaque somme est inférieure au reste : pour n=4 et n=5*
 
 > Baptiste écrit $n$ réels strictement positifs au tableau (non nécessairement distincts). Il remarque ensuite que chaque réel écrit au tableau est strictement inférieur à la somme des $n - 1$ autres réels. Baptiste voudrait alors colorier chaque réel en bleu, en vert ou en rouge, de sorte que, la somme des réels d’une même couleur est strictement inférieure à la somme des autres réels. Baptiste peut-il réaliser son souhait :
 >

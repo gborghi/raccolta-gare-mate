@@ -6,8 +6,6 @@ family: archimede
 year: '2016'
 level: biennio
 ---
-**Data della gara:** 23 novembre 2016
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2016_biennio"></div>
 
 
@@ -41,7 +39,7 @@ level: biennio
 
 *Number of digits of 1000^1000*
 
-> Camilla is very patient and is writing out in full the entire number 10001000.
+> Camilla is very patient and is writing out in full the entire number $1000^{1000}$.
 > How many digits does she have to write in total?
 >
 > - **(A)** 1000

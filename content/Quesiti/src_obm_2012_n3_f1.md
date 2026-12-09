@@ -117,7 +117,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum interviewees so two answer all four questions identically*
+*Em uma pesquisa de rua, cada entrevistado respondeu a quatro perguntas, podendo sua resposta ser sim ou não, para cada uma das perguntas. Qual o número mínimo de entrevistados para garantirmos que duas pessoas…*
 
 > Em uma pesquisa de rua, cada entrevistado respondeu a quatro perguntas, podendo sua resposta ser sim ou não, para cada uma das perguntas. Qual o número mínimo de entrevistados para garantirmos que duas pessoas responderam igualmente a todas as perguntas?
 >
@@ -168,7 +168,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Shaded area in parallelogram ABCD of area 84 divided by grid segments*
+*Área sombreada no paralelogramo de área dada, com lados divididos em 4 e em 3*
 
 > Os lados $AB$ e $DC$ do paralelogramo $ABCD$ foram divididos em 4 segmentos iguais. Os lados $AD$ e $BC$ foram divididos em 3 segmentos iguais. Os pontos de divisão foram conectados como indica a figura abaixo. Se a área de $ABCD$ é 84, determine a área sombreada.
 >
@@ -223,7 +223,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Greatest possible value of a quantity related to year 2012 and OBM edition*
+*Em 2012 estamos realizando a edição 34 da OBM, e $\operatorname{mdc}(2012, 34) = 2$. Supondo que a OBM sempre será realizada todo ano, qual é o maior valor possível para o mdc do ano e da edição da OBM realizada no ano?*
 
 > Em 2012 estamos realizando a edição 34 da OBM, e $\operatorname{mdc}(2012, 34) = 2$. Supondo que a OBM sempre será realizada todo ano, qual é o maior valor possível para o mdc do ano e da edição da OBM realizada no ano?
 >
@@ -380,7 +380,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Evaluate expression given x^2 = 2x + 1*
+*Se x^2 = 2x+4, quanto vale (x+1)^{-1}*
 
 > Se $x^2 = 2x + 4$, então $(x + 1)^{-1}$ é igual a
 >
@@ -514,11 +514,11 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find intermediate student mass from pairwise sums of 5 students*
+*Intermediate mass of five students from the ten pairwise sums starting at 90 kg*
 
-> The masses of all possible pairs that can be formed from 5 students are 89 kg, 92 kg, 93 kg, 94 kg, 95 kg, 96 kg, 96 kg, 97 kg, 98 kg, 100 kg and 101 kg. What is the mass of the student of intermediate mass?
-> 
-> **A)** 52 kg $\quad$ **B)** 51 kg $\quad$ **C)** 49 kg $\quad$ **D)** 48 kg $\quad$ **E)** 46 kg
+> The masses of all possible pairs formed from $5$ students are $90$ kg, $92$ kg, $93$ kg, $94$ kg, $95$ kg, $96$ kg, $97$ kg, $98$ kg, $100$ kg and $101$ kg. What is the mass of the student of intermediate mass?
+>
+> **A)** $52$ kg $\quad$ **B)** $51$ kg $\quad$ **C)** $49$ kg $\quad$ **D)** $48$ kg $\quad$ **E)** $46$ kg
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_estremalita|Extremal principle]]
@@ -825,7 +825,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Difference of max and min product of two nonneg integers summing to 2012*
+*Diferença entre o maior e o menor produto de dois inteiros positivos que somam 2012*
 
 > A soma de dois inteiros positivos é 2012. A diferença entre o maior e o menor valores possíveis do produto dos dois números é
 >
@@ -876,7 +876,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Compare probabilities of nearest vertex for random point in 6-8-10 triangle*
+*O triângulo $ABC$ tem lados $AB = 6$, $AC = 8$ e $BC = 10$.*
 
 > O triângulo $ABC$ tem lados $AB = 6$, $AC = 8$ e $BC = 10$. Escolhe-se um ponto $X$ ao acaso no interior do triângulo $ABC$. Sejam $p_A$, $p_B$ e $p_C$ as probabilidades de que o vértice do triângulo $ABC$ mais próximo de $X$ seja $A$, $B$ e $C$, respectivamente. Então
 >
@@ -1055,7 +1055,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Evaluate sum of (n+1)^2/n! in terms of e*
+*O número $e$, uma das constantes mais importantes da Matemática, pode ser definido por $$e = \sum_{n=0}^{\infty} \frac{1}{n!} = \frac{1}{0!} + \frac{1}{1!} + \frac{1}{2!} + \frac{1}{3!} + \cdots$$ em que $0! =…*
 
 > O número $e$, uma das constantes mais importantes da Matemática, pode ser definido por
 > $$e = \sum_{n=0}^{\infty} \frac{1}{n!} = \frac{1}{0!} + \frac{1}{1!} + \frac{1}{2!} + \frac{1}{3!} + \cdots$$
@@ -1124,7 +1124,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest power of 2 dividing 2011^2012 - 1*
+*Qual é a maior potência de 2 que divide $2011^{2012} - 1$?*
 
 > Qual é a maior potência de 2 que divide $2011^{2012} - 1$?
 >
@@ -1238,7 +1238,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maior número atrativo abaixo de 2012, formado a partir de somas de 1, 3, 13, 31*
+*Mínimo de números atraentes (1, 3, 13, 31, ao menos um de cada) cuja soma mostra que 2012 é quase atraente*
 
 > Para Mariazinha, existem somente quatro números que ela considera atraentes: 1, 3, 13 e 31. Um outro número será quase atraente somente se puder ser expresso como soma de pelo menos um de cada um dos quatro números atraentes. Por exemplo, $1 + 3 + 3 + 3 + 13 + 31 = 54$ é quase atraente. No mínimo, quantos números atraentes devem ser somados para mostrar que 2012 é um número quase atraente?
 >
@@ -1270,11 +1270,11 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Largest attractive number below 2012 built from sums of 1,3,13,31*
+*Least number of attractive summands (1, 3, 13, 31, at least one of each) that show 2012 is almost attractive*
 
-> For Mariazinha, there exist only some numbers that she considers attractive: 1, 3, 13 and 31. A number, however, will only be considered attractive if it can be expressed as a sum of one or more of these attractive numbers. For example, $1 + 3 + 3 + 13 + 31 = 51$ is quite attractive. If some attractive numbers are summed in order to make up 2012, what is the largest attractive number (smaller than 2012)?
-> 
-> **A)** 68 $\quad$ **B)** 70 $\quad$ **C)** 71 $\quad$ **D)** 99 $\quad$ **E)** 2011
+> For Mariazinha there are only four numbers she considers attractive: $1$, $3$, $13$ and $31$. Another number is almost attractive only if it can be written as a sum of at least one of each of the four attractive numbers. For example, $1 + 3 + 3 + 3 + 13 + 31 = 54$ is almost attractive. What is the least number of attractive numbers that must be added to show that $2012$ is almost attractive?
+>
+> **A)** $68$ $\quad$ **B)** $70$ $\quad$ **C)** $71$ $\quad$ **D)** $99$ $\quad$ **E)** $2011$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]]
@@ -1289,7 +1289,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of real solutions to cyclic system with 1/x^2 etc*
+*Quantas soluções reais têm o sistema $$\begin{cases} x + y = \dfrac{1}{z^2} \\[6pt] y + z = \dfrac{1}{x^2} \\[6pt] z + x = \dfrac{1}{y^2} \end{cases}$$ **A)** 0 $\quad$ **B)** 1 $\quad$ **C)** 2 $\quad$ **D)**…*
 
 > Quantas soluções reais têm o sistema
 > $$\begin{cases} x + y = \dfrac{1}{z^2} \\[6pt] y + z = \dfrac{1}{x^2} \\[6pt] z + x = \dfrac{1}{y^2} \end{cases}$$
@@ -1343,7 +1343,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Product of all entries in a 100x100 table of gcd(i,j) values*
+*Esmeralda desenhou uma tabela com 100 linhas e 100 colunas e escreveu, na linha $i$ e coluna $j$ da tabela, $\text{mdc}(i, j)$ se $i < j$ e $\text{mmc}(i, j)$ se $i \geq j$. Por exemplo, na linha 4, coluna 6…*
 
 > Esmeralda desenhou uma tabela com 100 linhas e 100 colunas e escreveu, na linha $i$ e coluna $j$ da tabela, $\text{mdc}(i, j)$ se $i < j$ e $\text{mmc}(i, j)$ se $i \geq j$. Por exemplo, na linha 4, coluna 6 ela escreveu $\text{mdc}(4,6) = 2$ e na linha 15, coluna 10 ela escreveu $\text{mmc}(15,10) = 30$. Qual é o produto de todos os $100^{2}$ números da tabela?
 >

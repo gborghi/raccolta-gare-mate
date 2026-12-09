@@ -371,7 +371,7 @@ level: Olimpiade Polacca Round 1
 
 > Per un intero positivo dato $a_0$ si definisca la successione $(a_n)$ mediante
 >
-> $$a_{i+1} = \begin{cases} a_i/2 & \text{if } a_i \text{ is even,} \\ 3a_i - 1 & \text{if } a_i \text{ is odd,} \end{cases} \quad i = 0, 1, 2, \ldots$$
+> $$a_{i+1} = \begin{cases} a_i/2 & \text{se } a_i \text{ è pari,} \\ 3a_i - 1 & \text{se } a_i \text{ è dispari,} \end{cases} \quad i = 0, 1, 2, \ldots$$
 >
 > Dimostrare che, se $n$ è un numero naturale tale che $a_n = a_0$, allora $2^n > a_0$.
 

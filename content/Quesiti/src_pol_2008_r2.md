@@ -94,12 +94,12 @@ level: Olimpiade Polacca Round 2
 
 > Trovare tutte le funzioni $f : \mathbb{R} \to \mathbb{R}$ che soddisfano
 >
-> $$f(f(x) - y) = f(x) + f(f(y) - f(-x)) + x \quad \text{for all real } x, y.$$
+> $$f(f(x) - y) = f(x) + f(f(y) - f(-x)) + x \quad \text{per tutti i reali } x, y.$$
 
 
 **Topic:** [[topic_funzionali|Equazioni funzionali e successioni]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_casework|Analisi per casi]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_astrazione|Astrazione]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_astrazione|Astrazione]], [[skill_riconoscimento_pattern|Riconoscimento di schemi]]
 **Area:** [[Algebra e Analisi]]
 
 

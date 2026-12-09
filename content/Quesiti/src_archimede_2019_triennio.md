@@ -6,8 +6,6 @@ family: archimede
 year: '2019'
 level: triennio
 ---
-**Data della gara:** 21 novembre 2019
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2019_triennio"></div>
 
 

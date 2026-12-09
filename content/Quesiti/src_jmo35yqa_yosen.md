@@ -210,7 +210,7 @@ level: JMO Yosen
 
 > Ci sono due successioni di interi positivi $a_1, a_2, \ldots$ e $b_1, b_2, \ldots$ tali che per ogni intero positivo $n$ vale una delle condizioni seguenti:
 >
-> $$(a_{n+1}, b_{n+1}) = \left(\frac{a_n}{2},\, b_n + \frac{a_n}{2}\right) \quad \text{or} \quad (a_{n+1}, b_{n+1}) = \left(a_n + \frac{b_n}{2},\, \frac{b_n}{2}\right).$$
+> $$(a_{n+1}, b_{n+1}) = \left(\frac{a_n}{2},\, b_n + \frac{a_n}{2}\right) \quad \text{o} \quad (a_{n+1}, b_{n+1}) = \left(a_n + \frac{b_n}{2},\, \frac{b_n}{2}\right).$$
 >
 > A questo punto, quante coppie $(a_1, b_1)$ di interi positivi, ciascuno al più $40$, possono comparire come coppia iniziale (cioè in modo che entrambe le successioni siano formate interamente da interi positivi)?
 

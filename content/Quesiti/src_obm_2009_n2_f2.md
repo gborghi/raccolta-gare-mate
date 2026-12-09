@@ -60,7 +60,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Max value of ab+bc+cd+da for a,b,c,d a permutation of 1,2,3,4*
+*Se $a$, $b$, $c$ e $d$ são, em alguma ordem, $1$, $2$, $3$ e $4$, qual é o maior valor possível de $$ab + bc + cd + da?$$*
 
 > Se $a$, $b$, $c$ e $d$ são, em alguma ordem, $1$, $2$, $3$ e $4$, qual é o maior valor possível de
 > $$ab + bc + cd + da?$$
@@ -108,7 +108,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest family of 3-digit numbers sharing at least one digit pairwise*
+*Dizemos que dois ou mais números, com a mesma quantidade de algarismos, são membros da mesma família, quando todos possuem pelo menos um algarismo em comum. Por exemplo, os números $32$, $25$ e $22$ pertencem…*
 
 > Dizemos que dois ou mais números, com a mesma quantidade de algarismos, são membros da mesma família, quando todos possuem pelo menos um algarismo em comum. Por exemplo, os números $32$, $25$ e $22$ pertencem à mesma família, enquanto que $123$, $245$ e $568$ não pertencem à mesma família, pois $123$ e $568$ não pertencem à mesma família. Qual é a maior quantidade de membros de uma família, cujos elementos têm três algarismos?
 
@@ -318,7 +318,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Recurrence sequence S_k=ar^k+bs^k; find S_7 given S_1..S_4*
+*Dados S1=1, S2=2, S3=5 e S4=6 na recorrência S_{n+2}=(r+s)S_{n+1}-rs S_n, determine S5*
 
 > Observe:
 > $$(x - r)(x - s) = x^{2} - (r + s)x + rs.$$
@@ -441,7 +441,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Chess tournament 8 players 7 rounds: score possibilities and minimum leader score*
+*Um campeonato de xadrez de 7 rodadas, com 4 jogos por rodada, tem 8 participantes, cujas pontuações por jogo são as usuais: um ponto por vitória, meio ponto por empate e nenhum ponto por derrota. Cada par de…*
 
 > Um campeonato de xadrez de 7 rodadas, com 4 jogos por rodada, tem 8 participantes, cujas pontuações por jogo são as usuais: um ponto por vitória, meio ponto por empate e nenhum ponto por derrota. Cada par de jogadores se enfrenta exatamente uma vez.
 >

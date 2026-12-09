@@ -6,8 +6,6 @@ family: archimede
 year: '2015'
 level: triennio
 ---
-**Data della gara:** 25 novembre 2015
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2015_triennio"></div>
 
 

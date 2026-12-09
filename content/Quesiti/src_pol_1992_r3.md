@@ -63,12 +63,12 @@ level: Olimpiade Polacca Round 3
 *Trovare tutte le funzioni sui numeri razionali che soddisfano due equazioni funzionali*
 
 > Trovare tutte le funzioni $f : \mathbb{Q}^+ \to \mathbb{Q}^+$ tali che, per ogni $x \in \mathbb{Q}^+$,
-> $$f(x+1) = f(x) + 1 \quad \text{and} \quad f(x^3) = f(x)^3.$$
+> $$f(x+1) = f(x) + 1 \quad \text{e} \quad f(x^3) = f(x)^3.$$
 
 
 **Topic:** [[topic_funzionali|Equazioni funzionali]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_induzione|Induzione]], [[method_fattorizzazione|Fattorizzazione]], [[method_casework|Analisi per casi]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_lettura_attenta|Lettura attenta]], [[skill_astrazione|Astrazione / generalizzazione]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di schemi]], [[skill_lettura_attenta|Lettura attenta]], [[skill_astrazione|Astrazione / generalizzazione]]
 **Area:** [[Algebra e Analisi]], [[Aritmetica e Teoria dei Numeri]]
 
 
@@ -129,13 +129,13 @@ level: Olimpiade Polacca Round 3
 *Risolvi f_n(x)=2x per la successione ricorsiva delle radici quadrate*
 
 > La successione di funzioni $f_n : \mathbb{R} \to \mathbb{R}$ è definita da $f_0(x) = 8$ e
-> $$f_{n+1}(x) = \sqrt{x^2 + 6f_n(x)} \quad \text{for all } x.$$
+> $$f_{n+1}(x) = \sqrt{x^2 + 6f_n(x)} \quad \text{per ogni } x.$$
 > Per ogni numero intero $n \ge 0$, risolvi l'equazione $f_n(x) = 2x$.
 
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_funzionali|Equazioni funzionali]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]], [[method_backward|Ragionamento all'indietro]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di schemi]]
 **Area:** [[Algebra e Analisi]]
 
 

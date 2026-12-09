@@ -65,7 +65,7 @@ level: PRMO
 
 *Successione che parte da 2014 e somma i cubi delle cifre: il termine di indice 2014*
 
-> Il primo termine di una successione è 2014. Ogni termine successivo è la somma dei cubi delle cifre del termine precedente. Qual è il termine $2014^{\text{th}}$ della successione?
+> Il primo termine di una successione è 2014. Ogni termine successivo è la somma dei cubi delle cifre del termine precedente. Qual è il $2014$-esimo termine della successione?
 
 
 **Topic:** [[topic_aritmetica|Aritmetica e teoria dei numeri]], [[topic_combinatoria|Combinatoria]], [[topic_funzionali|Equazioni funzionali / successioni]]

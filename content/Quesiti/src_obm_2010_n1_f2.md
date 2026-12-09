@@ -62,7 +62,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sum of digits replaced by squares in a multiplication*
+*Joãozinho tem que fazer uma multiplicação como lição de casa, mas a chuva molhou o caderno dele, borrando alguns algarismos, que estão representados por $\square$ (cada algarismo borrado pode ser diferente dos…*
 
 > Joãozinho tem que fazer uma multiplicação como lição de casa, mas a chuva molhou o caderno dele, borrando alguns algarismos, que estão representados por $\square$ (cada algarismo borrado pode ser diferente dos outros).
 > $$\begin{array}{r} \square \; 1 \\ \times \; 2 \; 3 \\ \hline 4 \; \square \\ \square \; \square \; 4 \\ \hline 1 \; \square \; \square \; 0 \; 2 \end{array}$$

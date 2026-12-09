@@ -208,9 +208,9 @@ level: BMO Round 1
 
 > Si consideri l'equazione
 > $$\sqrt{2p + 1 - x^2} + \sqrt{3x + p + 4} = \sqrt{x^2 + 9x + 3p + 9} \tag{1}$$
-> in which $x, p$ are real numbers and the square roots are to be real and non-negative. Dimostrare che if (1) holds then
+> in cui $x$ e $p$ sono numeri reali e le radici quadrate devono essere reali e non negative. Dimostrare che, se vale la (1), allora
 > $$(x^2 + x - p)(x^2 + 8x + 2p + 9) = 0.$$
-> dunque find the set of real numbers $p$ for which (1) is satisfied by exactly one real number $x$.
+> Di qui si determini l'insieme dei numeri reali $p$ per i quali la (1) è soddisfatta da esattamente un numero reale $x$.
 
 
 **Topic:** [[topic_algebra|Algebra]]

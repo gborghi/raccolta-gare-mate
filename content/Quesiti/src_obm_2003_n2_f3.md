@@ -137,7 +137,7 @@ $$\begin{array}{|c|c|}\hline A & B \\ \hline C & D \\ \hline\end{array}$$
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove que BX=CX se, e somente se, PQ for diâmetro da circunferência circunscrita*
+*Mostre que $BX = CX$ se, e somente se, $PQ$ é um diâmetro de $S$.*
 
 > O triângulo $ABC$ está inscrito na circunferência $S$ e $AB < AC$. A reta que contém $A$ e é perpendicular a $BC$ encontra $S$ em $P$ ($P \neq A$). O ponto $X$ situa-se sobre o segmento $AC$ e a reta $BX$ intersecta $S$ em $Q$ ($Q \neq B$).
 >
@@ -190,7 +190,7 @@ $$\begin{array}{|c|c|}\hline A & B \\ \hline C & D \\ \hline\end{array}$$
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove $x^2+4y^2-4xy+2x-4y+2>0$ for all reals $x,y$*
+*Mostre que $x^2 + 4y^2 - 4xy + 2x - 4y + 2 > 0$, quaisquer que sejam os reais $x$ e $y$.*
 
 > Mostre que $x^2 + 4y^2 - 4xy + 2x - 4y + 2 > 0$, quaisquer que sejam os reais $x$ e $y$.
 
@@ -285,7 +285,7 @@ $$\begin{array}{|c|c|}\hline A & B \\ \hline C & D \\ \hline\end{array}$$
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove a existência de um ciclo hamiltoniano no grafo Tumbolia com no máximo uma mudança de modo de transporte.*
+*Prove que é possível escolher a ordem na qual as cidades serão visitadas de modo que o turista mude o meio de transporte no máximo uma vez.*
 
 > Há $N$ cidades na Tumbólia. Cada duas cidades desse país são ligadas por uma rodovia ou uma ferrovia, não existindo nenhum par de cidades ligadas por ambos os meios.
 >

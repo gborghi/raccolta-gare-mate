@@ -31,7 +31,7 @@ level: OBM Nível 1
 
 *Somma delle cifre di un numero di 101 cifre composto da 0 e 1*
 
-> Il numero $N = 10100100100101\ldots$ contiene solo le cifre $0$ e $1$, con la proprietà che tra due cifre consecutive $1$ ci sono alternativamente uno o due zeri. Il numero $N$ ha esattamente $101$ cifre. Qual è la somma di tutte le cifre di $N$?
+> Il numero $N = 1010010100101\ldots$ contiene solo le cifre $0$ e $1$, con la proprietà che tra due cifre consecutive $1$ ci sono alternativamente uno o due zeri. Il numero $N$ ha esattamente $101$ cifre. Qual è la somma di tutte le cifre di $N$?
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -45,7 +45,7 @@ level: OBM Nível 1
 
 *Sum of digits of a 101-digit number with 0s and 1s*
 
-> The number $N = 10100100100101\ldots$ contains only the digits $0$ and $1$, with the property that between two consecutive digits $1$ there is alternately one or two zeros. The number $N$ has exactly $101$ digits. What is the sum of all digits of $N$?
+> The number $N = 1010010100101\ldots$ contains only the digits $0$ and $1$, with the property that between two consecutive digits $1$ there is alternately one or two zeros. The number $N$ has exactly $101$ digits. What is the sum of all digits of $N$?
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -60,7 +60,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of shaded region after folding a 20×15 cm sheet*
+*Qual é a área da parte escura, em $\text{cm}^2$?*
 
 > Uma folha de papel tem $20\,\text{cm}$ de comprimento por $15\,\text{cm}$ de largura. Dobramos essa folha ao meio, paralelamente à sua largura. Em seguida, dobramos a folha retangular dupla, de modo que dois vértices opostos coincidam. Ao desdobrar a folha, as marcas da segunda dobra dividem a folha em duas partes, conforme mostrado na figura ao lado. Qual é a área da parte escura, em $\text{cm}^2$?
 
@@ -177,7 +177,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Perimeter of original cardboard before diagonal cuts yielding perimeter 129*
+*Em centímetros, qual era o perímetro da folha antes do corte?*
 
 > Uma folha retangular de cartolina foi cortada ao longo de sua diagonal. Num dos pedaços restantes, na forma de um triângulo retângulo, foram feitos dois cortes, paralelos aos lados menores, pelos meios desses lados. Ao final sobrou um retângulo de perímetro $129\,\text{cm}$. O desenho abaixo indica a seqüência de cortes.
 >
@@ -402,7 +402,7 @@ level: OBM Nível 1
 *Numero massimo di masse totali distinte ottenibili da sei dischi di 1–6 kg*
 
 > Esmeralda ha comprato sei dischi di ferro da usare con un attrezzo di ginnastica. I dischi hanno masse pari a $1, 2, 3, 4, 5,$ e $6$ chilogrammi, rispettivamente. Esmeralda può combinarli per ottenere altre masse; per esempio:
-> $$1\text{ disc of }2\,\text{kg} + 1\text{ disc of }6\,\text{kg} = 8\,\text{kg}.$$
+> $$1\text{ disco di }2\,\text{kg} + 1\text{ disco di }6\,\text{kg} = 8\,\text{kg}.$$
 > Qual è il numero massimo di masse diverse che può ottenere?
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -434,7 +434,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Diagonal sums in a 10×10 grid; sum mod 100 for diagonal 2007*
+*a) Qual é a soma dos elementos da diagonal $9$?*
 
 > Observe como a grade ao lado é preenchida.
 >

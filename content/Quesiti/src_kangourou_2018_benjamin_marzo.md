@@ -82,8 +82,7 @@ level: kangourou
 \end{document}
 ```
 
-> The star in the figure is formed by four equilateral triangles and one quadra-
-> to. Il perimetro del quadrato misura 36 cm. Quanto vale quello della stella?
+> La stella in figura è formata da quattro triangoli equilateri e da un quadrato. Il perimetro del quadrato misura 36 cm. Quanto vale quello della stella?
 > A) 144 cm	
 > B) 120 cm	
 > C) 104 cm	

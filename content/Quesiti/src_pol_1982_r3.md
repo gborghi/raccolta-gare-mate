@@ -132,14 +132,15 @@ level: Olimpiade Polacca Round 3
 *Coprire un insieme finito di punti su un piano con quadrati aperti aventi un rapporto punti/area limitato*
 
 > Su un piano è dato un insieme finito di punti. Dimostrare che i punti possono essere coperti da quadrati aperti $Q_1, Q_2, \ldots, Q_n$ tali che
-> $$1 \le \frac{N_j}{S_j} \le 4 \quad \text{for } j = 1, \ldots, n,$$
+> $$1 \le \frac{N_j}{S_j} \le 4 \quad \text{per } j = 1, \ldots, n,$$
 > dove $N_j$ è il numero di punti appartenenti all'insieme all'interno del quadrato $Q_j$ e $S_j$ è l'area di $Q_j$.
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
-**Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]], [[method_induzione|Induzione]]
+**Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Analisi per casi]], [[method_induzione|Induzione]]
 **Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_conteggio_sistematico|Conteggio sistematico]]
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Geometria]]
+
 
 
 <span class="atom-split" id="q05" data-atom="q05" data-title="Quesito 5" data-tags="topic_aritmetica,topic_algebra,topic_combinatoria,method_invarianti,method_congruenze,method_casework,method_colorazione,skill_manipolazione_algebrica,skill_casework_accurato,skill_lettura_attenta"></span>

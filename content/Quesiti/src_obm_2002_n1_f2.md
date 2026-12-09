@@ -231,9 +231,9 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Bastoncini: totalizza esattamente 40 punti; conta i numeri distinti di bastoncini sufficienti*
+*Bastoncini verdi, blu, gialli, rossi e il nero da 50: in quanti modi si fanno 40 punti*
 
-> Nel gioco del pega-varetas (raccogli i bastoncini), i bastoncini verdi valgono 5 punti ciascuno, quelli blu valgono 10 punti, quelli gialli valgono 15 punti e quelli rossi valgono 20 punti. Ci sono 5 bastoncini di ogni colore. Carlinhos è riuscito a totalizzare 40 punti in un round. Considerando solo il numero di bastoncini di ogni colore, in quanti modi diversi avrebbe potuto ottenere questo punteggio, supponendo che fosse sempre possibile prendere bastoncini di qualsiasi colore?
+> Nel gioco del pega-varetas i bastoncini verdi valgono 5 punti ciascuno, quelli blu 10, quelli gialli 15, quelli rossi 20 e quello nero 50. Ce ne sono 5 verdi, 5 blu, 10 gialli, 10 rossi e 1 nero. Carlinhos ha fatto 40 punti in una mossa. Contando solo il numero di bastoncini e i loro colori, in quanti modi diversi avrebbe potuto ottenere quel punteggio, supponendo che in ciascun caso fosse possibile prendere i bastoncini necessari?
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -245,9 +245,9 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Pick-up sticks: score exactly 40 points; count distinct numbers of sticks that suffice*
+*Green, blue, yellow, red and the black stick worth 50: how many ways to score 40*
 
-> In the game of pega-varetas (pick-up sticks), green sticks are worth 5 points each, blue sticks are worth 10 points, yellow sticks are worth 15 points, and red sticks are worth 20 points. There are 5 sticks of each color. Carlinhos managed to score 40 points in one round. Considering only the number of sticks of each color, in how many different ways could he have achieved this score, assuming it was always possible to pick sticks of any color?
+> In the game of pick-up sticks, the green sticks are worth 5 points each, the blue ones 10, the yellow ones 15, the red ones 20 and the black one 50. There are 5 green, 5 blue, 10 yellow, 10 red and 1 black. Carlinhos scored 40 points in one turn. Counting only the number of sticks and their colours, in how many different ways could he have got that score, assuming that in each case it was possible to pick the sticks needed?
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]

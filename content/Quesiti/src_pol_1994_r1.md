@@ -65,13 +65,13 @@ level: Olimpiade Polacca Round 1
 *Funzioni a valore assoluto iterate: f_{n+1}=|f_n-2|, f_0=|x|; risolvere f_n(x)=1*
 
 > La successione di funzioni $f_n : \mathbb{R} \to \mathbb{R}$ è data da $f_0(x) = |x|$ e, per ogni $n$,
-> $$f_{n+1}(x) = |f_n(x) - 2| \quad \text{for all } x.$$
+> $$f_{n+1}(x) = |f_n(x) - 2| \quad \text{per ogni } x.$$
 > Risolvi l'equazione $f_n(x) = 1$, dove $n$ è un intero positivo dato.
 
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_insiemi_funzioni|Insiemi e funzioni]], [[topic_funzionali|Equazioni funzionali / successioni]]
-**Metodo:** [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]], [[method_casework|Casework]]
-**Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_casework_accurato|Casework accurato]]
+**Metodo:** [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]], [[method_casework|Analisi per casi]]
+**Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di schemi]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_casework_accurato|Analisi accurata per casi]]
 **Area:** [[Algebra e Analisi]]
 
 

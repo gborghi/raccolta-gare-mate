@@ -298,7 +298,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prime divisor p of a^3-3a+1 with p not 3 has the form 9k+1 or 9k-1*
+*Seja $a$ inteiro positivo e $p$ um divisor primo de $a^3 - 3a + 1$ com $p \ne 3$.*
 
 > Seja $a$ inteiro positivo e $p$ um divisor primo de $a^3 - 3a + 1$ com $p \ne 3$. Prove que $p$ é da forma $9k + 1$ ou $9k - 1$, sendo $k$ inteiro.
 

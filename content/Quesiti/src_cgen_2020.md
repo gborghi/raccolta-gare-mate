@@ -15,7 +15,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Nombres pointés : un entier n ≥ 2 est pointé s’il existe n entiers consécutifs dont chacun possède un facteur premier p > n ; existence, grands nombres pointés, comptage au moyen des coefficients binomiaux et estimations logarithmiques.*
+*Nombres pointus : n est pointu s’il a au plus un facteur premier, ou si ses deux plus grands facteurs premiers p > q vérifient p ≥ 2q. Suites arbitrairement longues d’entiers pointus consécutifs, via les coefficients binomiaux F_{n,k} et des estimations logarithmiques.*
 
 > Problème 1 : Nombres pointus
 >
@@ -156,115 +156,279 @@ level: Concours Général
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Numeri puntati: un intero n>=2 è puntato se esistono n numeri interi consecutivi ognuno con un fattore primo p>n; esistenza, grandi numeri puntati, conteggiamento tramite coefficienti binomiali e stime logaritmiche.*
+*Numeri appuntiti: n è appuntito se ha al più un fattore primo, oppure se i due fattori primi più grandi p > q verificano p ≥ 2q. Successioni arbitrariamente lunghe di interi appuntiti consecutivi, tramite i coefficienti binomiali F_{n,k} e stime logaritmiche.*
 
-> Problema 1: Numeri puntati (Nombres pointus).
-> 
-> $n$ sia un numero naturale con $n \geq 2$. Diciamo che $n$ è puntato se esistono $n$ numeri interi consecutivi che ciascuno di essi ammette un fattore primo $p > n$ (l'ineguaglianza $p \geq n$ non è sufficiente).
-> 
-> Ad esempio, $1$ è puntato, e basta che il numero intero $n$ stesso non abbia fattore primo $p > n$; quindi $5$ non è puntato poiché $5$ non ha fattore primo strettamente superiore a $5$. D'altra parte $4$ non è puntato. I numeri $146$, $147 = 3 \times 7^2$ e $2 + 2 \times 3$ sono puntati.
-> 
-> Cerchiamo di stabilire la seguente proprietà $\mathscr{P}$: per ogni numero intero $m \geq 1$, esiste un numero intero $n$ in modo che tutti i numeri interi consecutivi $m$ $n+1, n+2, \ldots, n+m$ siano puntati.
-> 
-> 1.1 Alcuni esempi. 1. Il numero $2020$ è puntato? 2. Qual è il numero naturale puntato più piccolo non uguale a $1$? 3. Quale è il numero più piccolo puntato che possiede almeno due fattori primi distinti? 4. Mostrare che esistono infiniti numeri non puntati. 5. Mostrare che esistono infinitamente molti numeri punti. 6. Indicare i numeri non indicati tra $1$ e $20$. Qual è la lunghezza massima di una sequenza di numeri consecutivi non puntati tra $1$ e $20$?
-> 
-> 1.2 Un po' sui numeri a grandi punte. Abbiamo impostato $0! = 1$ e $\ell! = 1 \times 2 \times \cdots \times \ell = \ell(\ell-1)!$ per ogni intero $\ell \geq 1$. $k$ e $n$ siano due numeri naturali con $k \leq n$. Ricordiamo che il numero $$\frac{n!}{k!(n-k)!}$$ è un numero intero; lo denonizziamo $F_{n,k}$. 7. a. Calcolare i valori dei numeri $F_{5,1}$ e $F_{5,k}$. b. Dimostrare che, se $k = 0$ o $k = n$, allora $F_{n,k} = 1$. c. Dimostrare che, se $1 \leq k \leq n-1$, allora $F_{n,k} = F_{n-1,k} + F_{n-1,k-1}$. d. Deduzione che per ogni numero naturale $n$ e per ogni numero naturale $k \leq n$, $F_{n,k}$ è un multiple di $2^n$. Nelle parti che seguono, per un numero naturale $n$, indichiamo con $\mathrm{P}_n$ l'insieme dei numeri primi $p$ tale che $n+1 \leq p \leq 2n$, e indichiamo con $\pi_n$ il numero di elementi di $\mathrm{P}_n$. 8. a. Mostra che per ogni numero primo $p$ appartenente al set $\mathrm{P}_n$, l'intero $F_{2n,n}$ è divisibile per $p$. b. Mostra che $\pi_n \leq n$. c. Dimostrare che, se $p$ e $q$ sono due numeri primi distinti appartenenti all'insieme $\mathrm{P}_n$, allora $F_{2n,n}$ è divisibile da $d$ (il prodotto). d. Riduzione di $n^{\pi_n} \leq 2^{2n}$.
-> 
-> 1.3 Questi insieme con pochi elementi. $b$ sia un numero naturale con $b \neq 0$. $f_b : ]0,+\infty[ \to \mathbb{R}$ sia la funzione definita da $$f_b(x) = \frac{(\ln(x))^b}{x} \quad \text{for } x > 0.$$ 9. a. $x$ sia un numero reale tale che $x > 1$, e $y = \ln(x) > 0$. Mostrare che $$f_b(x) = \frac{b^b}{(\exp(y)/y)^b}.$$ b. Riduzione di $\lim_{x \to +\infty} f_b(x) = 0$. In tutto il resto di questa parte, consideriamo i numeri naturali $\ell$ e $n$ con $n \geq 2$. 10. Indichiamo con $A_\ell$ l'insieme di numeri naturali non zero che hanno tutti i loro fattori primi inferiori o uguali a $2^\ell$. a. I numeri primi inferiori a $2^\ell$: qual è la cardinalità di questo insieme? b. Denotare con $p_1, p_2, \ldots, p_k$ i numeri primi inferiori o uguali a $2^\ell$, numerati in ordine crescente. Il $a$ deve essere un elemento di $A_\ell$ inferiore o uguale a $n$. Dimostrare che esistono numeri naturali $\alpha_1, \alpha_2, \ldots, \alpha_k$ tali da $a = p_1^{\alpha_1} \times p_2^{\alpha_2} \times \cdots \times p_k^{\alpha_k}$. c. Riduzione che $A_\ell$ abbia almeno $$\left(\frac{\ln(n)}{\ln(2)} + 1\right)^{2^\ell}$$ elementi inferiori o uguali a $n$. d. Abbiamo impostato $b = 2^\ell$. Dimostrare che $A_\ell$ ha almeno $$\frac{2}{(\ln(2))^{2^\ell}} = f_b(2n) \times n$$ elementi inferiori o uguali a $n$. 11. a. $k$ sia un numero naturale non zero. Ricordiamo che l'insieme $\mathrm{P}_{j,k}$ designa l'insieme dei numeri primi $p$ in modo tale che $2^k + 1 \leq p \leq 2 \times 2^k$, e che $\pi_{j,k}$ sia il numero dei suoi elementi. Indichiamo con $B_{\ell,1}$ l'insieme di numeri naturali non zero che hanno tutti i loro fattori primi superiori a $2^\ell$ e inferiori o uguali a $n$. Indicare $\mathrm{P}_{j,1} \cup \mathrm{P}_{j,2} \cup \ldots$ b. Mostrare che qualsiasi elemento dell'insieme $B_{\ell,1}$ è... c. $\mu$ sia un numero naturale non zero. Determinare i numeri naturali non zero inferiori o uguali a $n$ che sono multipli di $\mu$ e inferiori o uguali a $n/p$. d. Deduzione che l'insieme $B_{\ell,1}$ abbia al massimo $n \times \pi_n/2^k$ elementi inferiori o uguali a $n$. e. $p_1, p_2$ siano due numeri primi distinti. Dimostrare che il numero di numeri naturali non zero inferiori o uguali a $n$ che sono multipli di $p_1$ e di $p_2$ è inferiore o uguale a $n/(p_1 \times p_2)$. f. Riduzione che $B_{\ell,1}$ abbia almeno $4n/4^\ell$ elementi inferiori o uguali a $n$. g. Riduzione che $B_{\ell,1}$ abbia almeno $4n/4^\ell$ elementi inferiori o uguali a $n$. 12. Per ogni intero $k \geq 2$, indichiamo anche con $C_k$ l'insieme $\{B_{k-1} \cup B_{k-2} \cup \ldots\}$ o $B_{k,2}$. a. Qual è l'elemento più grande dell'insieme $C_2$? b. Deduzione che l'insieme $C_4$ abbia al massimo $$\frac{4n}{k^2} \leq \frac{4n}{k(k-1)}$$ elementi inferiori o uguali a $n$. 13. Ora si fissa $\ell \geq 2$, e si denota con $D_\ell$ l'insieme di numeri naturali non zero che appartengono a $C_k$ per nessun $k$. a. Dimostrare che qualsiasi elemento di $\{1, \ldots, n\}$ appartenente a $D_\ell$ appartiene a uno degli insiemi $C_2, C_3, \ldots, C_\ell$. b. Mostrare che per ogni numero intero $k \geq 2$, uno ha $$\frac{1}{k^2} \leq \frac{1}{k(k-1)} = \frac{1}{k-1} - \frac{1}{k}.$$ c. Riduzione che $D_\ell$ abbia almeno $8n/(\ell-1)$ elementi inferiori o uguali a $n$.
-> 
-> 1.4 Molti numeri puntati. In questa parte, consideriamo un numero naturale fisso non zero $n$. 14. Mostrare che esiste un intero $\ell \geq 2$ tale che, per ogni intero $n \geq 1$, l'insieme $D_\ell$ abbia al massimo $n$ elementi inferiori o uguali a $3$ (inferiori o uguali a $3\delta n$). In quanto segue, consideriamo tale numero intero $\ell$. 15. a. $n$ sia un numero naturale non zero. Dimostrare che, se $n$ non è puntato, allora $n$ appartiene a $A_\ell$ o a $D_\ell$. b. Mostrare che esistono almeno $n/2$ numeri naturali inferiori o uguali a $n$ che non sono puntati (inferiori o uguali a $3\delta n$). 16. Dimostrare che esiste un numero intero $n \geq 1$ tale da $\exp(\delta n)$ per ogni $n \geq 1$. 17. Deduire che esiste un numero naturale $k$ inferiore o uguale a $2\delta n$ in modo tale che ciascuno dei numeri interi $mk+1, mk+2, \ldots, m(k+1)$ sia puntato. 18. Provare la proprietà $\mathscr{P}$ introdotta nel preambolo della dichiarazione.
+> **Problema 1: Numeri appuntiti**
+>
+> Sia $n$ un intero naturale non nullo. Si dice che $n$ è appuntito se $n$ ha al più un fattore primo, oppure se, indicando con $p$ e $q$ i due fattori primi più grandi di $n$, con $p > q$, vale la disuguaglianza $p \geqslant 2q$.
+>
+> Per esempio, $1$ è appuntito, perché non ha alcun fattore primo. Allo stesso modo, $25$ è appuntito, perché ha un solo fattore primo, e $147$ è appuntito, perché $147 = 3 \times 7^2$ e $7 \geqslant 2 \times 3$. Al contrario, $105$ non è appuntito, poiché $105 = 3 \times 5 \times 7$ e $7 < 2 \times 5$.
+>
+> In questo problema si cerca di dimostrare che esistono successioni arbitrariamente lunghe di interi consecutivi appuntiti. Più precisamente, si vuole dimostrare la proprietà $\mathscr{P}$ seguente:
+>
+> Per ogni intero $m \geqslant 1$, esiste un intero $n \geqslant 0$ tale che i numeri $n + 1$, $n + 2$, $\ldots$, $n + m$ siano tutti appuntiti.
+>
+> 1.1 Qualche esempio
+>
+> 1. Il numero $2020$ è appuntito?
+>
+> 2. Qual è il più piccolo intero naturale non nullo che non sia appuntito?
+>
+> 3. Qual è il più piccolo numero appuntito che possieda almeno quattro fattori primi distinti?
+>
+> 4. Dimostrare che esiste un’infinità di numeri appuntiti.
+>
+> 5. Dimostrare che esiste un’infinità di interi naturali non nulli che non sono appuntiti.
+>
+> 6. Elencare i numeri appuntiti tra $1$ e $20$ inclusi. Qual è la lunghezza massima di una successione di numeri appuntiti consecutivi tra $1$ e $20$?
+>
+> 1.2 Pochi numeri primi grandi
+>
+> Si pone $0! = 1$, e $\ell! = 1 \times 2 \times \cdots \times \ell = \ell(\ell - 1)!$ per ogni intero $\ell \geqslant 1$. Siano allora $k$ e $n$ due interi naturali tali che $k \leqslant n$. Si considera la frazione
+> $$\frac{n!}{k!(n - k)!}$$
+> che si indica con $F_{n,k}$.
+>
+> 7. a. Calcolare i valori dei numeri $F_{3,1}$ e $F_{9,4}$.
+>
+> b. Dimostrare che, se $k = 0$ o $k = n$, allora $F_{n,k} = 1$.
+>
+> c. Dimostrare che, se $1 \leqslant k \leqslant n - 1$, allora $F_{n,k} = F_{n-1,k} + F_{n-1,k-1}$.
+>
+> d. Dedurne che, per ogni intero naturale $n$ e per ogni intero naturale $k \leqslant n$, $F_{n,k}$ è un intero naturale non nullo minore o uguale a $2^n$.
+>
+> In questa domanda e nelle parti che seguono, per ogni intero naturale $n$, si indica con $\mathrm{P}_n$ l’insieme dei numeri primi $p$ tali che $n + 1 \leqslant p \leqslant 2n$, e si indica con $\pi_n$ il numero di elementi di $\mathrm{P}_n$.
+>
+> 8. a. Dimostrare che, per ogni numero primo $p$ appartenente all’insieme $\mathrm{P}_n$, l’intero $F_{2n,n}$ è divisibile per $p$.
+>
+> b. Dimostrare che, se $a$, $b$ e $c$ sono interi naturali non nulli tali che $b$ e $c$ sono primi tra loro e dividono $a$, allora anche l’intero $bc$ divide $a$.
+>
+> c. Sia $d$ il prodotto di tutti gli elementi di $\mathrm{P}_n$. Dimostrare che l’intero $F_{2n,n}$ è divisibile per $d$.
+>
+> d. Dedurne che $n^{\pi_n} \leqslant 2^{2n}$.
+>
+> 1.3 Insiemi con pochi elementi
+>
+> Siano $b$ un intero naturale non nullo, e $f_b :]0; +\infty[\to \mathbb{R}$ la funzione definita da
+> $$f_b(x) = \frac{(\ln(x))^b}{x} \quad \text{per ogni } x > 0.$$
+>
+> 9. a. Siano $x$ un numero reale tale che $x > 1$, e $y = \ln(x)/b$. Dimostrare che
+> $$f_b(x) = \frac{b^b}{(\exp(y)/y)^b}.$$
+>
+> b. Dedurne che $\lim_{x \to +\infty} f_b(x) = 0$.
+>
+> Nel seguito di questa parte si considerano due interi naturali non nulli $\ell$ e $n$ fissati, tali che $n \geqslant 2$.
+>
+> 10. Si indica con $A_\ell$ l’insieme degli interi naturali non nulli i cui fattori primi sono tutti minori o uguali a $2^\ell$.
+>
+> a. Tra gli interi compresi tra $1$ e $30$ inclusi, quali appartengono all’insieme $A_2$?
+>
+> b. Si indicano con $p_1$, $p_2$, $\ldots$, $p_k$ i numeri primi minori o uguali a $2^\ell$, numerati in ordine crescente. Sia allora $a$ un elemento di $A_\ell$ minore o uguale a $n$. Siano $\alpha_1$, $\alpha_2$, $\ldots$, $\alpha_k$ gli interi naturali tali che
+> $$a = p_1^{\alpha_1} \times p_2^{\alpha_2} \times \cdots \times p_k^{\alpha_k}.$$
+> Dimostrare che gli interi naturali $\alpha_1$, $\alpha_2$, $\ldots$, $\alpha_k$ sono tutti minori o uguali a $\ln(n)/\ln(2)$.
+>
+> c. Dedurne che $A_\ell$ conta al più
+> $$\left(\frac{\ln(n)}{\ln(2)} + 1\right)^{2^\ell}$$
+> elementi minori o uguali a $n$.
+>
+> d. Si pone $b = 2^\ell$. Dimostrare che $A_\ell$ conta al più
+> $$\frac{2}{(\ln(2))^b} \times f_b(2n) \times n$$
+> elementi minori o uguali a $n$.
+>
+> 11. Sia $k$ un intero naturale non nullo. Si ricorda che l’insieme $\mathrm{P}_{2^k}$ è l’insieme dei numeri primi $p$ tali che $2^k + 1 \leqslant p \leqslant 2 \times 2^k$, e che $\pi_{2^k}$ è il numero di elementi di $\mathrm{P}_{2^k}$.
+>
+> a. Esplicitare gli insiemi $\mathrm{P}_{2^1}$ e $\mathrm{P}_{2^2}$.
+>
+> Si indica con $B_{k,1}$ l’insieme degli interi naturali non nulli che hanno almeno un fattore primo nell’insieme $\mathrm{P}_{2^k}$, e con $B_{k,2}$ l’insieme degli interi naturali non nulli che hanno almeno due fattori primi distinti nell’insieme $\mathrm{P}_{2^k}$.
+>
+> b. Qual è il più piccolo elemento dell’insieme $B_{2,2}$?
+>
+> c. Sia $p$ un numero primo. Dimostrare che il numero degli interi naturali non nulli minori o uguali a $n$ e multipli di $p$ è al più $n/p$.
+>
+> d. Dimostrare che l’insieme $B_{k,1}$ conta al più $n \times \pi_{2^k}/2^k$ elementi minori o uguali a $n$.
+>
+> e. Dedurne che l’insieme $B_{k,1}$ conta al più $2n/k$ elementi minori o uguali a $n$.
+>
+> f. Siano $p_1$ e $p_2$ due numeri primi distinti. Dimostrare che il numero degli interi naturali non nulli minori o uguali a $n$ e multipli di $p_1$ e di $p_2$ è al più $n/(p_1 \times p_2)$.
+>
+> g. Dedurne che l’insieme $B_{k,2}$ conta al più $4n/k^2$ elementi minori o uguali a $n$.
+>
+> 12. Per ogni intero $k \geqslant 2$, si indica anche con $C_k$ l’insieme $B_{k-1,1} \cap B_{k,1} \cup B_{k,2}$.
+>
+> a. Qual è il più piccolo elemento dell’insieme $C_2$?
+>
+> b. Dimostrare che l’insieme $C_k$ conta al più
+> $$\frac{4n}{k^2} + \frac{4n}{k(k - 1)}$$
+> elementi minori o uguali a $n$.
+>
+> 13. Si fissa ora un intero $\ell \geqslant 2$, e si indica con $D_\ell$ l’insieme degli interi che appartengono ad almeno uno degli insiemi $C_k$ tali che $k \geqslant \ell$.
+>
+> a. Dimostrare che ogni elemento di $\{1, \ldots, n\}$ appartenente all’insieme $D_\ell$ appartiene a uno degli insiemi $C_\ell, C_{\ell+1}, \ldots, C_n$.
+>
+> b. Dimostrare che, per ogni intero $k \geqslant 2$,
+> $$\frac{1}{k^2} + \frac{1}{k(k - 1)} \leqslant \frac{1}{k - 1} - \frac{1}{k}.$$
+>
+> c. Dedurne che $D_\ell$ conta al più $8n/(\ell - 1)$ elementi minori o uguali a $n$.
+>
+> 1.4 Molti numeri appuntiti
+>
+> In questa parte si considera un intero naturale non nullo $m$ fissato.
+>
+> 14. Dimostrare che esiste un intero $\ell \geqslant 2$ tale che, per ogni intero $n \geqslant 1$, l’insieme $D_\ell$ conta al più $n$ elementi minori o uguali a $3mn$.
+>
+> Nel seguito si considera anche un tale intero $\ell$.
+>
+> 15. Sia $a$ un intero naturale non nullo. Dimostrare che, se $a$ non è appuntito, allora $a$ appartiene a $A_\ell$ o a $D_\ell$.
+>
+> 16. Dimostrare che esiste un intero $n \geqslant 1$ tale che l’insieme $A_\ell$ conta al più $n$ elementi minori o uguali a $3mn$.
+>
+> 17. Dedurne che esiste un intero naturale $k$ minore o uguale a $2n$ tale che ciascuno degli interi $mk + 1$, $mk + 2$, $\ldots$, $m(k + 1)$ sia appuntito.
+>
+> 18. Dimostrare la proprietà $\mathscr{P}$ introdotta nel preambolo dell’enunciato.
 
-**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_disuguaglianze|Disuguaglianze]]
-**Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]], [[method_congruenze|Aritmetica modulare / congruenze]], [[method_conteggio|Conteggio combinatorio]], [[method_disuguaglianze|Disuguaglianze classiche]], [[method_telescoping|Somme telescopiche]], [[method_induzione|Induzione]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta del testo]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_stima|Stima e approssimazione]], [[skill_astrazione|Astrazione / generalizzazione]]
+**Topic:** [[topic_aritmetica|Aritmetica]], [[topic_combinatoria|Combinatoria]], [[topic_disuguaglianze|Disuguaglianze]]
+**Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_congruenze|Congruenze]], [[method_conteggio|Conteggio]], [[method_disuguaglianze|Disuguaglianze]], [[method_telescoping|Somme telescopiche]], [[method_induzione|Induzione]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_stima|Stima]], [[skill_astrazione|Astrazione]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]], [[Algebra e Analisi]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1gqclWWaTQPwXGISec96nuFGo_EJgQbQL/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Pointed numbers: an integer n>=2 is pointed if there exist n consecutive integers each having a prime factor p>n; existence, large pointed numbers, counting via binomial coefficients and logarithmic estimates.*
+*Sharp numbers: n is sharp if it has at most one prime factor, or if its two largest prime factors p > q satisfy p ≥ 2q. Arbitrarily long runs of consecutive sharp integers, via the binomial coefficients F_{n,k} and logarithmic estimates.*
 
-> Problem 1: Pointed numbers (Nombres pointus).
-> 
-> Let $n$ be a natural number with $n \geq 2$. We say that $n$ is pointed if there exist $n$ consecutive integers each of which admits a prime factor $p > n$ (the inequality $p \geq n$ does not suffice).
-> 
-> For example, $1$ is pointed, and it is enough that the integer $n$ itself has no prime factor $p > n$; thus $5$ is not pointed since $5$ has no prime factor strictly greater than $5$. On the other hand $4$ is not pointed. The numbers $146$, $147 = 3 \times 7^2$ and $2 + 2 \times 3$ are pointed.
-> 
-> We seek to establish the following property $\mathscr{P}$: for every integer $m \geq 1$, there exists an integer $n$ such that the $m$ consecutive integers $n+1, n+2, \ldots, n+m$ are all pointed.
-> 
-> 1.1 Some examples.
-> 1. Is the number $2020$ pointed?
-> 2. Which is the smallest pointed natural number not equal to $1$?
-> 3. Which is the smallest pointed number possessing at least two distinct prime factors?
-> 4. Show that there exist infinitely many non-pointed numbers.
-> 5. Show that there exist infinitely many pointed numbers.
-> 6. Establish the non-pointed numbers between $1$ and $20$. What is the maximal length of a sequence of consecutive non-pointed numbers between $1$ and $20$?
-> 
-> 1.2 A bit on large pointed numbers.
-> We set $0! = 1$ and $\ell! = 1 \times 2 \times \cdots \times \ell = \ell(\ell-1)!$ for every integer $\ell \geq 1$. Let $k$ and $n$ be two natural numbers with $k \leq n$. We recall that the number
-> $$\frac{n!}{k!(n-k)!}$$
-> is an integer; we denote it $F_{n,k}$.
-> 7. a. Compute the values of the numbers $F_{5,1}$ and $F_{5,k}$.
->    b. Show that, if $k = 0$ or $k = n$, then $F_{n,k} = 1$.
->    c. Show that, if $1 \leq k \leq n-1$, then $F_{n,k} = F_{n-1,k} + F_{n-1,k-1}$.
->    d. Deduce that, for every natural number $n$ and every natural number $k \leq n$, $F_{n,k}$ is a multiple of $2^n$.
-> In the parts that follow, for a natural number $n$, we denote by $\mathrm{P}_n$ the set of prime numbers $p$ such that $n+1 \leq p \leq 2n$, and we denote by $\pi_n$ the number of elements of $\mathrm{P}_n$.
-> 8. a. Show that, for every prime number $p$ belonging to the set $\mathrm{P}_n$, the integer $F_{2n,n}$ is divisible by $p$.
->    b. Show that $\pi_n \leq n$.
->    c. Show that, if $p$ and $q$ are two distinct prime numbers belonging to the set $\mathrm{P}_n$, then $F_{2n,n}$ is divisible by $d$ (the product).
->    d. Deduce that $n^{\pi_n} \leq 2^{2n}$.
-> 
-> 1.3 These sets with few elements.
-> Let $b$ be a natural number with $b \neq 0$. Let $f_b : ]0,+\infty[ \to \mathbb{R}$ be the function defined by
-> $$f_b(x) = \frac{(\ln(x))^b}{x} \quad \text{for } x > 0.$$
-> 9. a. Let $x$ be a real number such that $x > 1$, and let $y = \ln(x) > 0$. Show that
+> **Problem 1: Sharp numbers**
+>
+> Let $n$ be a nonzero natural number. One says that $n$ is sharp if $n$ has at most one prime factor, or if, writing $p$ and $q$ for the two largest prime factors of $n$, with $p > q$, the inequality $p \geqslant 2q$ holds.
+>
+> For example, $1$ is sharp, because it has no prime factor. Likewise, $25$ is sharp, because it has only one prime factor, and $147$ is sharp, because $147 = 3 \times 7^2$ and $7 \geqslant 2 \times 3$. On the contrary, $105$ is not sharp, since $105 = 3 \times 5 \times 7$ and $7 < 2 \times 5$.
+>
+> In this problem one seeks to show that there exist arbitrarily long sequences of consecutive sharp integers. More precisely, one wishes to prove the following property $\mathscr{P}$:
+>
+> For every integer $m \geqslant 1$, there exists an integer $n \geqslant 0$ such that the numbers $n + 1$, $n + 2$, $\ldots$, $n + m$ are all sharp.
+>
+> 1.1 Some examples
+>
+> 1. Is the number $2020$ sharp?
+>
+> 2. What is the smallest nonzero natural number that is not sharp?
+>
+> 3. What is the smallest sharp number possessing at least four distinct prime factors?
+>
+> 4. Show that there exist infinitely many sharp numbers.
+>
+> 5. Show that there exist infinitely many nonzero natural numbers that are not sharp.
+>
+> 6. List the sharp numbers between $1$ and $20$ inclusive. What is the maximal length of a sequence of consecutive sharp numbers between $1$ and $20$?
+>
+> 1.2 Few large prime numbers
+>
+> Set $0! = 1$, and $\ell! = 1 \times 2 \times \cdots \times \ell = \ell(\ell - 1)!$ for every integer $\ell \geqslant 1$. Let $k$ and $n$ be two natural numbers such that $k \leqslant n$. One considers the fraction
+> $$\frac{n!}{k!(n - k)!}$$
+> which one denotes $F_{n,k}$.
+>
+> 7. a. Compute the values of the numbers $F_{3,1}$ and $F_{9,4}$.
+>
+> b. Show that if $k = 0$ or $k = n$, then $F_{n,k} = 1$.
+>
+> c. Show that if $1 \leqslant k \leqslant n - 1$, then $F_{n,k} = F_{n-1,k} + F_{n-1,k-1}$.
+>
+> d. Deduce that, for every natural number $n$ and every natural number $k \leqslant n$, $F_{n,k}$ is a nonzero natural number less than or equal to $2^n$.
+>
+> In this question and in the parts that follow, for every natural number $n$, write $\mathrm{P}_n$ for the set of primes $p$ such that $n + 1 \leqslant p \leqslant 2n$, and write $\pi_n$ for the number of elements of $\mathrm{P}_n$.
+>
+> 8. a. Show that, for every prime $p$ belonging to the set $\mathrm{P}_n$, the integer $F_{2n,n}$ is divisible by $p$.
+>
+> b. Show that if $a$, $b$ and $c$ are nonzero natural numbers such that $b$ and $c$ are coprime and both divide $a$, then the integer $bc$ divides $a$ as well.
+>
+> c. Let $d$ be the product of all the elements of $\mathrm{P}_n$. Show that the integer $F_{2n,n}$ is divisible by $d$.
+>
+> d. Deduce that $n^{\pi_n} \leqslant 2^{2n}$.
+>
+> 1.3 Sets with few elements
+>
+> Let $b$ be a nonzero natural number, and let $f_b :]0; +\infty[\to \mathbb{R}$ be the function defined by
+> $$f_b(x) = \frac{(\ln(x))^b}{x} \quad \text{for every } x > 0.$$
+>
+> 9. a. Let $x$ be a real number such that $x > 1$, and let $y = \ln(x)/b$. Show that
 > $$f_b(x) = \frac{b^b}{(\exp(y)/y)^b}.$$
->    b. Deduce that $\lim_{x \to +\infty} f_b(x) = 0$.
-> In all the rest of this part, we consider natural numbers $\ell$ and $n$ with $n \geq 2$.
-> 10. We denote by $A_\ell$ the set of nonzero natural numbers having all their prime factors inferior or equal to $2^\ell$.
->     a. The prime numbers inferior to $2^\ell$: what is the cardinality of this set?
->     b. Denote by $p_1, p_2, \ldots, p_k$ the prime numbers inferior or equal to $2^\ell$, numbered in increasing order. Let $a$ be an element of $A_\ell$ inferior or equal to $n$. Show that there exist natural numbers $\alpha_1, \alpha_2, \ldots, \alpha_k$ such that $a = p_1^{\alpha_1} \times p_2^{\alpha_2} \times \cdots \times p_k^{\alpha_k}$.
->     c. Deduce that $A_\ell$ has at most
+>
+> b. Deduce that $\lim_{x \to +\infty} f_b(x) = 0$.
+>
+> In the rest of this part, one considers two fixed nonzero natural numbers $\ell$ and $n$, such that $n \geqslant 2$.
+>
+> 10. Write $A_\ell$ for the set of nonzero natural numbers all of whose prime factors are less than or equal to $2^\ell$.
+>
+> a. Among the integers between $1$ and $30$ inclusive, which ones belong to the set $A_2$?
+>
+> b. Write $p_1$, $p_2$, $\ldots$, $p_k$ for the primes less than or equal to $2^\ell$, numbered in increasing order. Let $a$ be an element of $A_\ell$ that is less than or equal to $n$. Let $\alpha_1$, $\alpha_2$, $\ldots$, $\alpha_k$ be the natural numbers such that
+> $$a = p_1^{\alpha_1} \times p_2^{\alpha_2} \times \cdots \times p_k^{\alpha_k}.$$
+> Show that the natural numbers $\alpha_1$, $\alpha_2$, $\ldots$, $\alpha_k$ are all less than or equal to $\ln(n)/\ln(2)$.
+>
+> c. Deduce that $A_\ell$ has at most
 > $$\left(\frac{\ln(n)}{\ln(2)} + 1\right)^{2^\ell}$$
-> elements inferior or equal to $n$.
->     d. We set $b = 2^\ell$. Show that $A_\ell$ has at most
-> $$\frac{2}{(\ln(2))^{2^\ell}} = f_b(2n) \times n$$
-> elements inferior or equal to $n$.
-> 11. a. Let $k$ be a nonzero natural number. We recall the set $\mathrm{P}_{j,k}$ designates the set of prime numbers $p$ such that $2^k + 1 \leq p \leq 2 \times 2^k$, and let $\pi_{j,k}$ be the number of its elements. We denote by $B_{\ell,1}$ the set of nonzero natural numbers having all their prime factors superior to $2^\ell$ and inferior or equal to $n$. Show $\mathrm{P}_{j,1} \cup \mathrm{P}_{j,2} \cup \ldots$
->    b. Show that any element of the set $B_{\ell,1}$ is...
->    c. Let $\mu$ be a nonzero natural number. Determine the nonzero natural numbers inferior or equal to $n$ that are multiples of $\mu$ and inferior or equal to $n/p$.
->    d. Deduce that the set $B_{\ell,1}$ has at most $n \times \pi_n/2^k$ elements inferior or equal to $n$.
->    e. Let $p_1, p_2$ be two distinct prime numbers. Show that the number of nonzero natural numbers inferior or equal to $n$ that are multiples of $p_1$ and of $p_2$ is inferior or equal to $n/(p_1 \times p_2)$.
->    f. Deduce that $B_{\ell,1}$ has at most $4n/4^\ell$ elements inferior or equal to $n$.
->    g. Deduce that $B_{\ell,1}$ has at most $4n/4^\ell$ elements inferior or equal to $n$.
-> 12. For every integer $k \geq 2$, we also denote by $C_k$ the set $\{B_{k-1} \cup B_{k-2} \cup \ldots\}$ or $B_{k,2}$.
->     a. What is the largest element of the set $C_2$?
->     b. Deduce that the set $C_4$ has at most
-> $$\frac{4n}{k^2} \leq \frac{4n}{k(k-1)}$$
-> elements inferior or equal to $n$.
-> 13. We now fix $\ell \geq 2$, and we denote by $D_\ell$ the set of nonzero natural numbers that belong to $C_k$ for no $k$.
->     a. Show that any element of $\{1, \ldots, n\}$ belonging to $D_\ell$ belongs to one of the sets $C_2, C_3, \ldots, C_\ell$.
->     b. Show that, for every integer $k \geq 2$, one has
-> $$\frac{1}{k^2} \leq \frac{1}{k(k-1)} = \frac{1}{k-1} - \frac{1}{k}.$$
->     c. Deduce that $D_\ell$ has at most $8n/(\ell-1)$ elements inferior or equal to $n$.
-> 
-> 1.4 Many pointed numbers.
-> In this part, we consider a fixed nonzero natural number $n$.
-> 14. Show that there exists an integer $\ell \geq 2$ such that, for every integer $n \geq 1$, the set $D_\ell$ has at most $n$ elements inferior or equal to $3$ (inferior or equal to $3\delta n$). In what follows, we consider such an integer $\ell$.
-> 15. a. Let $n$ be a nonzero natural number. Show that, if $n$ is not pointed, then $n$ belongs to $A_\ell$ or to $D_\ell$.
->     b. Show that there exist at least $n/2$ natural numbers inferior or equal to $n$ that are not pointed (inferior or equal to $3\delta n$).
-> 16. Show that there exists an integer $n \geq 1$ such that $\exp(\delta n)$ for every $n \geq 1$.
-> 17. Deduce that there exists a natural number $k$ inferior or equal to $2\delta n$ such that each of the integers $mk+1, mk+2, \ldots, m(k+1)$ is pointed.
+> elements less than or equal to $n$.
+>
+> d. Set $b = 2^\ell$. Show that $A_\ell$ has at most
+> $$\frac{2}{(\ln(2))^b} \times f_b(2n) \times n$$
+> elements less than or equal to $n$.
+>
+> 11. Let $k$ be a nonzero natural number. Recall that the set $\mathrm{P}_{2^k}$ is the set of primes $p$ such that $2^k + 1 \leqslant p \leqslant 2 \times 2^k$, and that $\pi_{2^k}$ is the number of elements of $\mathrm{P}_{2^k}$.
+>
+> a. Write out the sets $\mathrm{P}_{2^1}$ and $\mathrm{P}_{2^2}$.
+>
+> Write $B_{k,1}$ for the set of nonzero natural numbers having at least one prime factor in the set $\mathrm{P}_{2^k}$, and write $B_{k,2}$ for the set of nonzero natural numbers having at least two distinct prime factors in the set $\mathrm{P}_{2^k}$.
+>
+> b. What is the smallest element of the set $B_{2,2}$?
+>
+> c. Let $p$ be a prime. Show that the number of nonzero natural numbers less than or equal to $n$ and multiples of $p$ is at most $n/p$.
+>
+> d. Show that the set $B_{k,1}$ has at most $n \times \pi_{2^k}/2^k$ elements less than or equal to $n$.
+>
+> e. Deduce that the set $B_{k,1}$ has at most $2n/k$ elements less than or equal to $n$.
+>
+> f. Let $p_1$ and $p_2$ be two distinct primes. Show that the number of nonzero natural numbers less than or equal to $n$ and multiples of $p_1$ and of $p_2$ is at most $n/(p_1 \times p_2)$.
+>
+> g. Deduce that the set $B_{k,2}$ has at most $4n/k^2$ elements less than or equal to $n$.
+>
+> 12. For every integer $k \geqslant 2$, also write $C_k$ for the set $B_{k-1,1} \cap B_{k,1} \cup B_{k,2}$.
+>
+> a. What is the smallest element of the set $C_2$?
+>
+> b. Show that the set $C_k$ has at most
+> $$\frac{4n}{k^2} + \frac{4n}{k(k - 1)}$$
+> elements less than or equal to $n$.
+>
+> 13. One now fixes an integer $\ell \geqslant 2$, and writes $D_\ell$ for the set of integers that belong to at least one of the sets $C_k$ such that $k \geqslant \ell$.
+>
+> a. Show that every element of $\{1, \ldots, n\}$ belonging to the set $D_\ell$ belongs to one of the sets $C_\ell, C_{\ell+1}, \ldots, C_n$.
+>
+> b. Show that, for every integer $k \geqslant 2$,
+> $$\frac{1}{k^2} + \frac{1}{k(k - 1)} \leqslant \frac{1}{k - 1} - \frac{1}{k}.$$
+>
+> c. Deduce that $D_\ell$ has at most $8n/(\ell - 1)$ elements less than or equal to $n$.
+>
+> 1.4 Many sharp numbers
+>
+> In this part, one considers a fixed nonzero natural number $m$.
+>
+> 14. Show that there exists an integer $\ell \geqslant 2$ such that, for every integer $n \geqslant 1$, the set $D_\ell$ has at most $n$ elements less than or equal to $3mn$.
+>
+> In what follows, one also considers such an integer $\ell$.
+>
+> 15. Let $a$ be a nonzero natural number. Show that if $a$ is not sharp, then $a$ belongs to $A_\ell$ or to $D_\ell$.
+>
+> 16. Show that there exists an integer $n \geqslant 1$ such that the set $A_\ell$ has at most $n$ elements less than or equal to $3mn$.
+>
+> 17. Deduce that there exists a natural number $k$ less than or equal to $2n$ such that each of the integers $mk + 1$, $mk + 2$, $\ldots$, $m(k + 1)$ is sharp.
+>
 > 18. Prove the property $\mathscr{P}$ introduced in the preamble of the statement.
 
-**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_disuguaglianze|Inequalities]]
-**Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_congruenze|Congruenze]], [[method_conteggio|Conteggio]], [[method_disuguaglianze|Disuguaglianze]], [[method_telescoping|Telescoping]], [[method_induzione|Induzione]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_stima|Stima]], [[skill_astrazione|Astrazione]]
+**Topic:** [[topic_aritmetica|Arithmetic and number theory]], [[topic_combinatoria|Combinatorics]], [[topic_disuguaglianze|Inequalities]]
+**Metodo:** [[method_fattorizzazione|Factorisation]], [[method_congruenze|Congruences]], [[method_conteggio|Counting]], [[method_disuguaglianze|Inequalities]], [[method_telescoping|Telescoping]], [[method_induzione|Induction]]
+**Abilita:** [[skill_manipolazione_algebrica|Algebraic manipulation]], [[skill_lettura_attenta|Careful reading]], [[skill_conteggio_sistematico|Systematic counting]], [[skill_stima|Estimation]], [[skill_astrazione|Abstraction]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]], [[Algebra e Analisi|Algebra and analysis]]
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1gqclWWaTQPwXGISec96nuFGo_EJgQbQL/view)
-
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 

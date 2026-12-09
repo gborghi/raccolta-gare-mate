@@ -133,7 +133,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Digital clock equal digits between 0:00 and 23:59*
+*Num relógio digital, que marca de $0{:}00$ até $23{:}59$, quantas vezes por dia o mostrador apresenta todos os algarismos iguais?*
 
 > Num relógio digital, que marca de $0{:}00$ até $23{:}59$, quantas vezes por dia o mostrador apresenta todos os algarismos iguais?
 >
@@ -292,7 +292,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Shaded area in figure with rectangle of area 12*
+*Se a área do retângulo dado é $12$, qual é a área da figura sombreada?*
 
 > Se a área do retângulo dado é $12$, qual é a área da figura sombreada?
 >
@@ -349,7 +349,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Express 25 as sum of two primes in how many ways*
+*De quantas maneiras podemos expressar o número $25$ como uma soma de dois números primos?*
 
 > O número $10$ pode ser escrito de duas formas como soma de dois números primos: $10 = 5 + 5$ e $10 = 7 + 3$. De quantas maneiras podemos expressar o número $25$ como uma soma de dois números primos?
 >
@@ -418,9 +418,9 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Costo dell'alcol per percorrere 600 km a 25 km ogni 3 litri*
+*Quanti reais di alcol servono a Henrique per percorrere 600 km*
 
-> Un litro di alcol costa $R\$0.75$. Henrique's car travels $25$ km on $3$ litres of alcohol. How many reais will Henrique spend on alcohol to travel $600$ km?
+> Un litro di alcol costa $R\$0.75$. L'auto di Henrique percorre $25$ km con $3$ litri di alcol. Quanti reais si spenderanno in alcol per percorrere $600$ km?
 >
 > (A) $54$ \quad (B) $72$ \quad (C) $50$ \quad (D) $52$ \quad (E) $45$
 
@@ -452,7 +452,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two-digit number reversed gives odd; difference equals cube*
+*Podemos afirmar que a soma dos algarismos de $N$ é:*
 
 > Um certo número $N$ de dois algarismos é o quadrado de um número natural. Invertendo-se a ordem dos algarismos desse número, obtém-se um número ímpar. A diferença entre os dois números é o cubo de um número natural. Podemos afirmar que a soma dos algarismos de $N$ é:
 >
@@ -505,7 +505,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Gear and flag position after partial rotation*
+*Nesta condição, podemos afirmar que a posição da bandeirinha na engrenagem da direita é: a) b) c) d) e)*
 
 > Juliano colou uma bandeirinha cinza em cada engrenagem, como mostra a figura abaixo.
 >
@@ -570,7 +570,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Boxes of palm hearts stacked in crates: total count*
+*O número de latas de palmito em cada caixote é:*
 
 > Uma fábrica embala $8$ latas de palmito em caixas de papelão cúbicas de $20$ cm de lado. Para que possam ser melhor transportadas, essas caixas são colocadas, da melhor maneira possível, em caixotes de madeira de $80$ cm de largura por $120$ cm de comprimento por $60$ cm de altura. O número de latas de palmito em cada caixote é:
 >
@@ -760,7 +760,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Emir Abdel Azir sons: multiples logic problem*
+*O numero de filhos do emir é:*
 
 > O emir Abdel Azir ficou famoso por vários motivos. Ele teve mais de $39$ filhos, incluindo muitos gêmeos. De fato, o historiador Ahmed Aab afirma num dos seus escritos que todos os filhos do emir eram gêmeos duplos, exceto $39$; todos eram gêmeos triplos, exceto $39$; todos eram gêmeos quádruplos, exceto $39$. O numero de filhos do emir é:
 >
@@ -935,7 +935,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count positive integers below 1 000 000 whose cubes end in 1*
+*Quantos números inteiros e positivos menores do que $1\,000\,000$ existem cujos cubos terminam em $1$?*
 
 > Quantos números inteiros e positivos menores do que $1\,000\,000$ existem cujos cubos terminam em $1$?
 >
@@ -1102,7 +1102,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Net of a cube: identify correct assembled cube*
+*Qual das alternativas mostra o cubo assim formado?*
 
 > A figura abaixo foi desenhada em cartolina e dobrada de modo a formar um cubo.
 >

@@ -481,7 +481,7 @@ level: Coupe Animath Printemps
 
 Usando i numeri da 1 a 22 esattamente una volta ciascuno come numeratori e denominatori, Antoine scrive 11 frazioni; trovare il numero massimo possibile di frazioni con valori interi.*
 
-> Usando i numeri da $1$ a $22$ esattamente una volta ogni volta, Antoine scrive $11$ frazioni: ad esempio, potrebbe scrivere le frazioni $$\frac{10}{2},\ \frac{4}{3},\ \frac{15}{5},\ \frac{7}{6},\ \frac{8}{9},\ \frac{11}{19},\ \frac{12}{14},\ \frac{13}{17},\ \frac{22}{21},\ \frac{18}{16}\ \text{and}\ \frac{20}{1}.$$
+> Usando i numeri da $1$ a $22$ esattamente una volta ogni volta, Antoine scrive $11$ frazioni: ad esempio, potrebbe scrivere le frazioni $$\frac{10}{2},\ \frac{4}{3},\ \frac{15}{5},\ \frac{7}{6},\ \frac{8}{9},\ \frac{11}{19},\ \frac{12}{14},\ \frac{13}{17},\ \frac{22}{21},\ \frac{18}{16}\ \text{e}\ \frac{20}{1}.$$
 > 
 > Antoine vuole avere il maggior numero possibile di frazioni con valori interi tra le frazioni che scrive: nell'esempio sopra, si può vedere che ha scritto tre frazioni con valori interi, vale a dire $\frac{10}{2} = 5$, $\frac{15}{5} = 3$ e $\frac{20}{1} = 20$. Qual è il numero massimo di frazioni che possono avere valori interi?
 

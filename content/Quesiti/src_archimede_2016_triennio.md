@@ -6,8 +6,6 @@ family: archimede
 year: '2016'
 level: triennio
 ---
-**Data della gara:** 23 novembre 2016
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2016_triennio"></div>
 
 
@@ -174,7 +172,7 @@ level: triennio
 
 *Who wins the game of halving an even number*
 
-> Alberto, Barbara, Carlo and Daria take part in a game. At the start, by a draw, each of them is assigned a number: Alberto gets 2101 + 2121 + 2180, Barbara 2100 + 2202 + 2400, Carlo 2101 + 2109, and Daria 2100 + 2108. Then several rounds take place: in each round, each player halves their number (if it is even), or leaves the game (if it is odd). Whoever leaves the game last wins (it may be that more than one player ties for the win). Who will win the contest?
+> Alberto, Barbara, Carlo and Daria take part in a game. At the start, by a draw, each of them is assigned a number: Alberto gets $2^{101}$ + 2121 + $2^{180}$, Barbara $2^{100}$ + 2202 + $2^{400}$, Carlo $2^{101}$ + $2^{109}$, and Daria $2^{100}$ + $2^{108}$. Then several rounds take place: in each round, each player halves their number (if it is even), or leaves the game (if it is odd). Whoever leaves the game last wins (it may be that more than one player ties for the win). Who will win the contest?
 >
 > - **(A)** only Alberto
 > - **(B)** Alberto and Carlo
@@ -470,10 +468,10 @@ level: triennio
 
 *Largest prime factor of 3^12-1*
 
-> What is the largest prime factor of 3^12 − 1?
+> What is the largest prime factor of $3^{12}$ − 1?
 >
 > - **(A)** 73
-> - **(B)** 36 + 1
+> - **(B)** $3^6$ + 1
 > - **(C)** 107
 > - **(D)** 13
 > - **(E)** 949

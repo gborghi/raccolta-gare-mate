@@ -6,8 +6,6 @@ family: archimede
 year: '2005'
 level: triennio
 ---
-**Data della gara:** 23 novembre 2005
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2005_triennio"></div>
 
 
@@ -719,7 +717,7 @@ level: triennio
 > using only the letters A, B, E, M, O so that none of the letters after a B (reading
 > from left to right) is an M? (So, for example, ABEB must be counted but OBAM no).
 >
-> - **(A)** 43 · 5,
+> - **(A)** $4^3$ · 5,
 > - **(B)** $4^2$ · $5^2$,
 > - **(C)** 4 · $5^3$,
 > - **(D)** $2^9$,

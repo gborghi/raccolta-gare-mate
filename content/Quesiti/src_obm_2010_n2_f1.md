@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Which option is a divisor of 3^5×4^4×5^3*
+*Qual das alternativas apresenta um divisor de $3^5 \cdot 4^4 \cdot 5^3$?*
 
 > Qual das alternativas apresenta um divisor de $3^5 \cdot 4^4 \cdot 5^3$?
 >
@@ -80,7 +80,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*2% increase of smaller of two consecutive numbers gives the larger; find sum*
+*Aumentando em $2\%$ o valor do menor de dois números consecutivos, obtém-se o maior deles. Qual é a soma desses números?*
 
 > Aumentando em $2\%$ o valor do menor de dois números consecutivos, obtém-se o maior deles. Qual é a soma desses números?
 >
@@ -210,7 +210,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Choose 3 of 8 polyomino pieces to assemble a 3x3 square*
+*Cecília pegou uma cartolina e recortou as $8$ peças à direita, formadas por quadradinhos de mesmo tamanho. De quantas maneiras diferentes ela pode escolher $3$ dessas peças para montar o quadrado $3 \times 3$ à esquerda?*
 
 > Cecília pegou uma cartolina e recortou as $8$ peças à direita, formadas por quadradinhos de mesmo tamanho. De quantas maneiras diferentes ela pode escolher $3$ dessas peças para montar o quadrado $3 \times 3$ à esquerda?
 >
@@ -664,7 +664,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*For how many integers n is n/(100-n) also an integer*
+*Para quantos inteiros $n$ o número $\dfrac{n}{100-n}$ é também inteiro?*
 
 > Para quantos inteiros $n$ o número $\dfrac{n}{100-n}$ é também inteiro?
 >
@@ -871,7 +871,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Gray rectangle inscribed in equilateral triangle area 40, short side 1/4 of triangle side*
+*No desenho, o retângulo cinza tem seus vértices sobre os lados do triângulo equilátero de área $40$ cm$^2$.*
 
 > No desenho, o retângulo cinza tem seus vértices sobre os lados do triângulo equilátero de área $40$ cm$^2$. O menor lado do retângulo é um quarto do lado do triângulo. A área do retângulo em cm$^2$ é:
 >
@@ -1332,7 +1332,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count pairs (x,y) of positive integers with x^2-y^2=2^2010*
+*Quantos são os pares $(x, y)$ de inteiros positivos tais que $x^2 - y^2 = 2^{2010}$?*
 
 > Quantos são os pares $(x, y)$ de inteiros positivos tais que $x^2 - y^2 = 2^{2010}$?
 >
@@ -1525,7 +1525,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triangle with cevian, angle 80 at B, angle 30 at C, right angle at H, BC=2BH, find x*
+*Na figura, BC = 2BH; qual é a medida pedida entre as opções*
 
 > Na figura, $BC = 2BH$.
 >
@@ -1592,7 +1592,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Nonnegative reals a,b with a^3+a<b-b^3; order a,b*
+*Os números $a$ e $b$ são reais não negativos tais que $a^3 + a < b - b^3$.*
 
 > Os números $a$ e $b$ são reais não negativos tais que $a^3 + a < b - b^3$. Então
 >

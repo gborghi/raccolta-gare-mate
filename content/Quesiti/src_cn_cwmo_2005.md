@@ -268,5 +268,3 @@ level: China Western Mathematical Olympiad
 **Metodo:** [[method_estremalita|Estremalità]], [[method_grafi|Grafi]], [[method_casework|Casework]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]], [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_modellizzazione|Modellizzazione / traduzione del testo]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
-
-

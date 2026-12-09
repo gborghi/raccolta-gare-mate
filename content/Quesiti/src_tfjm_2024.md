@@ -924,50 +924,63 @@ La depolluzione della Senna: un modello dinamico discreto di netto vs. Volumi di
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Cookies divertenti: pasta depositata lungo i segmenti, ogni punto P riempendo un disco di raggio R(P); caratterizzare quali forme piane (disco, rettangolo, triangolo, annulo) sono cookie / r-cookies, la quantità di pasta necessaria, e quali contorni di r-cookies legati.*
+*Biscotti di forme matematiche: la pasta è deposta nel piano lungo segmenti, e in ogni punto P riempie un disco di raggio R(P); quali forme piane sono biscotti o r-biscotti, e con quanta pasta.*
 
-> Fabrice ha deciso di produrre biscotti con forme matematiche per gli snack dei $\mathrm{TFJM}^2$. Ha un sacchetto che gli permette di depositare la pasta dei biscotti nell'aereo seguendo un modello preciso. La pasta depositata in un determinato istante si trova lungo un segmento di linea retta (un punto che viene accettato come limite di un segmento di lunghezza $0$). A ciascun punto $P$ di uno di questi segmenti, il sacchetto di tubazione consente a Fabrice di depositare una quantità più o meno grande $R(P) \ge 0$ di pasta.
-> 
-> Quando viene posta, la pasta si diffonde e riempie il disco di raggio $R(P)$ incentrato su $P$ per ogni punto $P$ in cui Fabrice mette la pasta. La pasta di Fabrice non si respinge da sola. Ad esempio, se il disco del centro $P$ e del raggio $R(P)$ è contenuto nel disco del centro $P'$ e del raggio $R(P')$, la pasta si diffonde in un biscotto di forma solo il disco del centro $P'$ e del raggio $R(P')$. La forma del biscotto dopo la cottura è quindi l'unione dei dischi del centro $P$ e del raggio $R(P)$, dove $P$ va oltre l'insieme dei punti in cui Fabrice mette la pasta.
-> 
-> Si chiama $\textbf{cookie of the plane}$ una regione ottenuta seguendo questa procedura.
-> 
-> La figura $10$ rappresenta due esempi di cookie. Il biscotto arancione viene ottenuto distribuendo una pasta di raggio costante pari a $1$ su un segmento di lunghezza $1$. Il biscotto blu è ottenuto da un segmento di pasta di raggio variabile e da un altro punto di pasta.
-> 
-> Fabrice desidera in particolare realizzare le seguenti forme di biscotto: a) un disco di raggio $R$; b) un rettangolo completo con lati di lunghezza $a$ e $b$; c) un triangolo completo con lati di lunghezza $a$, $b$ e $c$; d) un annulo di raggio interno $R_1$ e di raggio esterno $R_2$ (con $R_2 > R_1$), i due cerchi che formano il confine dell'annulo che sono inclusi nel biscotto.
-> 
-> $\textbf{1.}$ La forma a) è un biscotto? La stessa domanda per ciascuna delle forme b), c) e d).
-> 
-> Il $\textbf{quantity of dough}$ utilizzato per la preparazione di un biscotto è la somma delle lunghezze dei segmenti in cui Fabrice mette la pasta.
-> 
-> Per ciascuna delle forme della domanda precedente che sono biscotti, con quali quantità di pasta può Fabrice farla?
-> 
-> Poiché la precisione della borsa di tubi di Fabrice è limitata, la quantità di pasta che deposita a $P$ non può essere troppo piccola. Per un $r \ge 0$ fisso, si dice che lo strumento di Fabrice ha precisione $r$ quando $R(P) \ge r$ per ogni punto $P$ posizionato da Fabrice. Uno chiama $r$-$\textbf{cookie of the plane}$, più semplicemente $r$-cookie, un cookie che Fabrice può fare con uno strumento di precisione $r$. Le risposte alle seguenti domande dipenderanno quindi da $r$.
-> 
-> In particolare, i cookie $0$ sono esattamente i cookie e ogni cookie $r$ è un cookie.
-> 
-> $\textbf{3.}$ Ripetere le domande precedenti nel caso dei cookie $r$, come funzione di $r$.
-> 
-> $\textbf{4.}$ Supponiamo in questa domanda che Fabrice faccia un cookie $r$ senza utilizzare alcun segmento di lunghezza $0$ e che sia impossibile ottenere la stessa forma utilizzando strettamente meno pasta. È possibile che una ripartizione diversa della pasta produca lo stesso $r$-cookie, senza ancora un segmento di lunghezza $0$?
-> 
-> Fabrice è ora interessato alla forma del confine dei suoi cookie $r$. Il contorno di un biscotto è definito come segue. Si suppone che si abbiano due funzioni continue $x : \mathbb{R} \to \mathbb{R}$ e $y : \mathbb{R} \to \mathbb{R}$ che verificano le seguenti proprietà:  sono $1$-periodiche, cioè $x(t+1) = x(t)$ e $y(t+1) = y(t)$ per tutti i valori reali $t$;  per tutti i valori di $t$ e $t'$, si ha simultaneamente $x(t) = x(t')$ e $y(t) = y(t')$ se e solo se la differenza $t - t'$ è un numero intero.
-> 
-> Fabrice disegna nel piano l'insieme $\Gamma$ di punti di coordinate $(x(t), y(t))$, denominato $\textbf{contour}$. La regione del piano che il contorno delimita (che si suppone sia ben definita) può o non può essere un cookie $r$.
-> 
-> $\textbf{5.}$ Esiste un contorno per il quale $x$ e $y$ sono continui, ma per il quale la regione delimitata non è un cookie $r$? In tal caso, è possibile con $x$ e $y$ differenziabili? Due volte differenziabile? Tre volte differenziabile?
-> 
-> $\textbf{6.}$ Esiste un contorno per il quale $x$ e $y$ sono continui, che è un cookie, ma che non è un $r$-cookie per qualsiasi $r > 0$? In tal caso, è possibile con $x$ e $y$ differenziabili? Due volte differenziabile? Tre volte differenziabile?
-> 
-> $\textbf{7.}$ Trovare altre condizioni su una forma per essere un cookie $r$.
-> 
-> $\textbf{8.}$ Proporre e esplorare altre vie di ricerca, ad esempio nella dimensione $3$.
+> Fabrice ha deciso di fare biscotti di forme matematiche per le merende del $\mathrm{TFJM}^2$. Ha una tasca da pasticciere con cui può deporre, come vuole, della pasta da biscotti nel piano, lungo un numero finito di segmenti di retta (il punto è ammesso come segmento di lunghezza $0$). In ogni punto $P$ di uno di questi segmenti, la tasca da pasticciere gli permette di deporre una quantità di pasta $R(P) \geqslant 0$, più o meno grande.
+>
+> In forno la pasta si spande e riempie il disco di raggio $R(P)$ centrato in $P$, per ogni punto $P$ in cui Fabrice ha messo della pasta. La pasta di Fabrice non si respinge da sé. Per esempio, se il disco di centro $P$ e raggio $R(P)$ è contenuto nel disco di centro $P'$ e raggio $R(P')$, la pasta si spande in un biscotto che ha soltanto la forma del disco di centro $P'$ e raggio $R(P')$. La forma del biscotto dopo la cottura è dunque l’unione dei dischi di centro $P$ e raggio $R(P)$, dove $P$ percorre l’insieme dei punti in cui Fabrice ha messo della pasta.
+>
+> Si chiama biscotto del piano, o più semplicemente biscotto, un insieme di punti del piano tale che la pasta di Fabrice possa spandersi fino a diventare quell’insieme seguendo questo procedimento.
+>
+> La figura $10$ mostra due esempi di biscotti. Il biscotto arancione si ottiene spandendo una pasta di raggio costante uguale a $1$ su un segmento di lunghezza $1$. Il biscotto blu si ottiene da un segmento di pasta di raggio variabile e da un altro punto di pasta.
+>
+> Fabrice vorrebbe in particolare fabbricare le forme seguenti:
+>
+> a) un disco di raggio $R$;
+>
+> b) un rettangolo pieno di lati di lunghezze $a$ e $b$;
+>
+> c) un triangolo pieno di lati di lunghezze $a$, $b$ e $c$;
+>
+> d) una corona circolare di raggio interno $R_1$ e raggio esterno $R_2$ (con $R_2 > R_1$), i due cerchi che formano il bordo della corona essendo inclusi nel biscotto.
+>
+> **1.** La forma a) è un biscotto? La stessa domanda per ciascuna delle forme b), c) e d).
+>
+> La quantità di pasta usata per fare un biscotto è la somma delle lunghezze dei segmenti su cui Fabrice pone la pasta.
+>
+> **2.** Per ciascuna delle forme della domanda precedente che sono biscotti, con quali quantità di pasta Fabrice può realizzarla?
+>
+> La precisione della tasca da pasticciere di Fabrice è limitata: la quantità di pasta che depone in $P$ non può essere troppo piccola. Per un $r \geqslant 0$ fissato, si dice che lo strumento di Fabrice ha precisione $r$ quando $R(P) \geqslant r$ per ogni punto $P$ posto da Fabrice. Si chiama $r$-biscotto del piano, o più semplicemente $r$-biscotto, un biscotto che Fabrice può realizzare con uno strumento di precisione $r$. Le risposte alle domande seguenti dipendono dunque da $r$.
+>
+> In particolare, gli $0$-biscotti sono esattamente i biscotti, e ogni $r$-biscotto è un biscotto.
+>
+> **3.** Riprendere le domande precedenti nel caso degli $r$-biscotti, in funzione di $r$.
+>
+> **4.** Si suppone in questa domanda che Fabrice realizzi un $r$-biscotto senza fare segmenti di lunghezza $0$, e che sia impossibile ottenere la stessa forma usando strettamente meno pasta. È possibile che una ripartizione diversa della stessa quantità di pasta dia lo stesso $r$-biscotto, sempre senza segmenti di lunghezza $0$?
+>
+> Fabrice si interessa ora alla forma del bordo dei suoi $r$-biscotti. Si suppone che disponga di due funzioni continue $x : \mathbb{R} \to \mathbb{R}$ e $y : \mathbb{R} \to \mathbb{R}$ che verificano le proprietà seguenti:
+>
+> — sono $1$-periodiche, cioè $x(t + 1) = x(t)$ e $y(t + 1) = y(t)$ per ogni reale $t$;
+>
+> — per tutti i valori di $t$ e $t'$, si ha simultaneamente $x(t) = x(t')$ e $y(t) = y(t')$ se e solo se la differenza $t - t'$ è intera.
+>
+> Fabrice traccia nel piano l’insieme $\Gamma$ dei punti di coordinate $(x(t), y(t))$, detto contorno. Vuole sapere se la parte del piano delimitata dal contorno (che si suppone ben definita) è un $r$-biscotto.
+>
+> **5.** Esiste un contorno per cui $x$ e $y$ sono continue, ma la parte delimitata non è un $r$-biscotto? Se sì, è possibile con $x$ e $y$ derivabili? Due volte derivabili? Tre volte derivabili?
+>
+> **6.** Esiste un contorno per cui $x$ e $y$ sono continue, che sia un biscotto, ma che non sia un $r$-biscotto per nessun $r > 0$? Se sì, è possibile con $x$ e $y$ derivabili? Due volte derivabili? Tre volte derivabili?
+>
+> **7.** Dare altre condizioni su una forma affinché sia un $r$-biscotto.
+>
+> **8.** Proporre e esplorare altre piste di ricerca, per esempio in dimensione $3$.
 
 ![[src_tfjm_2024__Q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]], [[topic_insiemi_funzioni|Insiemi e funzioni]]
-**Metodo:** [[method_coordinate|Metodo delle coordinate]], [[method_casework|Analisi per casi]], [[method_estremalita|Principio di estremalita]]
-**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_astrazione|Astrazione / generalizzazione]], [[skill_modellizzazione|Modellizzazione / traduzione del testo]]
+**Metodo:** [[method_coordinate|Coordinate]], [[method_casework|Analisi per casi]], [[method_estremalita|Estremalità]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_astrazione|Astrazione]], [[skill_modellizzazione|Modellizzazione]]
 **Area:** [[Geometria]], [[Algebra e Analisi]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1o8RK8czKsvWEeJStFxHt_FNsFu2sYqMy/view)
 
 
 <div class="qlang-split" data-lang="en"></div>

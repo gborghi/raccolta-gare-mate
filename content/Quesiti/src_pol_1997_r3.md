@@ -163,7 +163,7 @@ level: Olimpiade Polacca Round 3
 
 > È dato un pentagono convesso $ABCDE$ con $DC = DE$ e $\angle DCB = \angle DEA = 90^\circ$. Sia $F$ un punto del segmento $AB$ tale che $AF : BF = AE : BC$. Dimostrare che
 >
-> $$\angle FCE = \angle ADE \quad \text{and} \quad \angle FEC = \angle BDC.$$
+> $$\angle FCE = \angle ADE \quad \text{e} \quad \angle FEC = \angle BDC.$$
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]

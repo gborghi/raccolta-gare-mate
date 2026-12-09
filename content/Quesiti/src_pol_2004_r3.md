@@ -191,7 +191,7 @@ level: Olimpiade Polacca Round 3
 
 > È dato un intero $m > 1$. La successione infinita $x_1, x_2, x_3, \ldots$ è definita da
 >
-> $$x_i = \begin{cases} 2^i & \text{for } i < m, \\ x_{i-1} + x_{i-2} + \cdots + x_{i-m+1} & \text{for } i \ge m. \end{cases}$$
+> $$x_i = \begin{cases} 2^i & \text{per } i < m, \\ x_{i-1} + x_{i-2} + \cdots + x_{i-m+1} & \text{per } i \ge m. \end{cases}$$
 >
 > Trovare il massimo numero naturale $k$ tale che esistano $k$ termini consecutivi di questa successione divisibili per $m$.
 

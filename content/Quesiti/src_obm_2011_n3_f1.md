@@ -377,7 +377,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Greatest value of ab/(a+b) for reals with 0<a<=1 and 0<b<=1*
+*Sendo $a$ e $b$ reais tais que $0 < a \le 1$ e $0 < b \le 1$, o maior valor que $\dfrac{ab}{a+b}$ pode assumir é*
 
 > Sendo $a$ e $b$ reais tais que $0 < a \le 1$ e $0 < b \le 1$, o maior valor que $\dfrac{ab}{a+b}$ pode assumir é
 >
@@ -491,7 +491,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Value of 2011×2011^2 + 2011×2003^2 - 16×2011×2007^2*
+*Qual é o valor da expressão $2011 \cdot 2011^{2} + 2011 \cdot 2003^{2} - 16 \times 2011 \cdot 2007^{2}$?*
 
 > Qual é o valor da expressão $2011 \cdot 2011^{2} + 2011 \cdot 2003^{2} - 16 \times 2011 \cdot 2007^{2}$?
 >
@@ -549,7 +549,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of distinct ways to give R\$59.63... change in coins of 1,5,10,25 cents*
+*Luca comprou uma revista por R\$9,63 e deu uma nota de R\$10,00 para pagar. De quantas maneiras ele pode receber o troco de 37 centavos em moedas, se as moedas disponíveis no caixa são as de 1, 5, 10 e 25 centavos?*
 
 > Luca comprou uma revista por R\$9,63 e deu uma nota de R\$10,00 para pagar. De quantas maneiras ele pode receber o troco de 37 centavos em moedas, se as moedas disponíveis no caixa são as de 1, 5, 10 e 25 centavos? Suponha que há muitas moedas de cada tipo.
 >
@@ -606,7 +606,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*How many positive integers smaller than 30 have exactly four divisors*
+*Quantos números inteiros positivos menores que 30 têm exatamente quatro divisores positivos?*
 
 > Quantos números inteiros positivos menores que 30 têm exatamente quatro divisores positivos?
 >
@@ -777,7 +777,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*First nonzero digit after the decimal point of 1/5^10*
+*Qual é o primeiro dígito não nulo após a vírgula na representação decimal da fração $\dfrac{1}{5^{12}}$?*
 
 > Qual é o primeiro dígito não nulo após a vírgula na representação decimal da fração $\dfrac{1}{5^{12}}$?
 >
@@ -909,7 +909,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ratio AB:AF after two folds of an isosceles paper triangle*
+*Um peso de papel tem a forma de um triângulo de lados $BC = 6$ cm e $AB = AC = 5$ cm e está parcialmente preenchido com água. Quando o peso de papel se apoia sobre o lado $BC$, a água tem uma altura de 3 cm.…*
 
 > Um peso de papel tem a forma de um triângulo de lados $BC = 6$ cm e $AB = AC = 5$ cm e está parcialmente preenchido com água. Quando o peso de papel se apoia sobre o lado $BC$, a água tem uma altura de 3 cm. Qual é a altura da água, em cm, quando o peso de papel se apoia sobre o lado $AB$?
 >
@@ -970,7 +970,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest n such that (2011)! is divisible by (n!)^3*
+*O maior inteiro positivo $n$ tal que $(2011)!$ é divisível por $(n!)^{3}$ é:*
 
 > O maior inteiro positivo $n$ tal que $(2011)!$ é divisível por $(n!)^{3}$ é:
 >
@@ -1027,7 +1027,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Broken calculator: max number of square-root presses until a number smaller than 2 appears*
+*A calculadora de Esmeralda está quebrada: quando ela aperta o botão $\sqrt{\ }$, a calculadora faz, ao acaso, uma das duas seguintes operações: tirar a raiz quadrada (como deveria fazer) ou dividir o número…*
 
 > A calculadora de Esmeralda está quebrada: quando ela aperta o botão $\sqrt{\ }$, a calculadora faz, ao acaso, uma das duas seguintes operações: tirar a raiz quadrada (como deveria fazer) ou dividir o número por 100 (como não deveria fazer). Esmeralda digitou o número $201120112011$ na calculadora e começou a apertar o botão repetidamente. Quantas vezes, no máximo, Esmeralda aperta o botão até aparecer pela primeira vez um número menor que 2?
 >
@@ -1159,7 +1159,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest subset of {1,...,20} containing no element equal to double another*
+*Qual é a maior quantidade de números do conjunto $\{1, 2, 3, \dots, 20\}$ que podemos escolher de modo que nenhum deles seja o dobro do outro?*
 
 > Qual é a maior quantidade de números do conjunto $\{1, 2, 3, \dots, 20\}$ que podemos escolher de modo que nenhum deles seja o dobro do outro?
 >
@@ -1277,7 +1277,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Value of (1-sqrt2)^2011 given (1+sqrt2)^2011 = a + b sqrt2 with integer a,b*
+*Valor de (1−√2)^2010 sabendo que (1+√2)^2011 = a + b√2*
 
 > Sendo $a$ e $b$ inteiros tais que $\left(1 + \sqrt{2}\right)^{2011} = a + b\sqrt{2}$, $\left(1 - \sqrt{2}\right)^{2010}$ é igual a
 >
@@ -1295,12 +1295,11 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Valore di (1-√2)^2011 sapendo che (1+√2)^2011 = a + b√2, con a e b interi*
+*Valore di (1−√2)^2010 sapendo che (1+√2)^2011 = a + b√2*
 
-> Siano $a$ e $b$ numeri interi tali che $\left(1 + \sqrt{2}\right)^{2011} = a + b\sqrt{2}$, $\left(1 - \sqrt{2}\right)^{2011}$ è uguale a
+> Siano $a$ e $b$ interi tali che $\left(1 + \sqrt{2}\right)^{2011} = a + b\sqrt{2}$. Allora $\left(1 - \sqrt{2}\right)^{2010}$ è uguale a
 >
-> (A) $a + 2b + (a-b)\sqrt{2}$ (B) $a - 2b + (a-b)\sqrt{2}$ (C) $a + 2b + (b-a)\sqrt{2}$ (D) $2b - a + (b-a)\sqrt{2}$ (E) $a + (b-a)\sqrt{2}$
-
+> (A) $a + 2b + (a - b)\sqrt{2}$ (B) $a - 2b + (a - b)\sqrt{2}$ (C) $a + 2b + (b - a)\sqrt{2}$ (D) $2b - a + (b - a)\sqrt{2}$ (E) $a + 2b - (a + b)\sqrt{2}$
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -1313,11 +1312,11 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Value of (1-sqrt2)^2011 given (1+sqrt2)^2011 = a + b sqrt2 with integer a,b*
+*Value of (1-sqrt(2))^2010 given (1+sqrt(2))^2011 = a + b sqrt(2)*
 
-> Being $a$ and $b$ integers such that $\left(1 + \sqrt{2}\right)^{2011} = a + b\sqrt{2}$, $\left(1 - \sqrt{2}\right)^{2011}$ is equal to
-> 
-> (A) $a + 2b + (a-b)\sqrt{2}$ (B) $a - 2b + (a-b)\sqrt{2}$ (C) $a + 2b + (b-a)\sqrt{2}$ (D) $2b - a + (b-a)\sqrt{2}$ (E) $a + (b-a)\sqrt{2}$
+> Let $a$ and $b$ be integers such that $\left(1 + \sqrt{2}\right)^{2011} = a + b\sqrt{2}$. Then $\left(1 - \sqrt{2}\right)^{2010}$ equals
+>
+> (A) $a + 2b + (a - b)\sqrt{2}$ (B) $a - 2b + (a - b)\sqrt{2}$ (C) $a + 2b + (b - a)\sqrt{2}$ (D) $2b - a + (b - a)\sqrt{2}$ (E) $a + 2b - (a + b)\sqrt{2}$
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_fattorizzazione|Fattorizzazione]]

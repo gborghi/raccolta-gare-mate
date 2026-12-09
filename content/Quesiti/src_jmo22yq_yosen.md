@@ -435,13 +435,13 @@ level: JMO Yosen
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Una lunghezza in una sezione esagonale di un cubo*
+*Sezione esagonale di un cubo di lato 2012: somma delle aree di due triangoli meno l'area dell'esagono*
 
 > Nello spazio, un cubo $ABCD\text{-}EFGH$ ha lato $2012$. Un piano interseca il cubo e la sezione è un esagono $IJKLMN$, dove $I$, $J$, $K$, $L$, $M$, $N$ stanno rispettivamente sugli spigoli $AE$, $EF$, $FG$, $GC$, $CD$, $DA$.
 >
 > Dati $AI - GL = 8$, $CM - EJ = 6$, $FK - DN = 4$, trovare
 >
-> $$(\text{area of } \triangle IKM) + (\text{area of } \triangle JLN) - (\text{area of hexagon } IJKLMN).$$
+> $$(\text{area di } \triangle IKM) + (\text{area di } \triangle JLN) - (\text{area dell'esagono } IJKLMN).$$
 >
 > (Qui $XY$ indica la lunghezza del segmento $XY$.)
 

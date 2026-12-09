@@ -185,7 +185,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Common area of two squares sharing a center-vertex; area of square formed by centers of squares on a parallelogram's sides*
+*Sejam $P$, $Q$, $R$ e $S$ os centros dos quadrados construídos externamente sobre os quatro lados desse paralelogramo.*
 
 > a) Dois quadrados estão posicionados de modo que o centro do primeiro é vértice do segundo, como mostra a figura abaixo.
 >

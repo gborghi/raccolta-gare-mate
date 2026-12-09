@@ -512,7 +512,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*How many years after 2015 this century have digit mean 2*
+*A média aritmética dos algarismos do ano 2015 é igual a 2, pois $\frac{2+0+1+5}{4} = \frac{8}{4} = 2$.*
 
 > A média aritmética dos algarismos do ano 2015 é igual a 2, pois $\frac{2+0+1+5}{4} = \frac{8}{4} = 2$. Quantas vezes em nosso século isto irá acontecer com os algarismos nos anos após 2015?
 >
@@ -863,7 +863,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum non-square integer rectangular tiles covering a 7x7 wall*
+*A artista Juliana quer recobrir um mural quadrado de 7 metros de lado com placas retangulares, sem superposição dessas placas.*
 
 > A artista Juliana quer recobrir um mural quadrado de 7 metros de lado com placas retangulares, sem superposição dessas placas. Ela não quer usar nenhuma placa quadrada. Além disso, as medidas das placas são números inteiros de metros (na figura, um modelo do que poderia ser feito). Entretanto, Renata quer fazer o revestimento com o maior número possível de placas. Quantas placas ela irá usar?
 >
@@ -1407,7 +1407,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum balls moved to green urn under divisor rule*
+*Uma urna vermelha contém 20 bolas, numeradas de 1 a 20, e uma urna verde está vazia.*
 
 > Uma urna vermelha contém 20 bolas, numeradas de 1 a 20, e uma urna verde está vazia.
 >

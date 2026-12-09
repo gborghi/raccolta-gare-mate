@@ -60,7 +60,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Circumcenter of triangle CEF lies on circumcircle of triangle ABD*
+*Seja $ABCD$ um paralelogramo e $\Gamma$ a circunferência circunscrita ao triângulo $ABD$.*
 
 > Seja $ABCD$ um paralelogramo e $\Gamma$ a circunferência circunscrita ao triângulo $ABD$. Se $E$ e $F$ são as interseções de $\Gamma$ com as retas $BC$ e $CD$ respectivamente, prove que o circuncentro do triângulo $CEF$ está sobre $\Gamma$.
 
@@ -156,7 +156,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Given a²(b+c)=b²(c+a)=2010, compute c²(a+b)*
+*Sejam $a$, $b$ e $c$ reais tais que $a \neq b$ e $a^2(b + c) = b^2(c + a) = 2010$.*
 
 > Sejam $a$, $b$ e $c$ reais tais que $a \neq b$ e $a^2(b + c) = b^2(c + a) = 2010$. Calcule $c^2(a + b)$.
 
@@ -203,7 +203,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Circumscribed circles of AOB and COD meet BC and AD at M,N,P,Q; prove MNPQ cyclic with center O*
+*Diagonais de um quadrilátero inscritível cortam-se em O; prove a propriedade dos pontos M, N, P, Q*
 
 > As diagonais de um quadrilátero inscritível $ABCD$ se intersectam em $O$. Os círculos circunscritos aos triângulos $AOB$ e $COD$ intersectam as retas $BC$ e $AD$, pela segunda vez, nos pontos $M$, $N$, $P$ e $Q$. Prove que o quadrilátero $MNPQ$ está inscrito em um círculo de centro $O$.
 

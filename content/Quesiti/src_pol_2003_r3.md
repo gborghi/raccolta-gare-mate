@@ -190,7 +190,7 @@ level: Olimpiade Polacca Round 3
 
 > Sia $n$ un intero positivo pari. Dimostrare che esiste una permutazione $(x_1, x_2, \ldots, x_n)$ dell'insieme $\{1, 2, \ldots, n\}$ tale che, per ogni $i \in \{1, 2, \ldots, n\}$,
 >
-> $$x_{i+1} \text{ is one of the numbers } 2x_i,\ 2x_i - 1,\ 2x_i - n,\ 2x_i - n - 1,$$
+> $$x_{i+1} \text{ è uno dei numeri } 2x_i,\ 2x_i - 1,\ 2x_i - n,\ 2x_i - n - 1,$$
 >
 > dove $x_{n+1} = x_1$.
 

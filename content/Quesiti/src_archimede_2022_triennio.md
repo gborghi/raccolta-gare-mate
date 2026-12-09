@@ -6,8 +6,6 @@ family: archimede
 year: '2022'
 level: triennio
 ---
-**Data della gara:** 1 dicembre 2022
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2022_triennio"></div>
 
 
@@ -227,7 +225,7 @@ level: triennio
 
 *Probability of a cube with two faces painted*
 
-> Laura paints the entire surface of a wooden cube blue, then cuts it by dividing it into 63 = 216 equal small cubes. Mixing the small cubes and drawing one at random, what is the probability that Laura finds one that has exactly two faces painted blue?
+> Laura paints the entire surface of a wooden cube blue, then cuts it by dividing it into $6^3$ = 216 equal small cubes. Mixing the small cubes and drawing one at random, what is the probability that Laura finds one that has exactly two faces painted blue?
 >
 > - **(A)** 8/27
 > - **(B)** 1/6
@@ -667,7 +665,7 @@ level: triennio
 
 *Final contents of the two candy bags when neither can eat any more*
 
-> Alberto and Barbara have two bags, containing 2022 and 999 candies respectively. At any moment, either of them may eat one candy from their own bag (without having to take turns or follow any rule of alternation), provided that, in that case, they give another candy to the other person, who puts it in their own bag. After a while, neither of them can eat any more candies. It can be stated that, at this point, ...
+> Alberto and Barbara have two bags, containing 2022 and $9^{99}$ candies respectively. At any moment, either of them may eat one candy from their own bag (without having to take turns or follow any rule of alternation), provided that, in that case, they give another candy to the other person, who puts it in their own bag. After a while, neither of them can eat any more candies. It can be stated that, at this point, ...
 >
 > - **(A)** both are left with no candies
 > - **(B)** Alberto has one candy, Barbara none

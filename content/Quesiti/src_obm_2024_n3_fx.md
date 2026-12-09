@@ -186,7 +186,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Three distinct reals satisfying cyclic system; prove all lie in (-1,1)*
+*Sejam $x, y, z$ três números reais distintos tais que $$\begin{cases} x^2 - x = yz \\ y^2 - y = zx \\ z^2 - z = xy \end{cases}$$ Prove que $-1 < x, y, z < 1$.*
 
 > Sejam $x, y, z$ três números reais distintos tais que
 > $$\begin{cases} x^2 - x = yz \\ y^2 - y = zx \\ z^2 - z = xy \end{cases}$$
@@ -282,7 +282,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sequência definida pelo menor não divisor; prove que todo número inteiro positivo aparece*
+*Para $k$ inteiro positivo, seja $p(k)$ o menor primo que não divide $k$.*
 
 > Para $k$ inteiro positivo, seja $p(k)$ o menor primo que não divide $k$. Dado um inteiro positivo $a$, defina a sequência infinita $a_0, a_1, \ldots$ por $a_0 = a$ e, para $n > 0$, $a_n$ é o menor inteiro positivo com as seguintes propriedades:
 >

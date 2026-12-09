@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Total number of dots on all 28 dominoes*
+*Por exemplo, veja três dessas peças: Qual é o número total de pontinhos de todas as peças?*
 
 > O jogo de dominó é formado por 28 peças retangulares distintas, cada uma com duas partes, com cada parte contendo de 0 a 6 pontinhos. Por exemplo, veja três dessas peças:
 >
@@ -68,7 +68,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of parallelogram in Tangram square dissection*
+*Se a área do quadrado grande é 1, qual é a área do paralelogramo?*
 
 > As peças de um jogo chamado Tangram são construídas cortando-se um quadrado em sete partes, como mostra o desenho: dois triângulos retângulos grandes, um triângulo retângulo médio, dois triângulos retângulos pequenos, um quadrado e um paralelogramo. Se a área do quadrado grande é 1, qual é a área do paralelogramo?
 
@@ -119,7 +119,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum folds to get more than 100 holes when unfolding*
+*No mínimo, quantas dobras deverá fazer para obter mais de 100 furos na folha?*
 
 > Carlinhos faz um furo numa folha de papel retangular. Dobra a folha ao meio e fura o papel dobrado; em seguida, dobra e fura novamente o papel dobrado. Ele pode repetir esse procedimento quantas vezes quiser, evitando furar onde já havia furos. Ao desdobrar a folha, ele conta o número total de furos feitos. No mínimo, quantas dobras deverá fazer para obter mais de 100 furos na folha?
 
@@ -166,7 +166,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Labels of grid points immediately below and left of point 2001*
+*Quais são os números dos pontos situados imediatamente abaixo e imediatamente à esquerda dele?*
 
 > Os pontos da rede quadriculada abaixo são numerados a partir do vértice inferior esquerdo seguindo o caminho poligonal sugerido no desenho. Considere o ponto correspondente ao número 2001. Quais são os números dos pontos situados imediatamente abaixo e imediatamente à esquerda dele?
 >
@@ -216,6 +216,7 @@ level: OBM Nível 1
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
 **Risposta:** 1850 (below) and 1874 (left)
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1OU_kkwljknqnKJvISMf5e6JcgwurbdgC/view)
+
 
 
 <span class="atom-split" id="q05" data-atom="q05" data-title="Quesito 5" data-tags="topic_aritmetica,method_fattorizzazione,method_conteggio,skill_riconoscimento_pattern,skill_conteggio_sistematico,skill_lettura_attenta"></span>
@@ -270,7 +271,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Units digit of N = 1^2 + 2^2 + ... + 196883^2*
+*Seja $N$ o número inteiro positivo dado por $N = 1^2 + 2^2 + 3^2 + 4^2 + \ldots + (196883)^2$.*
 
 > Seja $N$ o número inteiro positivo dado por $N = 1^2 + 2^2 + 3^2 + 4^2 + \ldots + (196883)^2$. Qual é o algarismo das unidades de $N$?
 

@@ -145,6 +145,7 @@ level: OBM Nível 2
 > [!warning] Estratto/tradotto da verificare con la fonte.
 
 
+
 <span class="atom-split" id="q03" data-atom="q03" data-title="Quesito 3" data-tags="topic_combinatoria,topic_aritmetica,method_congruenze,method_casework,method_cassetti,skill_conteggio_sistematico,skill_casework_accurato,skill_astrazione"></span>
 
 <div class="qlang-switch" data-default="pt"></div>

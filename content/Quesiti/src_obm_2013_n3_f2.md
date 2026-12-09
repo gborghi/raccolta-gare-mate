@@ -60,7 +60,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum non-attacking bishops on 8x8 chessboard*
+*Um bispo é uma peça do jogo de xadrez que só pode fazer movimentos diagonais, isto é, ele pode se deslocar quantas casas quiser desde que elas estejam em uma diagonal.*
 
 > Um bispo é uma peça do jogo de xadrez que só pode fazer movimentos diagonais, isto é, ele pode se deslocar quantas casas quiser desde que elas estejam em uma diagonal. Na figura abaixo, indicamos as possíveis direções de movimentos do bispo a partir de uma determinada casa do tabuleiro. Dizemos que dois bispos se atacam quando um deles está em uma casa do tabuleiro que pode ser alcançada pelo outro bispo. Qual é o maior número de bispos que podemos colocar em um tabuleiro $8 \times 8$ sem que haja dois bispos se atacando?
 
@@ -352,7 +352,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of ordered real quadruples (x,y,z,w) satisfying cyclic cubic system*
+*Determine o número de quádruplas ordenadas $(x, y, z, w)$ de reais tais que $$\begin{cases} -x^3 = y + z + w \\ -y^3 = z + w + x \\ -z^3 = w + x + y \\ -w^3 = x + y + z*
 
 > Determine o número de quádruplas ordenadas $(x, y, z, w)$ de reais tais que
 > $$\begin{cases}

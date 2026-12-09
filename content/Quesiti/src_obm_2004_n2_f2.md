@@ -211,7 +211,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count right triangles formed by vertices of a regular 20-gon*
+*Quantos são triângulos retângulos?*
 
 > Um polígono com 20 lados é chamado icoságono. Unindo-se três dos vértices de um icoságono regular obtemos triângulos. Quantos são triângulos retângulos?
 
@@ -256,7 +256,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Split set of perfect squares into two equal-sum groups*
+*Justifique.*
 
 > PROBLEMA 1
 >
@@ -313,7 +313,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Simplify continued fraction; find initial calculator display value*
+*Que número Pedro tinha inicialmente no visor?*
 
 > PROBLEMA 2
 >
@@ -448,7 +448,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count 4-digit legal numbers defined by digit sum condition*
+*(a) Qual é o menor número legal maior do que $2307$?*
 
 > Um número de 4 algarismos $\overline{abcd}$ é chamado de legal quando a soma dos números formados pelos dois primeiros e pelos dois últimos algarismos é igual ao número formado pelos algarismos centrais (ou seja, $\overline{ab} + \overline{cd} = \overline{bc}$). Por exemplo, $2307$ é um número legal pois $23 + 07 = 30$.
 >

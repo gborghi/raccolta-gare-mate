@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sum of numbers written at arc midpoints and extremes of a circle*
+*Determinar a soma de todos os números escritos após $1999$ passos.*
 
 > Nos extremos de um diâmetro de um círculo, escreve-se o número $1$ (primeiro passo). A seguir, cada semicírculo é dividido ao meio e em cada um dos seus pontos médios escreve-se a soma dos números que estão nos extremos do semicírculo (segundo passo). A seguir, cada quarto de círculo é dividido ao meio e em cada um dos seus pontos médios coloca-se a soma dos números que estão nos extremos de cada arco (terceiro passo). Procede-se, assim, sucessivamente: sempre cada arco é dividido ao meio e em seu ponto médio é escrita a soma dos números que estão em seus extremos.
 >
@@ -111,7 +111,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest n for rearrangement of (3,6,9,12) making an expression an integer*
+*Determine o maior natural $n$ para o qual existe uma reordenação $(a, b, c, d)$ de $(3, 6, 9, 12)$ (isto é, $\{a, b, c, d\} = \{3, 6, 9, 12\}$) tal que o número…*
 
 > Determine o maior natural $n$ para o qual existe uma reordenação $(a, b, c, d)$ de $(3, 6, 9, 12)$ (isto é, $\{a, b, c, d\} = \{3, 6, 9, 12\}$) tal que o número $\sqrt[n]{3^{a} \cdot 6^{b} \cdot 9^{c} \cdot 12^{d}}$ seja inteiro. Justifique sua resposta.
 

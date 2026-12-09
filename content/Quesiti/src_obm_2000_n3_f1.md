@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest expression for positive reals x,y*
+*Se $x$ e $y$ são números reais positivos, qual dos números a seguir é o maior?*
 
 > Se $x$ e $y$ são números reais positivos, qual dos números a seguir é o maior?
 >
@@ -86,7 +86,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Angle of square built outside a regular pentagon*
+*Quanto mede o ângulo $E\widehat{A}F$?*
 
 > $DEFG$ é um quadrado no exterior do pentágono regular $ABCDE$. Quanto mede o ângulo $E\widehat{A}F$?
 >
@@ -154,7 +154,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ratio of horizontal to vertical distances in a dot figure*
+*A região comum ao triângulo e ao quadrado tem área:*
 
 > Na figura, as distâncias entre dois pontos horizontais consecutivos e as distâncias entre dois pontos verticais consecutivos são iguais a 1. A região comum ao triângulo e ao quadrado tem área:
 >
@@ -903,7 +903,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Radius of external circle in logo of tangent circles, inner r=1*
+*Então o raio do círculo externo deverá medir, em cm:*
 
 > A figura abaixo mostra o logotipo de uma empresa, formado por dois círculos concêntricos e por quatro círculos de mesmo raio, cada um deles tangente a dois dos outros e aos dois círculos concêntricos. O raio do círculo interno mede 1 cm. Então o raio do círculo externo deverá medir, em cm:
 >
@@ -1117,7 +1117,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Two swimmers crossing a pool; count passings in 12 minutes*
+*Quantas vezes eles passam um pelo outro (indo no mesmo sentido ou em sentidos opostos) durante este tempo, contando as vezes em que se encontram nos extremos da piscina.*
 
 > Dois nadadores, inicialmente em lados opostos de uma piscina, começam simultaneamente a nadar um em direção ao outro. Um deles vai de um lado a outro da piscina em 45 segundos e o outro em 30 segundos. Eles nadam de um lado para outro por 12 minutos, sem perder qualquer tempo nas viradas. Quantas vezes eles passam um pelo outro (indo no mesmo sentido ou em sentidos opostos) durante este tempo, contando as vezes em que se encontram nos extremos da piscina.
 >
@@ -1188,7 +1188,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum sum of squares of two naturals whose difference is 29*
+*O mínimo valor para a soma de seus quadrados é:*
 
 > A soma de dois números naturais é 29. O mínimo valor para a soma de seus quadrados é:
 >
@@ -1259,7 +1259,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count positive integers below 1000000 whose cubes end in 1*
+*Quantos números inteiros e positivos menores do que 1.000.000 existem cujos cubos terminam em 1?*
 
 > Quantos números inteiros e positivos menores do que 1.000.000 existem cujos cubos terminam em 1?
 >
@@ -1462,12 +1462,13 @@ level: OBM Nível 3
 > [!warning] Estratto/tradotto da verificare con la fonte.
 
 
+
 <span class="atom-split" id="q21" data-atom="q21" data-title="Quesito 21" data-tags="topic_geometria_piana,method_simmetria,skill_ragionamento_geometrico"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Ratio of regular hexagon area to area of equilateral triangle ABC*
+*A razão entre a área da região destacada e a área do triângulo $ABC$ é igual a:*
 
 > Na figura temos que os triângulos $ABC$ e $A'B'C'$ são equiláteros e a região destacada é um hexágono regular. A razão entre a área da região destacada e a área do triângulo $ABC$ é igual a:
 >
@@ -1681,7 +1682,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Express sum of even-indexed coefficients of a degree-2000 polynomial*
+*Seja $P(x)=a_{2000}x^{2000}+a_{1999}x^{1999}+a_{1998}x^{1998}+\ldots+a_1x+a_0$.*
 
 > Seja $P(x)=a_{2000}x^{2000}+a_{1999}x^{1999}+a_{1998}x^{1998}+\ldots+a_1x+a_0$. Então $a_{2000}+a_{1998}+a_{1996}+\ldots+a_2+a_0$ é igual a:
 >

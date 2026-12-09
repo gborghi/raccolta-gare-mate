@@ -72,7 +72,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Equação real em x,y,z; prove que C=-1 e encontre a solução*
+*Sabemos que o número real $C$ e números reais não-nulos $x$, $y$ e $z$, dois a dois distintos, satisfazem: $$x + \frac{y}{z} + \frac{z}{y} = y + \frac{z}{x} + \frac{x}{z} = z +*
 
 > Sabemos que o número real $C$ e números reais não-nulos $x$, $y$ e $z$, dois a dois distintos, satisfazem:
 > $$x + \frac{y}{z} + \frac{z}{y} = y + \frac{z}{x} + \frac{x}{z} = z + \frac{x}{y} + \frac{y}{x} = C.$$
@@ -306,7 +306,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*For all positive integers n, a^n + 2017b^n has more distinct prime factors than n*
+*Demonstre que, para todo $n$ inteiro positivo, existem inteiros positivos $a$ e $b$, sem fatores primos em comum, de modo que $a^2 + 2017b^2$ possui mais de $n$ fatores primos*
 
 > Demonstre que, para todo $n$ inteiro positivo, existem inteiros positivos $a$ e $b$, sem fatores primos em comum, de modo que $a^2 + 2017b^2$ possui mais de $n$ fatores primos distintos.
 

@@ -266,7 +266,7 @@ level: Senior Mathematical Challenge
 
 *Cerchi in un diagramma collegati da segmenti; determina il numero minimo di colori necessari affinché nessun paio di cerchi adiacenti abbia lo stesso colore.*
 
-> The circles in the diagram must be colored so that any two circles connected by a line segment have different colors.
+> I cerchi del diagramma vanno colorati in modo che due cerchi collegati da un segmento abbiano colori diversi.
 >
 > Qual è il numero minimo di colori necessari?
 >
@@ -1095,6 +1095,7 @@ level: Senior Mathematical Challenge
 **Metodo:** [[method_simmetria|Sfruttamento della simmetria]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Geometria]]
+
 
 
 <span class="atom-split" id="q23" data-atom="q23" data-title="Quesito 23" data-tags="topic_geometria_analitica,topic_algebra,method_coordinate,skill_manipolazione_algebrica,skill_ragionamento_geometrico"></span>

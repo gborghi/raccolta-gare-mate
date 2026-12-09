@@ -81,6 +81,7 @@ level: China Mathematical Competition
 **Area:** [[Geometria]], [[Algebra e Analisi]]
 
 
+
 <span class="atom-split" id="q03" data-atom="q03" data-title="Quesito 3" data-tags="topic_aritmetica,topic_geometria_analitica,method_conteggio,method_simmetria,method_casi_conteggio,skill_conteggio_sistematico,skill_stima,skill_manipolazione_algebrica"></span>
 
 <div class="qlang-switch" data-default="en"></div>

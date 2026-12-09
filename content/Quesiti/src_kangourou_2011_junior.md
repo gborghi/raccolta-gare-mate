@@ -17,12 +17,11 @@ level: kangourou
 
 *Minimo numero di interi consecutivi con somma data*
 
-> What is the smallest number of consecutive integers whose sum equals
-> 201120112011?
+> Qual è il più piccolo numero di interi consecutivi la cui somma vale 201120112011?
 > A) 2
 > B) 3
 > C) 4
-> D) 6               
+> D) 6
 > E) È impossibile ottenere quel numero sommando interi consecutivi
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -38,11 +37,11 @@ level: kangourou
 
 *Minimum number of consecutive integers with a given sum*
 
-> What is the smallest number of consecutive integers whose sum is 201120112011?
+> What is the smallest number of consecutive integers whose sum equals 201120112011?
 > A) 2
 > B) 3
 > C) 4
-> D) 6               
+> D) 6
 > E) It is impossible to obtain that number by adding consecutive integers.
 
 

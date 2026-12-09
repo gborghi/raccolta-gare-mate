@@ -251,7 +251,7 @@ level: Olimpiade Polacca Round 1
 
 > Le quantità $c(n, k)$ sono definite, per interi $n \ge k \ge 0$, da $c(n, 0) = c(n, n) = 1$ per ogni $n \ge 0$ e da
 >
-> $$c(n+1, k) = 2^k c(n, k) + c(n, k-1) \quad \text{for} \quad n \ge k \ge 1.$$
+> $$c(n+1, k) = 2^k c(n, k) + c(n, k-1) \quad \text{per} \quad n \ge k \ge 1.$$
 >
 > Dimostrare che $c(n, k) = c(n, n-k)$ per ogni $n$ e ogni $k$.
 

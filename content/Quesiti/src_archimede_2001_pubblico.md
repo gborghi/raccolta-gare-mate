@@ -642,11 +642,11 @@ level: gara del pubblico
 <div class="qlang-split" data-lang="en"></div>
 
 
-*last four digits*
+*Last four digits of the largest coefficient*
 
-> Grazie anche al vostro aiuto il sistema di numerazione della civiltà Qwghlm è stato finalmente decifrato. Ora potete apprezzare un altro problema trovato da alcuni valenti archeologi e tradotto nel nostro sistema decimale:
+> Thanks to your help as well, the numbering system of the Qwghlm civilisation has at last been deciphered. You can now look at another problem, found by some able archaeologists and translated into our decimal system:
 >
-> "Quali sono le ultime quattro cifre del coefficiente più grande (in valore assoluto) del polinomio
+> "What are the last four digits of the coefficient of greatest absolute value in the polynomial
 > $$(x-1)(x-2)(x-4)(x-8)(x-16)(x-32)?"$$
 
 

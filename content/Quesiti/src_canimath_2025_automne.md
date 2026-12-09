@@ -176,7 +176,7 @@ level: Coupe Animath Automne
 
 *Trova tutte le b con i rimanenti 2 e 4 in due divisioni euclidiche*
 
-> Hadriel ha scelto due enti strettamente positivi $a$ e $b$. Quando fa la divisione euclidica di $a$ per $b$, il rimanente è $2$. Quando fa la divisione euclidica di $b$ per $a$, il rimanente è $4$. Determinare tutti i valori possibili che $b$ può assumere.
+> Hadriel ha scelto due interi strettamente positivi $a$ e $b$. Quando fa la divisione euclidica di $a$ per $b$, il rimanente è $2$. Quando fa la divisione euclidica di $b$ per $a$, il rimanente è $4$. Determinare tutti i valori possibili che $b$ può assumere.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_congruenze|Aritmetica modulare / congruenze]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -248,7 +248,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Equal areas of parallelogram ABCD and constructed parallelogram AEFG*
+*Parallélogramme ABCD et parallélogramme AEFG construit par la parallèle à (AE) passant par D : les aires sont égales*
 
 > Soit $ABCD$ un parallélogramme. Soit $E$ un point sur le segment $[BC]$. On trace la parallèle à la droite $(AE)$ passant par $D$, sur laquelle on place deux points, $F$ et $G$, tels que $D$ se situe sur le segment $[FG]$ et tels que le quadrilatère $AEFG$ est un parallélogramme. Montrer que les aires des deux parallélogrammes $ABCD$ et $AEFG$ sont égales.
 
@@ -476,6 +476,7 @@ level: Coupe Animath Automne
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]], [[skill_casework_accurato|Careful case analysis]]
 **Area:** [[Algebra e Analisi|Algebra and analysis]], [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1AZenaJZqX78ODBfvmJ021SAV2IVlYOsG/view)
+
 
 
 <span class="atom-split" id="q11" data-atom="q11" data-title="Quesito 11" data-tags="topic_combinatoria,topic_combinatoria,method_grafi,method_doppio_conteggio,method_estremalita,skill_conteggio_sistematico,skill_stima,skill_modellizzazione"></span>

@@ -145,7 +145,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all integer pairs with x^3 - y^3 = 3(x^2 - y^2)*
+*Encontre todos os pares ordenados $(x; y)$ de inteiros tais que $x^3 - y^3 = 3(x^2 - y^2)$.*
 
 > Encontre todos os pares ordenados $(x; y)$ de inteiros tais que $x^3 - y^3 = 3(x^2 - y^2)$.
 
@@ -235,7 +235,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Determine o ângulo MNR em um triângulo acutângulo, dado o ortocentro e os pontos médios.*
+*Seja $ABC$ um triângulo acutângulo e $H$ o seu ortocentro.*
 
 > Seja $ABC$ um triângulo acutângulo e $H$ o seu ortocentro. Sejam $M$, $N$ e $R$ os pontos médios de $AB$, $BC$ e $AH$, respectivamente. Determine a medida do ângulo $M\hat{N}R$ se o ângulo $A\hat{B}C$ mede $70^\circ$.
 
@@ -280,7 +280,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove que um torneio sem k-ciclos tem um vencedor e um perdedor.*
+*Prove que existe um jogador que ganhou de todos os outros e existe um jogador que perdeu de todos os outros.*
 
 > Em um torneio de tênis de mesa (no qual nenhum jogo termina empatado), cada um dos $n$ participantes jogou uma única vez contra cada um dos outros. Sabe-se que, para todo $k > 2$, não existem $k$ jogadores $J_1, J_2, \ldots, J_k$ tais que $J_1$ ganhou de $J_2$, $J_2$ ganhou de $J_3$, $J_3$ ganhou de $J_4$, $\ldots$, $J_{k-1}$ ganhou de $J_k$, $J_k$ ganhou de $J_1$.
 >

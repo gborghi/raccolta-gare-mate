@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*CRT table: sum of highlighted cells (mod 3 × mod 7)*
+*Sejam $m$ e $n$ dois inteiros positivos primos entre si. O Teorema Chinês dos Restos afirma que, dados inteiros $i$ e $j$ com $0 \le i < m$ e $0 \le j < n$, existe exatamente um inteiro $a$, com $0 \le a <…*
 
 > Sejam $m$ e $n$ dois inteiros positivos primos entre si. O Teorema Chinês dos Restos afirma que, dados inteiros $i$ e $j$ com $0 \le i < m$ e $0 \le j < n$, existe exatamente um inteiro $a$, com $0 \le a < m\cdot n$, tal que o resto da divisão de $a$ por $m$ é igual a $i$ e o resto da divisão de $a$ por $n$ é igual a $j$. Por exemplo, para $m = 3$ e $n = 7$, temos que $19$ é o único número que deixa restos $1$ e $5$ quando dividido por $3$ e $7$, respectivamente.
 >
@@ -142,7 +142,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest c for quadratic inequality; nearest integer to 2009c*
+*Seja $c$ a maior constante real para a qual $$x^2 + 3y^2 \ge c\cdot(x^2 + xy + 4y^2)$$ para todos $x$, $y$ reais.*
 
 > Seja $c$ a maior constante real para a qual
 > $$x^2 + 3y^2 \ge c\cdot(x^2 + xy + 4y^2)$$
@@ -240,7 +240,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest n < 10000 with 2^n + n divisible by 5*
+*Determine o maior inteiro $n$ menor que $10000$ tal que $2^n + n$ seja divisível por $5$.*
 
 > Determine o maior inteiro $n$ menor que $10000$ tal que $2^n + n$ seja divisível por $5$.
 
@@ -341,7 +341,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all positive integer solutions to 4·3^a = 11 + 5^b*
+*Encontre todos os inteiros $a > 0$ e $b > 0$ tais que $$4 \cdot 3^a = 11 + 5^b.$$*
 
 > Encontre todos os inteiros $a > 0$ e $b > 0$ tais que
 > $$4 \cdot 3^a = 11 + 5^b.$$
@@ -389,7 +389,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count elements of union of sets A_n defined via floor function*
+*Para cada inteiro positivo $n$, seja $A_n = \{x \in \mathbb{R}_+ : x \cdot \lfloor x \rfloor = n\}$, em que $\mathbb{R}_+$ é o conjunto dos reais positivos e $\lfloor x \rfloor$ é o maior inteiro menor ou igual a $x$.*
 
 > Para cada inteiro positivo $n$, seja $A_n = \{x \in \mathbb{R}_+ : x \cdot \lfloor x \rfloor = n\}$, em que $\mathbb{R}_+$ é o conjunto dos reais positivos e $\lfloor x \rfloor$ é o maior inteiro menor ou igual a $x$.
 >

@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Right triangles assembled into shapes; area, perimeter, smallest square*
+*Esmeralda tem muitos triângulos retângulos iguais aos da figura. $5\text{ cm}$ $3\text{ cm}$ $4\text{ cm}$ a) Fazendo coincidir partes dos lados, sem sobrepor triângulos, Esmeralda montou a figura a seguir.…*
 
 > Esmeralda tem muitos triângulos retângulos iguais aos da figura.
 >
@@ -262,7 +262,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Abutted positive integers: count 4-digit abutted numbers*
+*Quantos inteiros positivos de quatro algarismos são abestados*
 
 > Dizemos que um número inteiro positivo $n$ é abestado se ao lermos da direita para esquerda obtivermos um inteiro maior que $n$. Por exemplo, $2009$ é abestado porque $9002$ é maior que $2009$, por outro lado, $2010$ não é abestado pois $0102$, que é o número $102$, é menor que $2010$ e $3443$ não é abestado pois quando lido da direita para esquerda é exatamente igual ao original. Quantos inteiros positivos de quatro algarismos são abestados?
 
@@ -277,11 +277,9 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Adjacent positive integers: count the adjacent four-digit numbers*
+*Quanti interi positivi di quattro cifre sono abestados*
 
-> Diciamo che un numero intero positivo $n$ è *abutted* (abestado) se, leggendolo da destra a sinistra, si ottiene un numero intero maggiore di $n$. Ad esempio, $2009$ è abutted perché $9002 > 2009$; d'altra parte, $2010$ non è abutted perché, leggendolo da destra a sinistra, si ottiene $0102 = 102$, che non è maggiore di $2010$; e $3443$ non è abutted perché, letto da destra a sinistra, dà esattamente $3443$, che è uguale al numero originale.
->
-> Quanti numeri interi positivi a quattro cifre sono adiacenti?
+> Diciamo che un numero intero positivo $n$ è abestado se, leggendolo da destra a sinistra, si ottiene un intero maggiore di $n$. Per esempio, $2009$ è abestado perché $9002$ è maggiore di $2009$; d'altra parte, $2010$ non è abestado perché $0102$, cioè il numero $102$, è minore di $2010$; e $3443$ non è abestado perché, letto da destra a sinistra, è uguale all'originale. Quanti interi positivi di quattro cifre sono abestados?
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -294,11 +292,9 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Abutted positive integers: count 4-digit abutted numbers*
+*How many positive four-digit integers are abestado*
 
-> We say that a positive integer $n$ is *abutted* (abestado) if, reading it from right to left, we obtain an integer greater than $n$. For example, $2009$ is abutted because $9002 > 2009$; on the other hand, $2010$ is not abutted because, reading from right to left, $0102 = 102$, which is not greater than $2010$; and $3443$ is not abutted because, when read from right to left, it gives exactly $3443$, which equals the original.
-> 
-> How many positive integers with four digits are abutted?
+> We say that a positive integer $n$ is abestado if, reading it from right to left, we obtain an integer greater than $n$. For example, $2009$ is abestado because $9002$ is greater than $2009$; on the other hand, $2010$ is not abestado because $0102$, that is the number $102$, is smaller than $2010$; and $3443$ is not abestado because, read from right to left, it equals the original. How many positive four-digit integers are abestado?
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]

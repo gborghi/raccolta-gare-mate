@@ -6,8 +6,6 @@ family: archimede
 year: '2003'
 level: triennio
 ---
-**Data della gara:** 19 novembre 2003
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2003_triennio"></div>
 
 
@@ -950,7 +948,7 @@ level: triennio
 
 *Size of the region erased 14 minutes ago by the virus*
 
-> Enrico's powerful computer has just been infected by a virus that erases a little at a time all the memory. Every minute that passes, the erased region is quadrupled, and further increased by 1 byte. Enrico freezes the computer when the situation is already compromised: he calculates that not only in one minute the virus will have corrupted all the memory, but in fact it would already be enough to triple the erased region and add 1 byte to exactly exhaust the computer's memory, which amounts to 2.5 Gb = 2.5 · 230 bytes. How large was the erased region 14 minutes ago?
+> Enrico's powerful computer has just been infected by a virus that erases a little at a time all the memory. Every minute that passes, the erased region is quadrupled, and further increased by 1 byte. Enrico freezes the computer when the situation is already compromised: he calculates that not only in one minute the virus will have corrupted all the memory, but in fact it would already be enough to triple the erased region and add 1 byte to exactly exhaust the computer's memory, which amounts to 2.5 Gb = 2.5 · $2^{30}$ bytes. How large was the erased region 14 minutes ago?
 >
 > - **(A)** 1 byte
 > - **(B)** 2 byte

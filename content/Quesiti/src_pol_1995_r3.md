@@ -91,16 +91,16 @@ level: Olimpiade Polacca Round 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Successione mod p definita per ricorrenza; trovare il resto della divisione di a_n per p*
+*Successione modulo p definita per ricorrenza; resto della divisione di a_q per p*
 
-> Let $p > 3$ be a prime number and let $q = p^2$. The sequence $(a_n)$ is defined by
-> $$a_n = \begin{cases} n & \text{for } n = 0, 1, 2, \ldots, p-1; \\ a_{n-1} + a_{n-p} & \text{for } n \ge p. \end{cases}$$
+> Sia $p > 3$ un numero primo e sia $q = p^2$. La successione $(a_n)$ è definita da
+> $$a_n = \begin{cases} n & \text{per } n = 0, 1, 2, \ldots, p-1; \\ a_{n-1} + a_{n-p} & \text{per } n \ge p. \end{cases}$$
 > Determinare il resto della divisione di $a_q$ per $p$.
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]], [[topic_funzionali|Equazioni funzionali / successioni]]
 **Metodo:** [[method_congruenze|Congruenze]], [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_conteggio_sistematico|Conteggio sistematico]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di schemi]], [[skill_conteggio_sistematico|Conteggio sistematico]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
 
 
@@ -190,10 +190,10 @@ level: Olimpiade Polacca Round 3
 *Raggi aventi un estremo comune; dimostrare che esiste esattamente una coppia di punti B, C sui raggi tale che PA+AB=PC+CB e PB+BC=PA+AC*
 
 > Sono dati tre raggi $l$, $m$, $n$ nello spazio, aventi un estremo comune $P$, e un punto $A$ appartenente a $l$. Dimostrare che esiste esattamente una coppia di punti $B \in m$ e $C \in n$ tale che
-> $$PA + AB = PC + CB \quad \text{and} \quad PB + BC = PA + AC.$$
+> $$PA + AB = PC + CB \quad \text{e} \quad PB + BC = PA + AC.$$
 
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_geometria_piana|Geometria piana]]
-**Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]], [[method_simmetria|Sfruttamento della simmetria]]
+**Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Analisi per casi]], [[method_simmetria|Sfruttamento della simmetria]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Geometria]]

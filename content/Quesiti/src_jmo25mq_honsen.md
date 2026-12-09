@@ -104,7 +104,7 @@ level: JMO Honsen
 
 > Una successione di interi positivi $\{a_n\}$ $(n = 1, 2, \ldots)$ si dice **crescente** se, per ogni intero positivo $n$,
 >
-> $$a_n < a_{n+1} \quad \text{and} \quad a_n \mid 2a_{n+1}.$$
+> $$a_n < a_{n+1} \quad \text{e} \quad a_n \mid 2a_{n+1}.$$
 >
 > (1) Si supponga che $\{a_n\}$ sia crescente e che $p$ sia un primo maggiore di $a_1$. Dimostrare che qualche termine della successione è divisibile per $p$.
 >

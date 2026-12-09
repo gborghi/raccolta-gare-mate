@@ -90,7 +90,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove inequality involving min and max of two positive integers*
+*Sejam $a$, $b$ e $k$ inteiros positivos com $k > 1$ tais que $$\text{mmc}(a, b) + \text{mdc}(a, b) = k(a + b).*
 
 > Sejam $a$, $b$ e $k$ inteiros positivos com $k > 1$ tais que
 > $$\text{mmc}(a, b) + \text{mdc}(a, b) = k(a + b).$$
@@ -235,7 +235,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum white unit squares surrounded by exactly n black unit squares*
+*Na figura abaixo, um quadradinho branco é cercado por quatro quadradinhos pretos e três quadradinhos brancos são cercados por sete quadradinhos pretos.*
 
 > Na figura abaixo, um quadradinho branco é cercado por quatro quadradinhos pretos e três quadradinhos brancos são cercados por sete quadradinhos pretos.
 >
@@ -290,7 +290,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove que existem 2019 pontos da rede mutuamente visíveis no plano.*
+*No plano cartesiano, todos os pontos com ambas coordenadas inteiras são pintados de azul.*
 
 > No plano cartesiano, todos os pontos com ambas coordenadas inteiras são pintados de azul. Dois pontos azuis são ditos mutuamente visíveis se o segmento de reta que os conecta não possui outros pontos azuis. Prove que existe um conjunto de $2019$ pontos azuis que são mutuamente visíveis dois a dois.
 

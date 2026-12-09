@@ -12,125 +12,475 @@ level: Concours Général
 
 <span class="atom-split" id="q01" data-atom="q01" data-title="Quesito 1" data-tags="topic_algebra,topic_combinatoria,topic_disuguaglianze,method_estremalita,method_casework,method_disuguaglianze,skill_manipolazione_algebrica,skill_casework_accurato,skill_stima,skill_astrazione"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="fr"></div>
 
 
-*Petits poids: for a finite sequence of n reals one defines its weight as the largest of the absolute partial-sum-type values |x_1|,|x_1+x_2|,...,|x_1+...+x_n|; Isabelle minimizes the weight over all orderings (value I), Clara uses a greedy algorithm (value C); compare I and C.*
+*Suites définies par u_{n+1} = exp(u_n)/(n+1) : convergence vers 0 ou divergence vers +∞, ensembles E_0 et E_∞, un seuil δ, et une suite de logarithmes emboîtés c_ℓ.*
 
-> Probleme 1: "Petits poids" (Small weights). For every integer $n$ greater than or equal to $2$, and every finite sequence of $n$ reals $(x_1,x_2,\ldots,x_n)$, one calls weight of the sequence the largest of the values $|x_1|,|x_1+x_2|,\ldots,|x_1+x_2+\cdots+x_n|$.
-> For example, for $n=4$ and $(x_1,x_2,x_3,x_4)=(4,4,0,-9)$, the weight of the sequence is equal to $8$, because $|x_1|=4$, $|x_1+x_2|=8$, $|x_1+x_2+x_3|=8$ and $|x_1+x_2+x_3+x_4|=1$.
-> For $(x_1,x_2,x_3,x_4)=(-9,4,0,4)$, the weight is equal to $9$, because $|x_1|=9$, $|x_1+x_2|=5$, $|x_1+x_2+x_3|=5$ and $|x_1+x_2+x_3+x_4|=1$.
-> One notes that the two finite sequences above are formed of the same numbers in a different order and that they have different weights.
-> 
-> 1. Determine the weights of the following finite sequences:
->    a. $(3,5,-6,-8,2)$ (and so $n=5$).
->    b. $(1,2,3,\ldots,2014,2015,-2015,-2014,\ldots,-2,-1)$ (and so $n=4030$).
->    c. In each of the two preceding examples, reorder the terms so as to obtain a smaller weight.
-> 
-> One gives to Isabelle and Clara the same finite sequence of $n$ reals $(x_1,x_2,\ldots,x_n)$.
-> Isabelle wishes to reorder these $n$ reals so as to obtain a finite sequence of minimal weight. To do this, she considers all the possible orderings of these $n$ reals, determines for each one the weight of the corresponding sequence, and chooses an order for which the weight is minimal. One notes $I$ this minimal weight.
-> For her part, Clara, more hurried than Isabelle, adopts the following algorithm. She begins by choosing among the $n$ reals one number, noted $c_1$, so that the value of $|c_1|$ is the smallest possible. She then chooses the number $c_2$ among the $n-1$ reals that remain, so that the value of $|c_1+c_2|$ is the smallest possible. More generally, after having chosen the numbers $c_1,\ldots,c_i$ among the $n$ reals given at the start, she chooses $c_{i+1}$ among the $n-i$ remaining ones so that the value of $|c_1+\cdots+c_i+c_{i+1}|$ is the smallest possible. She finally obtains a finite sequence $(c_1,\ldots,c_n)$ of $n$ reals. One notes $C$ its weight.
-> 
-> 2. Determine $I$ and $C$ in the two following cases.
->    a. $n=3$ and $x_1=1$, $x_2=2$, $x_3=-4$.
->    b. $n=4$ and $x_1=1$, $x_2=-1$, $x_3=2$, $x_4=-2$.
-> 
-> 3. If $n=2$, show that $I=C$.
-> 
-> 4. If $n=3$, show that $C\le\frac{3}{2}I$.
-> 
-> 5. Let $n$ be an integer greater than or equal to $4$ and let $(x_1,x_2,\ldots,x_n)$ be the finite sequence given to Isabelle and Clara. One sets:
-> $$M=\max(|x_1|,|x_2|,\ldots,|x_n|)\qquad S=|x_1+x_2+\cdots+x_n|\qquad N=\max(M,S)$$
-> In other words, $M$ is the largest of the numbers $|x_1|,|x_2|,\ldots,|x_n|$. Likewise, $N$ is the largest of the numbers $M$ and $S$.
->    a. Show that $S\le I$.
->    b. Show that $M\le2I$.
->    c. Show that $C\le N$.
->    d. Deduce that $C\le2I$.
->    e. Determine $n$ reals $x_1,x_2,\ldots,x_n$ such that $C=2I$.
+> **Problème 1 : Le début justifie la fin**
+>
+> Dans cet exercice, on considère l’ensemble, noté $\mathscr{S}$, des suites $(u_n)_{n\geqslant 0}$ à valeurs réelles et telles que
+> $$u_{n+1}=\frac{\exp(u_n)}{n+1}$$
+> pour tout entier $n\geqslant 0$.
+>
+> Pour tout nombre réel $x$, on note $u(x)$ la suite appartenant à $\mathscr{S}$ et dont le premier terme vaut $x$. On note également $u_n(x)$ le terme d’indice $n$ de cette suite. Ainsi, $u_0(x)=x$ et $u_1(x)=\exp(x)$.
+>
+> 1. Démontrer que toute suite appartenant à $\mathscr{S}$ est strictement positive à partir du rang $1$.
+>
+> 2. Soit $(u_n)_{n\geqslant 0}$ une suite appartenant à $\mathscr{S}$. Démontrer que, s’il existe un rang $N\geqslant 2$ pour lequel $u_N\leqslant 1$, alors $(u_n)_{n\geqslant 0}$ converge vers $0$.
+>
+> 3. Soit $(u_n)_{n\geqslant 0}$ une suite appartenant à $\mathscr{S}$. Démontrer que, si cette suite ne converge pas vers $0$, alors elle diverge vers $+\infty$.
+>
+> Ci-dessous, on note $E_0$ l’ensemble des réels $x$ pour lesquels la suite $u(x)$ converge vers $0$, et $E_\infty$ l’ensemble des réels $x$ pour lesquels $u(x)$ diverge vers $+\infty$.
+>
+> 4. Démontrer que $0\in E_0$.
+>
+> 5. a. Démontrer, pour tout entier $n\geqslant 0$, que la fonction $x\mapsto u_n(x)$ est strictement croissante sur $\mathbb{R}$.
+>
+> b. En déduire que, si $x$ est un élément de $E_0$, alors l’intervalle $]-\infty,x]$ est inclus dans $E_0$.
+>
+> 6. a. Démontrer que la fonction $x\mapsto\exp(x)-x(x+1)$ est strictement positive sur l’intervalle $[2,+\infty[$.
+>
+> b. Soit $(u_n)_{n\geqslant 0}$ une suite appartenant à $\mathscr{S}$. Démontrer que, s’il existe un rang $N\geqslant 1$ pour lequel $u_N\geqslant N+1$, alors $(u_n)_{n\geqslant 0}$ diverge vers $+\infty$.
+>
+> c. Démontrer que $1\in E_\infty$.
+>
+> 7. Démontrer que, si $x$ est un élément de $E_\infty$, alors l’intervalle $[x,+\infty[$ est inclus dans $E_\infty$.
+>
+> Nous allons maintenant démontrer qu’il existe un nombre réel $\delta$ tel que l’intervalle $]-\infty,\delta[$ est inclus dans $E_0$ et l’intervalle $[\delta,+\infty[$ est inclus dans $E_\infty$.
+>
+> 8. On définit deux suites $(a_n)_{n\geqslant 0}$ et $(b_n)_{n\geqslant 0}$ de la façon suivante.
+>
+> Tout d’abord, on pose $a_0=0$ et $b_0=1$.
+>
+> Puis, pour tout entier $n\geqslant 0$, on pose $a_{n+1}=(a_n+b_n)/2$ et $b_{n+1}=b_n$ si $(a_n+b_n)/2\in E_0$, et on pose $a_{n+1}=a_n$ et $b_{n+1}=(a_n+b_n)/2$ sinon.
+>
+> a. Démontrer que les suites $(a_n)_{n\geqslant 0}$ et $(b_n)_{n\geqslant 0}$ sont convergentes et ont même limite.
+>
+> b. Soit $\delta$ la limite commune aux suites $(a_n)_{n\geqslant 0}$ et $(b_n)_{n\geqslant 0}$. Démontrer que l’intervalle $]-\infty,\delta[$ est inclus dans $E_0$ et l’intervalle $]\delta,+\infty[$ est inclus dans $E_\infty$.
+>
+> 9. On pose $c_2=\ln(\ln(2))$, $c_3=\ln(\ln(2\ln(3)))$ et $c_4=\ln(\ln(2\ln(3\ln(4))))$, et plus généralement, pour tout entier $\ell\geqslant 2$,
+> $$c_\ell=\ln(\ln(2\ln(3\ln(\cdots\ln((\ell-1)\ln(\ell))\ldots)))).$$
+> Démontrer que, pour tout entier $\ell\geqslant 2$, le nombre réel $c_\ell$ appartient à $E_0$.
+>
+> 10. Démontrer que la suite $(c_\ell)_{\ell\geqslant 2}$ converge.
+>
+> 11. Démontrer que $\delta\in E_\infty$.
 
-**Topic:** [[topic_algebra|Algebra]], [[topic_combinatoria|Combinatoria]], [[topic_disuguaglianze|Inequalities]]
-**Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]], [[method_disuguaglianze|Disuguaglianze]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_casework_accurato|Casework accurato]], [[skill_stima|Stima]], [[skill_astrazione|Astrazione]]
-**Area:** [[Algebra e Analisi|Algebra and analysis]], [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+**Topic:** [[topic_algebra|Algèbre]], [[topic_combinatoria|Combinatoire]], [[topic_disuguaglianze|Inégalités]]
+**Metodo:** [[method_estremalita|Extrémalité]], [[method_casework|Disjonction de cas]], [[method_disuguaglianze|Inégalités]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipulation algébrique]], [[skill_casework_accurato|Disjonction de cas soigneuse]], [[skill_stima|Estimation]], [[skill_astrazione|Abstraction]]
+**Area:** [[Algebra e Analisi|Algèbre et analyse]]
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1mpuoT_Bn4czxgorxXLmkmdqsNnb4j2Av/view)
-
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-*Pesi di Petits: a una successione finita di n reali si associa il peso dato dal massimo dei valori assoluti delle somme parziali; studio di tale peso e di successioni di peso minimo.*
-> Problemi 1: "Peteits weights" (piccoli pesi). Per ogni numero intero $n$ maggiore o uguale a $2$ e per ogni sequenza finita di $n$ reale $(x_1,x_2,\ldots,x_n)$, si chiama peso della sequenza il più grande dei valori $|x_1|,|x_1+x_2|,\ldots,|x_1+x_2+\cdots+x_n|$. Per esempio, per $n=4$ e $(x_1,x_2,x_3,x_4)=(4,4,0,-9)$, il peso della sequenza è uguale a $8$, perché $|x_1|=4$, $|x_1+x_2|=8$, $|x_1+x_2+x_3|=8$ e $|x_1+x_2+x_3+x_4|=1$. Per $(x_1,x_2,x_3,x_4)=(-9,4,0,4)$, il peso è uguale a $9$, perché $|x_1|=9$, $|x_1+x_2|=5$, $|x_1+x_2+x_3|=5$ e $|x_1+x_2+x_3+x_4|=1$. Si nota che le due sequenze finite di cui sopra sono formate dai medesimi numeri in un ordine diverso e che hanno pesi diversi.
-> 
-> 1. Determinare i pesi delle seguenti sequenze finite: a. $(3,5,-6,-8,2)$ (e quindi $n=5$). b. $(1,2,3,\ldots,2014,2015,-2015,-2014,\ldots,-2,-1)$ (e quindi $n=4030$). c. In ciascuno dei due esempi precedenti, riordinare i termini in modo da ottenere un peso minore.
-> 
-> Uno dà a Isabelle e Clara la stessa sequenza finita di $n$ reali $(x_1,x_2,\ldots,x_n)$. Isabelle desidera riordinare questi reali $n$ in modo da ottenere una sequenza finita di peso minimo. Per fare ciò, considera tutti gli ordini possibili di questi reali $n$, determina per ciascuno il peso della sequenza corrispondente e sceglie un ordine per il quale il peso è minimo. Si nota $I$ questo peso minimo. Per sua parte, Clara, più affrettata di Isabelle, adotta l'algoritmo seguente. Inizia scegliendo tra i reali $n$ un numero, nota $c_1$, in modo che il valore di $|c_1|$ sia il più piccolo possibile. Sceglie quindi il numero $c_2$ tra i reali $n-1$ rimasti, in modo che il valore di $|c_1+c_2|$ sia il più piccolo possibile. Più in generale, dopo aver scelto i numeri $c_1,\ldots,c_i$ tra i reali $n$ indicati all'inizio, sceglie $c_{i+1}$ tra i rimanenti $n-i$ in modo che il valore di $|c_1+\cdots+c_i+c_{i+1}|$ sia il più piccolo possibile. Finalmente ottiene una sequenza finita $(c_1,\ldots,c_n)$ di $n$ reali. Uno nota $C$ il suo peso.
-> 
-> 2. Determinare $I$ e $C$ nei due casi seguenti. a. $n=3$ e $x_1=1$, $x_2=2$, $x_3=-4$. b. $n=4$ e $x_1=1$, $x_2=-1$, $x_3=2$, $x_4=-2$.
-> 
-> 3. Se $n=2$, indicare che $I=C$.
-> 
-> 4. Se $n=3$, indicare che $C\le\frac{3}{2}I$.
-> 
-> 5. Sia $n$ un numero intero maggiore o uguale a $4$ e che $(x_1,x_2,\ldots,x_n)$ sia la sequenza finita data a Isabelle e Clara. Un insieme: $$M=\max(|x_1|,|x_2|,\ldots,|x_n|)\qquad S=|x_1+x_2+\cdots+x_n|\qquad N=\max(M,S)$$ In altre parole, $M$ è il più grande dei numeri $|x_1|,|x_2|,\ldots,|x_n|$. Allo stesso modo, $N$ è il più grande dei numeri $M$ e $S$. a. Mostra che $S\le I$. b. Mostra che $M\le2I$. c. Mostra che $C\le N$. d. Riduzione di $C\le2I$. e. Determinare i valori $n$ $x_1,x_2,\ldots,x_n$ tali da $C=2I$.
+
+*Successioni definite da u_{n+1} = exp(u_n)/(n+1): convergenza a 0 o divergenza a +∞, gli insiemi E_0 ed E_∞, una soglia δ, e una successione di logaritmi annidati c_ℓ.*
+
+> **Problema 1: L’inizio giustifica la fine**
+>
+> In questo esercizio si considera l’insieme, indicato con $\mathscr{S}$, delle successioni $(u_n)_{n\geqslant 0}$ a valori reali tali che
+> $$u_{n+1}=\frac{\exp(u_n)}{n+1}$$
+> per ogni intero $n\geqslant 0$.
+>
+> Per ogni numero reale $x$, si indica con $u(x)$ la successione di $\mathscr{S}$ il cui primo termine vale $x$. Si indica anche con $u_n(x)$ il termine di indice $n$ di questa successione. Così $u_0(x)=x$ e $u_1(x)=\exp(x)$.
+>
+> 1. Dimostrare che ogni successione di $\mathscr{S}$ è strettamente positiva a partire dal rango $1$.
+>
+> 2. Sia $(u_n)_{n\geqslant 0}$ una successione di $\mathscr{S}$. Dimostrare che, se esiste un rango $N\geqslant 2$ per cui $u_N\leqslant 1$, allora $(u_n)_{n\geqslant 0}$ converge a $0$.
+>
+> 3. Sia $(u_n)_{n\geqslant 0}$ una successione di $\mathscr{S}$. Dimostrare che, se questa successione non converge a $0$, allora diverge a $+\infty$.
+>
+> Qui sotto si indica con $E_0$ l’insieme dei reali $x$ per cui la successione $u(x)$ converge a $0$, e con $E_\infty$ l’insieme dei reali $x$ per cui $u(x)$ diverge a $+\infty$.
+>
+> 4. Dimostrare che $0\in E_0$.
+>
+> 5. a. Dimostrare che, per ogni intero $n\geqslant 0$, la funzione $x\mapsto u_n(x)$ è strettamente crescente su $\mathbb{R}$.
+>
+> b. Dedurne che, se $x$ è un elemento di $E_0$, allora l’intervallo $]-\infty,x]$ è incluso in $E_0$.
+>
+> 6. a. Dimostrare che la funzione $x\mapsto\exp(x)-x(x+1)$ è strettamente positiva sull’intervallo $[2,+\infty[$.
+>
+> b. Sia $(u_n)_{n\geqslant 0}$ una successione di $\mathscr{S}$. Dimostrare che, se esiste un rango $N\geqslant 1$ per cui $u_N\geqslant N+1$, allora $(u_n)_{n\geqslant 0}$ diverge a $+\infty$.
+>
+> c. Dimostrare che $1\in E_\infty$.
+>
+> 7. Dimostrare che, se $x$ è un elemento di $E_\infty$, allora l’intervallo $[x,+\infty[$ è incluso in $E_\infty$.
+>
+> Dimostreremo ora che esiste un numero reale $\delta$ tale che l’intervallo $]-\infty,\delta[$ è incluso in $E_0$ e l’intervallo $[\delta,+\infty[$ è incluso in $E_\infty$.
+>
+> 8. Si definiscono due successioni $(a_n)_{n\geqslant 0}$ e $(b_n)_{n\geqslant 0}$ nel modo seguente.
+>
+> Anzitutto si pone $a_0=0$ e $b_0=1$.
+>
+> Poi, per ogni intero $n\geqslant 0$, si pone $a_{n+1}=(a_n+b_n)/2$ e $b_{n+1}=b_n$ se $(a_n+b_n)/2\in E_0$, e si pone $a_{n+1}=a_n$ e $b_{n+1}=(a_n+b_n)/2$ altrimenti.
+>
+> a. Dimostrare che le successioni $(a_n)_{n\geqslant 0}$ e $(b_n)_{n\geqslant 0}$ convergono e hanno lo stesso limite.
+>
+> b. Sia $\delta$ il limite comune delle successioni $(a_n)_{n\geqslant 0}$ e $(b_n)_{n\geqslant 0}$. Dimostrare che l’intervallo $]-\infty,\delta[$ è incluso in $E_0$ e l’intervallo $]\delta,+\infty[$ è incluso in $E_\infty$.
+>
+> 9. Si pone $c_2=\ln(\ln(2))$, $c_3=\ln(\ln(2\ln(3)))$ e $c_4=\ln(\ln(2\ln(3\ln(4))))$, e più in generale, per ogni intero $\ell\geqslant 2$,
+> $$c_\ell=\ln(\ln(2\ln(3\ln(\cdots\ln((\ell-1)\ln(\ell))\ldots)))).$$
+> Dimostrare che, per ogni intero $\ell\geqslant 2$, il numero reale $c_\ell$ appartiene a $E_0$.
+>
+> 10. Dimostrare che la successione $(c_\ell)_{\ell\geqslant 2}$ converge.
+>
+> 11. Dimostrare che $\delta\in E_\infty$.
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_combinatoria|Combinatoria]], [[topic_disuguaglianze|Disuguaglianze]]
-**Metodo:** [[method_estremalita|Principio di estremalita]], [[method_casework|Analisi per casi]], [[method_disuguaglianze|Disuguaglianze classiche]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_casework_accurato|Casework accurato]], [[skill_stima|Stima e approssimazione]], [[skill_astrazione|Astrazione / generalizzazione]]
-**Area:** [[Algebra e Analisi]], [[Combinatoria, Logica e Probabilita]]
-
-
-
-<span class="atom-split" id="q02" data-atom="q02" data-title="Quesito 2" data-tags="topic_geometria_solida,topic_geometria_analitica,method_coordinate,method_simmetria,method_casework,skill_ragionamento_geometrico,skill_manipolazione_algebrica,skill_astrazione"></span>
-
-<div class="qlang-switch" data-default="en"></div>
-
-
-*Tetrahedra: properties of a tetrahedron ABCD; existence of the centroid G and of the circumscribed sphere; concurrency of altitudes (in O, in G, necessarily) and characterisation of regular tetrahedra; a criterion for concurrency of altitudes via dot products of unit direction vectors.*
-
-> Probleme 2: "Tetraedres" (Tetrahedra). One calls tetrahedron the data, in space, of four non-coplanar points $A$, $B$, $C$, $D$. The edges of the tetrahedron are the segments $[AB]$, $[AC]$, $[AD]$, $[BC]$, $[BD]$, $[CD]$. In questions 3 to 3., $ABCD$ designates a tetrahedron.
-> 
-> 1.a. Show that there exists a unique point $G$ such that $\overrightarrow{GA}+\overrightarrow{GB}+\overrightarrow{GC}+\overrightarrow{GD}=\vec{0}$.
->    b. One calls median issued from $A$ the line joining $A$ to the centroid of the triangle $BCD$, and one defines analogously the three other medians, issued from $B$, $C$ and $D$. Show that the medians are concurrent at the point $G$.
-> 
-> 2. Show that there exists a unique sphere passing through $A$, $B$, $C$, $D$. One calls it the sphere circumscribed to the tetrahedron $ABCD$ and one notes $O$ its center.
-> 
-> 3. One calls altitude issued from $A$ the line passing through $A$ orthogonal to the plane $BCD$. One defines analogously the three other altitudes, issued from $B$, $C$ and $D$. One says that a tetrahedron of space is regular if all its edges are of the same length.
->    a. Is it true that the altitudes are concurrent at $O$ if and only if the tetrahedron is regular?
->    b. Are the altitudes necessarily concurrent?
->    c. Is it true that the altitudes are concurrent at $G$ if and only if the tetrahedron is regular?
-> 
-> 4. In what follows, the dot product of two vectors $\vec{v}$ and $\vec{w}$ is noted $\vec{v}\cdot\vec{w}$.
->    Let $\Delta_1,\ldots,\Delta_4$ be four distinct non-coplanar lines concurrent at a point $H$. For $1\le i\le4$ one chooses a unit direction vector $\vec{u}_i$ of $\Delta_i$ and, for $1\le i,j\le4$, one notes $c_{ij}=\vec{u}_i\cdot\vec{u}_j$.
->    a. One supposes that there exists a tetrahedron $A_1A_2A_3A_4$ whose altitudes are concurrent at $H$ and such that $A_j\in\Delta_j$ for all $j\in\{1,2,3,4\}$. Show that $c_{12}c_{34}=c_{13}c_{24}=c_{14}c_{23}$.
->    b. Conversely, if $c_{12}c_{34}=c_{13}c_{24}=c_{14}c_{23}\ne0$, show that there exists a tetrahedron $A_1A_2A_3A_4$ whose altitudes are concurrent at $H$ and such that $A_j\in\Delta_j$ for all $j\in\{1,2,3,4\}$.
-
-**Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_geometria_analitica|Geometria analitica]]
-**Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]], [[method_casework|Casework]]
-**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_astrazione|Astrazione]]
-**Area:** [[Geometria]]
+**Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Analisi per casi]], [[method_disuguaglianze|Disuguaglianze]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_casework_accurato|Analisi per casi accurata]], [[skill_stima|Stima]], [[skill_astrazione|Astrazione]]
+**Area:** [[Algebra e Analisi]]
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1mpuoT_Bn4czxgorxXLmkmdqsNnb4j2Av/view)
 
-> [!warning] Estratto/tradotto da verificare con la fonte.
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Sequences defined by u_{n+1} = exp(u_n)/(n+1): convergence to 0 or divergence to +∞, the sets E_0 and E_∞, a threshold δ, and a sequence of nested logarithms c_ℓ.*
+
+> **Problem 1: The beginning justifies the end**
+>
+> In this exercise one considers the set, denoted $\mathscr{S}$, of real sequences $(u_n)_{n\geqslant 0}$ such that
+> $$u_{n+1}=\frac{\exp(u_n)}{n+1}$$
+> for every integer $n\geqslant 0$.
+>
+> For every real number $x$, write $u(x)$ for the sequence in $\mathscr{S}$ whose first term equals $x$. Write also $u_n(x)$ for the term of index $n$ of this sequence. Thus $u_0(x)=x$ and $u_1(x)=\exp(x)$.
+>
+> 1. Show that every sequence in $\mathscr{S}$ is strictly positive from rank $1$ onward.
+>
+> 2. Let $(u_n)_{n\geqslant 0}$ be a sequence in $\mathscr{S}$. Show that if there exists a rank $N\geqslant 2$ for which $u_N\leqslant 1$, then $(u_n)_{n\geqslant 0}$ converges to $0$.
+>
+> 3. Let $(u_n)_{n\geqslant 0}$ be a sequence in $\mathscr{S}$. Show that if this sequence does not converge to $0$, then it diverges to $+\infty$.
+>
+> Below, write $E_0$ for the set of reals $x$ for which the sequence $u(x)$ converges to $0$, and $E_\infty$ for the set of reals $x$ for which $u(x)$ diverges to $+\infty$.
+>
+> 4. Show that $0\in E_0$.
+>
+> 5. a. Show that, for every integer $n\geqslant 0$, the function $x\mapsto u_n(x)$ is strictly increasing on $\mathbb{R}$.
+>
+> b. Deduce that if $x$ belongs to $E_0$, then the interval $]-\infty,x]$ is contained in $E_0$.
+>
+> 6. a. Show that the function $x\mapsto\exp(x)-x(x+1)$ is strictly positive on the interval $[2,+\infty[$.
+>
+> b. Let $(u_n)_{n\geqslant 0}$ be a sequence in $\mathscr{S}$. Show that if there exists a rank $N\geqslant 1$ for which $u_N\geqslant N+1$, then $(u_n)_{n\geqslant 0}$ diverges to $+\infty$.
+>
+> c. Show that $1\in E_\infty$.
+>
+> 7. Show that if $x$ belongs to $E_\infty$, then the interval $[x,+\infty[$ is contained in $E_\infty$.
+>
+> We shall now show that there exists a real number $\delta$ such that the interval $]-\infty,\delta[$ is contained in $E_0$ and the interval $[\delta,+\infty[$ is contained in $E_\infty$.
+>
+> 8. Two sequences $(a_n)_{n\geqslant 0}$ and $(b_n)_{n\geqslant 0}$ are defined as follows.
+>
+> First set $a_0=0$ and $b_0=1$.
+>
+> Then, for every integer $n\geqslant 0$, set $a_{n+1}=(a_n+b_n)/2$ and $b_{n+1}=b_n$ if $(a_n+b_n)/2\in E_0$, and set $a_{n+1}=a_n$ and $b_{n+1}=(a_n+b_n)/2$ otherwise.
+>
+> a. Show that the sequences $(a_n)_{n\geqslant 0}$ and $(b_n)_{n\geqslant 0}$ converge and have the same limit.
+>
+> b. Let $\delta$ be the common limit of $(a_n)_{n\geqslant 0}$ and $(b_n)_{n\geqslant 0}$. Show that the interval $]-\infty,\delta[$ is contained in $E_0$ and the interval $]\delta,+\infty[$ is contained in $E_\infty$.
+>
+> 9. Set $c_2=\ln(\ln(2))$, $c_3=\ln(\ln(2\ln(3)))$ and $c_4=\ln(\ln(2\ln(3\ln(4))))$, and more generally, for every integer $\ell\geqslant 2$,
+> $$c_\ell=\ln(\ln(2\ln(3\ln(\cdots\ln((\ell-1)\ln(\ell))\ldots)))).$$
+> Show that, for every integer $\ell\geqslant 2$, the real number $c_\ell$ belongs to $E_0$.
+>
+> 10. Show that the sequence $(c_\ell)_{\ell\geqslant 2}$ converges.
+>
+> 11. Show that $\delta\in E_\infty$.
+
+**Topic:** [[topic_algebra|Algebra]], [[topic_combinatoria|Combinatorics]], [[topic_disuguaglianze|Inequalities]]
+**Metodo:** [[method_estremalita|Extremality]], [[method_casework|Casework]], [[method_disuguaglianze|Inequalities]]
+**Abilita:** [[skill_manipolazione_algebrica|Algebraic manipulation]], [[skill_casework_accurato|Careful casework]], [[skill_stima|Estimation]], [[skill_astrazione|Abstraction]]
+**Area:** [[Algebra e Analisi|Algebra and analysis]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1mpuoT_Bn4czxgorxXLmkmdqsNnb4j2Av/view)
+
+
+
+<span class="atom-split" id="q02" data-atom="q02" data-title="Quesito 2" data-tags="topic_probabilita,topic_combinatoria,method_casework,method_ricorsione,method_induzione,method_conteggio,method_simmetria,skill_modellizzazione,skill_casework_accurato,skill_conteggio_sistematico,skill_stima,skill_manipolazione_algebrica"></span>
+
+<div class="qlang-switch" data-default="fr"></div>
+
+
+*La loi du milieu : dans un sac de 2n+1 boules numérotées de 0 à 2n, on tire trois boules et on ne remet que celle du milieu, jusqu’à une dernière boule D_n. Loi, symétrie, espérance, et résultat le plus probable.*
+
+> **Problème 2 : La loi du milieu**
+>
+> Soit $n$ un entier naturel non nul. Dans un sac, on place $2n+1$ boules indiscernables au toucher et numérotées $0,1,2,\ldots,2n$. On vide alors progressivement le sac jusqu’à n’y laisser qu’une seule boule, selon le protocole suivant :
+>
+> - on tire trois boules simultanément ;
+> - si les trois boules tirées ont pour numéros $a$, $b$ et $c$, avec $a<b<c$, on élimine les boules de numéros $a$ et $c$ et on replace dans le sac la boule de numéro $b$ ;
+> - on recommence les opérations précédentes.
+>
+> Au bout de $n$ tirages, il ne reste plus qu’une seule boule, et on note $D_n$ son numéro. Pour tout entier $k$, on note $\mathbb{P}[D_n=k]$ la probabilité que la dernière boule restant dans le sac soit celle de numéro $k$.
+>
+> 2.1 Étude des petits cas
+>
+> 1. Déterminer la loi de la variable aléatoire $D_1$.
+>
+> 2. Déterminer la loi de la variable aléatoire $D_2$.
+>
+> 2.2 Valeurs extrêmes et symétrie
+>
+> 3. Déterminer la probabilité $\mathbb{P}[D_n=0]$.
+>
+> 4. Déterminer la probabilité $\mathbb{P}[D_n=1]$ en fonction de $n$.
+>
+> 5. Soit $i$ un entier tel que $0\leqslant i\leqslant 2n$. Pourquoi a-t-on $\mathbb{P}[D_n=i]=\mathbb{P}[D_n=2n-i]$ ?
+>
+> 6. Calculer l’espérance de la variable aléatoire $D_n$ en fonction de $n$.
+>
+> 2.3 Comportement limite
+>
+> Dans cette partie, on souhaite étudier la loi de $D_n$ lorsque $n$ tend vers $+\infty$. Afin de faciliter cette étude, on démontre tout d’abord un résultat préliminaire.
+>
+> 7. On considère la suite $(u_n)_{n\geqslant 0}$ définie par $u_0=1$ et par
+> $$u_n=\frac{1}{2}\times\frac{3}{4}\times\frac{5}{6}\times\cdots\times\frac{2n-1}{2n}$$
+> pour tout $n\geqslant 1$. Démontrer que $u_n\leqslant\dfrac{1}{\sqrt{3n+1}}$ pour tout $n\geqslant 0$.
+>
+> Il est maintenant temps d’étudier la loi de $D_n$ elle-même.
+>
+> 8. Déterminer, pour tout entier $j$ tel que $0\leqslant j\leqslant 2n$, la probabilité $p_j$ que la boule de numéro $j$ soit éliminée lors de la première sélection.
+>
+> 9. Démontrer que, si $n\geqslant 3$, alors $p_j\geqslant\dfrac{1}{2n}$ pour tout entier $j$ tel que $0\leqslant j\leqslant 2n$.
+>
+> 10. On note $M_n$ la plus grande des probabilités $\mathbb{P}[D_n=j]$ lorsque $0\leqslant j\leqslant 2n$. Démontrer que $M_n$ tend vers $0$ lorsque $n$ tend vers $+\infty$.
+>
+> 2.4 Résultat le plus probable
+>
+> On rappelle que, pour deux événements $A$ et $B$, on note $A\setminus B$ l’événement selon lequel $A$ est réalisé, mais pas $B$. En outre, si $\mathbb{P}[B]\neq 0$, on note $\mathbb{P}_B[A]$ la probabilité conditionnelle de $A$ sachant $B$.
+>
+> On souhaite ici démontrer, pour tout entier $n\geqslant 1$, que $\mathbb{P}[D_n=n]=M_n$. Dans ce but, on va démontrer la propriété $\mathscr{P}_n$ suivante :
+>
+> Pour tout entier $k$ tel que $0\leqslant k\leqslant n-1$, on a $\mathbb{P}[D_n=k]\leqslant\mathbb{P}[D_n=k+1]$.
+>
+> 11. Démontrer que, si $\mathscr{P}_n$ est vraie, alors $\mathbb{P}[D_n=n]=M_n$.
+>
+> 12. Démontrer $\mathscr{P}_1$.
+>
+> On suppose maintenant que l’on dispose d’un entier $n\geqslant 2$ tel que $\mathscr{P}_{n-1}$ est vraie et d’un entier $k$ tel que $0\leqslant k\leqslant n-1$.
+>
+> 13. Pour tout entier $\ell$ compris entre $0$ et $2n$, distinct de $k$ et de $k+1$, on note $X_\ell$ l’événement selon lequel les trois boules de numéros $k$, $k+1$ et $\ell$ sont choisies dès la première sélection.
+>
+> a. Pourquoi, si $\ell>k+1$, a-t-on $\mathbb{P}_{X_\ell}[D_n=k]=0$ et $\mathbb{P}_{X_\ell}[D_n=k+1]=\mathbb{P}[D_{n-1}=k]$ ?
+>
+> b. Donner des résultats analogues sur $\mathbb{P}_{X_\ell}[D_n=k]$ et $\mathbb{P}_{X_\ell}[D_n=k+1]$ lorsque $\ell<k$.
+>
+> c. On note maintenant $X$ l’événement selon lequel les deux boules de numéros $k$ et $k+1$ sont choisies dès la première sélection. Démontrer que $\mathbb{P}_X[D_n=k]\leqslant\mathbb{P}_X[D_n=k+1]$.
+>
+> 14. Soit $Y$ l’événement selon lequel l’une des boules de numéros $k$ et $k+1$ est éliminée lors de la première sélection.
+>
+> a. Démontrer que $\mathbb{P}_{Y\setminus X}[D_n=k]=\mathbb{P}_{Y\setminus X}[D_n=k+1]$.
+>
+> b. En déduire que $\mathbb{P}_Y[D_n=k]\leqslant\mathbb{P}_Y[D_n=k+1]$.
+>
+> 15. Soient $a$, $b$ et $c$ les numéros des trois boules choisies lors de la première sélection, avec $a<b<c$.
+>
+> a. Soit $G$ l’événement selon lequel $c<k$. Démontrer que $\mathbb{P}_G[D_n=k]\leqslant\mathbb{P}_G[D_n=k+1]$.
+>
+> b. Soit $H$ l’événement selon lequel $a<k$ et $k+1<c$. Démontrer que $\mathbb{P}_H[D_n=k]\leqslant\mathbb{P}_H[D_n=k+1]$.
+>
+> c. Soit $I$ l’événement selon lequel $k+1<a$. Démontrer que, si $k\leqslant n-2$, alors $\mathbb{P}_I[D_n=k]\leqslant\mathbb{P}_I[D_n=k+1]$.
+>
+> 16. Démontrer que, si $k\leqslant n-2$, alors $\mathbb{P}[D_n=k]\leqslant\mathbb{P}[D_n=k+1]$.
+>
+> 17. Démontrer $\mathscr{P}_n$.
+
+**Topic:** [[topic_probabilita|Probabilités]], [[topic_combinatoria|Combinatoire]]
+**Metodo:** [[method_casework|Disjonction de cas]], [[method_ricorsione|Récurrence]], [[method_induzione|Récurrence]], [[method_conteggio|Dénombrement]], [[method_simmetria|Symétrie]]
+**Abilita:** [[skill_modellizzazione|Modélisation]], [[skill_casework_accurato|Disjonction de cas soigneuse]], [[skill_conteggio_sistematico|Dénombrement systématique]], [[skill_stima|Estimation]], [[skill_manipolazione_algebrica|Manipulation algébrique]]
+**Area:** [[Combinatoria, Logica e Probabilita|Combinatoire, logique et probabilités]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1mpuoT_Bn4czxgorxXLmkmdqsNnb4j2Av/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
-*Proprietà di un tetraedro ABCD: esistenza del baricentro G e della sfera circoscritta; concorrenza delle altezze e caratterizzazione dei tetraedri ortocentrici.*
-> Problemi 2: "Tetraedres" (Tetraedra). Si chiama tetraedro i dati, nello spazio, di quattro punti non coplanari $A$, $B$, $C$, $D$. I bordi del tetraedro sono i segmenti $[AB]$, $[AC]$, $[AD]$, $[BC]$, $[BD]$, $[CD]$. Nella domanda da 3 a 3, $ABCD$ indica un tetraedro.
-> 
-> 1.a. Dimostrare che esiste un punto unico $G$ tale che $\overrightarrow{GA}+\overrightarrow{GB}+\overrightarrow{GC}+\overrightarrow{GD}=\vec{0}$. b. Uno definisce la media emessa da $A$ la retta che unisce $A$ al centroide del triangolo $BCD$, e uno definisce in modo analogo le altre tre media emesse da $B$, $C$ e $D$. Dimostrare che i mediani sono simultanei al punto $G$.
-> 
-> 2. Mostrare che esiste una sfera unica che attraversa $A$, $B$, $C$, $D$. Uno lo chiama la sfera circoscritta al tetraedro $ABCD$ e uno nota $O$ il suo centro.
-> 
-> 3. Un'altitudine viene chiamata da $A$ la retta che passa per $A$ ortogonale al piano $BCD$. Si definiscono in modo analogo le altre tre altitudini, emesse da $B$, $C$ e $D$. Si dice che un tetraedro di spazio sia regolare se tutti i suoi bordi sono della stessa lunghezza. a. È vero che le altitudini sono simultanee a $O$ se e solo se il tetraedro è regolare? b. Le altitudini sono necessariamente contemporanee? c. È vero che le altitudini sono simultanee a $G$ se e solo se il tetraedro è regolare?
-> 
-> 4. In quanto segue, il prodotto del punto di due vettori $\vec{v}$ e $\vec{w}$ è indicato $\vec{v}\cdot\vec{w}$. Le rette $\Delta_1,\ldots,\Delta_4$ devono essere quattro rette non coplanarie distinte, che sono simultanee in un punto $H$. Per $1\le i\le4$ si sceglie un vettore di direzione unitaria $\vec{u}_i$ di $\Delta_i$ e, per $1\le i,j\le4$, una nota $c_{ij}=\vec{u}_i\cdot\vec{u}_j$. a. Si suppone che esista un tetraedro $A_1A_2A_3A_4$ le cui altitudini sono simultanee a $H$ e tale che $A_j\in\Delta_j$ per tutti $j\in\{1,2,3,4\}$. Mostrare che $c_{12}c_{34}=c_{13}c_{24}=c_{14}c_{23}$. b. Al contrario, se $c_{12}c_{34}=c_{13}c_{24}=c_{14}c_{23}\ne0$, dimostrare che esiste un tetraedro $A_1A_2A_3A_4$ le cui altitudini sono simultanee a $H$ e tale che $A_j\in\Delta_j$ per tutti $j\in\{1,2,3,4\}$.
 
-**Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_geometria_analitica|Geometria analitica]]
-**Metodo:** [[method_coordinate|Metodo delle coordinate]], [[method_simmetria|Sfruttamento della simmetria]], [[method_casework|Analisi per casi]]
-**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_astrazione|Astrazione / generalizzazione]]
-**Area:** [[Geometria]]
+*La legge del mezzo: un sacchetto di 2n+1 palline numerate da 0 a 2n; se ne estraggono tre e si rimette solo quella di mezzo, fino a una pallina D_n.*
+
+> **Problema 2: La legge del mezzo**
+>
+> Sia $n$ un intero naturale non nullo. In un sacchetto si pongono $2n+1$ palline, indistinguibili al tatto e numerate $0,1,2,\ldots,2n$. Si svuota poi il sacchetto a poco a poco fino a lasciarvi una sola pallina, secondo il protocollo seguente:
+>
+> - si estraggono tre palline contemporaneamente;
+> - se le tre palline estratte hanno numeri $a$, $b$ e $c$, con $a<b<c$, si eliminano le palline di numeri $a$ e $c$ e si rimette nel sacchetto la pallina di numero $b$;
+> - si ripetono le operazioni precedenti.
+>
+> Dopo $n$ estrazioni resta una sola pallina, e si indica con $D_n$ il suo numero. Per ogni intero $k$, $\mathbb{P}[D_n=k]$ indica la probabilità che l’ultima pallina rimasta nel sacchetto sia quella di numero $k$.
+>
+> 2.1 Studio dei casi piccoli
+>
+> 1. Determinare la legge della variabile aleatoria $D_1$.
+>
+> 2. Determinare la legge della variabile aleatoria $D_2$.
+>
+> 2.2 Valori estremi e simmetria
+>
+> 3. Determinare la probabilità $\mathbb{P}[D_n=0]$.
+>
+> 4. Determinare la probabilità $\mathbb{P}[D_n=1]$ in funzione di $n$.
+>
+> 5. Sia $i$ un intero tale che $0\leqslant i\leqslant 2n$. Perché si ha $\mathbb{P}[D_n=i]=\mathbb{P}[D_n=2n-i]$?
+>
+> 6. Calcolare il valor medio della variabile aleatoria $D_n$ in funzione di $n$.
+>
+> 2.3 Comportamento limite
+>
+> In questa parte si vuole studiare la legge di $D_n$ quando $n$ tende a $+\infty$. Per facilitare lo studio si dimostra prima un risultato preliminare.
+>
+> 7. Si considera la successione $(u_n)_{n\geqslant 0}$ definita da $u_0=1$ e da
+> $$u_n=\frac{1}{2}\times\frac{3}{4}\times\frac{5}{6}\times\cdots\times\frac{2n-1}{2n}$$
+> per ogni $n\geqslant 1$. Dimostrare che $u_n\leqslant\dfrac{1}{\sqrt{3n+1}}$ per ogni $n\geqslant 0$.
+>
+> È ora il momento di studiare la legge di $D_n$ stessa.
+>
+> 8. Determinare, per ogni intero $j$ tale che $0\leqslant j\leqslant 2n$, la probabilità $p_j$ che la pallina di numero $j$ sia eliminata alla prima selezione.
+>
+> 9. Dimostrare che, se $n\geqslant 3$, allora $p_j\geqslant\dfrac{1}{2n}$ per ogni intero $j$ tale che $0\leqslant j\leqslant 2n$.
+>
+> 10. Si indica con $M_n$ la più grande delle probabilità $\mathbb{P}[D_n=j]$ quando $0\leqslant j\leqslant 2n$. Dimostrare che $M_n$ tende a $0$ quando $n$ tende a $+\infty$.
+>
+> 2.4 Il risultato più probabile
+>
+> Si ricorda che, per due eventi $A$ e $B$, $A\setminus B$ indica l’evento secondo cui $A$ si realizza, ma non $B$. Inoltre, se $\mathbb{P}[B]\neq 0$, $\mathbb{P}_B[A]$ indica la probabilità condizionata di $A$ sapendo $B$.
+>
+> Si vuole dimostrare, per ogni intero $n\geqslant 1$, che $\mathbb{P}[D_n=n]=M_n$. A questo scopo si dimostrerà la proprietà $\mathscr{P}_n$ seguente:
+>
+> Per ogni intero $k$ tale che $0\leqslant k\leqslant n-1$, si ha $\mathbb{P}[D_n=k]\leqslant\mathbb{P}[D_n=k+1]$.
+>
+> 11. Dimostrare che, se $\mathscr{P}_n$ è vera, allora $\mathbb{P}[D_n=n]=M_n$.
+>
+> 12. Dimostrare $\mathscr{P}_1$.
+>
+> Si suppone ora di disporre di un intero $n\geqslant 2$ tale che $\mathscr{P}_{n-1}$ sia vera, e di un intero $k$ tale che $0\leqslant k\leqslant n-1$.
+>
+> 13. Per ogni intero $\ell$ compreso tra $0$ e $2n$, distinto da $k$ e da $k+1$, si indica con $X_\ell$ l’evento secondo cui le tre palline di numeri $k$, $k+1$ e $\ell$ sono scelte alla prima selezione.
+>
+> a. Perché, se $\ell>k+1$, si ha $\mathbb{P}_{X_\ell}[D_n=k]=0$ e $\mathbb{P}_{X_\ell}[D_n=k+1]=\mathbb{P}[D_{n-1}=k]$?
+>
+> b. Dare risultati analoghi su $\mathbb{P}_{X_\ell}[D_n=k]$ e $\mathbb{P}_{X_\ell}[D_n=k+1]$ quando $\ell<k$.
+>
+> c. Si indica ora con $X$ l’evento secondo cui le due palline di numeri $k$ e $k+1$ sono scelte alla prima selezione. Dimostrare che $\mathbb{P}_X[D_n=k]\leqslant\mathbb{P}_X[D_n=k+1]$.
+>
+> 14. Sia $Y$ l’evento secondo cui una delle palline di numeri $k$ e $k+1$ è eliminata alla prima selezione.
+>
+> a. Dimostrare che $\mathbb{P}_{Y\setminus X}[D_n=k]=\mathbb{P}_{Y\setminus X}[D_n=k+1]$.
+>
+> b. Dedurne che $\mathbb{P}_Y[D_n=k]\leqslant\mathbb{P}_Y[D_n=k+1]$.
+>
+> 15. Siano $a$, $b$ e $c$ i numeri delle tre palline scelte alla prima selezione, con $a<b<c$.
+>
+> a. Sia $G$ l’evento secondo cui $c<k$. Dimostrare che $\mathbb{P}_G[D_n=k]\leqslant\mathbb{P}_G[D_n=k+1]$.
+>
+> b. Sia $H$ l’evento secondo cui $a<k$ e $k+1<c$. Dimostrare che $\mathbb{P}_H[D_n=k]\leqslant\mathbb{P}_H[D_n=k+1]$.
+>
+> c. Sia $I$ l’evento secondo cui $k+1<a$. Dimostrare che, se $k\leqslant n-2$, allora $\mathbb{P}_I[D_n=k]\leqslant\mathbb{P}_I[D_n=k+1]$.
+>
+> 16. Dimostrare che, se $k\leqslant n-2$, allora $\mathbb{P}[D_n=k]\leqslant\mathbb{P}[D_n=k+1]$.
+>
+> 17. Dimostrare $\mathscr{P}_n$.
+
+**Topic:** [[topic_probabilita|Probabilità]], [[topic_combinatoria|Combinatoria]]
+**Metodo:** [[method_casework|Analisi per casi]], [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]], [[method_conteggio|Conteggio]], [[method_simmetria|Simmetria]]
+**Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_casework_accurato|Analisi per casi accurata]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_stima|Stima]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
+**Area:** [[Combinatoria, Logica e Probabilita]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1mpuoT_Bn4czxgorxXLmkmdqsNnb4j2Av/view)
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*The law of the middle: a bag of 2n+1 balls numbered from 0 to 2n; three balls are drawn and only the middle one is put back, until one ball D_n remains.*
+
+> **Problem 2: The law of the middle**
+>
+> Let $n$ be a nonzero natural number. In a bag one places $2n+1$ balls, indistinguishable by touch and numbered $0,1,2,\ldots,2n$. The bag is then emptied gradually until a single ball remains, by the following protocol:
+>
+> - three balls are drawn at once;
+> - if the three balls drawn have numbers $a$, $b$ and $c$, with $a<b<c$, the balls numbered $a$ and $c$ are eliminated and the ball numbered $b$ is put back in the bag;
+> - the previous operations are repeated.
+>
+> After $n$ draws, only one ball remains, and $D_n$ denotes its number. For every integer $k$, $\mathbb{P}[D_n=k]$ denotes the probability that the last ball left in the bag is the one numbered $k$.
+>
+> 2.1 Small cases
+>
+> 1. Determine the law of the random variable $D_1$.
+>
+> 2. Determine the law of the random variable $D_2$.
+>
+> 2.2 Extreme values and symmetry
+>
+> 3. Determine the probability $\mathbb{P}[D_n=0]$.
+>
+> 4. Determine the probability $\mathbb{P}[D_n=1]$ as a function of $n$.
+>
+> 5. Let $i$ be an integer such that $0\leqslant i\leqslant 2n$. Why does one have $\mathbb{P}[D_n=i]=\mathbb{P}[D_n=2n-i]$?
+>
+> 6. Compute the expectation of the random variable $D_n$ as a function of $n$.
+>
+> 2.3 Limiting behaviour
+>
+> In this part one wishes to study the law of $D_n$ as $n$ tends to $+\infty$. To make the study easier, a preliminary result is proved first.
+>
+> 7. Consider the sequence $(u_n)_{n\geqslant 0}$ defined by $u_0=1$ and by
+> $$u_n=\frac{1}{2}\times\frac{3}{4}\times\frac{5}{6}\times\cdots\times\frac{2n-1}{2n}$$
+> for every $n\geqslant 1$. Show that $u_n\leqslant\dfrac{1}{\sqrt{3n+1}}$ for every $n\geqslant 0$.
+>
+> It is now time to study the law of $D_n$ itself.
+>
+> 8. Determine, for every integer $j$ such that $0\leqslant j\leqslant 2n$, the probability $p_j$ that the ball numbered $j$ is eliminated at the first selection.
+>
+> 9. Show that if $n\geqslant 3$, then $p_j\geqslant\dfrac{1}{2n}$ for every integer $j$ such that $0\leqslant j\leqslant 2n$.
+>
+> 10. Write $M_n$ for the largest of the probabilities $\mathbb{P}[D_n=j]$ when $0\leqslant j\leqslant 2n$. Show that $M_n$ tends to $0$ as $n$ tends to $+\infty$.
+>
+> 2.4 The most probable result
+>
+> Recall that, for two events $A$ and $B$, $A\setminus B$ denotes the event that $A$ occurs but not $B$. Moreover, if $\mathbb{P}[B]\neq 0$, $\mathbb{P}_B[A]$ denotes the conditional probability of $A$ given $B$.
+>
+> One wishes to show, for every integer $n\geqslant 1$, that $\mathbb{P}[D_n=n]=M_n$. To that end one will prove the following property $\mathscr{P}_n$:
+>
+> For every integer $k$ such that $0\leqslant k\leqslant n-1$, one has $\mathbb{P}[D_n=k]\leqslant\mathbb{P}[D_n=k+1]$.
+>
+> 11. Show that if $\mathscr{P}_n$ is true, then $\mathbb{P}[D_n=n]=M_n$.
+>
+> 12. Prove $\mathscr{P}_1$.
+>
+> Assume now that one has an integer $n\geqslant 2$ such that $\mathscr{P}_{n-1}$ is true, and an integer $k$ such that $0\leqslant k\leqslant n-1$.
+>
+> 13. For every integer $\ell$ between $0$ and $2n$, distinct from $k$ and from $k+1$, write $X_\ell$ for the event that the three balls numbered $k$, $k+1$ and $\ell$ are chosen at the first selection.
+>
+> a. Why, if $\ell>k+1$, does one have $\mathbb{P}_{X_\ell}[D_n=k]=0$ and $\mathbb{P}_{X_\ell}[D_n=k+1]=\mathbb{P}[D_{n-1}=k]$?
+>
+> b. Give analogous results for $\mathbb{P}_{X_\ell}[D_n=k]$ and $\mathbb{P}_{X_\ell}[D_n=k+1]$ when $\ell<k$.
+>
+> c. Write now $X$ for the event that the two balls numbered $k$ and $k+1$ are chosen at the first selection. Show that $\mathbb{P}_X[D_n=k]\leqslant\mathbb{P}_X[D_n=k+1]$.
+>
+> 14. Let $Y$ be the event that one of the balls numbered $k$ and $k+1$ is eliminated at the first selection.
+>
+> a. Show that $\mathbb{P}_{Y\setminus X}[D_n=k]=\mathbb{P}_{Y\setminus X}[D_n=k+1]$.
+>
+> b. Deduce that $\mathbb{P}_Y[D_n=k]\leqslant\mathbb{P}_Y[D_n=k+1]$.
+>
+> 15. Let $a$, $b$ and $c$ be the numbers of the three balls chosen at the first selection, with $a<b<c$.
+>
+> a. Let $G$ be the event that $c<k$. Show that $\mathbb{P}_G[D_n=k]\leqslant\mathbb{P}_G[D_n=k+1]$.
+>
+> b. Let $H$ be the event that $a<k$ and $k+1<c$. Show that $\mathbb{P}_H[D_n=k]\leqslant\mathbb{P}_H[D_n=k+1]$.
+>
+> c. Let $I$ be the event that $k+1<a$. Show that if $k\leqslant n-2$, then $\mathbb{P}_I[D_n=k]\leqslant\mathbb{P}_I[D_n=k+1]$.
+>
+> 16. Show that if $k\leqslant n-2$, then $\mathbb{P}[D_n=k]\leqslant\mathbb{P}[D_n=k+1]$.
+>
+> 17. Prove $\mathscr{P}_n$.
+
+**Topic:** [[topic_probabilita|Probability]], [[topic_combinatoria|Combinatorics]]
+**Metodo:** [[method_casework|Casework]], [[method_ricorsione|Recursion]], [[method_induzione|Induction]], [[method_conteggio|Counting]], [[method_simmetria|Symmetry]]
+**Abilita:** [[skill_modellizzazione|Modelling]], [[skill_casework_accurato|Careful casework]], [[skill_conteggio_sistematico|Systematic counting]], [[skill_stima|Estimation]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
+**Area:** [[Combinatoria, Logica e Probabilita]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1mpuoT_Bn4czxgorxXLmkmdqsNnb4j2Av/view)
 
 
 
@@ -139,7 +489,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Problème de probabilités portant sur le nombre D_n de boules éliminées/restantes : étudier les probabilités p_j que la boule numéro j soit éliminée lors de la première sélection, la plus grande probabilité M_n, le résultat le plus probable au moyen de la propriété P_n (P(D_n=n)=M_n), ainsi qu'une chaîne d'inégalités P(D_n=k)<=P(D_n=k+1) pour k<=n-2. Seules les questions 8-17 sont visibles sur les images (l'énoncé/le cadre du problème et les questions 1-7 ne sont pas affichés).*
+*La loi du milieu, questions 1 à 17 : boules numérotées de 0 à 2n, on ne remet que celle du milieu ; loi de D_n, symétrie, espérance, et résultat le plus probable.*
 
 > Problème 2 : La loi du milieu
 >
@@ -235,31 +585,87 @@ level: Concours Général
 <div class="qlang-split" data-lang="it"></div>
 
 *Problema di probabilità sul numero D_n di palline eliminate o rimaste: probabilità p_j che la pallina j sia eliminata alla prima estrazione e probabilità massime o minime collegate.*
-> Problemi (probabilità; titolo non visibile, riguarda una quantità $D_n$ di palle di conteggio; solo le domande 8 in poi sono visibili nelle immagini fornite). Ora è il momento di studiare la legge del $D_n$ stesso.
-> 
-> 8. Determinare, per ogni numero intero $j$ tale che $0\le j\le2n$, la probabilità $p_j$ che la palla di numero $j$ venga eliminata durante la prima selezione.
-> 
-> 9. Dimostrare che, se $n\ge3$, allora $p_j\ge\frac{1}{2n}$ per ogni intero $j$ tale che $0\le j\le2n$.
-> 
-> 10. Una nota $M_n$ la più grande delle probabilità $\mathbb{P}[D_n=j]$ quando $0\le j\le2n$. Mostra che $M_n$ tende a $0$ quando $n$ tende a $+\infty$.
-> 
-> 2.4 Risultato più probabile. Si ricorda che, per due eventi $A$ e $B$, si nota $A\setminus B$ l'evento secondo il quale $A$ è realizzato ma non $B$. Inoltre, se $\mathbb{P}[B]\ne0$, si nota $\mathbb{P}_B[A]$ la probabilità condizionata di $A$ conoscere $B$. Qui si desidera mostrare, per ogni numero intero $n\ge1$, che $\mathbb{P}[D_n=n]=M_n$. A tal fine, si mostrerà la seguente proprietà $\mathscr{P}_n$: Per ogni numero intero $k$ tale che $0\le k\le n-1$, si ha $\mathbb{P}[D_n=k]\le\mathbb{P}[D_n=k+1]$.
-> 
-> 11. Mostra che, se $\mathscr{P}_n$ è vero, allora $\mathbb{P}[D_n=n]=M_n$. Indicare $\mathscr{P}_1$.
-> 
-> 12. Indicare $\mathscr{P}_1$.
-> 
-> Si suppone ora che si abbia un intero $n\ge2$ tale che $\mathscr{P}_{n-1}$ sia vero e un intero $k$ tale che $0\le k\le n-1$.
-> 
-> 13. Per ogni numero intero $\ell$ tra $0$ e $2n$, distinto da $k$ e $k+1$, si nota $X_\ell$ l'evento secondo il quale le tre sfere di numeri $k$, $k+1$ e $\ell$ sono scelte nella prima selezione. a. Perché, se $\ell>k+1$, ci sono $\mathbb{P}_{X_\ell}[D_n=k]=0$ e $\mathbb{P}_{X_\ell}[D_n=k+1]=\mathbb{P}[D_{n-1}=k]$? b. Risultati analoghi per $\mathbb{P}_{X_\ell}[D_n=k]$ e $\mathbb{P}_{X_\ell}[D_n=k+1]$ quando $\ell<k$. c. Si nota ora $X$ l'evento in base al quale le due palle di numeri $k$ e $k+1$ vengono scelte alla prima selezione. Mostra che $\mathbb{P}_X[D_n=k]\le\mathbb{P}_X[D_n=k+1]$.
-> 
-> 14. $Y$ sia l'evento in base al quale una delle sfere di numeri $k$ e $k+1$ viene eliminata alla prima selezione. a. Mostra che $\mathbb{P}_{Y\setminus X}[D_n=k]=\mathbb{P}_{Y\setminus X}[D_n=k+1]$. b. Riduzione di $\mathbb{P}_Y[D_n=k]\le\mathbb{P}_Y[D_n=k+1]$.
-> 
-> 15. $a,b$ e $c$ siano i numeri delle tre palle scelte nella prima selezione, con $a<b<c$. a. $G$ sia l'evento secondo il quale $c<k$. Mostra che $\mathbb{P}_G[D_n=k]\le\mathbb{P}_G[D_n=k+1]$. b. L'evento $H$ deve essere quello secondo cui $a<k$ e $k+1<c$. Mostra che $\mathbb{P}_H[D_n=k]\le\mathbb{P}_H[D_n=k+1]$. c. Il $I$ deve essere l'evento secondo il quale $k+1<a$. Dimostrare che, se $k\le n-2$, allora: $\mathbb{P}_I[D_n=k]\le\mathbb{P}_I[D_n=k+1]$.
-> 
-> 16. Dimostrare che, se $k\le n-2$, allora $\mathbb{P}[D_n=k]\le\mathbb{P}[D_n=k+1]$.
-> 
-> 17. Indicare $\mathscr{P}_n$.
+> **Problema 2: La legge del mezzo**
+>
+> Sia $n$ un intero naturale non nullo. In un sacchetto si pongono $2n+1$ palline, indistinguibili al tatto e numerate $0,1,2,\ldots,2n$. Si svuota poi il sacchetto a poco a poco fino a lasciarvi una sola pallina, secondo il protocollo seguente:
+>
+> - si estraggono tre palline contemporaneamente;
+> - se le tre palline estratte hanno numeri $a$, $b$ e $c$, con $a<b<c$, si eliminano le palline di numeri $a$ e $c$ e si rimette nel sacchetto la pallina di numero $b$;
+> - si ripetono le operazioni precedenti.
+>
+> Dopo $n$ estrazioni resta una sola pallina, e si indica con $D_n$ il suo numero. Per ogni intero $k$, $\mathbb{P}[D_n=k]$ indica la probabilità che l’ultima pallina rimasta nel sacchetto sia quella di numero $k$.
+>
+> 2.1 Studio dei casi piccoli
+>
+> 1. Determinare la legge della variabile aleatoria $D_1$.
+>
+> 2. Determinare la legge della variabile aleatoria $D_2$.
+>
+> 2.2 Valori estremi e simmetria
+>
+> 3. Determinare la probabilità $\mathbb{P}[D_n=0]$.
+>
+> 4. Determinare la probabilità $\mathbb{P}[D_n=1]$ in funzione di $n$.
+>
+> 5. Sia $i$ un intero tale che $0\leqslant i\leqslant 2n$. Perché si ha $\mathbb{P}[D_n=i]=\mathbb{P}[D_n=2n-i]$?
+>
+> 6. Calcolare il valor medio della variabile aleatoria $D_n$ in funzione di $n$.
+>
+> 2.3 Comportamento limite
+>
+> In questa parte si vuole studiare la legge di $D_n$ quando $n$ tende a $+\infty$. Per facilitare lo studio si dimostra prima un risultato preliminare.
+>
+> 7. Si considera la successione $(u_n)_{n\geqslant 0}$ definita da $u_0=1$ e da
+> $$u_n=\frac{1}{2}\times\frac{3}{4}\times\frac{5}{6}\times\cdots\times\frac{2n-1}{2n}$$
+> per ogni $n\geqslant 1$. Dimostrare che $u_n\leqslant\dfrac{1}{\sqrt{3n+1}}$ per ogni $n\geqslant 0$.
+>
+> È ora il momento di studiare la legge di $D_n$ stessa.
+>
+> 8. Determinare, per ogni intero $j$ tale che $0\leqslant j\leqslant 2n$, la probabilità $p_j$ che la pallina di numero $j$ sia eliminata alla prima selezione.
+>
+> 9. Dimostrare che, se $n\geqslant 3$, allora $p_j\geqslant\dfrac{1}{2n}$ per ogni intero $j$ tale che $0\leqslant j\leqslant 2n$.
+>
+> 10. Si indica con $M_n$ la più grande delle probabilità $\mathbb{P}[D_n=j]$ quando $0\leqslant j\leqslant 2n$. Dimostrare che $M_n$ tende a $0$ quando $n$ tende a $+\infty$.
+>
+> 2.4 Il risultato più probabile
+>
+> Si ricorda che, per due eventi $A$ e $B$, $A\setminus B$ indica l’evento secondo cui $A$ si realizza, ma non $B$. Inoltre, se $\mathbb{P}[B]\neq 0$, $\mathbb{P}_B[A]$ indica la probabilità condizionata di $A$ sapendo $B$.
+>
+> Si vuole dimostrare, per ogni intero $n\geqslant 1$, che $\mathbb{P}[D_n=n]=M_n$. A questo scopo si dimostrerà la proprietà $\mathscr{P}_n$ seguente:
+>
+> Per ogni intero $k$ tale che $0\leqslant k\leqslant n-1$, si ha $\mathbb{P}[D_n=k]\leqslant\mathbb{P}[D_n=k+1]$.
+>
+> 11. Dimostrare che, se $\mathscr{P}_n$ è vera, allora $\mathbb{P}[D_n=n]=M_n$.
+>
+> 12. Dimostrare $\mathscr{P}_1$.
+>
+> Si suppone ora di disporre di un intero $n\geqslant 2$ tale che $\mathscr{P}_{n-1}$ sia vera, e di un intero $k$ tale che $0\leqslant k\leqslant n-1$.
+>
+> 13. Per ogni intero $\ell$ compreso tra $0$ e $2n$, distinto da $k$ e da $k+1$, si indica con $X_\ell$ l’evento secondo cui le tre palline di numeri $k$, $k+1$ e $\ell$ sono scelte alla prima selezione.
+>
+> a. Perché, se $\ell>k+1$, si ha $\mathbb{P}_{X_\ell}[D_n=k]=0$ e $\mathbb{P}_{X_\ell}[D_n=k+1]=\mathbb{P}[D_{n-1}=k]$?
+>
+> b. Dare risultati analoghi su $\mathbb{P}_{X_\ell}[D_n=k]$ e $\mathbb{P}_{X_\ell}[D_n=k+1]$ quando $\ell<k$.
+>
+> c. Si indica ora con $X$ l’evento secondo cui le due palline di numeri $k$ e $k+1$ sono scelte alla prima selezione. Dimostrare che $\mathbb{P}_X[D_n=k]\leqslant\mathbb{P}_X[D_n=k+1]$.
+>
+> 14. Sia $Y$ l’evento secondo cui una delle palline di numeri $k$ e $k+1$ è eliminata alla prima selezione.
+>
+> a. Dimostrare che $\mathbb{P}_{Y\setminus X}[D_n=k]=\mathbb{P}_{Y\setminus X}[D_n=k+1]$.
+>
+> b. Dedurne che $\mathbb{P}_Y[D_n=k]\leqslant\mathbb{P}_Y[D_n=k+1]$.
+>
+> 15. Siano $a$, $b$ e $c$ i numeri delle tre palline scelte alla prima selezione, con $a<b<c$.
+>
+> a. Sia $G$ l’evento secondo cui $c<k$. Dimostrare che $\mathbb{P}_G[D_n=k]\leqslant\mathbb{P}_G[D_n=k+1]$.
+>
+> b. Sia $H$ l’evento secondo cui $a<k$ e $k+1<c$. Dimostrare che $\mathbb{P}_H[D_n=k]\leqslant\mathbb{P}_H[D_n=k+1]$.
+>
+> c. Sia $I$ l’evento secondo cui $k+1<a$. Dimostrare che, se $k\leqslant n-2$, allora $\mathbb{P}_I[D_n=k]\leqslant\mathbb{P}_I[D_n=k+1]$.
+>
+> 16. Dimostrare che, se $k\leqslant n-2$, allora $\mathbb{P}[D_n=k]\leqslant\mathbb{P}[D_n=k+1]$.
+>
+> 17. Dimostrare $\mathscr{P}_n$.
 
 **Topic:** [[topic_probabilita|Probabilita e statistica]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]], [[method_conteggio|Conteggio combinatorio]], [[method_simmetria|Sfruttamento della simmetria]]
@@ -272,42 +678,87 @@ level: Concours Général
 
 *Probability problem on the number D_n of balls eliminated/remaining: study the probabilities p_j that ball number j is eliminated in the first selection, the largest probability M_n, the most probable result via property P_n (P(D_n=n)=M_n), and a chain of inequalities P(D_n=k)<=P(D_n=k+1) for k<=n-2. ONLY questions 8-17 are visible in the images (the statement/setup and questions 1-7 are not shown).*
 
-> Probleme (probability; title not visible, concerns a quantity $D_n$ counting balls; ONLY questions 8 onward are visible in the supplied images). It is now time to study the law of $D_n$ itself.
-> 
-> 8. Determine, for every integer $j$ such that $0\le j\le2n$, the probability $p_j$ that the ball of number $j$ is eliminated during the first selection.
-> 
-> 9. Show that, if $n\ge3$, then $p_j\ge\frac{1}{2n}$ for every integer $j$ such that $0\le j\le2n$.
-> 
-> 10. One notes $M_n$ the largest of the probabilities $\mathbb{P}[D_n=j]$ when $0\le j\le2n$. Show that $M_n$ tends to $0$ when $n$ tends to $+\infty$.
-> 
-> 2.4 Most probable result.
-> One recalls that, for two events $A$ and $B$, one notes $A\setminus B$ the event according to which $A$ is realized but not $B$. Moreover, if $\mathbb{P}[B]\ne0$, one notes $\mathbb{P}_B[A]$ the conditional probability of $A$ knowing $B$.
-> One wishes here to show, for every integer $n\ge1$, that $\mathbb{P}[D_n=n]=M_n$. To this end, one will show the following property $\mathscr{P}_n$:
->    For every integer $k$ such that $0\le k\le n-1$, one has $\mathbb{P}[D_n=k]\le\mathbb{P}[D_n=k+1]$.
-> 
-> 11. Show that, if $\mathscr{P}_n$ is true, then $\mathbb{P}[D_n=n]=M_n$. Show $\mathscr{P}_1$.
-> 
-> 12. Show $\mathscr{P}_1$.
-> 
-> One now supposes that one has an integer $n\ge2$ such that $\mathscr{P}_{n-1}$ is true and an integer $k$ such that $0\le k\le n-1$.
-> 
-> 13. For every integer $\ell$ between $0$ and $2n$, distinct from $k$ and $k+1$, one notes $X_\ell$ the event according to which the three balls of numbers $k$, $k+1$ and $\ell$ are chosen in the first selection.
->    a. Why, if $\ell>k+1$, does one have $\mathbb{P}_{X_\ell}[D_n=k]=0$ and $\mathbb{P}_{X_\ell}[D_n=k+1]=\mathbb{P}[D_{n-1}=k]$?
->    b. Give analogous results on $\mathbb{P}_{X_\ell}[D_n=k]$ and $\mathbb{P}_{X_\ell}[D_n=k+1]$ when $\ell<k$.
->    c. One notes now $X$ the event according to which the two balls of numbers $k$ and $k+1$ are chosen at the first selection. Show that $\mathbb{P}_X[D_n=k]\le\mathbb{P}_X[D_n=k+1]$.
-> 
-> 14. Let $Y$ be the event according to which one of the balls of numbers $k$ and $k+1$ is eliminated at the first selection.
->    a. Show that $\mathbb{P}_{Y\setminus X}[D_n=k]=\mathbb{P}_{Y\setminus X}[D_n=k+1]$.
->    b. Deduce that $\mathbb{P}_Y[D_n=k]\le\mathbb{P}_Y[D_n=k+1]$.
-> 
-> 15. Let $a,b$ and $c$ be the numbers of the three balls chosen at the first selection, with $a<b<c$.
->    a. Let $G$ be the event according to which $c<k$. Show that $\mathbb{P}_G[D_n=k]\le\mathbb{P}_G[D_n=k+1]$.
->    b. Let $H$ be the event according to which $a<k$ and $k+1<c$. Show that $\mathbb{P}_H[D_n=k]\le\mathbb{P}_H[D_n=k+1]$.
->    c. Let $I$ be the event according to which $k+1<a$. Show that, if $k\le n-2$, then: $\mathbb{P}_I[D_n=k]\le\mathbb{P}_I[D_n=k+1]$.
-> 
-> 16. Show that, if $k\le n-2$, then $\mathbb{P}[D_n=k]\le\mathbb{P}[D_n=k+1]$.
-> 
-> 17. Show $\mathscr{P}_n$.
+> **Problem 2: The law of the middle**
+>
+> Let $n$ be a nonzero natural number. In a bag one places $2n+1$ balls, indistinguishable by touch and numbered $0,1,2,\ldots,2n$. The bag is then emptied gradually until a single ball remains, by the following protocol:
+>
+> - three balls are drawn at once;
+> - if the three balls drawn have numbers $a$, $b$ and $c$, with $a<b<c$, the balls numbered $a$ and $c$ are eliminated and the ball numbered $b$ is put back in the bag;
+> - the previous operations are repeated.
+>
+> After $n$ draws, only one ball remains, and $D_n$ denotes its number. For every integer $k$, $\mathbb{P}[D_n=k]$ denotes the probability that the last ball left in the bag is the one numbered $k$.
+>
+> 2.1 Small cases
+>
+> 1. Determine the law of the random variable $D_1$.
+>
+> 2. Determine the law of the random variable $D_2$.
+>
+> 2.2 Extreme values and symmetry
+>
+> 3. Determine the probability $\mathbb{P}[D_n=0]$.
+>
+> 4. Determine the probability $\mathbb{P}[D_n=1]$ as a function of $n$.
+>
+> 5. Let $i$ be an integer such that $0\leqslant i\leqslant 2n$. Why does one have $\mathbb{P}[D_n=i]=\mathbb{P}[D_n=2n-i]$?
+>
+> 6. Compute the expectation of the random variable $D_n$ as a function of $n$.
+>
+> 2.3 Limiting behaviour
+>
+> In this part one wishes to study the law of $D_n$ as $n$ tends to $+\infty$. To make the study easier, a preliminary result is proved first.
+>
+> 7. Consider the sequence $(u_n)_{n\geqslant 0}$ defined by $u_0=1$ and by
+> $$u_n=\frac{1}{2}\times\frac{3}{4}\times\frac{5}{6}\times\cdots\times\frac{2n-1}{2n}$$
+> for every $n\geqslant 1$. Show that $u_n\leqslant\dfrac{1}{\sqrt{3n+1}}$ for every $n\geqslant 0$.
+>
+> It is now time to study the law of $D_n$ itself.
+>
+> 8. Determine, for every integer $j$ such that $0\leqslant j\leqslant 2n$, the probability $p_j$ that the ball numbered $j$ is eliminated at the first selection.
+>
+> 9. Show that if $n\geqslant 3$, then $p_j\geqslant\dfrac{1}{2n}$ for every integer $j$ such that $0\leqslant j\leqslant 2n$.
+>
+> 10. Write $M_n$ for the largest of the probabilities $\mathbb{P}[D_n=j]$ when $0\leqslant j\leqslant 2n$. Show that $M_n$ tends to $0$ as $n$ tends to $+\infty$.
+>
+> 2.4 The most probable result
+>
+> Recall that, for two events $A$ and $B$, $A\setminus B$ denotes the event that $A$ occurs but not $B$. Moreover, if $\mathbb{P}[B]\neq 0$, $\mathbb{P}_B[A]$ denotes the conditional probability of $A$ given $B$.
+>
+> One wishes to show, for every integer $n\geqslant 1$, that $\mathbb{P}[D_n=n]=M_n$. To that end one will prove the following property $\mathscr{P}_n$:
+>
+> For every integer $k$ such that $0\leqslant k\leqslant n-1$, one has $\mathbb{P}[D_n=k]\leqslant\mathbb{P}[D_n=k+1]$.
+>
+> 11. Show that if $\mathscr{P}_n$ is true, then $\mathbb{P}[D_n=n]=M_n$.
+>
+> 12. Prove $\mathscr{P}_1$.
+>
+> Assume now that one has an integer $n\geqslant 2$ such that $\mathscr{P}_{n-1}$ is true, and an integer $k$ such that $0\leqslant k\leqslant n-1$.
+>
+> 13. For every integer $\ell$ between $0$ and $2n$, distinct from $k$ and from $k+1$, write $X_\ell$ for the event that the three balls numbered $k$, $k+1$ and $\ell$ are chosen at the first selection.
+>
+> a. Why, if $\ell>k+1$, does one have $\mathbb{P}_{X_\ell}[D_n=k]=0$ and $\mathbb{P}_{X_\ell}[D_n=k+1]=\mathbb{P}[D_{n-1}=k]$?
+>
+> b. Give analogous results for $\mathbb{P}_{X_\ell}[D_n=k]$ and $\mathbb{P}_{X_\ell}[D_n=k+1]$ when $\ell<k$.
+>
+> c. Write now $X$ for the event that the two balls numbered $k$ and $k+1$ are chosen at the first selection. Show that $\mathbb{P}_X[D_n=k]\leqslant\mathbb{P}_X[D_n=k+1]$.
+>
+> 14. Let $Y$ be the event that one of the balls numbered $k$ and $k+1$ is eliminated at the first selection.
+>
+> a. Show that $\mathbb{P}_{Y\setminus X}[D_n=k]=\mathbb{P}_{Y\setminus X}[D_n=k+1]$.
+>
+> b. Deduce that $\mathbb{P}_Y[D_n=k]\leqslant\mathbb{P}_Y[D_n=k+1]$.
+>
+> 15. Let $a$, $b$ and $c$ be the numbers of the three balls chosen at the first selection, with $a<b<c$.
+>
+> a. Let $G$ be the event that $c<k$. Show that $\mathbb{P}_G[D_n=k]\leqslant\mathbb{P}_G[D_n=k+1]$.
+>
+> b. Let $H$ be the event that $a<k$ and $k+1<c$. Show that $\mathbb{P}_H[D_n=k]\leqslant\mathbb{P}_H[D_n=k+1]$.
+>
+> c. Let $I$ be the event that $k+1<a$. Show that if $k\leqslant n-2$, then $\mathbb{P}_I[D_n=k]\leqslant\mathbb{P}_I[D_n=k+1]$.
+>
+> 16. Show that if $k\leqslant n-2$, then $\mathbb{P}[D_n=k]\leqslant\mathbb{P}[D_n=k+1]$.
+>
+> 17. Prove $\mathscr{P}_n$.
 
 **Topic:** [[topic_probabilita|Probabilità]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]], [[method_conteggio|Conteggio]], [[method_simmetria|Simmetria]]
@@ -324,7 +775,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Que la force soit avec f!: a positive function f on an interval I subset of [0,+inf) is called k-strong or k-weak depending on the sign of (y^k f(y) - x^k f(x))(f(y)/y^k - f(x)/x^k); examples, equivalent criteria, monotonicity of g_k=x^k f and h_k=f/x^k, derivative criteria, products/compositions, and applications to inequalities (a,b,c power means and a sin/tan inequality).*
+*Que la force soit avec f : une fonction strictement positive sur un intervalle ouvert de ]0, +∞[ est k-forte ou k-faible selon le signe d’un produit ; exemples, critères, monotonie, dérivées et inégalités.*
 
 > Problème 3 : Que la force soit avec $f$ !
 >

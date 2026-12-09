@@ -139,7 +139,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Odd-digit-only 'Impas' number system: write 20 and 2017, and compute a multiplication*
+*Na Terra dos Impas, somente os algarismos ímpares são utilizados para contar e escrever números.*
 
 > Na Terra dos Impas, somente os algarismos ímpares são utilizados para contar e escrever números. Assim, em vez dos números $1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, \ldots$ os Impas têm os números correspondentes $1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 31, 33, \ldots$ (note que os números dos Impas têm somente algarismos ímpares). Por exemplo, se uma criança tem $11$ anos, os Impas diriam que ela tem $31$ anos.
 >

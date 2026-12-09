@@ -15,7 +15,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find width of ribbon wrapped diagonally around rectangular box*
+*Calculer la largeur x du ruban tendu sur une boîte rectangulaire ; la figure marque 0,7, 4,2, x, 3 et 5*
 
 > On a tendu un ruban sur une boîte rectangulaire comme sur la figure ci-dessous :
 >
@@ -44,6 +44,8 @@ level: Coupe Animath Printemps
 *Ricerca larghezza del nastro avvolto diagonalmente attorno alla scatola rettangolare*
 
 > Un nastro è esteso su una scatola rettangolare come mostrato nella figura seguente. La scatola ha dimensioni $5 \times 3$ (lunga e altezza visibili), con una striscia diagonale di larghezza $x$ e un segmento di lunghezza $4.2$ indicato.
+>
+> La figura segna anche la lunghezza $0{,}7$.
 > 
 > Calcolare la larghezza $x$ del nastro.
 
@@ -61,6 +63,8 @@ level: Coupe Animath Printemps
 *Find width of ribbon wrapped diagonally around rectangular box*
 
 > A ribbon is stretched over a rectangular box as shown in the figure below. The box has dimensions $5 \times 3$ (length and height visible), with a diagonal strip of width $x$ and a segment of length $4.2$ indicated.
+>
+> The figure also marks the length $0{,}7$.
 > 
 > Calculate the width $x$ of the ribbon.
 

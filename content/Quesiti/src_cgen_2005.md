@@ -15,7 +15,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Equilateral triangles, axial symmetries and complex affixes; conditions for collinearity and circumscribed circles, plus a study of functions describing extremal point sets.*
+*Triangles équilatéraux, symétries axiales et affixes complexes ; conditions d’alignement et de cercles circonscrits, et étude de fonctions décrivant des ensembles extrémaux de points.*
 
 > Dans cet exercice, on se place dans un plan $\mathscr{P}$ muni d'un repère orthonormal direct $(O;\vec{u},\vec{v})$.
 >

@@ -6,8 +6,6 @@ family: archimede
 year: '2007'
 level: triennio
 ---
-**Data della gara:** 21 novembre 2007
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2007_triennio"></div>
 
 
@@ -330,8 +328,8 @@ level: triennio
 
 > Professor Victor teaches a course with 10 students and at the start of each lesson fills in the attendance sheet by writing “present” or “absent” next to each student’s name. How many distinct attendance sheets are possible?
 >
-> - **(A)** 102,
-> - **(B)** 22 + 23 + 24,
+> - **(A)** $10^2$,
+> - **(B)** $2^2$ + 23 + 24,
 > - **(C)** $10^3$,
 > - **(D)** $2^{10}$,
 > - **(E)** $10^4$.
@@ -424,7 +422,7 @@ level: triennio
 
 *How many of 2, 3, 5, 7, 11 divide 371^4-41^4*
 
-> How many of the numbers 2, 3, 5, 7 and 11 divide 3714 −414?
+> How many of the numbers 2, 3, 5, 7 and 11 divide $371^4$ −$41^4$?
 >
 > - **(A)** one
 > - **(B)** two
@@ -569,10 +567,10 @@ level: triennio
 
 *Sixth decimal digit of 13^7/10^5 plus cube root of 10^5*
 
-> What is the sixth decimal digit after the comma of the number 137 +
+> What is the sixth decimal digit after the comma of the number $13^7$ +
 > √
 > 3
-> 105
+> $10^5$
 > ?
 >
 > - **(A)** 0,
@@ -713,7 +711,7 @@ level: triennio
 
 > In a class there are 9 pupils and one of them, Antonio, goes out every day with a different group of classmates and each time he goes out, each member of the group he is with gives him one Euro. How many Euros will Antonio have earned by the end of all the possible distinct choices of groups with which to go out?
 >
-> - **(A)** 27 · 7,
+> - **(A)** $2^7$ · 7,
 > - **(B)** $2^3$ · $5^3$,
 > - **(C)** $2^{10}$,
 > - **(D)** $2^{11}$,

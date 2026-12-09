@@ -82,7 +82,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove que σ(n)=2n-1 se, e somente se, n for um número quase perfeito*
+*Seja $\sigma(n)$ a soma de todos os divisores positivos de $n$, onde $n$ é um inteiro positivo (por exemplo, $\sigma(6) = 12$ e $\sigma(11) = 12$).*
 
 > Seja $\sigma(n)$ a soma de todos os divisores positivos de $n$, onde $n$ é um inteiro positivo (por exemplo, $\sigma(6) = 12$ e $\sigma(11) = 12$). Dizemos que $n$ é quase perfeito se $\sigma(n) = 2n - 1$ (por exemplo, $4$ é quase perfeito, pois $\sigma(4) = 7$). Sejam $n \bmod k$ o resto da divisão de $n$ por $k$ e
 > $$s(n) = \sum_{k=1}^{n} (n \bmod k)$$

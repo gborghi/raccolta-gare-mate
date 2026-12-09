@@ -15,7 +15,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Compute A^2004 for a given complex matrix*
+*Calcule $A^{2004}$.*
 
 > Considere a matriz complexa $A = \begin{pmatrix} 1 & 0 & i \\ 0 & 0 & 0 \\ i & 0 & 1 \end{pmatrix}$. Calcule $A^{2004}$.
 
@@ -60,7 +60,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Evaluate an improper integral with arctan-like integrand*
+*Calcule a integral $\displaystyle\int_{-1}^{1} \frac{x^{2004}}{1+e^{x}}\,dx$.*
 
 > Calcule a integral $\displaystyle\int_{-1}^{1} \frac{x^{2004}}{1+e^{x}}\,dx$.
 
@@ -150,7 +150,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count ordered triples of subsets with given intersection conditions*
+*Quantas triplas ordenadas $(A, B,*
 
 > Quantas triplas ordenadas $(A, B, C)$ de subconjuntos de $\{1, 2, \ldots, n\}$ existem para as quais $A \cap B \cap C = \varnothing$; $A \cap B \neq \varnothing$; $A \cap C \neq \varnothing$?
 
@@ -254,7 +254,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Compute a telescoping sum involving cubic-like factors*
+*Calcule $\displaystyle\sum_{k=0}^{\infty} \frac{1}{(3k+1)(3k+2)(3k+3)}$.*
 
 > Calcule $\displaystyle\sum_{k=0}^{\infty} \frac{1}{(3k+1)(3k+2)(3k+3)}$.
 

@@ -524,7 +524,7 @@ level: 2 livello
 > During the show, 2015 trained kangaroos climb the staircase one after another; for i = 1, 2, . . . , 2015, the i-th kangaroo jumps pi steps at a time, starting at the foot of the staircase (jumps to step pi, then to 2pi, and so on until it reaches step N). Each time a kangaroo jumps onto a special step, it changes colour: from green to red, from red to green.
 > How many special steps will be lit green at the end of the show?
 >
-> - **(A)** 22015 −21008
+> - **(A)** $2^{2015}$ −$2^{1008}$
 > - **(B)** $2^{2014}$
 > - **(C)** $2^{2014}$ −$2^{1007}$
 > - **(D)** $2^{2013}$

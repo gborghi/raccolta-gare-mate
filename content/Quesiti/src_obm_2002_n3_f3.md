@@ -127,7 +127,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number cells of m×n grid so adjacent cells in rows i and i+1 share a common side*
+*Prove que existe $i \le mn - 3$ tal que as casas $i$ e $i + 3$ têm um lado em comum.*
 
 > Numeramos as casas de um tabuleiro quadriculado $m \times n$, onde $m, n \ge 2$, com os inteiros $1, 2, 3, \ldots, mn$ de modo que, para todo $i \le mn - 1$, as casas $i$ e $i + 1$ tenham um lado em comum. Prove que existe $i \le mn - 3$ tal que as casas $i$ e $i + 3$ têm um lado em comum.
 
@@ -175,7 +175,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Diameter of a nonempty subset of {1,...,n} defined as difference of max and min; sum of diameters of all nonempty subsets*
+*Calcule a soma dos diâmetros de todos os subconjuntos não vazios de $\{1, 2, \ldots, n\}$.*
 
 > Definimos o diâmetro de um subconjunto não vazio de $\{1, 2, \ldots, n\}$ como a diferença entre seu maior elemento e seu menor elemento (em módulo).
 >
@@ -280,7 +280,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Arnaldo and Beatriz communicate via smoke signals; bound N ≤ 4096 on dictionary size*
+*Como Beatriz nem sempre consegue distinguir uma nuvem pequena de uma grande, ela e Arnaldo fizeram um dicionário antes de ir para o acampamento.*
 
 > Arnaldo e Beatriz se comunicam durante um acampamento usando sinais de fumaça, às vezes usando uma nuvem grande, às vezes uma pequena.
 >

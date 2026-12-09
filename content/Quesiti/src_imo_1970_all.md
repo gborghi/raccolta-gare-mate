@@ -15,7 +15,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Inradius/exradius product relation for split triangle*
+*Prodotto dei rapporti fra raggio inscritto e raggio exscritto nel triangolo diviso*
 
 > Sia $M$ un punto sul lato $AB$ del triangolo $\triangle ABC$. Siano $r_1$, $r_2$ e $r$ i raggi dei cerchi inscritti nei triangoli $AMC$, $BMC$ e $ABC$ rispettivamente. Siano $q_1$, $q_2$ e $q$ i raggi dei cerchi exscritti degli stessi triangoli che giacciono nell'angolo $ACB$. Dimostrare che
 > $$\frac{r_1}{q_1} \cdot \frac{r_2}{q_2} = \frac{r}{q}.$$

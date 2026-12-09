@@ -60,7 +60,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Segment covering 3n of 6n coloured points on a line*
+*Sobre uma reta há um conjunto $S$ de $6n$ pontos.*
 
 > Sobre uma reta há um conjunto $S$ de $6n$ pontos. Destes, $4n$ são escolhidos ao acaso e pintados de azul; os $2n$ demais são pintados de verde. Prove que existe um segmento que contém exatamente $3n$ pontos de $S$, sendo $2n$ pintados de azul e $n$ pintados de verde.
 
@@ -105,7 +105,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum of symmetric rational expression under constraint x+y+z=xy+yz+zx*
+*Sejam $x$, $y$, $z$ reais quaisquer tais que $x + y + z = xy + yz + zx$.*
 
 > Sejam $x$, $y$, $z$ reais quaisquer tais que $x + y + z = xy + yz + zx$. Encontre o valor mínimo de
 > $$\frac{x}{x^2+1} + \frac{y}{y^2+1} + \frac{z}{z^2+1}.$$
@@ -198,7 +198,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Existence of f: Z+→Z+ satisfying f(a·f(n))=b·n for all n*
+*Prove que para quaisquer inteiros $a > 1$ e $b > 1$ existe uma função $f$ dos inteiros positivos nos inteiros positivos tal que $f(a \cdot f(n)) = b \cdot n$ para todo $n$ inteiro positivo.*
 
 > Prove que para quaisquer inteiros $a > 1$ e $b > 1$ existe uma função $f$ dos inteiros positivos nos inteiros positivos tal que $f(a \cdot f(n)) = b \cdot n$ para todo $n$ inteiro positivo.
 
@@ -243,7 +243,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Max number of prophetic words of length 10 in a binary word of length 10000*
+*O profeta venusiano Zabruberson enviou a seus discípulos uma palavra de $10000$ letras, sendo cada uma delas A ou E: a Palavra Zabrúbica.*
 
 > O profeta venusiano Zabruberson enviou a seus discípulos uma palavra de $10000$ letras, sendo cada uma delas A ou E: a Palavra Zabrúbica. Seus seguidores passaram a considerar, para $1 \le k \le 10000$, cada palavra formada por $k$ letras consecutivas da Palavra Zabrúbica uma palavra profética de tamanho $k$. Sabe-se que há no máximo $7$ palavras proféticas de tamanho $3$. Determine o número máximo de palavras proféticas de tamanho $10$.
 

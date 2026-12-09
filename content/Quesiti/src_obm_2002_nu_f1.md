@@ -224,7 +224,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Probability that sum of 10 dice rolls equals 20*
+*Calcule a probabilidade de que a soma dos 10 resultados seja igual a 20.*
 
 > Jogamos 10 dados comuns (com 6 faces equiprováveis numeradas de 1 a 6).
 > Calcule a probabilidade de que a soma dos 10 resultados seja igual a 20.

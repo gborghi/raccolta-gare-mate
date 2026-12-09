@@ -164,13 +164,13 @@ level: INMO
 *Successione con a_{n+2}=2a_{n+1}-a_n+2; dimostrare che a_{4m+2} è un termine*
 
 > La successione $(a_n)_{n \ge 1}$ è definita da $a_1 = 1$, $a_2 = 2$ e
-> $$a_{n+2} = 2a_{n+1} - a_n + 2 \quad \text{for } n \ge 1.$$
+> $$a_{n+2} = 2a_{n+1} - a_n + 2 \quad \text{per } n \ge 1.$$
 > Dimostrare che, per ogni $m$, anche $a_{4m+2}$ è un termine della successione.
 
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_funzionali|Equazioni funzionali / successioni]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]], [[method_telescoping|Somme telescopiche]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_lettura_attenta|Lettura attenta]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di schemi]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Algebra e Analisi]]
 
 

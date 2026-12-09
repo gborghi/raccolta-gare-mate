@@ -100,13 +100,13 @@ level: Olimpiade Polacca Round 3
 *Sequenza tramite la mappa del divisore dispari massimo; mostra che 800 compare una volta e determina quando.*
 
 > Sia $g(k)$ il più grande divisore dispari di un numero intero positivo $k$. Poniamo
-> $$f(k) = \begin{cases} k/2 + k/g(k) & \text{for } k \text{ even;} \\ 2^{(k+1)/2} & \text{for } k \text{ odd.} \end{cases}$$
+> $$f(k) = \begin{cases} k/2 + k/g(k) & \text{per } k \text{ pari;} \\ 2^{(k+1)/2} & \text{per } k \text{ dispari.} \end{cases}$$
 > E definisci la successione $x_n$ mediante $x_1 = 1$ e $x_{n+1} = f(x_n)$ per $n \in \mathbb{N}$. Dimostrare che il numero $800$ compare nella successione esattamente una volta, e determina $n$ per cui $x_n = 800$.
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_funzionali|Equazioni funzionali / successioni]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]], [[method_fattorizzazione|Fattorizzazione]]
-**Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
+**Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di schemi]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]], [[Algebra e Analisi]]
 
 
@@ -165,13 +165,13 @@ level: Olimpiade Polacca Round 3
 *Trovare tutte le funzioni reali che soddisfano tre equazioni funzionali.*
 
 > Trovare tutte le funzioni $f : \mathbb{R} \to \mathbb{R}$ che soddisfano le seguenti condizioni:
-> $$f(-x) = -f(x) \quad \text{and} \quad f(x+1) = f(x) + 1 \quad \text{for } x \in \mathbb{R};$$
-> $$f\!\left(\frac{1}{x}\right) = \frac{f(x)}{x^2} \quad \text{for } x \neq 0.$$
+> $$f(-x) = -f(x) \quad \text{e} \quad f(x+1) = f(x) + 1 \quad \text{per } x \in \mathbb{R};$$
+> $$f\!\left(\frac{1}{x}\right) = \frac{f(x)}{x^2} \quad \text{per } x \neq 0.$$
 
 
 **Topic:** [[topic_funzionali|Equazioni funzionali]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_induzione|Induzione]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_lettura_attenta|Lettura attenta]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di schemi]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Algebra e Analisi]]
 
 

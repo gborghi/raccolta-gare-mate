@@ -129,15 +129,15 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Starting from an attendance table spanning 5 days, in which each student missed exactly 2 days, determine what percentage of the total number of absences occurred on the day with the lowest attendance.*
+*In un corso di cinque giorni, ogni studente assente due volte: percentuale delle assenze nel giorno di presenza minima*
 
-> In a five-day course, student attendance was recorded in the table below:
+> In un corso di cinque giorni la presenza degli studenti è stata registrata nella tabella seguente:
 >
-> | Day of class | 1st day | 2nd day | 3rd day | 4th day | 5th day |
+> | Giorno di lezione | 1º giorno | 2º giorno | 3º giorno | 4º giorno | 5º giorno |
 > |---|---|---|---|---|---|
-> | Number of students present | $271$ | $296$ | $325$ | $380$ | $168$ |
+> | Numero di studenti presenti | $271$ | $296$ | $325$ | $380$ | $168$ |
 >
-> Ogni studente è stato assente esattamente due giorni. Nel giorno con la più bassa presenza, quale percentuale del totale delle assenze si è verificata in quel giorno?
+> Ogni studente è stato assente esattamente due giorni. Nel giorno di presenza minima, quale percentuale del totale delle assenze si è verificata?
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]

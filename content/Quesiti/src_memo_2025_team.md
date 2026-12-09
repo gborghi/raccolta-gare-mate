@@ -15,7 +15,7 @@ level: MEMO gara a squadre
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Bob e il distributore di barrette*
+*Bob and the granola bar dispenser*
 
 > Bob has $n$ coins with integer values
 > $$c_1\ge c_2\ge\cdots\ge c_n>0.$$
@@ -61,7 +61,7 @@ level: MEMO gara a squadre
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Equazione funzionale sui reali positivi*
+*Functional equation on the positive reals*
 
 > Let $\mathbb R^+$ be the set of positive real numbers. Determine all functions $f:\mathbb R^+\to\mathbb R^+$ such that for all numbers $x, y\in\mathbb R^+$, we have
 > $$f(xy)+f(x)=f(y)f\bigl(xf(y)\bigr)+f(x)f(y),$$
@@ -100,7 +100,7 @@ level: MEMO gara a squadre
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Il serpente nella griglia 45×45*
+*The snake in the 45×45 grid*
 
 > A snake in an $n\times n$ grid is a path composed of straight line segments between centres of adjacent cells, going through the centres of all the $n^2$ grid cells, which visits each cell exactly once. Here two grid cells are considered to be adjacent if they share an edge. Note that all pieces of the snake path are parallel to grid lines. The figure shows an example of a snake in a $4\times 4$ grid. This snake makes nine 90° turns, marked by small black squares.
 >
@@ -140,7 +140,7 @@ level: MEMO gara a squadre
 <div class="qlang-switch" data-default="en"></div>
 
 
-*I pedaggi di Laplandia*
+*Tolls in Lapland*
 
 > Let $n$ be a positive integer. In the province of Laplandia there are $100n$ cities, each two connected by a direct road, and each of these roads has a toll station collecting a positive amount of toll revenue. For each road, the revenue of its toll station is split equally between the two cities at the ends of the road (meaning that each of the two cities receives half of the income). For each city, the total toll revenue is given by the sum of the revenues it receives from the $100n-1$ toll stations on its roads.
 >
@@ -253,7 +253,7 @@ level: MEMO gara a squadre
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Divisori di n²+n+1 in tre gruppi con lo stesso prodotto*
+*Divisors of n²+n+1 grouped into three groups with the same product*
 
 > Let $n$ be a positive integer such that the sum of positive divisors of $n^2+n+1$ is divisible by 3. Prove that it is possible to partition the set of positive divisors of $n^2+n+1$ into three sets such that the product of all elements in each set is the same.
 
@@ -288,7 +288,7 @@ level: MEMO gara a squadre
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Iterate di un polinomio e numero di divisori*
+*Iteration of a polynomial and number of divisors*
 
 > Determine whether the following statement is true for every polynomial $P$ of degree at least 2 with nonnegative integer coefficients:
 >

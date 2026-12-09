@@ -267,6 +267,7 @@ level: China Mathematical Olympiad
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Algebra e Analisi]]
 
 
+
 <span class="atom-split" id="q08" data-atom="q08" data-title="Quesito 8" data-tags="topic_combinatoria,topic_aritmetica,method_doppio_conteggio,method_cassetti,skill_conteggio_sistematico,skill_stima"></span>
 
 <div class="qlang-switch" data-default="en"></div>
@@ -293,7 +294,7 @@ level: China Mathematical Olympiad
 *Sottoinsiemi non vuoti A, B di {1,...,n}; un sottoinsieme D di A+B tale che D+D sia contenuto in 2(A+B) e |D| sia almeno |A||B|/(2n)*
 
 > Sia $n$ un numero intero positivo, e siano $A$, $B$ sottoinsiemi non vuoti di $\{1,2,\ldots,n\}$. Dimostrare che esiste un sottoinsieme $D$ di $A+B$ tale che
-> $$D+D\subseteq 2(A+B), \quad \text{and} \quad |D|\ge\frac{|A|\cdot|B|}{2n},$$
+> $$D+D\subseteq 2(A+B), \quad \text{e} \quad |D|\ge\frac{|A|\cdot|B|}{2n},$$
 > dove $|X|$ denota il numero di elementi di un insieme finito $X$.
 
 > [!warning] Estratto da verificare con la fonte.

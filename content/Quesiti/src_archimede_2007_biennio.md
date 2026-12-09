@@ -6,8 +6,6 @@ family: archimede
 year: '2007'
 level: biennio
 ---
-**Data della gara:** 21 novembre 2007
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2007_biennio"></div>
 
 
@@ -250,7 +248,7 @@ level: biennio
 
 *Semplificare 10^100+100^10*
 
-> Il numero $10^{100}$ + 10010 è uguale a:
+> Il numero $10^{100}$ + $100^{10}$ è uguale a:
 >
 > - **(A)** $100^{20}$,
 > - **(B)** $10^{20}$(1 + $10^{80}$),
@@ -271,9 +269,9 @@ level: biennio
 
 *Simplify 10^100+100^10*
 
-> The number 10100 + 10010 is equal to:
+> The number $10^{100}$ + $100^{10}$ is equal to:
 >
-> - **(A)** 10020,
+> - **(A)** $100^{20}$,
 > - **(B)** $10^{20}$(1 + $10^{80}$),
 > - **(C)** $10^{100}$($10^{10}$ + 1),
 > - **(D)** $10^{120}$,

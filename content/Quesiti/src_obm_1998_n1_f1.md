@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest among five exponential expressions in base 3*
+*Qual dos números a seguir é o maior?*
 
 > Qual dos números a seguir é o maior?
 >
@@ -272,7 +272,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Result of squaring, subtracting, and dividing a positive number by itself*
+*O resultado que achei foi igual:*
 
 > Elevei um número positivo ao quadrado, subtrai do resultado o mesmo número e o que restou dividi ainda pelo mesmo número. O resultado que achei foi igual:
 >
@@ -874,7 +874,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Difference between sum of all odd and all even two-digit numbers*
+*A soma de todos os números ímpares de dois algarismos menos a soma de todos os números pares de dois algarismos é:*
 
 > A soma de todos os números ímpares de dois algarismos menos a soma de todos os números pares de dois algarismos é:
 >
@@ -939,7 +939,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number to add to numerator and subtract from denominator to invert a fraction*
+*O número que devemos somar ao numerador e subtrair do denominador da fração $\dfrac{1478}{5394}$ para transformá-la na sua inversa é:*
 
 > O número que devemos somar ao numerador e subtrair do denominador da fração $\dfrac{1478}{5394}$ para transformá-la na sua inversa é:
 >
@@ -1199,7 +1199,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count ways to place an L-shaped piece on a grid to cover exactly 3 squares*
+*De quantas maneiras diferentes podemos colocar a peça no tabuleiro, de modo que cubra completamente $3$ casas?*
 
 > São dados um tabuleiro e uma peça, como mostra a figura. De quantas maneiras diferentes podemos colocar a peça no tabuleiro, de modo que cubra completamente $3$ casas?
 >
@@ -1268,7 +1268,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Determine o dia em que tanto um mentiroso quanto um verdadeiro dizem "Amanhã é um dia de mentiras".*
+*O dia em que foi feita essa afirmação era:*
 
 > Pedro e Maria formam um estranho casal. Pedro mente às quartas, quintas e sextas-feiras, dizendo a verdade no resto da semana. Maria mente aos domingos, segundas e terças-feiras, dizendo a verdade no resto da semana. Certo dia, ambos dizem: ''Amanhã é dia de mentir''. O dia em que foi feita essa afirmação era:
 >

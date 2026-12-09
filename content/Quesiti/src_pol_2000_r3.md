@@ -207,7 +207,7 @@ level: Olimpiade Polacca Round 3
 
 > Si supponga che $P(x)$ sia un polinomio di grado dispari che soddisfa
 >
-> $$P(x^2 - 1) = P(x)^2 - 1 \quad \text{for all } x.$$
+> $$P(x^2 - 1) = P(x)^2 - 1 \quad \text{per ogni } x.$$
 >
 > Dimostrare che $P(x) = x$ per ogni $x$.
 

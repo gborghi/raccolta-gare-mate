@@ -103,7 +103,7 @@ Dividere sette formaggi in modo che due persone ottengano tre interi e condivida
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Maximum count of Paris phone numbers so any single-digit error lands on an unassigned number*
+*Numéros parisiens 01 suivis de huit chiffres : maximum de numéros attribués pour qu'une erreur d'un seul chiffre tombe toujours sur un numéro non attribué*
 
 > En région parisienne, les numéros de téléphone fixe se composent des chiffres 01 suivis de huit autres chiffres (par exemple 01.99.98.10.00 ou 01.00.00.35.77 etc.). Pour limiter les appels par erreur, on a décidé que si l'on compose un numéro de téléphone en ne se trompant que d'un seul chiffre, on tombe toujours sur un numéro non attribué : par exemple si 01.99.98.10.00 est attribué, alors 01.89.98.10.00 et 01.99.98.10.30 sont non attribués. Combien de numéros de téléphone différents peut-on attribuer au maximum en région parisienne ? Justifiez soigneusement votre réponse.
 
@@ -147,7 +147,7 @@ Dividere sette formaggi in modo che due persone ottengano tre interi e condivida
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Inequality aa'+bb'+cc' <= 2S+R(a+b+c) for acute triangles, and whether it holds for obtuse ones*
+*Pour un triangle d'aire S, médianes et rayon R : montrer aa'+bb'+cc' ≤ 2S+R(a+b+c) s'il est acutangle, et demander si cela vaut pour les triangles obtus*
 
 > Soit $ABC$ un triangle d'aire $S$. On note $a = BC$, $b = CA$, $c = AB$ les longueurs de ses côtés, et $a' = AA'$, $b' = BB'$, $c' = CC'$ les longueurs de ses médianes, où $A'$, $B'$, $C'$ sont les milieux respectifs de $BC$, $CA$, $AB$. Soit $R$ le rayon du cercle circonscrit de $ABC$. Montrer que $aa'+bb'+cc' \le 2S + R(a + b + c)$ si $ABC$ est acutangle (c'est-à-dire si tous les angles de $ABC$ sont inférieurs à $90^\circ$). Est-ce que cette inégalité est également vraie pour tous les triangles obtusangles (dont un angle est supérieur à $90^\circ$) ?
 

@@ -246,7 +246,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Smallest number of colours to colour 2..8 then 2..31 so multiples differ*
+*Plus petit nombre de couleurs pour colorier 2..8, puis 2..31, de sorte que deux multiples distincts aient des couleurs différentes*
 
 > 1) Alice désire colorier les entiers entre $2$ et $8$ (inclus) en utilisant $k$ couleurs. Elle souhaite que, si $m$ et $n$ sont des entiers entre $2$ et $8$ tels que $m$ est un multiple de $n$ et $m \ne n$, alors $m$ et $n$ sont de couleurs différentes. Déterminer le plus petit entier $k$ pour lequel Alice peut colorier les entiers $2, 3, \ldots, 8$ en utilisant $k$ couleurs.
 >
@@ -293,7 +293,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Card game mathinal: compare largest pair-sum M before and M' after redistributing red cards*
+*Jeu de mathinal à n joueurs : comparer la plus grande somme M avant et après redistribution des cartes rouges*
 
 > Le jeu de mathinal est un jeu qui se joue à $n$ joueurs (avec $n \ge 2$), $n$ cartes vertes et $n$ cartes rouges. Initialement, chaque joueur prend une carte verte et une carte rouge, et écrit un entier sur chacune de ces deux cartes (il a le droit d’écrire le même entier sur les deux cartes). Puis chaque joueur calcule la somme des numéros de ses deux cartes, et on note $M$ la plus grande somme parmi les sommes des $n$ joueurs.
 >
@@ -483,7 +483,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Smallest number of colours to colour 2..8 then 2..31 so multiples differ (lycee)*
+*Plus petit nombre de couleurs pour colorier 2..8, puis 2..31, de sorte que deux multiples distincts aient des couleurs différentes*
 
 > 1) Alice désire colorier les entiers entre $2$ et $8$ (inclus) en utilisant $k$ couleurs. Elle souhaite que, si $m$ et $n$ sont des entiers entre $2$ et $8$ tels que $m$ est un multiple de $n$ et $m \neq n$, alors $m$ et $n$ sont de couleurs différentes. Déterminer le plus petit entier $k$ pour lequel Alice peut colorier les entiers $2, 3, \ldots, 8$ en utilisant $k$ couleurs.
 >

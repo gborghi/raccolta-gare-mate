@@ -226,7 +226,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Identify the largest among five powers of consecutive-ish bases*
+*Assinale a alternativa que apresenta o maior dos cinco números.*
 
 > Assinale a alternativa que apresenta o maior dos cinco números.
 >
@@ -430,7 +430,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum number of key presses on a restricted operation-first calculator to reach 100*
+*Em uma calculadora muito simples não é possível apertar dois dígitos sem apertar algumas das operações $+$, $-$, $\times$ ou $\div$ entre as apertadas dos dígitos.*
 
 > Em uma calculadora muito simples não é possível apertar dois dígitos sem apertar algumas das operações $+$, $-$, $\times$ ou $\div$ entre as apertadas dos dígitos. Ao apertar o dígito a calculadora faz a operação imediatamente. A calculadora começa com o $0$ no visor e a primeira apertada tem que ser uma operação. Ou seja, primeiro se aperta uma operação, depois um dígito, depois uma operação, e assim por diante. Por exemplo, um jeito para aparecer $29$ no visor é apertar $\boxed{+}$ e depois $\boxed{7}$, fazendo aparecer $0 + 7 = 7$ no visor; em seguida, apertar $\boxed{\times}$ e $\boxed{5}$, passando a ter $7 \times 5 = 35$ no visor, e concluir apertando $\boxed{-}$ e $\boxed{6}$ tendo como resultado $35 - 6 = 29$. Assim, é possível obter $29$ com $6$ apertadas de botão. Pedro quer que apareça o número $100$ no visor. Qual o número mínimo de apertadas, contando operações e dígitos, que Pedro tem que fazer na calculadora?
 >
@@ -740,7 +740,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sum of the roots of 1/(1+x)+2/(2+x)+3/(3+x)=1*
+*Qual é a soma das raízes da equação dada?*
 
 > A soma das raízes da equação $\dfrac{1}{1+x} + \dfrac{2}{2+x} + \dfrac{3}{3+x} = 1$ é:
 >
@@ -991,7 +991,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of integer solutions of a cyclic system of three quadratics*
+*Qual é o número de soluções inteiras do sistema?*
 
 > Qual é o número de soluções inteiras $(x,y,z)$ do sistema
 >

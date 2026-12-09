@@ -359,6 +359,7 @@ level: Classi Prime
 **Area:** [[Geometria|Geometry]]
 
 
+
 <span class="atom-split" id="q09" data-atom="q09" data-title="Quesito 9" data-tags="topic_combinatoria,topic_disuguaglianze,method_disuguaglianze,skill_riconoscimento_pattern"></span>
 
 <div class="qlang-switch" data-default="it"></div>

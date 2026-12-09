@@ -15,7 +15,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Count integers between 1 and 10000 divisible by 7 but not 5*
+*Nombre d'entiers entre 1 et 10000 divisibles par 7 et non divisibles par 5*
 
 > Quel est le nombre d’entiers compris entre $1$ et $10000$ qui sont divisibles par $7$ et non divisibles par $5$ ?
 
@@ -117,7 +117,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Light bulbs and three switches; count bulbs on after random switch*
+*Cent ampoules et trois commutateurs A, B, C : compter celles qui sont allumées après une suite d'appuis*
 
 > On dispose de $100$ ampoules, numérotées de $1$ à $100$, chacune pouvant être soit allumée soit éteinte. Ces ampoules sont reliées à trois commutateurs $A$, $B$ et $C$.
 >
@@ -235,7 +235,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Club of 100: popular member and maximum size of club*
+*Club de 100 membres : dans tout groupe de quatre, l'un connaît les trois autres ; prouver qu'il existe un membre populaire, et combien au plus*
 
 > Dans un club de $100$ membres, dans tout groupe de quatre personnes il y en a au moins une qui connaît les trois autres (si $A$ connaît $B$ alors $B$ connaît $A$).
 >
@@ -341,7 +341,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find best constants a,b in inequality a(x+y+z)^2 ≤ x²+y²+z²+yz ≤ b(x+y+z)^2*
+*Meilleures constantes a et b telles que a(x+y+z)^2 ≤ x^2+y^2+z^2+yz ≤ b(x+y+z)^2 pour x, y, z positifs ou nuls*
 
 > Déterminer le plus grand nombre réel $a$ et le plus petit nombre réel $b$ tels que pour tous $x, y, z$ positifs ou nuls on ait
 > $$a(x + y + z)^2 \le x^2 + y^2 + z^2 + yz \le b(x + y + z)^2.$$

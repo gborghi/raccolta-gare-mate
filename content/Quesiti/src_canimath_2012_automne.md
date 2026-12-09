@@ -183,9 +183,9 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Tavola rotonda: dimostrare numeri uguali di lunghi e corti tra il 2013*
+*Tavola di 2013 persone di statura diversa: le persone alte più dei due vicini sono tante quante le basse*
 
-> Circa lo stesso tavolo si siedono persone di altezza diversa. Diciamo che una persona è *grande* (alta) se è più alta dei suoi due vicini, e *petite* (quota) se è più bassa dei suoi due vicini. Prova che il numero di persone alte intorno al tavolo è uguale al numero di persone basse.
+> Intorno a uno stesso tavolo siedono $2013$ persone, tutte di statura diversa. Si dice che una persona è alta se è più alta dei suoi due vicini, e bassa se è più bassa dei suoi due vicini. Dimostrare che, qualunque sia la disposizione intorno al tavolo, le persone alte sono tante quante le basse.
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_doppio_conteggio|Doppio conteggio]], [[method_bigezione|Bigezione / corrispondenza]]
@@ -213,7 +213,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Prove 10^2011 + 10^2012 + 10^2013 divisible by 37*
+*Prouver que 10^2011 + 10^2012 + 10^2013 est divisible par 37*
 
 > Prouver que le nombre $10^{2011} + 10^{2012} + 10^{2013}$ est divisible par $37$.
 
@@ -306,7 +306,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Prove 10^2011 + 10^2012 + 10^2013 divisible by 37*
+*Prouver que 10^2011 + 10^2012 + 10^2013 est divisible par 37*
 
 > Prouver que le nombre $10^{2011} + 10^{2012} + 10^{2013}$ est divisible par $37$.
 
@@ -511,13 +511,13 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Testa rotonda 2013 persone: alte contro piccole, due sotto-questioni*
+*Tavola di 2013 persone: tante alte quante basse; per quali n esiste una disposizione con esattamente n persone alte*
 
-> Circa lo stesso tavolo si siedono persone di altezza diversa. Diciamo che una persona è *grande* (alta) se è più alta dei suoi due vicini, e *petite* (quota) se è più bassa dei suoi due vicini.
-> 
-> a) Dimostrare che, qualunque sia l'arrangimento scelto intorno al tavolo, ci sono persone alte come persone basse.
-> 
-> b) Quali sono i numeri interi $n$ per i quali si può trovare una disposizione delle persone contenente esattamente $n$ persone alte?
+> Intorno a uno stesso tavolo siedono $2013$ persone, tutte di statura diversa. Si dice che una persona è alta se è più alta dei suoi due vicini, e bassa se è più bassa dei suoi due vicini.
+>
+> a) Dimostrare che, qualunque sia la disposizione intorno al tavolo, le persone alte sono tante quante le basse.
+>
+> b) Quali sono gli interi $n$ per i quali si può trovare una disposizione con esattamente $n$ persone alte?
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_doppio_conteggio|Doppio conteggio]], [[method_bigezione|Bigezione / corrispondenza]], [[method_casework|Analisi per casi]]

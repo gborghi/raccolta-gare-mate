@@ -6,8 +6,6 @@ family: archimede
 year: '2012'
 level: 2 livello
 ---
-**Data della gara:** 29 febbraio 2012
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2012_febb29_2livello"></div>
 
 
@@ -88,21 +86,16 @@ level: 2 livello
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Torneo biliardino, scarto minimo di goal coi matematici vincitori*
+*Least goal margin in a table-football tournament won by the mathematicians*
 
-> Marco, Fabrizio e Giovanni, tre matematici, sfidano un gruppo di quattro fisici a un torneo di calcio
-> balilla (costituito da un certo numero di partite) in cui alla fine vince il gruppo che ha segnato il
-> maggior numero di goal totali.
-> In ogni partita i fisici segnano 2 goal in più di quanti ne avevano segnati nella precedente, a partire
-> da 1 goal nella prima. Sapendo che il totale dei goal segnati da fisici e matematici è 330 e che sono
-> i matematici ad aggiudicarsi la vittoria nel torneo, determinare lo scarto minimo di goal che può
-> essersi verificato.
+> Marco, Fabrizio and Giovanni, three mathematicians, challenge a group of four physicists to a table-football tournament made up of a certain number of matches. The group that scores more goals in total wins.
+> In each match the physicists score 2 goals more than they scored in the previous one, starting from 1 goal in the first. Physicists and mathematicians together score 330 goals, and the mathematicians win the tournament. Find the smallest goal margin that can have occurred.
 >
 > - **(A)** 1 goal
-> - **(B)** 2 goal
-> - **(C)** 24 goal
-> - **(D)** 42 goal
-> - **(E)** 48 goal.
+> - **(B)** 2 goals
+> - **(C)** 24 goals
+> - **(D)** 42 goals
+> - **(E)** 48 goals.
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]

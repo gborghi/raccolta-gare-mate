@@ -15,7 +15,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Max of |sin²x · sin 2x| and product inequality*
+***a)** Determine o maior valor possível de $|\sin^2(x) \cdot \sin(2x)|$ para $x \in \mathbb{R}$.*
 
 > **a)** Determine o maior valor possível de $|\sin^2(x) \cdot \sin(2x)|$ para $x \in \mathbb{R}$.
 >
@@ -69,13 +69,13 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Properties of f(x)=(e^x−1)^(1/x) for x>0*
+*Função f(x)=(e^x-1)^{1/x} para x>0: é crescente, e escrever x na equação a^x+b^x=c^x*
 
-> Consider the function given by $f(x) = \left(e^x - 1\right)^{1/x}$, defined for $x > 0$.
+> Considere a função dada por $f(x) = \left(e^x - 1\right)^{1/x}$, definida para $x > 0$.
 >
 > **a)** Mostre que $f(x)$ é estritamente crescente.
 >
-> **b)** Seja $V(y)$ definida por $V(y) = x$ se e somente se $f(x) = y$. Dados $0 < a < b < c$, números reais, considere a equação $a^b + b^a = c^c$. Escreva $x$ em função de $a$, $b$ e $c$ usando funções elementares e a função $V$.
+> **b)** Seja $V(y)$ definida por $V(y) = x$ se e somente se $f(x) = y$. Dados $0 < a < b < c$, números reais, considere a equação $a^x + b^x = c^x$. Escreva $x$ em função de $a$, $b$ e $c$ usando funções elementares e a função $V$.
 
 **Topic:** [[topic_insiemi_funzioni|Insiemi e funzioni]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_disuguaglianze|Disuguaglianze]]
@@ -87,13 +87,13 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Proprietà di f(x)=(e^x−1)^(1/x) per x>0*
+*Funzione f(x)=(e^x-1)^{1/x} per x>0: crescente, e esprimere x per a^x+b^x=c^x*
 
-> Si consideri la funzione $f(x) = \left(e^x - 1\right)^{1/x}$, definita per $x > 0$.
+> Si consideri la funzione data da $f(x) = \left(e^x - 1\right)^{1/x}$, definita per $x > 0$.
 >
 > **a)** Dimostrare che $f(x)$ è strettamente crescente.
 >
-> **b)** Sia $V(y)$ definito da $V(y) = x$ se e solo se $f(x) = y$. Dati $0 < a < b < c$, numeri reali, si consideri l'equazione $a^b + b^a = c^c$. Si esprima $x$ in termini di $a$, $b$ e $c$ utilizzando funzioni elementari e $V$.
+> **b)** Sia $V(y)$ definita da $V(y) = x$ se e solo se $f(x) = y$. Dati i numeri reali $0 < a < b < c$, si consideri l'equazione $a^x + b^x = c^x$. Esprimere $x$ in funzione di $a$, $b$ e $c$ usando funzioni elementari e la funzione $V$.
 
 **Topic:** [[topic_insiemi_funzioni|Insiemi e funzioni]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_disuguaglianze|Disuguaglianze]]
@@ -105,13 +105,13 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Properties of f(x)=(e^x−1)^(1/x) for x>0*
+*Function f(x)=(e^x-1)^{1/x} for x>0: increasing, and express x for a^x+b^x=c^x*
 
-> Consider the function $f(x) = \left(e^x - 1\right)^{1/x}$, defined for $x > 0$.
-> 
+> Consider the function given by $f(x) = \left(e^x - 1\right)^{1/x}$, defined for $x > 0$.
+>
 > **a)** Show that $f(x)$ is strictly increasing.
-> 
-> **b)** Let $V(y)$ be defined by $V(y) = x$ if and only if $f(x) = y$. Given $0 < a < b < c$, real numbers, consider the equation $a^b + b^a = c^c$. Express $x$ in terms of $a$, $b$, and $c$ using elementary functions and $V$.
+>
+> **b)** Let $V(y)$ be defined by $V(y) = x$ if and only if $f(x) = y$. Given real numbers $0 < a < b < c$, consider the equation $a^x + b^x = c^x$. Express $x$ in terms of $a$, $b$ and $c$ using elementary functions and the function $V$.
 
 **Topic:** [[topic_insiemi_funzioni|Insiemi e funzioni]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_disuguaglianze|Disuguaglianze]]
@@ -171,7 +171,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find smallest k with x_k > y_2012 for two sequences*
+*Sejam $(x_n)$ e $(y_n)$ duas sequências dadas por $x_1 = 2$, $y_1 = 2012$, $x_{n+1} = (x_n)!$ e $y_{n+1} = (y_n)!$, para todo $n \ge 1$.*
 
 > Sejam $(x_n)$ e $(y_n)$ duas sequências dadas por $x_1 = 2$, $y_1 = 2012$, $x_{n+1} = (x_n)!$ e $y_{n+1} = (y_n)!$, para todo $n \ge 1$. Determine o menor inteiro positivo $k$ tal que $x_k > y_{2012}$.
 

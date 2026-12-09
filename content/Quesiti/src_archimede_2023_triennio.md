@@ -6,8 +6,6 @@ family: archimede
 year: '2023'
 level: triennio
 ---
-**Data della gara:** 30 novembre 2023
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2023_triennio"></div>
 
 
@@ -513,7 +511,7 @@ level: triennio
 > of 4, including 0, are all marked blue and that there are no adjacent ticks of the same
 > colour. In how many different ways can Gabriele carry out the colouring?
 >
-> - **(A)** 27 · 21505
+> - **(A)** 27 · $21^{505}$
 > - **(B)** 27 · $25^{505}$
 > - **(C)** 27 · $16^{505}$
 > - **(D)** 27 · $18^{505}$

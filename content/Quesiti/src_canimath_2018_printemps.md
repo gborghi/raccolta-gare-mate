@@ -113,7 +113,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Find all n equal to sum of squares of its two smallest divisors*
+*Trouver tous les n égaux à la somme des carrés de leurs deux plus petits diviseurs strictement supérieurs à 1*
 
 > Soit $n$ un entier naturel. On note $1 = d_1 < d_2 < d_3 < \cdots < d_k = n$ ses diviseurs. On remarque que $n = d_2^2 + d_3^2$. Déterminer toutes les valeurs possibles de $n$.
 
@@ -157,9 +157,9 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Trouver tous les a réels tels que les expressions à partie entière soient des entiers.*
+*Trouver tous les réels a tels que a+2/3 et 1/a−3/4 soient des entiers*
 
-> Trouver tous les nombres réels $a$ tels que $a + \dfrac{1}{2}$ et $\dfrac{1}{a} - \dfrac{3}{4}$ soient des entiers.
+> Trouver tous les nombres réels $a$ tels que $a + \dfrac{2}{3}$ et $\dfrac{1}{a} - \dfrac{3}{4}$ soient des entiers.
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]
@@ -171,9 +171,9 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Trova tutte le vere a tali che le espressioni del pavimento siano numeri interi*
+*Trovare tutti i reali a tali che a+2/3 e 1/a−3/4 siano interi*
 
-> Trova tutti i numeri reali $a$ in modo tale che $a + \frac{1}{2}$ e $\frac{1}{a} - \frac{1}{2}$ siano entrambe enti.
+> Trovare tutti i numeri reali $a$ tali che $a + \dfrac{2}{3}$ e $\dfrac{1}{a} - \dfrac{3}{4}$ siano entrambi interi.
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -184,9 +184,9 @@ level: Coupe Animath Printemps
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find all real a such that floor expressions are integers*
+*Find all real a such that a+2/3 and 1/a−3/4 are both integers*
 
-> Find all real numbers $a$ such that $a + \frac{1}{2}$ and $\frac{1}{a} - \frac{1}{2}$ are both integers.
+> Find all real numbers $a$ such that $a + \dfrac{2}{3}$ and $\dfrac{1}{a} - \dfrac{3}{4}$ are both integers.
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]

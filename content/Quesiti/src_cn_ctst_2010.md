@@ -134,7 +134,7 @@ level: China National Team Selection Test
 
 *Esiste una buona mappa grafica con valore al più pari a n fattoriale*
 
-> Sia $G = G(V, E)$ un grafo semplice con insieme dei vertici $V$ e insieme degli archi $E$, e si supponga che $|V| = n$. Una mappa $f: V \to \mathbb{Z}$ si dice buona se soddisfa: (1) $\displaystyle\sum_{v \in V} f(v) = |E|$; (2) Se si colorano arbitrariamente alcuni vertici di rosso, esiste un vertice rosso $v$ tale che $f(v)$ non è maggiore del numero di vertici adiacenti a $v$ che non sono colorati di rosso. Sia $m(G) = \min\{\displaystyle\sum_{v} |f(v)| : f \text{ is good}\}$. Dimostrare che $m(G) \le n!$.
+> Sia $G = G(V, E)$ un grafo semplice con insieme dei vertici $V$ e insieme degli archi $E$, e si supponga che $|V| = n$. Una mappa $f: V \to \mathbb{Z}$ si dice buona se soddisfa: (1) $\displaystyle\sum_{v \in V} f(v) = |E|$; (2) Se si colorano arbitrariamente alcuni vertici di rosso, esiste un vertice rosso $v$ tale che $f(v)$ non è maggiore del numero di vertici adiacenti a $v$ che non sono colorati di rosso. Sia $m(G) = \min\{\displaystyle\sum_{v} |f(v)| : f \text{ è buona}\}$. Dimostrare che $m(G) \le n!$.
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_insiemi_funzioni|Insiemi e funzioni]]

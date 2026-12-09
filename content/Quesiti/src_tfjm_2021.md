@@ -15,7 +15,7 @@ level: TFJM²
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Bomb with combination lock: shortest sequence of single-wheel clicks passing through all combinations*
+*Bombe à serrure à combinaisons : plus courte suite de clics d’une seule roue passant par toutes les combinaisons.*
 
 > 1. Agent 1234
 >

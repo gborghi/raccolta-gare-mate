@@ -72,7 +72,7 @@ level: Olimpiade Polacca Round 2
 
 > In un quadrilatero convesso $ABCD$ valgono le uguaglianze
 >
-> $$\angle ADB = 2\angle ACB \quad \text{and} \quad \angle BDC = 2\angle BAC$$
+> $$\angle ADB = 2\angle ACB \quad \text{e} \quad \angle BDC = 2\angle BAC$$
 >
 > Dimostrare che $AD=CD$.
 
@@ -174,7 +174,7 @@ level: Olimpiade Polacca Round 2
 
 > Il triangolo $ABC$ con $\angle BAC = 90^\circ$ è la base della piramide $ABCD$. Inoltre vale
 >
-> $$AD=BD \quad \text{and} \quad AB=CD.$$
+> $$AD=BD \quad \text{e} \quad AB=CD.$$
 >
 > Dimostrare che $\angle ACD \ge 30^\circ$.
 

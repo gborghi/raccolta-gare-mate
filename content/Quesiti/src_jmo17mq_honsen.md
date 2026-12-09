@@ -165,7 +165,7 @@ level: JMO Honsen
 
 > Per un numero reale $r$, sia $\lfloor r \rfloor$ il massimo intero che non supera $r$. Per un numero reale positivo $x$, si definisca l'insieme
 >
-> $$A(x) = \{\lfloor nx \rfloor \mid n \text{ is a positive integer}\}.$$
+> $$A(x) = \{\lfloor nx \rfloor \mid n \text{ è un intero positivo}\}.$$
 >
 > Determinare tutti i numeri irrazionali $\alpha > 1$ tali che, ogni volta che $\beta$ è un reale positivo con $A(\alpha) \supset A(\beta)$, il rapporto $\dfrac{\beta}{\alpha}$ sia un intero.
 

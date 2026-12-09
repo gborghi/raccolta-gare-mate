@@ -70,7 +70,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Width of equal side strips covering 20% of a rectangular plot*
+*Largura das faixas laterais que cobrem 20% de um terreno de 120 m por 80 m*
 
 > O pai de Esmeralda comprou um terreno retangular de $120$ metros de comprimento por $80$ metros de largura. Devido a leis ambientais, ele deve plantar árvores em $20\%$ do terreno. Ele faz isso plantando-as em duas faixas de mesma largura nas laterais do terreno, conforme mostra a figura. Qual é essa largura?
 >
@@ -125,7 +125,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest possible sum of hidden faces of three stacked numbered cubes*
+*No desenho ao lado, três cubos iguais estão apoiados sobre uma mesa. Cada cubo tem as faces numeradas por $0$, $1$, $3$, $4$, $5$, $9$, onde cada número aparece exatamente uma vez. Qual é a soma dos números…*
 
 > No desenho ao lado, três cubos iguais estão apoiados sobre uma mesa. Cada cubo tem as faces numeradas por $0$, $1$, $3$, $4$, $5$, $9$, onde cada número aparece exatamente uma vez. Qual é a soma dos números das faces em contato com a mesa?
 >
@@ -174,12 +174,13 @@ level: OBM Nível 2
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1WulWejIkw5yT4gQQGGQZPtZEj3iC7MYz/view)
 
 
+
 <span class="atom-split" id="q04" data-atom="q04" data-title="Quesito 4" data-tags="topic_algebra,method_fattorizzazione,method_simmetria,skill_manipolazione_algebrica,skill_lettura_attenta"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Value of expression with squares of 20112011 and 20112003*
+*Qual é o valor da expressão $20112011^2 + 20112003^2 - 16 \times 20112007$?*
 
 > Qual é o valor da expressão $20112011^2 + 20112003^2 - 16 \times 20112007$?
 >
@@ -281,7 +282,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Perimeter of hexagon common to two overlapping equilateral triangles*
+*Dois triângulos equiláteros de perímetro $36$ cm cada são sobrepostos de modo que a região comum dos triângulos seja um hexágono com pares de lados paralelos, conforme a figura ao lado. Qual é o perímetro desse hexágono?*
 
 > Dois triângulos equiláteros de perímetro $36$ cm cada são sobrepostos de modo que a região comum dos triângulos seja um hexágono com pares de lados paralelos, conforme a figura ao lado. Qual é o perímetro desse hexágono?
 >
@@ -438,7 +439,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count positive numbers below 30 with exactly two divisors (primes)*
+*Quantos números inteiros positivos menores que $30$ têm exatamente quatro divisores positivos?*
 
 > Quantos números inteiros positivos menores que $30$ têm exatamente quatro divisores positivos?
 >
@@ -588,7 +589,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Units digit of product of integers below 2011 not multiples of 5*
+*Se multiplicarmos todos os inteiros positivos menores que $2011$ que não são múltiplos de $5$, qual será o algarismo das unidades do número obtido?*
 
 > Se multiplicarmos todos os inteiros positivos menores que $2011$ que não são múltiplos de $5$, qual será o algarismo das unidades do número obtido?
 >
@@ -898,7 +899,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum problems answered scoring +4/-1/0 for total 52 over 24*
+*Em um teste de múltipla escolha com $24$ problemas, cada um pode receber uma das seguintes pontuações: $4$ pontos se a resposta é correta, menos $1$ ponto se a resposta é incorreta e $0$ ponto se a resposta…*
 
 > Em um teste de múltipla escolha com $24$ problemas, cada um pode receber uma das seguintes pontuações: $4$ pontos se a resposta é correta, menos $1$ ponto se a resposta é incorreta e $0$ ponto se a resposta está em branco. Sabendo que um estudante recebeu exatamente $52$ pontos, qual o número máximo de respostas corretas que ele pode ter obtido?
 >
@@ -949,7 +950,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Max presses of broken sqrt (sqrt or /100) to first get below 2*
+*A calculadora de Esmeralda está quebrada: quando ela aperta o botão $\sqrt{\phantom{x}}$, a calculadora faz, ao acaso, uma das duas seguintes operações: tirar a raiz quadrada (como deveria fazer) ou dividir o…*
 
 > A calculadora de Esmeralda está quebrada: quando ela aperta o botão $\sqrt{\phantom{x}}$, a calculadora faz, ao acaso, uma das duas seguintes operações: tirar a raiz quadrada (como deveria fazer) ou dividir o número por $100$ (como não deveria fazer). Esmeralda digitou o número $201120112011$ na calculadora e começou a apertar o botão repetidamente. Quantas vezes, no máximo, Esmeralda aperta o botão até aparecer pela primeira vez um número menor que $2$?
 >
@@ -1127,7 +1128,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*First decimal digit of 1/5^12*
+*Qual é o primeiro dígito não nulo após a vírgula na representação decimal da fração $\dfrac{1}{5^{12}}$?*
 
 > Qual é o primeiro dígito não nulo após a vírgula na representação decimal da fração $\dfrac{1}{5^{12}}$?
 >
@@ -1178,7 +1179,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of ways to arrange 2011 bullets in equal rows leaving 2 over*
+*Esmeralda tem $2011$ balas e quer colocá-las em fileiras, cada fileira com a mesma quantidade de balas. Ela estabelece que tanto a quantidade de fileiras como a quantidade de balas em cada fileira devem ser…*
 
 > Esmeralda tem $2011$ balas e quer colocá-las em fileiras, cada fileira com a mesma quantidade de balas. Ela estabelece que tanto a quantidade de fileiras como a quantidade de balas em cada fileira devem ser maiores do que $32$. Ela sabe que não consegue fazer isso com $2011$ balas, pois $2011$ é primo, então faz isso com a maior quantidade de balas que puder usar e dá as balas que sobrarem para Jade. Quantas balas Jade ganhou?
 >
@@ -1229,7 +1230,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Length CQ where circle through B,A,D of parallelogram meets CD*
+*Uma circunferência passando pelos vértices $B$, $A$, $D$ do paralelogramo $ABCD$ encontra o segmento $CD$ em $Q$.*
 
 > Uma circunferência passando pelos vértices $B$, $A$, $D$ do paralelogramo $ABCD$ encontra o segmento $CD$ em $Q$. Sabendo que $m(B\hat{A}D) = 60^\circ$ e $AD = 10$, o tamanho do segmento $CQ$ é:
 >
@@ -1280,7 +1281,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum sum of six pairwise-adjacent sums on a hexagon labelled 1-6*
+*Rosa escreveu os números de $1$ a $6$ nos vértices do hexágono ao lado. Em seguida, para cada lado do hexágono, ela multiplicou os números escritos nas suas extremidades, obtendo seis números. Qual o valor…*
 
 > Rosa escreveu os números de $1$ a $6$ nos vértices do hexágono ao lado. Em seguida, para cada lado do hexágono, ela multiplicou os números escritos nas suas extremidades, obtendo seis números. Qual o valor mínimo da soma dos seis números obtidos?
 >

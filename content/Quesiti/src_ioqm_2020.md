@@ -347,12 +347,12 @@ level: IOQM
 
 *Conta le coppie (a,b) in X×X tali che x^2+ax+b e x^2+bx+a abbiano una radice reale comune*
 
-> Siano $X = \{-5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5\}$ e $S = \{(a, b) \in X \times X : x^2 + ax + b \text{ and } x^2 + bx + a \text{ have at least a common real zero}\}$. Quanti elementi ci sono in $S$?
+> Siano $X = \{-5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5\}$ e $S = \{(a, b) \in X \times X : x^2 + ax + b \text{ e } x^2 + bx + a \text{ hanno almeno uno zero reale in comune}\}$. Quanti elementi ci sono in $S$?
 
 
 **Topic:** [[topic_algebra|Algebra]]
-**Metodo:** [[method_casework|Casework]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
-**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_casework_accurato|Casework accurato]]
+**Metodo:** [[method_casework|Analisi per casi]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
+**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_casework_accurato|Analisi accurata per casi]]
 **Area:** [[Algebra e Analisi]]
 
 

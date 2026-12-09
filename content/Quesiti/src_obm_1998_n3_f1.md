@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Cross-reference to Problem 1 of Level 2 (statement not on these pages).*
+*Veja Problema 1 Nível 2.*
 
 > Veja Problema 1 Nível 2.
 
@@ -59,7 +59,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Cross-reference to Problem 2 of Level 2 (statement not on these pages).*
+*Veja Problema 2 do Nível 2.*
 
 > Veja Problema 2 do Nível 2.
 
@@ -103,7 +103,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Cross-reference to Problem 5 of Level 2 (statement not on these pages).*
+*Veja Problema 5 do Nível 2.*
 
 > Veja Problema 5 do Nível 2.
 
@@ -150,7 +150,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Cross-reference to Problem 6 of Level 2 (statement not on these pages).*
+*Veja Problema 6 do Nível 2.*
 
 > Veja Problema 6 do Nível 2.
 
@@ -194,7 +194,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Cross-reference to Problem 15 of Level 2 (statement not on these pages).*
+*Veja Problema 15 do Nível 2.*
 
 > Veja Problema 15 do Nível 2.
 
@@ -238,7 +238,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Compute the square root of the repeating decimal 0.4444...*
+*$\sqrt{0{,}4444\ldots} =$*
 
 > $\sqrt{0{,}4444\ldots} =$
 >
@@ -315,7 +315,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Cross-reference to Problem 8 of Level 2 (statement not on these pages).*
+*Veja Problema 8 do Nível 2.*
 
 > Veja Problema 8 do Nível 2.
 
@@ -510,7 +510,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Cross-reference to Problem 19 of Level 2 (statement not on these pages).*
+*Veja Problema 19 do Nível 2.*
 
 > Veja Problema 19 do Nível 2.
 
@@ -581,17 +581,17 @@ level: OBM Nível 3
 
 *Su una calcolatrice, il tasto A associa a x il valore 1/x e il tasto 2 raddoppia; partendo da 2, si digita la sequenza ABABAB...AB (998 pressioni di tasti). Determinare il numero risultante.*
 
-> Su una calcolatrice, il tasto $A$ trasforma il numero $x$ visualizzato in $\dfrac{1}{x}$, e il tasto $2$ moltiplica per $2$ il numero visualizzato. Se sul display compare il numero $2$ e digitiamo la sequenza ABABABAB...AB (per un totale di $998$ pressioni di tasti), il numero che apparirà sul display sarà uguale a:
+> Su una calcolatrice, il tasto $A$ trasforma il numero $x$ visualizzato in $\dfrac{1}{x}$, e il tasto $B$ moltiplica per $2$ il numero visualizzato. Se sul display compare il numero $2$ e digitiamo la sequenza ABABABAB...AB (per un totale di $998$ pressioni di tasti), il numero che apparirà sul display sarà uguale a:
 >
 > A) $1$
 >
-> B) $2^{498}$
+> B) $2^{-498}$
 >
-> C) $2^{500}$
+> C) $2^{-500}$
 >
 > D) $2^{499}$
 >
-> E) $2^{501}$
+> E) $2^{500}$
 
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_insiemi_funzioni|Insiemi e funzioni]]
@@ -605,17 +605,17 @@ level: OBM Nível 3
 
 *On a calculator, key A maps x to 1/x and key 2 doubles; starting from 2, the sequence ABABAB...AB (998 keystrokes) is typed. Find the resulting number.*
 
-> On a calculator, key $A$ transforms the number $x$ on the display into $\dfrac{1}{x}$ and key $2$ multiplies by $2$ the number on the display. If the number $2$ is on the display and we type the sequence ABABABAB...AB (total of $998$ keystrokes), the number that will appear on the display is equal to:
+> On a calculator, key $A$ transforms the number $x$ on the display into $\dfrac{1}{x}$ and key $B$ multiplies by $2$ the number on the display. If the number $2$ is on the display and we type the sequence ABABABAB...AB (total of $998$ keystrokes), the number that will appear on the display is equal to:
 > 
 > A) $1$
 > 
-> B) $2^{498}$
+> B) $2^{-498}$
 > 
-> C) $2^{500}$
+> C) $2^{-500}$
 > 
 > D) $2^{499}$
 > 
-> E) $2^{501}$
+> E) $2^{500}$
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_insiemi_funzioni|Sets and functions]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_invarianti|Invarianti]]
@@ -631,7 +631,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*An integer n is 'good' when 4n+1 is a multiple of 5. Count the good numbers between 500 and 1000.*
+*Quantos números bons há entre $500$ e $1.000$?*
 
 > Um número inteiro $n$ é bom quando $4n + 1$ é um múltiplo de $5$. Quantos números bons há entre $500$ e $1.000$?
 >
@@ -785,7 +785,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*If x men make x bundles in x seconds, how many seconds do y men take to make y bundles?*
+*Se $x$ homens fazem $x$ embrulhos em $x$ segundos, em quantos segundos $y$ homens farão $y$ embrulhos?*
 
 > Se $x$ homens fazem $x$ embrulhos em $x$ segundos, em quantos segundos $y$ homens farão $y$ embrulhos?
 >
@@ -883,9 +883,9 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*The price of a pizza is proportional to its area; a pizza with a diameter of 20 cm costs R$ 3.60. Determine the price of a pizza with a diameter of 30 cm.*
+*Prezzo di una pizza di 30 cm se una di 20 cm costa R$ 3,60 e il prezzo è proporzionale all'area*
 
-> Entri in un ristorante per mangiare la pizza e ti aspetti di pagare un importo proporzionale alla quantità di cibo ordinata. Se una pizza di diametro $20\,\text{cm}$ costa R\$ $3{,}60$, how much should you expect to pay for another one of the same flavor with $30\,\text{cm}$ di diametro?
+> Entri in un ristorante per mangiare la pizza e ti aspetti di pagare un importo proporzionale alla quantità di cibo ordinata. Se una pizza di diametro $20\,\text{cm}$ costa R\$ $3{,}60$, quanto ti aspetti di pagare per un'altra dello stesso gusto con $30\,\text{cm}$ di diametro?
 >
 > A) R\$ $5{,}40$
 >
@@ -933,7 +933,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Function f assigns to each real x the smaller element of {x+1, (15-x)/2}. Find the maximum value of f(x).*
+*O valor máximo de $f(x)$ é:*
 
 > A função $f$ associa a cada real $x$ o menor elemento do conjunto $\left\{x+1,\ \dfrac{15-x}{2}\right\}$. O valor máximo de $f(x)$ é:
 >
@@ -1497,7 +1497,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Cross-reference to Problem 17 of Level 2 (statement not on these pages).*
+*Veja Problema 17 do Nível 2.*
 
 > Veja Problema 17 do Nível 2.
 
@@ -1541,7 +1541,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find the sum of the real roots of x^3 + 3x^2 + 3x - 1 = 0.*
+*A soma das raízes reais de $x^3 + 3x^2 + 3x - 1 = 0$ é:*
 
 > A soma das raízes reais de $x^3 + 3x^2 + 3x - 1 = 0$ é:
 >

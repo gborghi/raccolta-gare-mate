@@ -56,7 +56,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Prove three lines through midpoints and reflected touch-points concurrent*
+*Concorrenza delle rette dai punti medi ai riflessi dei punti di tangenza*
 
 > È dato un triangolo non isoscele $A_1A_2A_3$ con lati $a_1, a_2, a_3$ (dove $a_i$ è il lato opposto ad $A_i$). Per ogni $i = 1, 2, 3$, $M_i$ è il punto medio del lato $a_i$ e $T_i$ è il punto in cui il cerchio inscritto tocca il lato $a_i$. Si denoti con $S_i$ la riflessione di $T_i$ rispetto alla bisettrice interna dell'angolo $A_i$. Dimostrare che le rette $M_1S_1$, $M_2S_2$ e $M_3S_3$ sono concorrenti.
 
@@ -131,7 +131,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Cubic Diophantine equation has at least three integer solutions*
+*Se l'equazione cubica ha una soluzione intera, ne ha almeno tre; nessuna per 2891*
 
 > Dimostrare che se $n$ è un intero positivo tale che l'equazione
 > $$x^3 - 3xy^2 + y^3 = n$$
@@ -207,7 +207,7 @@ level: IMO
 <div class="qlang-switch" data-default="it"></div>
 
 
-*Path covering square boundary has two close far-apart points*
+*Un cammino vicino a tutto il bordo del quadrato ha due punti vicini e lontani lungo il cammino*
 
 > Sia $S$ un quadrato di lato $100$, e sia $L$ un percorso all'interno di $S$ che non si interseca e che è composto da segmenti $A_0A_1, A_1A_2, \ldots, A_{n-1}A_n$ con $A_0 \neq A_n$. Si supponga che per ogni punto $P$ del bordo di $S$ esista un punto di $L$ a distanza da $P$ non maggiore di $\tfrac{1}{2}$. Dimostrare che esistono due punti $X$ e $Y$ su $L$ tali che la distanza tra $X$ e $Y$ non è maggiore di $1$, e la lunghezza della parte di $L$ compresa tra $X$ e $Y$ non è minore di $198$.
 

@@ -6,8 +6,6 @@ family: archimede
 year: '2024'
 level: biennio
 ---
-**Data della gara:** 28 novembre 2024
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2024_biennio"></div>
 
 
@@ -84,10 +82,10 @@ level: biennio
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Digits needed to write 100^200+738*
+*Digits needed to write 100^{200}+7^{38}*
 
 > Carlo, with great patience, is writing out in full the number
-> 100200 + 738.
+> $100^{200}$ + $7^{38}$.
 > How many digits will he have to write in total?
 >
 > - **(A)** 2000

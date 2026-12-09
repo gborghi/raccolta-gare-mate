@@ -6,8 +6,6 @@ family: archimede
 year: '2007'
 level: 2 livello
 ---
-**Data della gara:** 21 febbraio 2007
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2007_2livello"></div>
 
 
@@ -742,6 +740,7 @@ level: 2 livello
 **Metodo:** [[method_backward|Working backwards]], [[method_casework|Case analysis]]
 **Abilita:** [[skill_casework_accurato|Careful casework]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+
 
 
 <span class="atom-split" id="q17" data-atom="q17" data-title="Quesito 17" data-tags="topic_aritmetica,method_fattorizzazione,method_casework,skill_casework_accurato,skill_manipolazione_algebrica"></span>

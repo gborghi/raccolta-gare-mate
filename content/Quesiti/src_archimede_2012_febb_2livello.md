@@ -6,8 +6,6 @@ family: archimede
 year: '2012'
 level: 2 livello
 ---
-**Data della gara:** 8 febbraio 2012
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2012_febb_2livello"></div>
 
 
@@ -46,7 +44,7 @@ level: 2 livello
 > a − b = 2. What is the value of a^3
 > b^3 ?
 >
-> - **(A)** −27
+> - **(A)** −$2^7$
 > - **(B)** −8
 > - **(C)** 1
 > - **(D)** 8
@@ -444,8 +442,8 @@ level: 2 livello
 
 > How many pairs of positive integers (m, n) are there such that the fraction m/n is in lowest terms and strictly less than 1, and such that the product mn is equal to 1 · 2 · 3 · · · 24 · 25 (that is, the product of the first 25 positive integers)?
 >
-> - **(A)** 27
-> - **(B)** 28 −1
+> - **(A)** $2^7$
+> - **(B)** $2^8$ −1
 > - **(C)** $2^8$
 > - **(D)** $2^9$ −1
 > - **(E)** $2^9$.

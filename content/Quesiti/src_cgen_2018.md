@@ -15,7 +15,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Bernstein polynomials (properties, recurrence, partition of unity, probabilistic sums) and the geometric study of degree 0/1/2 Bezier curves.*
+*Polynômes de Bernstein (propriétés, récurrence, partition de l’unité, sommes probabilistes) et étude géométrique des courbes de Bézier de degré 0, 1 et 2.*
 
 > Problème 1 : Approximations de courbes
 >

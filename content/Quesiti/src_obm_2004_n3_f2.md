@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count integer values of a sum expression given root constraints*
+*Quantos valores inteiros distintos a soma $$S = \sum_{k=1}^{1002} x_{2k-1}\,x_{2k} = x_1 x_2 + x_3 x_4 + x_5 x_6 + \cdots + x_{2003}\, x_{2004}$$ pode assumir?*
 
 > Cada um dos números $x_1, x_2, \ldots, x_{2004}$ pode ser igual a $\sqrt{2}-1$ ou a $\sqrt{2}+1$. Quantos valores inteiros distintos a soma
 > $$S = \sum_{k=1}^{1002} x_{2k-1}\,x_{2k} = x_1 x_2 + x_3 x_4 + x_5 x_6 + \cdots + x_{2003}\, x_{2004}$$
@@ -111,7 +111,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count distinct soccer teams formed across a school year*
+*Quantos times diferentes foram formados ao longo do ano?*
 
 > Os doze alunos de uma turma de olimpíada saíam para jogar futebol todos os dias após a aula de matemática, formando dois times de 6 jogadores cada e jogando entre si. A cada dia eles formavam dois times diferentes dos times formados em dias anteriores. Ao final do ano, eles verificaram que cada 5 alunos haviam jogado juntos num mesmo time exatamente uma vez. Quantos times diferentes foram formados ao longo do ano?
 
@@ -156,7 +156,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all natural number solutions to an exponential Diophantine equation*
+*Determine todas as soluções da equação $$n \cdot 2^{n-1} + 1 = m^2$$ com $n$ e $m$ naturais.*
 
 > Determine todas as soluções da equação
 > $$n \cdot 2^{n-1} + 1 = m^2$$
@@ -252,7 +252,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Determine os ângulos do triângulo, dada a condição de colinearidade do ortocentro, do incentro e do circuncentro.*
+*Sejam $H$, $I$ e $O$ o ortocentro, o incentro e o circuncentro do triângulo $ABC$, respectivamente.*
 
 > Sejam $H$, $I$ e $O$ o ortocentro, o incentro e o circuncentro do triângulo $ABC$, respectivamente. A reta $CI$ corta o circuncírculo de $ABC$ no ponto $L$, distinto de $C$. Sabe-se que $AB = IL$ e $AH = OH$. Determine os ângulos do triângulo $ABC$.
 

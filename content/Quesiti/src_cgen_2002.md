@@ -15,7 +15,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Premiere partie: characterizations of a pseudo-rectangle triangle and complex-plane loci.*
+*Première partie : caractérisations d’un triangle pseudo-rectangle et lieux dans le plan complexe.*
 
 > Dans tout le problème, un triangle $ABC$ est la figure déterminée par les trois points $A$, $B$, $C$ supposés non alignés. Conformément à la tradition, les longueurs de ses côtés seront notées $a = BC$, $b = CA$ et $c = AB$, et $\widehat{A}$, $\widehat{B}$ et $\widehat{C}$ sont les mesures en radians, comprises entre $0$ et $\pi$, de ses angles.
 >
@@ -119,7 +119,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Deuxieme partie: equivalent conditions for a pseudo-rectangle triangle, rational/integer side triples, and related Diophantine equations.*
+*Deuxième partie : conditions équivalentes pour un triangle pseudo-rectangle, triplets de côtés rationnels ou entiers, et équations diophantiennes liées.*
 
 > ## 2 Deuxième partie
 >

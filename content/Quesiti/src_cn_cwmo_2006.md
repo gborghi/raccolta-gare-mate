@@ -170,9 +170,9 @@ level: China Western Mathematical Olympiad
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Se n è la somma dei quadrati di due numeri positivi appartenenti a una terna pitagorica consecutiva, allora anche n^2 lo è*
+*Se n-1, n e n+1 sono somme di due quadrati positivi, anche n^2 lo è*
 
-> Sia $S = \{n \mid n-1,\, n,\, n+1 \text{ all can be expressed as the sum of the squares of two positive integers}\}$. Dimostrare che, se $n \in S$, allora $n^2 \in S$.
+> Sia $S = \{n \mid n-1,\, n,\, n+1 \text{ si possono scrivere tutti come somma dei quadrati di due interi positivi}\}$. Dimostrare che, se $n \in S$, allora $n^2 \in S$.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_congruenze|Congruenze]], [[method_fattorizzazione|Fattorizzazione]]

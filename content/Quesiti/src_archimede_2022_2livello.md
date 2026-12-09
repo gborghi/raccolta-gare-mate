@@ -234,7 +234,7 @@ level: 2 livello
 > - **(A)** 69
 > - **(B)** 72
 > - **(C)** 105
-> - **(D)** 27
+> - **(D)** $2^7$
 > - **(E)** none of the above.
 
 
@@ -470,9 +470,9 @@ level: 2 livello
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Number of powers of 2 from 1 to 2100 that start with 1*
+*Number of powers of 2 from 1 to $2^{100}$ that start with 1*
 
-> Maddalena writes on a sheet all the powers of 2 from 1 to 2100 (endpoints included). How many of the numbers she has written start with 1?
+> Maddalena writes on a sheet all the powers of 2 from 1 to $2^{100}$ (endpoints included). How many of the numbers she has written start with 1?
 >
 > - **(A)** 28 or fewer
 > - **(B)** 29

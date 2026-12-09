@@ -66,7 +66,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Isosceles triangle; angle PCQ in terms of x*
+*Triangle isocèle en A, AB<BC, points P et Q : mesure de l'angle PCQ en fonction de x*
 
 > Soit $ABC$ un triangle isocèle en $A$ tel que $AB < BC$. Soit $P$ le point de la droite $(BC)$ situé en dehors du segment $[BC]$ tel que $BP = BA$. Soit $Q$ le point de $(AP)$ différent de $A$ tel que $CQ = CA$. Si $\widehat{QPC} = x$, déterminer la mesure de l'angle $\widehat{PCQ}$ en fonction de $x$.
 
@@ -108,7 +108,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Five integers on board; any triple product divisible by 10*
+*Cinq entiers distincts au tableau : tout produit de trois est divisible par 10 ; montrer que l'un des cinq l'est*
 
 > Au tableau, Aline a écrit cinq entiers distincts qui vérifient la propriété suivante : quel que soit le choix de trois entiers distincts parmi ceux qui sont écrits, le produit des trois nombres choisis est divisible par $10$. Montrer que l'un des cinq entiers écrits au tableau est divisible par $10$.
 
@@ -328,7 +328,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Compute a nested radical expression*
+*Calculer la racine emboîtée 7+sqrt(1+sqrt(7+⋯+sqrt(3+sqrt(1))))*
 
 > Calculer
 > $$\sqrt{7 + \sqrt{1 + \sqrt{7 + \sqrt{1 + \sqrt{7 + \sqrt{1 + \sqrt{7 + \sqrt{3 + \sqrt{1}}}}}}}}}$$
@@ -421,7 +421,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Ten integers on board; any triple product divisible by 10*
+*Cinq entiers distincts au tableau : tout produit de trois est divisible par 10 ; montrer que l'un des cinq l'est*
 
 > Au tableau, Aline a écrit cinq entiers distincts qui vérifient la propriété suivante : quel que soit le choix de trois entiers distincts parmi ceux qui sont écrits, le produit des trois nombres choisis est divisible par 10. Montrer que l’un des cinq entiers écrits au tableau est divisible par 10.
 
@@ -435,9 +435,9 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Dici numeri interi a bordo; qualsiasi prodotto a triplice divisibile per 10*
+*Cinque interi distinti sulla lavagna: ogni prodotto di tre è divisibile per 10; dimostrare che uno dei cinque lo è*
 
-> Su una lavagna, Aline ha scritto dieci numeri interi distinti che verificano la seguente proprietà: qualunque sia la scelta di tre numeri interi distinti tra quelli scritti, il prodotto dei tre numeri scelti è divisibile per 10. Mostrare che uno dei dieci numeri interi scritti sulla tavola è divisibile per 10.
+> Sulla lavagna Aline ha scritto cinque interi distinti con la proprietà seguente: qualunque siano i tre interi distinti scelti tra quelli scritti, il prodotto dei tre numeri scelti è divisibile per 10. Dimostrare che uno dei cinque interi scritti sulla lavagna è divisibile per 10.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica, giochi, strategie]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_cassetti|Principio dei cassetti]], [[method_congruenze|Aritmetica modulare / congruenze]]
@@ -448,9 +448,9 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Ten integers on board; any triple product divisible by 10*
+*Five distinct integers on a board: every product of three is divisible by 10; show that one of the five is*
 
-> At a board, Aline has written ten distinct integers verifying the following property: whatever the choice of three distinct integers among those written, the product of the three numbers chosen is divisible by 10. Show that one of the ten integers written on the board is divisible by 10.
+> On a board, Aline has written five distinct integers with the following property: whatever three distinct integers one chooses among those written, the product of the three chosen numbers is divisible by 10. Show that one of the five integers written on the board is divisible by 10.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_cassetti|Pigeonhole principle]], [[method_congruenze|Modular arithmetic / congruences]]
@@ -465,7 +465,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Integers 1–31 on circle; counting neighbors; number opposite 11*
+*Entiers de 1 à 20 sur un cercle : A(k)=B(k) pour tout k en comptant les inférieurs parmi les 9 suivants ; nombre diamétralement opposé à 11*
 
 > Les entiers $1, 2, \ldots, 20$ ont été arrangés autour d’un cercle, dans un certain ordre. Pour chacun de ces entiers $k$, Matthieu compte combien il y a d’entiers inférieurs à $k$ parmi les 9 entiers qui suivent $k$ lorsqu’on parcourt le cercle dans le sens des aiguilles d’une montre ; il en compte $A(k)$. Il compte aussi combien il y a d’entiers inférieurs à $k$ parmi les 9 entiers qui suivent $k$ lorsqu’on parcourt le cercle dans le sens inverse des aiguilles d’une montre ; il en compte $B(k)$. Matthieu note alors que $A(k) = B(k)$ pour tout $k$. Quel est le nombre diamétralement opposé à 11 sur le cercle ?
 
@@ -478,8 +478,8 @@ level: Coupe Animath Automne
 
 <div class="qlang-split" data-lang="it"></div>
 
-*Gli interi da 1 a 31 disposti su una circonferenza: contare i vicini e determinare il numero opposto a 11.*
-> I numeri interi $1, 2, \ldots, 31$ sono disposti attorno a un cerchio in un certo ordine. Per ciascuno dei 31 numeri interi $k$, Matthieu conta: - $a$: il numero di numeri interi tra i 9 che seguono $k$ in senso orario e sono inferiori a $k$; - $b$: il numero di numeri interi tra i 9 che seguono $k$ in senso controorario e sono inferiori a $k$; e calcola $A(k)$ e $B(k)$. Matthieu osserva che $A(k) = B(k)$ per tutti $k$. Qual è il numero diametralmente opposto a 11 sul cerchio?
+*Interi da 1 a 20 su un cerchio; A(k)=B(k) per ogni k contando i minori fra i 9 successivi; numero opposto a 11*
+> Gli interi $1, 2, \ldots, 20$ sono stati disposti intorno a un cerchio, in un certo ordine. Per ciascuno di questi interi $k$, Matthieu conta quanti interi minori di $k$ ci sono fra i 9 interi che seguono $k$ percorrendo il cerchio in senso orario; ne conta $A(k)$. Conta anche quanti interi minori di $k$ ci sono fra i 9 interi che seguono $k$ percorrendo il cerchio in senso antiorario; ne conta $B(k)$. Matthieu osserva allora che $A(k) = B(k)$ per ogni $k$. Qual è il numero diametralmente opposto a 11 sul cerchio?
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_invarianti|Invarianti / monovarianti]], [[method_doppio_conteggio|Doppio conteggio]], [[method_simmetria|Sfruttamento della simmetria]]
@@ -490,12 +490,9 @@ level: Coupe Animath Automne
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Integers 1–31 on circle; counting neighbors; number opposite 11*
+*Integers 1 to 20 around a circle; A(k)=B(k) for every k when counting smaller integers among the next 9; number opposite 11*
 
-> The integers $1, 2, \ldots, 31$ are arranged around a circle in some order. For each of the 31 integers $k$, Matthieu counts:
-> - $a$: the number of integers among the 9 that follow $k$ clockwise and are less than $k$;
-> - $b$: the number of integers among the 9 that follow $k$ counterclockwise and are less than $k$;
-> and computes $A(k)$ and $B(k)$. Matthieu notes that $A(k) = B(k)$ for all $k$. What is the number diametrically opposite to 11 on the circle?
+> The integers $1, 2, \ldots, 20$ have been arranged around a circle, in some order. For each of these integers $k$, Matthieu counts how many integers less than $k$ there are among the 9 integers that follow $k$ when one goes around the circle clockwise; he counts $A(k)$ of them. He also counts how many integers less than $k$ there are among the 9 integers that follow $k$ when one goes around the circle anticlockwise; he counts $B(k)$ of them. Matthieu then notes that $A(k) = B(k)$ for every $k$. What is the number diametrically opposite 11 on the circle?
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_invarianti|Invarianti]], [[method_doppio_conteggio|Doppio conteggio]], [[method_simmetria|Simmetria]]
@@ -554,7 +551,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Trapezoid ABCD; midpoints E, F; parallel through E meets CD; right angle and ratio*
+*Quadrilatère AD=BC, AB parallèle à CD, AB>CD : le triangle CGA est rectangle en G, et le rapport EG/CF en fonction de a et b*
 
 > Soit $ABCD$ un quadrilatère tel que $AD = BC$, $(AB)$ et $(CD)$ sont parallèles, et $AB > CD$. Soit $E$ le milieu de $[AC]$ et $F$ le point d’intersection des diagonales $(AC)$ et $(BD)$. La parallèle à la droite $(BD)$ passant par $E$ coupe la droite $(CD)$ au point $G$.
 >
@@ -610,7 +607,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Positive reals summing to 1; inequality involving sum of |xi-yi| and min ratios*
+*Réels strictement positifs de somme 1 : inégalité entre la somme des |xi−yi| et les minimums des rapports*
 
 > Soit $n$ un entier strictement positif et $x_1, \ldots, x_n$, $y_1, \ldots, y_n$ des réels strictement positifs tels que $x_1 + \ldots + x_n = y_1 + \ldots + y_n = 1$. Montrer que
 > $$|x_1 - y_1| + \ldots + |x_n - y_n| \leqslant 2 - \min_{1 \leqslant i \leqslant n} \frac{x_i}{y_i} - \min_{1 \leqslant i \leqslant n} \frac{y_i}{x_i}$$

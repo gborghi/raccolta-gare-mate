@@ -112,7 +112,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*If (AB)^k = A^k B^k for three consecutive integers then AB=BA*
+*Sejam $A$ e $B$ matrizes reais $n \times n$ inversíveis.*
 
 > Sejam $A$ e $B$ matrizes reais $n \times n$ inversíveis. Mostre que se vale a condição $(AB)^k = A^k B^k$ para três valores inteiros consecutivos de $k$ então $AB = BA$.
 
@@ -157,7 +157,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find a>0 such that limit of f(n) - pi^2/6 + a/n exists; compute the limit*
+*Prove que existe um número real $a > 0$ tal que existe o limite: $$\lim_{n \to \infty} \left( f(n) - \frac{\pi^2}{6} + \frac{a}{n} \right) \cdot n^2.$$ Calcule $a$ e…*
 
 > Sabemos que $\displaystyle\sum_{k>0} \frac{1}{k^2} = 1 + \frac{1}{2^2} + \frac{1}{3^2} + \cdots = \frac{\pi^2}{6}$. Defina $f(n) = \displaystyle\sum_{0<k\le n} \frac{1}{k^2} = 1 + \frac{1}{2^2} + \cdots + \frac{1}{n^2}$. Prove que existe um número real $a > 0$ tal que existe o limite:
 > $$\lim_{n \to \infty} \left( f(n) - \frac{\pi^2}{6} + \frac{a}{n} \right) \cdot n^2.$$
@@ -173,9 +173,11 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Trovare un a>0 tale che esista il limite di f(n) - pi^2/6 + a/n; calcola il limite*
+*Dimostrare che il limite con il fattore n^2 esiste, e calcolare a e il limite*
 
-> We know that $\displaystyle\sum_{k=1}^{\infty} \frac{1}{k^2} = 1 + \frac{1}{2^2} + \frac{1}{3^2} + \cdots = \frac{\pi^2}{6}$. Define $f(n) = \displaystyle\sum_{k=1}^{n} \frac{1}{k^2} = 1 + \frac{1}{2^2} + \cdots + \frac{1}{n^2}$. Dimostrare che there exists a real number $a > 0$ tale che the limit $$\lim_{n \to \infty} \left( f(n) - \frac{\pi^2}{6} + \frac{a}{n} \right)$$ exists. Find $a$ and this limit.
+> Sappiamo che $\displaystyle\sum_{k>0} \frac{1}{k^2} = 1 + \frac{1}{2^2} + \frac{1}{3^2} + \cdots = \frac{\pi^2}{6}$. Si definisca $f(n) = \displaystyle\sum_{0<k\le n} \frac{1}{k^2} = 1 + \frac{1}{2^2} + \cdots + \frac{1}{n^2}$. Dimostrare che esiste un numero reale $a > 0$ tale che esiste il limite:
+> $$\lim_{n \to \infty} \left( f(n) - \frac{\pi^2}{6} + \frac{a}{n} \right) \cdot n^2.$$
+> Calcolare $a$ e questo limite.
 
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_insiemi_funzioni|Insiemi e funzioni]], [[topic_disuguaglianze|Disuguaglianze]]
@@ -187,9 +189,11 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find a>0 such that limit of f(n) - pi^2/6 + a/n exists; compute the limit*
+*Prove the limit with the factor n^2 exists, and calculate a and the limit*
 
-> We know that $\displaystyle\sum_{k=1}^{\infty} \frac{1}{k^2} = 1 + \frac{1}{2^2} + \frac{1}{3^2} + \cdots = \frac{\pi^2}{6}$. Define $f(n) = \displaystyle\sum_{k=1}^{n} \frac{1}{k^2} = 1 + \frac{1}{2^2} + \cdots + \frac{1}{n^2}$. Prove that there exists a real number $a > 0$ such that the limit $$\lim_{n \to \infty} \left( f(n) - \frac{\pi^2}{6} + \frac{a}{n} \right)$$ exists. Find $a$ and this limit.
+> We know that $\displaystyle\sum_{k>0} \frac{1}{k^2} = 1 + \frac{1}{2^2} + \frac{1}{3^2} + \cdots = \frac{\pi^2}{6}$. Define $f(n) = \displaystyle\sum_{0<k\le n} \frac{1}{k^2} = 1 + \frac{1}{2^2} + \cdots + \frac{1}{n^2}$. Prove that there exists a real number $a > 0$ such that the following limit exists:
+> $$\lim_{n \to \infty} \left( f(n) - \frac{\pi^2}{6} + \frac{a}{n} \right) \cdot n^2.$$
+> Calculate $a$ and this limit.
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_insiemi_funzioni|Insiemi e funzioni]], [[topic_disuguaglianze|Inequalities]]
 **Metodo:** [[method_telescoping|Telescoping]], [[method_disuguaglianze|Disuguaglianze]]
@@ -204,7 +208,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Polynomial (1/n)((X+a)^n - X^n - a) has integer coefficients iff n is prime*
+*Sejam $a$ e $n$ inteiros, $n > 1$, $\operatorname{mdc}(a, n) = 1$.*
 
 > Sejam $a$ e $n$ inteiros, $n > 1$, $\operatorname{mdc}(a, n) = 1$. Prove que o polinômio $\dfrac{1}{n}\bigl((X + a)^n - X^n - a\bigr)$ tem todos os coeficientes inteiros se e somente se $n$ é primo.
 
@@ -263,9 +267,9 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Limiti che coinvolgono log log di una successione ricorsiva a_{n+1}=a_n^2-2*
+*Dimostrare il limite di log log a_n e calcolare il limite della differenza*
 
-> Define $a_1 = 3$ and $a_{n+1} = a_n^2 - 2$. Dimostrare che $$\lim_{n \to \infty} \frac{\log \log a_n}{n} = \log 2$$ and calculate $\displaystyle\lim_{n \to \infty} (\log \log a_n - n \log 2)$. (All logarithms are in base $e$.)
+> Si definisca $a_1 = 3$, $a_{n+1} = a_n^2 - 2$. Dimostrare che $\displaystyle\lim_{n \to \infty} \frac{\log \log a_n}{n} = \log 2$ e calcolare $\displaystyle\lim_{n \to \infty} (\log \log a_n - n \log 2)$. (I logaritmi sono tutti in base $e$).
 
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_insiemi_funzioni|Insiemi e funzioni]], [[topic_funzionali|Equazioni funzionali / successioni]]
@@ -277,9 +281,9 @@ level: OBM Nível Universitário
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Limits involving log log of a recursive sequence a_{n+1}=a_n^2-2*
+*Prove the limit of log log a_n and calculate the limit of the difference*
 
-> Define $a_1 = 3$ and $a_{n+1} = a_n^2 - 2$. Prove that $$\lim_{n \to \infty} \frac{\log \log a_n}{n} = \log 2$$ and calculate $\displaystyle\lim_{n \to \infty} (\log \log a_n - n \log 2)$. (All logarithms are in base $e$.)
+> Define $a_1 = 3$, $a_{n+1} = a_n^2 - 2$. Prove that $\displaystyle\lim_{n \to \infty} \frac{\log \log a_n}{n} = \log 2$ and calculate $\displaystyle\lim_{n \to \infty} (\log \log a_n - n \log 2)$. (All logarithms are in base $e$.)
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_insiemi_funzioni|Insiemi e funzioni]], [[topic_funzionali|Functional equations / sequences]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]]

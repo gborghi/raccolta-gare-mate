@@ -187,7 +187,7 @@ level: JMO Honsen
 
 > Sia $ABC$ un triangolo acutangolo non isoscele. Ci sono tre punti distinti $A_1$, $B_1$, $C_1$ nell'interno del triangolo $ABC$ che soddisfano
 >
-> $$AB_1 : CB_1 = AB : CB \quad \text{and} \quad AC_1 : BC_1 = AC : BC.$$
+> $$AB_1 : CB_1 = AB : CB \quad \text{e} \quad AC_1 : BC_1 = AC : BC.$$
 >
 > Sia $A_2$ il simmetrico di $A_1$ rispetto alla retta $BC$, sia $B_2$ il simmetrico di $B_1$ rispetto alla retta $AC$, e sia $C_2$ il simmetrico di $C_1$ rispetto alla retta $AB$. Valgono tutte le condizioni seguenti:
 > \begin{itemize}

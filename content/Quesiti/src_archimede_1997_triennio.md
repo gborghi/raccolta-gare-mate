@@ -91,8 +91,8 @@ level: triennio
 
 > On the blackboard is written the number 1. The only allowed move is to erase the number written on the blackboard and replace it with either its double or its square. What is the largest number that can be obtained in 8 moves?
 >
-> - **(A)** 28
-> - **(B)** 47
+> - **(A)** $2^8$
+> - **(B)** $4^7$
 > - **(C)** $8^8$
 > - **(D)** $2^{64}$
 > - **(E)** $2^{128}$.

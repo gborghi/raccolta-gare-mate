@@ -233,7 +233,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Triples (a,b,c) of positive integers with a|bc+1, b|ca+1, c|ab+1 (miranhas); determine all of them*
+*Uma tripla de inteiros positivos $(a, b, c)$ é chamada miranha se $\bullet$ $a$ divide $bc + 1$; $\bullet$ $b$ divide $ca + 1$; $\bullet$ $c$ divide $ab + 1$.*
 
 > Uma tripla de inteiros positivos $(a, b, c)$ é chamada miranha se
 >

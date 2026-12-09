@@ -19,6 +19,9 @@ const LABEL: Record<string, string> = {
   it: "Italiano", en: "English", es: "Español", pt: "Português", de: "Deutsch", fr: "Français",
   ja: "日本語", zh: "中文", pl: "Polski",
 }
+const ORIGIN: Record<string, string> = {
+  it: "originale", en: "original", fr: "originale", pt: "original", es: "original", de: "Original",
+}
 const STORE_KEY = "qlang"
 const PROTECTED = ".atom-reader, .ar-shell, .ar-pane"
 
@@ -82,17 +85,27 @@ function setupQlang() {
       b.type = "button"
       b.dataset.lang = l
       b.className = "qlang-btn"
-      b.title = LABEL[l] || l
+      const name = LABEL[l] || l
+      const originWord = ORIGIN[l] || "originale"
+      b.title = l === defaultLang ? `${name}, lingua originale` : name
+      b.setAttribute("aria-label", b.title)
       const iso = ISO[l]
       if (iso) {
         const img = document.createElement("img")
         img.className = "qlang-flag"
         img.src = `${bp}/static/flags/${iso}.svg`
-        img.alt = LABEL[l] || l
+        img.alt = name
         img.loading = "lazy"
         b.appendChild(img)
       } else {
         b.textContent = l.toUpperCase()
+      }
+      if (l === defaultLang) {
+        b.classList.add("qlang-origin")
+        const cap = document.createElement("span")
+        cap.className = "qlang-origin-label"
+        cap.textContent = originWord
+        b.appendChild(cap)
       }
       b.addEventListener("click", () => { saveStored(l); apply(l) })
       sw.appendChild(b)

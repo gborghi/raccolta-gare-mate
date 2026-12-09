@@ -60,7 +60,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Safe prime q=2p+1; prove q has a multiple with digit sum ≤3*
+*Primo q = 2p+1: existe um múltiplo de q cuja soma dos algarismos é no máximo 3*
 
 > Considere um primo $q$ da forma $2p + 1$, sendo $p > 0$ um primo. Prove que existe um múltiplo de $q$ cuja soma dos algarismos na base decimal é menor ou igual a $3$.
 
@@ -250,7 +250,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all values of cyclic sum x_i/(x_{i-1}+x_i+x_{i+1}) for positive reals, n>3 fixed*
+*Seja $n > 3$ um inteiro fixado e $x_1, x_2, \ldots, x_n$ reais positivos.*
 
 > Seja $n > 3$ um inteiro fixado e $x_1, x_2, \ldots, x_n$ reais positivos. Encontre, em função de $n$, todos os possíveis valores reais de
 > $$\frac{x_1}{x_n + x_1 + x_2} + \frac{x_2}{x_1 + x_2 + x_3} + \frac{x_3}{x_2 + x_3 + x_4} + \cdots + \frac{x_{n-1}}{x_{n-2} + x_{n-1} + x_n} + \frac{x_n}{x_{n-1} + x_n + x_1}.$$

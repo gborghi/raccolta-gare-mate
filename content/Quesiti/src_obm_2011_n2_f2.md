@@ -301,7 +301,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Positive reals a(b+c)=152, b(c+a)=162, c(a+b)=170; find abc*
+*Sejam $a$, $b$ e $c$ números reais positivos tais que $a(b + c) = 152$, $b(c + a) = 162$ e $c(a + b) = 170$.*
 
 > Sejam $a$, $b$ e $c$ números reais positivos tais que $a(b + c) = 152$, $b(c + a) = 162$ e $c(a + b) = 170$. Determine o valor de $abc$.
 

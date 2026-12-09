@@ -86,7 +86,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Translation: rewrite ambiguous media sentences in plain terms*
+*Traduire deux phrases de médias lues telles quelles : la première avec le moins de négations possible, la seconde en deux ou trois phrases plus claires*
 
 > **2. Traduction.** Exprimer ce que signifient les phrases suivantes (lues pratiquement telles quelles dans des médias !) :
 >
@@ -103,15 +103,13 @@ level: Olympiades Première
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Riscrivi le frasi ambigue dei media in termini semplici*
+*Dire che cosa significano due frasi di giornale lette così come stanno: la prima con meno negazioni possibile, la seconda in due o tre frasi più chiare*
 
-> **Esercizio 1 - Per tutti i candidati**
+> **2. Traduzione.** Esprimere che cosa significano le frasi seguenti (lette praticamente così come stanno nei media!):
 >
-> **2. Traduzione.** Esprimi in termini semplici il significato delle seguenti frasi (leggile in senso figurato, come fanno di solito le persone nei media!):
+> **a.** « È innegabile che Beethoven non sarebbe stato il grande compositore che è stato se non fosse stato sordo », usando il minor numero possibile di negazioni.
 >
-> **(a)** È innegabile che Beethoven non sarebbe stato il grande compositore che fu se non fosse stato sordo.
->
-> **(b)** "Il comune respinge la richiesta di cancellazione presentata dall'associazione *Organisons le premier Championnat de vitesse d'escargots* ('Organizziamo il primo campionato di corse delle lumache'), invocando il decreto comunale che vieta tale rimozione" - sostituisci queste due o tre frasi con espressioni semplici e chiare che dimostrino di aver capito.
+> **b.** « Il municipio respinge la domanda di annullamento depositata dall'associazione Organizziamo il primo campionato di velocità delle lumache! del decreto municipale che ne vieta la raccolta », sostituendola con due o tre frasi più semplici e più chiare che mostrino di averla capita.
 
 **Topic:** [[topic_logica|Logica]]
 **Abilita:** [[skill_lettura_attenta|Lettura attenta]], [[skill_astrazione|Astrazione]]
@@ -122,15 +120,13 @@ level: Olympiades Première
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Translation: rewrite ambiguous media sentences in plain terms*
+*Express two media sentences read just as they stand: the first with as few negations as possible, the second as two or three clearer sentences*
 
-> **Exercise 1 - For all candidates**
-> 
-> **2. Translation.** Express in plain terms what the following sentences mean (read figuratively, as people commonly do in the media!):
-> 
-> **(a)** "It is undeniable that Beethoven would not have been the great composer he was had he not been deaf."
-> 
-> **(b)** "The town hall rejects the cancellation request submitted by the association *Organisons le premier Championnat de vitesse d'escargots* ('Let us organise the first snail-racing championship'), invoking the municipal decree forbidding such a removal" - replace these two or three sentences with simple, clear phrases that show you have understood.
+> **2. Translation.** Express what the following sentences mean (read practically just as they stand in the media!):
+>
+> **a.** « It is undeniable that Beethoven would not have been the great composer he was if he had not been deaf » using as few negations as possible.
+>
+> **b.** « The town hall rejects the cancellation request filed by the association Let us organise the first snail-speed championship! of the municipal order forbidding their collection » replacing it by two or three simpler and clearer sentences showing that you have understood it.
 
 **Topic:** [[topic_logica|Logica]]
 **Abilita:** [[skill_lettura_attenta|Lettura attenta]], [[skill_astrazione|Astrazione]]
@@ -144,7 +140,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Conical flute filled to half height: how many such flutes can be filled*
+*Coupe de champagne conique remplie à ras bord, vidée dans des coupes identiques vides jusqu'à la moitié de leur hauteur : combien de coupes ?*
 
 > **3. Celle qui fait des mathématiques, c’est celle qui ne boit pas.** Une coupe de champagne conique est remplie à ras bord. Mais la personne à qui la coupe est destinée n’en veut pas. Elle la vide dans d’autres coupes initialement vides et identiques, en les remplissant chacune jusqu’à la moitié de leur hauteur $h$. Combien de coupes remplit-elle ainsi ?
 
@@ -159,11 +155,9 @@ level: Olympiades Première
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Flauto conico riempito fino a metà altezza: quanti flauti di questo tipo si possono riempire?*
+*Una coppa di champagne conica piena a raso viene vuotata in coppe identiche vuote, ciascuna fino a metà altezza: quante?*
 
-> **Esercizio 1 - Per tutti i candidati**
->
-> **3. E fare matematica non è ciò che ci fa male.** Una coppa da champagne ha forma conica. Diverse coppe identiche vengono riempite, ciascuna fino alla metà della propria altezza $h$. Quante coppe si possono riempire in questo modo?
+> **3. Chi fa matematica è chi non beve.** Una coppa di champagne conica è piena a raso. Ma la persona a cui è destinata non la vuole. La vuota in altre coppe inizialmente vuote e identiche, riempiendo ciascuna fino a metà della sua altezza $h$. Quante coppe riempie così?
 
 ![[src_oprem_2025__Q03.png]]
 
@@ -178,11 +172,9 @@ level: Olympiades Première
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Conical flute filled to half height: how many such flutes can be filled*
+*A conical champagne coupe filled to the brim is emptied into identical empty coupes filled to half their height: how many?*
 
-> **Exercise 1 - For all candidates**
-> 
-> **3. And to do mathematics is not what does us harm.** A champagne coupe has a conical shape. Several identical coupes are filled, each up to half of its height $h$. How many coupes can be filled in this way?
+> **3. The one who does mathematics is the one who does not drink.** A conical champagne coupe is filled to the brim. But the person for whom it is intended does not want it. She empties it into other initially empty identical coupes, filling each of them up to half of their height $h$. How many coupes does she thereby fill?
 
 ![[src_oprem_2025__Q03.png]]
 
@@ -200,7 +192,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Max tilt angle of a hemispherical glass filled to half its height*
+*Verre hémisphérique rempli jusqu'à la moitié de sa hauteur h : angle d'inclinaison maximum sans renverser de liquide*
 
 > **4. Ou alors juste un peu.** Un verre est formé par une demi-sphère (représentée en coupe par un demi-cercle sur le dessin). Le verre est rempli jusqu’à la moitié de sa hauteur $h$. Quel est l’angle d’inclinaison maximum $x$ selon lequel on peut pencher ce verre sans renverser de liquide ?
 
@@ -505,7 +497,7 @@ level: Olympiades Première
 
 > **Exercise 2 - For candidates of the general stream following the 'spe maths' specialty**
 > 
-> *Recherche d'equilibre : les nombres sur le fil*
+> *In search of balance: the numbers on the wire*
 > 
 > Recall that for every non-zero natural number $m$:
 > $$1 + 2 + 3 + \cdots + m = \frac{m(m+1)}{2}$$
@@ -611,7 +603,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Generating function f(x)=3x+sqrt(8x^2+1); auxiliary g,h; sequence u_1=6, u_{k+1}=f(u_k) of balanced numbers*
+*Fonction génératrice f(x)=3x+sqrt(8x^2+1) : si n est équilibré alors f(n) l'est, et la suite u_1=6, u_{k+1}=f(u_k) est strictement croissante d'équilibrés*
 
 > **3. Une fonction génératrice.** On considère la fonction $f$ définie sur $\mathbb{R}$ par
 > $$f(x) = 3x + \sqrt{8x^2+1}.$$
@@ -664,7 +656,7 @@ level: Olympiades Première
 > **(d)** Dimostrare che per ogni intero $k \ge 2$, $u_{k-1} = 3u_k - \sqrt{8u_k^2+1}$.
 >
 > Si considerino le funzioni $g$ e $h$ definite su $]0,+\infty[$ mediante
-> $$g(x) = 3x - \sqrt{8x^2+1} \quad \text{and} \quad h(x) = 3\sqrt{x} - \sqrt{8x+1}.$$
+> $$g(x) = 3x - \sqrt{8x^2+1} \quad \text{e} \quad h(x) = 3\sqrt{x} - \sqrt{8x+1}.$$
 >
 > **(e)** Dimostrare che la funzione $h$ è strettamente crescente su $]0,+\infty[$ e dedurre che anche $g$ lo è. [Poi, ragionando per assurdo e supponendo che esista un numero bilanciato $n$ maggiore di $u_k$ per un certo intero $k \ge 1$ che in questo senso non è un quadrato perfetto, mostrare la proprietà richiesta.]
 >
@@ -718,7 +710,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Python: u_{k+1}=6u_k-u_{k-1}; explain mystere(n) (computes 1+...+(n-1)); write equilibre(n) returning True/False*
+*Python : établir u_{k+1}=6u_k−u_{k-1}, expliquer mystere(n), écrire equilibre(n)*
 
 > **4. Tester en langage Python si un nombre est équilibré ou non**
 >
@@ -950,7 +942,7 @@ level: Olympiades Première
 
 > **Exercise 3 - For candidates of the general stream NOT following the 'spe maths' specialty, and ALL technological-stream candidates**
 > 
-> *Recherche d'equilibre : les nombres sur le fil*
+> *In search of balance: the numbers on the wire*
 > 
 > **1. A formula useful for the following.** By adding the sum $S = 1 + 2 + 3$ to itself, but taken in reverse order, namely $S = 3 + 2 + 1$, and posing the operation as follows,
 > $$\begin{array}{r}1+2+3\\+\ 3+2+1\\\hline 4+4+4\end{array}$$

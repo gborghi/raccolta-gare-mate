@@ -77,8 +77,8 @@ level: biennio
 **Metodo:** [[method_casework|Analisi per casi]]
 **Abilita:** [[skill_modellizzazione|Modellizzazione / traduzione del testo]], [[skill_casework_accurato|Casework accurato]]
 **Area:** [[Aritmetica e Teoria dei Numeri]]
-**Risposta:** n.d. · chiave ufficiale: D (archimede2024rec.zip, versione 411)
 **Fonte:** [apri PDF p.1](https://drive.google.com/file/d/1zc0JYTnNpi8CAPYei6bpOc9FH3jCHObB/view)
+**Risposta:** n.d. · chiave ufficiale: D (archimede2024rec.zip, versione 411)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -371,7 +371,7 @@ level: biennio
 > 9 + 1
 > 3
 > 2026
-> 32024
+> $3^{2024}$
 > 3 + 1
 > 9
 > 2025
@@ -393,13 +393,13 @@ level: biennio
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Value of the expression 9 + 1, 3, 2026, 32024 ·, 3 + 1, 9, 2025*
+*Value of the expression 9 + 1, 3, 2026, $3^{2024}$ ·, 3 + 1, 9, 2025*
 
 > Find the value of
 > 9 + 1
 > 3
 > 2026
-> 32024
+> $3^{2024}$
 > 3 + 1
 > 9
 > 2025
@@ -494,8 +494,8 @@ level: biennio
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
 **Area:** [[Geometria]]
-**Risposta:** n.d. · chiave ufficiale: D (archimede2024rec.zip, versione 411)
 **Fonte:** [apri PDF p.2](https://drive.google.com/file/d/1zc0JYTnNpi8CAPYei6bpOc9FH3jCHObB/view)
+**Risposta:** n.d. · chiave ufficiale: D (archimede2024rec.zip, versione 411)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -689,8 +689,8 @@ level: biennio
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]], [[method_casework|Analisi per casi]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_casework_accurato|Casework accurato]]
 **Area:** [[Aritmetica e Teoria dei Numeri]]
-**Risposta:** n.d. · chiave ufficiale: E (archimede2024rec.zip, versione 411)
 **Fonte:** [apri PDF p.2](https://drive.google.com/file/d/1zc0JYTnNpi8CAPYei6bpOc9FH3jCHObB/view)
+**Risposta:** n.d. · chiave ufficiale: E (archimede2024rec.zip, versione 411)
 
 
 <div class="qlang-split" data-lang="en"></div>

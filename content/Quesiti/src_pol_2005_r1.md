@@ -303,7 +303,7 @@ level: Olimpiade Polacca Round 1
 
 > Determinare tutti i numeri reali $a$ tali che la successione $(x_n)$ data da
 >
-> $$x_0 = \sqrt{3}, \quad x_{n+1} = \frac{1 + a x_n}{a - x_n} \quad \text{for } n = 0, 1, 2, \ldots$$
+> $$x_0 = \sqrt{3}, \quad x_{n+1} = \frac{1 + a x_n}{a - x_n} \quad \text{per } n = 0, 1, 2, \ldots$$
 >
 > soddisfi $x_{n+8} = x_n$ per ogni $n \ge 0$.
 

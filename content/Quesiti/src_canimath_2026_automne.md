@@ -15,7 +15,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Compute (202 − 6)/(20 + 2 + 6)*
+*Calculer (202−6)/(20+2+6)*
 
 > Calculer
 > \[
@@ -77,7 +77,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Right triangle, altitude foot and perpendicular bisector: angle DEF*
+*Triangle rectangle en B, pied de la hauteur et médiatrice : mesure de l'angle DEF*
 
 > Soit $ABC$ un triangle rectangle en $B$ tel que $AB < BC$. Soit $D$ le point du segment $[AC]$ tel que la droite $(BD)$ est perpendiculaire à la droite $(AC)$. Soit $E$ le point d'intersection, autre que $B$, du cercle de centre $D$ passant par $B$ avec le segment $[BC]$. Soit $F$ le point d'intersection de la médiatrice du segment $[EC]$ avec la droite $(AC)$.
 >
@@ -189,7 +189,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*a² + a + b + c and cyclic all prime (middle school)*
+*Entiers a, b, c positifs ou nuls tels que a^2+a+b+c et ses permutés cycliques sont premiers*
 
 > Déterminer tous les nombres entiers $a$, $b$, $c$ positifs ou nuls pour lesquels les nombres $a^2 + a + b + c$, $b^2 + a + b + c$ et $c^2 + a + b + c$ sont tous les trois des nombres premiers.
 
@@ -351,7 +351,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Swapping black and white stones on an 8×8 grid*
+*Pierres noires en haut et blanches en bas d'une grille 8×8 : minimum de déplacements pour échanger les deux lignes*
 
 > Sur une grille $8 \times 8$ composée de 64 cases, Raphaël place une pierre noire sur chaque case de la ligne du haut et une pierre blanche sur chaque case de la ligne du bas. Un déplacement consiste à bouger une des pierres d’exactement une case vers le haut, le bas, la droite ou la gauche, si la case d’arrivée ne contient pas déjà une pierre.
 >
@@ -525,7 +525,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*a² + a + b + c and cyclic all prime (high school)*
+*Entiers a, b, c positifs ou nuls tels que a^2+a+b+c et ses permutés cycliques sont premiers*
 
 > Déterminer tous les nombres entiers $a$, $b$, $c$ positifs ou nuls pour lesquels les nombres $a^2 + a + b + c$, $b^2 + a + b + c$ et $c^2 + a + b + c$ sont tous les trois des nombres premiers.
 
@@ -799,7 +799,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Circumcentre, centroid and NO = NA: angle AOG = 90°*
+*Centre du cercle circonscrit O, centre de gravité G, symétrique N de M : si NO=NA, alors l'angle AOG vaut 90 degrés*
 
 > Soit $ABC$ un triangle dont on note $O$ le centre du cercle circonscrit et $G$ le centre de gravité. Soit $M$ le milieu du segment $[BC]$ et $N$ le symétrique du point $M$ par rapport au point $O$. On suppose que $NO=NA$.
 >

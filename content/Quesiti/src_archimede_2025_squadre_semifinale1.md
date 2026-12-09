@@ -228,12 +228,10 @@ level: squadre
 <div class="qlang-split" data-lang="en"></div>
 
 
-*2025-esimo intero con somma delle cifre divisibile per 10*
+*The 2025th positive integer whose digits sum to a multiple of 10*
 
-> Auto scattanti
-> L’agente segreto Bound, si sa, ha una predilezione per le Aston Martin Gardner. Ora guida l’ultimo modello, la cui
-> potenza è esagerata! Scrivendo in ordine crescente tutti gli interi positivi la cui somma delle cifre sia divisibile per
-> 10, il numero di cavalli dell’auto sarebbe uguale al 2025-esimo numero scritto. Quanti cavalli ha l’auto?
+> Snappy cars
+> Secret agent Bound, as is well known, has a fondness for Aston Martin Gardners. He is now driving the latest model, and its power is outrageous. Write, in increasing order, every positive integer whose digits sum to a multiple of 10: the car's horsepower equals the 2025th number written. How many horsepower does the car have?
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]

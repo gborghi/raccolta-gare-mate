@@ -15,7 +15,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 1, Q1: love-graph logic on who loves whom*
+*Les feux de l'amour : trois implications sur Alice, Brenda, Jordan et Dan ; Brenda aime-t-elle Dan ?*
 
 > 1. Les feux de l’amour. Si Alice n’aime pas Jordan alors Brenda n’aime pas Dan. Si Brenda aime Jordan, alors Alice n’aime pas Jordan. Si Brenda n’aime pas Jordan, alors Brenda n’aime pas Dan. Brenda aime-t-elle Dan ?
 
@@ -66,7 +66,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 1, Q2: age trick, person can make himself younger*
+*Oncle de 54 ans qui devient 45 en échangeant les chiffres : gain maximum, et peut-on gagner exactement 30 ans ?*
 
 > 2. Retour vers le futur. Votre oncle a 54 ans. En échangeant les chiffres des unités et des dizaines, il n’a plus que 45 ans. Cet artifice lui fait gagner 9 ans. Plus généralement, envisageons une personne ayant $ab$ années, avec éventuellement $a = 0$ (dans l’exemple ci-dessus, $a = 5$ et $b = 4$).
 >
@@ -86,11 +86,14 @@ level: Olympiades Première
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Esercizio 1, Q2: trucco dell'età, una persona può far apparire sé stessa più giovane*
+*Lo zio di 54 anni diventa di 45 scambiando le cifre, e guadagna 9 anni: guadagno massimo, e si possono guadagnare esattamente 30 anni?*
 
-> Esercizio 1 (tutti i candidati) - Ritorno al futuro. Tuo zio ha $54$ anni. Con un trucco, è diventato più giovane di $9$ anni. Più in generale, si consideri una persona di $ab$ anni, con $a \ge 5$ e $b = 6$. (a) Di quanti anni, al massimo, questa persona birichina può diventare più giovane mediante la procedura descritta? (b) Questa persona può diventare più giovane di esattamente $30$ anni?
+> 2. Ritorno al futuro. Vostro zio ha 54 anni. Scambiando la cifra delle unità e quella delle decine, non ha più che 45 anni. Questo artificio gli fa guadagnare 9 anni. Più in generale, consideriamo una persona di $ab$ anni, eventualmente con $a = 0$ (nell'esempio qui sopra, $a = 5$ e $b = 4$).
+>
+> a. Quanti anni, al massimo, potrebbe guadagnare questa persona faceta con questo procedimento?
+>
+> b. Potrebbe così guadagnare esattamente 30 anni?
 
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
@@ -102,17 +105,19 @@ level: Olympiades Première
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Exercise 1, Q2: age trick, person can make himself younger*
+*Uncle aged 54 becomes 45 by swapping the digits, a gain of 9 years: maximum gain, and can one gain exactly 30 years?*
 
-> Exercise 1 (all candidates) - Back to the future. Your uncle is $54$ years old. By a trick he made himself $9$ years younger. More generally, consider a person aged $ab$ years, with $a \ge 5$ and $b = 6$. (a) By how many years, at most, can this mischievous person make himself younger by the described procedure? (b) Can this person make himself younger by exactly $30$ years?
+> 2. Back to the future. Your uncle is 54 years old. By swapping the units digit and the tens digit, he is only 45. This trick gains him 9 years. More generally, consider a person aged $ab$ years, where one may have $a = 0$ (in the example above, $a = 5$ and $b = 4$).
+>
+> a. How many years, at most, could this mischievous person gain by this procedure?
+>
+> b. Could this person thereby gain exactly 30 years?
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_casework|Casework]]
 **Abilita:** [[skill_lettura_attenta|Lettura attenta]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_modellizzazione|Modelling / translating the text]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Algebra e Analisi|Algebra and analysis]]
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1LLPTi5ufMEDVFp1I29WzXWLiM0F8_rKH/view)
-
-> [!warning] Estratto/tradotto da verificare con la fonte.
 
 
 
@@ -172,7 +177,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 1, Q4: volume of frustum bucket, water-level radius and half-fill level*
+*Seau en tronc de cône : volume, rayon de la surface de l'eau à la hauteur x, et niveau de demi-remplissage pour r=1, R=1,2, h=2*
 
 > 4. Une moitié de seau pas si bête. Un seau a la forme d’un tronc de cône de petit rayon $r$, de grand rayon $R > r$ et de hauteur totale $h$.
 >
@@ -298,7 +303,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 1, Q6: harmonic sums H_n, binary weight, H_n never integer for n>=2*
+*Sommes harmoniques H_n : poids binaire, et H_n n'est jamais entier pour n≥2*
 
 > 6. Sommes harmoniques. Pour $n$ entier naturel, $n \ge 1$, on calcule la somme (dite « harmonique »)
 > $$H_n = 1 + \frac{1}{2} + \frac{1}{3} + \cdots + \frac{1}{n}.$$
@@ -361,7 +366,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 2, Q1: prime-counting pi(n), initial values*
+*Super premiers : rappel de la définition d'un nombre premier et valeurs initiales de π_n*
 
 > Exercice 2 (candidats et candidates de la voie générale suivant la « spé maths »)
 >
@@ -428,7 +433,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 2, Q2: pi_n is increasing*
+*Démontrer que la suite π_n est croissante*
 
 > 2. Démontrer que la suite $(\pi_n)_{n \ge 0}$ est croissante, c’est-à-dire que, pour tout naturel $n$, $\pi_n \le \pi_{n+1}$.
 
@@ -601,9 +606,9 @@ level: Olympiades Première
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Esercizio 2, Q5: successione delle iterazioni m, pi(m), pi(pi(m)),... per m=5 e m=11*
+*Successione delle iterate di m tramite π: m, π(m), π(π(m)), ... ; calcolare i primi 7 termini per m=5 e m=11*
 
-> Esercizio 2 - Successione delle iterate di $m$ per mezzo di $n$. Per $m$ numero intero naturale, si chiama successione delle iterate di $m$ per mezzo di $n$ la successione di numeri costituita da $m$; dal numero di numeri primi minori o uguali a $m$; poi dal numero di numeri primi minori o uguali a tale numero; ecc. Pertanto, la successione delle iterate di $m$ per mezzo di $n$ si scrive $(m;\ \pi(m);\ \pi(\pi(m));\ \pi(\pi(\pi(m)));\ \dots)$. (5) Calcolare i primi $7$ termini della successione delle iterate di $m$ nel caso particolare in cui $m = 5$, nonché nel caso in cui $m = 11$.
+> Esercizio 2 - Successione delle iterate di $m$ tramite $\pi$. Per $m$ numero intero naturale, si chiama successione delle iterate di $m$ tramite $\pi$ la successione di numeri costituita da $m$; dal numero di numeri primi minori o uguali a $m$; poi dal numero di numeri primi minori o uguali a tale numero; ecc. Pertanto, la successione delle iterate di $m$ tramite $\pi$ si scrive $(m;\ \pi(m);\ \pi(\pi(m));\ \pi(\pi(\pi(m)));\ \dots)$. (5) Calcolare i primi $7$ termini della successione delle iterate di $m$ nel caso particolare in cui $m = 5$, nonché nel caso in cui $m = 11$.
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -617,9 +622,9 @@ level: Olympiades Première
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Exercise 2, Q5: sequence of iterates m, pi(m), pi(pi(m)),... for m=5 and m=11*
+*Sequence of iterates of m under π: m, π(m), π(π(m)), ... ; compute the first 7 terms for m=5 and m=11*
 
-> Exercise 2 - Sequence of iterates of $m$ by $n$. For $m$ a natural integer, one calls sequence of iterates of $m$ by $n$ the sequence of numbers formed by $m$; the number of prime numbers less than or equal to $m$; then the number of prime numbers less than or equal to that; etc. Thus the sequence of iterates of $m$ by $n$ is written $(m;\ \pi(m);\ \pi(\pi(m));\ \pi(\pi(\pi(m)));\ \dots)$. (5) Compute the first $7$ terms of the sequence of iterates of $m$ in the particular case where $m = 5$ as well as in the case where $m = 11$.
+> Exercise 2 - Sequence of iterates of $m$ under $\pi$. For $m$ a natural integer, one calls sequence of iterates of $m$ under $\pi$ the sequence of numbers formed by $m$; the number of prime numbers less than or equal to $m$; then the number of prime numbers less than or equal to that; etc. Thus the sequence of iterates of $m$ under $\pi$ is written $(m;\ \pi(m);\ \pi(\pi(m));\ \pi(\pi(\pi(m)));\ \dots)$. (5) Compute the first $7$ terms of the sequence of iterates of $m$ in the particular case where $m = 5$ as well as in the case where $m = 11$.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_funzionali|Functional equations / sequences]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_conteggio|Conteggio]]
@@ -787,6 +792,7 @@ level: Olympiades Première
 > [!warning] Estratto/tradotto da verificare con la fonte.
 
 
+
 <span class="atom-split" id="q15" data-atom="q15" data-title="Quesito 15" data-tags="topic_aritmetica,method_casework,method_ricorsione,method_conteggio,skill_conteggio_sistematico"></span>
 
 <div class="qlang-switch" data-default="fr"></div>
@@ -906,7 +912,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 2, Q11: deduce upper bound pi(N) <= N/(M+1) + sqrt(N)*
+*En déduire π(N) ≤ N/(M+1)+sqrt(N)*
 
 > 11. En déduire, dès lors, que : $\pi(N) \le \frac{N}{M+1} + \sqrt{N}$.
 
@@ -1008,7 +1014,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 2, Q13: conclude*
+*Exercice 2, question 13 : conclure*
 
 > 13. Conclure.
 
@@ -1059,7 +1065,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 3, Q1: triominoes (bis), tile a 3x6 grid*
+*Triominos (bis) : pavages de grilles rectangulaires a×b, et paver une grille 3×6*
 
 > Exercice 3 (candidat/es de la voie générale NE suivant PAS la « spé maths » et TOUS/TES les candidat/es de la voie technologique)
 >
@@ -1177,7 +1183,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 3, Q3: condition on b for a 2 x b grid to be pavable*
+*Pour a=2, condition nécessaire et suffisante sur b pour qu'une grille 2×b soit pavable par des triominos*
 
 > 3. On suppose que $a = 2$. À quelle condition nécessaire et suffisante sur $b$ une grille de taille $2 \times b$ est-elle pavable ?
 
@@ -1228,7 +1234,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 3, Q4: manual works, cutting/reflecting a 2x16 band into a garland of triominoes*
+*Travaux manuels : symétriser un triomino le long d'un bandeau 2×16*
 
 > 4. Travaux manuels. Sur l’un des bandeaux $2 \times 16$ ci-contre, on a symétrisé le triomino encré en noir par rapport à l’axe $\Delta_1$, cela a donné le triomino teinté en clair à l’autre bout. On symétrise ce nouveau triomino par rapport à l’axe $\Delta_2$, puis le nouveau-nouveau triomino par rapport à $\Delta_3$.
 >
@@ -1344,7 +1350,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 3, Q6: if a x b pavable then (a+2) x b pavable*
+*Si b est divisible par 3 et qu'une grille a×b est pavable, alors (a+2)×b l'est aussi*
 
 > 6. On suppose que $b$ est divisible par 3 et que l’on peut paver une grille de taille $a \times b$. Montrer que l’on peut alors paver une grille de taille $(a + 2) \times b$.
 
@@ -1395,7 +1401,7 @@ level: Olympiades Première
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Exercise 3, Q7: full characterization, a x b (a,b>=4) pavable iff 3 | ab*
+*Pour a≥4 et b≥4, une grille a×b est pavable si et seulement si ab est divisible par 3*
 
 > 7. On suppose que $a \ge 4$, et $b \ge 4$. Montrer que l’on peut paver une grille de taille $a \times b$ si, et seulement si, $ab$ est divisible par 3. En déduire les grilles carrées que l’on peut paver.
 

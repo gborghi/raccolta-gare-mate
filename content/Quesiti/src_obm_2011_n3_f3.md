@@ -164,7 +164,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Do there exist 2011 positive integers with gcd(a_i,a_j)=a_j-a_i for all i<j?*
+*Existem 2011 inteiros positivos $a_1 < a_2 < \cdots < a_{2011}$ tais que, para todo $1 \le i < j \le 2011$, $$ \operatorname{mdc}(a_i, a_j) = a_j - a_i?*
 
 > Existem 2011 inteiros positivos $a_1 < a_2 < \cdots < a_{2011}$ tais que, para todo $1 \le i < j \le 2011$,
 > $$
@@ -259,7 +259,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Cyclic product of differences of 2011 non-negative reals with given sum is bounded*
+*Sejam $x_1, x_2, x_3, \ldots, x_{2011}$ reais não negativos cuja soma é $\dfrac{2011}{2}$.*
 
 > Sejam $x_1, x_2, x_3, \ldots, x_{2011}$ reais não negativos cuja soma é $\dfrac{2011}{2}$. Prove que
 > $$

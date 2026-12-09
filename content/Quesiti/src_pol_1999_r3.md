@@ -198,7 +198,7 @@ level: Olimpiade Polacca Round 3
 
 > Un esagono convesso $ABCDEF$ soddisfa
 >
-> $$\angle A + \angle C + \angle E = 360^\circ \quad \text{and} \quad \frac{AB}{BC} \cdot \frac{CD}{DE} \cdot \frac{EF}{FA} = 1.$$
+> $$\angle A + \angle C + \angle E = 360^\circ \quad \text{e} \quad \frac{AB}{BC} \cdot \frac{CD}{DE} \cdot \frac{EF}{FA} = 1.$$
 >
 > Dimostrare che
 >

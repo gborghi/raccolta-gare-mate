@@ -15,7 +15,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Count odd integers between 1 and 2019 inclusive*
+*Nombre d'entiers impairs compris entre 1 et 2019 inclus*
 
 > Trouver le nombre d’entiers impairs compris entre 1 et 2019 inclus.
 
@@ -153,7 +153,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Area of quadrilateral IXJY inside rectangle ABCD of area 4*
+*Rectangle d'aire 4, milieux I et J : aire du quadrilatère IXJY*
 
 > Soit $ABCD$ un rectangle d’aire 4. Soit $I$ le milieu de $[AD]$ et soit $J$ le milieu de $[BC]$. Soit $X$ le point d’intersection de $(AJ)$ et de $(BI)$, et soit $Y$ le point d’intersection de $(DJ)$ et de $(CI)$. Quelle est l’aire du quadrilatère $IXJY$ ?
 
@@ -310,7 +310,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Does strict ordering of fractions imply ordering of their mediants?*
+*L'ordre strict de deux paires de fractions implique-t-il l'ordre de leurs médiantes ?*
 
 > Est-il vrai que, si $a_1$, $a_2$, $b_1$, $b_2$, $c_1$, $c_2$, $d_1$ et $d_2$ sont des nombres entiers strictement positifs tels que
 > $$\frac{a_1}{b_1} < \frac{a_2}{b_2} \quad \text{et} \quad \frac{c_1}{d_1} < \frac{c_2}{d_2},$$
@@ -329,7 +329,7 @@ level: Coupe Animath Automne
 
 L'ordinamento rigoroso delle frazioni implica l'ordinamento dei loro medianti?
 
-> E' vero che se $a_1$, $a_2$, $b_1$, $b_2$, $c_1$, $d_1$, $c_2$, $d_2$ sono interi strettamente positivi in modo che $$\frac{a_1}{b_1} < \frac{c_1}{d_1} \quad \text{and} \quad \frac{a_2}{b_2} < \frac{c_2}{d_2},$$ si abbia sempre $$\frac{a_1 + c_1}{b_1 + d_1} < \frac{a_2 + c_2}{b_2 + d_2}\,?$$
+> E' vero che se $a_1$, $a_2$, $b_1$, $b_2$, $c_1$, $d_1$, $c_2$, $d_2$ sono interi strettamente positivi in modo che $$\frac{a_1}{b_1} < \frac{c_1}{d_1} \quad \text{e} \quad \frac{a_2}{b_2} < \frac{c_2}{d_2},$$ si abbia sempre $$\frac{a_1 + c_1}{b_1 + d_1} < \frac{a_2 + c_2}{b_2 + d_2}\,?$$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_disuguaglianze|Disuguaglianze]]
 **Metodo:** [[method_casework|Analisi per casi]]
@@ -503,7 +503,7 @@ L'ordinamento rigoroso delle frazioni implica l'ordinamento dei loro medianti?
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Area of quadrilateral IXJY inside rectangle ABCD of area 4 (lycée version)*
+*Rectangle d'aire 4, milieux I et J : aire du quadrilatère IXJY*
 
 > Soit $ABCD$ un rectangle d'aire 4. Soit $I$ le milieu de $[AD]$ et soit $J$ le milieu de $[BC]$. Soit $X$ le point d'intersection de $(AJ)$ et de $(BI)$, et soit $Y$ le point d'intersection de $(DJ)$ et de $(CI)$. Quelle est l'aire du quadrilatère $IXJY$ ?
 
@@ -550,7 +550,7 @@ L'ordinamento rigoroso delle frazioni implica l'ordinamento dei loro medianti?
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Max tokens on 8x8 board with row/column constraints; then also large diagonal constraint (lycée)*
+*Jetons sur un échiquier 8×8, au plus un par case, au plus 4 par ligne et par colonne ; puis aussi au plus 4 sur chaque grande diagonale : maximum de jetons*
 
 > Martin joue à un jeu. Son but est de placer des jetons sur un échiquier 8 par 8 de telle sorte qu'il y ait au plus un jeton par case, et que chaque colonne et chaque ligne contienne au plus 4 jetons.
 >
@@ -677,11 +677,13 @@ L'ordinamento rigoroso delle frazioni implica l'ordinamento dei loro medianti?
 
 Gioco di divisione: dimostra che Paul vince per N=2019 e perde per N=2020
 
-> Paul gioca con le palle e una borsa; le palle formano una singola pila. A ogni turno, Paul sceglie una pila che ha almeno 2 palline, ne toglie una e la mette nella sua borsa, e poi divide le palline rimanenti in due pile non vuote. La partita si ferma quando tutte le pile sono composte da esattamente 3 palle, e Paul perde se in un momento non riesce più a fare una mossa legale. Paul vince se raggiunge uno stato in cui tutte le pile consistono esattamente di 3 palle.
-> 
-> a) Mostrare che se $N = 2019$, Paul può vincere.
-> 
-> b) Mostrare che se $N = 2020$, Paul non può vincere.
+*Gioco delle biglie: un mucchio di almeno 4, una nel sacchetto, il resto in due mucchi; Paul può vincere se N=2019 e non può se N=2020*
+
+> Paul gioca con $N$ biglie e un sacchetto; le biglie formano un mucchio. Al primo turno Paul toglie una biglia dal mucchio e la mette nel sacchetto, e divide il mucchio restante in due mucchi non vuoti. Più in generale, a ogni turno Paul sceglie un mucchio di almeno 4 biglie, ne prende una e la mette nel sacchetto, e divide il mucchio restante in due mucchi non vuoti. Il gioco si ferma quando non è più possibile un turno. Paul vince se arriva a una situazione in cui tutti i mucchi sono costituiti da 3 biglie, e perde altrimenti.
+>
+> a) Dimostrare che se $N = 2019$, Paul può vincere.
+>
+> b) Dimostrare che se $N = 2020$, Paul non può vincere.
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica, giochi, strategie]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_invarianti|Invarianti / monovarianti]], [[method_induzione|Induzione]], [[method_congruenze|Aritmetica modulare / congruenze]]
@@ -692,12 +694,12 @@ Gioco di divisione: dimostra che Paul vince per N=2019 e perde per N=2020
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Ball-splitting game: prove Paul wins for N=2019 and loses for N=2020*
+*Ball game: a pile of at least 4, one ball into the bag, the rest split in two; Paul wins for N=2019 and cannot win for N=2020*
 
-> Paul plays a game with $N$ balls and a bag; the balls form a single pile. At each turn, Paul chooses a pile that has at least 2 balls, removes one ball and places it in his bag, and then splits the remaining balls of that pile into two non-empty piles. The game stops when all piles consist of exactly 3 balls, and Paul loses if at any point he can no longer make a legal move. Paul wins if he reaches a state where all piles consist of exactly 3 balls.
-> 
+> Paul plays a game with $N$ balls and a bag; the balls form a pile. On the first turn, Paul removes one ball from the pile and puts it in his bag, and splits the remaining pile into two non-empty piles. More generally, on each turn, Paul chooses a pile of at least 4 balls, takes one and puts it in his bag, and splits the remaining pile into two non-empty piles. The game stops when no further turn is possible. Paul wins if he reaches a position in which every pile consists of 3 balls, and loses otherwise.
+>
 > a) Show that if $N = 2019$, Paul can win.
-> 
+>
 > b) Show that if $N = 2020$, Paul cannot win.
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logic, games and strategies]], [[topic_aritmetica|Arithmetic / Number theory]]

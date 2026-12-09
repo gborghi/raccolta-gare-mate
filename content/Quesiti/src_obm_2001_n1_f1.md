@@ -231,7 +231,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count composite numbers in {101, 1001, 10001, …, 1000000000001}*
+*Sobre a quantidade de números compostos podemos afirmar que:*
 
 > No conjunto $\{101,\; 1\,001,\; 10\,001,\; \ldots,\; 1\,000\,000\,000\,001\}$ cada elemento é um número formado pelo algarismo $1$ nas extremidades e por algarismos $0$ entre eles. Alguns desses elementos são números primos e outros são compostos. Sobre a quantidade de números compostos podemos afirmar que:
 >
@@ -337,7 +337,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Side length of equilateral triangle formed by 49 unit equilateral triangles*
+*Qual é o lado do triângulo equilátero formado por $49$ dos triângulos $T$?*
 
 > O triângulo equilátero $T$ à direita tem lado $1$. Juntando triângulos congruentes a esse, podemos formar outros triângulos equiláteros maiores, conforme indicado no desenho abaixo. Qual é o lado do triângulo equilátero formado por $49$ dos triângulos $T$?
 >
@@ -413,7 +413,7 @@ level: OBM Nível 1
 
 *Occorrenze del gruppo '89' nella sequenza di interi da 1 a 1000 scritti in successione*
 
-> I numeri interi positivi da $1$ a $1000$ sono scritti uno accanto all'altro in ordine crescente, formando la successione $123456789101112131415\ldots9990000$. In questa successione, quante volte compare il gruppo "$89$"?
+> I numeri interi positivi da $1$ a $1000$ sono scritti uno accanto all'altro in ordine crescente, formando la successione $123456789101112131415\ldots9991000$. In questa successione, quante volte compare il gruppo "$89$"?
 >
 > (A) $98$ \quad (B) $32$ \quad (C) $22$ \quad (D) $89$ \quad (E) $21$
 
@@ -429,7 +429,7 @@ level: OBM Nível 1
 
 *Occurrences of the group '89' in the string of integers 1..1000 written consecutively*
 
-> The positive integers from $1$ to $1000$ are written side by side, in increasing order, forming the sequence $123456789101112131415\ldots9990000$. In this sequence, how many times does the group "$89$" appear?
+> The positive integers from $1$ to $1000$ are written side by side, in increasing order, forming the sequence $123456789101112131415\ldots9991000$. In this sequence, how many times does the group "$89$" appear?
 > 
 > (A) $98$ \quad (B) $32$ \quad (C) $22$ \quad (D) $89$ \quad (E) $21$
 
@@ -504,7 +504,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Identify the correct figure showing the positions of 2001 and 2000 in a two-row decorative number strip*
+*Escrevem-se os números naturais numa faixa decorativa, da seguinte maneira: 1 3 5 7 2 4 6 8 Assinale a figura correta:*
 
 > Escrevem-se os números naturais numa faixa decorativa, da seguinte maneira:
 >
@@ -617,7 +617,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Last digit of the sum of 70 consecutive positive integers*
+*Qual é o último algarismo da soma de $70$ números inteiros positivos consecutivos?*
 
 > Qual é o último algarismo da soma de $70$ números inteiros positivos consecutivos?
 >

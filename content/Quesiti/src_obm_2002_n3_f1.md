@@ -92,7 +92,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find p+q for the irreducible fraction equal to a repeating-decimal ratio plus 2*
+*Se $\dfrac{p}{q}$ é a fração irredutível equivalente a $\dfrac{6{,}888\ldots}{2{,}444\ldots}$, o valor de $p + q$ é igual a:*
 
 > Se $\dfrac{p}{q}$ é a fração irredutível equivalente a $\dfrac{6{,}888\ldots}{2{,}444\ldots}$, o valor de $p + q$ é igual a:
 >
@@ -172,15 +172,15 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Un commerciante vende due articoli e calcola il guadagno totale partendo dalle percentuali di utile e di perdita*
+*Prezzi di due auto, guadagno del 10% e perdita del 5%*
 
-> Un commerciante acquista due articoli per un totale di R\$ 27.000,00. He sold the first one at a profit of $10\%$ and the second one at a loss of $5\%$. The total gain was R\$ 750,00. I due prezzi d'acquisto erano rispettivamente:
+> Un commerciante ha comprato due auto per un totale di R$ 27.000,00. Ha venduto la prima con un guadagno del $10\%$ e la seconda con una perdita del $5\%$. In totale ha guadagnato R$ 750,00. I prezzi di acquisto erano, rispettivamente,
 >
-> - **(A)** R\$ 10.000,00 and R\$ 17.000,00
-> - **(B)** R\$ 13.000,00 and R\$ 14.000,00
-> - **(C)** R\$ 14.000,00 and R\$ 13.000,00
-> - **(D)** R\$ 15.000,00 and R\$ 12.000,00
-> - **(E)** R\$ 18.000,00 and R\$ 9.000,00
+> - (A) R$ 10.000,00 e R$ 17.000,00
+> - (B) R$ 13.000,00 e R$ 14.000,00
+> - (C) R$ 14.000,00 e R$ 13.000,00
+> - (D) R$ 15.000,00 e R$ 12.000,00
+> - (E) R$ 18.000,00 e R$ 9.000,00
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -220,7 +220,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Match water-level vs time graphs to vessels of different shapes being filled at constant rate*
+*Qual dos vasos corresponde ao gráfico A e qual ao gráfico B, respectivamente?*
 
 > A seguir vemos quatro vasos, os quais Angela vai encher com água, numa torneira cuja vazão é constante.
 >
@@ -304,10 +304,11 @@ level: OBM Nível 3
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Scegliere il mezzo di trasporto più economico per una gita scolastica: furgoni a noleggio vs autobus noleggiati, trovare il numero minimo N di bambini*
+*Numero minimo di bambini per preferire i pullman, 6 per van*
 
-> Una scuola organizzerà una gita allo zoo. Ci sono due opzioni di trasporto. La prima opzione consiste nel noleggiare dei "furgoni": ogni furgone può trasportare fino a 6 bambini e il noleggio di ciascun furgone costa R\$ 60,00. The second option is to hire a company that provides buses with a capacity of 48 children and charges R\$ 237,00 per autobus più R\$ 120,00 per il viaggio; questa opzione viene utilizzata indipendentemente dal numero di bambini. Per quale numero minimo N di bambini è più vantaggioso utilizzare gli autobus per la gita? Il valore di N è:
-> (A) 28 (B) 31 (C) 32 (D) 33 (E) 36
+> Una scuola organizza una gita allo zoo. Ci sono due possibilità di trasporto. La prima è noleggiare delle «van»: ogni van porta al massimo 6 bambini e il noleggio costa R$60,00. La seconda è affidare il servizio a un'azienda: l'azienda usa pullman da 48 bambini e chiede R$237,00 più R$120,00 per ogni pullman usato. La scuola deve preferire l'azienda dei pullman se alla gita vanno almeno N bambini. Il valore di N è:
+>
+> A) 28 B) 31 C) 32 D) 33 E) 36
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -474,7 +475,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Total length of a self-similar zigzag polygonal line AB keeping the same pattern*
+*Seu comprimento total é igual a:*
 
 > A linha poligonal $AB$ é desenhada mantendo-se sempre o mesmo padrão mostrado na figura. Seu comprimento total é igual a:
 >
@@ -575,6 +576,8 @@ level: OBM Nível 3
 *A square is cut into two squares, four trapezoids and two triangles; an octagon is reassembled, find fraction of area eliminated*
 
 > By drawing line segments, we can divide a square into two congruent squares, four congruent trapezoids and two congruent triangles, as indicated in the drawing below, on the left. Eliminating some of these parts, we can assemble the octagon represented on the right. What fraction of the area of the square was eliminated?
+>
+> (A) $\dfrac{1}{9}$ (B) $\dfrac{2}{9}$ (C) $\dfrac{1}{4}$ (D) $\dfrac{1}{3}$ (E) $\dfrac{3}{8}$
 
 ![[src_obm_2002_n3_f1__Q09.png]]
 
@@ -594,7 +597,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Given xy=2 and x^2+y^2=5, evaluate x^2/y^2 + y^2/x^2 + 2*
+*Se $xy=2$ e $x^2+y^2=5$, então $\dfrac{x^2}{y^2}+\dfrac{y^2}{x^2}+2$ vale:*
 
 > Se $xy=2$ e $x^2+y^2=5$, então $\dfrac{x^2}{y^2}+\dfrac{y^2}{x^2}+2$ vale:
 >
@@ -1221,7 +1224,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*alpha is the largest root of x^2+x-1=0; find alpha^3*
+*Seja $\alpha$ a maior raiz de $x^2 + x - 1 = 0$.*
 
 > Seja $\alpha$ a maior raiz de $x^2 + x - 1 = 0$. O valor de $\alpha^5 - 5\alpha$ é:
 >
@@ -1278,7 +1281,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Units digit of a power tower of 7 with 2002 sevens*
+*Qual é o dígito das unidades de $7^{7^{7^{\cdot^{\cdot^{\cdot^{7}}}}}}$, onde aparecem 2002 setes?*
 
 > Qual é o dígito das unidades de $7^{7^{7^{\cdot^{\cdot^{\cdot^{7}}}}}}$, onde aparecem 2002 setes?
 >
@@ -1335,7 +1338,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Trapezoid ABCD of area 1, BC=half of AD, K midpoint of AC, DK meets AB at L; area of quadrilateral BCKL*
+*Seja $K$ o ponto médio da diagonal $AC$.*
 
 > Em um trapézio $ABCD$ de área 1, a base $BC$ mede a metade da base $AD$. Seja $K$ o ponto médio da diagonal $AC$. A reta $DK$ corta o lado $AB$ no ponto $L$. A área do quadrilátero $BCKL$ é igual a:
 >
@@ -1420,7 +1423,7 @@ level: OBM Nível 3
 
 *Si chiede la cifra delle unità di N/198, sapendo che N è multiplo di 198 e ha cifre tutte distinte*
 
-> $N=05399840$ è un intero positivo con cifre tutte distinte: la prima è 0 e l'ultima è ignota. Sapendo che $N$ è multiplo di 198, determinare la cifra delle unità di $N/198$.
+> $N=\square539984\square$ è un intero positivo di otto cifre, la prima e l'ultima ignote. Sapendo che $N$ è multiplo di 198, determinare la cifra delle unità di $N/198$.
 > (A) 5 (B) 6 (C) 7 (D) 8 (E) 9
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei numeri]]
@@ -1440,7 +1443,7 @@ level: OBM Nível 3
 
 *N is a positive integer with all distinct digits, first is 0, last unknown, multiple of 198; find units digit of N/198*
 
-> $N=05399840$ is a positive integer with all distinct digits, the first being 0 and the last unknown. Knowing that $N$ is a multiple of 198, find the units digit of $N/198$.
+> $N=\square539984\square$ is a positive integer with eight digits, the first and the last unknown. Knowing that $N$ is a multiple of 198, find the units digit of $N/198$.
 > (A) 5 (B) 6 (C) 7 (D) 8 (E) 9
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]

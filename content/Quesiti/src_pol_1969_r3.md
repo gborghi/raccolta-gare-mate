@@ -101,7 +101,7 @@ level: Olimpiade Polacca Round 3
 *I numeri naturali tali che qr-ps=1 e p/q<a/b<r/s implicano b≥q+s*
 
 > Dimostrare che, se i numeri naturali $a, b, p, q, r, s$ soddisfano le condizioni
-> $$qr - ps = 1 \quad \text{and} \quad \frac{p}{q} < \frac{a}{b} < \frac{r}{s},$$
+> $$qr - ps = 1 \quad \text{e} \quad \frac{p}{q} < \frac{a}{b} < \frac{r}{s},$$
 > Poi $b \ge q + s$.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]

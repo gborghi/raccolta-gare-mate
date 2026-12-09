@@ -231,7 +231,7 @@ level: Olimpiade Polacca Round 1
 
 > Siano dati interi positivi $m, n$ e $A = \{1, 2, \ldots, n\}$. Determinare il numero di funzioni $f : A \to A$ che assumono esattamente $m$ valori e tali che
 >
-> $$f(f(k)) = f(k) \le f(l) \quad \text{for all } k, l \in A \text{ with } k \le l.$$
+> $$f(f(k)) = f(k) \le f(l) \quad \text{per ogni } k, l \in A \text{ con } k \le l.$$
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_insiemi_funzioni|Insiemi e funzioni]]

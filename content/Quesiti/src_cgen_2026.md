@@ -15,7 +15,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Continued products: limits of products (1-1/a_0)(1-1/a_1)... for integer sequences a_k >= 2; greedy algorithm to represent any l in [0,1), uniqueness under a_{k+1}-1 >= (a_k-1)^2 and characterisation of rational l.*
+*Produits continués : limites de produits (1 − 1/a_0)(1 − 1/a_1)… pour des suites d’entiers a_k ≥ 2 ; algorithme glouton, unicité et caractérisation des limites rationnelles.*
 
 > **Exercice 1 : Produits continués**
 >

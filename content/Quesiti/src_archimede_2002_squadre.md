@@ -209,6 +209,7 @@ level: squadre
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
 
 
+
 <span class="atom-split" id="q06" data-atom="q06" data-title="Quesito 6" data-tags="topic_geometria_solida,topic_geometria_analitica,method_coordinate,skill_ragionamento_geometrico,skill_manipolazione_algebrica"></span>
 
 <div class="qlang-switch" data-default="it"></div>
@@ -574,7 +575,7 @@ level: squadre
 <div class="qlang-switch" data-default="it"></div>
 
 
-*area coltivabile*
+*Probabilità di trovare tre problemi adatti in un'ora*
 
 > **Col fiato sul collo** — 45 punti
 > 
@@ -591,11 +592,11 @@ level: squadre
 <div class="qlang-split" data-lang="en"></div>
 
 
-*area coltivabile*
+*Probability of finding three suitable problems within the hour*
 
-> **Col fiato sul collo** — 45 punti
+> **Breathing down his neck** — 45 points
 >
-> Come già sapete il Professor Abacus organizza ogni anno la gara a squadre di Matelandia. Come al solito, anche quest'anno è in pensato ritardo: deve ancora inserire tre problemi per completare la gara. Pertanto, disperato, comincia a cercare in rete dei problemi che possa opportunamente modificare per la gara. Il Professor Abacus stesso ha stimato che per ogni problema che trova solo $1/4$ di probabilità che sia adatto per la gara a squadre. Gli rimane ancora un'ora: supponendo che ci metta dieci minuti a esaminare un problema, che probabilità ha di riuscire a completare il testo della gara in tempo? (Calcolare la probabilità in percentuale assumendo che la probabilità che un certo problema vada bene sia indipendente dalla bontà dei problemi precedenti, e dare nella risposta la parte intera del risultato)
+> As you already know, Professor Abacus organises the Matelandia team competition every year. As usual, this year too he is running very late: he still has to insert three problems to complete the paper. In despair, he starts searching the web for problems he can adapt for the competition. Professor Abacus himself has estimated that each problem he finds has only a $1/4$ probability of being suitable for the team competition. He has one hour left. Suppose it takes him ten minutes to examine a problem: what is the probability that he finishes the paper in time? (Compute the probability as a percentage, assuming that whether one problem is suitable does not depend on the previous ones, and give the integer part of the result.)
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_probabilita|Probability and statistics]]

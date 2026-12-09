@@ -12,47 +12,61 @@ level: OBM Nível 1
 
 <span class="atom-split" id="q01" data-atom="q01" data-title="Quesito 1" data-tags="topic_aritmetica,topic_combinatoria,method_conteggio,skill_conteggio_sistematico,skill_lettura_attenta"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Count the total number of digits of a number built from repeated blocks 10100.*
+*Soma dos algarismos de N = 1010010100101…, com 101 algarismos e zeros alternados entre os uns*
 
-> A number $N$ is formed by equal blocks, each of the form "$10100$". Knowing that the number $N$ has $101$ digits, it is formed by $20$ complete blocks plus one extra leading digit, and the sum of the digits of each block equals $1+0+1+0+0=2$. Determine the value of the total number of digits of $N$ (the requested quantity equals $20\times 2+1=41$).
+> O número $N = 1010010100101\ldots$ contém somente os algarismos $0$ e $1$, de modo que o número de algarismos $0$ entre dois algarismos $1$ é um ou dois, alternadamente. O número $N$ tem exatamente $101$ algarismos. Qual é a soma de todos os algarismos do número $N$?
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
 **Risposta:** 41
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1c1KSYB2Si60KoloY7duhcwVwRnP2K6BN/view)
-
-> [!warning] Estratto/tradotto da verificare con la fonte.
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1srmyb0DAUnIq9SKYuIOrk5cCPzS2K6he/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Calcola il numero totale di cifre di un numero costruito a partire da blocchi 10100 ripetuti.*
+*Somma delle cifre di N = 1010010100101…, con 101 cifre e zeri alternati tra gli uni*
 
-> Un numero $N$ è formato da blocchi uguali, ciascuno della forma "$10100$". Sapendo che il numero $N$ ha $101$ cifre, esso è formato da $20$ blocchi completi più una cifra iniziale aggiuntiva, e la somma delle cifre di ciascun blocco è uguale a $1+0+1+0+0=2$. Determinare il valore del numero totale di cifre di $N$ (la quantità richiesta è uguale a $20\times 2+1=41$).
-
-> [!warning] Estratto/tradotto: da verificare con la fonte.
+> Il numero $N = 1010010100101\ldots$ contiene soltanto le cifre $0$ e $1$, in modo che il numero di cifre $0$ tra due cifre $1$ sia uno oppure due, alternativamente. Il numero $N$ ha esattamente $101$ cifre. Qual è la somma di tutte le cifre di $N$?
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
+**Risposta:** 41
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1srmyb0DAUnIq9SKYuIOrk5cCPzS2K6he/view)
+
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Sum of the digits of N = 1010010100101…, with 101 digits and zeros alternating between the ones*
+
+> The number $N = 1010010100101\ldots$ contains only the digits $0$ and $1$, so that the number of $0$s between two $1$s is one or two, alternately. The number $N$ has exactly $101$ digits. What is the sum of all the digits of $N$?
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
+**Metodo:** [[method_conteggio|Conteggio]]
+**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]]
+**Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
+**Answer:** 41
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1srmyb0DAUnIq9SKYuIOrk5cCPzS2K6he/view)
 
 
 
 <span class="atom-split" id="q02" data-atom="q02" data-title="Quesito 2" data-tags="topic_geometria_piana,method_simmetria,skill_ragionamento_geometrico,skill_lettura_attenta"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*A square sheet is folded twice; find the area of the resulting convex pentagon.*
+*Área da parte escura depois de duas dobras de uma folha de 20 cm por 15 cm*
 
-> A square sheet of paper, of area $300\text{ cm}^2$, is folded along a first fold and then along a second fold, as shown in the figures (left: before the first fold; right: after the folds). One can verify that $CE=EA$ and $CF=FA$, and by a property of the fold the segment $FE$ is perpendicular to the segment $AC$; these segments cross at their midpoints, so the triangles $EBC$ and $AECF$-parts are congruent and the quadrilateral $AECF$ is composed of congruent triangles. Determine the area, in $\text{cm}^2$, of the resulting convex pentagon $BEFE'B'$ (the requested value equals $\dfrac{15\times 20}{2}=150\text{ cm}^2$).
+> Uma folha de papel tem $20$ cm de comprimento por $15$ cm de largura. Dobramos essa folha ao meio, paralelamente à sua largura. Em seguida, dobramos a folha retangular dupla, de modo que dois vértices opostos coincidam. Ao desdobrar a folha, as marcas da segunda dobra dividem a folha em duas partes, conforme mostrado na figura. Qual é a área da parte escura, em cm$^2$?
 
 ![[src_obm_2007_n1_f2__Q02.png]]
 
@@ -61,105 +75,164 @@ level: OBM Nível 1
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Geometria]]
 **Risposta:** 150
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1c1KSYB2Si60KoloY7duhcwVwRnP2K6BN/view)
-
-> [!warning] Estratto/tradotto da verificare con la fonte.
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1srmyb0DAUnIq9SKYuIOrk5cCPzS2K6he/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Un foglio quadrato viene piegato due volte; determina l'area del pentagono convesso che ne risulta.*
+*Area della parte scura dopo due pieghe di un foglio di 20 cm per 15 cm*
 
-> Un foglio di carta quadrato, di area $300\text{ cm}^2$, viene piegato lungo una prima piega e poi lungo una seconda piega, come mostrato nelle figure (a sinistra: prima della prima piega; a destra: dopo le pieghe). Si può verificare che $CE=EA$ e $CF=FA$, e, per una proprietà della piega, il segmento $FE$ è perpendicolare al segmento $AC$; questi segmenti si intersecano nei rispettivi punti medi, quindi i triangoli $EBC$ e le parti $AECF$ sono congruenti e il quadrilatero $AECF$ è composto da triangoli congruenti. Determinare l'area, in $\text{cm}^2$, del pentagono convesso risultante $BEFE'B'$ (il valore richiesto è uguale a $\dfrac{15\times 20}{2}=150\text{ cm}^2$).
+> Un foglio di carta è lungo $20$ cm e largo $15$ cm. Lo si piega a metà, parallelamente alla larghezza. Poi si piega il foglio rettangolare doppio in modo che due vertici opposti coincidano. Riaprendolo, i segni della seconda piega dividono il foglio in due parti, come in figura. Qual è l'area della parte scura, in cm$^2$?
 
 ![[src_obm_2007_n1_f2__Q02.png]]
-
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Geometria]]
+**Risposta:** 150
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1srmyb0DAUnIq9SKYuIOrk5cCPzS2K6he/view)
+
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Area of the dark part after two folds of a 20 cm by 15 cm sheet*
+
+> A sheet of paper is $20$ cm long and $15$ cm wide. The sheet is folded in half, parallel to its width. The double rectangular sheet is then folded so that two opposite vertices coincide. When the sheet is unfolded, the marks of the second fold divide it into two parts, as shown in the figure. What is the area of the dark part, in cm$^2$?
+
+**Topic:** [[topic_geometria_piana|Geometria piana]]
+**Metodo:** [[method_simmetria|Simmetria]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Lettura attenta]]
+**Area:** [[Geometria]]
+**Answer:** 150
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1srmyb0DAUnIq9SKYuIOrk5cCPzS2K6he/view)
 
 
 
 <span class="atom-split" id="q03" data-atom="q03" data-title="Quesito 3" data-tags="topic_aritmetica,topic_algebra,method_fattorizzazione,skill_riconoscimento_pattern,skill_manipolazione_algebrica"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*In a number array each ring sum equals the square of its central cell; evaluate a ratio for 2007.*
+*Valor de A/223^2, onde A é a soma 1+2+…+2007+…+2+1*
 
-> By the observed pattern, the sums are equal to the square of the central parcel (the one whose number of parcels to its left equals the number of parcels to its right). Hence, putting $A=2007^2$, evaluate $\dfrac{A}{223^2}=\dfrac{2007^2}{223^2}=\left(\dfrac{2007}{223}\right)^2=9^2=81$. Determine this value (the answer is $81$).
+> Observe as igualdades a seguir:
+> $$1+2+1=4$$
+> $$1+2+3+2+1=9$$
+> $$1+2+3+4+3+2+1=16$$
+> $$\vdots$$
+> $$1+2+3+\cdots+2006+2007+2006+\cdots+3+2+1=A$$
+> Qual é o valor de $\dfrac{A}{223^{2}}$?
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]]
 **Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
 **Risposta:** 81
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1c1KSYB2Si60KoloY7duhcwVwRnP2K6BN/view)
-
-> [!warning] Estratto/tradotto da verificare con la fonte.
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1srmyb0DAUnIq9SKYuIOrk5cCPzS2K6he/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*In un array numerico, ogni somma anulare è uguale al quadrato della propria cella centrale; calcola un rapporto per 2007.*
+*Valore di A/223^2, dove A è la somma 1+2+…+2007+…+2+1*
 
-> Secondo il pattern osservato, le somme sono uguali al quadrato del pacchetto centrale (quello il cui numero di pacchetti a sinistra è uguale al numero di pacchetti a destra). Pertanto, ponendo $A=2007^2$, valuta $\dfrac{A}{223^2}=\dfrac{2007^2}{223^2}=\left(\dfrac{2007}{223}\right)^2=9^2=81$. Determinare questo valore (la risposta è $81$).
-
-> [!warning] Estratto/tradotto: da verificare con la fonte.
+> Osserva le uguaglianze seguenti:
+> $$1+2+1=4$$
+> $$1+2+3+2+1=9$$
+> $$1+2+3+4+3+2+1=16$$
+> $$\vdots$$
+> $$1+2+3+\cdots+2006+2007+2006+\cdots+3+2+1=A$$
+> Qual è il valore di $\dfrac{A}{223^{2}}$?
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]]
 **Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
+**Risposta:** 81
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1srmyb0DAUnIq9SKYuIOrk5cCPzS2K6he/view)
+
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Value of A/223^2, where A is the sum 1+2+…+2007+…+2+1*
+
+> Observe the following equalities:
+> $$1+2+1=4$$
+> $$1+2+3+2+1=9$$
+> $$1+2+3+4+3+2+1=16$$
+> $$\vdots$$
+> $$1+2+3+\cdots+2006+2007+2006+\cdots+3+2+1=A$$
+> What is the value of $\dfrac{A}{223^{2}}$?
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
+**Metodo:** [[method_fattorizzazione|Fattorizzazione]]
+**Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
+**Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
+**Answer:** 81
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1srmyb0DAUnIq9SKYuIOrk5cCPzS2K6he/view)
 
 
 
 <span class="atom-split" id="q04" data-atom="q04" data-title="Quesito 4" data-tags="topic_geometria_piana,topic_aritmetica,skill_ragionamento_geometrico,skill_lettura_attenta"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*A rectangle is cut so the leftover sides are half the original; find the original perimeter.*
+*Perímetro da folha retangular antes dos cortes, sabendo que sobrou um retângulo de perímetro 129 cm*
 
-> A rectangular sheet of cardstock is cut; after the cuts the leftover piece has sides equal to half of the sides of the cardstock. Consequently the perimeter of that resulting piece is half the perimeter of the cardstock; and that resulting perimeter is $129$. Determine the perimeter of the cardstock before the cut (it equals $129\times 2=258$).
+> Uma folha retangular de cartolina foi cortada ao longo de sua diagonal. Num dos pedaços restantes, na forma de um triângulo retângulo, foram feitos dois cortes, paralelos aos lados menores, pelos meios desses lados. Ao final sobrou um retângulo de perímetro $129$ cm. O desenho indica a sequência de cortes. Em centímetros, qual era o perímetro da folha antes do corte?
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Geometria]], [[Aritmetica e Teoria dei Numeri]]
 **Risposta:** 258
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1c1KSYB2Si60KoloY7duhcwVwRnP2K6BN/view)
-
-> [!warning] Estratto/tradotto da verificare con la fonte.
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1srmyb0DAUnIq9SKYuIOrk5cCPzS2K6he/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Un rettangolo viene tagliato in modo che i lati rimanenti siano la metà di quelli originali; determina il perimetro originale.*
+*Perimetro del foglio rettangolare prima dei tagli, sapendo che resta un rettangolo di perimetro 129 cm*
 
-> Si taglia un foglio rettangolare di cartoncino; dopo i tagli, il pezzo rimanente ha lati pari alla metà dei lati del cartoncino. Di conseguenza, il perimetro di quel pezzo risultante è la metà del perimetro del cartoncino; e tale perimetro risultante è $129$. Determinare il perimetro del cartoncino prima del taglio (è uguale a $129\times 2=258$).
-
-> [!warning] Estratto/tradotto: da verificare con la fonte.
+> Un foglio rettangolare di cartoncino è stato tagliato lungo la diagonale. Su uno dei pezzi rimasti, un triangolo rettangolo, sono stati fatti due tagli, paralleli ai lati minori e passanti per i loro punti medi. Alla fine è rimasto un rettangolo di perimetro $129$ cm. Il disegno indica la sequenza dei tagli. In centimetri, qual era il perimetro del foglio prima del taglio?
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Geometria]], [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** 258
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1srmyb0DAUnIq9SKYuIOrk5cCPzS2K6he/view)
+
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Perimeter of the rectangular sheet before the cuts, given a leftover rectangle of perimeter 129 cm*
+
+> A rectangular sheet of card was cut along its diagonal. On one of the remaining pieces, a right triangle, two cuts were made, parallel to the shorter sides and through their midpoints. At the end a rectangle of perimeter $129$ cm was left. The drawing shows the sequence of cuts. In centimetres, what was the perimeter of the sheet before the cut?
+
+**Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Lettura attenta]]
+**Area:** [[Geometria]], [[Aritmetica e Teoria dei Numeri]]
+**Answer:** 258
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1srmyb0DAUnIq9SKYuIOrk5cCPzS2K6he/view)
 
 
 
 <span class="atom-split" id="q05" data-atom="q05" data-title="Quesito 5" data-tags="topic_geometria_solida,topic_aritmetica,skill_modellizzazione,skill_ragionamento_geometrico"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*25 wooden blocks are submerged in a 2 m cubic tank; find the new liquid level in cm.*
+*Altura da água num reservatório cúbico de 2 m depois de mergulhar 25 blocos de 20×30×160 cm*
 
-> The volume of each wooden block is $0.2\times 0.3\times 1.60=0.096\text{ m}^3$. The part of each block submerged in the liquid has volume $0.80\times 0.096\text{ m}^3$. The volume of liquid displaced by the $25$ blocks equals $25\times 0.80\times 0.096=1.92\text{ m}^3$. The reservoir is a cube of side $2\text{ m}$, so its base area is $4\text{ m}^2$; hence the rise of the level $h$ satisfies $4h=1.92\iff h=\dfrac{1.92}{4}=0.48\text{ m}=48\text{ cm}$. If the initial liquid level was $100\text{ cm}$, determine the new level of the liquid (it is $148\text{ cm}$).
+> Um reservatório cúbico internamente tem $2$ metros de lado e contém água até a sua metade. Foram colocados no reservatório $25$ blocos retangulares de madeira, que não absorvem água, de dimensões $20 \times 30 \times 160$ centímetros. Sabendo que $80\%$ do volume de cada bloco permanece submerso na água, calcule, em centímetros, a altura atingida pela água, no reservatório.
 
 ![[src_obm_2007_n1_f2__Q05.png]]
 
@@ -167,77 +240,120 @@ level: OBM Nível 1
 **Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
 **Area:** [[Geometria]], [[Aritmetica e Teoria dei Numeri]]
 **Risposta:** 148
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1c1KSYB2Si60KoloY7duhcwVwRnP2K6BN/view)
-
-> [!warning] Estratto/tradotto da verificare con la fonte.
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1srmyb0DAUnIq9SKYuIOrk5cCPzS2K6he/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*25 blocchi di legno sono immersi in una vasca cubica di 2 m di lato; determina il nuovo livello del liquido in cm.*
+*Altezza dell'acqua in un serbatoio cubico di 2 m dopo aver immerso 25 blocchi di 20×30×160 cm*
 
-> Il volume di ciascun blocco di legno è $0.2\times 0.3\times 1.60=0.096\text{ m}^3$. La parte di ciascun blocco immersa nel liquido ha volume $0.80\times 0.096\text{ m}^3$. Il volume di liquido spostato dai $25$ blocchi è uguale a $25\times 0.80\times 0.096=1.92\text{ m}^3$. Il serbatoio è un cubo di lato $2\text{ m}$, quindi la sua area di base è $4\text{ m}^2$; pertanto l'innalzamento del livello $h$ soddisfa $4h=1.92\iff h=\dfrac{1.92}{4}=0.48\text{ m}=48\text{ cm}$. Se il livello iniziale del liquido era $100\text{ cm}$, determina il nuovo livello del liquido (è $148\text{ cm}$).
+> Un serbatoio cubico misura internamente $2$ metri di lato e contiene acqua fino a metà. Vi si mettono $25$ blocchi rettangolari di legno, che non assorbono acqua, di dimensioni $20 \times 30 \times 160$ centimetri. Sapendo che l'$80\%$ del volume di ogni blocco resta sommerso, calcolare, in centimetri, l'altezza raggiunta dall'acqua nel serbatoio.
 
 ![[src_obm_2007_n1_f2__Q05.png]]
-
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
 **Area:** [[Geometria]], [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** 148
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1srmyb0DAUnIq9SKYuIOrk5cCPzS2K6he/view)
+
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Water height in a 2 m cubic tank after submerging 25 blocks of 20×30×160 cm*
+
+> A cubic tank measures $2$ metres on the inside and is half full of water. Twenty-five rectangular wooden blocks, which do not absorb water, of dimensions $20 \times 30 \times 160$ centimetres, are placed in the tank. Knowing that $80\%$ of the volume of each block stays under water, find, in centimetres, the height reached by the water in the tank.
+
+**Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
+**Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
+**Area:** [[Geometria]], [[Aritmetica e Teoria dei Numeri]]
+**Answer:** 148
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1srmyb0DAUnIq9SKYuIOrk5cCPzS2K6he/view)
 
 
 
 <span class="atom-split" id="q06" data-atom="q06" data-title="Quesito 6" data-tags="topic_aritmetica,topic_logica,method_casework,skill_casework_accurato,skill_lettura_attenta"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*A column addition contains one wrongly written digit; correct it and compute a power.*
+*Valor de a^b que corrige uma adição em coluna substituindo um único algarismo a por b*
 
-> In the addition below, on first inspection one may assume that the three digits on the right of all the numbers are written correctly, but one digit is written incorrectly. Among the digits, the $9$ is written incorrectly. By analysis, in the place of the wrong digit a $6$ must be placed, and a $2$ replaces it where required, so that the addition
-> $$\begin{array}{r} 7\,4\,6\,5\,8\,6 \\ +\;8\,6\,9\,4\,3\,0 \\ \hline 1\,6\,1\,6\,0\,1\,6 \end{array}$$
-> becomes correct. Making the substitution and checking that the rest fits, one obtains $a=2$. Determine the value of $a^6$ (we have $a^6=2^6=64$).
+> A adição a seguir está incorreta. Entretanto, se substituirmos somente um certo algarismo $a$, toda vez que ele aparece, por um certo algarismo $b$, a conta fica correta. Qual é o valor de $a^{b}$?
+> $$\begin{array}{r}
+> 742586 \\
+> +\ 829430 \\
+> \hline
+> 1212016
+> \end{array}$$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]]
 **Abilita:** [[skill_casework_accurato|Casework accurato]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
 **Risposta:** 64
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1c1KSYB2Si60KoloY7duhcwVwRnP2K6BN/view)
-
-> [!warning] Estratto/tradotto da verificare con la fonte.
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1srmyb0DAUnIq9SKYuIOrk5cCPzS2K6he/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Un'addizione in colonna contiene una cifra scritta erroneamente; correggila e calcola una potenza.*
+*Valore di a^b che corregge un'addizione in colonna sostituendo una sola cifra a con b*
 
-> Nell'addizione qui sotto, a prima vista si potrebbe supporre che le tre cifre a destra di tutti i numeri siano scritte correttamente, ma una cifra è scritta in modo errato. Tra le cifre, la $9$ è scritta in modo errato. Per analisi, al posto della cifra sbagliata deve essere messa una $6$, e una $2$ la sostituisce dove necessario, cosicché l'addizione
-> $$\begin{array}{r} 7\,4\,6\,5\,8\,6 \\ +\;8\,6\,9\,4\,3\,0 \\ \hline 1\,6\,1\,6\,0\,1\,6 \end{array}$$
-> Diventa corretto. Eseguendo la sostituzione e verificando che il resto combaci, si ottiene $a=2$. Determinare il valore di $a^6$ (abbiamo $a^6=2^6=64$).
-
-> [!warning] Estratto/tradotto: da verificare con la fonte.
+> L'addizione seguente è sbagliata. Se però si sostituisce soltanto una certa cifra $a$, ogni volta che compare, con una certa cifra $b$, il conto torna. Qual è il valore di $a^{b}$?
+> $$\begin{array}{r}
+> 742586 \\
+> +\ 829430 \\
+> \hline
+> 1212016
+> \end{array}$$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]]
 **Abilita:** [[skill_casework_accurato|Casework accurato]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
+**Risposta:** 64
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1srmyb0DAUnIq9SKYuIOrk5cCPzS2K6he/view)
+
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Value of a^b that corrects a column addition by replacing a single digit a with b*
+
+> The addition below is incorrect. If, however, we replace only a certain digit $a$, every time it appears, by a certain digit $b$, the sum becomes correct. What is the value of $a^{b}$?
+> $$\begin{array}{r}
+> 742586 \\
+> +\ 829430 \\
+> \hline
+> 1212016
+> \end{array}$$
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
+**Metodo:** [[method_casework|Casework]]
+**Abilita:** [[skill_casework_accurato|Casework accurato]], [[skill_lettura_attenta|Lettura attenta]]
+**Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]]
+**Answer:** 64
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1srmyb0DAUnIq9SKYuIOrk5cCPzS2K6he/view)
 
 
 
 <span class="atom-split" id="q07" data-atom="q07" data-title="Quesito 7" data-tags="topic_geometria_piana,method_simmetria,skill_ragionamento_geometrico,skill_astrazione"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*In a folded square with M the midpoint of CD, prove area relations and find area of triangle ADF.*
+*Áreas dos triângulos ABF e ADF num quadrado de 300 cm², com M ponto médio de CD*
 
-> Let $ABCD$ be a square of area $300\text{ cm}^2$, let $M$ be the midpoint of side $CD$, and let $F$ be the corresponding point of the configuration. We have $m(F\hat{M}C)=m(A\hat{M}D)$ (vertical angles), $m(A\hat{D}M)=m(F\hat{C}M)$ (since $ABCD$ is a square, these are right angles), and $MC=MD$ (since $M$ is the midpoint of $CD$); hence triangles $AMD$ and $FMC$ are congruent.
-> (a) Show that $\text{area }\triangle ABF=\text{area }\triangle FMC+\text{area }\triangle ABCM$, and, since $\text{area }\triangle FMC=\text{area }\triangle AMD$, conclude that $\text{area }\triangle ABF=\text{area }\triangle AMD+\text{area }\triangle ABCM=\text{area } ABCD=300\text{ cm}^2$.
-> (b) Since $AD=FC$, $CD$ is a common side, and $\hat{C}$ and $\hat{D}$ are right angles, conclude that triangles $FCD$ and $ADC$ are congruent, so $\text{area }\triangle FCD=\dfrac{\text{area } ABCD}{2}$, and show that the area of triangle $ADF$ equals $\dfrac{300}{2}=150\text{ cm}^2$.
+> A área do quadrado $ABCD$ é $300$ cm$^2$. Na figura, $M$ é ponto médio de $CD$ e o ponto $F$ pertence à reta $BC$.
+>
+> a) Qual é a área do triângulo $ABF$?
+>
+> b) Qual é a área do triângulo $ADF$?
 
 ![[src_obm_2007_n1_f2__Q07.png]]
 
@@ -245,98 +361,171 @@ level: OBM Nível 1
 **Metodo:** [[method_simmetria|Simmetria]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_astrazione|Astrazione]]
 **Area:** [[Geometria]]
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1c1KSYB2Si60KoloY7duhcwVwRnP2K6BN/view)
-
-> [!warning] Estratto/tradotto da verificare con la fonte.
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1srmyb0DAUnIq9SKYuIOrk5cCPzS2K6he/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*In un quadrato piegato, con M punto medio di CD, dimostra le relazioni tra le aree e determina l'area del triangolo ADF.*
+*Aree dei triangoli ABF e ADF in un quadrato di 300 cm², con M punto medio di CD*
 
-> Sia $ABCD$ un quadrato di area $300\text{ cm}^2$, sia $M$ il punto medio del lato $CD$, e sia $F$ il punto corrispondente della configurazione. Si ha $m(F\hat{M}C)=m(A\hat{M}D)$ (angoli verticali), $m(A\hat{D}M)=m(F\hat{C}M)$ (poiché $ABCD$ è un quadrato, questi sono angoli retti), e $MC=MD$ (poiché $M$ è il punto medio di $CD$); pertanto i triangoli $AMD$ e $FMC$ sono congruenti.
-> (a) Dimostrare che $\text{area }\triangle ABF=\text{area }\triangle FMC+\text{area }\triangle ABCM$ e, poiché $\text{area }\triangle FMC=\text{area }\triangle AMD$, concludi che $\text{area }\triangle ABF=\text{area }\triangle AMD+\text{area }\triangle ABCM=\text{area } ABCD=300\text{ cm}^2$.
-> (b) Poiché $AD=FC$, $CD$ è un lato comune e $\hat{C}$ e $\hat{D}$ sono angoli retti, si concluda che i triangoli $FCD$ e $ADC$ sono congruenti, quindi $\text{area }\triangle FCD=\dfrac{\text{area } ABCD}{2}$, e si dimostri che l'area del triangolo $ADF$ è uguale a $\dfrac{300}{2}=150\text{ cm}^2$.
+> L'area del quadrato $ABCD$ è $300$ cm$^2$. Nella figura, $M$ è il punto medio di $CD$ e il punto $F$ sta sulla retta $BC$.
+>
+> a) Qual è l'area del triangolo $ABF$?
+>
+> b) Qual è l'area del triangolo $ADF$?
 
 ![[src_obm_2007_n1_f2__Q07.png]]
-
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_astrazione|Astrazione]]
 **Area:** [[Geometria]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1srmyb0DAUnIq9SKYuIOrk5cCPzS2K6he/view)
+
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Areas of triangles ABF and ADF in a square of 300 cm², with M the midpoint of CD*
+
+> The area of the square $ABCD$ is $300$ cm$^2$. In the figure, $M$ is the midpoint of $CD$ and the point $F$ lies on the line $BC$.
+>
+> a) What is the area of triangle $ABF$?
+>
+> b) What is the area of triangle $ADF$?
+
+**Topic:** [[topic_geometria_piana|Geometria piana]]
+**Metodo:** [[method_simmetria|Simmetria]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_astrazione|Astrazione]]
+**Area:** [[Geometria]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1srmyb0DAUnIq9SKYuIOrk5cCPzS2K6he/view)
 
 
 
 <span class="atom-split" id="q08" data-atom="q08" data-title="Quesito 8" data-tags="topic_combinatoria,topic_aritmetica,method_casework,method_conteggio,skill_conteggio_sistematico,skill_casework_accurato"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Esmeralda has one mass each of 1..6; count how many distinct totals she can form.*
+*Maior quantidade de massas diferentes obtidas com discos de 1, 2, 3, 4, 5 e 6 kg*
 
-> Esmeralda has masses of $1,2,3,4,5$ and $6$ (one of each). Combining one or more of them, she can add $1,2,4,\dots$ obtaining all the weights from $1$ up to the total $1+2+3+4+5+6=21$. Determine how many different total weights (masses) Esmeralda can obtain (she can obtain $21$ different masses).
+> Esmeralda comprou seis discos de ferro para usar num aparelho de ginástica. Esses discos têm massas $1$, $2$, $3$, $4$, $5$ e $6$ quilogramas, respectivamente. Esmeralda pode combiná-los e obter outras massas, como por exemplo: $1$ disco de $2$ kg + $1$ disco de $6$ kg = $8$ kg. Qual a maior quantidade de massas diferentes que ela pode obter?
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_casework_accurato|Casework accurato]]
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Aritmetica e Teoria dei Numeri]]
 **Risposta:** 21
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1c1KSYB2Si60KoloY7duhcwVwRnP2K6BN/view)
-
-> [!warning] Estratto/tradotto da verificare con la fonte.
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1srmyb0DAUnIq9SKYuIOrk5cCPzS2K6he/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Esmeralda ha una massa ciascuna compresa tra 1 e 6; conta quanti totali distinti può ottenere.*
+*Massimo numero di masse diverse ottenute con dischi di 1, 2, 3, 4, 5 e 6 kg*
 
-> Esmeralda ha un'enorme quantità di $1,2,3,4,5$ e $6$ (uno di ciascuno). Combinandone uno o più, può aggiungere $1,2,4,\dots$ ottenendo tutti i pesi da $1$ fino al peso totale $1+2+3+4+5+6=21$. Determinare quante masse totali diverse Esmeralda può ottenere (può ottenere $21$ masse diverse).
-
-> [!warning] Estratto/tradotto: da verificare con la fonte.
+> Esmeralda ha comprato sei dischi di ferro per un attrezzo da ginnastica. I dischi hanno masse $1$, $2$, $3$, $4$, $5$ e $6$ chilogrammi. Può combinarli e ottenere altre masse, per esempio: un disco da $2$ kg più un disco da $6$ kg fa $8$ kg. Qual è il massimo numero di masse diverse che può ottenere?
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_casework_accurato|Casework accurato]]
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** 21
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1srmyb0DAUnIq9SKYuIOrk5cCPzS2K6he/view)
+
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Largest number of distinct masses from discs of 1, 2, 3, 4, 5 and 6 kg*
+
+> Esmeralda bought six iron discs for an exercise machine. The discs have masses $1$, $2$, $3$, $4$, $5$ and $6$ kilograms, respectively. She can combine them to obtain other masses, for example: one $2$ kg disc + one $6$ kg disc = $8$ kg. What is the largest number of distinct masses she can obtain?
+
+**Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
+**Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
+**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_casework_accurato|Casework accurato]]
+**Area:** [[Combinatoria, Logica e Probabilita]], [[Aritmetica e Teoria dei Numeri]]
+**Answer:** 21
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1srmyb0DAUnIq9SKYuIOrk5cCPzS2K6he/view)
 
 
 
 <span class="atom-split" id="q09" data-atom="q09" data-title="Quesito 9" data-tags="topic_aritmetica,topic_algebra,topic_combinatoria,method_conteggio,method_congruenze,skill_riconoscimento_pattern,skill_manipolazione_algebrica,skill_conteggio_sistematico"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*In a number table, the diagonal-n sum is 2n+(n-1)k; find diagonal 9, diagonal 2007, and its remainder mod 100.*
+*Soma da diagonal 9 e resto módulo 100 da soma da diagonal 2007 num quadriculado*
 
-> By examining the table, one can conclude that the sum of the elements on diagonal $n$ equals $2n+(n-1)k$, where $k$ is the units digit of the number $n$. For example, the diagonal numbered $4$ has sum $2\cdot 4+(4-1)\cdot 4=20$, etc.
-> (a) Show that the sum of the elements on diagonal $9$ is $2\cdot 9+(9-1)\cdot 9=90$ (equivalently, the $9$ numbers from $1$ to $9$ on that diagonal give $10\cdot 9=90$).
-> (b) Show that the sum on diagonal $2007$ is $2\cdot 2007+(2007-1)\cdot 7=4014+14042=18056$, and find the remainder of the division of this number by $100$ (the remainder is $56$).
+> Observe como o quadriculado ao lado é preenchido. As diagonais 1, 2, 3 e 4 estão marcadas de baixo à esquerda para cima à direita; a diagonal 4 é a das casas sombreadas, todas iguais a 3. As linhas visíveis da figura são:
+>
+> | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+> | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 0 | 1 |
+> | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 0 | 1 | 2 |
+> | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 0 | 1 | 2 | 3 |
+> | 4 | 5 | 6 | 7 | 8 | 9 | 0 | 1 | 2 | 3 | 4 |
+> | 5 | 6 | 7 | 8 | 9 | 0 | 1 | 2 | | | |
+>
+> a) Qual é a soma dos elementos da diagonal 9?
+>
+> b) Qual é o resto da divisão por 100 da soma dos elementos da diagonal 2007?
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_congruenze|Congruenze]]
 **Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_conteggio_sistematico|Conteggio sistematico]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]], [[Combinatoria, Logica e Probabilita]]
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1c1KSYB2Si60KoloY7duhcwVwRnP2K6BN/view)
-
-> [!warning] Estratto/tradotto da verificare con la fonte.
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1srmyb0DAUnIq9SKYuIOrk5cCPzS2K6he/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*In una tabella di numeri, la somma della diagonale-n è 2n+(n-1)k; trova la diagonale 9, la diagonale 2007 e il suo resto modulo 100.*
+*Somma della diagonale 9 e resto modulo 100 della somma della diagonale 2007 in un reticolo*
 
-> Esaminando la tabella, si può concludere che la somma degli elementi sulla diagonale $n$ è uguale a $2n+(n-1)k$, dove $k$ è la cifra delle unità del numero $n$. Ad esempio, la diagonale numerata $4$ ha somma $2\cdot 4+(4-1)\cdot 4=20$, ecc.
-> (a) Dimostrare che la somma degli elementi sulla diagonale $9$ è $2\cdot 9+(9-1)\cdot 9=90$ (equivalentemente, i $9$ numeri da $1$ a $9$ su quella diagonale danno $10\cdot 9=90$).
-> (b) Dimostrare che la somma sulla diagonale $2007$ è $2\cdot 2007+(2007-1)\cdot 7=4014+14042=18056$, e determina il resto della divisione di questo numero per $100$ (il resto è $56$).
-
-> [!warning] Estratto/tradotto: da verificare con la fonte.
+> Osserva come è riempito il reticolo a fianco. Le diagonali 1, 2, 3 e 4 sono segnate dal basso a sinistra verso l'alto a destra; la diagonale 4 è quella delle caselle ombreggiate, tutte uguali a 3. Le righe visibili nella figura sono:
+>
+> | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+> | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 0 | 1 |
+> | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 0 | 1 | 2 |
+> | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 0 | 1 | 2 | 3 |
+> | 4 | 5 | 6 | 7 | 8 | 9 | 0 | 1 | 2 | 3 | 4 |
+> | 5 | 6 | 7 | 8 | 9 | 0 | 1 | 2 | | | |
+>
+> a) Qual è la somma degli elementi della diagonale 9?
+>
+> b) Qual è il resto della divisione per 100 della somma degli elementi della diagonale 2007?
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_congruenze|Congruenze]]
 **Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_conteggio_sistematico|Conteggio sistematico]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]], [[Combinatoria, Logica e Probabilita]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1srmyb0DAUnIq9SKYuIOrk5cCPzS2K6he/view)
+
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Sum of diagonal 9, and the sum of diagonal 2007 modulo 100, in a number grid*
+
+> Observe how the grid beside is filled. Diagonals 1, 2, 3 and 4 are marked from lower left to upper right; diagonal 4 is the shaded one, and every shaded cell equals 3. The rows visible in the figure are:
+>
+> | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+> | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 0 | 1 |
+> | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 0 | 1 | 2 |
+> | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 0 | 1 | 2 | 3 |
+> | 4 | 5 | 6 | 7 | 8 | 9 | 0 | 1 | 2 | 3 | 4 |
+> | 5 | 6 | 7 | 8 | 9 | 0 | 1 | 2 | | | |
+>
+> a) What is the sum of the entries on diagonal 9?
+>
+> b) What is the remainder of the sum of the entries on diagonal 2007 when divided by 100?
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]], [[topic_combinatoria|Combinatoria]]
+**Metodo:** [[method_conteggio|Conteggio]], [[method_congruenze|Congruenze]]
+**Abilita:** [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_conteggio_sistematico|Conteggio sistematico]]
+**Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]], [[Combinatoria, Logica e Probabilita]]
+**Fonte:** [apri PDF](https://drive.google.com/file/d/1srmyb0DAUnIq9SKYuIOrk5cCPzS2K6he/view)

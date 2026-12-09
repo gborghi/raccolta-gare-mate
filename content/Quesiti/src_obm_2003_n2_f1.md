@@ -15,7 +15,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Rectangle divided into 7 squares, smallest area 1, find rectangle area*
+*Se a área do menor quadrado é igual a 1, a área do retângulo é igual a:*
 
 > O retângulo da figura a seguir está dividido em 7 quadrados. Se a área do menor quadrado é igual a 1, a área do retângulo é igual a:
 >
@@ -80,7 +80,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum number of 6cm and 7cm sticks to make 2m total length*
+*Para fazer uma fila de palitos com comprimento total de 2 metros, o número mínimo de palitos que você precisa utilizar é:*
 
 > Você possui muitos palitos com 6cm e 7cm de comprimento. Para fazer uma fila de palitos com comprimento total de 2 metros, o número mínimo de palitos que você precisa utilizar é:
 >
@@ -138,7 +138,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Largest root of $(x-37)^2 = 169$*
+*A maior raiz da equação $(x - 37)^2 - 169 = 0$ é:*
 
 > A maior raiz da equação $(x - 37)^2 - 169 = 0$ é:
 >
@@ -259,7 +259,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Magic square with 14, x, 26, 13; find x*
+*No quadrado mágico a seguir, o valor de $x$ é: $$ \begin{array}{|c|c|c|}\hline & 14 & x \\ \hline 26 & & 13 \\ \hline & & \\\hline\end{array} $$*
 
 > Em um quadrado mágico, a soma dos números de cada linha, coluna ou diagonal é sempre a mesma. No quadrado mágico a seguir, o valor de $x$ é:
 >
@@ -332,7 +332,7 @@ $$\begin{array}{|c|c|c|}\hline & 14 & x \\ \hline 26 & & 13 \\ \hline & & \\\hli
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Units digit of n^n - n^2 for n=9867*
+*Seja $n = 9867$.*
 
 > Seja $n = 9867$. Se você calculasse $n^3 - n^2$ você encontraria um número cujo algarismo das unidades é:
 >
@@ -660,7 +660,7 @@ $$\begin{array}{|c|c|c|}\hline & 14 & x \\ \hline 26 & & 13 \\ \hline & & \\\hli
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Arithmetic minus harmonic mean of 4 and 6*
+*A diferença entre a média aritmética e a média harmônica dos números 4 e 6 é:*
 
 > Considere as seguintes definições:
 >
@@ -973,7 +973,7 @@ $$\begin{array}{|c|c|c|}\hline & 14 & x \\ \hline 26 & & 13 \\ \hline & & \\\hli
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of pentagon ABCDE in dot grid (1 cm spacing)*
+*A área do pentágono $ABCDE$, em cm$^2$, é igual a:*
 
 > Na organização retangular de pontos da figura abaixo, a distância entre pontos vizinhos em uma mesma linha ou coluna é igual a 1 cm.
 >
@@ -1040,7 +1040,7 @@ $$\begin{array}{|c|c|c|}\hline & 14 & x \\ \hline 26 & & 13 \\ \hline & & \\\hli
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count distinct 2x2 black/white colorings up to rotation*
+*De quantos modos diferentes é possível colorir as casas de um tabuleiro $2 \times 2$ de branco ou preto de modo que não existam dois tabuleiros que coincidam por rotação?*
 
 > As 4 colorações a seguir são consideradas iguais por coincidirem por rotação.
 >
@@ -1103,7 +1103,7 @@ $$\begin{array}{|c|c|c|}\hline & 14 & x \\ \hline 26 & & 13 \\ \hline & & \\\hli
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Evaluate sum of two power fractions*
+*O valor da soma $$\frac{2^{2003} \cdot 9^{1001}}{4^{1001} \cdot 3^{2003}} + \frac{2^{2002} \cdot 9^{1001}}{4^{1001} \cdot 3^{2003}}$$ é:*
 
 > O valor da soma
 > $$\frac{2^{2003} \cdot 9^{1001}}{4^{1001} \cdot 3^{2003}} + \frac{2^{2002} \cdot 9^{1001}}{4^{1001} \cdot 3^{2003}}$$
@@ -1172,7 +1172,7 @@ $$\frac{2^{2003} \cdot 9^{1001}}{4^{1001} \cdot 3^{2003}} + \frac{2^{2002} \cdot
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Order X=2^300, Y=11^100, Z=5^400 from smallest to largest*
+*Assinale a alternativa correta:*
 
 > Considere os números $X = 2^{700}$, $Y = 11^{200}$ e $Z = 5^{300}$. Assinale a alternativa correta:
 >
@@ -1191,7 +1191,7 @@ $$\frac{2^{2003} \cdot 9^{1001}}{4^{1001} \cdot 3^{2003}} + \frac{2^{2002} \cdot
 
 *Tra 2^300, 11^100 e 5^400, quale ordinamento è quello giusto*
 
-> Si considerino i numeri $X = 2^{300}$, $Y = 11^{100}$ e $Z = 5^{400}$. Individuare l'ordinamento corretto:
+> Si considerino i numeri $X = 2^{700}$, $Y = 11^{100}$ e $Z = 5^{400}$. Individuare l'ordinamento corretto:
 >
 > - **(A)** $X < Z < Y$
 > - **(B)** $Y < X < Z$
@@ -1216,7 +1216,7 @@ $$\frac{2^{2003} \cdot 9^{1001}}{4^{1001} \cdot 3^{2003}} + \frac{2^{2002} \cdot
 
 *Order X=2^300, Y=11^100, Z=5^400 from smallest to largest*
 
-> Consider the numbers $X = 2^{300}$, $Y = 11^{100}$, and $Z = 5^{400}$. Identify the correct ordering:
+> Consider the numbers $X = 2^{700}$, $Y = 11^{100}$, and $Z = 5^{400}$. Identify the correct ordering:
 > 
 > (A) $X < Z < Y$ \quad (B) $Y < X < Z$ \quad (C) $X < Y < Z$ \quad (D) $Z < X < Y$ \quad (E) $Z < Y < X$
 
@@ -1234,7 +1234,7 @@ $$\frac{2^{2003} \cdot 9^{1001}}{4^{1001} \cdot 3^{2003}} + \frac{2^{2002} \cdot
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Coin-flip game with three players; who has smallest win probability*
+*Qual(is) jogadora(s) possui(em) menos chances de ganhar o jogo?*
 
 > Beatriz, Isabele e Nicole estão disputando um jogo fazendo lançamentos sucessivos com uma moeda. Beatriz ganha se, em dois lançamentos consecutivos, o primeiro resultar cara e o segundo coroa. Isabele ganha se forem obtidas duas coroas em dois lançamentos consecutivos, e Nicole ganha se forem obtidas duas caras em dois lançamentos consecutivos. Elas fazem os lançamentos até que uma das jogadoras seja vencedora. Qual(is) jogadora(s) possui(em) menos chances de ganhar o jogo?
 >
@@ -1295,7 +1295,7 @@ $$\frac{2^{2003} \cdot 9^{1001}}{4^{1001} \cdot 3^{2003}} + \frac{2^{2002} \cdot
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*4×4 Minesweeper-like board; count marked squares*
+*Após marcar algumas casas, Camila passou para Lara o seguinte tabuleiro: $$\begin{array}{|c|c|c|c|}\hline 1 & 2 & 1 & 1 \\\hline 0 & 2 & 1 & 2 \\\hline 2 & 3 & 3 & 1…*
 
 > Camila e Lara estão disputando o seguinte jogo num tabuleiro $4 \times 4$: Camila marca algumas casas do tabuleiro e informa à Lara o número de casas marcadas na vizinhança de cada casa do tabuleiro. Neste jogo, duas casas distintas são consideradas vizinhas se possuem um lado ou um canto (vértice) em comúm.
 >

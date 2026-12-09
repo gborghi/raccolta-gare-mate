@@ -6,8 +6,6 @@ family: archimede
 year: '2009'
 level: 2 livello
 ---
-**Data della gara:** 12 febbraio 2009
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2009_2livello"></div>
 
 
@@ -490,7 +488,7 @@ level: 2 livello
 > - **(A)** 0
 > - **(B)** 1 5
 > - **(C)** 1 3
-> - **(D)** 10 6  310
+> - **(D)** 10 6  $3^{10}$
 > - **(E)** 1 − 2 3 10 .
 
 **Topic:** [[topic_probabilita|Probabilita e statistica]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -665,7 +663,7 @@ level: 2 livello
 
 > Sia x la più piccola delle due soluzioni dell’equazione $x^2$ −4x + 2 = 0. Quali sono le prime tre cifre
 > dopo la virgola nella scrittura (in base 10) del numero
-> x + $x^2$ + x3 + · · + x2009?
+> x + $x^2$ + $x^3$ + · · + x2009?
 
 **Topic:** [[topic_algebra|Algebra]]
 **Metodo:** [[method_telescoping|Somme telescopiche]]

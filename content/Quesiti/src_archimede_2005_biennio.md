@@ -6,8 +6,6 @@ family: archimede
 year: '2005'
 level: biennio
 ---
-**Data della gara:** 23 novembre 2005
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2005_biennio"></div>
 
 
@@ -40,7 +38,7 @@ level: biennio
 
 *Number of digits of 2^3·5^4·10^5*
 
-> How many digits does the number 23 · 54 · 105 have?
+> How many digits does the number $2^3 \cdot 5^4 \cdot 10^5$ have?
 >
 > - **(A)** six,
 > - **(B)** seven,
@@ -63,8 +61,7 @@ level: biennio
 
 *Semplificare la radice di 12 elevato 12*
 
-> √
-> 1212 è uguale a:
+> $\sqrt{12^{12}}$ è uguale a:
 >
 > - **(A)** $6^6$,
 > - **(B)** $12^2$ √ 3,
@@ -85,11 +82,10 @@ level: biennio
 
 *Simplification of the root of 12 raised to the 12th*
 
-> √
-> 1212 is equal to:
+> $\sqrt{12^{12}}$ is equal to:
 >
-> - **(A)** 66,
-> - **(B)** 122 √ 3,
+> - **(A)** $6^6$,
+> - **(B)** $12^2$ √ 3,
 > - **(C)** $2^{12}$ 36,
 > - **(D)** $6^{12}$,
 > - **(E)** none of the previous numbers.

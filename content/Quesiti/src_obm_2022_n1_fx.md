@@ -218,7 +218,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Pontos no torneio de futebol: prove/encontre as vitórias mínimas e as restrições de pontuação*
+*Oito times de futebol disputam um torneio em que cada time joga exatamente uma vez com cada um dos outros.*
 
 > Oito times de futebol disputam um torneio em que cada time joga exatamente uma vez com cada um dos outros. Cada vitória vale $3$ pontos, uma derrota vale $0$ ponto e, em caso de empate, cada time ganha $1$ ponto.
 >

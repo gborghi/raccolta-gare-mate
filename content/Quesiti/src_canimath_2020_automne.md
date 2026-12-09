@@ -15,7 +15,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Compute a telescoping product of consecutive fractions*
+*Calculer le produit (3/2)×(4/3)×⋯×(30/29)*
 
 > Calculer le nombre
 > $$P = \frac{3}{2} \times \frac{4}{3} \times \cdots \times \frac{29}{28} \times \frac{30}{29}.$$
@@ -556,7 +556,7 @@ level: Coupe Animath Automne
 
 *Contare possibili numeri di voci pari in una griglia 3x3 con tutte le somme di righe e colonne dispari*
 
-> Si collocano gli enti $9$ nelle celle di una griglia $3 \times 3$ in modo tale che la somma dei numeri di una colonna o di una riga sia sempre pari. Quali valori possono assumere il numero di caselle pari di tale configurazione?
+> Si collocano $9$ interi nelle celle di una griglia $3 \times 3$ in modo tale che la somma dei numeri di una colonna o di una riga sia sempre dispari. Quali valori possono assumere il numero di caselle pari di tale configurazione?
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_conteggio|Conteggio combinatorio]], [[method_invarianti|Invarianti / monovarianti]], [[method_congruenze|Aritmetica modulare / congruenze]]

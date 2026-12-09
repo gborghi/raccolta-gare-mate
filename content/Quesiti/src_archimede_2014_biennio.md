@@ -6,8 +6,6 @@ family: archimede
 year: '2014'
 level: biennio
 ---
-**Data della gara:** 27 novembre 2014
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2014_biennio"></div>
 
 
@@ -572,7 +570,7 @@ level: biennio
 
 *Number of digits of 20^10*
 
-> How many digits does the number 2010 have?
+> How many digits does the number $20^{10}$ have?
 > (A) 10, (B) 11, (C) 13, (D) 14, (E) 15.
 
 

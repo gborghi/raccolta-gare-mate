@@ -1388,6 +1388,7 @@ level: kangourou
 **Area:** [[Geometria|Geometry]]
 
 
+
 <span class="atom-split" id="q27" data-atom="q27" data-title="Quesito 27" data-tags="topic_aritmetica,method_conteggio,method_fattorizzazione,method_casi_conteggio,skill_conteggio_sistematico"></span>
 
 <div class="qlang-switch" data-default="it"></div>

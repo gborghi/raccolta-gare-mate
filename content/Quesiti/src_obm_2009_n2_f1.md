@@ -124,7 +124,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*How many seating arrangements for 2 couples in 4 chairs so spouses sit adjacent*
+*De quantas maneiras dois casais podem sentar-se em quatro cadeiras em fila se marido e mulher devem sentar-se em cadeiras vizinhas?*
 
 > De quantas maneiras dois casais podem sentar-se em quatro cadeiras em fila se marido e mulher devem sentar-se em cadeiras vizinhas?
 >
@@ -177,7 +177,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Find 4/(x+6) given 4/(x+5)=8*
+*Se 4/(x+5) = 1, qual é o valor de 1/(x+6)*
 
 > Se $\dfrac{4}{x+5} = 1$, o valor de $\dfrac{1}{x+6}$ é:
 >
@@ -289,7 +289,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Positive integers 15m=20n; certifiably n is a multiple of what*
+*Se 15m = 20n, de que número se pode afirmar que mn é múltiplo*
 
 > Os inteiros positivos $m$ e $n$ satisfazem $15m = 20n$. Então é possível afirmar, com certeza, que $mn$ é múltiplo de:
 >
@@ -375,10 +375,10 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count 3-digit numbers each of whose digits exceeds corresponding digit of 314*
+*How many three-digit numbers detonate 314*
 
-> A natural number $A$ with three digits *detonates* a natural number $B$ with three digits if each digit of $A$ is strictly greater than the corresponding digit of $B$. For example, $876$ detonates $345$; $876$ does not detonate $651$, nor does any number with fewer than three digits. How many three-digit numbers detonate $314$?
-> 
+> A three-digit natural number $A$ detonates a three-digit natural number $B$ if each digit of $A$ is greater than the corresponding digit of $B$. For example, $876$ detonates $345$; but $651$ does not detonate $542$ because $1 < 2$. How many three-digit numbers detonate $314$?
+>
 > **(A)** $120$ $\quad$ **(B)** $240$ $\quad$ **(C)** $360$ $\quad$ **(D)** $480$ $\quad$ **(E)** $600$
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -445,7 +445,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Die rolled 10 times, sum 57; minimum number of sixes*
+*Esmeralda lançou um dado dez vezes e obteve $57$ como soma de todos os pontos obtidos nesses lançamentos. No mínimo, quantas vezes saíram $6$ pontos?*
 
 > Esmeralda lançou um dado dez vezes e obteve $57$ como soma de todos os pontos obtidos nesses lançamentos. No mínimo, quantas vezes saíram $6$ pontos?
 >
@@ -498,7 +498,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Isosceles chains from common vertex; find angle beta given alpha=18°*
+*Com α = 18° e AB = AC = AD = AE, qual é o ângulo β*
 
 > Na figura abaixo, $\alpha = 18^{\circ}$ e $AB = AC = AD = AE$. O valor do ângulo $\beta$ é:
 >
@@ -611,7 +611,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Regular pentagon, square, equilateral triangle share sides; find angle beta*
+*Pentágono regular, quadrado e triângulo equilátero de lados comuns; qual é o ângulo β*
 
 > Na figura abaixo, $ABCDE$ é um pentágono regular, $CDFG$ é um quadrado e $DFH$ é um triângulo equilátero. O valor do ângulo $\beta$ é:
 >
@@ -814,11 +814,11 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Rappresenta 126 come somma di due numeri primi; massimizza la differenza*
+*Scrivere 126 come somma di due primi; massimizzare la differenza*
 
-> La congettura di Goldbach afferma che ogni numero intero pari maggiore di $2$ può essere espresso come somma di due numeri primi. Ad esempio, $18 = 5 + 13$ oppure anche $18 = 7 + 11$. Considerando tutte le rappresentazioni di $126$ come somma di due numeri primi, qual è la massima differenza tra i due numeri primi?
+> La congettura di Goldbach afferma che ogni intero pari maggiore di $2$ si può scrivere come somma di due numeri primi. Per esempio, $18 = 5 + 13$ oppure $18 = 7 + 11$. Tra tutte le rappresentazioni di $126$ come somma di due primi, qual è la massima differenza tra i due primi?
 >
-> **(A)** $112$ $\quad$ **(B)** $100$ $\quad$ **(C)** $84$ $\quad$ **(D)** $88$ $\quad$ **(E)** $80$
+> **(A)** $112$ $\quad$ **(B)** $100$ $\quad$ **(C)** $92$ $\quad$ **(D)** $88$ $\quad$ **(E)** $80$
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -830,11 +830,11 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Represent 126 as sum of two primes; maximize the difference*
+*Represent 126 as a sum of two primes; maximize the difference*
 
 > Goldbach's conjecture states that every even integer greater than $2$ can be written as the sum of two prime numbers. For example, $18 = 5 + 13$ or also $18 = 7 + 11$. Considering all representations of $126$ as a sum of two primes, what is the greatest difference between the two primes?
-> 
-> **(A)** $112$ $\quad$ **(B)** $100$ $\quad$ **(C)** $84$ $\quad$ **(D)** $88$ $\quad$ **(E)** $80$
+>
+> **(A)** $112$ $\quad$ **(B)** $100$ $\quad$ **(C)** $92$ $\quad$ **(D)** $88$ $\quad$ **(E)** $80$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Extremal principle]]
@@ -907,7 +907,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count real pairs (x,y) satisfying (x+y)^4+(x-y)^4=0*
+*Quantos pares ordenados $(x, y)$ de números reais satisfazem a equação $(x - y^2)^2 + (x - y - 2)^2 = 0$?*
 
 > Quantos pares ordenados $(x, y)$ de números reais satisfazem a equação $(x - y^2)^2 + (x - y - 2)^2 = 0$?
 >
@@ -1038,7 +1038,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count perfect squares among n+4018, n=1..2009*
+*Entre os inteiros positivos $n + 4018$, $n = 1, 2, \ldots, 2009$, quantos são quadrados perfeitos?*
 
 > Entre os inteiros positivos $n + 4018$, $n = 1, 2, \ldots, 2009$, quantos são quadrados perfeitos?
 >
@@ -1055,11 +1055,11 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Conta i quadrati perfetti tra n+4018, n=1..2009*
+*Quanti quadrati perfetti tra n+4018, per n da 1 a 2009*
 
 > Tra gli interi positivi della forma $n + 4018$ per $n = 1, 2, \ldots, 2009$, quanti sono quadrati perfetti?
 >
-> **(A)** $1945$ $\quad$ **(B)** $1946$ $\quad$ **(C)** $3125$ $\quad$ **(D)** $1948$ $\quad$ **(E)** $1949$
+> **(A)** $1945$ $\quad$ **(B)** $1946$ $\quad$ **(C)** $1947$ $\quad$ **(D)** $1948$ $\quad$ **(E)** $1949$
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -1071,11 +1071,11 @@ level: OBM Nível 2
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Count perfect squares among n+4018, n=1..2009*
+*How many perfect squares among n+4018 for n=1..2009*
 
 > Among the positive integers of the form $n + 4018$ for $n = 1, 2, \ldots, 2009$, how many are perfect squares?
-> 
-> **(A)** $1945$ $\quad$ **(B)** $1946$ $\quad$ **(C)** $3125$ $\quad$ **(D)** $1948$ $\quad$ **(E)** $1949$
+>
+> **(A)** $1945$ $\quad$ **(B)** $1946$ $\quad$ **(C)** $1947$ $\quad$ **(D)** $1948$ $\quad$ **(E)** $1949$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_conteggio|Combinatorial counting]]
@@ -1091,7 +1091,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sum of first 10 positive multiples of n; compute S5+S10*
+*Para cada número natural $n$, seja $S_n$ a soma dos dez primeiros múltiplos positivos de $n$. Por exemplo, $S_2 = 2 + 4 + 6 + 8 + 10 + 12 + 14 + 16 + 18 + 20$. Quanto é $S_1 + S_2 + S_3 + \cdots + S_{10}$?*
 
 > Para cada número natural $n$, seja $S_n$ a soma dos dez primeiros múltiplos positivos de $n$. Por exemplo, $S_2 = 2 + 4 + 6 + 8 + 10 + 12 + 14 + 16 + 18 + 20$. Quanto é $S_1 + S_2 + S_3 + \cdots + S_{10}$?
 >
@@ -1201,7 +1201,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count naturals 1–100 expressible as a^b with a,b natural >1*
+*Quantos números naturais de $1$ a $100$, inclusive, podem ser escritos na forma de potência $a^b$, com $a, b \in \mathbb{N}$ e $a, b > 1$?*
 
 > Quantos números naturais de $1$ a $100$, inclusive, podem ser escritos na forma de potência $a^b$, com $a, b \in \mathbb{N}$ e $a, b > 1$?
 >

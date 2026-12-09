@@ -15,7 +15,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Compute (2039−2024)²/9*
+*Calculer (2039−2024)^2/9*
 
 > Calculer
 > $$\frac{(2039-2024)^2}{9}.$$
@@ -553,7 +553,7 @@ level: Coupe Animath Automne
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Square ABCD, equilateral triangles ABP and DAQ exterior; compute NM/NC*
+*Carré ABCD, triangles équilatéraux extérieurs ABP et DAQ : calculer NM/NC*
 
 > Soit $ABCD$ un carré, et soient $P$ et $Q$ les points à l'extérieur de $ABCD$ tels que $ABP$ et $DAQ$ sont équilatéraux. On note $M$ le milieu de $[PQ]$ et $N$ le point d'intersection des droites $(BQ)$ et $(DP)$. Calculer $\dfrac{NM}{NC}$.
 
@@ -685,7 +685,7 @@ Sequenza di numeri interi infiniti: k+l ∙ a_k+a_l; mostrare k−l ∙ a_k−a_
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Trouver le plus grand α tel que, pour tous les x_1,...,x_2024, un certain indice i donne une somme des parties fractionnaires ≤ α.*
+*Déterminer le plus petit réel α tel que, pour tous les réels x_1 à x_2024, un indice i rende la somme des parties fractionnaires {xi−xj} au plus α*
 
 > Déterminer le plus petit réel $\alpha$ ayant la propriété suivante :
 >
@@ -706,11 +706,11 @@ Sequenza di numeri interi infiniti: k+l ∙ a_k+a_l; mostrare k−l ∙ a_k−a_
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Ricerca la più grande α tale che per tutte le x_1,...,x_2024 qualche indice i dia la somma delle parti frazionarie ≤ α*
+*Il più piccolo reale α tale che, per tutti gli x_1,...,x_2024, un indice i renda la somma delle parti frazionarie al più α*
 
-> Determinare il numero reale più grande $\alpha$ che ha la seguente proprietà:
+> Determinare il più piccolo numero reale $\alpha$ che ha la seguente proprietà:
 > 
-> Per tutti i numeri reali $x_1, \ldots, x_{2024}$, esiste sempre un indice $i$ con $1 \le i \le 2024$ tale che $$\{x_i - x_1\} + \{x_i - x_2\} + \{x_i - x_3\} + \cdots + \{x_i - x_{2024}\} \le \alpha.$$
+> Per tutti i numeri reali $x_1, \ldots, x_{2024}$, esiste sempre un indice $i$ con $1 \le i \le 2024$ tale che $$\{x_i - x_1\} + \{x_i - x_2\} + \{x_i - x_3\} + \cdots + \{x_i - x_{2023}\} + \{x_i - x_{2024}\} \le \alpha.$$
 > 
 > Ricordiamo che $\{x\}$ indica la parte frazionaria del numero reale $x$, cioè $\{x\} = x - \lfloor x \rfloor$ dove $\lfloor x \rfloor$ è la parte integrale di $x$ (il numero intero più grande inferiore o uguale a $x$). Per esempio, $\{1.2\} = 0.2$, $\{3\} = 0$ e $\{-2.4\} = 0.6$.
 
@@ -723,12 +723,12 @@ Sequenza di numeri interi infiniti: k+l ∙ a_k+a_l; mostrare k−l ∙ a_k−a_
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Find largest α such that for all x_1,...,x_2024 some index i gives sum of fractional parts ≤ α*
+*Smallest real α such that for all x_1,...,x_2024 some index i makes the sum of fractional parts {x_i−x_j} at most α*
 
-> Determine the largest real number $\alpha$ having the following property:
+> Determine the smallest real number $\alpha$ having the following property:
 > 
 > For all real numbers $x_1, \ldots, x_{2024}$, there always exists an index $i$ with $1 \le i \le 2024$ such that
-> $$\{x_i - x_1\} + \{x_i - x_2\} + \{x_i - x_3\} + \cdots + \{x_i - x_{2024}\} \le \alpha.$$
+> $$\{x_i - x_1\} + \{x_i - x_2\} + \{x_i - x_3\} + \cdots + \{x_i - x_{2023}\} + \{x_i - x_{2024}\} \le \alpha.$$
 > 
 > We recall that $\{x\}$ denotes the fractional part of the real number $x$, that is, $\{x\} = x - \lfloor x \rfloor$ where $\lfloor x \rfloor$ is the integer part of $x$ (the largest integer less than or equal to $x$). For example, $\{1.2\} = 0.2$, $\{3\} = 0$, and $\{-2.4\} = 0.6$.
 

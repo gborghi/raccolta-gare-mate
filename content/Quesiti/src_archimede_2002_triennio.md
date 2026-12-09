@@ -6,8 +6,6 @@ family: archimede
 year: '2002'
 level: triennio
 ---
-**Data della gara:** 20 novembre 2002
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2002_triennio"></div>
 
 

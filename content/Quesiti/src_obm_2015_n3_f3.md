@@ -154,7 +154,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Divisors alternating sum identity and characterization, find three solutions*
+*Seja $n$ um inteiro positivo e sejam $n = d_1 > d_2 > \cdots > d_k = 1$ seus divisores positivos.*
 
 > Seja $n$ um inteiro positivo e sejam $n = d_1 > d_2 > \cdots > d_k = 1$ seus divisores positivos.
 >

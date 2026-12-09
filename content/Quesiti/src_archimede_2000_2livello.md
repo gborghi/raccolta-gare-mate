@@ -6,8 +6,6 @@ family: archimede
 year: '2000'
 level: 2 livello
 ---
-**Data della gara:** 23 febbraio 2000
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2000_2livello"></div>
 
 

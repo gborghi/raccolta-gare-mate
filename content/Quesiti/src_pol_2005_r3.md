@@ -167,7 +167,7 @@ level: Olimpiade Polacca Round 3
 
 > Sia $k > 1$ un intero e sia $m = 4k^2 - 5$. Dimostrare che esistono interi positivi $a$ e $b$ tali che la successione $(x_n)$ definita da
 >
-> $$x_0 = a, \quad x_1 = b, \quad x_{n+2} = x_{n+1} + x_n \quad \text{for } n = 0, 1, 2, \ldots$$
+> $$x_0 = a, \quad x_1 = b, \quad x_{n+2} = x_{n+1} + x_n \quad \text{per } n = 0, 1, 2, \ldots$$
 >
 > abbia tutti i termini coprimi con $m$.
 

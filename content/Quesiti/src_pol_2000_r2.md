@@ -156,12 +156,12 @@ level: Olimpiade Polacca Round 2
 
 > Dimostrare o confutare che esiste una funzione $f : \mathbb{N} \to \mathbb{N}$ tale che
 >
-> $$f(f(n)) = 2n \quad \text{for all } n \in \mathbb{N}.$$
+> $$f(f(n)) = 2n \quad \text{per ogni } n \in \mathbb{N}.$$
 
 
 **Topic:** [[topic_funzionali|Equazioni funzionali e successioni]], [[topic_insiemi_funzioni|Insiemi e funzioni]]
 **Metodo:** [[method_bigezione|Bigezione / corrispondenza]], [[method_casework|Analisi per casi]]
-**Abilita:** [[skill_astrazione|Astrazione]], [[skill_riconoscimento_pattern|Riconoscimento di schemi]], [[skill_casework_accurato|Casework accurato]]
+**Abilita:** [[skill_astrazione|Astrazione]], [[skill_riconoscimento_pattern|Riconoscimento di schemi]], [[skill_casework_accurato|Analisi accurata per casi]]
 **Area:** [[Algebra e Analisi]]
 
 

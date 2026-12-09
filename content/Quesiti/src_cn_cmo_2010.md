@@ -68,13 +68,13 @@ level: China Mathematical Olympiad
 *Successione con ricorsione basata sul mcd, dimostrare che è primo infinite volte*
 
 > Dato un intero $k \ge 3$ e una successione $\{a_n\}$ che soddisfa $a_1 = 2k$ e, per ogni $n > k$,
-> $$a_{n+1} = \begin{cases} a_n + 1, & \text{if } a_n \text{ and } n \text{ are coprime,} \\ 2a_n, & \text{otherwise,} \end{cases}$$
+> $$a_{n+1} = \begin{cases} a_n + 1, & \text{se } a_n \text{ e } n \text{ sono coprimi,} \\ 2a_n, & \text{altrimenti,} \end{cases}$$
 > dimostrare che $a_n$ è un numero primo per infiniti $n$. (Proposto da Zhu Huawei)
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_funzionali|Equazioni funzionali / successioni]]
 **Metodo:** [[method_congruenze|Congruenze]], [[method_induzione|Induzione]], [[method_ricorsione|Ricorsione]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_lettura_attenta|Lettura attenta]], [[skill_casework_accurato|Casework accurato]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Riconoscimento di schemi]], [[skill_lettura_attenta|Lettura attenta]], [[skill_casework_accurato|Analisi accurata per casi]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Combinatoria, Logica e Probabilita]], [[Algebra e Analisi]]
 
 

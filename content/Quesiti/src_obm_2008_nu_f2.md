@@ -72,7 +72,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Finite-complement characterization via linear equation solution count*
+*Seja $\mathbb{N}=\{0,1,2,3,\ldots\}$.*
 
 > Seja $\mathbb{N}=\{0,1,2,3,\ldots\}$. Dados conjuntos $A,B\subseteq\mathbb{N}$, para cada inteiro positivo $n$ denote por $r(A,B,n)$ o número de soluções da equação $a+b=n$, $a\in A$, $b\in B$.
 >
@@ -174,7 +174,7 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Hyperboloid lines: existence of two lines and common angle with z=0*
+*Seja $H$ o hiperboloide de equação $3x^2+3y^2-z^2-1=0$.*
 
 > Seja $H$ o hiperboloide de equação $3x^2+3y^2-z^2-1=0$.
 >

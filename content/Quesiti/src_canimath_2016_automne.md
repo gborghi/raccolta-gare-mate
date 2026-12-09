@@ -125,7 +125,7 @@ La logica: chi ha rotto la finestra tra quattro bambini
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Colour 2016 collinear points in 3 colours, count ways*
+*Colorier 2016 points alignés en trois couleurs, voisins de couleurs différentes, chaque couleur utilisée au moins une fois : compter les façons*
 
 > 2016 points sont alignés sur une droite. De combien de manières peut-on les colorier en rouge, vert ou bleu, de sorte que deux points voisins quelconques soient de couleur différente, et que chaque couleur soit utilisée au moins une fois ?
 
@@ -358,7 +358,7 @@ Gioco: sostituire n a bordo; chi vince?
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Minimum integers equal to 1 in a 'jolie' list of 100 positive integers*
+*Liste jolie : entiers strictement positifs dont la somme égale le produit ; minimum de 1 dans une liste jolie de 100 nombres*
 
 > Une liste de nombres est dite jolie si elle est constituée de nombres entiers strictement positifs tels que la somme de ces entiers est égale à leur produit. Déterminer le plus petit nombre d’entiers égaux à un que peut contenir une jolie liste de 100 nombres.
 

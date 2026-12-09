@@ -60,7 +60,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Determine o ângulo BAC, dados os pontos médios e as condições de ângulos iguais no triângulo.*
+*Dado que os ângulos $ADC$ e $BAE$ são iguais, encontre o ângulo $BAC$.*
 
 > No triângulo $ABC$, $D$ é o ponto médio de $AB$ e $E$ o ponto do lado $BC$ tal que $BE = 2 \cdot EC$. Dado que os ângulos $ADC$ e $BAE$ são iguais, encontre o ângulo $BAC$.
 
@@ -105,7 +105,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Maximum pins placeable in a row of 20 holes under neighbor rules*
+*Determine qual é o número máximo de pinos que podem ser colocados.*
 
 > Em um jogo existem 20 buracos vazios em fila e o jogador deve colocar um pino em cada buraco de acordo com as seguintes regras:
 >
@@ -170,7 +170,7 @@ level: OBM Nível 2
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Among 15 naturals >1 and <1998 pairwise coprime, at least one is prime*
+*Mostre que pelo menos um desses 15 números é primo.*
 
 > São dados 15 números naturais maiores que $1$ e menores que $1998$ tais que dois quaisquer são primos entre si. Mostre que pelo menos um desses 15 números é primo.
 

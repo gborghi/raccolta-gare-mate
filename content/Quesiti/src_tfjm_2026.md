@@ -15,7 +15,7 @@ level: TFJM²
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Chip-eating game on a layout of n piles of n chips: two players alternate, a chip may be eaten only if its neighbours are still covered; count states and analyse optimal strategies, then repeat on a pyramid layout.*
+*Guerre à l’apéro : deux joueuses mangent des chips sur n piles de n chips, une chips n’étant accessible que si elle est découverte ; états, stratégies, puis pyramide.*
 
 > 1. Guerre à l'apéro
 >
@@ -909,7 +909,7 @@ level: TFJM²
 > 
 > Tra questi, distingueremo:
 > 
-> - un numero rotativo (nombre rotatif): un numero tale che la permutazione consiste nel spostare la prima cifra per la ultima, e è questa cifra che viene raddoppiata. Ad esempio, $253$ sarebbe rotabile se il suo doppio fosse $526$. - un numero fitatorio (nombre fitator): un numero tale che la permutazione consiste nel spostare l'ultima cifra al primo, ed è questa cifra che viene raddoppiata. Ad esempio, $253$ sarebbe fitatoria se il suo doppio fosse $625$.
+> - un numero rotativo (nombre rotatif): un numero tale che la permutazione consiste nel spostare la prima cifra per la ultima, e è questa cifra che viene raddoppiata. Ad esempio, $253$ sarebbe rotativo se il suo doppio fosse $534$. - un numero fitatorio (nombre fitator): un numero tale che la permutazione consiste nel spostare l'ultima cifra al primo, ed è questa cifra che viene raddoppiata. Ad esempio, $253$ sarebbe fitatoria se il suo doppio fosse $625$.
 > 
 > Il numero $163$ non è né rotativo né fitatorio. Vedi figura 9.
 > 
@@ -944,7 +944,7 @@ level: TFJM²
 > 
 > Among these, we distinguish:
 > 
->    - a rotative number (nombre rotatif): a number such that the permutation consists in moving the first digit to last, and it is this digit that is doubled. For example, $253$ would be rotative if its double were $526$.
+>    - a rotative number (nombre rotatif): a number such that the permutation consists in moving the first digit to last, and it is this digit that is doubled. For example, $253$ would be rotative if its double were $534$.
 >    - a fitatory number (nombre fitator): a number such that the permutation consists in moving the last digit to first, and it is this digit that is doubled. For example, $253$ would be fitatory if its double were $625$.
 > 
 > The number $163$ is neither rotative nor fitatory. See Figure 9.

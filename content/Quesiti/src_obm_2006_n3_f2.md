@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count ordered pairs (83;89) called 'century pairs'*
+*Quantos são os pares centenários?*
 
 > O par ordenado $(83;89)$ é chamado de par centenário porque $83 + 8 + 9 = 89 + 8 + 3 = 100$, isto é, a soma de cada número com os dígitos do outro número é 100. Quantos são os pares centenários?
 
@@ -158,7 +158,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Side length of cross-section of regular octahedron by a plane*
+*Qual a maior quantidade de lados que pode ter uma secção determinada por um plano em um octaedro regular?*
 
 > Qual a maior quantidade de lados que pode ter uma secção determinada por um plano em um octaedro regular?
 

@@ -99,10 +99,10 @@ level: RMO
 *Trovare numeri naturali m e n con condizioni sulla somma delle cifre in base 10*
 
 > Per ogni numero naturale $n$, scritto in base 10, si indichi con $s(n)$ la somma di tutte le sue cifre. Determinare tutti i numeri naturali $m$ e $n$ tali che $m < n$ e
-> $$(s(n))^2 = m \quad \text{and} \quad (s(m))^2 = n.$$
+> $$(s(n))^2 = m \quad \text{e} \quad (s(m))^2 = n.$$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
-**Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]], [[method_congruenze|Congruenze]]
+**Metodo:** [[method_casework|Analisi per casi]], [[method_estremalita|Estremalità]], [[method_congruenze|Congruenze]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_stima|Stima]]
 **Area:** [[Aritmetica e Teoria dei Numeri]]
 

@@ -61,15 +61,15 @@ level: INMO
 <div class="qlang-split" data-lang="it"></div>
 
 
-*0/1 sequence based on the parity of the number of divisors; rational or irrational?*
+*Successione di 0 e 1 secondo la parità del numero di divisori: il decimale è razionale o irrazionale?*
 
-> Define a sequence $(a_n)_{n \ge 1}$ as follows:
-> $$a_n = \begin{cases} 0, & \text{if the number of positive divisors of } n \text{ is odd,} \\ 1, & \text{if the number of positive divisors of } n \text{ is even.} \end{cases}$$
-> (I divisori positivi di $n$ includono $1$ nonché $n$.) Sia $x = 0.a_1 a_2 a_3 \ldots$ il numero reale la cui espansione decimale contiene $a_n$ alla $n$-esima cifra, $n \ge 1$. Determinare, con dimostrazione, se $x$ è razionale o irrazionale.
+> Si definisca una successione $(a_n)_{n \ge 1}$ così:
+> $$a_n = \begin{cases} 0, & \text{se il numero dei divisori positivi di } n \text{ è dispari,} \\ 1, & \text{se il numero dei divisori positivi di } n \text{ è pari.} \end{cases}$$
+> (I divisori positivi di $n$ comprendono sia $1$ sia $n$.) Sia $x = 0.a_1 a_2 a_3 \ldots$ il numero reale la cui espansione decimale contiene $a_n$ all'$n$-esima cifra, $n \ge 1$. Determinare, con dimostrazione, se $x$ è razionale o irrazionale.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_insiemi_funzioni|Insiemi e funzioni]]
 **Metodo:** [[method_induzione|Induzione]], [[method_congruenze|Congruenze]]
-**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_lettura_attenta|Lettura attenta]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_riconoscimento_pattern|Riconoscimento di schemi]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
 
 

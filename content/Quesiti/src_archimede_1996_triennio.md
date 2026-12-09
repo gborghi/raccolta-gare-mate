@@ -273,8 +273,8 @@ level: triennio
 
 > What is the square of the square of the square of 8?
 >
-> - **(A)** 28
-> - **(B)** 84
+> - **(A)** $2^8$
+> - **(B)** $8^4$
 > - **(C)** $8^6$
 > - **(D)** $8^8$
 > - **(E)** $2^{64}$.
@@ -498,7 +498,7 @@ level: triennio
 
 *Units digit of a sum of squares*
 
-> What is the units digit of 12 + 22 + 32 + . . . + 19962?
+> What is the units digit of $1^2$ + 22 + 32 + . . . + $1996^2$?
 >
 > - **(A)** 1
 > - **(B)** 2

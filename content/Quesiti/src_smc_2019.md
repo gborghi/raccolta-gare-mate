@@ -554,7 +554,7 @@ level: Senior Mathematical Challenge
 
 *Area di un rombo in cui un cerchio unitario è tangente a tutti e quattro i lati e gli angoli minori misurano 60°*
 
-> Um círculo de raio $1$ é tangente aos lados de um losango, como mostrado. Cada um dos ângulos menores entre os lados do losango mede $60^\circ$.
+> Un cerchio di raggio $1$ è tangente ai lati di un rombo, come in figura. Ciascuno degli angoli minori fra i lati del rombo misura $60^\circ$.
 >
 > Qual è l'area del rombo?
 >

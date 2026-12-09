@@ -15,7 +15,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Simplify a ratio of powers of 2*
+*A razão $\dfrac{(2^{4})^{8}}{(4^{8})^{2}}$ é igual a:*
 
 > A razão $\dfrac{(2^{4})^{8}}{(4^{8})^{2}}$ é igual a:
 >
@@ -74,7 +74,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Total weight of a stack of cubic boxes*
+*Se cada caixa pesa $25$ kg, quanto pesa toda a pilha?*
 
 > Num armazém foram empilhadas embalagens cúbicas conforme mostra a figura a seguir. Se cada caixa pesa $25$ kg, quanto pesa toda a pilha?
 >
@@ -200,7 +200,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Place 1 to 9 in a propeller so blade sums are equal and maximal*
+*Esse valor é:*
 
 > Escreva os números inteiros de $1$ a $9$ nos nove quadradinhos, de forma que as somas dos quatro números em cada uma das pás da “hélice” sejam iguais e de maior valor possível. Esse valor é:
 >
@@ -263,7 +263,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Self-referential question about letters in the incorrect answers*
+*Qual é a quantidade total de letras de todas as respostas incorretas desta questão?*
 
 > Qual é a quantidade total de letras de todas as respostas incorretas desta questão?
 >
@@ -378,7 +378,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Area of a square hole formed by rearranging four congruent rectangles*
+*A área do buraco é igual a:*
 
 > Um quadrado de área $1$ foi dividido em $4$ retângulos congruentes, conforme indicado no desenho à esquerda. Em seguida, os quatro retângulos foram reagrupados de maneira a formar um quadrado, com um buraco quadrado no centro, conforme indica o desenho à direita.
 >
@@ -447,7 +447,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Total length of a polygonal line drawn with a repeating pattern*
+*Seu comprimento total é igual a:*
 
 > A linha poligonal $AB$ é desenhada mantendo-se sempre o mesmo padrão mostrado na figura. Seu comprimento total é igual a:
 >
@@ -577,7 +577,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Fraction of road travelled when turning back for a magazine*
+*Que fração do caminho já tinha percorrido neste ponto?*
 
 > Marcelo leva exatamente $20$ minutos para ir de sua casa até a escola. Uma certa vez, durante o caminho, percebeu que esquecera em casa a revista Eureka! que ia mostrar para a classe; ele sabia que se continuasse a andar, chegaria à escola $8$ minutos antes do sinal, mas se voltasse para pegar a revista, no mesmo passo, chegaria atrasado $10$ minutos. Que fração do caminho já tinha percorrido neste ponto?
 >
@@ -633,7 +633,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Interpret a bar graph of monthly revenue of two companies*
+*Com base nesse gráfico, podemos afirmar que:*
 
 > O gráfico abaixo mostra o faturamento mensal das empresas A e B no segundo semestre de $2001$.
 >
@@ -720,7 +720,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Compare car trip cost (gasoline plus toll) versus bus*
+*Custo da viagem de carro, gasolina e pedágio, dividida com duas amigas, comparado com o ônibus de 80 reais*
 
 > Patrícia mora em São Paulo e quer visitar o Rio de Janeiro num feriado prolongado. A viagem de ida e volta, de ônibus, custa $80$ reais, mas Patrícia está querendo ir com seu carro, que faz, em média, $12$ quilômetros com um litro de gasolina. O litro da gasolina custa, em média, R\$$1{,}60$ e Patrícia calcula que terá de rodar cerca de $900$ quilômetros com seu carro e pagar $48$ reais de pedágio. Ela irá de carro e para reduzir suas despesas, chama duas amigas, que irão repartir com ela todos os gastos. Dessa forma, não levando em conta o desgaste do carro e outras despesas inesperadas, Patrícia irá:
 >
@@ -746,15 +746,19 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Compare the cost of the car trip (gasoline plus tolls) with that of the bus.*
+*Costo del viaggio in auto, benzina e pedaggio, diviso con due amiche, rispetto all'autobus da 80 reais*
 
-> Patricia lives in Sao Paulo and wants to visit Rio de Janeiro on a prolonged holiday. The trip there and back, by car, is $800$ km, and Patricia is sure that with the car she will spend on fuel, doing $12$ kilometers with one litre of gasoline. The litre of gasoline costs, on average, R\$$1{,}60$. She figures the car will run about $900$ kilometers and she will pay $48$ reais of toll. Going by car she will spend on these expenses; but as friends who already went by car for the same trip told her of their expenses, this way, going by car instead of by bus, Patricia will:
+> Patrícia abita a San Paolo e vuole andare a Rio de Janeiro in un fine settimana lungo. L'andata e il ritorno in autobus costano $80$ reais, ma Patrícia vuole andare con la sua auto, che fa in media $12$ chilometri con un litro di benzina. Il litro di benzina costa in media R\$ $1{,}60$ e Patrícia calcola che dovrà percorrere circa $900$ chilometri e pagare $48$ reais di pedaggio. Andrà in auto e, per ridurre le spese, chiama due amiche, che divideranno con lei tutte le spese. Così, senza contare l'usura dell'auto e altre spese impreviste, Patrícia:
 >
-> - **(A)** economize R\$$20{,}00$.
-> - **(B)** spend only R\$$2{,}00$ more.
-> - **(C)** economize R\$$24{,}00$.
-> - **(D)** spende quanto se prendesse l'autobus.
-> - **(E)** spend R\$$14{,}00$ more.
+> (A) risparmierà R\$ $20{,}00$.
+>
+> (B) spenderà solo R\$ $2{,}00$ in più.
+>
+> (C) risparmierà R\$ $24{,}00$.
+>
+> (D) spenderà quanto se prendesse l'autobus.
+>
+> (E) spenderà R\$ $14{,}00$ in più.
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -767,15 +771,19 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Compare car trip cost (gasoline plus toll) versus bus*
+*Car trip cost, gasoline and toll, shared with two friends, compared with an 80-reais bus fare*
 
-> Patricia lives in Sao Paulo and wants to visit Rio de Janeiro on a prolonged holiday. The trip there and back, by car, is $800$ km, and Patricia is sure that with the car she will spend on fuel, doing $12$ kilometers with one litre of gasoline. The litre of gasoline costs, on average, R\$$1{,}60$. She figures the car will run about $900$ kilometers and she will pay $48$ reais of toll. Going by car she will spend on these expenses; but as friends who already went by car for the same trip told her of their expenses, this way, going by car instead of by bus, Patricia will:
+> Patrícia lives in São Paulo and wants to visit Rio de Janeiro on a long holiday. The round trip by bus costs $80$ reais, but Patrícia wants to go in her own car, which does on average $12$ kilometres on one litre of gasoline. A litre of gasoline costs on average R\$ $1{,}60$ and Patrícia reckons she will drive about $900$ kilometres and pay $48$ reais in tolls. She will go by car and, to cut her expenses, she asks two friends to come, and they will share all the costs with her. Thus, leaving aside wear on the car and other unexpected expenses, Patrícia will:
 >
-> - **(A)** economize R\$$20{,}00$.
-> - **(B)** spend only R\$$2{,}00$ more.
-> - **(C)** economize R\$$24{,}00$.
-> - **(D)** spend the same as if she went by bus.
-> - **(E)** spend R\$$14{,}00$ more.
+> (A) save R\$ $20{,}00$.
+>
+> (B) spend only R\$ $2{,}00$ more.
+>
+> (C) save R\$ $24{,}00$.
+>
+> (D) spend the same as if she went by bus.
+>
+> (E) spend R\$ $14{,}00$ more.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_lettura_attenta|Lettura attenta]]
@@ -811,9 +819,9 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Minimum number of children to prefer the bus company option*
+*Numero minimo di bambini per cui la scuola deve preferire l'azienda dei pullman*
 
-> A school is going to organize an excursion to the zoo. There are two options of transport. The first option is to rent "vans": each van can carry $8$ children and its rental costs R\$$60{,}00$. The second option is to contract a company that does the service: the company hires buses with capacity for $48$ children and charges R\$$237{,}00$, plus R\$$120{,}00$ per bus used. The school is going to prefer the bus company if there are at least $N$ children. The value of $N$ is:
+> Una scuola organizza una gita allo zoo. Ci sono due possibilità di trasporto. La prima è noleggiare delle van: ogni van porta al massimo $6$ bambini e il noleggio costa R\$ $60{,}00$. La seconda è affidare il servizio a un'azienda: l'azienda usa pullman da $48$ bambini e chiede R\$ $237{,}00$, più R\$ $120{,}00$ per ogni pullman usato. La scuola deve preferire l'azienda dei pullman se alla gita vanno almeno $N$ bambini. Il valore di $N$ è:
 >
 > (A) $28$ (B) $31$ (C) $32$ (D) $33$ (E) $36$
 
@@ -829,10 +837,10 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Minimum number of children to prefer the bus company option*
+*Minimum number of children for which the school should prefer the bus company*
 
-> A school is going to organize an excursion to the zoo. There are two options of transport. The first option is to rent "vans": each van can carry $8$ children and its rental costs R\$$60{,}00$. The second option is to contract a company that does the service: the company hires buses with capacity for $48$ children and charges R\$$237{,}00$, plus R\$$120{,}00$ per bus used. The school is going to prefer the bus company if there are at least $N$ children. The value of $N$ is:
-> 
+> A school is going to organize a trip to the zoo. There are two transport options. The first is to rent vans: each van can carry up to $6$ children and the rental costs R\$ $60{,}00$. The second is to hire a company to do the job: the company uses buses with room for $48$ children and charges R\$ $237{,}00$, plus R\$ $120{,}00$ for each bus used. The school should prefer the bus company if at least $N$ children go on the trip. The value of $N$ is:
+>
 > (A) $28$ (B) $31$ (C) $32$ (D) $33$ (E) $36$
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
@@ -1113,7 +1121,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of bottles to empty a tank using a level-vs-bottles table*
+*Quantidade de garrafas enchidas: $0,\ 200,\ 400,\ 600$ Nível do tanque (cm): $210,\ 170,\ 130,\ 90$*
 
 > Um produtor de leite engarrafa diariamente toda a produção de leite de sua fazenda. Depois de tirado, o leite segue para um tanque de forma cilíndrica e então é engarrafado, conforme vemos na figura a seguir. Na tabela vemos a quantidade de garrafas que foram enchidas e o nível do leite dentro do tanque. Depois de quantas garrafas serem enchidas o tanque ficará vazio?
 >
@@ -1182,7 +1190,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Count occurrences of the digit 5 writing integers 100 to 999*
+*Escrevendo todos os números inteiros de $100$ a $999$, quantas vezes escrevemos o algarismo $5$?*
 
 > Escrevendo todos os números inteiros de $100$ a $999$, quantas vezes escrevemos o algarismo $5$?
 >

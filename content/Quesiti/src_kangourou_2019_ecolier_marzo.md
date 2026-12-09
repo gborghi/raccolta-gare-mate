@@ -54,6 +54,7 @@ level: kangourou
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]
 
 
+
 <span class="atom-split" id="q02" data-atom="q02" data-title="Quesito 2" data-tags="topic_logica,method_backward,skill_ragionamento_geometrico"></span>
 
 <div class="qlang-switch" data-default="it"></div>

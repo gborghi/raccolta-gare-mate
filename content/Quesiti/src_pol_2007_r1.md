@@ -401,7 +401,7 @@ level: Olimpiade Polacca Round 1
 
 > Un polinomio $W$ a coefficienti reali assume solo valori positivi sul segmento $[a,b]$ ($a<b$). Dimostrare che esistono polinomi $P$ e $Q_1,Q_2,\ldots,Q_m$ tali che
 >
-> $$W(x)=P(x)^2+(x-a)(b-x)\sum_{i=1}^{m}Q_i(x)^2 \quad\text{for all real }x.$$
+> $$W(x)=P(x)^2+(x-a)(b-x)\sum_{i=1}^{m}Q_i(x)^2 \quad\text{per tutti i reali }x.$$
 
 **Topic:** [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_induzione|Induzione]]

@@ -12,107 +12,148 @@ level: OBM Nível 3
 
 <span class="atom-split" id="q01" data-atom="q01" data-title="Quesito 1" data-tags="topic_aritmetica,method_fattorizzazione,method_conteggio,method_casework,skill_conteggio_sistematico,skill_lettura_attenta"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Count the divisors less than 2007 of the largest divisor of 123456 below 2007*
+*Quantos divisores positivos de 123456 são menores que 2007*
 
-> Consider the number $123456$, whose factorization is $123456 = 2^7 \cdot 3 \cdot 643$. Let $d$ be a divisor of $123456$ that is less than $2007$ (take the largest such divisor). Determine the total number of divisors of $d$ that are less than $2007$.
+> Quantos divisores positivos do número $123456$ são menores que $2007$?
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_conteggio|Conteggio]], [[method_casework|Casework]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Aritmetica e Teoria dei Numeri]]
 **Risposta:** 17
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1zX7z5wzrS24GDIg6SjMeYYN4pu7op9WA/view)
-
-> [!warning] Estratto/tradotto da verificare con la fonte.
+**Fonte:** apri PDF
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Conta i divisori, minori di 2007, del più grande divisore di 123456 che sia inferiore a 2007*
+*Quanti divisori positivi di 123456 sono minori di 2007*
 
-> Si consideri il numero $123456$, la cui fattorizzazione è $123456 = 2^7 \cdot 3 \cdot 643$. Sia $d$ un divisore di $123456$ minore di $2007$ (si prenda il più grande tra tali divisori). Determinare il numero totale dei divisori di $d$ che sono minori di $2007$.
-
-> [!warning] Estratto/tradotto: da verificare con la fonte.
+> Quanti divisori positivi del numero $123456$ sono minori di $2007$?
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_conteggio|Conteggio]], [[method_casework|Casework]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]]
 **Area:** [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** 17
+**Fonte:** apri PDF
+
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*How many positive divisors of 123456 are less than 2007*
+
+> How many positive divisors of the number $123456$ are less than $2007$?
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
+**Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_conteggio|Conteggio]], [[method_casework|Casework]]
+**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_lettura_attenta|Lettura attenta]]
+**Area:** [[Aritmetica e Teoria dei Numeri]]
+**Answer:** 17
+**Fonte:** apri PDF
 
 
 
 <span class="atom-split" id="q02" data-atom="q02" data-title="Quesito 2" data-tags="topic_probabilita,topic_geometria_analitica,method_coordinate,skill_modellizzazione,skill_manipolazione_algebrica,skill_ragionamento_geometrico"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Geometric probability that a random point on a segment lies within distance 5/3 of the origin*
+*Valor de 2^5 3^5 p^2, sendo p a probabilidade de um ponto de x+y=2, x,y≥0, distar da origem no máximo 5/3*
 
-> A point $B = (x; y)$ is chosen at random on the points of the segment $A$ that lies on the line $x + y = 2$ with $0 \le x \le 2$ (so $A$ runs from $(0,2)$ to $(2,0)$). Let $P$ be the origin. Determine the probability $p$ that the chosen point $B$ is at distance at most $\frac{5}{3}$ from the origin, that is, that $\sqrt{x^2 + y^2} \le \frac{5}{3}$. The probability equals the length of the sub-segment $\overline{P_1 P_2}$ of $A$ satisfying the condition, divided by the length of $A$, which is $\sqrt{(0-2)^2 + (2-0)^2} = 2\sqrt{2}$.
+> Considere o conjunto $A$ dos pares ordenados $(x;y)$ de reais não negativos tais que $x + y = 2$. Se a probabilidade de um elemento de $A$ escolhido aleatoriamente estar a uma distância da origem menor ou igual a $\dfrac{5}{3}$ é $p$, quanto vale $2^{5} 3^{5} p^{2}$?
 
 **Topic:** [[topic_probabilita|Probabilità]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_coordinate|Coordinate]]
 **Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Geometria]]
 **Risposta:** 3024
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1zX7z5wzrS24GDIg6SjMeYYN4pu7op9WA/view)
-
-> [!warning] Estratto/tradotto da verificare con la fonte.
+**Fonte:** apri PDF
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Probabilità geometrica che un punto scelto a caso su un segmento si trovi a una distanza non superiore a 5/3 dall'origine*
+*Valore di 2^5 3^5 p^2, dove p è la probabilità che un punto di x+y=2, x,y≥0, disti dall'origine al più 5/3*
 
-> Un punto $B = (x; y)$ viene scelto a caso tra i punti del segmento $A$ che giace sulla retta $x + y = 2$ con $0 \le x \le 2$ (così $A$ va da $(0,2)$ a $(2,0)$). Sia $P$ l'origine. Determinare la probabilità $p$ che il punto scelto $B$ sia a distanza non superiore a $\frac{5}{3}$ dall'origine, cioè che $\sqrt{x^2 + y^2} \le \frac{5}{3}$. La probabilità è uguale alla lunghezza del sottosegmento $\overline{P_1 P_2}$ di $A$ che soddisfa la condizione, divisa per la lunghezza di $A$, che è $\sqrt{(0-2)^2 + (2-0)^2} = 2\sqrt{2}$.
-
-> [!warning] Estratto/tradotto: da verificare con la fonte.
+> Sia $A$ l'insieme delle coppie ordinate $(x;y)$ di reali non negativi tali che $x + y = 2$. Se la probabilità che un elemento di $A$ scelto a caso disti dall'origine al più $\dfrac{5}{3}$ è $p$, quanto vale $2^{5} 3^{5} p^{2}$?
 
 **Topic:** [[topic_probabilita|Probabilità]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_coordinate|Coordinate]]
 **Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Geometria]]
+**Risposta:** 3024
+**Fonte:** apri PDF
+
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Value of 2^5 3^5 p^2, where p is the probability that a point of x+y=2, x,y≥0, is at most 5/3 from the origin*
+
+> Let $A$ be the set of ordered pairs $(x;y)$ of nonnegative reals such that $x + y = 2$. If the probability that a randomly chosen element of $A$ lies at distance at most $\dfrac{5}{3}$ from the origin is $p$, what is the value of $2^{5} 3^{5} p^{2}$?
+
+**Topic:** [[topic_probabilita|Probabilità]], [[topic_geometria_analitica|Geometria analitica]]
+**Metodo:** [[method_coordinate|Coordinate]]
+**Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
+**Area:** [[Combinatoria, Logica e Probabilita]], [[Geometria]]
+**Answer:** 3024
+**Fonte:** apri PDF
 
 
 
 <span class="atom-split" id="q03" data-atom="q03" data-title="Quesito 3" data-tags="topic_aritmetica,topic_algebra,method_estremalita,method_fattorizzazione,skill_manipolazione_algebrica,skill_stima,skill_riconoscimento_pattern"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Digit sum of the integer nearest to the square root of the 1000-digit repunit*
+*Soma dos algarismos do inteiro mais próximo da raiz quadrada do repunit de 1000 uns*
 
-> Consider the number $\underbrace{11\ldots1}_{1000\ \text{ones}} = \dfrac{10^{1000} - 1}{9}$ consisting of one thousand digits all equal to $1$. Determine the sum of the digits of the integer that is nearest to $\sqrt{\underbrace{11\ldots1}_{1000\ \text{ones}}}$.
+> Qual é a soma dos algarismos do inteiro mais próximo de $\sqrt{\underbrace{111\ldots 1}_{1000 \text{ uns}}}$?
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_stima|Stima]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
 **Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Algebra e Analisi|Algebra and analysis]]
 **Risposta:** 1500
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1zX7z5wzrS24GDIg6SjMeYYN4pu7op9WA/view)
-
-> [!warning] Estratto/tradotto da verificare con la fonte.
+**Fonte:** apri PDF
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Somma delle cifre dell'intero più vicino alla radice quadrata del repunit di 1000 cifre*
+*Somma delle cifre dell'intero più vicino alla radice quadrata del repunit di 1000 uni*
 
-> Si consideri il numero $\underbrace{11\ldots1}_{1000\ \text{ones}} = \dfrac{10^{1000} - 1}{9}$ costituito da mille cifre tutte uguali a $1$. Si determini la somma delle cifre dell'intero più vicino a $\sqrt{\underbrace{11\ldots1}_{1000\ \text{ones}}}$.
-
-> [!warning] Estratto/tradotto: da verificare con la fonte.
-
+> Qual è la somma delle cifre dell'intero più vicino a $\sqrt{\underbrace{111\ldots 1}_{1000 \text{ uni}}}$?
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_stima|Stima]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
+**Risposta:** 1500
+**Fonte:** apri PDF
+
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Sum of the digits of the integer nearest to the square root of the 1000-digit repunit*
+
+> What is the sum of the digits of the integer nearest to $\sqrt{\underbrace{111\ldots 1}_{1000 \text{ ones}}}$?
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
+**Metodo:** [[method_estremalita|Estremalità]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_stima|Stima]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
+**Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]], [[Algebra e Analisi|Algebra and analysis]]
+**Answer:** 1500
+**Fonte:** apri PDF
 
 
 
@@ -175,12 +216,12 @@ level: OBM Nível 3
 
 <span class="atom-split" id="q05" data-atom="q05" data-title="Quesito 5" data-tags="topic_combinatoria,method_casework,method_conteggio,method_ricorsione,skill_conteggio_sistematico,skill_riconoscimento_pattern"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Number of valid two-letter colorings of a board with no two equal consecutive letters in the first row*
+*Número de colorações vermelho/azul dos 25 vértices de um quadrado 4×4 com exatamente dois vértices vermelhos por quadrado unitário*
 
-> Each cell of a board is to be coloured using one of the two letters $V$ or $A$. A colouring of the first row is any assignment of one of these letters to each of its cells. Once the first row is coloured, every other cell of the board is forced according to the filling rule of the board, and a colouring is valid only if no two consecutive cells in the first row carry the same letter, with the analogous condition propagating through the rest of the board. For the board in question, determine the total number of valid colourings. In general, for an $n \times n$ board the number of such colourings is $2^{n+1} - 2$.
+> Um quadrado $4 \times 4$ é dividido em $16$ quadrados unitários. Cada um dos $25$ vértices desses quadrados deve ser colorido de vermelho ou azul. Ache o número de colorações diferentes tais que cada quadrado unitário possua exatamente dois vértices vermelhos.
 
 ![[src_obm_2007_n3_f2__Q05.png]]
 
@@ -189,107 +230,149 @@ level: OBM Nível 3
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
 **Risposta:** 62
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1zX7z5wzrS24GDIg6SjMeYYN4pu7op9WA/view)
-
-> [!warning] Estratto/tradotto da verificare con la fonte.
+**Fonte:** apri PDF
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Numero di colorazioni valide a due lettere di una scacchiera in cui, nella prima riga, non ci sono due lettere consecutive uguali*
+*Numero di colorazioni rosso/blu dei 25 vertici di un quadrato 4×4 con esattamente due vertici rossi per quadrato unitario*
 
-> Ogni cella di una griglia deve essere colorata usando una delle due lettere $V$ o $A$. Una colorazione della prima riga è qualsiasi assegnazione di una di queste lettere a ciascuna delle sue celle. Una volta colorata la prima riga, tutte le altre celle della griglia sono determinate in modo forzato secondo la regola di compilazione della griglia, e una colorazione è valida solo se non vi sono due celle consecutive nella prima riga che portino la stessa lettera, con la condizione analoga che si propaga nel resto della griglia. Per la griglia in questione, determinare il numero totale di colorazioni valide. In generale, per una griglia $n \times n$ il numero di tali colorazioni è $2^{n+1} - 2$.
+> Un quadrato $4 \times 4$ è diviso in $16$ quadrati unitari. Ciascuno dei $25$ vertici di questi quadrati va colorato di rosso o di blu. Trovare il numero di colorazioni diverse tali che ogni quadrato unitario abbia esattamente due vertici rossi.
 
 ![[src_obm_2007_n3_f2__Q05.png]]
-
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_ricorsione|Ricorsione]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
+**Risposta:** 62
+**Fonte:** apri PDF
+
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Number of red/blue colourings of the 25 vertices of a 4×4 square with exactly two red vertices on each unit square*
+
+> A $4 \times 4$ square is divided into $16$ unit squares. Each of the $25$ vertices of these squares is to be coloured red or blue. Find the number of distinct colourings such that each unit square has exactly two red vertices.
+
+**Topic:** [[topic_combinatoria|Combinatoria]]
+**Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_ricorsione|Ricorsione]]
+**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
+**Area:** [[Combinatoria, Logica e Probabilita]]
+**Answer:** 62
+**Fonte:** apri PDF
 
 
 
 <span class="atom-split" id="q06" data-atom="q06" data-title="Quesito 6" data-tags="topic_aritmetica,topic_algebra,method_casework,method_fattorizzazione,method_disuguaglianze,skill_casework_accurato,skill_manipolazione_algebrica"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all positive-integer pairs (x,y) satisfying x^2 - xy + y^2 = 2x + 2y*
+*Pares de inteiros positivos (x,y) tais que 2(x+y)+xy = x^2+y^2*
 
-> Determine all pairs $(x, y)$ of positive integers that satisfy $x^2 + y^2 - xy - 2x - 2y = 0$, equivalently $x^2 - xy + y^2 = 2x + 2y$.
+> Ache todos os pares $(x, y)$ de inteiros positivos tais que $2(x + y) + xy = x^{2} + y^{2}$.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_casework|Casework]], [[method_fattorizzazione|Fattorizzazione]], [[method_disuguaglianze|Disuguaglianze]]
 **Abilita:** [[skill_casework_accurato|Casework accurato]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
 **Risposta:** $(x,y) \in \{(2,4),(4,2),(4,4)\}$
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1zX7z5wzrS24GDIg6SjMeYYN4pu7op9WA/view)
-
-> [!warning] Estratto/tradotto da verificare con la fonte.
+**Fonte:** apri PDF
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Trovare tutte le coppie di interi positivi (x,y) che soddisfano x^2 - xy + y^2 = 2x + 2y*
+*Coppie di interi positivi (x,y) tali che 2(x+y)+xy = x^2+y^2*
 
-> Determinare tutte le coppie $(x, y)$ di interi positivi che soddisfano $x^2 + y^2 - xy - 2x - 2y = 0$, equivalentemente $x^2 - xy + y^2 = 2x + 2y$.
-
-> [!warning] Estratto/tradotto: da verificare con la fonte.
+> Trovare tutte le coppie $(x, y)$ di interi positivi tali che $2(x + y) + xy = x^{2} + y^{2}$.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_casework|Casework]], [[method_fattorizzazione|Fattorizzazione]], [[method_disuguaglianze|Disuguaglianze]]
 **Abilita:** [[skill_casework_accurato|Casework accurato]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
+**Risposta:** $(x,y) \in \{(2,4),(4,2),(4,4)\}$
+**Fonte:** apri PDF
+
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Pairs of positive integers (x,y) such that 2(x+y)+xy = x^2+y^2*
+
+> Find all pairs $(x, y)$ of positive integers such that $2(x + y) + xy = x^{2} + y^{2}$.
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
+**Metodo:** [[method_casework|Casework]], [[method_fattorizzazione|Fattorizzazione]], [[method_disuguaglianze|Disuguaglianze]]
+**Abilita:** [[skill_casework_accurato|Casework accurato]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
+**Area:** [[Aritmetica e Teoria dei Numeri]], [[Algebra e Analisi]]
+**Answer:** $(x,y) \in \{(2,4),(4,2),(4,4)\}$
+**Fonte:** apri PDF
 
 
 
 <span class="atom-split" id="q07" data-atom="q07" data-title="Quesito 7" data-tags="topic_aritmetica,method_casework,method_congruenze,method_fattorizzazione,skill_casework_accurato,skill_conteggio_sistematico"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Find all six-digit numbers of the form AABBB that are one less than a perfect square*
+*Números de seis algarismos da forma AAABBB tais que n+1 é um quadrado perfeito*
 
-> Determine all six-digit numbers $n$ of the form $\overline{AABBB}$ (the first two digits both equal to $A$ and the last three digits both equal to $B$, with $A \neq B$) such that $n + 1$ is a perfect square; that is, find all $n = \overline{AABBB}$ for which there exists a positive integer $k$ with $k^2 = n + 1$.
+> Encontre todos os números $n$ de seis algarismos da forma $AAABBB$, em que $A$ e $B$ são algarismos diferentes e não nulos e $n + 1$ é um quadrado perfeito.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_congruenze|Congruenze]], [[method_fattorizzazione|Fattorizzazione]]
 **Abilita:** [[skill_casework_accurato|Casework accurato]], [[skill_conteggio_sistematico|Conteggio sistematico]]
 **Area:** [[Aritmetica e Teoria dei Numeri]]
 **Risposta:** $111555$ and $444888$
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1zX7z5wzrS24GDIg6SjMeYYN4pu7op9WA/view)
-
-> [!warning] Estratto/tradotto da verificare con la fonte.
+**Fonte:** apri PDF
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Trovare tutti i numeri di sei cifre della forma AABBB che sono minori di un quadrato perfetto di una unità*
+*Numeri di sei cifre della forma AAABBB tali che n+1 è un quadrato perfetto*
 
-> Determinare tutti i numeri di sei cifre $n$ della forma $\overline{AABBB}$ (le prime due cifre sono entrambe uguali a $A$ e le ultime tre cifre sono entrambe uguali a $B$, con $A \neq B$) tali che $n + 1$ sia un quadrato perfetto; vale a dire, trovare tutti gli $n = \overline{AABBB}$ per i quali esiste un numero intero positivo $k$ tale che $k^2 = n + 1$.
-
-> [!warning] Estratto/tradotto: da verificare con la fonte.
+> Trovare tutti i numeri $n$ di sei cifre della forma $AAABBB$, in cui $A$ e $B$ sono cifre diverse e non nulle e $n + 1$ è un quadrato perfetto.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_congruenze|Congruenze]], [[method_fattorizzazione|Fattorizzazione]]
 **Abilita:** [[skill_casework_accurato|Casework accurato]], [[skill_conteggio_sistematico|Conteggio sistematico]]
 **Area:** [[Aritmetica e Teoria dei Numeri]]
+**Risposta:** $111555$ and $444888$
+**Fonte:** apri PDF
+
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Six-digit numbers of the form AAABBB such that n+1 is a perfect square*
+
+> Find all six-digit numbers $n$ of the form $AAABBB$, where $A$ and $B$ are distinct nonzero digits and $n + 1$ is a perfect square.
+
+**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
+**Metodo:** [[method_casework|Casework]], [[method_congruenze|Congruenze]], [[method_fattorizzazione|Fattorizzazione]]
+**Abilita:** [[skill_casework_accurato|Casework accurato]], [[skill_conteggio_sistematico|Conteggio sistematico]]
+**Area:** [[Aritmetica e Teoria dei Numeri]]
+**Answer:** $111555$ and $444888$
+**Fonte:** apri PDF
 
 
 
 <span class="atom-split" id="q08" data-atom="q08" data-title="Quesito 8" data-tags="topic_geometria_piana,method_trigonometria,method_simmetria,method_coordinate,skill_ragionamento_geometrico"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Prove a triangle in a circle configuration is equilateral with side 8 and compute its area*
+*Área do triângulo ABE, com ABCD convexo, ângulo A+B = 120°, AD = BC = 5, AB = 8 e CDE equilátero externo*
 
-> In the given configuration, the points $A$, $B$, $C$, $D$, $E$, $F$ are associated with a circle, with $AD = BC$, $ED = EB$, and $\angle CDE = \angle FCE = \alpha$, so that $\angle ADE = \angle BCE = 180^\circ - \alpha$. The lines $AD$ and $BC$ are extended until they meet at the point $F$, and $\angle AFB = 60^\circ = \angle DEC$. Show that triangle $ADE$ is congruent to triangle $BCE$, hence $EA = EB$ and $\angle AEB = \angle DEC = 60^\circ$, so that triangle $ABE$ is equilateral with side $8$. Compute the area of triangle $ABE$.
+> No quadrilátero convexo $ABCD$, $\angle A + \angle B = 120^\circ$, $AD = BC = 5$ e $AB = 8$. Externamente ao lado $CD$, construímos o triângulo eqüilátero $CDE$. Calcule a área do triângulo $ABE$.
 
 ![[src_obm_2007_n3_f2__Q08.png]]
 
@@ -298,58 +381,86 @@ level: OBM Nível 3
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
 **Area:** [[Geometria]]
 **Risposta:** $16\sqrt{3}\ \text{cm}^2$
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1zX7z5wzrS24GDIg6SjMeYYN4pu7op9WA/view)
-
-> [!warning] Estratto/tradotto da verificare con la fonte.
+**Fonte:** apri PDF
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Dimostrare che un triangolo in configurazione inscritta in un cerchio è equilatero con lato 8 e calcola la sua area*
+*Area del triangolo ABE, con ABCD convesso, angolo A+B = 120°, AD = BC = 5, AB = 8 e CDE equilatero esterno*
 
-> Nella configurazione data, i punti $A$, $B$, $C$, $D$, $E$, $F$ sono associati a una circonferenza, insieme a $AD = BC$, $ED = EB$ e $\angle CDE = \angle FCE = \alpha$, in modo che $\angle ADE = \angle BCE = 180^\circ - \alpha$. Le rette $AD$ e $BC$ vengono prolungate finché non si incontrano nel punto $F$, e $\angle AFB = 60^\circ = \angle DEC$. Dimostrare che il triangolo $ADE$ è congruente al triangolo $BCE$, quindi $EA = EB$ e $\angle AEB = \angle DEC = 60^\circ$, in modo che il triangolo $ABE$ sia equilatero con lato $8$. Calcolare l'area del triangolo $ABE$.
+> Nel quadrilatero convesso $ABCD$, $\angle A + \angle B = 120^\circ$, $AD = BC = 5$ e $AB = 8$. Esternamente al lato $CD$ si costruisce il triangolo equilatero $CDE$. Calcolare l'area del triangolo $ABE$.
 
 ![[src_obm_2007_n3_f2__Q08.png]]
-
-> [!warning] Estratto/tradotto: da verificare con la fonte.
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]], [[method_coordinate|Coordinate]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
 **Area:** [[Geometria]]
+**Risposta:** $16\sqrt{3}\ \text{cm}^2$
+**Fonte:** apri PDF
+
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Area of triangle ABE, with convex ABCD, angle A+B = 120°, AD = BC = 5, AB = 8 and external equilateral CDE*
+
+> In the convex quadrilateral $ABCD$, $\angle A + \angle B = 120^\circ$, $AD = BC = 5$ and $AB = 8$. Outward of the side $CD$ we construct the equilateral triangle $CDE$. Compute the area of triangle $ABE$.
+
+**Topic:** [[topic_geometria_piana|Geometria piana]]
+**Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]], [[method_coordinate|Coordinate]]
+**Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
+**Area:** [[Geometria]]
+**Answer:** $16\sqrt{3}\ \text{cm}^2$
+**Fonte:** apri PDF
 
 
 
 <span class="atom-split" id="q09" data-atom="q09" data-title="Quesito 9" data-tags="topic_combinatoria,method_grafi,method_disuguaglianze,method_estremalita,skill_modellizzazione,skill_manipolazione_algebrica"></span>
 
-<div class="qlang-switch" data-default="en"></div>
+<div class="qlang-switch" data-default="pt"></div>
 
 
-*Minimum number of roads among 20 cities to guarantee the road network is connected*
+*Menor número de estradas entre 21 cidades que garante a conexão, qualquer que seja a construção*
 
-> Choose $20$ cities of a country. If one linked every two of them by a road one would use $\binom{20}{2} = 190$ roads. Find the least number of roads that must be built so that, starting from any city, one can reach any other city by car (that is, so the road network is connected). Show that $190$ roads need not be enough, and prove that with $191$ roads it is always possible to travel by car between any two cities. (Hint: if the cities could be split into two groups $A$ and $B$ with $a$ and $b$ cities respectively, $a + b = 21$, with no road joining the two groups, then the number of roads would be at most $\binom{a}{2} + \binom{b}{2}$; derive a contradiction.)
+> Em um certo país há $21$ cidades e o governo pretende construir $n$ estradas (todas de mão dupla), sendo que cada estrada liga exatamente duas das cidades do país. Qual o menor valor de $n$ para que, independente de como as estradas sejam construídas, seja possível viajar entre quaisquer duas cidades (passando, possivelmente, por cidades intermediárias)?
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_grafi|Grafi]], [[method_disuguaglianze|Disuguaglianze]], [[method_estremalita|Estremalità]]
 **Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
 **Risposta:** $191$
-**Fonte:** [apri PDF](https://drive.google.com/file/d/1zX7z5wzrS24GDIg6SjMeYYN4pu7op9WA/view)
-
-> [!warning] Estratto/tradotto da verificare con la fonte.
+**Fonte:** apri PDF
 
 
 <div class="qlang-split" data-lang="it"></div>
 
 
-*Numero minimo di strade tra 20 città per garantire che la rete stradale sia connessa*
+*Minimo numero di strade tra 21 città che garantisce la connessione, comunque siano costruite*
 
-> Scegli $20$ città di un paese. Se si collegasse ciascuna coppia di esse con una strada, si userebbero $\binom{20}{2} = 190$ strade. Trovare il numero minimo di strade che devono essere costruite affinché, partendo da una qualsiasi città, si possa raggiungere qualsiasi altra città in auto (ossia affinché la rete stradale sia connessa). Mostra che $190$ strade potrebbero non essere sufficienti, e dimostrare che con $191$ strade è sempre possibile spostarsi in auto tra due città qualsiasi. (Suggerimento: se le città potessero essere suddivise in due gruppi $A$ e $B$, con $a$ e $b$ città rispettivamente, $a + b = 21$, senza alcuna strada che colleghi i due gruppi, allora il numero di strade sarebbe al più $\binom{a}{2} + \binom{b}{2}$; ricava una contraddizione.)
-
-> [!warning] Estratto/tradotto: da verificare con la fonte.
+> In un certo paese ci sono $21$ città e il governo intende costruire $n$ strade (tutte a doppio senso), ciascuna delle quali collega esattamente due città. Qual è il minimo valore di $n$ tale che, comunque si costruiscano le strade, si possa viaggiare tra due città qualunque (passando, se occorre, per città intermedie)?
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_grafi|Grafi]], [[method_disuguaglianze|Disuguaglianze]], [[method_estremalita|Estremalità]]
 **Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
+**Risposta:** $191$
+**Fonte:** apri PDF
+
+
+
+<div class="qlang-split" data-lang="en"></div>
+
+
+*Smallest number of roads among 21 cities that guarantees connectivity no matter how they are built*
+
+> In a certain country there are $21$ cities, and the government intends to build $n$ roads (all two-way), each road joining exactly two of the cities. What is the smallest value of $n$ such that, no matter how the roads are built, it is possible to travel between any two cities (possibly passing through intermediate cities)?
+
+**Topic:** [[topic_combinatoria|Combinatoria]]
+**Metodo:** [[method_grafi|Grafi]], [[method_disuguaglianze|Disuguaglianze]], [[method_estremalita|Estremalità]]
+**Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
+**Area:** [[Combinatoria, Logica e Probabilita]]
+**Answer:** $191$
+**Fonte:** apri PDF

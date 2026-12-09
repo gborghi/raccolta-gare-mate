@@ -170,7 +170,7 @@ level: IMO
 *Le funzioni della forma f(x)=ax+b sono chiuse rispetto alla composizione e all'inversa*
 
 > $G$ è un insieme di funzioni non costanti della variabile reale $x$ della forma
-> $$f(x) = ax + b,\quad a \text{ and } b \text{ are real numbers,}$$
+> $$f(x) = ax + b,\quad a \text{ e } b \text{ sono numeri reali,}$$
 > e $G$ ha le seguenti proprietà:
 >
 > (a) Se $f$ e $g$ appartengono a $G$, allora $g \circ f$ appartiene a $G$; qui $(g \circ f)(x) = g[f(x)]$.

@@ -6,8 +6,6 @@ family: archimede
 year: '1997'
 level: 2 livello
 ---
-**Data della gara:** 19 febbraio 1997
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_1997_2livello"></div>
 
 

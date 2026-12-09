@@ -968,7 +968,7 @@ Un cercatore d'oro senza memoria utilizza tre strumenti con vite limitate che i 
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Persée et la Gorgone : une poursuite étape par étape où chacun se déplace d'au plus d_0 par étape, et la Gorgone pétrifie Persée si le segment qui les relie évite l'obstacle O ; déterminer les distances admissibles d pour divers obstacles (droite, point, segment, disque, polygone), caractériser les ensembles admissibles possibles et traiter les variantes de stratégies à vitesse continue.*
+*Perseus and the Gorgon: a step-by-step pursuit in which each moves by at most d_0 per step, and the Gorgon petrifies Perseus if the segment joining them avoids the obstacle O; determine the admissible distances.*
 
 > Perseus and the Gorgon (Persée et la Gorgone).
 > 

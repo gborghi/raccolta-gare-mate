@@ -6,8 +6,6 @@ family: archimede
 year: '2017'
 level: 2 livello
 ---
-**Data della gara:** 21 febbraio 2017
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2017_febb_2livello"></div>
 
 
@@ -138,12 +136,12 @@ level: 2 livello
 > Let a < b < c < d < e be five primes in arithmetic progression with common difference 6 (that is, b = a + 6, c = b + 6, d = c + 6 and e = d + 6). Which of the following statements is false?
 >
 > - **(A)** a + b + c + d + e is a multiple of 5.
-> - **(B)** abcde > 104.
+> - **(B)** abcde > $10^4$.
 > - **(C)** a + b + c + d + e is a multiple of 29.
 > - **(D)** abcde is a multiple of 29.
 > - **(E)** the only perfect square that divides abcde is 1.
 >
-> Note. Recall that an integer n is called a perfect square if there exists an integer a such that n = a2.
+> Note. Recall that an integer n is called a perfect square if there exists an integer a such that n = $a^2$.
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]

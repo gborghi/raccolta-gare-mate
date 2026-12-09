@@ -357,14 +357,14 @@ level: Olimpiade Polacca Round 1
 
 > Una $n$-upla $(c_1, c_2, \ldots, c_n)$ di interi positivi si dice ammissibile se ogni intero positivo $k$ non superiore a $2(c_1 + c_2 + \cdots + c_n)$ si può scrivere nella forma
 >
-> $$k = \sum_{i=1}^{n} a_i c_i, \quad \text{with } a_i \in \{-2, -1, 0, 1, 2\}.$$
+> $$k = \sum_{i=1}^{n} a_i c_i, \quad \text{con } a_i \in \{-2, -1, 0, 1, 2\}.$$
 >
 > Per ogni $n$, trovare il massimo valore possibile di $c_1 + \cdots + c_n$ se $(c_1, \ldots, c_n)$ è ammissibile.
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica e teoria dei numeri]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Analisi per casi]], [[method_conteggio|Conteggio combinatorio]]
-**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_astrazione|Astrazione]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
+**Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_astrazione|Astrazione]], [[skill_riconoscimento_pattern|Riconoscimento di schemi]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Aritmetica e Teoria dei Numeri]]
 
 
@@ -394,7 +394,7 @@ level: Olimpiade Polacca Round 1
 
 > Si considerino tutte le successioni $x_0, x_1, \ldots, x_{2000}$ di interi che soddisfano
 >
-> $$x_0 = 0 \quad \text{and} \quad |x_n| = |x_{n-1} + 1| \text{ for } n = 1, 2, \ldots, 2000.$$
+> $$x_0 = 0 \quad \text{e} \quad |x_n| = |x_{n-1} + 1| \text{ per } n = 1, 2, \ldots, 2000.$$
 >
 > Trovare il minimo valore dell'espressione $|x_1 + x_2 + \cdots + x_{2000}|$.
 

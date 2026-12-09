@@ -185,7 +185,7 @@ level: Olimpiade Polacca Round 2
 
 > Si supponga che $a_1, a_2, \ldots, a_n$ siano interi tali che
 >
-> $$a_1 + 2^i a_2 + 3^i a_3 + \cdots + n^i a_n = 0 \quad \text{for } i = 1, 2, \ldots, k-1,$$
+> $$a_1 + 2^i a_2 + 3^i a_3 + \cdots + n^i a_n = 0 \quad \text{per } i = 1, 2, \ldots, k-1,$$
 >
 > dove $k \geq 2$ è un intero dato. Dimostrare che $a_1 + 2^k a_2 + 3^k a_3 + \cdots + n^k a_n$ è divisibile per $k!$.
 

@@ -195,12 +195,12 @@ level: INMO
 *Trovare tutte le funzioni che soddisfano due equazioni funzionali*
 
 > Trovare tutte le funzioni $f: \mathbb{R} \to \mathbb{R}$ che soddisfano
-> $$f(-x) = f(x) \quad \text{and} \quad f(x+1) = f(x) + 1 \quad \text{for all } x,$$
+> $$f(-x) = f(x) \quad \text{e} \quad f(x+1) = f(x) + 1 \quad \text{per ogni } x,$$
 > e
-> $$f\!\left(\frac{1}{x}\right) = \frac{f(x)}{x^2} \quad \text{for all } x \ne 0.$$
+> $$f\!\left(\frac{1}{x}\right) = \frac{f(x)}{x^2} \quad \text{per ogni } x \ne 0.$$
 
 
 **Topic:** [[topic_funzionali|Equazioni funzionali]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_simmetria|Sfruttamento della simmetria]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_riconoscimento_pattern|Riconoscimento di pattern]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_riconoscimento_pattern|Riconoscimento di schemi]]
 **Area:** [[Algebra e Analisi]]

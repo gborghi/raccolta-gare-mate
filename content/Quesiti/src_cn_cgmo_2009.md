@@ -111,7 +111,7 @@ level: China Girls' Mathematical Olympiad
 *Dati n punti sugli assi coordinati con coordinate intere limitate da n, minimizzare la somma ciclica dei quadrati delle distanze tra punti consecutivi.*
 
 > Sia $n$ un intero positivo dato. Nel piano cartesiano, si consideri l'insieme dei punti
-> $$\{P_0, P_1, \ldots, P_n\} = \{(x, y) \mid x \text{ and } y \text{ are integers with } xy = 0, |x| \le n, |y| \le n\}.$$
+> $$\{P_0, P_1, \ldots, P_n\} = \{(x, y) \mid x \text{ e } y \text{ sono interi con } xy = 0, |x| \le n, |y| \le n\}.$$
 > Determinare il valore minimo di
 > $$(P_0 P_1)^2 + (P_1 P_2)^2 + \cdots + (P_{n-1} P_n)^2 + (P_n P_0)^2.$$
 > (Proposto da Wang Xinmiao)
@@ -120,7 +120,7 @@ level: China Girls' Mathematical Olympiad
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_analitica|Geometria analitica]]
-**Metodo:** [[method_estremalita|Estremalità]], [[method_coordinate|Coordinate]], [[method_casework|Casework]]
+**Metodo:** [[method_estremalita|Estremalità]], [[method_coordinate|Coordinate]], [[method_casework|Analisi per casi]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_modellizzazione|Modellizzazione]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
 **Area:** [[Combinatoria, Logica e Probabilita]], [[Geometria]]
 

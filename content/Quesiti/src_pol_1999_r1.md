@@ -313,7 +313,7 @@ level: Olimpiade Polacca Round 1
 
 > Dato $x_1 > 0$, la successione $(x_n)$ è definita da
 >
-> $$x_{n+1} = x_n + \frac{1}{x_n^2} \quad \text{for } n \ge 1.$$
+> $$x_{n+1} = x_n + \frac{1}{x_n^2} \quad \text{per } n \ge 1.$$
 >
 > . Dimostrare che il limite $\displaystyle \lim_{n \to \infty} \frac{x_n}{\sqrt[3]{n}}$ esiste, e calcolarlo.
 
@@ -353,6 +353,7 @@ level: Olimpiade Polacca Round 1
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]], [[method_conteggio|Conteggio combinatorio]]
 **Abilita:** [[skill_conteggio_sistematico|Conteggio sistematico]], [[skill_modellizzazione|Modellizzazione]]
 **Area:** [[Combinatoria, Logica e Probabilita]]
+
 
 
 <span class="atom-split" id="q12" data-atom="q12" data-title="Quesito 12" data-tags="topic_geometria_solida,method_casework,method_coordinate,skill_ragionamento_geometrico,skill_casework_accurato,skill_manipolazione_algebrica"></span>

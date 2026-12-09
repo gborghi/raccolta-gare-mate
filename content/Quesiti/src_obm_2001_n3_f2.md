@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Smallest positive integer that is double a cube and quintuple a square*
+*Qual é o menor inteiro positivo que é o dobro de um cubo e o quíntuplo de um quadrado?*
 
 > Qual é o menor inteiro positivo que é o dobro de um cubo e o quíntuplo de um quadrado?
 
@@ -109,7 +109,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Trapézio ABCD com AB∥CD; determine o ângulo DAB dada a condição da soma dos ângulos*
+*Determine o ângulo $\angle DAB$.*
 
 > O trapézio $ABCD$ tem bases $AB$ e $CD$. O lado $DA$ mede $x$ e o lado $BC$ mede $2x$. A soma dos ângulos $\angle DAB$ e $\angle ABC$ é $120^\circ$. Determine o ângulo $\angle DAB$.
 
@@ -215,7 +215,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Evaluate nested radical sum expression and express as rational p/q*
+*O número $$\sum_{a=1}^{2000}\sqrt{1+\frac{1}{a^2}+\frac{1}{(a+1)^2}}$$ é racional; escreva-o na forma $\dfrac{p}{q}$, $p$ e $q$ inteiros.*
 
 > O número
 > $$\sum_{a=1}^{2000}\sqrt{1+\frac{1}{a^2}+\frac{1}{(a+1)^2}}$$

@@ -15,7 +15,7 @@ level: HMMT November Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Tre rettangoli in un quadrato 8×8*
+*Ways to divide an 8×8 square into three rectangles*
 
 > [20] Compute the number of ways to divide an $8 \times 8$ square into 3 rectangles, each with (positive) integer side lengths.
 
@@ -50,7 +50,7 @@ level: HMMT November Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Quadrati con tutte le cifre*
+*Squares on the board using every non-zero digit once*
 
 > [25] Mark writes the squares of several distinct positive integers (in base 10) on a blackboard. Given that each nonzero digit appears exactly once on the blackboard, compute the smallest possible sum of the numbers on the blackboard.
 
@@ -85,7 +85,7 @@ level: HMMT November Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Due quadrati e un circocentro*
+*Two squares and a circumcentre*
 
 > [30] Let $ABCD$ and $CEFG$ be squares such that $C$ lies on segment $DG$ and $E$ lies on segment $BC$. Let $O$ be the circumcenter of triangle $AEG$. Given that $A$, $D$, and $O$ are collinear and $AB = 1$, compute $FG$.
 
@@ -120,7 +120,7 @@ level: HMMT November Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*I «digiroot»*
+*Sum of the digiroots below 1000*
 
 > [35] For positive integers $n$ and $k$ with $k > 1$, let $s_k(n)$ denote the sum of the digits of $n$ when written in base $k$. (For instance, $s_3(2025) = 5$ because $2025 = 2210000_3$.) A positive integer $n$ is a digiroot if $s_2(n) = \sqrt{s_4(n)}$. Compute the sum of all digiroots less than 1000.
 
@@ -155,7 +155,7 @@ level: HMMT November Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Kelvin e il procione*
+*Expected number of paths for Kelvin avoiding a raccoon*
 
 > [40] Kelvin the frog is in the bottom-left cell of a $6 \times 6$ grid, and he wants to reach the top-right cell. He can take steps either up one cell or right one cell. However, there is a raccoon in one of the 36 cells uniformly at random, and Kelvin's path must avoid this raccoon. Compute the expected number of distinct paths Kelvin can take to reach the top-right cell.
 >
@@ -193,7 +193,7 @@ level: HMMT November Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Quadrilatero concavo*
+*Area of a concave quadrilateral*
 
 > [45] Let $P$ be a point inside triangle $ABC$ such that $BP = PC$ and $\angle ABP + \angle ACP = 90^\circ$. Given that $AB = 12$, $AC = 16$, and $AP = 11$, compute the area of the concave quadrilateral $ABPC$.
 
@@ -228,7 +228,7 @@ level: HMMT November Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Terne con a + b = c sotto 143*
+*Ordered triples in S with a + b = c*
 
 > [45] Let $S$ be the set of all positive integers less than 143 that are relatively prime to 143. Compute the number of ordered triples $(a, b, c)$ of elements of $S$ such that $a + b = c$.
 
@@ -263,7 +263,7 @@ level: HMMT November Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*La passeggiata di Alexandrimitrov*
+*Alexandrimitrov's walks on a 3×10 grid*
 
 > [50] Alexandrimitrov is walking in the $3 \times 10$ grid below. He can walk from a cell to any cell that shares an edge with it. Given that he starts in cell $A$, compute the number of ways he can walk to cell $B$ such that he visits every cell exactly once. (Starting in cell $A$ counts as visiting cell $A$.)
 
@@ -300,7 +300,7 @@ level: HMMT November Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Sistema con radici quadrate*
+*A system with square roots*
 
 > [55] Let $a$, $b$, and $c$ be positive real numbers such that
 > $$\sqrt{a}+\sqrt{b}+\sqrt{c}=7,$$
@@ -343,7 +343,7 @@ level: HMMT November Team Round
 <div class="qlang-switch" data-default="en"></div>
 
 
-*Trapezio isoscele e angoli tripli*
+*Isosceles trapezium and tripled angles*
 
 > [55] Let $ABCD$ be an isosceles trapezoid with $AB$ parallel to $CD$, and let $P$ be a point in the interior of $ABCD$ such that
 > $$\angle PBA=3\angle PAB\quad\text{and}\quad\angle PCD=3\angle PDC.$$

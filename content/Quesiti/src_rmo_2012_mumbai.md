@@ -156,12 +156,12 @@ level: RMO
 
 *Trovare tutte le terne che comprendono un numero primo e un'equazione reciproca*
 
-> Determinare tutti triples $(a, b, c)$ of positive interi tale che $a$ is a prime, $1 \le a \le b \le c$, and $$\frac{1}{a} + \frac{2}{b} + \frac{3}{c} = 1.$$
+> Determinare tutte le terne $(a, b, c)$ di interi positivi tali che $a$ è un numero primo, $1 \le a \le b \le c$ e $$\frac{1}{a} + \frac{2}{b} + \frac{3}{c} = 1.$$
 
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
-**Metodo:** [[method_casework|Casework]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
-**Abilita:** [[skill_casework_accurato|Casework accurato]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_conteggio_sistematico|Conteggio sistematico]]
+**Metodo:** [[method_casework|Analisi per casi]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
+**Abilita:** [[skill_casework_accurato|Analisi accurata per casi]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_conteggio_sistematico|Conteggio sistematico]]
 **Area:** [[Algebra e Analisi]], [[Aritmetica e Teoria dei Numeri]]
 
 

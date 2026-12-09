@@ -32,7 +32,7 @@ level: OBM Nível 1
 
 *Rimuovi 10 cifre da un numero lungo per massimizzare il valore residuo*
 
-> Rimuovi 10 cifre dal numero $12345123451234512345$ in modo che il numero rimanente sia il più grande possibile.
+> Rimuovi 10 cifre dal numero $1234512345123451234512345$ in modo che il numero rimanente sia il più grande possibile.
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
@@ -46,7 +46,7 @@ level: OBM Nível 1
 
 *Remove 10 digits from a long number to maximize the remaining value*
 
-> Remove 10 digits from the number $12345123451234512345$ so that the remaining number is as large as possible.
+> Remove 10 digits from the number $1234512345123451234512345$ so that the remaining number is as large as possible.
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]]
@@ -62,7 +62,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Consecutive Sundays in four months of a non-leap year*
+*b) Podem ser agosto, setembro e outubro?*
 
 > Sabe-se que três meses consecutivos de um determinado ano, não bissexto, possuem cada um exatamente quatro domingos.
 >

@@ -6,8 +6,6 @@ family: archimede
 year: '2006'
 level: 2 livello
 ---
-**Data della gara:** 16 febbraio 2006
-
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2006_2livello"></div>
 
 
@@ -604,6 +602,7 @@ level: 2 livello
 **Metodo:** [[method_conteggio|Combinatorial counting]], [[method_casi_conteggio|Counting by cases]]
 **Abilita:** [[skill_conteggio_sistematico|Systematic counting]], [[skill_lettura_attenta|Careful reading of the text]]
 **Area:** [[Combinatoria, Logica e Probabilita|Combinatorics, logic and probability]]
+
 
 
 <span class="atom-split" id="q13" data-atom="q13" data-title="Quesito 13" data-tags="topic_geometria_piana,topic_trigonometria,method_coordinate,skill_ragionamento_geometrico"></span>

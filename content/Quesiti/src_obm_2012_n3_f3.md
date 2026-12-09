@@ -15,7 +15,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Amoeba colour dynamics; count possible states in test tube*
+*Quando duas amebas vermelhas se juntam, se transformam em uma única ameba azul; quando uma ameba vermelha se junta com uma ameba azul, as duas se transformam em três amebas vermelhas; quando duas amebas azuis…*
 
 > Quando duas amebas vermelhas se juntam, se transformam em uma única ameba azul; quando uma ameba vermelha se junta com uma ameba azul, as duas se transformam em três amebas vermelhas; quando duas amebas azuis se juntam, elas se transformam em quatro amebas vermelhas. Um tubo de ensaio tem inicialmente $a$ amebas azuis e $v$ amebas vermelhas.
 >
@@ -66,7 +66,7 @@ level: OBM Nível 3
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Excentres, midpoints of sides, and incircle concurrency in scalene triangle*
+*Dado um triângulo $ABC$, o exincentro relativo ao vértice $A$ é o ponto de interseção das bissetrizes externas de $\angle B$ e $\angle C$.*
 
 > Dado um triângulo $ABC$, o exincentro relativo ao vértice $A$ é o ponto de interseção das bissetrizes externas de $\angle B$ e $\angle C$. Sejam $I_A$, $I_B$ e $I_C$ os exincentros do triângulo escaleno $ABC$ relativos a $A$, $B$ e $C$, respectivamente, e $X$, $Y$ e $Z$ os pontos médios de $I_B I_C$, $I_C I_A$ e $I_A I_B$, respectivamente. O incírculo do triângulo $ABC$ toca os lados $BC$, $CA$ e $AB$ nos pontos $D$, $E$ e $F$, respectivamente. Prove que as retas $DX$, $EY$ e $FZ$ têm um ponto em comum pertencente à reta $IO$, sendo $I$ e $O$ o incentro e o circuncentro do triângulo $ABC$, respectivamente.
 

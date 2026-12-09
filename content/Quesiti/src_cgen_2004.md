@@ -296,7 +296,7 @@ level: Concours Général
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Study of condition (C_1): translating it via p=2n-1, q=2k-1 into p^2-q^2=16a^2 and characterizing solutions through sums of two squares*
+*Étude de la condition (C_1) : la traduire, via p = 2n − 1 et q = 2k − 1, en p^2 − q^2 = 16a^2, et caractériser les solutions par des sommes de deux carrés.*
 
 > Étude de la condition $(C_1)$
 >

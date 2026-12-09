@@ -109,7 +109,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Max red-tribe members in circle where 48 of 100 say right neighbor is liar*
+*Duas tribos vivem numa ilha. Os da tribo azul só dizem a verdade e os da vermelha, só mentira. Um dia, $100$ pessoas da ilha se reuniram num círculo e um repórter se dirigiu a cada uma delas, com a pergunta:…*
 
 > Duas tribos vivem numa ilha. Os da tribo azul só dizem a verdade e os da vermelha, só mentira. Um dia, $100$ pessoas da ilha se reuniram num círculo e um repórter se dirigiu a cada uma delas, com a pergunta: “O seu vizinho à direita é um mentiroso?”. Terminada a pesquisa, verificou-se que $48$ pessoas responderam “sim”. No máximo, quantas pessoas da tribo vermelha poderiam estar no círculo?
 
@@ -338,20 +338,19 @@ level: OBM Nível 1
 <div class="qlang-split" data-lang="en"></div>
 
 
-*Units digit of partial sums of squares; find units digit for n=2011*
+*Units digit of the partial sums of squares, and the units digit of the sum up to 2011^2*
 
-> The sequence $1, 5, 4, 0, 5, \ldots$ is formed by the units digits of the successive partial sums of squares:
+> The sequence $1, 5, 4, 0, 5, \ldots$ is formed by the units digits of the following sums
 > $$1^2 = 1$$
 > $$1^2 + 2^2 = 5$$
 > $$1^2 + 2^2 + 3^2 = 14$$
 > $$1^2 + 2^2 + 3^2 + 4^2 = 30$$
-> $$1^2 + 2^2 + 3^2 + 4^2 + 5^2 = 55$$
-> $$\vdots$$
-> $$1^2 + 2^2 + 3^2 + 4^2 + 5^2 + \cdots = \ldots$$
-> 
-> a) Write the sequence of units digits of the first ten sums $1^2,\; 1^2+2^2,\; \ldots,\; 1^2+2^2+\cdots+10^2$, obtained in the manner described above.
-> 
-> b) What is the units digit of $1^2 + 2^2 + \cdots + 2011^2$?
+> $$1^2 + 2^2 + 3^2 + 4^2 + 5^2 = 45$$
+> $$1^2 + 2^2 + 3^2 + 4^2 + 5^2 + \cdots = \ldots ??$$
+>
+> a) Write the sequence formed by the units digits of the first ten sums obtained in the way described above.
+>
+> b) What is the units digit of the sum $1^2 + 2^2 + \cdots + 2011^2$?
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_invarianti|Invarianti]], [[method_congruenze|Modular arithmetic / congruences]]
@@ -360,12 +359,13 @@ level: OBM Nível 1
 **Fonte:** [apri PDF](https://drive.google.com/file/d/1Ar4g2DOKYa7j5htIMthTZWmgqaBxlJG1/view)
 
 
+
 <span class="atom-split" id="q08" data-atom="q08" data-title="Quesito 8" data-tags="topic_aritmetica,topic_combinatoria,method_casework,method_conteggio,method_estremalita,method_fattorizzazione,skill_manipolazione_algebrica,skill_conteggio_sistematico,skill_lettura_attenta"></span>
 
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Selo (proper-divisor pair) of integers: compute, invert, and minimize*
+*Vamos chamar de selo de um número inteiro positivo o par $(x;\, y)$ no qual $x$ é o número de divisores positivos desse número menores do que ele e $y$ é a soma desses divisores. Por exemplo, o selo do número…*
 
 > Vamos chamar de selo de um número inteiro positivo o par $(x;\, y)$ no qual $x$ é o número de divisores positivos desse número menores do que ele e $y$ é a soma desses divisores. Por exemplo, o selo do número $10$ é $(3;\, 8)$ pois o número $10$ tem como divisores menores do que ele os números $1$, $2$ e $5$, cuja soma é $8$. Já o selo do número primo $13$ é $(1;\, 1)$.
 >

@@ -72,7 +72,7 @@ level: Coupe Animath Printemps
 <div class="qlang-switch" data-default="fr"></div>
 
 
-*Digit pairs (a,b) making four-digit number ab32 divisible by 99*
+*Couples de chiffres (a, b) tels que le nombre à quatre chiffres ab32 est divisible par 99*
 
 > Trouver tous les couples de chiffres $(a, b)$ tels que l’entier dont les quatre chiffres sont $ab32$ soit divisible par $99$.
 

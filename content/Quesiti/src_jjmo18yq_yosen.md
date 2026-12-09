@@ -267,11 +267,11 @@ level: JJMO Yosen
 *Tutte le terne di interi positivi (l,m,n) che soddisfano due equazioni simultanee in cui compare 2020*
 
 > Trovare tutte le terne di interi positivi $(l, m, n)$ con $1 \le m \le n$ che soddisfano
-> $$l^2 + mn = m^2 + ln \quad \text{and} \quad n^2 + lm = 2020.$$
+> $$l^2 + mn = m^2 + ln \quad \text{e} \quad n^2 + lm = 2020.$$
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
-**Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_casework|Casework]], [[method_congruenze|Congruenze]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_casework_accurato|Casework accurato]], [[skill_conteggio_sistematico|Conteggio sistematico]]
+**Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_casework|Analisi per casi]], [[method_congruenze|Congruenze]]
+**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_casework_accurato|Analisi accurata per casi]], [[skill_conteggio_sistematico|Conteggio sistematico]]
 **Area:** [[Algebra e Analisi]], [[Aritmetica e Teoria dei Numeri]]
 
 

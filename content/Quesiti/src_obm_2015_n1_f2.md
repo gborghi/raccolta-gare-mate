@@ -210,7 +210,7 @@ level: OBM Nível 1
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*Sequence of grids (white and gray squares, same rule); find excess gray over white in figure 30*
+*Elisa constrói uma sequência formada por quadradinhos brancos e cinzentos, sempre usando a mesma regra, conforme mostrado abaixo: Somente na figura $30$, quantos quadradinhos*
 
 > Elisa constrói uma sequência formada por quadradinhos brancos e cinzentos, sempre usando a mesma regra, conforme mostrado abaixo:
 >
