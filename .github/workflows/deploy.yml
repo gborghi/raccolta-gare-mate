@@ -21,11 +21,24 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - name: Vault da Olimat
+        uses: actions/checkout@v4
+        with:
+          repository: gborghi/Olimat
+          token: ${{ secrets.OLIMAT_READ_TOKEN }}
+          path: olimat
+          fetch-depth: 1
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 22
       - name: Install dependencies
         run: npm ci
+      - name: Preprocess dal vault Olimat
+        env:
+          PREPROCESS_VAULT: ${{ github.workspace }}/olimat/raccoltaGareMate/Knowledge Graph
+          NODE_OPTIONS: --max-old-space-size=4096
+        run: node preprocess.mjs
       - name: Restore Quartz plugins (from quartz.lock.json)
         run: npx quartz plugin restore
       - name: Patch search fork (boolean queries)

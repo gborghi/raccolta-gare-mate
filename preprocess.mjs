@@ -747,6 +747,40 @@ Seleziona uno o più tag per filtrare i ${quesiti.length} quesiti. Usa l'interru
 `
   await fs.writeFile(path.join(CONTENT, "cerca.md"), cerca)
 
+  // content/ is wiped at the start of main(). The statistics page is not in the
+  // vault, so it must be rewritten here. The counts live in quartz/static/statistiche.json
+  // and are filled by the client into #statistiche.
+  const statistiche = `---
+title: Statistiche
+---
+
+Conteggi sugli aggregatori già nel sito. Il filtro di paese, gara e anni sta nell'indirizzo, così il link si può condividere.
+
+<div id="statistiche"></div>
+`
+  await fs.writeFile(path.join(CONTENT, "statistiche.md"), statistiche)
+  await new Promise((res) =>
+    execFile(
+      "python3",
+      [
+        path.join(ROOT, "scripts", "build-statistiche.py"),
+        "--subject",
+        "mate",
+        "--quesiti",
+        STATIC_JSON,
+        "--content",
+        CONTENT,
+        "--out",
+        path.join(OUT, "quartz", "static", "statistiche.json"),
+      ],
+      (e, out, err) => {
+        if (e) console.warn("WARN: statistiche.json non rigenerato:", (err || e.message || "").trim())
+        else if (out && out.trim()) console.log(out.trim())
+        res()
+      },
+    ),
+  )
+
   console.log(
     `copied ${written} notes, indexed ${quesiti.length} quesiti, merged ${mergedBlocks} translation siblings into ${merged} quesiti` +
       ` (skipped: ${sibStats.sameLang} same-lang, ${sibStats.dupes} duplicate-lang, ${sibStats.noLang} no-lang)`,
