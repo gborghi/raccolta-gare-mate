@@ -363,7 +363,29 @@ async function main() {
   } catch {
     decorSet = new Set()
   }
-  const files = await walk(VAULT)
+  let files = await walk(VAULT)
+  {
+    // Le note madre segnate `escluso_dal_sito: true` (Archimede 2024/2025/2026 triennio Q17: «Il
+    // problema 17 non c'è in questa prova») non vanno pubblicate, né loro né le sorelle `__en`/`__it`.
+    // Prima la chiave nel frontmatter c'era ma il preprocess non la leggeva (QA 15/12/2026).
+    const excluded = new Set()
+    for (const rel of files) {
+      if (!rel.endsWith(".md")) continue
+      const head = (await fs.readFile(path.join(VAULT, rel), "utf8")).slice(0, 4000)
+      const m = head.match(/^---\r?\n([\s\S]*?)\r?\n---/)
+      // solo le note madre: le sorelle tradotte (`secondary: true`) con lo stesso flag (32 EN di
+      // Archimede 2026, «escluse finché Kepler e Giovanni non danno l'OK») restano come oggi
+      if (m && /^escluso_dal_sito:\s*true\s*$/m.test(m[1]) && !/^secondary:\s*true\s*$/m.test(m[1])) excluded.add(path.basename(rel, ".md"))
+    }
+    if (excluded.size) {
+      const before = files.length
+      files = files.filter((rel) => {
+        const b = path.basename(rel, ".md")
+        return !excluded.has(b) && !excluded.has(b.replace(/__[a-z]{2}$/, ""))
+      })
+      console.log(`escluso_dal_sito: ${excluded.size} note escluse (${before - files.length} file con le sorelle)`)
+    }
+  }
   if (conflictSkipped) console.warn(`WARN: skipped ${conflictSkipped} Dropbox conflicted copies in the vault`)
   const quesiti = []
   const kwIndex = {}
