@@ -5,6 +5,10 @@ competition: Giochi di Archimede 2025 - Triennio (prova di riserva)
 family: archimede
 year: '2025'
 level: triennio
+description: >-
+  Giochi di Archimede 2025 - Triennio (prova di riserva): 16 quesiti (triennio,
+  Italia). Argomenti principali: Geometria piana, Algebra, Aritmetica / Teoria
+  dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2025_triennio_rec"></div>
 

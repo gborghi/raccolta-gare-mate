@@ -5,6 +5,9 @@ competition: International Zhautykov Olympiad 2012 — Day 1
 family: izho
 year: '2012'
 level: Giorno 1
+description: >-
+  International Zhautykov Olympiad 2012 — Day 1: 3 quesiti (Giorno 1,
+  Kazakistan). Argomenti principali: Algebra, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_izho_2012_d1"></div>
 

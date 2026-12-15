@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 1999 — Nível 2 — Fase 3
 family: obm
 year: '1999'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 1999 — Nível 2 — Fase 3: 4 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_1999_n2_f3"></div>
 
@@ -33,7 +37,7 @@ level: OBM Nível 2
 
 > Sia $ABCDE$ un pentagono regolare di area $1$. Sia $P$ l'intersezione di $AC$ e $BD$, e sia $Q$ l'intersezione di $BD$ e $CE$. Determinare l'area di $APQD$.
 
-![[src_obm_1999_n2_f3__Q01.png]]
+![[src_obm_1999_n2_f3__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -49,7 +53,7 @@ level: OBM Nível 2
 
 > Let $ABCDE$ be a regular pentagon with area $1$. Let $P$ be the intersection of $AC$ and $BD$, and let $Q$ be the intersection of $BD$ and $CE$. Determine the area of $APQD$.
 
-![[src_obm_1999_n2_f3__Q01.png]]
+![[src_obm_1999_n2_f3__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]

@@ -5,6 +5,9 @@ competition: Giochi d'Autunno 2010
 family: bocconi
 year: '2010'
 level: Giochi d'Autunno
+description: >-
+  Giochi d'Autunno 2010: 18 quesiti (Italia). Argomenti principali: Aritmetica /
+  Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_autunno_2010"></div>
 
@@ -21,7 +24,7 @@ level: Giochi d'Autunno
 > Francesco vuole andare dal punto A al punto B del labirinto del disegno seguendo il percorso più corto possibile e potendosi muovere solo in orizzontale o in verticale. Non può naturalmente attraversare i muri (segnati con una linea più grossa nel disegno) e dei muri devono restare al di fuori.
 > Quanti quadratini dovrà allora attraversare (senza contare quelli di A e di B)?
 
-![[src_bocconi_autunno_2010__Q01.png]]
+![[src_bocconi_autunno_2010__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -39,7 +42,7 @@ level: Giochi d'Autunno
 > The Labyrinth of 2011
 > Francesco wants to go from point A to point B in the drawing's maze, following the shortest possible path and being able to move only horizontally or vertically. Naturally, he cannot pass through the walls (marked with a thicker line in the drawing), and some walls must remain outside. How many small squares will he then have to cross (not counting those at A and B)?
 
-![[src_bocconi_autunno_2010__Q01.png]]
+![[src_bocconi_autunno_2010__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_logica|Logic, games, strategies]]
 **Metodo:** [[method_conteggio|Combinatorial counting]], [[method_casework|Case analysis]]
@@ -131,7 +134,7 @@ level: Giochi d'Autunno
 > Debora si è appassionata ad un gioco con i fiammiferi in cui segue meticolosamente alcune regole. Alla prima mossa mette un fiammifero sul tavolo. Nella seconda, alle sue estremità appoggia due nuovi fiammiferi (sul loro punto di mezzo). Con la terza mossa, appoggia (sempre nel loro punto medio) 4 nuovi fiammiferi alle 4 estremità libere. Quando due estremità risultano molto vicine, come per esempio nelle situazioni indicate sulla figura con delle frecce, queste non possono quindi "ospitare" nuovi fiammiferi. Nella quarta mossa continua il gioco con 4 nuovi fiammiferi.
 > Quanti fiammiferi ci saranno sul tavolo dopo la sesta mossa?
 
-![[src_bocconi_autunno_2010__Q04.png]]
+![[src_bocconi_autunno_2010__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_conteggio|Conteggio]]
@@ -149,7 +152,7 @@ level: Giochi d'Autunno
 > WITH MATCHES
 > Debora has become fond of a matchstick game in which she meticulously follows certain rules. On the first move, she places one matchstick on the table. On the second move, she places two new matchsticks on its ends (at their midpoints). On the third move, she places 4 new matchsticks (again at their midpoints) on the 4 free ends. When two ends end up very close to each other—as, for example, in the situations indicated by arrows in the figure—they cannot therefore "host" new matchsticks. On the fourth move, she continues the game with 4 new matchsticks. How many matchsticks will be on the table after the sixth move?
 
-![[src_bocconi_autunno_2010__Q04.png]]
+![[src_bocconi_autunno_2010__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_ricorsione|Recursion]], [[method_conteggio|Combinatorial counting]]
@@ -171,7 +174,7 @@ level: Giochi d'Autunno
 > • la somma dei quattro numeri di ogni riga sia sempre la stessa;
 > • i numeri della riga superiore siano ordinati dal minore al maggiore (da sinistra a destra).
 
-![[src_bocconi_autunno_2010__Q05.png]]
+![[src_bocconi_autunno_2010__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -189,7 +192,7 @@ level: Giochi d'Autunno
 > A Magic Rectangle
 > Write all the integers from 1 to 8 in the boxes of the rectangle so that: • the sum of the two numbers in each column is always the same; • the sum of the four numbers in each row is always the same; • the numbers in the top row are arranged from smallest to largest (from left to right).
 
-![[src_bocconi_autunno_2010__Q05.png]]
+![[src_bocconi_autunno_2010__q05.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_aritmetica|Arithmetic / Number theory]]
@@ -316,7 +319,7 @@ level: Giochi d'Autunno
 > IL DÉCOUPAGE DELL'AUTUNNO 2010
 > Forza! Dividete la figura in tre parti della stessa forma e di uguale dimensione (le tre parti devono cioè essere completamente sovrapponibili, anche eventualmente mediante qualche rotazione o ribaltamento).
 
-![[src_bocconi_autunno_2010__Q09.png]]
+![[src_bocconi_autunno_2010__q09.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_casework|Casework]]
@@ -333,7 +336,7 @@ level: Giochi d'Autunno
 > The Scheduling for Autumn 2010
 > Come on! Divide the figure into three parts of the same shape and the same size (that is, the three parts must be completely superposable, possibly by means of some rotation or reflection).
 
-![[src_bocconi_autunno_2010__Q09.png]]
+![[src_bocconi_autunno_2010__q09.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_simmetria|Using symmetry]], [[method_casework|Case analysis]]
@@ -452,7 +455,7 @@ level: Giochi d'Autunno
 > Partendo da A, tracciate come in figura un segmento di 5 cm. Poi, rispetto a questa direzione, "girate" in senso orario di x gradi sessagesimali (con x numero intero positivo). Tracciate un altro segmento di 5 cm e ripetete, come in figura, l'operazione di "girare" in senso orario di x gradi. Continuate così fino a ritornare al punto A.
 > Quanto vale, al massimo, x ?
 
-![[src_bocconi_autunno_2010__Q13.png]]
+![[src_bocconi_autunno_2010__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_congruenze|Congruenze]], [[method_casework|Casework]]
@@ -470,7 +473,7 @@ level: Giochi d'Autunno
 > Polygonal Traces
 > Starting from A, draw a 5 cm line segment as shown in the figure. Then, relative to this direction, "rotate" clockwise by x sexagesimal degrees (where x is a positive integer). Draw another 5 cm line segment and, as shown in the figure, repeat the operation of "rotating" clockwise by x degrees. Continue in this way until you return to point A. What is the maximum possible value of x?
 
-![[src_bocconi_autunno_2010__Q13.png]]
+![[src_bocconi_autunno_2010__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_congruenze|Modular arithmetic / congruences]], [[method_casework|Case analysis]]
@@ -558,7 +561,7 @@ level: Giochi d'Autunno
 > • la somma dei cinque numeri di ogni riga sia sempre la stessa;
 > • la somma dei due numeri disposti simmetricamente rispetto alla casella centrale sia sempre la stessa.
 
-![[src_bocconi_autunno_2010__Q16.png]]
+![[src_bocconi_autunno_2010__q16.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_casework|Casework]]
@@ -576,7 +579,7 @@ level: Giochi d'Autunno
 > The Magic Rectangle
 > Write all the integers from 1 to 15 (except the two that have already been entered) in the cells of the rectangle so that: • the sum of the three numbers in each column is always the same; • the sum of the five numbers in each row is always the same; • the sum of the two numbers positioned symmetrically with respect to the central cell is always the same.
 
-![[src_bocconi_autunno_2010__Q16.png]]
+![[src_bocconi_autunno_2010__q16.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_aritmetica|Arithmetic / Number theory]]

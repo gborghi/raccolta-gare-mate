@@ -5,6 +5,10 @@ competition: Japan Junior Mathematical Olympiad 2016 — Honsen (Final)
 family: jjmo
 year: '2016'
 level: JJMO Honsen
+description: >-
+  Japan Junior Mathematical Olympiad 2016 — Honsen (Final): 5 quesiti (JJMO
+  Honsen, Giappone). Argomenti principali: Combinatoria, Geometria piana,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo14mq_honsen"></div>
 

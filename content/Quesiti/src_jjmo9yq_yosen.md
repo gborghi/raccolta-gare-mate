@@ -5,6 +5,10 @@ competition: Japan Junior Mathematical Olympiad 2011 — Yosen (Preliminary)
 family: jjmo
 year: '2011'
 level: JJMO Yosen
+description: >-
+  Japan Junior Mathematical Olympiad 2011 — Yosen (Preliminary): 12 quesiti
+  (JJMO Yosen, Giappone). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo9yq_yosen"></div>
 
@@ -49,7 +53,7 @@ level: JJMO Yosen
 
 > In quadrilateral $ABCD$, $\angle DAB = 90^\circ$, $\angle ABC = \angle BCD = 60^\circ$, $AB = 5$, $CD = 4$. Find $BC$. (Here $XY$ denotes the length of segment $XY$.)
 
-![[src_jjmo9yq_yosen__Q02.png]]
+![[src_jjmo9yq_yosen__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]
@@ -65,7 +69,7 @@ level: JJMO Yosen
 
 > Nel quadrilatero $ABCD$, $\angle DAB = 90^\circ$, $\angle ABC = \angle BCD = 60^\circ$, $AB = 5$, $CD = 4$. Trovare $BC$. (Qui $XY$ denota la lunghezza del segmento $XY$.)
 
-![[src_jjmo9yq_yosen__Q02.png]]
+![[src_jjmo9yq_yosen__q02.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
@@ -114,7 +118,7 @@ level: JJMO Yosen
 
 > In triangle $ABC$, let $D$ be a point on side $AB$ and $E$ a point on side $AC$ such that line $DE$ is parallel to $BC$. Let $M$ be the midpoint of $BD$ and $N$ the midpoint of $CE$. Given that the area of quadrilateral $DMNE$ is $1$ and the area of quadrilateral $MBCN$ is $2$, find the area of triangle $ADE$.
 
-![[src_jjmo9yq_yosen__Q04.png]]
+![[src_jjmo9yq_yosen__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_casework|Casework]]
@@ -130,7 +134,7 @@ level: JJMO Yosen
 
 > Nel triangolo $ABC$, sia $D$ un punto sul lato $AB$ e $E$ un punto sul lato $AC$ tali che la retta $DE$ sia parallela a $BC$. Sia $M$ il punto medio di $BD$ e $N$ il punto medio di $CE$. Sapendo che l'area del quadrilatero $DMNE$ è $1$ e l'area del quadrilatero $MBCN$ è $2$, determina l'area del triangolo $ADE$.
 
-![[src_jjmo9yq_yosen__Q04.png]]
+![[src_jjmo9yq_yosen__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_casework|Casework]]
@@ -241,7 +245,7 @@ level: JJMO Yosen
 
 > Triangle $ABC$ and triangle $PQR$ are both right isosceles triangles with $\angle ACB = \angle PQR = 90^\circ$, $AB = 5$, $PR = 3$. The three points $B$, $Q$, $R$ are collinear, and the three points $A$, $P$, $C$ are collinear. Find the area of triangle $ABQ$. (Here $XY$ denotes the length of segment $XY$.)
 
-![[src_jjmo9yq_yosen__Q08.png]]
+![[src_jjmo9yq_yosen__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -257,7 +261,7 @@ level: JJMO Yosen
 
 > Il triangolo $ABC$ e il triangolo $PQR$ sono entrambi triangoli rettangoli isosceli con $\angle ACB = \angle PQR = 90^\circ$, $AB = 5$, $PR = 3$. I tre punti $B$, $Q$, $R$ sono allineati, e i tre punti $A$, $P$, $C$ sono allineati. Determinare l'area del triangolo $ABQ$. (Qui $XY$ denota la lunghezza del segmento $XY$.)
 
-![[src_jjmo9yq_yosen__Q08.png]]
+![[src_jjmo9yq_yosen__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]

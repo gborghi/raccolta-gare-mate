@@ -5,6 +5,9 @@ competition: China Mathematical Competition (Extra Test) 2002
 family: cmc-extra-test
 year: '2002'
 level: China Mathematical Competition (Extra Test)
+description: >-
+  China Mathematical Competition (Extra Test) 2002: 3 quesiti (Cina). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmc-extra-test_2002"></div>
 
@@ -19,7 +22,7 @@ level: China Mathematical Competition (Extra Test)
 
 > As shown in the diagram, in $\triangle ABC$, $\angle A = 60^\circ$, $AB > AC$, point $O$ is a circumcenter and $H$ is the intersection point of two altitudes $BE$ and $CF$. Points $M$ and $N$ are on the line segments $BH$ and $HF$ respectively, and satisfy $BM = CN$. Determine the value of $\dfrac{MH + NH}{OH}$.
 
-![[src_cn_cmc-extra-test_2002__Q01.png]]
+![[src_cn_cmc-extra-test_2002__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]
@@ -36,7 +39,7 @@ level: China Mathematical Competition (Extra Test)
 
 > Come mostrato nel diagramma, in $\triangle ABC$, $\angle A = 60^\circ$, $AB > AC$, il punto $O$ è il circocentro e $H$ è il punto di intersezione di due altezze, $BE$ e $CF$. I punti $M$ e $N$ giacciono rispettivamente sui segmenti $BH$ e $HF$, e soddisfano $BM = CN$. Determinare il valore di $\dfrac{MH + NH}{OH}$.
 
-![[src_cn_cmc-extra-test_2002__Q01.png]]
+![[src_cn_cmc-extra-test_2002__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]

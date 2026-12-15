@@ -5,6 +5,10 @@ competition: Kangourou 2004 Benjamin finale nazionale
 family: kangourou
 year: '2004'
 level: kangourou
+description: >-
+  Kangourou 2004 Benjamin finale nazionale: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Logica, giochi,
+  strategie, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2004_benjamin_finale"></div>
 
@@ -113,7 +117,7 @@ level: kangourou
 
 *Lato min/max del quadrato Q piastrellato*
 
-![[src_kangourou_2004_benjamin_finale__probB4.png]]
+![[src_kangourou_2004_benjamin_finale__probb4.png]]
 
 > Un quadrato $Q$ è piastrellato da $34$ quadrati più piccoli, sui quali si sa solo che per $33$ di essi il lato misura $1$ cm. Quali sono il valore minimo e il valore massimo possibili per la lunghezza del lato del quadrato $Q$?
 
@@ -130,7 +134,7 @@ level: kangourou
 
 *The least and greatest possible side lengths of the square Q*
 
-![[src_kangourou_2004_benjamin_finale__probB4.png]]
+![[src_kangourou_2004_benjamin_finale__probb4.png]]
 
 > A square $Q$ is tiled by $34$ smaller squares, of which one knows only that for $33$ of them the side measures $1$ cm. What are the least possible value and the greatest possible value of the side length of the square $Q$?
 

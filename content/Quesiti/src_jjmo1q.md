@@ -5,6 +5,10 @@ competition: Japan Junior Mathematical Olympiad 2003
 family: jjmo
 year: '2003'
 level: JJMO
+description: >-
+  Japan Junior Mathematical Olympiad 2003: 12 quesiti (JJMO, Giappone).
+  Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo1q"></div>
 
@@ -87,7 +91,7 @@ level: JJMO
 > $$BP : PQ : QC = 3 : 2 : \sqrt{7}.$$
 > Let $R$ be the intersection of line $AP$ with line $CD$, and let $S$ be the intersection of line $AQ$ with line $CD$. Find the value of $\dfrac{DS}{SR}$.
 
-![[src_jjmo1q__Q03.png]]
+![[src_jjmo1q__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -105,7 +109,7 @@ level: JJMO
 > $$BP : PQ : QC = 3 : 2 : \sqrt{7}.$$
 > Sia $R$ l'intersezione della retta $AP$ con la retta $CD$, e sia $S$ l'intersezione della retta $AQ$ con la retta $CD$. Determinare il valore di $\dfrac{DS}{SR}$.
 
-![[src_jjmo1q__Q03.png]]
+![[src_jjmo1q__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -123,7 +127,7 @@ level: JJMO
 
 > In a regular tetrahedron $ABCD$, starting from vertex $A$, we traverse edges one at a time, each time moving to one of the other three vertices. We wish to return to $A$ after visiting the remaining three vertices $B$, $C$, $D$ each exactly once (so the path has exactly $4$ moves). How many such paths are there?
 
-![[src_jjmo1q__Q04.png]]
+![[src_jjmo1q__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_grafi|Graph theory]]
@@ -139,7 +143,7 @@ level: JJMO
 
 > In un tetraedro regolare $ABCD$, partendo dal vertice $A$, percorriamo gli spigoli uno alla volta, spostandoci ogni volta verso uno degli altri tre vertici. Vogliamo tornare a $A$ dopo aver visitato ciascuno dei restanti tre vertici $B$, $C$, $D$ esattamente una volta (cosicché il percorso abbia esattamente $4$ mosse). Quante di tali traiettorie esistono?
 
-![[src_jjmo1q__Q04.png]]
+![[src_jjmo1q__q04.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]

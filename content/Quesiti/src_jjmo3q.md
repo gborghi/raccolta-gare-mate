@@ -5,6 +5,10 @@ competition: Japan Junior Mathematical Olympiad 2005
 family: jjmo
 year: '2005'
 level: JJMO
+description: >-
+  Japan Junior Mathematical Olympiad 2005: 12 quesiti (JJMO, Giappone).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo3q"></div>
 
@@ -218,7 +222,7 @@ level: JJMO
 
 > Consider $9$ points arranged as in the figure below, equally spaced both horizontally and vertically (a $3 \times 3$ array of points). Among these, how many triangles can be obtained by joining $3$ of the points? For example, as shown on the left below, choosing $3$ points and connecting them yields a triangle; however, as shown on the right below, choosing $3$ points that lie on a single straight line does not yield a triangle. Note that figures that coincide under translation or reflection are counted as distinct triangles.
 
-![[src_jjmo3q__Q06.png]]
+![[src_jjmo3q__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -234,7 +238,7 @@ level: JJMO
 
 > Si considerino $9$ punti disposti come nella figura sottostante, equidistanti sia orizzontalmente sia verticalmente (una disposizione a griglia di punti, di tipo $3 \times 3$). Tra questi, quanti triangoli si possono ottenere unendo $3$ dei punti? Ad esempio, come mostrato a sinistra qui sotto, scegliendo $3$ punti e congiungendoli si ottiene un triangolo; tuttavia, come mostrato a destra qui sotto, scegliendo $3$ punti che giacciono su una stessa retta non si ottiene un triangolo. Si noti che le figure che coincidono per traslazione o riflessione sono conteggiate come triangoli distinti.
 
-![[src_jjmo3q__Q06.png]]
+![[src_jjmo3q__q06.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]

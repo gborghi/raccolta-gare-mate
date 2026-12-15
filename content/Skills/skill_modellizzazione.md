@@ -4,6 +4,9 @@ tipo: skill
 concept_id: skill_modellizzazione
 tags:
   - graph/skill
+description: >-
+  Abilità: Modellizzazione / traduzione del testo. 875 quesiti che richiedono
+  questa abilità. Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/skill_modellizzazione.webp" alt="" loading="lazy">
 

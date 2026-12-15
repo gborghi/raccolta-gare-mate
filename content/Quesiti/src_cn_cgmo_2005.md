@@ -5,6 +5,9 @@ competition: China Girls' Mathematical Olympiad 2005
 family: cgmo
 year: '2005'
 level: China Girls' Mathematical Olympiad
+description: >-
+  China Girls' Mathematical Olympiad 2005: 8 quesiti (Cina). Argomenti
+  principali: Combinatoria, Algebra, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cgmo_2005"></div>
 
@@ -19,7 +22,7 @@ level: China Girls' Mathematical Olympiad
 
 > As shown in the following figure, point $P$ lies on the circumcircle of triangle $ABC$. Lines $AB$ and $CP$ meet at $E$, and lines $AC$ and $BP$ meet at $F$. The perpendicular bisector of line segment $AB$ meets line segment $AC$ at $K$, and the perpendicular bisector of line segment $AC$ meets line segment $AB$ at $J$. Prove that $$\frac{CE}{BF} = \frac{AJ}{AK}.$$
 
-![[src_cn_cgmo_2005__Q01.png]]
+![[src_cn_cgmo_2005__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -35,7 +38,7 @@ level: China Girls' Mathematical Olympiad
 
 > Come mostrato nella figura seguente, il punto $P$ giace sulla circonferenza circoscritta al triangolo $ABC$. Le rette $AB$ e $CP$ si incontrano in $E$, e le rette $AC$ e $BP$ si incontrano in $F$. La mediatrice del segmento $AB$ incontra il segmento $AC$ in $K$, e la mediatrice del segmento $AC$ incontra il segmento $AB$ in $J$. Dimostrare che $$\frac{CE}{BF} = \frac{AJ}{AK}.$$
 
-![[src_cn_cgmo_2005__Q01.png]]
+![[src_cn_cgmo_2005__q01.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
@@ -87,7 +90,7 @@ level: China Girls' Mathematical Olympiad
 > (1) it has 12 edges, 6 faces and 8 vertices;
 > (2) it has 4 faces with each pair of them sharing a common edge of the polyhedron.
 
-![[src_cn_cgmo_2005__Q03.png]]
+![[src_cn_cgmo_2005__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_casework|Casework]], [[method_invarianti|Invarianti]], [[method_grafi|Graph theory]]
@@ -105,7 +108,7 @@ level: China Girls' Mathematical Olympiad
 > Determinare se esista un poliedro convesso tale che
 > (1) ha 12 spigoli, 6 facce e 8 vertici; (2) ha 4 facce, e ciascuna coppia di esse condivide uno spigolo comune del poliedro.
 
-![[src_cn_cgmo_2005__Q03.png]]
+![[src_cn_cgmo_2005__q03.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]]

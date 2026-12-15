@@ -5,6 +5,10 @@ competition: Gara a Squadre Femminile 2019 - Qualificazione
 family: archimede
 year: '2019'
 level: squadre
+description: >-
+  Gara a Squadre Femminile 2019 - Qualificazione: 24 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_squadre_2019_femminile_qualif"></div>
 

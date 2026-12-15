@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2010 — Nível 3 — Fase 1
 family: obm
 year: '2010'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2010 — Nível 3 — Fase 1: 25 quesiti (OBM
+  Nível 3). Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2010_n3_f1"></div>
 
@@ -167,7 +171,7 @@ level: OBM Nível 3
 > - **(D)** $18$
 > - **(E)** $19$
 >
-> ![[src_obm_2010_n3_f1__Q03.png]]
+> ![[src_obm_2010_n3_f1__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]], [[method_simmetria|Using symmetry]]
@@ -191,7 +195,7 @@ level: OBM Nível 3
 > - **(D)** $18$
 > - **(E)** $19$
 
-![[src_obm_2010_n3_f1__Q03.png]]
+![[src_obm_2010_n3_f1__q03.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -215,7 +219,7 @@ level: OBM Nível 3
 > - **(D)** $18$
 > - **(E)** $19$
 
-![[src_obm_2010_n3_f1__Q03.png]]
+![[src_obm_2010_n3_f1__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]], [[method_simmetria|Using symmetry]]
@@ -308,7 +312,7 @@ level: OBM Nível 3
 > - **(D)** $\frac{x}{2\sqrt{2}}$
 > - **(E)** $\frac{x}{4}$
 >
-> ![[src_obm_2010_n3_f1__Q05.png]]
+> ![[src_obm_2010_n3_f1__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -332,7 +336,7 @@ level: OBM Nível 3
 > - **(D)** $\frac{x}{2\sqrt{2}}$
 > - **(E)** $\frac{x}{4}$
 
-![[src_obm_2010_n3_f1__Q05.png]]
+![[src_obm_2010_n3_f1__q05.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -356,7 +360,7 @@ level: OBM Nível 3
 > - **(D)** $\frac{x}{2\sqrt{2}}$
 > - **(E)** $\frac{x}{4}$
 
-![[src_obm_2010_n3_f1__Q05.png]]
+![[src_obm_2010_n3_f1__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -616,7 +620,7 @@ level: OBM Nível 3
 > - **(D)** $27$
 > - **(E)** $40$
 
-![[src_obm_2010_n3_f1__Q09.png]]
+![[src_obm_2010_n3_f1__q09.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -640,7 +644,7 @@ level: OBM Nível 3
 > - **(D)** $27$
 > - **(E)** $40$
 
-![[src_obm_2010_n3_f1__Q09.png]]
+![[src_obm_2010_n3_f1__q09.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -775,7 +779,7 @@ level: OBM Nível 3
 >
 > (A), (B), (C), (D), (E): cinque bozzetti candidati del piano cartesiano (vedi figura).
 
-![[src_obm_2010_n3_f1__Q11.png]]
+![[src_obm_2010_n3_f1__q11.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -795,7 +799,7 @@ level: OBM Nível 3
 > 
 > (A), (B), (C), (D), (E): five candidate coordinate-plane sketches (see figure).
 
-![[src_obm_2010_n3_f1__Q11.png]]
+![[src_obm_2010_n3_f1__q11.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -914,7 +918,7 @@ level: OBM Nível 3
 > - **(D)** $90^\circ$
 > - **(E)** $100^\circ$
 
-![[src_obm_2010_n3_f1__Q13.png]]
+![[src_obm_2010_n3_f1__q13.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -937,7 +941,7 @@ level: OBM Nível 3
 > - **(D)** $90^\circ$
 > - **(E)** $100^\circ$
 
-![[src_obm_2010_n3_f1__Q13.png]]
+![[src_obm_2010_n3_f1__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Careful reading of the text]]
@@ -985,7 +989,7 @@ level: OBM Nível 3
 > - **(D)** $108$
 > - **(E)** $27$
 
-![[src_obm_2010_n3_f1__Q14.png]]
+![[src_obm_2010_n3_f1__q14.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1009,7 +1013,7 @@ level: OBM Nível 3
 > - **(D)** $108$
 > - **(E)** $27$
 
-![[src_obm_2010_n3_f1__Q14.png]]
+![[src_obm_2010_n3_f1__q14.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_grafi|Grafi]], [[method_conteggio|Conteggio]], [[method_casework|Case analysis]]
@@ -1058,7 +1062,7 @@ level: OBM Nível 3
 > - **(D)** $4$
 > - **(E)** $5$
 
-![[src_obm_2010_n3_f1__Q15.png]]
+![[src_obm_2010_n3_f1__q15.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1082,7 +1086,7 @@ level: OBM Nível 3
 > - **(D)** $4$
 > - **(E)** $5$
 
-![[src_obm_2010_n3_f1__Q15.png]]
+![[src_obm_2010_n3_f1__q15.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]]
@@ -1271,7 +1275,7 @@ level: OBM Nível 3
 > - **(D)** Scegli le ultime due righe partendo dal basso.
 > - **(E)** Qualsiasi taglio, visto che Fábio finirà inevitabilmente con il arachide.
 
-![[src_obm_2010_n3_f1__Q18.png]]
+![[src_obm_2010_n3_f1__q18.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1295,7 +1299,7 @@ level: OBM Nível 3
 > - **(D)** Choose the last two rows from the bottom.
 > - **(E)** Any cut, since Fábio will inevitably end up with the peanut.
 
-![[src_obm_2010_n3_f1__Q18.png]]
+![[src_obm_2010_n3_f1__q18.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_backward|Backward]], [[method_invarianti|Invarianti]], [[method_casework|Casework]]
@@ -1346,7 +1350,7 @@ level: OBM Nível 3
 > - **(D)** $\frac{1}{3}$
 > - **(E)** $\frac{1}{4}$
 
-![[src_obm_2010_n3_f1__Q19.png]]
+![[src_obm_2010_n3_f1__q19.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1370,7 +1374,7 @@ level: OBM Nível 3
 > - **(D)** $\frac{1}{3}$
 > - **(E)** $\frac{1}{4}$
 
-![[src_obm_2010_n3_f1__Q19.png]]
+![[src_obm_2010_n3_f1__q19.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -1698,7 +1702,7 @@ level: OBM Nível 3
 > - **(D)** $\frac{\pi}{4}$
 > - **(E)** $1-\frac{\pi}{8}$
 
-![[src_obm_2010_n3_f1__Q24.png]]
+![[src_obm_2010_n3_f1__q24.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1722,7 +1726,7 @@ level: OBM Nível 3
 > - **(D)** $\frac{\pi}{4}$
 > - **(E)** $1-\frac{\pi}{8}$
 
-![[src_obm_2010_n3_f1__Q24.png]]
+![[src_obm_2010_n3_f1__q24.png]]
 
 **Topic:** [[topic_probabilita|Probabilità]], [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Coordinate geometry]]
 **Metodo:** [[method_coordinate|Coordinate]]

@@ -5,6 +5,10 @@ competition: Olimpiadi Italiane di Matematica 2025 - Finale Cesenatico
 family: archimede
 year: '2025'
 level: nazionale
+description: >-
+  Olimpiadi Italiane di Matematica 2025 - Finale Cesenatico: 6 quesiti
+  (nazionale). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria
+  piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2025_nazionale"></div>
 

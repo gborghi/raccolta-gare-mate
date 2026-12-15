@@ -5,6 +5,10 @@ competition: Archimede Gara 2º livello 1997
 family: archimede
 year: '1997'
 level: 2 livello
+description: >-
+  Archimede Gara 2º livello 1997: 17 quesiti (2 livello, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Logica, giochi,
+  strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_1997_2livello"></div>
 

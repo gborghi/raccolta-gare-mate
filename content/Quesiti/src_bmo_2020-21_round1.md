@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 2020-21 — Round 1
 family: bmo
 year: '2020'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 2020-21 — Round 1: 7 quesiti (BMO Round 1, Regno
+  Unito). Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_2020-21_round1"></div>
 

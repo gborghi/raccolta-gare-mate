@@ -5,6 +5,9 @@ competition: Coppa Fermat 2011 - Gara a squadre
 family: archimede
 year: '2011'
 level: squadre
+description: >-
+  Coppa Fermat 2011 - Gara a squadre: 24 quesiti (Italia). Argomenti principali:
+  Combinatoria, Geometria piana, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_gs_2011_squadre"></div>
 

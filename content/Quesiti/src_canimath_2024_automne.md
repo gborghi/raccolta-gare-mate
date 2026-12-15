@@ -5,6 +5,9 @@ competition: Coupe Animath Automne 2024
 family: coupe_animath
 year: '2024'
 level: Coupe Animath Automne
+description: >-
+  Coupe Animath Automne 2024: 15 quesiti (Francia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_canimath_2024_automne"></div>
 

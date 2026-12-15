@@ -5,6 +5,9 @@ competition: China Southeastern Mathematical Olympiad 2013
 family: csmo
 year: '2013'
 level: China Southeastern Mathematical Olympiad
+description: >-
+  China Southeastern Mathematical Olympiad 2013: 7 quesiti (Cina). Argomenti
+  principali: Algebra, Combinatoria, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_csmo_2013"></div>
 
@@ -53,7 +56,7 @@ level: China Southeastern Mathematical Olympiad
 
 > Let $\odot I$ be the incircle of $\triangle ABC$ with $AB > AC$. $\odot I$ tangent to $BC$ and $AD$ at $D$ and $E$, respectively. The tangent line $EP$ of $\odot I$ intersects the extended line of $BC$ at $P$. Segment $CF$ is parallel to $PE$ and intersects $AD$ at point $F$. Line $BF$ intersects $\odot I$ at points $M$ and $N$ such that $M$ is on segment $BF$. Segment $PM$ intersects $\odot I$ at the other point $Q$. Prove that $\angle ENP = \angle ENQ$.
 
-![[src_cn_csmo_b11_w309__Q02.png]]
+![[src_cn_csmo_b11_w309__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -71,7 +74,7 @@ level: China Southeastern Mathematical Olympiad
 
 > Sia $\odot I$ l'incircoscritta di $\triangle ABC$ con $AB > AC$. $\odot I$ è tangente a $BC$ e a $AD$ rispettivamente in $D$ e in $E$. La retta tangente $EP$ di $\odot I$ interseca la retta prolungata di $BC$ in $P$. Il segmento $CF$ è parallelo a $PE$ e interseca $AD$ nel punto $F$. La retta $BF$ interseca $\odot I$ nei punti $M$ e $N$ in modo che $M$ si trovi sul segmento $BF$. Il segmento $PM$ interseca $\odot I$ nell'altro punto $Q$. Dimostrare che $\angle ENP = \angle ENQ$.
 
-![[src_cn_csmo_b11_w309__Q02.png]]
+![[src_cn_csmo_b11_w309__q02.png]]
 
 > [!warning] Estratto da verificare con la fonte.
 
@@ -126,7 +129,7 @@ level: China Southeastern Mathematical Olympiad
 
 > Suppose that 12 acrobats labeled $1$-$12$ divided into two circles $A$ and $B$, with six persons in each. Let each acrobat in $B$ stand on the shoulders of two adjacent acrobats of $A$. We call it a tower if the label of each acrobat of $B$ is equal to the sum of the labels of the acrobats under his feet. How many different towers can they make? (Remark. We treat two towers as the same if one can be obtained by rotation or reflection of the other.)
 
-![[src_cn_csmo_b11_w309__Q04.png]]
+![[src_cn_csmo_b11_w309__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_simmetria|Simmetria]]
@@ -145,7 +148,7 @@ level: China Southeastern Mathematical Olympiad
 
 > Supponiamo che 12 acrobati contrassegnati da $1$-$12$ siano disposti in due cerchi, $A$ e $B$, con sei persone in ciascun cerchio. Facciamo in modo che ogni acrobata in $B$ stia sulle spalle di due acrobati adiacenti di $A$. Definiamo "torre" una configurazione in cui l'etichetta di ciascun acrobata di $B$ è uguale alla somma delle etichette degli acrobati sotto i suoi piedi. Quante torri diverse possono formare? (Osservazione. Consideriamo due torri identiche se una può essere ottenuta dalla rotazione o dalla riflessione dell'altra.)
 
-![[src_cn_csmo_b11_w309__Q04.png]]
+![[src_cn_csmo_b11_w309__q04.png]]
 
 > [!warning] Estratto da verificare con la fonte.
 
@@ -197,7 +200,7 @@ level: China Southeastern Mathematical Olympiad
 
 > Cut off a corner of $2 \times 2$ unit squares from a $3 \times 3$ unit square; the remaining figure is called a *horn* (Fig. 7.1 is a horn). Now, put some horns without overlapping on a board of $10 \times 10$ unit squares (Fig. 7.2) such that the boundaries of the horn coincide with the grid of the board. Find the maximum of $k$ such that whatever the $k$ horns put on the board, one can always put another horn on the board.
 
-![[src_cn_csmo_b11_w317__Q07.png]]
+![[src_cn_csmo_b11_w317__q07.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_cassetti|Principio dei cassetti]]
@@ -214,7 +217,7 @@ level: China Southeastern Mathematical Olympiad
 
 > Taglia via un angolo di quadrati unitari $2 \times 2$ da un quadrato unitario $3 \times 3$; la figura rimanente è chiamata *corno* (la Fig. 7.1 rappresenta un corno). Ora, colloca su una tavola composta da $10 \times 10$ quadrati unitari alcuni corni senza sovrapposizioni (Fig. 7.2), in modo che i bordi del corno coincidano con la griglia della tavola. Determinare il massimo di $k$ tale che, qualunque siano i corni $k$ collocati sulla tavola, si possa sempre collocare un altro corno sulla tavola.
 
-![[src_cn_csmo_b11_w317__Q07.png]]
+![[src_cn_csmo_b11_w317__q07.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]

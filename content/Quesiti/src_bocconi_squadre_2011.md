@@ -5,6 +5,9 @@ competition: Gara a Squadre 2011
 family: bocconi
 year: '2011'
 level: Gara a Squadre
+description: >-
+  Gara a Squadre 2011: 20 quesiti (Italia). Argomenti principali: Aritmetica /
+  Teoria dei Numeri, Algebra, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_squadre_2011"></div>
 
@@ -19,7 +22,7 @@ level: Gara a Squadre
 
 > Il pentagono della figura, di area uguale a $S$, ha i suoi cinque lati uguali tra di loro e uguali a 1 cm. Calcolate (in funzione di $S$) il valore dell'espressione $MA+MB+MC+MD+ME$ che rappresenta la somma delle distanze del punto $M$ dai cinque lati del pentagono (o dai loro prolungamenti).
 
-![[src_bocconi_squadre_2011__Q01.png]]
+![[src_bocconi_squadre_2011__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -36,7 +39,7 @@ level: Gara a Squadre
 
 > The pentagon in the figure, whose area is equal to $S$, has its five sides equal to each other and equal to 1 cm. Calculate (in terms of $S$) the value of the expression $MA+MB+MC+MD+ME$, which represents the sum of the distances from the point $M$ to the five sides of the pentagon (or to their extensions).
 
-![[src_bocconi_squadre_2011__Q01.png]]
+![[src_bocconi_squadre_2011__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -54,7 +57,7 @@ level: Gara a Squadre
 
 > Collocate i numeri naturali da 1 a 8 nelle caselle della figura in modo che due numeri consecutivi non siano mai posti in caselle che hanno un lato o un vertice in comune. Quante sono le possibili soluzioni?
 
-![[src_bocconi_squadre_2011__Q02.png]]
+![[src_bocconi_squadre_2011__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -71,7 +74,7 @@ level: Gara a Squadre
 
 > Place the natural numbers from 1 to 8 in the boxes of the figure so that two consecutive numbers are never placed in boxes that share a side or a vertex. How many possible solutions are there?
 
-![[src_bocconi_squadre_2011__Q02.png]]
+![[src_bocconi_squadre_2011__q02.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]]
@@ -195,7 +198,7 @@ level: Gara a Squadre
 
 > La fontana della figura è costruita su sei livelli. Ad ogni livello, ciascuna vasca versa metà della sua acqua in ciascuna delle due vasche situate sotto di lei. Quanti litri d'acqua sono stati versati inizialmente nell'unica vasca del primo livello (quello superiore) sapendo che la vasca bianca (la seconda da sinistra del livello inferiore) ha raccolto un litro d'acqua?
 
-![[src_bocconi_squadre_2011__Q06.png]]
+![[src_bocconi_squadre_2011__q06.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_probabilita|Probabilità]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_backward|Backward]], [[method_conteggio|Conteggio combinatorio]]
@@ -212,7 +215,7 @@ level: Gara a Squadre
 
 > The figure fountain is built on six levels. At each level, each basin pours half of its water into each of the two basins located below it. How many liters of water were initially poured into the single basin on the first level (the top level), given that the white basin (the second from the left on the lower level) collected one liter of water?
 
-![[src_bocconi_squadre_2011__Q06.png]]
+![[src_bocconi_squadre_2011__q06.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_probabilita|Probability]], [[topic_combinatoria|Combinatorics]]
@@ -263,7 +266,7 @@ level: Gara a Squadre
 
 > Considerate tutti i triangoli rettangoli i cui cateti prolungano i lati del quadrato $ASOT$ e in cui l'ipotenusa passa per $O$. Sapendo che $c = 1$ cm, qual è il valore minimo dell'area di questi triangoli?
 
-![[src_bocconi_squadre_2011__Q08.png]]
+![[src_bocconi_squadre_2011__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_disuguaglianze|Disuguaglianze]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_coordinate|Coordinate]], [[method_disuguaglianze|Disuguaglianze classiche]]
@@ -280,7 +283,7 @@ level: Gara a Squadre
 
 > Consider all right-angled triangles whose legs extend the sides of the square $ASOT$ and whose hypotenuse passes through $O$. Given that $c = 1$ cm, what is the minimum value of the area of these triangles?
 
-![[src_bocconi_squadre_2011__Q08.png]]
+![[src_bocconi_squadre_2011__q08.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_disuguaglianze|Inequalities]]
@@ -394,7 +397,7 @@ level: Gara a Squadre
 
 > Guardate la figura, composta da quattro triangoli equilateri che hanno il lato di 1 m. Calcolate la lunghezza della diagonale $AC$.
 
-![[src_bocconi_squadre_2011__Q12.png]]
+![[src_bocconi_squadre_2011__q12.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -411,7 +414,7 @@ level: Gara a Squadre
 
 > Look at the figure, which consists of four equilateral triangles with sides measuring 1 m. Calculate the length of the diagonal $AC$.
 
-![[src_bocconi_squadre_2011__Q12.png]]
+![[src_bocconi_squadre_2011__q12.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_coordinate|Coordinate method]], [[method_trigonometria|Trigonometric techniques]]
@@ -583,7 +586,7 @@ level: Gara a Squadre
 
 > Dividete un quadrato in otto triangoli rettangoli, diversi ma simili tra di loro e in cui la lunghezza del cateto maggiore è uguale al doppio di quello del cateto minore. In figura (che pure non rispetta le proporzioni) vedete il risultato ottenuto. Ricordate che tutte le superfici dei triangoli (espresse in $\text{cm}^2$) sono dei numeri interi. Quanto vale al minimo l'area del quadrato?
 
-![[src_bocconi_squadre_2011__Q18.png]]
+![[src_bocconi_squadre_2011__q18.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]]
@@ -600,7 +603,7 @@ level: Gara a Squadre
 
 > Divide a square into eight right-angled triangles—different from one another but similar to each other—in which the length of the longer leg is equal to twice the length of the shorter leg. In the figure (which does not, however, respect the proportions), you can see the result obtained. Remember that all the areas of the triangles (expressed in $\text{cm}^2$) are whole numbers. What is the minimum possible value of the area of the square?
 
-![[src_bocconi_squadre_2011__Q18.png]]
+![[src_bocconi_squadre_2011__q18.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_aritmetica|Arithmetic / Number theory]]

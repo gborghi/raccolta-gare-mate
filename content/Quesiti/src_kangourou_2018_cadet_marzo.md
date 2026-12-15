@@ -5,6 +5,10 @@ competition: Kangourou 2018 Cadet - Gara 15 marzo
 family: kangourou
 year: '2018'
 level: kangourou
+description: >-
+  Kangourou 2018 Cadet - Gara 15 marzo: 30 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2018_cadet_marzo"></div>
 

@@ -5,6 +5,9 @@ competition: Concours Général des Lycées 2005 — Matematica
 family: concours_generale
 year: '2005'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 2005 — Matematica: 4 quesiti (Francia). Argomenti
+  principali: Algebra, Geometria piana, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_2005"></div>
 

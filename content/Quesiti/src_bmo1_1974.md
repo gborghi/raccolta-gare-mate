@@ -5,6 +5,9 @@ competition: British Mathematical Olympiad 1974 — Round 1
 family: bmo
 year: '1974'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 1974 — Round 1: 10 quesiti (BMO Round 1, Regno
+  Unito). Argomenti principali: Algebra, Combinatoria, Geometria solida.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo1_1974"></div>
 
@@ -19,7 +22,7 @@ level: BMO Round 1
 
 > The curves $A$, $B$ and $C$ are related in such a way that $B$ "bisects" the area between $A$ and $C$, that is, the area of the region between $B$ and $C$ is equal to the area of the region $Y$ at all points to the left of the curve $B$. Find the equation of the curve $B$ given that the equation of curve $A$ is $y = \frac{4}{3}x^2$ and that the equation of curve $C$ is $y = \frac{4}{3}x^{\frac{1}{2}}$.
 
-![[src_bmo1_1974__Q01.png]]
+![[src_bmo1_1974__q01.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -35,7 +38,7 @@ level: BMO Round 1
 
 > Le curve $A$, $B$ e $C$ sono legate in modo tale che $B$ "biseca" l'area compresa tra $A$ e $C$, cioè l'area della regione compresa tra $B$ e $C$ è uguale all'area della regione $Y$ in tutti i punti a sinistra della curva $B$. Trovare l'equazione della curva $B$ sapendo che l'equazione della curva $A$ è $y = \frac{4}{3}x^2$ e che l'equazione della curva $C$ è $y = \frac{4}{3}x^{\frac{1}{2}}$.
 >
-> ![[src_bmo1_1974__Q01.png]]
+> ![[src_bmo1_1974__q01.png]]
 
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_algebra|Algebra]]

@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 1974-75 — Round 2
 family: bmo
 year: '1975'
 level: BMO Round 2
+description: >-
+  British Mathematical Olympiad 1974-75 — Round 2: 4 quesiti (1975, BMO Round 2,
+  Regno Unito). Argomenti principali: Combinatoria, Algebra, Aritmetica / Teoria
+  dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_1974-75_round2"></div>
 
@@ -141,7 +145,7 @@ level: BMO Round 2
 > 
 > Prove that such a configuration of 12 circles exists on the surface of a sphere with all the 12 circles having equal radii.
 
-![[src_bmo_1974-75_round2__Q04.png]]
+![[src_bmo_1974-75_round2__q04.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_coordinate|Coordinate]], [[method_grafi|Graph theory]]
@@ -155,7 +159,7 @@ level: BMO Round 2
 
 *Una tale configurazione di 12 circonferenze esiste su una sfera, con raggi uguali*
 
-![[src_bmo_1974-75_round2__Q04.png]]
+![[src_bmo_1974-75_round2__q04.png]]
 
 > La figura illustra una configurazione di 12 circonferenze. L'insieme $S$ di 12 circonferenze contiene tre sottoinsiemi $S_3$, $S_4$, $S_5$, ciascuno di 4 circonferenze, tali che ciascuna delle 4 circonferenze di $S_r$ tocca $r$ circonferenze di $S$.
 >

@@ -5,6 +5,9 @@ competition: China Southeastern Mathematical Olympiad 2008
 family: csmo
 year: '2008'
 level: China Southeastern Mathematical Olympiad
+description: >-
+  China Southeastern Mathematical Olympiad 2008: 7 quesiti (Cina). Argomenti
+  principali: Combinatoria, Algebra, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_csmo_2008"></div>
 
@@ -86,7 +89,7 @@ level: China Southeastern Mathematical Olympiad
 
 > In $\triangle ABC$, $BC > AB$, $BD$ bisects $\angle ABC$ and intersects $AC$ at $D$. As shown in the figure, $CP \perp BD$ with $P$ as the foot of perpendicular and $AQ \perp BP$ with $Q$ as the foot of perpendicular. Points $M$ and $E$ are the midpoints of $AC$ and $BC$ respectively. The circumscribed circle $O$ of $\triangle PQM$ intersects $AC$ at the point $H$. Prove that $O$, $H$, $E$, $M$ are concyclic.
 
-![[src_cn_b07_w182__Q03.png]]
+![[src_cn_b07_w182__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -102,7 +105,7 @@ level: China Southeastern Mathematical Olympiad
 
 > In $\triangle ABC$, $BC > AB$, $BD$ biseca $\angle ABC$ e interseca $AC$ in $D$. Come mostrato nella figura, $CP \perp BD$ con $P$ come piede della perpendicolare e $AQ \perp BP$ con $Q$ come piede della perpendicolare. I punti $M$ e $E$ sono i punti medi di $AC$ e $BC$ rispettivamente. La circonferenza circoscritta $O$ di $\triangle PQM$ interseca $AC$ nel punto $H$. Dimostrare che $O$, $H$, $E$, $M$ sono conciclici.
 
-![[src_cn_b07_w182__Q03.png]]
+![[src_cn_b07_w182__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -207,7 +210,7 @@ level: China Southeastern Mathematical Olympiad
 
 > As shown in the figure, $BC$ and $AC$ are tangent to the inscribed circle $I$ of $\triangle ABC$ at $M$ and $N$ respectively. $E$ and $F$ are the midpoints of $AB$ and $AC$ respectively. $EF$ intersects $BI$ at point $D$. Prove that $M$, $N$, $D$ are collinear.
 
-![[src_cn_b07_w182__Q06.png]]
+![[src_cn_b07_w182__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -223,7 +226,7 @@ level: China Southeastern Mathematical Olympiad
 
 > Come mostrato nella figura, $BC$ e $AC$ sono tangenti al cerchio inscritto $I$ di $\triangle ABC$ rispettivamente nei punti $M$ e $N$. $E$ e $F$ sono i punti medi di $AB$ e $AC$ rispettivamente. $EF$ interseca $BI$ nel punto $D$. Dimostrare che $M$, $N$, $D$ sono allineati.
 
-![[src_cn_b07_w182__Q06.png]]
+![[src_cn_b07_w182__q06.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -242,7 +245,7 @@ level: China Southeastern Mathematical Olympiad
 
 > Captain Jack and his pirates robbed 6 boxes of gold coins $A_1$, $A_2$, $A_3$, $A_4$, $A_5$, $A_6$. There are $a_i$ coins in box $A_i$ ($i = 1, 2, 3, 4, 5, 6$) and $a_i \neq a_j$ ($i \neq j$). They laid the boxes as shown in the figure. Captain Jack would take turns with a nominated pirate to choose a box. The rule was: Each person could only choose a box which was adjacent to at most one box. If Captain Jack got more gold coins than the pirates, the Captain won the game. If Captain Jack went first, what should be his strategy to win the game?
 
-![[src_cn_b07_w182__Q07.png]]
+![[src_cn_b07_w182__q07.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_invarianti|Invarianti]], [[method_casework|Casework]], [[method_estremalita|Estremalità]]
@@ -258,7 +261,7 @@ level: China Southeastern Mathematical Olympiad
 
 > Il capitano Jack e i suoi pirati hanno rapinato 6 scatole di monete d'oro $A_1$, $A_2$, $A_3$, $A_4$, $A_5$, $A_6$. Nella scatola $A_i$ ci sono $a_i$ monete ($i = 1, 2, 3, 4, 5, 6$) e $a_i \neq a_j$ ($i \neq j$). Hanno disposto le scatole come mostrato in figura. Il capitano Jack si alterna con un pirata designato nella scelta di una scatola. La regola era: ciascuno può scegliere soltanto una scatola adiacente al più a una sola altra scatola. Se il capitano Jack ottiene più monete d'oro dei pirati, il capitano vince il gioco. Se il capitano Jack inizia per primo, quale strategia deve seguire per vincere il gioco?
 
-![[src_cn_b07_w182__Q07.png]]
+![[src_cn_b07_w182__q07.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_invarianti|Invarianti]], [[method_casework|Casework]], [[method_estremalita|Estremalità]]

@@ -5,6 +5,10 @@ competition: Kangourou 2025 Benjamin finale
 family: kangourou
 year: '2025'
 level: kangourou
+description: >-
+  Kangourou 2025 Benjamin finale: 6 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Logica, giochi,
+  strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2025_benjamin_finale"></div>
 
@@ -192,7 +196,7 @@ level: kangourou
 
 *Massimo cavalieri su griglia 4x4 con dichiarazioni*
 
-![[src_kangourou_2025_benjamin_finale__probB6.png]]
+![[src_kangourou_2025_benjamin_finale__probb6.png]]
 
 ```tikz
 \begin{document}
@@ -231,7 +235,7 @@ level: kangourou
 
 *Maximum riders on a 4x4 grid with declarations*
 
-![[src_kangourou_2025_benjamin_finale__probB6.png]]
+![[src_kangourou_2025_benjamin_finale__probb6.png]]
 
 ```tikz
 \begin{document}

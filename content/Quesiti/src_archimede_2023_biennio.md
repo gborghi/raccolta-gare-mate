@@ -5,6 +5,10 @@ competition: Giochi di Archimede 2023 - Gara Biennio
 family: archimede
 year: '2023'
 level: biennio
+description: >-
+  Giochi di Archimede 2023 - Gara Biennio: 16 quesiti (biennio, Italia).
+  Argomenti principali: Geometria piana, Combinatoria, Aritmetica / Teoria dei
+  Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2023_biennio"></div>
 

@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2019 — Nível 3 — Fase x
 family: obm
 year: '2019'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2019 — Nível 3 — Fase x: 6 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2019_n3_fx"></div>
 

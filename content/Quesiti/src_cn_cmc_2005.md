@@ -5,6 +5,9 @@ competition: China Mathematical Competition 2005
 family: cmc
 year: '2005'
 level: China Mathematical Competition
+description: >-
+  China Mathematical Competition 2005: 13 quesiti (Cina). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Trigonometria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmc_2005"></div>
 
@@ -97,7 +100,7 @@ level: China Mathematical Competition
 > - **(C)** Both $S$ and $L$ are fixed
 > - **(D)** Neither $S$ nor $L$ is fixed
 
-![[src_cn_cmc_2005__Q04.png]]
+![[src_cn_cmc_2005__q04.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Using symmetry]]
@@ -119,7 +122,7 @@ level: China Mathematical Competition
 > - **(C)** Sia $S$ sia $L$ sono fissi
 > - **(D)** Né $S$ né $L$ sono fissi
 
-![[src_cn_cmc_2005__Q04.png]]
+![[src_cn_cmc_2005__q04.png]]
 
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
@@ -331,7 +334,7 @@ level: China Mathematical Competition
 
 > As shown in the diagram, the volume of tetrahedron $DABC$ is $\dfrac{1}{6}$. Also, $\angle ACB = 45^\circ$, and $AD + BC + \dfrac{AC}{\sqrt{2}} = 3$. Then $CD = $ \underline{\hspace{2cm}}.
 
-![[src_cn_cmc_2005__Q10.png]]
+![[src_cn_cmc_2005__q10.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_disuguaglianze|Disuguaglianze]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_disuguaglianze|Disuguaglianze]], [[method_estremalita|Estremalità]], [[method_trigonometria|Trigonometric techniques]]
@@ -348,7 +351,7 @@ level: China Mathematical Competition
 
 > Come mostrato nel diagramma, il volume del tetraedro $DABC$ è $\dfrac{1}{6}$. Inoltre, $\angle ACB = 45^\circ$, e $AD + BC + \dfrac{AC}{\sqrt{2}} = 3$. Poi $CD = $ \underline{\hspace{2cm}}.
 
-![[src_cn_cmc_2005__Q10.png]]
+![[src_cn_cmc_2005__q10.png]]
 
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_disuguaglianze|Disuguaglianze]], [[topic_trigonometria|Trigonometria]]

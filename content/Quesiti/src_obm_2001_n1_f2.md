@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2001 — Nível 1 — Fase 2
 family: obm
 year: '2001'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2001 — Nível 1 — Fase 2: 6 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2001_n1_f2"></div>
 
@@ -36,7 +40,7 @@ level: OBM Nível 1
 
 > Un set di domino è composto da 28 tessere rettangolari distinte, ciascuna con due metà, e ciascuna metà contiene da 0 a 6 puntini. Ad esempio, ecco tre di queste tessere (che mostrano 0|1, 1|3 e 4|6). Qual è il numero totale di puntini su tutte le tessere?
 
-![[src_obm_2001_n1_f2__Q01.png]]
+![[src_obm_2001_n1_f2__q01.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
@@ -52,7 +56,7 @@ level: OBM Nível 1
 
 > A domino set is formed by 28 distinct rectangular pieces, each with two parts, each part containing 0 to 6 dots. For example, here are three of these pieces (showing 0|1, 1|3, and 4|6). What is the total number of dots on all the pieces?
 
-![[src_obm_2001_n1_f2__Q01.png]]
+![[src_obm_2001_n1_f2__q01.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_doppio_conteggio|Double counting]]
@@ -87,7 +91,7 @@ level: OBM Nível 1
 
 > I pezzi di un gioco chiamato Tangram si ottengono tagliando un quadrato in sette parti, come mostrato nella figura: due grandi triangoli rettangoli, un triangolo rettangolo di dimensioni medie, due piccoli triangoli rettangoli, un quadrato e un parallelogramma. Se l'area del quadrato grande è 1, qual è l'area del parallelogramma?
 
-![[src_obm_2001_n1_f2__Q02.png]]
+![[src_obm_2001_n1_f2__q02.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -103,7 +107,7 @@ level: OBM Nível 1
 
 > The pieces of a game called Tangram are constructed by cutting a square into seven parts, as shown in the figure: two large right triangles, one medium right triangle, two small right triangles, one square, and one parallelogram. If the area of the large square is 1, what is the area of the parallelogram?
 
-![[src_obm_2001_n1_f2__Q02.png]]
+![[src_obm_2001_n1_f2__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Combinatorial counting]]
@@ -192,7 +196,7 @@ level: OBM Nível 1
 
 > I punti della griglia sottostante sono numerati a partire dal vertice in basso a sinistra, seguendo il percorso poligonale suggerito nella figura. Il percorso tocca: $1, 2$ in basso, poi $3, 4, 5, 6, 7$ risalendo il lato sinistro e attraversando, poi $8, 9, 10$ ecc., a spirale verso l'interno. Si consideri il punto corrispondente al numero $2001$. Quali sono i numeri dei punti situati immediatamente sotto e immediatamente a sinistra di esso?
 
-![[src_obm_2001_n1_f2__Q04.png]]
+![[src_obm_2001_n1_f2__q04.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
@@ -208,7 +212,7 @@ level: OBM Nível 1
 
 > The points of the grid below are numbered starting from the bottom-left vertex, following the polygonal path suggested in the figure. The path visits: $1, 2$ on the bottom, then $3, 4, 5, 6, 7$ up the left side and across, then $8, 9, 10$ etc., spiralling inward. Consider the point corresponding to the number $2001$. What are the numbers of the points located immediately below and immediately to the left of it?
 
-![[src_obm_2001_n1_f2__Q04.png]]
+![[src_obm_2001_n1_f2__q04.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_coordinate|Coordinate method]]

@@ -5,6 +5,10 @@ competition: Concours Général des Lycées 1998 — Matematica
 family: concours_generale
 year: '1998'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 1998 — Matematica: 5 quesiti (Francia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Insiemi e
+  funzioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_1998"></div>
 

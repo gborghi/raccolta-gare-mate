@@ -5,6 +5,9 @@ competition: Kangourou 2002 - Student (21 marzo)
 family: kangourou
 year: '2002'
 level: kangourou
+description: >-
+  Kangourou 2002 - Student (21 marzo): 30 quesiti (kangourou, Italia). Argomenti
+  principali: Combinatoria, Aritmetica / Teoria dei Numeri, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2002_student"></div>
 

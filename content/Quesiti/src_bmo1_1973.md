@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 1973 — Round 1
 family: bmo
 year: '1973'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 1973 — Round 1: 11 quesiti (BMO Round 1, Regno
+  Unito). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo1_1973"></div>
 
@@ -122,7 +126,7 @@ level: BMO Round 1
 > 
 > Obviously $n$ cannot be any positive integer. The smallest $n$ is 6, and the next 13. Determine conditions for possible $n$.
 
-![[src_bmo1_1973__Q04.png]]
+![[src_bmo1_1973__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -140,7 +144,7 @@ level: BMO Round 1
 > 
 > È ovvio che $n$ non può essere un intero positivo qualsiasi. Il più piccolo $n$ è 6, e il successivo 13. Determinare le condizioni per i valori possibili di $n$.
 >
-> ![[src_bmo1_1973__Q04.png]]
+> ![[src_bmo1_1973__q04.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_piana|Geometria piana]]

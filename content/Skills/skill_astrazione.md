@@ -4,6 +4,9 @@ tipo: skill
 concept_id: skill_astrazione
 tags:
   - graph/skill
+description: >-
+  Abilità: Astrazione / generalizzazione. 340 quesiti che richiedono questa
+  abilità. Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/skill_astrazione.webp" alt="" loading="lazy">
 

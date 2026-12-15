@@ -5,6 +5,10 @@ competition: Olimpiade Italiana (Cesenatico) 2020 - testi
 family: archimede
 year: '2020'
 level: nazionale
+description: >-
+  Olimpiade Italiana (Cesenatico) 2020 - testi: 6 quesiti (nazionale). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Insiemi e
+  funzioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2020"></div>
 

@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2019 — Nível 2 — Fase x
 family: obm
 year: '2019'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2019 — Nível 2 — Fase x: 6 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2019_n2_fx"></div>
 
@@ -257,7 +261,7 @@ level: OBM Nível 2
 >
 > Qual è il numero massimo di quadratini unitari bianchi che possono essere circondati da esattamente $n$ quadratini unitari neri?
 
-![[src_obm_2019_n2_fx__Q05.png]]
+![[src_obm_2019_n2_fx__q05.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
@@ -275,7 +279,7 @@ level: OBM Nível 2
 > 
 > What is the maximum number of white unit squares that can be surrounded by exactly $n$ black unit squares?
 
-![[src_obm_2019_n2_fx__Q05.png]]
+![[src_obm_2019_n2_fx__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]]

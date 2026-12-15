@@ -5,6 +5,10 @@ competition: Gara a Squadre Cesenatico 2007 - Semifinale A
 family: archimede
 year: '2007'
 level: squadre
+description: >-
+  Gara a Squadre Cesenatico 2007 - Semifinale A: 15 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2007_squadre_semifinale_a"></div>
 

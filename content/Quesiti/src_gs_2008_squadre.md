@@ -5,6 +5,9 @@ competition: Coppa Fermat 2008 - Gara a squadre
 family: archimede
 year: '2008'
 level: squadre
+description: >-
+  Coppa Fermat 2008 - Gara a squadre: 24 quesiti (Italia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_gs_2008_squadre"></div>
 

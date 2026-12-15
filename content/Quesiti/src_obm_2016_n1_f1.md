@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2016 — Nível 1 — Fase 1
 family: obm
 year: '2016'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2016 — Nível 1 — Fase 1: 20 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2016_n1_f1"></div>
 
@@ -183,7 +187,7 @@ level: OBM Nível 1
 >
 > (A) $11$ \quad (B) $20$ \quad (C) $25$ \quad (D) $28$ \quad (E) $33$
 
-![[src_obm_2016_n1_f1__Q04.png]]
+![[src_obm_2016_n1_f1__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]], [[topic_logica|Logica]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_casework|Casework]]
@@ -203,7 +207,7 @@ level: OBM Nível 1
 >
 > (A) $11$ \quad (B) $20$ \quad (C) $25$ \quad (D) $28$ \quad (E) $33$
 
-![[src_obm_2016_n1_f1__Q04.png]]
+![[src_obm_2016_n1_f1__q04.png]]
 
 
 
@@ -297,7 +301,7 @@ level: OBM Nível 1
 >
 > (A) somente O \quad (B) somente B \quad (C) somente M \quad (D) somente O ou M \quad (E) qualquer uma
 
-![[src_obm_2016_n1_f1__Q06.png]]
+![[src_obm_2016_n1_f1__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]]
@@ -317,7 +321,7 @@ level: OBM Nível 1
 >
 > (A) soltanto O \quad (B) soltanto B \quad (C) soltanto M \quad (D) soltanto O o M \quad (E) una qualunque
 
-![[src_obm_2016_n1_f1__Q06.png]]
+![[src_obm_2016_n1_f1__q06.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
@@ -521,7 +525,7 @@ level: OBM Nível 1
 >
 > (A) $6$ \quad (B) $7$ \quad (C) $8$ \quad (D) $12$ \quad (E) $13$
 
-![[src_obm_2016_n1_f1__Q10.png]]
+![[src_obm_2016_n1_f1__q10.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -541,7 +545,7 @@ level: OBM Nível 1
 >
 > (A) $6$ \quad (B) $7$ \quad (C) $8$ \quad (D) $12$ \quad (E) $13$
 
-![[src_obm_2016_n1_f1__Q10.png]]
+![[src_obm_2016_n1_f1__q10.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
@@ -809,7 +813,7 @@ level: OBM Nível 1
 >
 > (A) $1$ \quad (B) $2$ \quad (C) $3$ \quad (D) $4$ \quad (E) $5$
 
-![[src_obm_2016_n1_f1__Q15.png]]
+![[src_obm_2016_n1_f1__q15.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Extremal principle]]
@@ -829,7 +833,7 @@ level: OBM Nível 1
 >
 > (A) $1$ \quad (B) $2$ \quad (C) $3$ \quad (D) $4$ \quad (E) $5$
 
-![[src_obm_2016_n1_f1__Q15.png]]
+![[src_obm_2016_n1_f1__q15.png]]
 
 
 
@@ -920,7 +924,7 @@ level: OBM Nível 1
 >
 > (A) $84{,}8$ \quad (B) $92$ \quad (C) $96{,}6$ \quad (D) $98{,}2$ \quad (E) $100$
 
-![[src_obm_2016_n1_f1__Q17.png]]
+![[src_obm_2016_n1_f1__q17.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_modellizzazione|Modellizzazione]], [[skill_lettura_attenta|Careful reading of the text]]
@@ -939,7 +943,7 @@ level: OBM Nível 1
 >
 > (A) $84{,}8$ \quad (B) $92$ \quad (C) $96{,}6$ \quad (D) $98{,}2$ \quad (E) $100$
 
-![[src_obm_2016_n1_f1__Q17.png]]
+![[src_obm_2016_n1_f1__q17.png]]
 
 
 
@@ -976,7 +980,7 @@ level: OBM Nível 1
 >
 > (A) $\dfrac{56}{5}$ \quad (B) $\dfrac{44}{3}$ \quad (C) $22$ \quad (D) $\dfrac{68}{3}$ \quad (E) $24$
 
-![[src_obm_2016_n1_f1__Q18.png]]
+![[src_obm_2016_n1_f1__q18.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -996,7 +1000,7 @@ level: OBM Nível 1
 >
 > (A) $\dfrac{56}{5}$ \quad (B) $\dfrac{44}{3}$ \quad (C) $22$ \quad (D) $\dfrac{68}{3}$ \quad (E) $24$
 
-![[src_obm_2016_n1_f1__Q18.png]]
+![[src_obm_2016_n1_f1__q18.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]

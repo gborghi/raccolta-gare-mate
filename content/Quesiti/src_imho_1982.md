@@ -5,6 +5,10 @@ competition: IMO 1982 (XXIII International Mathematical Olympiad)
 family: imo
 year: '1982'
 level: IMO
+description: >-
+  IMO 1982 (XXIII International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Algebra, Geometria piana, Aritmetica / Teoria dei
+  Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1982"></div>
 

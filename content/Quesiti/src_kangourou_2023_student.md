@@ -5,6 +5,9 @@ competition: Kangourou Categoria Student 2023
 family: kangourou
 year: '2023'
 level: kangourou
+description: >-
+  Kangourou Categoria Student 2023: 30 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2023_student"></div>
 

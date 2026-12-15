@@ -5,6 +5,10 @@ competition: Archimede Gara 2° livello 2011 (biennio/triennio)
 family: archimede
 year: '2011'
 level: 2 livello
+description: >-
+  Archimede Gara 2° livello 2011 (biennio/triennio): 17 quesiti (2 livello,
+  Italia). Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2011_2livello"></div>
 

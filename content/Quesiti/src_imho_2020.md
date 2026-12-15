@@ -5,6 +5,10 @@ competition: IMO 2020 (LXI International Mathematical Olympiad)
 family: imo
 year: '2020'
 level: IMO
+description: >-
+  IMO 2020 (LXI International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_2020"></div>
 

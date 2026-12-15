@@ -5,6 +5,10 @@ competition: Kangourou 2018 Cadet - Semifinale individuale
 family: kangourou
 year: '2018'
 level: kangourou
+description: >-
+  Kangourou 2018 Cadet - Semifinale individuale: 18 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana, Logica,
+  giochi, strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2018_cadet_semifinale"></div>
 

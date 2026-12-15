@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2002 — Nível 3 — Fase 2
 family: obm
 year: '2002'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2002 — Nível 3 — Fase 2: 9 quesiti (OBM
+  Nível 3). Argomenti principali: Geometria piana, Aritmetica / Teoria dei
+  Numeri, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2002_n3_f2"></div>
 
@@ -156,7 +160,7 @@ level: OBM Nível 3
 >
 > Si sa che i bordi inferiori della striscia (i segmenti $FC'$ e $GD'$ nella figura) si incontrano nel punto medio $M$ del lato $AB$, che il lato $AB$ ha lunghezza $1$ e che il lato $AB$ è la mediana $AD$ della striscia. Determinare $a + b$, dove $a$ e $b$ sono numeri positivi definiti come in figura.
 
-![[src_obm_2002_n3_f2__Q03.png]]
+![[src_obm_2002_n3_f2__q03.png]]
 
 **Argomento:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 
@@ -177,7 +181,7 @@ level: OBM Nível 3
 > 
 > It is known that the lower edges of the strip (segments $FC'$ and $GD'$ in the figure) meet at the midpoint $M$ of side $AB$, the side $AB$ has length $1$, and the side $AB$ is the median $AD$ of the strip. Find $a + b$, where $a$ and $b$ are positive numbers defined as shown in the figure.
 
-![[src_obm_2002_n3_f2__Q03.png]]
+![[src_obm_2002_n3_f2__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]], [[method_simmetria|Using symmetry]]

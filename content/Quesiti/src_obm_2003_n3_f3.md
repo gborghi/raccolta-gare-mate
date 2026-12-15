@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2003 — Nível 3 — Fase 3
 family: obm
 year: '2003'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2003 — Nível 3 — Fase 3: 6 quesiti (OBM
+  Nível 3). Argomenti principali: Combinatoria, Geometria piana, Insiemi e
+  funzioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2003_n3_f3"></div>
 

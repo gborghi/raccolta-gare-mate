@@ -5,6 +5,9 @@ competition: China Girls' Mathematical Olympiad 2004
 family: cgmo
 year: '2004'
 level: China Girls' Mathematical Olympiad
+description: >-
+  China Girls' Mathematical Olympiad 2004: 8 quesiti (Cina). Argomenti
+  principali: Combinatoria, Aritmetica / Teoria dei Numeri, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cgmo_2004"></div>
 
@@ -179,7 +182,7 @@ level: China Girls' Mathematical Olympiad
 
 > Given an acute triangle $ABC$ with $O$ as its circumcenter. Line $AO$ and side $BC$ meet at $D$. Points $E$ and $F$ are on sides $AB$ and $AC$ respectively, such that points $A$, $E$, $D$ and $F$ are on a circle. Prove that the length of the projection of line segment $EF$ on side $BC$ does not depend on the positions of $E$ and $F$.
 
-![[src_cn_cgmo_2004__Q06.png]]
+![[src_cn_cgmo_2004__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]

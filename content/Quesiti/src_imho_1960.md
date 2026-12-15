@@ -5,6 +5,9 @@ competition: IMO 1960 (II International Olympiad)
 family: imo
 year: '1960'
 level: IMO
+description: >-
+  IMO 1960 (II International Olympiad): 7 quesiti (Italia). Argomenti
+  principali: Geometria piana, Geometria solida, Trigonometria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1960"></div>
 

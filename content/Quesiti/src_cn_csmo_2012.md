@@ -5,6 +5,9 @@ competition: China Southeastern Mathematical Olympiad 2012
 family: csmo
 year: '2012'
 level: China Southeastern Mathematical Olympiad
+description: >-
+  China Southeastern Mathematical Olympiad 2012: 7 quesiti (Cina). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_csmo_2012"></div>
 
@@ -49,7 +52,7 @@ level: China Southeastern Mathematical Olympiad
 
 > Let $\odot I$ be the incircle of $\triangle ABC$. The circle $\odot I$ intersects sides $AB$, $BC$ and $CA$ at points $D$, $E$ and $F$, respectively. Line $EF$ intersects lines $AB$, $BI$ and $DI$ at points $M$, $N$ and $K$ respectively. Prove that $DM \cdot KE = DN \cdot KF$. (posed by Zhang Pengcheng)
 
-![[src_cn_csmo_b11_w301__Q02.png]]
+![[src_cn_csmo_b11_w301__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -63,7 +66,7 @@ level: China Southeastern Mathematical Olympiad
 *Intersezioni delle corde del cerchio inscritto: dimostrare l'uguaglianza dei prodotti DM·KE = DN·KF.*
 > Sia $\odot I$ l'incirconferenza di $\triangle ABC$. La circonferenza $\odot I$ interseca i lati $AB$, $BC$ e $CA$ nei punti $D$, $E$ e $F$, rispettivamente. La retta $EF$ interseca le rette $AB$, $BI$ e $DI$ nei punti $M$, $N$ e $K$, rispettivamente. Dimostrare che $DM \cdot KE = DN \cdot KF$. (proposto da Zhang Pengcheng)
 
-![[src_cn_csmo_b11_w301__Q02.png]]
+![[src_cn_csmo_b11_w301__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -215,7 +218,7 @@ level: China Southeastern Mathematical Olympiad
 
 > In $\triangle ABC$ with $AB = 1$, let $D$ be a point on $AC$ such that $\angle ABD = \angle C$ and let $E$ be a point on $AB$ such that $BE \perp DE$. Let $H$ be a point on $DE$ such that $AH \perp DE$ and $M$ be the midpoint of $CD$. Find the value of $\angle AME$. (posed by Xiong Bin)
 
-![[src_cn_csmo_b11_w301__Q07.png]]
+![[src_cn_csmo_b11_w301__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]
@@ -232,7 +235,7 @@ level: China Southeastern Mathematical Olympiad
 
 > In $\triangle ABC$ con $AB = 1$, sia $D$ un punto su $AC$ tale che $\angle ABD = \angle C$, e sia $E$ un punto su $AB$ tale che $BE \perp DE$. Sia $H$ un punto su $DE$ tale che $AH \perp DE$, e sia $M$ il punto medio di $CD$. Determinare il valore di $\angle AME$. (proposto da Xiong Bin)
 
-![[src_cn_csmo_b11_w301__Q07.png]]
+![[src_cn_csmo_b11_w301__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]

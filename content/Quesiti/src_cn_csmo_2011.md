@@ -5,6 +5,9 @@ competition: China Southeastern Mathematical Olympiad 2011
 family: csmo
 year: '2011'
 level: China Southeastern Mathematical Olympiad
+description: >-
+  China Southeastern Mathematical Olympiad 2011: 8 quesiti (Cina). Argomenti
+  principali: Geometria piana, Algebra, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_csmo_2011"></div>
 
@@ -121,7 +124,7 @@ level: China Southeastern Mathematical Olympiad
 
 > Suppose that a line passing through the circumcircle $O$ of $\triangle ABC$ intersects $AB$ and $AC$ at points $M$ and $N$, respectively, and $E$ and $F$ are the midpoints of $BN$ and $CM$, respectively. Prove that $\angle EOF = \angle A$. (posed by Tao Pingheng)
 
-![[src_cn_csmo_b11_w293__Q04.png]]
+![[src_cn_csmo_b11_w293__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -135,7 +138,7 @@ level: China Southeastern Mathematical Olympiad
 *Una retta incontra i lati del triangolo circoscritto nei punti M, N; E, F sono i punti medi di BN e CM; dimostrare che l'angolo EOF è uguale all'angolo A.*
 > Supponiamo che una retta passante per la circonferenza circoscritta $O$ di $\triangle ABC$ intersechi $AB$ e $AC$ nei punti $M$ e $N$, rispettivamente, e che $E$ e $F$ siano i punti medi di $BN$ e $CM$, rispettivamente. Dimostrare che $\angle EOF = \angle A$. (proposto da Tao Pingheng)
 
-![[src_cn_csmo_b11_w293__Q04.png]]
+![[src_cn_csmo_b11_w293__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -153,7 +156,7 @@ level: China Southeastern Mathematical Olympiad
 
 > Let $AA_1$, $BB_1$, and $CC_1$ be angular bisectors of $\triangle ABC$. Let $A_2 \in BB_1$ and $A_3 \in CC_1$, where $A_2$ and $A_3$ lie on $AC$ and $AB$ respectively, and let line $A_2A_3$ intersect $BC$ at $A_3'$. Points $B_3'$ and $C_3'$ are obtained similarly. Prove that points $A_3'$, $B_3'$, $C_3'$ are collinear. (posed by Tao Pingsheng)
 
-![[src_cn_csmo_b11_w293__Q05.png]]
+![[src_cn_csmo_b11_w293__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -169,7 +172,7 @@ level: China Southeastern Mathematical Olympiad
 
 > Siano $AA_1$, $BB_1$ e $CC_1$ le bisettrici angolari di $\triangle ABC$. Siano $A_2 \in BB_1$ e $A_3 \in CC_1$, dove $A_2$ e $A_3$ giacciono rispettivamente su $AC$ e $AB$, e sia la retta $A_2A_3$ a intersecare $BC$ in $A_3'$. I punti $B_3'$ e $C_3'$ si ottengono in modo analogo. Dimostrare che i punti $A_3'$, $B_3'$, $C_3'$ sono allineati. (proposto da Tao Pingsheng)
 
-![[src_cn_csmo_b11_w293__Q05.png]]
+![[src_cn_csmo_b11_w293__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]

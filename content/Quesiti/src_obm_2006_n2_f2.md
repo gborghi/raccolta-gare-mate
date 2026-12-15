@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2006 — Nível 2 — Fase 2
 family: obm
 year: '2006'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2006 — Nível 2 — Fase 2: 9 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2006_n2_f2"></div>
 
@@ -149,7 +153,7 @@ level: OBM Nível 2
 
 > Sia $ABC$ un triangolo rettangolo con l'angolo retto in $A$. Si considerino $M$ e $N$, punti sull'ipotenusa $BC$, tali che $CN = NM = MB$. I punti $X$ e $Y$ sono tali che $XA = AM$ e $YA = AN$. Determinare l'area del quadrilatero $XYBC$, sapendo che il triangolo $ABC$ ha area $12\text{ cm}^2$.
 
-![[src_obm_2006_n2_f2__Q03.png]]
+![[src_obm_2006_n2_f2__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -165,7 +169,7 @@ level: OBM Nível 2
 
 > Let $ABC$ be a right triangle with the right angle at $A$. Consider $M$ and $N$ points on the hypotenuse $BC$ such that $CN = NM = MB$. The points $X$ and $Y$ are such that $XA = AM$ and $YA = AN$. Determine the area of quadrilateral $XYBC$, given that triangle $ABC$ has area $12\text{ cm}^2$.
 
-![[src_obm_2006_n2_f2__Q03.png]]
+![[src_obm_2006_n2_f2__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -371,7 +375,7 @@ level: OBM Nível 2
 
 > Nel triangolo isoscele $ABC$, $I$ è l'intersezione delle bisettrici angolari e $H$ è l'intersezione delle altezze. È noto che $\angle IAH = \angle IHC = \alpha$. Determinare l'angolo $\alpha$.
 
-![[src_obm_2006_n2_f2__Q07.png]]
+![[src_obm_2006_n2_f2__q07.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
@@ -387,7 +391,7 @@ level: OBM Nível 2
 
 > In isosceles triangle $ABC$, $I$ is the intersection of the angle bisectors and $H$ is the intersection of the altitudes. It is known that $\angle IAH = \angle IHC = \alpha$. Determine the angle $\alpha$.
 
-![[src_obm_2006_n2_f2__Q07.png]]
+![[src_obm_2006_n2_f2__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Using symmetry]]

@@ -5,6 +5,10 @@ competition: Regional Mathematical Olympiad 2023 — KV/JNV
 family: rmo
 year: '2023'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2023 — KV/JNV: 6 quesiti (RMO, India).
+  Argomenti principali: Geometria piana, Algebra, Aritmetica / Teoria dei
+  Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2023_kvjnv"></div>
 

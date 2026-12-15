@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 1994-95 — Round 1
 family: bmo
 year: '1995'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 1994-95 — Round 1: 5 quesiti (1995, BMO Round 1,
+  Regno Unito). Argomenti principali: Geometria analitica, Geometria piana,
+  Trigonometria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_1994-95_round1"></div>
 
@@ -54,7 +58,7 @@ level: BMO Round 1
 
 > $ABCDEFGH$ is a regular octagon with side $2$. $M$ is the midpoint of $BC$, and $N$ is the midpoint of $EF$. The lines $AM$, $CH$, $EF$ and $GN$ are drawn. Let $X$ be the intersection of $AM$ and $CH$, and let $Y$ be the intersection of $GN$ and $EF$ [exact auxiliary lines partially unclear in source]. Find the length of $XY$.
 
-![[src_bmo_1994-95_round1__Q02.png]]
+![[src_bmo_1994-95_round1__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Coordinate geometry]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -70,7 +74,7 @@ level: BMO Round 1
 
 > $ABCDEFGH$ è un ottagono regolare con lato $2$. $M$ è il punto medio di $BC$, e $N$ è il punto medio di $EF$. Le rette $AM$, $CH$, $EF$ e $GN$ sono tracciate. Sia $X$ l'intersezione di $AM$ e $CH$, e sia $Y$ l'intersezione di $GN$ e $EF$ [rette ausiliarie esatte parzialmente poco chiare nella fonte]. Determinare la lunghezza di $XY$.
 
-![[src_bmo_1994-95_round1__Q02.png]]
+![[src_bmo_1994-95_round1__q02.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]], [[topic_trigonometria|Trigonometria]]

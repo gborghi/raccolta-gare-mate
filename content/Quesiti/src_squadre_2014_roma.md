@@ -5,6 +5,10 @@ competition: Gara a Squadre Roma Tor Vergata 2014 - Qualificazione
 family: archimede
 year: '2014'
 level: squadre
+description: >-
+  Gara a Squadre Roma Tor Vergata 2014 - Qualificazione: 20 quesiti (squadre,
+  Italia). Argomenti principali: Combinatoria, Algebra, Aritmetica / Teoria dei
+  Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_squadre_2014_roma"></div>
 

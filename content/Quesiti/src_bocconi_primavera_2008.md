@@ -5,6 +5,9 @@ competition: Semifinale di Primavera 2008
 family: bocconi
 year: '2008'
 level: Semifinale di Primavera
+description: >-
+  Semifinale di Primavera 2008: 20 quesiti (Italia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Algebra, Logica, giochi, strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_primavera_2008"></div>
 
@@ -20,7 +23,7 @@ level: Semifinale di Primavera
 > Sulle facce di un dado compaiono i punti corrispondenti ai numeri naturali da 1 a 6. Le facce visibili in figura mostrano, complessivamente, 13 punti.
 > **Quanti punti non sono visibili ?**
 
-![[src_bocconi_primavera_2008__Q01.png]]
+![[src_bocconi_primavera_2008__q01.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -38,7 +41,7 @@ level: Semifinale di Primavera
 > On the faces of a die, dots appear corresponding to the natural numbers from 1 to 6. The faces visible in the figure show a total of 13 dots.
 > How many points are not visible?
 
-![[src_bocconi_primavera_2008__Q01.png]]
+![[src_bocconi_primavera_2008__q01.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -89,7 +92,7 @@ level: Semifinale di Primavera
 
 > **Se ponete il numero della figura davanti ad uno specchio, quale numero vedete ?**
 
-![[src_bocconi_primavera_2008__Q03.png]]
+![[src_bocconi_primavera_2008__q03.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica, giochi, strategie]]
 **Metodo:** [[method_simmetria|Sfruttamento della simmetria]]
@@ -106,7 +109,7 @@ level: Semifinale di Primavera
 
 > **If you place the number on the figure in front of a mirror, which number do you see?**
 
-![[src_bocconi_primavera_2008__Q03.png]]
+![[src_bocconi_primavera_2008__q03.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_logica|Logic, games and strategies]]
@@ -158,7 +161,7 @@ level: Semifinale di Primavera
 
 > **Quanti triangoli vedi in figura ?**
 
-![[src_bocconi_primavera_2008__Q05.png]]
+![[src_bocconi_primavera_2008__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -175,7 +178,7 @@ level: Semifinale di Primavera
 
 > How many triangles do you see in the figure?
 
-![[src_bocconi_primavera_2008__Q05.png]]
+![[src_bocconi_primavera_2008__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_conteggio|Combinatorial counting]], [[method_casework|Case analysis]]
@@ -257,7 +260,7 @@ level: Semifinale di Primavera
 > Sulla calcolatrice, ogni cifra (vedi la figura) si accende grazie all'illuminazione di alcuni trattini.
 > **Qual è il più grande numero intero composto complessivamente da 7 trattini ?**
 
-![[src_bocconi_primavera_2008__Q08.png]]
+![[src_bocconi_primavera_2008__q08.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Principio di estremalita]]
@@ -274,7 +277,7 @@ level: Semifinale di Primavera
 
 > On the calculator, each digit (see the figure) lights up thanks to the illumination of certain segments. **What is the largest integer composed in total of 7 segments?**
 
-![[src_bocconi_primavera_2008__Q08.png]]
+![[src_bocconi_primavera_2008__q08.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_logica|Logic, games, strategies]]
@@ -294,7 +297,7 @@ level: Semifinale di Primavera
 > Il perimetro del rettangolo grande misura 34 cm. Lo stesso rettangolo è stato poi diviso in 9 rettangoli più piccoli, come in figura. Sempre in figura, trovate indicato il perimetro di alcuni di questi rettangoli.
 > **Quanto misura (in cm) il perimetro del rettangolo centrale ?**
 
-![[src_bocconi_primavera_2008__Q09.png]]
+![[src_bocconi_primavera_2008__q09.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Lettura attenta]]
@@ -310,7 +313,7 @@ level: Semifinale di Primavera
 
 > The perimeter of the large rectangle is 34 cm. This same rectangle was then divided into 9 smaller rectangles, as shown in the figure. Also in the figure, the perimeters of some of these rectangles are indicated. **What is the perimeter (in cm) of the central rectangle?**
 
-![[src_bocconi_primavera_2008__Q09.png]]
+![[src_bocconi_primavera_2008__q09.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_aritmetica|Arithmetic / Number theory]]
 **Abilita:** [[skill_manipolazione_algebrica|Algebraic manipulation]], [[skill_ragionamento_geometrico|Geometric reasoning]], [[skill_lettura_attenta|Careful reading of the text]]
@@ -327,7 +330,7 @@ level: Semifinale di Primavera
 
 > Inserite i numeri 2, 2003, 2004, 2005, 2006, 2007 nelle caselle (vuote) della figura in modo che ogni numero scritto nelle caselle rettangolari sia la somma dei due numeri con cui è collegato direttamente.
 
-![[src_bocconi_primavera_2008__Q10.png]]
+![[src_bocconi_primavera_2008__q10.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_backward|Ragionamento all'indietro]]
@@ -343,7 +346,7 @@ level: Semifinale di Primavera
 
 > Insert the numbers 2, 2003, 2004, 2005, 2006, and 2007 into the (empty) boxes in the figure so that each number written in a rectangular box is the sum of the two numbers directly connected to it.
 
-![[src_bocconi_primavera_2008__Q10.png]]
+![[src_bocconi_primavera_2008__q10.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_logica|Logic, games, strategies]]

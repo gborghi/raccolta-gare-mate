@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 1999 — Round 1
 family: pol
 year: '1999'
 level: Olimpiade Polacca Round 1
+description: >-
+  Olimpiade Matematica Polacca 1999 — Round 1: 12 quesiti (Olimpiade Polacca
+  Round 1, Polonia). Argomenti principali: Algebra, Aritmetica / Teoria dei
+  Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_1999_r1"></div>
 

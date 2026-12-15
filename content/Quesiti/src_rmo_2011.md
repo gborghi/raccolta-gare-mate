@@ -5,6 +5,9 @@ competition: Regional Mathematical Olympiad 2011
 family: rmo
 year: '2011'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2011: 6 quesiti (RMO, India). Argomenti
+  principali: Combinatoria, Geometria piana, Trigonometria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2011"></div>
 
@@ -19,7 +22,7 @@ level: RMO
 
 > Let $ABC$ be a triangle. Let $D$, $E$, $F$ be points respectively on the segments $BC$, $CA$, $AB$ such that $AD$, $BE$, $CF$ concur at the point $K$. Suppose $BD/DC = BF/FA$ and $\angle ADB = \angle AFC$. Prove that $\angle ABE = \angle CAD$.
 
-![[src_rmo_2011__Q01.png]]
+![[src_rmo_2011__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_trigonometria|Trigonometric techniques]]
@@ -35,7 +38,7 @@ level: RMO
 
 > Sia $ABC$ un triangolo. Siano $D$, $E$, $F$ dei punti rispettivamente sui segmenti $BC$, $CA$, $AB$ tali che $AD$, $BE$, $CF$ concorrano nel punto $K$. Si supponga che $BD/DC = BF/FA$ e $\angle ADB = \angle AFC$. Dimostrare che $\angle ABE = \angle CAD$.
 
-![[src_rmo_2011__Q01.png]]
+![[src_rmo_2011__q01.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
@@ -115,7 +118,7 @@ level: RMO
 
 > Consider a 20-sided convex polygon $K$, with vertices $A_1, A_2, \ldots, A_{20}$ in that order. Find the number of ways in which three sides of $K$ can be chosen so that every pair among them has at least two sides of $K$ between them. (For example $(A_1 A_2, A_4 A_5, A_{11} A_{12})$ is an admissible triple while $(A_1 A_2, A_4 A_5, A_{19} A_{20})$ is not.)
 
-![[src_rmo_2011__Q04.png]]
+![[src_rmo_2011__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -132,7 +135,7 @@ level: RMO
 
 > Si consideri un poligono convesso con 20 lati $K$, i cui vertici sono $A_1, A_2, \ldots, A_{20}$ nell'ordine indicato. Determinare il numero di modi in cui si possono scegliere tre lati di $K$ in modo che ogni coppia di tali lati abbia almeno due lati di $K$ tra di essi. (Ad esempio, $(A_1 A_2, A_4 A_5, A_{11} A_{12})$ è una terna ammissibile, mentre $(A_1 A_2, A_4 A_5, A_{19} A_{20})$ non lo è.)
 
-![[src_rmo_2011__Q04.png]]
+![[src_rmo_2011__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -151,7 +154,7 @@ level: RMO
 
 > Let $ABC$ be a triangle and let $BB_1$, $CC_1$ be respectively the bisectors of $\angle B$, $\angle C$ with $B_1$ on $AC$ and $C_1$ on $AB$. Let $E$, $F$ be the feet of perpendiculars drawn from $A$ onto $BB_1$, $CC_1$ respectively. Suppose $D$ is the point at which the incircle of $ABC$ touches $AB$. Prove that $AD = FE$.
 
-![[src_rmo_2011__Q05.png]]
+![[src_rmo_2011__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -167,7 +170,7 @@ level: RMO
 
 > Sia $ABC$ un triangolo e siano $BB_1$, $CC_1$ rispettivamente le bisettrici di $\angle B$, $\angle C$, con $B_1$ su $AC$ e $C_1$ su $AB$. Siano $E$, $F$ i piedi delle perpendicolari condotte da $A$ alle rette $BB_1$, $CC_1$ rispettivamente. Si supponga che $D$ sia il punto in cui l'incircolo di $ABC$ tocca $AB$. Dimostrare che $AD = FE$.
 
-![[src_rmo_2011__Q05.png]]
+![[src_rmo_2011__q05.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]

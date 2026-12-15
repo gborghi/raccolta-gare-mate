@@ -5,6 +5,9 @@ competition: Kangourou 2017 Student - Gara 16 marzo
 family: kangourou
 year: '2017'
 level: kangourou
+description: >-
+  Kangourou 2017 Student - Gara 16 marzo: 30 quesiti (kangourou, Italia).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2017_student_marzo"></div>
 

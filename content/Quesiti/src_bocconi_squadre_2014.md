@@ -5,6 +5,9 @@ competition: Gara a Squadre 2014
 family: bocconi
 year: '2014'
 level: Gara a Squadre
+description: >-
+  Gara a Squadre 2014: 20 quesiti (Italia). Argomenti principali: Aritmetica /
+  Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_squadre_2014"></div>
 
@@ -157,7 +160,7 @@ level: Gara a Squadre
 
 > Inscrivete in un cerchio che ha il diametro di $2$ cm un rettangolo qualsiasi e considerate i punti medi dei suoi lati. Qual è la lunghezza del segmento che congiunge due di questi punti medi consecutivi?
 
-![[src_bocconi_squadre_2014__Q05.png]]
+![[src_bocconi_squadre_2014__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -174,7 +177,7 @@ level: Gara a Squadre
 
 > Inscribe any rectangle in a circle with a diameter of $2$ cm, and consider the midpoints of its sides. What is the length of the line segment joining two of these consecutive midpoints?
 
-![[src_bocconi_squadre_2014__Q05.png]]
+![[src_bocconi_squadre_2014__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_coordinate|Coordinate method]]
@@ -192,7 +195,7 @@ level: Gara a Squadre
 
 > Considerate un triangolo qualsiasi e, esternamente ad esso, i tre quadrati costruiti a partire dai suoi tre lati. Congiungete (in figura sono i segmenti tratteggiati) i vertici «liberi» di questi quadrati, ottenete tre nuovi triangoli. Scrivete il numero che dà il rapporto tra l'area di uno dei nuovi triangoli (quello di destra, ad esempio) e l'area del triangolo iniziale.
 
-![[src_bocconi_squadre_2014__Q06.png]]
+![[src_bocconi_squadre_2014__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -209,7 +212,7 @@ level: Gara a Squadre
 
 > Consider any triangle and, outside it, the three squares constructed on its three sides. Join the "free" vertices of these squares (in the figure, these are the dashed line segments); you will obtain three new triangles. Write the number that gives the ratio of the area of one of the new triangles (the one on the right, for example) to the area of the original triangle.
 
-![[src_bocconi_squadre_2014__Q06.png]]
+![[src_bocconi_squadre_2014__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_coordinate|Coordinate method]]
@@ -419,7 +422,7 @@ level: Gara a Squadre
 
 > Prendete come unità di misura il lato della quadrettatura interna al quadrato grande e scrivete l'area della parte comune (in grigio nella figura) al triangolo e al quadrato interno al triangolo grande.
 
-![[src_bocconi_squadre_2014__Q13.png]]
+![[src_bocconi_squadre_2014__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -436,7 +439,7 @@ level: Gara a Squadre
 
 > Take the side length of the grid within the large square as the unit of measurement, and write down the area of the region common to the triangle and the square inside the large triangle (shaded in gray in the figure).
 
-![[src_bocconi_squadre_2014__Q13.png]]
+![[src_bocconi_squadre_2014__q13.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
@@ -455,7 +458,7 @@ level: Gara a Squadre
 
 > In figura vedete due rettangoli, parzialmente sovrapposti, che hanno le stesse dimensioni e un vertice in comune. Tenendo conto delle informazioni riportate in figura ($8$ cm, $2$ cm, e due segmenti indicati come uguali), calcolate l'area della parte più scura.
 
-![[src_bocconi_squadre_2014__Q14.png]]
+![[src_bocconi_squadre_2014__q14.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -472,7 +475,7 @@ level: Gara a Squadre
 
 > In the figure, you can see two rectangles that are partially overlapping, have the same dimensions, and share a vertex. Taking into account the information given in the figure ($8$ cm, $2$ cm, and two line segments indicated as equal), calculate the area of the darker part.
 
-![[src_bocconi_squadre_2014__Q14.png]]
+![[src_bocconi_squadre_2014__q14.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
@@ -554,7 +557,7 @@ level: Gara a Squadre
 
 > Numerate le sette regioni della figura con i numeri interi da $1$ a $7$ (il $3$, a dire il vero, è già stato inserito) in modo tale che due regioni che «si toccano» non abbiano due cifre consecutive. Quale cifra va in $A$?
 
-![[src_bocconi_squadre_2014__Q17.png]]
+![[src_bocconi_squadre_2014__q17.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_colorazione|Colorazione]], [[method_grafi|Teoria dei grafi]]
@@ -571,7 +574,7 @@ level: Gara a Squadre
 
 > Number the seven regions in the figure with the integers from $1$ to $7$ (the $3$, in fact, has already been entered) in such a way that two regions that "touch" do not have two consecutive digits. Which digit goes in $A$?
 
-![[src_bocconi_squadre_2014__Q17.png]]
+![[src_bocconi_squadre_2014__q17.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_logica|Logic, games, strategies]]

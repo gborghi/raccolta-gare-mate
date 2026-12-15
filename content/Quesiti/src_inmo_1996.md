@@ -5,6 +5,9 @@ competition: Indian National Mathematical Olympiad 1996
 family: inmo
 year: '1996'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 1996: 6 quesiti (INMO). Argomenti
+  principali: Algebra, Combinatoria, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_1996"></div>
 

@@ -5,6 +5,9 @@ competition: Kangourou 2021 Benjamin - gara marzo
 family: kangourou
 year: '2021'
 level: kangourou
+description: >-
+  Kangourou 2021 Benjamin - gara marzo: 30 quesiti (kangourou, Italia).
+  Argomenti principali: Logica, giochi, strategie, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2021_benjamin"></div>
 

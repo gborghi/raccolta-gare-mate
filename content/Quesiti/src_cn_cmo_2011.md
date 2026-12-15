@@ -5,6 +5,9 @@ competition: China Mathematical Olympiad 2011
 family: cmo
 year: '2011'
 level: China Mathematical Olympiad
+description: >-
+  China Mathematical Olympiad 2011: 6 quesiti (Cina). Argomenti principali:
+  Algebra, Combinatoria, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmo_2011"></div>
 
@@ -54,7 +57,7 @@ level: China Mathematical Olympiad
 
 > As shown in Fig. 2.1, $D$ is the midpoint of arc $BC$ of the circumcircle of triangle $ABC$. $X$ lies on arc $BD$. $F$ is the midpoint of arc $AX$. $S$ lies on arc $AC$. $SD$ intersects $BC$ at $R$. $SE$ intersects $AX$ at $T$. Prove that if $RT \parallel DE$, then the incenter of triangle $ABC$ lies on line $RT$.
 
-![[src_cn_cmo_b11_w93__Q02.png]]
+![[src_cn_cmo_b11_w93__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -70,7 +73,7 @@ level: China Mathematical Olympiad
 
 > Come mostrato nella Fig. 2.1, $D$ è il punto medio dell'arco $BC$ della circonferenza circoscritta al triangolo $ABC$. $X$ giace sull'arco $BD$. $F$ è il punto medio dell'arco $AX$. $S$ giace sull'arco $AC$. $SD$ interseca $BC$ in $R$. $SE$ interseca $AX$ in $T$. Dimostrare che, se $RT \parallel DE$, allora il centro del cerchio inscritto nel triangolo $ABC$ giace sulla retta $RT$.
 
-![[src_cn_cmo_b11_w93__Q02.png]]
+![[src_cn_cmo_b11_w93__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]

@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2015 — Nível 3 — Fase 1
 family: obm
 year: '2015'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2015 — Nível 3 — Fase 1: 25 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2015_n3_f1"></div>
 
@@ -38,7 +42,7 @@ level: OBM Nível 3
 >
 > (A) 15 \quad (B) 16 \quad (C) 22 \quad (D) 29 \quad (E) 30
 
-![[src_obm_2015_n3_f1__Q01.png]]
+![[src_obm_2015_n3_f1__q01.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
@@ -56,7 +60,7 @@ level: OBM Nível 3
 > 
 > (A) 15 \quad (B) 16 \quad (C) 22 \quad (D) 29 \quad (E) 30
 
-![[src_obm_2015_n3_f1__Q01.png]]
+![[src_obm_2015_n3_f1__q01.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]], [[method_colorazione|Colouring / parity]]
@@ -148,7 +152,7 @@ level: OBM Nível 3
 >
 > (A) $\dfrac{4}{5}$ \quad (B) $\dfrac{18}{25}$ \quad (C) $1$ \quad (D) $\dfrac{26}{25}$ \quad (E) $\dfrac{3}{2}$
 
-![[src_obm_2015_n3_f1__Q03.png]]
+![[src_obm_2015_n3_f1__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -166,7 +170,7 @@ level: OBM Nível 3
 > 
 > (A) $\dfrac{4}{5}$ \quad (B) $\dfrac{18}{25}$ \quad (C) $1$ \quad (D) $\dfrac{26}{25}$ \quad (E) $\dfrac{3}{2}$
 
-![[src_obm_2015_n3_f1__Q03.png]]
+![[src_obm_2015_n3_f1__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -576,7 +580,7 @@ level: OBM Nível 3
 >
 > (A) $\dfrac{9}{2}$ \quad (B) $5$ \quad (C) $\dfrac{11}{2}$ \quad (D) $\dfrac{23}{4}$ \quad (E) $6$
 
-![[src_obm_2015_n3_f1__Q11.png]]
+![[src_obm_2015_n3_f1__q11.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -594,7 +598,7 @@ level: OBM Nível 3
 > 
 > (A) $\dfrac{9}{2}$ \quad (B) $5$ \quad (C) $\dfrac{11}{2}$ \quad (D) $\dfrac{23}{4}$ \quad (E) $6$
 
-![[src_obm_2015_n3_f1__Q11.png]]
+![[src_obm_2015_n3_f1__q11.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -747,7 +751,7 @@ level: OBM Nível 3
 >
 > (A) 3 \quad (B) 6 \quad (C) 9 \quad (D) 12 \quad (E) 15
 
-![[src_obm_2015_n3_f1__Q14.png]]
+![[src_obm_2015_n3_f1__q14.png]]
 
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_combinatoria|Combinatoria]]
@@ -767,7 +771,7 @@ level: OBM Nível 3
 > 
 > (A) 3 \quad (B) 6 \quad (C) 9 \quad (D) 12 \quad (E) 15
 
-![[src_obm_2015_n3_f1__Q14.png]]
+![[src_obm_2015_n3_f1__q14.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]], [[method_grafi|Graph theory]]

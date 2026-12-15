@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2023 — Nível Universitário
 family: obm
 year: '2023'
 level: OBM Nível Universitário
+description: >-
+  Olimpíada Brasileira de Matemática 2023 — Nível Universitário — Fase x: 6
+  quesiti (OBM Nível Universitário). Argomenti principali: Algebra, Insiemi e
+  funzioni, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2023_nu_fx"></div>
 

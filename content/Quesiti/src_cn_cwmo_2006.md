@@ -5,6 +5,9 @@ competition: China Western Mathematical Olympiad 2006
 family: cwmo
 year: '2006'
 level: China Western Mathematical Olympiad
+description: >-
+  China Western Mathematical Olympiad 2006: 8 quesiti (Cina). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cwmo_2006"></div>
 
@@ -91,7 +94,7 @@ level: China Western Mathematical Olympiad
 > (1) Prove that $BF$ is the bisector of $\angle PBC$.
 > (2) Find the value of $\tan\alpha$.
 
-![[src_cn_b07_w150__Q03.png]]
+![[src_cn_b07_w150__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -108,7 +111,7 @@ level: China Western Mathematical Olympiad
 
 > In $\triangle ABC$, $\angle ABC = 60^\circ$. La tangente, nel punto $P$, alla circonferenza circoscritta di $\triangle ABC$, incontra la retta $CB$ prolungata nel punto $A$. Sia $\angle PCB = \alpha$. I punti $D$ e $E$ giacciono rispettivamente sul segmento di retta $PA$ e sulla circonferenza circoscritta, in modo che $\angle DBE = 90^\circ$ e $PD = PE$. Sia $F$ l'intersezione di $BE$ e $PC$. È dato che le rette $AF$, $BP$ e $CD$ sono concorrenti. (1) Dimostrare che $BF$ è la bisettrice di $\angle PBC$. (2) Trovare il valore di $\tan\alpha$.
 
-![[src_cn_b07_w150__Q03.png]]
+![[src_cn_b07_w150__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -190,7 +193,7 @@ level: China Western Mathematical Olympiad
 
 > $AB$ is a diameter of circle $O$, the point $C$ lies on the line $AB$ produced. A line passing through $C$ intersects the circle $O$ at points $D$ and $E$. $OF$ is a diameter of circumcircle $O_1$ of $\triangle BOD$. Join $CF$ and its extension, intersect the circle $O$ at $G$. Prove that points $O$, $A$, $E$, $G$ are concyclic.
 
-![[src_cn_b07_w150__Q06.png]]
+![[src_cn_b07_w150__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate method]]
@@ -206,7 +209,7 @@ level: China Western Mathematical Olympiad
 
 > $AB$ è un diametro del cerchio $O$; il punto $C$ giace sulla retta $AB$ prolungata. Una retta passante per $C$ interseca il cerchio $O$ nei punti $D$ e $E$. $OF$ è un diametro del cerchio circoscritto $O_1$ di $\triangle BOD$. Unisci $CF$ e il suo prolungamento, intersecando il cerchio $O$ in $G$. Dimostrare che i punti $O$, $A$, $E$, $G$ sono conciclici.
 
-![[src_cn_b07_w150__Q06.png]]
+![[src_cn_b07_w150__q06.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]

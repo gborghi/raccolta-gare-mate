@@ -5,6 +5,9 @@ competition: Coupe Animath Printemps 2024
 family: coupe_animath
 year: '2024'
 level: Coupe Animath Printemps
+description: >-
+  Coupe Animath Printemps 2024: 15 quesiti (Francia). Argomenti principali:
+  Algebra, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_canimath_2024_printemps"></div>
 

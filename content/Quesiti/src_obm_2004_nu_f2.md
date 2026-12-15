@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2004 — Nível Universitário
 family: obm
 year: '2004'
 level: OBM Nível Universitário
+description: >-
+  Olimpíada Brasileira de Matemática 2004 — Nível Universitário — Fase 2: 6
+  quesiti (OBM Nível Universitário). Argomenti principali: Algebra, Insiemi e
+  funzioni, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2004_nu_f2"></div>
 

@@ -5,6 +5,9 @@ competition: Coupe Animath Printemps 2017
 family: coupe_animath
 year: '2017'
 level: Coupe Animath Printemps
+description: >-
+  Coupe Animath Printemps 2017: 7 quesiti (Francia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_canimath_2017_printemps"></div>
 

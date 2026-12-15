@@ -5,6 +5,10 @@ competition: Gara a Squadre Femminile 2020 - Qualificazione
 family: archimede
 year: '2020'
 level: squadre
+description: >-
+  Gara a Squadre Femminile 2020 - Qualificazione: 21 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Logica,
+  giochi, strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_squadre_2020_femminile_qualif"></div>
 

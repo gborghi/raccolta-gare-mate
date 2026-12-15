@@ -4,6 +4,9 @@ tipo: skill
 concept_id: skill_lettura_attenta
 tags:
   - graph/skill
+description: >-
+  Abilità: Lettura attenta del testo. 218 quesiti che richiedono questa abilità.
+  Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/skill_lettura_attenta.webp" alt="" loading="lazy">
 

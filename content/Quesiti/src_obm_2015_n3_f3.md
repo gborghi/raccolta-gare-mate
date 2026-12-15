@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2015 — Nível 3 — Fase 3
 family: obm
 year: '2015'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2015 — Nível 3 — Fase 3: 6 quesiti (OBM
+  Nível 3). Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2015_n3_f3"></div>
 

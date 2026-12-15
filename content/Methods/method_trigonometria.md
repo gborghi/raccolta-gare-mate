@@ -4,6 +4,9 @@ tipo: method
 concept_id: method_trigonometria
 tags:
   - graph/method
+description: >-
+  Metodo: Tecniche trigonometriche. 204 quesiti risolti con questo metodo.
+  Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/method_trigonometria.webp" alt="" loading="lazy">
 

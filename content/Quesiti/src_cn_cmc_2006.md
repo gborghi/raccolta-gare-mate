@@ -5,6 +5,9 @@ competition: China Mathematical Competition 2006
 family: cmc
 year: '2006'
 level: China Mathematical Competition
+description: >-
+  China Mathematical Competition 2006: 15 quesiti (Cina). Argomenti principali:
+  Algebra, Insiemi e funzioni, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmc_2006"></div>
 
@@ -397,7 +400,7 @@ level: China Mathematical Competition
 
 > Four letters, two $a$'s and two $b$'s, are filled into $16$ cells of a matrix as shown in the figure. It is required that each row contains at most one letter, and each row or column cannot contain the same letters. Then there are $\underline{\hspace{2cm}}$ different ways that the matrix can be filled. (A numerical answer is needed.)
 
-![[src_cn_b07_w46__Q12.png]]
+![[src_cn_b07_w46__q12.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_inclusione_esclusione|Inclusione-esclusione]], [[method_casi_conteggio|Casi e conteggio]]
@@ -414,7 +417,7 @@ level: China Mathematical Competition
 
 > Quattro lettere, due $a$ e due $b$, vengono inserite nelle celle $16$ di una matrice come mostrato nella figura. Si richiede che ogni riga contenga al più una lettera e che né ogni riga né ogni colonna possano contenere le stesse lettere. Allora ci sono $\underline{\hspace{2cm}}$ modi diversi di riempire la matrice. (È richiesta una risposta numerica.)
 
-![[src_cn_b07_w46__Q12.png]]
+![[src_cn_b07_w46__q12.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_inclusione_esclusione|Inclusione-esclusione]], [[method_casi_conteggio|Casi e conteggio]]

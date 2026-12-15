@@ -4,6 +4,9 @@ tipo: skill
 concept_id: skill_conteggio_sistematico
 tags:
   - graph/skill
+description: >-
+  Abilità: Conteggio sistematico. 1.436 quesiti che richiedono questa abilità.
+  Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/skill_conteggio_sistematico.webp" alt="" loading="lazy">
 

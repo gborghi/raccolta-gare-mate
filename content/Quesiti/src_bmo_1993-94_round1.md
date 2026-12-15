@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 1993-94 — Round 1
 family: bmo
 year: '1994'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 1993-94 — Round 1: 5 quesiti (1994, BMO Round 1,
+  Regno Unito). Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_1993-94_round1"></div>
 

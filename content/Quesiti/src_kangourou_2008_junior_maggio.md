@@ -5,6 +5,10 @@ competition: Kangourou 2008 - Junior finale nazionale (Mirabilandia)
 family: kangourou
 year: '2008'
 level: kangourou
+description: >-
+  Kangourou 2008 - Junior finale nazionale (Mirabilandia): 6 quesiti (kangourou,
+  Italia). Argomenti principali: Combinatoria, Geometria piana, Aritmetica /
+  Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2008_junior_maggio"></div>
 

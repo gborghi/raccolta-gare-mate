@@ -5,6 +5,9 @@ competition: British Mathematical Olympiad 1976 — Round 1
 family: bmo
 year: '1976'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 1976 — Round 1: 6 quesiti (BMO Round 1, Regno
+  Unito). Argomenti principali: Algebra, Combinatoria, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo1_1976"></div>
 

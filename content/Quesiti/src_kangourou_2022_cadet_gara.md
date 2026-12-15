@@ -5,6 +5,10 @@ competition: Kangourou 2022 Cadet gara individuale
 family: kangourou
 year: '2022'
 level: kangourou
+description: >-
+  Kangourou 2022 Cadet gara individuale: 30 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2022_cadet_gara"></div>
 

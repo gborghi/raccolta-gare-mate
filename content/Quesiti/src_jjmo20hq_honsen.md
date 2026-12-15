@@ -5,6 +5,10 @@ competition: Japan Junior Mathematical Olympiad 2022 — Honsen (Final)
 family: jjmo
 year: '2022'
 level: JJMO Honsen
+description: >-
+  Japan Junior Mathematical Olympiad 2022 — Honsen (Final): 5 quesiti (JJMO
+  Honsen, Giappone). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo20hq_honsen"></div>
 

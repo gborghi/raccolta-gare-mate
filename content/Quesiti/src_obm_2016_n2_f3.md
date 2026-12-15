@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2016 — Nível 2 — Fase 3
 family: obm
 year: '2016'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2016 — Nível 2 — Fase 3: 5 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Equazioni funzionali / successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2016_n2_f3"></div>
 
@@ -110,7 +114,7 @@ level: OBM Nível 2
 >
 > c) Qual è l'area totale della figura $6$?
 
-![[src_obm_2016_n2_f3__Q02.png]]
+![[src_obm_2016_n2_f3__q02.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -134,7 +138,7 @@ level: OBM Nível 2
 > 
 > c) What is the total area of figure $6$?
 
-![[src_obm_2016_n2_f3__Q02.png]]
+![[src_obm_2016_n2_f3__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_funzionali|Functional equations / sequences]]
 **Metodo:** [[method_ricorsione|Ricorsione]]

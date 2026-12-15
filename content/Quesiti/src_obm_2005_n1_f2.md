@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2005 — Nível 1 — Fase 2
 family: obm
 year: '2005'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2005 — Nível 1 — Fase 2: 9 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2005_n1_f2"></div>
 
@@ -187,7 +191,7 @@ level: OBM Nível 1
 >
 > (La disposizione è a scala: la riga $k$ ha $k$ caselle, e lei circonda gruppi di righe con strisce di nastro adesivo.)
 
-![[src_obm_2005_n1_f2__Q04.png]]
+![[src_obm_2005_n1_f2__q04.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -207,7 +211,7 @@ level: OBM Nível 1
 > 
 > (The arrangement is a staircase: row $k$ has $k$ squares, and she surrounds groups of rows with adhesive tape strips.)
 
-![[src_obm_2005_n1_f2__Q04.png]]
+![[src_obm_2005_n1_f2__q04.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -291,7 +295,7 @@ level: OBM Nível 1
 
 > Un falegname realizza scatole di legno aperte (aperte in alto) utilizzando due assi rettangolari di $600\,\text{cm}^2$ ciascuna, due assi rettangolari di $1200\,\text{cm}^2$ ciascuna e un'asse rettangolare di $800\,\text{cm}^2$, come mostrato nella figura. Qual è il volume, in litri, della scatola? Si noti che $1\,\text{litre} = 1000\,\text{cm}^3$.
 
-![[src_obm_2005_n1_f2__Q06.png]]
+![[src_obm_2005_n1_f2__q06.png]]
 
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
@@ -307,7 +311,7 @@ level: OBM Nível 1
 
 > A carpenter makes wooden open boxes (open at the top) using two rectangular planks of $600\,\text{cm}^2$ each, two rectangular planks of $1200\,\text{cm}^2$ each, and one rectangular plank of $800\,\text{cm}^2$, as shown in the figure. What is the volume, in litres, of the box? Note that $1\,\text{litre} = 1000\,\text{cm}^3$.
 
-![[src_obm_2005_n1_f2__Q06.png]]
+![[src_obm_2005_n1_f2__q06.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_casework|Casework]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]
@@ -342,7 +346,7 @@ level: OBM Nível 1
 
 > Quattro pezzi uguali, ciascuno a forma di triangolo rettangolo, sono stati disposti in due modi diversi, come mostrato nelle figure. I quadrati $ABCD$ e $EFGH$ hanno lati rispettivamente uguali a $3\,\text{cm}$ e $9\,\text{cm}$. Calcola le aree dei quadrati $IJKL$ e $MNOP$.
 
-![[src_obm_2005_n1_f2__Q07.png]]
+![[src_obm_2005_n1_f2__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -358,7 +362,7 @@ level: OBM Nível 1
 
 > Four equal pieces, each in the shape of a right triangle, were arranged in two different ways, as shown in the figures. The squares $ABCD$ and $EFGH$ have sides equal to $3\,\text{cm}$ and $9\,\text{cm}$ respectively. Calculate the areas of squares $IJKL$ and $MNOP$.
 
-![[src_obm_2005_n1_f2__Q07.png]]
+![[src_obm_2005_n1_f2__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -445,7 +449,7 @@ level: OBM Nível 1
 >
 > (b) Spiega perché non è possibile fare lo stesso con tutti e 10 i pezzi formati esclusivamente dai numeri 1, 2, 3 e 4.
 
-![[src_obm_2005_n1_f2__Q09.png]]
+![[src_obm_2005_n1_f2__q09.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
@@ -465,7 +469,7 @@ level: OBM Nível 1
 > 
 > (b) Explain why it is not possible to do the same with all 10 pieces formed only by the numbers 1, 2, 3 and 4.
 
-![[src_obm_2005_n1_f2__Q09.png]]
+![[src_obm_2005_n1_f2__q09.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_grafi|Grafi]], [[method_casework|Casework]], [[method_invarianti|Invarianti]], [[method_conteggio|Combinatorial counting]]

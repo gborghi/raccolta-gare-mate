@@ -9,6 +9,10 @@ competition: >-
 family: bocconi
 year: '2010'
 level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Parigi)
+description: >-
+  Finale Internazionale Campionati Internazionali di Giochi Matematici (Parigi)
+  2010 (prova 2): 18 quesiti (Italia). Argomenti principali: Aritmetica / Teoria
+  dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_finaleint_2010_g2"></div>
 
@@ -338,7 +342,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Il diametro del cerchio misura $10$ cm. Quanto vale, in cm, il perimetro della croce?
 
-![[src_bocconi_finaleint_2010_g2__Q11.png]]
+![[src_bocconi_finaleint_2010_g2__q11.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Sfruttamento della simmetria]]
@@ -355,7 +359,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > The diameter of the circle is $10$ cm. What is the perimeter of the cross, in cm?
 
-![[src_bocconi_finaleint_2010_g2__Q11.png]]
+![[src_bocconi_finaleint_2010_g2__q11.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
@@ -437,7 +441,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Ogni casella situata al di sopra di un numero della riga deve essere colorata. Ogni colore deve essere utilizzato al di sopra di tre numeri in modo che la differenza tra il piu grande e il medio sia uguale alla differenza tra il medio e il piu piccolo. Le cinque differenze devono essere tutte diverse le une dalle altre. Quali sono, nell'ordine crescente? (la riga reca i numeri $1,2,3,4,5,6,7,8,9,10,11,12,13,14,15$)
 
-![[src_bocconi_finaleint_2010_g2__Q14.png]]
+![[src_bocconi_finaleint_2010_g2__q14.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -454,7 +458,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Every cell located above a number in the row must be colored. Each color must be used above three numbers so that the difference between the largest and the middle number equals the difference between the middle and the smallest number. All five differences must be different from one another. What are they in ascending order? (The row contains the numbers $1,2,3,4,5,6,7,8,9,10,11,12,13,14,15$)
 
-![[src_bocconi_finaleint_2010_g2__Q14.png]]
+![[src_bocconi_finaleint_2010_g2__q14.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_aritmetica|Arithmetic / Number theory]]
@@ -505,7 +509,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Disponete i numeri interi da $0$ a $9$ nei dieci cerchi. Le dieci somme dei numeri posti in tre cerchi allineati devono essere uguali.
 
-![[src_bocconi_finaleint_2010_g2__Q16.png]]
+![[src_bocconi_finaleint_2010_g2__q16.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Simmetria]], [[method_doppio_conteggio|Doppio conteggio]]
@@ -522,7 +526,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Arrange the integers from $0$ to $9$ in the ten circles. The ten sums of the numbers placed in three aligned circles must be equal.
 
-![[src_bocconi_finaleint_2010_g2__Q16.png]]
+![[src_bocconi_finaleint_2010_g2__q16.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_logica|Logic, games, strategies]], [[topic_aritmetica|Arithmetic / Number theory]]
@@ -541,7 +545,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Il solido di Penta Gone e un poliedro convesso che ha sessanta facce identiche. La figura rappresenta ciascuna di queste facce. I tre piccoli spigoli consecutivi misurano la stessa lunghezza. I due grandi spigoli consecutivi misurano la stessa lunghezza, e formano fra loro un angolo che misura, a meno di $67^\circ\,28'$, il doppio di ciascuno degli altri quattro angoli, che misurano ciascuno a meno di $118^\circ\,16'$. Di quanti vertici del poliedro partono tre piccoli spigoli?
 
-![[src_bocconi_finaleint_2010_g2__Q17.png]]
+![[src_bocconi_finaleint_2010_g2__q17.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_doppio_conteggio|Doppio conteggio]]
@@ -558,7 +562,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Penta Gone's solid is a convex polyhedron with sixty identical faces. The figure represents each of these faces. The three small consecutive edges are of the same length. The two large consecutive edges are of the same length and form between themselves an angle that is, to within $67^\circ\,28'$, twice each of the other four angles, each of which measures, to within $118^\circ\,16'$. From how many vertices of the polyhedron do three small edges emanate?
 
-![[src_bocconi_finaleint_2010_g2__Q17.png]]
+![[src_bocconi_finaleint_2010_g2__q17.png]]
 
 **Topic:** [[topic_geometria_solida|Solid geometry]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_conteggio|Combinatorial counting]], [[method_doppio_conteggio|Double counting]]

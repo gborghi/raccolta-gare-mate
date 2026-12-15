@@ -5,6 +5,10 @@ competition: Kangourou 2018 Benjamin - Semifinale individuale
 family: kangourou
 year: '2018'
 level: kangourou
+description: >-
+  Kangourou 2018 Benjamin - Semifinale individuale: 18 quesiti (kangourou,
+  Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria
+  piana, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2018_benjamin_semifinale"></div>
 

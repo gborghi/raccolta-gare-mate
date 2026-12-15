@@ -5,6 +5,9 @@ competition: Coupe Animath Automne 2023
 family: coupe_animath
 year: '2023'
 level: Coupe Animath Automne
+description: >-
+  Coupe Animath Automne 2023: 15 quesiti (Francia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_canimath_2023_automne"></div>
 

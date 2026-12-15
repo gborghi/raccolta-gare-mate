@@ -5,6 +5,10 @@ competition: Kangourou 2018 Benjamin - Finale nazionale Cervia
 family: kangourou
 year: '2018'
 level: kangourou
+description: >-
+  Kangourou 2018 Benjamin - Finale nazionale Cervia: 6 quesiti (kangourou,
+  Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria solida.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2018_benjamin_finale"></div>
 
@@ -85,7 +89,7 @@ level: kangourou
 
 *Giri di B perche le tre tacche tornino allineate*
 
-![[src_kangourou_2018_benjamin_finale__probB3.png]]
+![[src_kangourou_2018_benjamin_finale__probb3.png]]
 
 > Un ingranaggio è composto da tre ruote dentate $A$, $B$ e $C$. $A$ ha 16 denti, $B$ ne ha 20 e $C$ ne ha 30. Come suggerisce la figura, $B$ è a contatto sia con $A$ sia con $C$ (cioè i denti di $B$ agganciano sia quelli di $A$ sia quelli di $C$), ma $A$ non è a contatto con $C$. Ogni ruota ha una tacca. In questo istante l'ingranaggio si mette in moto: quanti giri dovrà fare la ruota $B$ prima che tutte e tre le tacche ritornino contemporaneamente, per la prima volta, nella posizione attuale? (vedi figura)
 
@@ -102,7 +106,7 @@ level: kangourou
 
 *Turn B so that the three notches are back in alignment*
 
-![[src_kangourou_2018_benjamin_finale__probB3.png]]
+![[src_kangourou_2018_benjamin_finale__probb3.png]]
 
 > A gear assembly consists of three gears $A$, $B$, and $C$. $A$ has 16 teeth, $B$ has 20 teeth, and $C$ has 30 teeth. As the figure suggests, $B$ is in contact with both $A$ and $C$ (that is, the teeth of $B$ mesh with both the teeth of $A$ and those of $C$), but $A$ is not in contact with $C$. Each gear has a notch. At this moment, the gear assembly starts moving: how many revolutions must gear $B$ make before all three notches return simultaneously to their current position for the first time? (see figure)
 

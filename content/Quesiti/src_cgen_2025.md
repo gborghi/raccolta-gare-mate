@@ -5,6 +5,9 @@ competition: Concours Général des Lycées 2025 — Matematica
 family: concours_generale
 year: '2025'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 2025 — Matematica: 3 quesiti (Francia). Argomenti
+  principali: Equazioni funzionali / successioni, Algebra, Insiemi e funzioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_2025"></div>
 

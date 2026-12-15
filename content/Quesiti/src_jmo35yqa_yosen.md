@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2025 — Yosen (Preliminary)
 family: jmo
 year: '2025'
 level: JMO Yosen
+description: >-
+  Japan Mathematical Olympiad 2025 — Yosen (Preliminary): 12 quesiti (JMO Yosen,
+  Giappone). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo35yqa_yosen"></div>
 
@@ -19,7 +23,7 @@ level: JMO Yosen
 
 > As shown in the figure, $7$ regular-hexagon cells are arranged in a honeycomb pattern (one central cell surrounded by $6$ cells). Write one integer from $1$ to $7$ in each cell, using each integer exactly once, so that for every two cells that share an edge the sum of the two integers written in them is at most $10$. How many ways are there to do this? Here, two ways that coincide under a rotation or reflection are also counted as distinct.
 
-![[src_jmo35yqa_yosen__Q01.png]]
+![[src_jmo35yqa_yosen__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -36,7 +40,7 @@ level: JMO Yosen
 
 > Come in figura, $7$ celle esagonali regolari sono disposte a nido d'ape (una cella centrale circondata da $6$ celle). Si scriva un intero da $1$ a $7$ in ogni cella, usando ogni intero esattamente una volta, in modo che per due celle qualunque che condividono un lato la somma dei due interi scritti sia al più $10$. In quanti modi si può fare? Qui due modi che coincidono per una rotazione o una riflessione si contano anche come distinti.
 
-![[src_jmo35yqa_yosen__Q01.png]]
+![[src_jmo35yqa_yosen__q01.png]]
 
 **Argomento:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_conteggio|Conteggio combinatorio]]
@@ -89,7 +93,7 @@ level: JMO Yosen
 
 > For a positive integer $n$, call $P_n$ the piece consisting of $3n+2$ unit cells shaped like the figure: a bracket ($\sqcap$) shape made of a top row of $n+2$ cells together with two vertical legs of $n$ cells each hanging down from the two ends of the top row. We have one each of the six pieces $P_1, P_2, P_4, P_5, P_7, P_8$. In how many ways can these $6$ pieces be placed on a $10 \times 10$ grid of cells, each piece aligned to the cells and no two pieces overlapping? Here, pieces may be rotated, and two placements that coincide under a rotation or reflection of the grid are counted as distinct.
 
-![[src_jmo35yqa_yosen__Q03.png]]
+![[src_jmo35yqa_yosen__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -106,7 +110,7 @@ level: JMO Yosen
 
 > Per un intero positivo $n$, si chiami $P_n$ il pezzo formato da $3n+2$ caselle unitarie a forma della figura: una staffa ($\sqcap$) fatta di una riga superiore di $n+2$ caselle e di due gambe verticali di $n$ caselle ciascuna, che scendono dai due estremi della riga superiore. Si ha uno ciascuno dei sei pezzi $P_1, P_2, P_4, P_5, P_7, P_8$. In quanti modi si possono piazzare questi $6$ pezzi su una griglia $10 \times 10$ di caselle, ogni pezzo allineato alle caselle e senza che due pezzi si sovrappongano? Qui i pezzi si possono ruotare, e due piazzamenti che coincidono per una rotazione o una riflessione della griglia si contano come distinti.
 
-![[src_jmo35yqa_yosen__Q03.png]]
+![[src_jmo35yqa_yosen__q03.png]]
 
 **Argomento:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_conteggio|Conteggio combinatorio]]
@@ -157,7 +161,7 @@ level: JMO Yosen
 
 > A quadrilateral $ABCD$ is inscribed in a circle and is also circumscribed about a circle of radius $6$. The ray $AB$ and the ray $DC$ meet at a point $P$, and the ray $AD$ and the ray $BC$ meet at a point $Q$. The inradii of triangles $PBC$ and $QCD$ are $5$ and $3$ respectively. Find $\dfrac{BC}{CD}$. Here, $XY$ denotes the length of segment $XY$.
 
-![[src_jmo35yqa_yosen__Q05.png]]
+![[src_jmo35yqa_yosen__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -174,7 +178,7 @@ level: JMO Yosen
 
 > Un quadrilatero $ABCD$ è inscritto in una circonferenza ed è anche circoscritto a una circonferenza di raggio $6$. Il raggio $AB$ e il raggio $DC$ si incontrano in un punto $P$, e il raggio $AD$ e il raggio $BC$ si incontrano in un punto $Q$. Gli inraggi dei triangoli $PBC$ e $QCD$ sono rispettivamente $5$ e $3$. Trovare $\dfrac{BC}{CD}$. Qui $XY$ indica la lunghezza del segmento $XY$.
 
-![[src_jmo35yqa_yosen__Q05.png]]
+![[src_jmo35yqa_yosen__q05.png]]
 
 **Argomento:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Tecniche trigonometriche]]
@@ -381,7 +385,7 @@ level: JMO Yosen
 > (3) For every pair $(f, f')$ of direct flights abolished in (1) such that the star at which $f$ arrives coincides with the star from which $f'$ departs, open a one-way direct flight from $S_f$ to $S_{f'}$.
 > Find the sum of the importances of all stars built in the $100$-th operation.
 
-![[src_jmo35yqa_yosen__Q11.png]]
+![[src_jmo35yqa_yosen__q11.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_grafi|Grafi]], [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]]
@@ -402,7 +406,7 @@ level: JMO Yosen
 > (3) per ogni coppia $(f, f')$ di voli diretti aboliti in (1) tali che la stella a cui arriva $f$ coincide con la stella da cui parte $f'$, si apre un volo diretto a senso unico da $S_f$ a $S_{f'}$.
 > Trovare la somma delle importanze di tutte le stelle costruite nella $100$-esima operazione.
 
-![[src_jmo35yqa_yosen__Q11.png]]
+![[src_jmo35yqa_yosen__q11.png]]
 
 **Argomento:** [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_grafi|Teoria dei grafi]], [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]]

@@ -4,6 +4,9 @@ tipo: method
 concept_id: method_casi_conteggio
 tags:
   - graph/method
+description: >-
+  Metodo: Conteggio per casi. 51 quesiti risolti con questo metodo. Raccolta
+  Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/method_casi_conteggio.webp" alt="" loading="lazy">
 

@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 1975-76 — Round 2
 family: bmo
 year: '1976'
 level: BMO Round 2
+description: >-
+  British Mathematical Olympiad 1975-76 — Round 2: 5 quesiti (1976, BMO Round 2,
+  Regno Unito). Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri,
+  Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_1975-76_round2"></div>
 

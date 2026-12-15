@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2016 — Nível 3 — Fase 1
 family: obm
 year: '2016'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2016 — Nível 3 — Fase 1: 25 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2016_n3_f1"></div>
 
@@ -56,7 +60,7 @@ level: OBM Nível 3
 
 > In una griglia $3\times 3$ si riempiono le celle con le lettere O, B, M (secondo le regole del problema). Gli esempi sottostanti mostrano che ciascuna delle lettere può comparire nella cella evidenziata (grigia). Quali lettere possono occupare quella cella? [Ricostruito dalla soluzione; l'elenco originale delle opzioni non è riprodotto nella fonte. La soluzione indica: O, B e M.]
 
-![[src_obm_2016_n3_f1__Q01.png]]
+![[src_obm_2016_n3_f1__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]]
@@ -72,7 +76,7 @@ level: OBM Nível 3
 
 > In a $3\times 3$ grid one fills the cells with the letters O, B, M (subject to the rules of the problem). The examples below show that any one of the letters may appear in the highlighted (gray) cell. Which letters can occupy that cell? [Reconstructed from the answer key; the original option list is not reproduced in the source. Answer key indicates: O, B and M.]
 
-![[src_obm_2016_n3_f1__Q01.png]]
+![[src_obm_2016_n3_f1__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]]
@@ -502,7 +506,7 @@ level: OBM Nível 3
 >
 > (A) $1$ \\quad (B) $\sqrt{3}$ \\quad (C) $\dfrac{1}{2}$ \\quad (D) $\dfrac{\sqrt{3}}{2}$ \\quad (E) $\dfrac{\sqrt{3}}{3}$
 
-![[src_obm_2016_n3_f1__Q10.png]]
+![[src_obm_2016_n3_f1__q10.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -523,7 +527,7 @@ level: OBM Nível 3
 >
 > (A) $1$ \\quad (B) $\sqrt{3}$ \\quad (C) $\dfrac{1}{2}$ \\quad (D) $\dfrac{\sqrt{3}}{2}$ \\quad (E) $\dfrac{\sqrt{3}}{3}$
 
-![[src_obm_2016_n3_f1__Q10.png]]
+![[src_obm_2016_n3_f1__q10.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -565,7 +569,7 @@ level: OBM Nível 3
 >
 > (A) $3$ \\quad (B) $\sqrt{10}$ \\quad (C) $2\sqrt{3}$ \\quad (D) $2+\sqrt{3}$ \\quad (E) $4$
 
-![[src_obm_2016_n3_f1__Q11.png]]
+![[src_obm_2016_n3_f1__q11.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -586,7 +590,7 @@ level: OBM Nível 3
 >
 > (A) $3$ \\quad (B) $\sqrt{10}$ \\quad (C) $2\sqrt{3}$ \\quad (D) $2+\sqrt{3}$ \\quad (E) $4$
 
-![[src_obm_2016_n3_f1__Q11.png]]
+![[src_obm_2016_n3_f1__q11.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
@@ -837,7 +841,7 @@ level: OBM Nível 3
 >
 > (A) $2$ \\quad (B) $2{,}5$ \\quad (C) $3$ \\quad (D) $4$ \\quad (E) $5$
 
-![[src_obm_2016_n3_f1__Q16.png]]
+![[src_obm_2016_n3_f1__q16.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_estremalita|Estremalità]]
@@ -856,7 +860,7 @@ level: OBM Nível 3
 >
 > (A) $2$ \\quad (B) $2{,}5$ \\quad (C) $3$ \\quad (D) $4$ \\quad (E) $5$
 
-![[src_obm_2016_n3_f1__Q16.png]]
+![[src_obm_2016_n3_f1__q16.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_estremalita|Estremalità]]
@@ -1154,7 +1158,7 @@ level: OBM Nível 3
 >
 > (A) $\dfrac{5}{39}$ \\quad (B) $\dfrac{5}{27}$ \\quad (C) $\dfrac{3}{8}$ \\quad (D) $\dfrac{3}{13}$ \\quad (E) $\dfrac{2}{13}$
 
-![[src_obm_2016_n3_f1__Q22.png]]
+![[src_obm_2016_n3_f1__q22.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -1173,7 +1177,7 @@ level: OBM Nível 3
 >
 > (A) $\dfrac{5}{39}$ \\quad (B) $\dfrac{5}{27}$ \\quad (C) $\dfrac{3}{8}$ \\quad (D) $\dfrac{3}{13}$ \\quad (E) $\dfrac{2}{13}$
 
-![[src_obm_2016_n3_f1__Q22.png]]
+![[src_obm_2016_n3_f1__q22.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -1316,7 +1320,7 @@ level: OBM Nível 3
 >
 > (A) $\sqrt{2}$ \\quad (B) $\sqrt{3}$ \\quad (C) $1$ \\quad (D) $\dfrac{\sqrt{2}}{2}$ \\quad (E) $\dfrac{\sqrt{3}}{2}$
 
-![[src_obm_2016_n3_f1__Q25.png]]
+![[src_obm_2016_n3_f1__q25.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -1335,7 +1339,7 @@ level: OBM Nível 3
 >
 > (A) $\sqrt{2}$ \\quad (B) $\sqrt{3}$ \\quad (C) $1$ \\quad (D) $\dfrac{\sqrt{2}}{2}$ \\quad (E) $\dfrac{\sqrt{3}}{2}$
 
-![[src_obm_2016_n3_f1__Q25.png]]
+![[src_obm_2016_n3_f1__q25.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]]

@@ -5,6 +5,9 @@ competition: IMO 2011 (LII International Mathematical Olympiad)
 family: imo
 year: '2011'
 level: IMO
+description: >-
+  IMO 2011 (LII International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_2011"></div>
 

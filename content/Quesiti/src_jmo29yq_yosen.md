@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2019 — Yosen (Preliminary)
 family: jmo
 year: '2019'
 level: JMO Yosen
+description: >-
+  Japan Mathematical Olympiad 2019 — Yosen (Preliminary): 12 quesiti (JMO Yosen,
+  Giappone). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo29yq_yosen"></div>
 
@@ -118,7 +122,7 @@ level: JMO Yosen
 
 > In a regular pentagon $ABCDE$, let $F$ be the intersection of the diagonals $BE$ and $AC$. A line through the point $F$ meets the side $AB$ at $G$ and the side $CD$ at $H$, with $BG = 4$ and $CH = 5$. Find the length of the segment $AG$. Here, $XY$ denotes the length of the segment $XY$.
 
-![[src_jmo29yq_yosen__Q04.png]]
+![[src_jmo29yq_yosen__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -135,7 +139,7 @@ level: JMO Yosen
 
 > In un pentagono regolare $ABCDE$, sia $F$ l'intersezione delle diagonali $BE$ e $AC$. Una retta per il punto $F$ incontra il lato $AB$ in $G$ e il lato $CD$ in $H$, con $BG = 4$ e $CH = 5$. Trovare la lunghezza del segmento $AG$. Qui $XY$ indica la lunghezza del segmento $XY$.
 
-![[src_jmo29yq_yosen__Q04.png]]
+![[src_jmo29yq_yosen__q04.png]]
 
 **Argomento:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Tecniche trigonometriche]], [[method_simmetria|Sfruttamento della simmetria]]

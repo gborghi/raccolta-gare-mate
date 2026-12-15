@@ -5,6 +5,10 @@ competition: Gara a Squadre Femminile 2023 - VI Finale
 family: archimede
 year: '2023'
 level: squadre
+description: >-
+  Gara a Squadre Femminile 2023 - VI Finale: 21 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_squadre_2023_femminile"></div>
 

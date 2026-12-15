@@ -5,6 +5,9 @@ competition: Concours Général des Lycées 2011 — Matematica
 family: concours_generale
 year: '2011'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 2011 — Matematica: 3 quesiti (Francia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_2011"></div>
 
@@ -25,7 +28,7 @@ level: Concours Général
 >
 > Quelles valeurs de $a$ conviennent ?
 
-![[src_cgen_2011__Q01.png]]
+![[src_cgen_2011__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Géométrie plane]], [[topic_trigonometria|Trigonométrie]]
 **Metodo:** [[method_coordinate|Coordonnées]], [[method_trigonometria|Trigonométrie]]
@@ -47,7 +50,7 @@ level: Concours Général
 >
 > Quali valori di $a$ vanno bene?
 
-![[src_cgen_2011__Q01.png]]
+![[src_cgen_2011__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -69,7 +72,7 @@ level: Concours Général
 >
 > Which values of $a$ work?
 
-![[src_cgen_2011__Q01.png]]
+![[src_cgen_2011__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_coordinate|Coordinates]], [[method_trigonometria|Trigonometry]]

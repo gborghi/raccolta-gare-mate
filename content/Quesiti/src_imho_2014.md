@@ -5,6 +5,10 @@ competition: IMO 2014 (LV International Mathematical Olympiad)
 family: imo
 year: '2014'
 level: IMO
+description: >-
+  IMO 2014 (LV International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Combinatoria, Geometria piana, Aritmetica / Teoria dei
+  Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_2014"></div>
 

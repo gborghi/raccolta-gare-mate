@@ -5,6 +5,10 @@ competition: Japan Junior Mathematical Olympiad 2020 — Yosen (Preliminary)
 family: jjmo
 year: '2020'
 level: JJMO Yosen
+description: >-
+  Japan Junior Mathematical Olympiad 2020 — Yosen (Preliminary): 12 quesiti
+  (JJMO Yosen, Giappone). Argomenti principali: Combinatoria, Aritmetica /
+  Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo18yq_yosen"></div>
 
@@ -19,7 +23,7 @@ level: JJMO Yosen
 
 > In right triangle $ABC$, a square is inscribed as shown in the figure. The three numbers written inside the figure represent the areas of the three right triangles formed by the sides of the square. Find $\dfrac{AB}{AC}$. Here $XY$ denotes the length of segment $XY$.
 
-![[src_jjmo18yq_yosen__Q01.png]]
+![[src_jjmo18yq_yosen__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -36,7 +40,7 @@ level: JJMO Yosen
 
 > Nel triangolo rettangolo $ABC$ è inscritto un quadrato, come mostrato nella figura. I tre numeri scritti all'interno della figura rappresentano le aree dei tre triangoli rettangoli formati dai lati del quadrato. Determinare $\dfrac{AB}{AC}$. Qui $XY$ indica la lunghezza del segmento $XY$.
 
-![[src_jjmo18yq_yosen__Q01.png]]
+![[src_jjmo18yq_yosen__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -116,7 +120,7 @@ level: JJMO Yosen
 
 > A right isosceles triangle is circumscribed about four unit squares (each with side length $1$) arranged in a $2 \times 2$ square, as shown in the figure. Find the area of the right isosceles triangle.
 
-![[src_jjmo18yq_yosen__Q04.png]]
+![[src_jjmo18yq_yosen__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -133,7 +137,7 @@ level: JJMO Yosen
 
 > Un triangolo rettangolo isoscele è circoscritto a quattro quadrati unitari (ciascuno con lato di lunghezza $1$) disposti a formare un quadrato $2 \times 2$, come mostrato nella figura. Determinare l'area del triangolo rettangolo isoscele.
 
-![[src_jjmo18yq_yosen__Q04.png]]
+![[src_jjmo18yq_yosen__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -182,7 +186,7 @@ level: JJMO Yosen
 
 > Consider the solid $Q$ obtained from a $5 \times 5 \times 5$ cube by removing one unit cube from each of its $8$ corners. Also consider the L-shaped block $L$ made of $4$ unit cubes (as shown) and individual unit cubes (side length $1$). When $Q$ is partitioned into copies of $L$ and individual unit cubes, find the maximum possible number of $L$-blocks used.
 
-![[src_jjmo18yq_yosen__Q06.png]]
+![[src_jjmo18yq_yosen__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_invarianti|Invarianti]], [[method_casework|Casework]]
@@ -199,7 +203,7 @@ level: JJMO Yosen
 
 > Si consideri il solido $Q$ ottenuto da un cubo $5 \times 5 \times 5$ rimuovendo un cubo unitario da ciascuno dei suoi $8$ vertici. Si consideri inoltre il blocco a forma di L $L$ composto da $4$ cubi unitari (come mostrato) e da cubi unitari singoli (lato $1$). Quando $Q$ viene suddiviso in copie di $L$ e in cubi unitari singoli, si determini il numero massimo possibile di blocchi $L$ utilizzati.
 
-![[src_jjmo18yq_yosen__Q06.png]]
+![[src_jjmo18yq_yosen__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_invarianti|Invarianti]], [[method_casework|Casework]]
@@ -217,7 +221,7 @@ level: JJMO Yosen
 
 > Consider two types of tiles: tile $L$ consisting of $3$ unit squares in an L-shape, and tile $X$ consisting of $5$ unit squares in a plus ($+$) shape. There are $12$ copies of $L$ and $4$ copies of $X$ available. A certain figure consisting of $30$ unit squares (shaded region shown) is to be covered completely without overlapping using these tiles. Tiles may be rotated or flipped; however, arrangements that would coincide after rotating or flipping the entire board are counted as distinct. Find the number of ways to tile the figure.
 
-![[src_jjmo18yq_yosen__Q07.png]]
+![[src_jjmo18yq_yosen__q07.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_colorazione|Colorazione]], [[method_invarianti|Invarianti]], [[method_conteggio|Conteggio]]
@@ -234,7 +238,7 @@ level: JJMO Yosen
 
 > Si considerino due tipi di tasselli: il tassello $L$, composto da $3$ quadratini unitari disposti a forma di L, e il tassello $X$, composto da $5$ quadratini unitari disposti a forma di croce ($+$). Sono disponibili $12$ copie di $L$ e $4$ copie di $X$. Una certa figura composta da $30$ quadratini unitari (si mostra la regione ombreggiata) deve essere ricoperta completamente, senza sovrapposizioni, utilizzando questi tasselli. I tasselli possono essere ruotati o ribaltati; tuttavia, le disposizioni che coinciderebbero dopo aver ruotato o ribaltato l'intera tavola sono considerate distinte. Determinare il numero di modi per tassellare la figura.
 
-![[src_jjmo18yq_yosen__Q07.png]]
+![[src_jjmo18yq_yosen__q07.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_colorazione|Colorazione]], [[method_invarianti|Invarianti]], [[method_conteggio|Conteggio]]
@@ -288,7 +292,7 @@ level: JJMO Yosen
 > (ii) Exactly one pair of adjacent tiles together forms an equilateral triangle of side $\tfrac{1}{2}$ (i.e., exactly $2$ tiles share a longest edge).
 > Tiles may be rotated or flipped; tilings that differ by a rotation or reflection of the whole hexagon are counted as distinct.
 
-![[src_jjmo18yq_yosen__Q09.png]]
+![[src_jjmo18yq_yosen__q09.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_colorazione|Colorazione]], [[method_conteggio|Conteggio]]
@@ -305,7 +309,7 @@ level: JJMO Yosen
 
 > Un esagono regolare di lato $1$ viene suddiviso in triangoli equilateri di lato $\tfrac{1}{2}$. I $10$ punti indicati nella figura sono chiamati punti buoni. Ci sono $12$ tasselli, ciascuno a forma di triangolo ottusangolo (e che occupa una cella triangolare piccola); insieme ricoprono l'esagono senza lacune né sovrapposizioni. Tra tutte le piastrellature di questo tipo, si contino quelle che soddisfano entrambe le seguenti condizioni: (i) almeno un tassello ha un punto buono in uno dei suoi vertici acuti. (ii) esattamente una coppia di tasselli adiacenti forma insieme un triangolo equilatero di lato $\tfrac{1}{2}$ (cioè esattamente $2$ tasselli condividono un lato più lungo). I tasselli possono essere ruotati o ribaltati; le piastrellature che differiscono per una rotazione o una riflessione dell'intero esagono sono considerate distinte.
 
-![[src_jjmo18yq_yosen__Q09.png]]
+![[src_jjmo18yq_yosen__q09.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_colorazione|Colorazione]], [[method_conteggio|Conteggio]]

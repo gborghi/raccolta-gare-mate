@@ -5,6 +5,9 @@ competition: Kangourou 2018 Finale nazionale Ecolier
 family: kangourou
 year: '2018'
 level: kangourou
+description: >-
+  Kangourou 2018 Finale nazionale Ecolier: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2018_ecolier_finale"></div>
 
@@ -118,7 +121,7 @@ level: kangourou
 
 *Giri della ruota da 20 denti perché le tacche tornino insieme*
 
-![[src_kangourou_2018_ecolier_finale__probE4.png]]
+![[src_kangourou_2018_ecolier_finale__probe4.png]]
 
 > Un ingranaggio è composto da due ruote dentate: una ha $16$ denti, l'altra ne ha $20$. Come suggerisce la figura, le due ruote sono a contatto, cioè i denti dell'una agganciano i denti dell'altra ed entrambe hanno una tacca. In questo istante l'ingranaggio si mette in moto: quanti giri dovrà fare la ruota che ha $20$ denti prima che le due tacche ritornino contemporaneamente, per la prima volta, nella posizione attuale?
 
@@ -135,7 +138,7 @@ level: kangourou
 
 *Engage the 20-tooth wheel so that the notches line up again*
 
-![[src_kangourou_2018_ecolier_finale__probE4.png]]
+![[src_kangourou_2018_ecolier_finale__probe4.png]]
 
 > A gear assembly consists of two gears: one has $16$ teeth, and the other has $20$ teeth. As the figure suggests, the two gears are in contact—that is, the teeth of one gear mesh with the teeth of the other—and both gears have a notch. At this instant, the gear assembly starts moving: how many revolutions must the gear with $20$ teeth make before the two notches simultaneously return to their current position for the first time?
 

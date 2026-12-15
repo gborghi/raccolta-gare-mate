@@ -5,6 +5,9 @@ competition: Giochi di Archimede 2011 - Triennio
 family: archimede
 year: '2011'
 level: triennio
+description: >-
+  Giochi di Archimede 2011 - Triennio: 17 quesiti (triennio, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2011_triennio"></div>
 

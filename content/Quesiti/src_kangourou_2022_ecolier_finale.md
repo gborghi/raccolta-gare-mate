@@ -5,6 +5,10 @@ competition: Kangourou 2022 Ecolier finale individuale
 family: kangourou
 year: '2022'
 level: kangourou
+description: >-
+  Kangourou 2022 Ecolier finale individuale: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Logica, giochi,
+  strategie, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2022_ecolier_finale"></div>
 
@@ -17,7 +21,7 @@ level: kangourou
 
 *Minimo mosse per uniformare i 9 gettoni bicolori*
 
-![[src_kangourou_2022_ecolier_finale__probE1.png]]
+![[src_kangourou_2022_ecolier_finale__probe1.png]]
 
 ```tikz
 \begin{document}
@@ -50,7 +54,7 @@ level: kangourou
 
 *What is the smallest number of moves that lets the game be finished?*
 
-![[src_kangourou_2022_ecolier_finale__probE1.png]]
+![[src_kangourou_2022_ecolier_finale__probe1.png]]
 
 > On a table there are 9 counters, coloured white on one face and black on the other. The counters are arranged in a square in three rows and show their faces as the picture indicates. A game consists in trying to get all the counters to show faces of the same colour, white or black, by making only moves that consist in turning over all three counters of one and the same row, or of one and the same column, or of one and the same diagonal, the choice being free from move to move. What is the smallest number of moves that lets the game be finished? (see the picture)
 
@@ -131,7 +135,7 @@ level: kangourou
 
 *Quali cassette contengono banane dai pesi*
 
-![[src_kangourou_2022_ecolier_finale__probE4.png]]
+![[src_kangourou_2022_ecolier_finale__probe4.png]]
 
 > Un fruttivendolo vende solo mele, banane e arance. Ha ricevuto l'ordine di comporre 5 cassette, nessuna delle quali contenga sia mele sia banane. Ha usato complessivamente 4 arance, ciascuna del peso di due etti e mezzo; il peso complessivo delle mele che ha usato è tre volte quello delle banane che ha usato. Ecco il peso del contenuto delle 5 cassette: cassetta 1: 8 kg, cassetta 2: 5 kg, cassetta 3: 6 kg, cassetta 4: 2 kg, cassetta 5: 16 kg. Quale o quali cassette contengono banane?
 
@@ -148,7 +152,7 @@ level: kangourou
 
 *Which crate or crates contain bananas?*
 
-![[src_kangourou_2022_ecolier_finale__probE4.png]]
+![[src_kangourou_2022_ecolier_finale__probe4.png]]
 
 > A greengrocer sells only apples, bananas and oranges. He was ordered to make up 5 crates, none of which contains both apples and bananas. He used 4 oranges in all, each weighing two and a half hectograms; the total weight of the apples he used is three times that of the bananas he used. Here is the weight of the contents of the 5 crates: crate 1: 8 kg, crate 2: 5 kg, crate 3: 6 kg, crate 4: 2 kg, crate 5: 16 kg. Which crate or crates contain bananas?
 

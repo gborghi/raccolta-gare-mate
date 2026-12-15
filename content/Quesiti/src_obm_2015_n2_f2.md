@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2015 — Nível 2 — Fase 2
 family: obm
 year: '2015'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2015 — Nível 2 — Fase 2: 9 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria
+  piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2015_n2_f2"></div>
 
@@ -78,7 +82,7 @@ level: OBM Nível 2
 
 > João ha tagliato i quattro angoli di un foglio rettangolare e ha ottenuto un ottagono equiangolo $ABCDEFGH$, come mostrato nella figura. Dato che $AB = 2\sqrt{2}$, $BC = 7$, $CD = 3\sqrt{2}$, $DE = 3$, $EF = 4\sqrt{2}$ e $GH = 5\sqrt{2}$, determina l'area di questo ottagono.
 
-![[src_obm_2015_n2_f2__Q02.png]]
+![[src_obm_2015_n2_f2__q02.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -94,7 +98,7 @@ level: OBM Nível 2
 
 > João cut the four corners of a rectangular sheet and obtained an equiangular octagon $ABCDEFGH$, as shown in the figure. Given that $AB = 2\sqrt{2}$, $BC = 7$, $CD = 3\sqrt{2}$, $DE = 3$, $EF = 4\sqrt{2}$, and $GH = 5\sqrt{2}$, determine the area of this octagon.
 
-![[src_obm_2015_n2_f2__Q02.png]]
+![[src_obm_2015_n2_f2__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_coordinate|Coordinate method]]
@@ -325,7 +329,7 @@ level: OBM Nível 2
 >
 > (c) Maria ha scambiato la sua tavola $2 \times 5$ con una tavola $2 \times 2015$, come indicato nella figura sottostante. A ciascuna riga e a ciascuna colonna è associato un pulsante che inverte il colore di ogni casella di quella riga o di quella colonna; in totale ci sono $2 + 2015 = 2017$ pulsanti. Quante colorazioni della tavola $2 \times 2015$ si possono ottenere premendo alcuni di questi pulsanti?
 
-![[src_obm_2015_n2_f2__Q07.png]]
+![[src_obm_2015_n2_f2__q07.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
@@ -347,7 +351,7 @@ level: OBM Nível 2
 > 
 > (c) Maria swapped her $2 \times 5$ table for a $2 \times 2015$ table, as indicated in the figure below. Associated with each row and each column is a button that swaps the color of every square in that row or column, for a total of $2 + 2015 = 2017$ buttons. How many colorings of the $2 \times 2015$ table can be obtained by pressing some of these buttons?
 
-![[src_obm_2015_n2_f2__Q07.png]]
+![[src_obm_2015_n2_f2__q07.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_invarianti|Invarianti]], [[method_casework|Casework]], [[method_congruenze|Modular arithmetic / congruences]]

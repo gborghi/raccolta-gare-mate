@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2007 — Nível 3 — Fase 2
 family: obm
 year: '2007'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2007 — Nível 3 — Fase 2: 9 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2007_n3_f2"></div>
 
@@ -183,7 +187,7 @@ level: OBM Nível 3
 
 > Il triangolo $ABC$ è rettangolo in $B$. Sia $I$ il centro della circonferenza inscritta in $ABC$ e sia $O$ il punto medio del lato $AC$. Se $\angle AOI = 45^\circ$, quanti gradi misura l'angolo $\angle ACB$?
 
-![[src_obm_2007_n3_f2__Q04.png]]
+![[src_obm_2007_n3_f2__q04.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -201,7 +205,7 @@ level: OBM Nível 3
 
 > The triangle $ABC$ is right-angled at $B$. Let $I$ be the center of the circle inscribed in $ABC$ and let $O$ be the midpoint of the side $AC$. If $\angle AOI = 45^\circ$, how many degrees does the angle $\angle ACB$ measure?
 
-![[src_obm_2007_n3_f2__Q04.png]]
+![[src_obm_2007_n3_f2__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate method]]
@@ -223,7 +227,7 @@ level: OBM Nível 3
 
 > Um quadrado $4 \times 4$ é dividido em $16$ quadrados unitários. Cada um dos $25$ vértices desses quadrados deve ser colorido de vermelho ou azul. Ache o número de colorações diferentes tais que cada quadrado unitário possua exatamente dois vértices vermelhos.
 
-![[src_obm_2007_n3_f2__Q05.png]]
+![[src_obm_2007_n3_f2__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_ricorsione|Ricorsione]]
@@ -240,7 +244,7 @@ level: OBM Nível 3
 
 > Un quadrato $4 \times 4$ è diviso in $16$ quadrati unitari. Ciascuno dei $25$ vertici di questi quadrati va colorato di rosso o di blu. Trovare il numero di colorazioni diverse tali che ogni quadrato unitario abbia esattamente due vertici rossi.
 
-![[src_obm_2007_n3_f2__Q05.png]]
+![[src_obm_2007_n3_f2__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_ricorsione|Ricorsione]]
@@ -374,7 +378,7 @@ level: OBM Nível 3
 
 > No quadrilátero convexo $ABCD$, $\angle A + \angle B = 120^\circ$, $AD = BC = 5$ e $AB = 8$. Externamente ao lado $CD$, construímos o triângulo eqüilátero $CDE$. Calcule a área do triângulo $ABE$.
 
-![[src_obm_2007_n3_f2__Q08.png]]
+![[src_obm_2007_n3_f2__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]], [[method_coordinate|Coordinate]]
@@ -391,7 +395,7 @@ level: OBM Nível 3
 
 > Nel quadrilatero convesso $ABCD$, $\angle A + \angle B = 120^\circ$, $AD = BC = 5$ e $AB = 8$. Esternamente al lato $CD$ si costruisce il triangolo equilatero $CDE$. Calcolare l'area del triangolo $ABE$.
 
-![[src_obm_2007_n3_f2__Q08.png]]
+![[src_obm_2007_n3_f2__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]], [[method_coordinate|Coordinate]]

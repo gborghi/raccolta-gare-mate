@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2004 — Nível 1 — Fase 1
 family: obm
 year: '2004'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2004 — Nível 1 — Fase 1: 25 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria
+  piana, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2004_n1_f1"></div>
 
@@ -400,7 +404,7 @@ level: OBM Nível 1
 >
 > (A) $\dfrac{7}{18}$ \quad (B) $\dfrac{4}{9}$ \quad (C) $\dfrac{1}{3}$ \quad (D) $\dfrac{5}{9}$ \quad (E) $\dfrac{1}{2}$
 
-![[src_obm_2004_n1_f1__Q08.png]]
+![[src_obm_2004_n1_f1__q08.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -418,7 +422,7 @@ level: OBM Nível 1
 > 
 > (A) $\dfrac{7}{18}$ \quad (B) $\dfrac{4}{9}$ \quad (C) $\dfrac{1}{3}$ \quad (D) $\dfrac{5}{9}$ \quad (E) $\dfrac{1}{2}$
 
-![[src_obm_2004_n1_f1__Q08.png]]
+![[src_obm_2004_n1_f1__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_conteggio|Combinatorial counting]]
@@ -507,7 +511,7 @@ level: OBM Nível 1
 >
 > (A) Progetto A \quad (B) Progetto B \quad (C) Progetto C \quad (D) Progetto D \quad (E) Progetto E
 
-![[src_obm_2004_n1_f1__Q10.png]]
+![[src_obm_2004_n1_f1__q10.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -525,7 +529,7 @@ level: OBM Nível 1
 > 
 > (A) Project A \quad (B) Project B \quad (C) Project C \quad (D) Project D \quad (E) Project E
 
-![[src_obm_2004_n1_f1__Q10.png]]
+![[src_obm_2004_n1_f1__q10.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -617,7 +621,7 @@ level: OBM Nível 1
 >
 > (A) $8$ \quad (B) $6$ \quad (C) $10$ \quad (D) $24$ \quad (E) $120$
 
-![[src_obm_2004_n1_f1__Q12.png]]
+![[src_obm_2004_n1_f1__q12.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_colorazione|Colorazione]]
@@ -635,7 +639,7 @@ level: OBM Nível 1
 > 
 > (A) $8$ \quad (B) $6$ \quad (C) $10$ \quad (D) $24$ \quad (E) $120$
 
-![[src_obm_2004_n1_f1__Q12.png]]
+![[src_obm_2004_n1_f1__q12.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_colorazione|Colorazione]]
@@ -827,7 +831,7 @@ level: OBM Nível 1
 >
 > (A) Figura A \quad (B) Figura B \quad (C) Figura C \quad (D) Figura D \quad (E) Figura E
 
-![[src_obm_2004_n1_f1__Q16.png]]
+![[src_obm_2004_n1_f1__q16.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -845,7 +849,7 @@ level: OBM Nível 1
 > 
 > (A) Figure A \quad (B) Figure B \quad (C) Figure C \quad (D) Figure D \quad (E) Figure E
 
-![[src_obm_2004_n1_f1__Q16.png]]
+![[src_obm_2004_n1_f1__q16.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -947,7 +951,7 @@ level: OBM Nível 1
 >
 > (A) Pezzi A \quad (B) Pezzi B \quad (C) Pezzi C \quad (D) Pezzi D \quad (E) Pezzi E
 
-![[src_obm_2004_n1_f1__Q18.png]]
+![[src_obm_2004_n1_f1__q18.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_casework|Casework]]
@@ -965,7 +969,7 @@ level: OBM Nível 1
 > 
 > (A) Pieces A \quad (B) Pieces B \quad (C) Pieces C \quad (D) Pieces D \quad (E) Pieces E
 
-![[src_obm_2004_n1_f1__Q18.png]]
+![[src_obm_2004_n1_f1__q18.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_casework|Casework]]
@@ -1181,7 +1185,7 @@ level: OBM Nível 1
 >
 > (A) $15$ \quad (B) $10$ \quad (C) $12$ \quad (D) $12$ \quad (E) $11$
 
-![[src_obm_2004_n1_f1__Q22.png]]
+![[src_obm_2004_n1_f1__q22.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_grafi|Grafi]], [[method_estremalita|Estremalità]]
@@ -1199,7 +1203,7 @@ level: OBM Nível 1
 > 
 > (A) $15$ \quad (B) $10$ \quad (C) $12$ \quad (D) $12$ \quad (E) $11$
 
-![[src_obm_2004_n1_f1__Q22.png]]
+![[src_obm_2004_n1_f1__q22.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_grafi|Grafi]], [[method_estremalita|Estremalità]]
@@ -1238,7 +1242,7 @@ level: OBM Nível 1
 >
 > (A) $113$ \quad (B) $123$ \quad (C) $122$ \quad (D) $132$ \quad (E) $152$
 
-![[src_obm_2004_n1_f1__Q23.png]]
+![[src_obm_2004_n1_f1__q23.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
@@ -1256,7 +1260,7 @@ level: OBM Nível 1
 > 
 > (A) $113$ \quad (B) $123$ \quad (C) $122$ \quad (D) $132$ \quad (E) $152$
 
-![[src_obm_2004_n1_f1__Q23.png]]
+![[src_obm_2004_n1_f1__q23.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_doppio_conteggio|Doppio conteggio]]
@@ -1303,7 +1307,7 @@ level: OBM Nível 1
 >
 > (A) I e II \quad (B) I e IV \quad (C) II e IV \quad (D) I e III \quad (E) II e III
 
-![[src_obm_2004_n1_f1__Q24.png]]
+![[src_obm_2004_n1_f1__q24.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_casework|Casework]]
@@ -1321,7 +1325,7 @@ level: OBM Nível 1
 > 
 > (A) I and II \quad (B) I and IV \quad (C) II and IV \quad (D) I and III \quad (E) II and III
 
-![[src_obm_2004_n1_f1__Q24.png]]
+![[src_obm_2004_n1_f1__q24.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_casework|Casework]]

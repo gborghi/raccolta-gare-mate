@@ -5,6 +5,10 @@ competition: Giochi di Archimede 2022 - Gara Triennio
 family: archimede
 year: '2022'
 level: triennio
+description: >-
+  Giochi di Archimede 2022 - Gara Triennio: 16 quesiti (triennio, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2022_triennio"></div>
 

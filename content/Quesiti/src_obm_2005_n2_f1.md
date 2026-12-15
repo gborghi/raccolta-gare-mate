@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2005 — Nível 2 — Fase 1
 family: obm
 year: '2005'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2005 — Nível 2 — Fase 1: 25 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2005_n2_f1"></div>
 
@@ -154,7 +158,7 @@ level: OBM Nível 2
 > Sei rettangoli identici vengono uniti per formare un rettangolo più grande, come indicato nella figura. Qual è l'area di questo rettangolo più grande? (Il lato verticale del rettangolo più grande misura $21\,\text{cm}$.)
 > A) $210\,\text{cm}^2$ \quad B) $280\,\text{cm}^2$ \quad C) $430\,\text{cm}^2$ \quad D) $504\,\text{cm}^2$ \quad E) $588\,\text{cm}^2$
 
-![[src_obm_2005_n2_f1__Q03.png]]
+![[src_obm_2005_n2_f1__q03.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
@@ -171,7 +175,7 @@ level: OBM Nível 2
 > Six identical rectangles are joined to form a larger rectangle as indicated in the figure. What is the area of this larger rectangle? (The vertical side of the larger rectangle measures $21\,\text{cm}$.)
 > A) $210\,\text{cm}^2$ \quad B) $280\,\text{cm}^2$ \quad C) $430\,\text{cm}^2$ \quad D) $504\,\text{cm}^2$ \quad E) $588\,\text{cm}^2$
 
-![[src_obm_2005_n2_f1__Q03.png]]
+![[src_obm_2005_n2_f1__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]]
@@ -422,7 +426,7 @@ level: OBM Nível 2
 > Le figure della stessa forma rappresentano oggetti della stessa massa. Quanti quadrati servono perché l'ultima bilancia sia in equilibrio?
 > A) $7$ \quad B) $8$ \quad C) $9$ \quad D) $10$ \quad E) $12$
 
-![[src_obm_2005_n2_f1__Q08.png]]
+![[src_obm_2005_n2_f1__q08.png]]
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]]
@@ -439,7 +443,7 @@ level: OBM Nível 2
 > Figures with the same shape represent objects of the same mass. How many squares are needed for the last balance to be in equilibrium?
 > A) $7$ \quad B) $8$ \quad C) $9$ \quad D) $10$ \quad E) $12$
 
-![[src_obm_2005_n2_f1__Q08.png]]
+![[src_obm_2005_n2_f1__q08.png]]
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]]
@@ -526,7 +530,7 @@ level: OBM Nível 2
 > Il disegno accanto mostra un pezzo di cartone che verrà piegato e incollato lungo i bordi per formare una scatola rettangolare. Gli angoli agli spigoli del cartone sono tutti angoli retti. Quale sarà il volume della scatola, in $\text{cm}^3$?
 > A) $1\,500$ \quad B) $3\,000$ \quad C) $4\,500$ \quad D) $6\,000$ \quad E) $12\,000$
 
-![[src_obm_2005_n2_f1__Q10.png]]
+![[src_obm_2005_n2_f1__q10.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_modellizzazione|Modellizzazione]]
@@ -542,7 +546,7 @@ level: OBM Nível 2
 > The drawing alongside shows a piece of cardboard that will be folded and glued along the edges to form a rectangular box. The angles at the corners of the cardboard are all right angles. What will be the volume of the box, in $\text{cm}^3$?
 > A) $1\,500$ \quad B) $3\,000$ \quad C) $4\,500$ \quad D) $6\,000$ \quad E) $12\,000$
 
-![[src_obm_2005_n2_f1__Q10.png]]
+![[src_obm_2005_n2_f1__q10.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_modellizzazione|Modellizzazione]]
@@ -690,7 +694,7 @@ level: OBM Nível 2
 > Nella figura, i due triangoli sono equilateri. Qual è il valore dell'angolo $x$? (I triangoli poggiano su una retta orizzontale, formando con essa gli angoli $75^\circ$ e $65^\circ$; $x$ è l'angolo al loro punto di intersezione in alto.)
 > A) $30^\circ$ \quad B) $40^\circ$ \quad C) $50^\circ$ \quad D) $60^\circ$ \quad E) $70^\circ$
 
-![[src_obm_2005_n2_f1__Q13.png]]
+![[src_obm_2005_n2_f1__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
@@ -706,7 +710,7 @@ level: OBM Nível 2
 > In the figure, the two triangles are equilateral. What is the value of the angle $x$? (The triangles stand on a horizontal line, making angles of $75^\circ$ and $65^\circ$ with it; $x$ is the angle at their intersection at the top.)
 > A) $30^\circ$ \quad B) $40^\circ$ \quad C) $50^\circ$ \quad D) $60^\circ$ \quad E) $70^\circ$
 
-![[src_obm_2005_n2_f1__Q13.png]]
+![[src_obm_2005_n2_f1__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
@@ -794,7 +798,7 @@ level: OBM Nível 2
 
 > Un fabbro salda delle barre di metallo per ottenere pezzi uguali che verranno uniti per formare il pannello qui sotto. Il disegno accanto mostra le misure, in centimetri, di uno di questi pezzi (una forma a S/zig-zag con i segmenti $10$, $5$, $5$, $10$). Il fabbro utilizza esattamente $20$ metri di barra per svolgere il suo lavoro. Quale dei disegni qui sotto rappresenta l'estremità del pannello? (Le opzioni A-E sono disegni.)
 
-![[src_obm_2005_n2_f1__Q15.png]]
+![[src_obm_2005_n2_f1__q15.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -811,7 +815,7 @@ level: OBM Nível 2
 > A locksmith welds metal rods to produce equal pieces that will be joined to form the panel below. The drawing alongside shows the measurements, in centimetres, of one of these pieces (an S/zig-zag shape with segments $10$, $5$, $5$, $10$). The locksmith uses exactly $20$ metres of rod to do his work. Which of the drawings below represents the end of the panel?
 > (Options A-E are drawings.)
 
-![[src_obm_2005_n2_f1__Q15.png]]
+![[src_obm_2005_n2_f1__q15.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -1008,7 +1012,7 @@ level: OBM Nível 2
 > Nella figura, tutti i cerchi più piccoli hanno lo stesso raggio $r$ e i centri dei cerchi che toccano il cerchio più grande sono i vertici di un quadrato. Siano $a$ e $b$ le aree grigie indicate nella figura. Allora il rapporto $\dfrac{a}{b}$ è uguale a:
 > A) $\dfrac{1}{2}$ \quad B) $\dfrac{2}{3}$ \quad C) $1$ \quad D) $\dfrac{3}{2}$ \quad E) $2$
 
-![[src_obm_2005_n2_f1__Q19.png]]
+![[src_obm_2005_n2_f1__q19.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -1025,7 +1029,7 @@ level: OBM Nível 2
 > In the figure, all the smaller circles have the same radius $r$ and the centres of the circles that touch the larger circle are the vertices of a square. Let $a$ and $b$ be the grey areas indicated in the figure. Then the ratio $\dfrac{a}{b}$ equals:
 > A) $\dfrac{1}{2}$ \quad B) $\dfrac{2}{3}$ \quad C) $1$ \quad D) $\dfrac{3}{2}$ \quad E) $2$
 
-![[src_obm_2005_n2_f1__Q19.png]]
+![[src_obm_2005_n2_f1__q19.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -1161,7 +1165,7 @@ level: OBM Nível 2
 > Nella figura, la retta $PQ$ tocca, in $N$, la circonferenza che passa per $L$, $M$ e $N$. La retta $LM$ interseca la retta $PQ$ in $R$. Se $LM=LN$ e la misura dell'angolo $PNL$ è $\alpha$, $\alpha<60^\circ$, qual è la misura dell'angolo $LRP$?
 > A) $3\alpha-180^\circ$ \quad B) $180^\circ-2\alpha$ \quad C) $180^\circ-\alpha$ \quad D) $90^\circ-\alpha/2$ \quad E) $\alpha$
 
-![[src_obm_2005_n2_f1__Q22.png]]
+![[src_obm_2005_n2_f1__q22.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
@@ -1177,7 +1181,7 @@ level: OBM Nível 2
 > In the figure, the line $PQ$ touches at $N$ the circle that passes through $L$, $M$ and $N$. The line $LM$ cuts the line $PQ$ at $R$. If $LM=LN$ and the measure of the angle $PNL$ is $\alpha$, $\alpha<60^\circ$, what is the measure of the angle $LRP$?
 > A) $3\alpha-180^\circ$ \quad B) $180^\circ-2\alpha$ \quad C) $180^\circ-\alpha$ \quad D) $90^\circ-\alpha/2$ \quad E) $\alpha$
 
-![[src_obm_2005_n2_f1__Q22.png]]
+![[src_obm_2005_n2_f1__q22.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
@@ -1268,7 +1272,7 @@ level: OBM Nível 2
 > Tra i numeri $1, 2, 3, 4, 5, 6, 7, 8, 9$ e $10$, scegline alcuni e collocali nei cerchi bianchi in modo che la somma dei numeri in due cerchi adiacenti sia sempre un quadrato perfetto. Nota: l'$2$ è già stato collocato in uno dei cerchi, non sono ammessi numeri ripetuti; inoltre, i cerchi separati dal rettangolo nero non sono adiacenti. La somma dei numeri collocati in tutti i cerchi bianchi è:
 > A) $36$ \quad B) $46$ \quad C) $47$ \quad D) $49$ \quad E) $55$
 
-![[src_obm_2005_n2_f1__Q24.png]]
+![[src_obm_2005_n2_f1__q24.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_grafi|Grafi]]
@@ -1285,7 +1289,7 @@ level: OBM Nível 2
 > Among the numbers $1, 2, 3, 4, 5, 6, 7, 8, 9$ and $10$, choose some and place them in the white circles so that the sum of the numbers in two neighbouring circles is always a perfect square. Note: the $2$ has already been placed in one of the circles, and repeated numbers are not allowed; moreover, circles separated by the black rectangle are not neighbours. The sum of the numbers placed in all the white circles is:
 > A) $36$ \quad B) $46$ \quad C) $47$ \quad D) $49$ \quad E) $55$
 
-![[src_obm_2005_n2_f1__Q24.png]]
+![[src_obm_2005_n2_f1__q24.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_grafi|Grafi]]
@@ -1321,7 +1325,7 @@ level: OBM Nível 2
 > Un blocco di dimensioni $1\times 2\times 3$ viene collocato su una tavola $8\times 8$, come mostra la figura, con una faccia $X$ di dimensioni $1\times 2$ rivolta verso il basso. Facciamo rotolare il blocco attorno a uno dei suoi spigoli in modo che la faccia $Y$ risulti rivolta verso il basso. Poi lo facciamo rotolare di nuovo, questa volta in modo che la faccia $Z$ risulti rivolta verso il basso. Facciamo rotolare il blocco altre volte, in varie direzioni sulla tavola, in modo che le facce $X$, $Y$ e $Z$ risultino rivolte verso il basso, sempre in questo ordine. Quante diverse piccole caselle della tavola possono essere a contatto con il blocco?
 > A) $18$ \quad B) $19$ \quad C) $20$ \quad D) $21$ \quad E) $22$
 
-![[src_obm_2005_n2_f1__Q25.png]]
+![[src_obm_2005_n2_f1__q25.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_casework|Casework]], [[method_invarianti|Invarianti]]
@@ -1338,7 +1342,7 @@ level: OBM Nível 2
 > A block of dimensions $1\times 2\times 3$ is placed on an $8\times 8$ board, as the figure shows, with a face $X$ of dimensions $1\times 2$ turned downward. We roll the block around one of its edges so that face $Y$ is turned downward. Then we roll it again, this time so that face $Z$ is turned downward. We roll the block more times, in various directions on the board, so that the faces $X$, $Y$ and $Z$ are turned downward, always in this order. How many different little squares of the board can be in contact with the block?
 > A) $18$ \quad B) $19$ \quad C) $20$ \quad D) $21$ \quad E) $22$
 
-![[src_obm_2005_n2_f1__Q25.png]]
+![[src_obm_2005_n2_f1__q25.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_casework|Casework]], [[method_invarianti|Invarianti]]

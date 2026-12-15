@@ -5,6 +5,9 @@ competition: IMO 1976 (XVIII International Mathematical Olympiad)
 family: imo
 year: '1976'
 level: IMO
+description: >-
+  IMO 1976 (XVIII International Mathematical Olympiad): 3 quesiti (Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Disuguaglianze, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1976"></div>
 

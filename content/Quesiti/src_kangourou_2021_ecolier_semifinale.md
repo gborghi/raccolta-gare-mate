@@ -5,6 +5,10 @@ competition: Kangourou 2021 Ecolier - semifinale
 family: kangourou
 year: '2021'
 level: kangourou
+description: >-
+  Kangourou 2021 Ecolier - semifinale: 15 quesiti (kangourou, Italia). Argomenti
+  principali: Combinatoria, Logica, giochi, strategie, Aritmetica / Teoria dei
+  Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2021_ecolier_semifinale"></div>
 

@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2008 — Nível 1 — Fase 1
 family: obm
 year: '2008'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2008 — Nível 1 — Fase 1: 20 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2008_n1_f1"></div>
 
@@ -333,7 +337,7 @@ level: OBM Nível 1
 >
 > [Cinque opzioni di risposta, da a) a e), mostrano diversi schizzi in vista dall'alto del tavolo con solidi geometrici.]
 
-![[src_obm_2008_n1_f1__Q06.png]]
+![[src_obm_2008_n1_f1__q06.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Lettura attenta]], [[skill_astrazione|Astrazione]]
@@ -350,7 +354,7 @@ level: OBM Nível 1
 > 
 > [Five answer options a)–e) show different top-view sketches of the table with geometric solids.]
 
-![[src_obm_2008_n1_f1__Q06.png]]
+![[src_obm_2008_n1_f1__q06.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Lettura attenta]], [[skill_astrazione|Astrazione]]
@@ -493,7 +497,7 @@ level: OBM Nível 1
 >
 > A) 200 $\quad$ B) 250 $\quad$ C) 300 $\quad$ D) 350 $\quad$ E) 400
 
-![[src_obm_2008_n1_f1__Q09.png]]
+![[src_obm_2008_n1_f1__q09.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]]
@@ -510,7 +514,7 @@ level: OBM Nível 1
 > 
 > A) 200 $\quad$ B) 250 $\quad$ C) 300 $\quad$ D) 350 $\quad$ E) 400
 
-![[src_obm_2008_n1_f1__Q09.png]]
+![[src_obm_2008_n1_f1__q09.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]]
@@ -651,7 +655,7 @@ level: OBM Nível 1
 >
 > A) 6 $\quad$ B) 7 $\quad$ C) 8 $\quad$ D) 9 $\quad$ E) 10
 
-![[src_obm_2008_n1_f1__Q12.png]]
+![[src_obm_2008_n1_f1__q12.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -669,7 +673,7 @@ level: OBM Nível 1
 > 
 > A) 6 $\quad$ B) 7 $\quad$ C) 8 $\quad$ D) 9 $\quad$ E) 10
 
-![[src_obm_2008_n1_f1__Q12.png]]
+![[src_obm_2008_n1_f1__q12.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -760,7 +764,7 @@ level: OBM Nível 1
 >
 > A) $\dfrac{3}{5}$ $\quad$ B) $\dfrac{4}{5}$ $\quad$ C) $1$ $\quad$ D) $\dfrac{5}{4}$ $\quad$ E) $\dfrac{5}{3}$
 
-![[src_obm_2008_n1_f1__Q14.png]]
+![[src_obm_2008_n1_f1__q14.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -777,7 +781,7 @@ level: OBM Nível 1
 > 
 > A) $\dfrac{3}{5}$ $\quad$ B) $\dfrac{4}{5}$ $\quad$ C) $1$ $\quad$ D) $\dfrac{5}{4}$ $\quad$ E) $\dfrac{5}{3}$
 
-![[src_obm_2008_n1_f1__Q14.png]]
+![[src_obm_2008_n1_f1__q14.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -926,7 +930,7 @@ level: OBM Nível 1
 >
 > A) 28 $\quad$ B) 35 $\quad$ C) 42 $\quad$ D) 43 $\quad$ E) 60
 
-![[src_obm_2008_n1_f1__Q17.png]]
+![[src_obm_2008_n1_f1__q17.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Lettura attenta]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -943,7 +947,7 @@ level: OBM Nível 1
 > 
 > A) 28 $\quad$ B) 35 $\quad$ C) 42 $\quad$ D) 43 $\quad$ E) 60
 
-![[src_obm_2008_n1_f1__Q17.png]]
+![[src_obm_2008_n1_f1__q17.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Lettura attenta]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -1034,7 +1038,7 @@ level: OBM Nível 1
 >
 > A) 16 $\quad$ B) 25 $\quad$ C) 30 $\quad$ D) 60 $\quad$ E) 120
 
-![[src_obm_2008_n1_f1__Q19.png]]
+![[src_obm_2008_n1_f1__q19.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_conteggio|Conteggio]]
@@ -1052,7 +1056,7 @@ level: OBM Nível 1
 > 
 > A) 16 $\quad$ B) 25 $\quad$ C) 30 $\quad$ D) 60 $\quad$ E) 120
 
-![[src_obm_2008_n1_f1__Q19.png]]
+![[src_obm_2008_n1_f1__q19.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_conteggio|Conteggio]]

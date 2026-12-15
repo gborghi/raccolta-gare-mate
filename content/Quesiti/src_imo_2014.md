@@ -5,6 +5,9 @@ competition: IMO 2014 (shortlist/papers)
 family: imo
 year: '2014'
 level: IMO
+description: >-
+  IMO 2014 (shortlist/papers): 6 quesiti (Italia). Argomenti principali:
+  Combinatoria, Geometria piana, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_2014"></div>
 

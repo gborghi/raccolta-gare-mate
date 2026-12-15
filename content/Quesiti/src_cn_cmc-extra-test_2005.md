@@ -5,6 +5,9 @@ competition: China Mathematical Competition (Extra Test) 2005
 family: cmc-extra-test
 year: '2005'
 level: China Mathematical Competition (Extra Test)
+description: >-
+  China Mathematical Competition (Extra Test) 2005: 3 quesiti (Cina). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmc-extra-test_2005"></div>
 
@@ -19,7 +22,7 @@ level: China Mathematical Competition (Extra Test)
 
 > In $\triangle ABC$, $AB > AC$, $l$ is a tangent line of the circumscribed circle of $\triangle ABC$. The circle, centered at $A$ with radius $AC$, intersects $AB$ at $D$, and $l$ at $E$, $F$ (see the diagram). Prove that lines $DE$, $DF$ pass through the incenter and excenter of $\triangle ABC$ respectively.
 
-![[src_cn_cmc-extra-test_2005__Q01.png]]
+![[src_cn_cmc-extra-test_2005__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometric techniques]]
@@ -35,7 +38,7 @@ level: China Mathematical Competition (Extra Test)
 
 > In $\triangle ABC$, $AB > AC$, $l$ è una retta tangente alla circonferenza circoscritta di $\triangle ABC$. La circonferenza, centrata in $A$ con raggio $AC$, interseca $AB$ in $D$ e $l$ in $E$, $F$ (vedi la figura). Dimostrare che le rette $DE$, $DF$ passano rispettivamente per l'incentro e l'escentro di $\triangle ABC$.
 
-![[src_cn_cmc-extra-test_2005__Q01.png]]
+![[src_cn_cmc-extra-test_2005__q01.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]

@@ -5,6 +5,10 @@ competition: Kangourou 2022 Junior gara individuale
 family: kangourou
 year: '2022'
 level: kangourou
+description: >-
+  Kangourou 2022 Junior gara individuale: 30 quesiti (kangourou, Italia).
+  Argomenti principali: Geometria piana, Aritmetica / Teoria dei Numeri,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2022_junior_gara"></div>
 

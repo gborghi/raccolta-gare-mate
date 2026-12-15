@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2005 — Nível 3 — Fase 2
 family: obm
 year: '2005'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2005 — Nível 3 — Fase 2: 9 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2005_n3_f2"></div>
 
@@ -33,7 +37,7 @@ level: OBM Nível 3
 
 > Nella figura, $ABCDE$ è un pentagono regolare e $AEF$ è un triangolo equilatero. Sia $P$ un punto sul segmento $BF$, all'interno di $ABCDE$, tale che l'angolo $\widehat{PEA}$ misuri $12^\circ$, come mostrato nella figura sottostante. Determinare la misura, in gradi, dell'angolo $\widehat{PAC}$.
 
-![[src_obm_2005_n3_f2__Q01.png]]
+![[src_obm_2005_n3_f2__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -49,7 +53,7 @@ level: OBM Nível 3
 
 > In the figure, $ABCDE$ is a regular pentagon and $AEF$ is an equilateral triangle. Let $P$ be a point on segment $BF$, in the interior of $ABCDE$, such that the angle $\widehat{PEA}$ measures $12^\circ$, as shown in the figure below. Find the measure, in degrees, of angle $\widehat{PAC}$.
 
-![[src_obm_2005_n3_f2__Q01.png]]
+![[src_obm_2005_n3_f2__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -127,7 +131,7 @@ level: OBM Nível 3
 
 > Un terreno di forma quadrangolare è stato suddiviso in quattro lotti più piccoli da due rette che uniscono i punti medi dei lati opposti del terreno. Le aree di tre dei lotti sono indicate nella figura (in metri quadrati sulla mappa): $250$, $200$ e $210$. Qual è l'area del quarto lotto, rappresentato dalla regione ombreggiata nella figura?
 
-![[src_obm_2005_n3_f2__Q03.png]]
+![[src_obm_2005_n3_f2__q03.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -143,7 +147,7 @@ level: OBM Nível 3
 
 > A quadrangular plot of land was divided into four smaller lots by two straight lines joining the midpoints of opposite sides of the plot. The areas of three of the lots are indicated in the figure (in square meters on the map): $250$, $200$, and $210$. What is the area of the fourth lot, represented by the shaded region in the figure?
 
-![[src_obm_2005_n3_f2__Q03.png]]
+![[src_obm_2005_n3_f2__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]

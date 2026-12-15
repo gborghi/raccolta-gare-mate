@@ -5,6 +5,10 @@ competition: Kangourou 2011 Finale Cadet (Mirabilandia)
 family: kangourou
 year: '2011'
 level: kangourou
+description: >-
+  Kangourou 2011 Finale Cadet (Mirabilandia): 6 quesiti (kangourou, Italia).
+  Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2011_cadet_finale"></div>
 
@@ -149,7 +153,7 @@ level: kangourou
 
 *numero di C sempre uguale*
 
-![[src_kangourou_2011_cadet_finale__probC5.png]]
+![[src_kangourou_2011_cadet_finale__probc5.png]]
 
 > Hai una griglia $7 \times 7$. Vuoi inserire in ogni casella una e una sola delle lettere $A$, $B$, $C$ in modo che:
 > 
@@ -171,7 +175,7 @@ level: kangourou
 
 *C number always the same*
 
-![[src_kangourou_2011_cadet_finale__probC5.png]]
+![[src_kangourou_2011_cadet_finale__probc5.png]]
 
 > You have a $7 \times 7$ grid. You want to put one and only one of the letters $A$, $B$, $C$ into each cell so that:
 >

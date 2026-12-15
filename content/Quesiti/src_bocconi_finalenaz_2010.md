@@ -5,6 +5,10 @@ competition: Finale Nazionale Campionati Internazionali di Giochi Matematici 201
 family: bocconi
 year: '2010'
 level: Finale Nazionale Campionati Internazionali di Giochi Matematici
+description: >-
+  Finale Nazionale Campionati Internazionali di Giochi Matematici 2010: 16
+  quesiti (Italia). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_finalenaz_2010"></div>
 
@@ -23,7 +27,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 > 
 > **Che ore sono in questo momento?**
 
-![[src_bocconi_finalenaz_2010__Q01.png]]
+![[src_bocconi_finalenaz_2010__q01.png]]
 
 **Topic:** [[topic_logica|Logica]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -44,7 +48,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 >
 > **What time is it right now?**
 
-![[src_bocconi_finalenaz_2010__Q01.png]]
+![[src_bocconi_finalenaz_2010__q01.png]]
 
 **Topic:** [[topic_logica|Logic, games, strategies]], [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -64,7 +68,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 > 
 > **Quanti fiammiferi deve levare, al minimo, perché non ne rimanga nessuno?**
 
-![[src_bocconi_finalenaz_2010__Q02.png]]
+![[src_bocconi_finalenaz_2010__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]
@@ -83,7 +87,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 >
 > **At minimum, how many matches must she remove so that none are left?**
 
-![[src_bocconi_finalenaz_2010__Q02.png]]
+![[src_bocconi_finalenaz_2010__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_casework|Case analysis]], [[method_estremalita|Extremal principle]]
@@ -138,7 +142,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 > 
 > (Due parti sono considerate uguali se si possono sovrapporre, eventualmente ruotandole o ribaltandole.)
 
-![[src_bocconi_finalenaz_2010__Q04.png]]
+![[src_bocconi_finalenaz_2010__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_casework|Casework]]
@@ -156,7 +160,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 >
 > (Two parts are considered equal if they can be superimposed, possibly by rotating or flipping them.)
 
-![[src_bocconi_finalenaz_2010__Q04.png]]
+![[src_bocconi_finalenaz_2010__q04.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_combinatoria|Combinatorics]]
@@ -215,7 +219,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 > 
 > Nota: un numero di 2, 3 o 4 cifre non può cominciare con 0.
 
-![[src_bocconi_finalenaz_2010__Q06.png]]
+![[src_bocconi_finalenaz_2010__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -236,7 +240,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 >
 > Note: a 2-digit, 3-digit, or 4-digit number cannot begin with 0.
 
-![[src_bocconi_finalenaz_2010__Q06.png]]
+![[src_bocconi_finalenaz_2010__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_conteggio|Combinatorial counting]], [[method_casework|Case analysis]]
@@ -254,7 +258,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > **Collocate i numeri interi da 2 a 8 (considerati una e una sola volta) in modo che sempre la somma di tutti i numeri che stanno su uno stesso segmento sia uguale a 12.**
 
-![[src_bocconi_finalenaz_2010__Q07.png]]
+![[src_bocconi_finalenaz_2010__q07.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Simmetria]]
@@ -270,7 +274,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > Place the integers from 2 to 8 (each considered exactly once) so that, at all times, the sum of all the numbers on any single segment is equal to 12.
 
-![[src_bocconi_finalenaz_2010__Q07.png]]
+![[src_bocconi_finalenaz_2010__q07.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_casework|Case analysis]], [[method_simmetria|Using symmetry]]
@@ -363,7 +367,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 > 
 > Nell'addizione, i due "?" al secondo membro saranno letti come un numero di due cifre; per esempio $? = 3$ e $? = 2$ risulta verificata perché $1 \times 5 = 1 \times 2 \cdot ? + ? = 3 \cdot 2 + 1$.
 
-![[src_bocconi_finalenaz_2010__Q10.png]]
+![[src_bocconi_finalenaz_2010__q10.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_casework|Casework]]
@@ -384,7 +388,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 >
 > In the addition, the two "?"s in the second term will be read as a two-digit number; for example, $? = 3$ and $? = 2$ are satisfied because $1 \times 5 = 1 \times 2 \cdot ? + ? = 3 \cdot 2 + 1$.
 
-![[src_bocconi_finalenaz_2010__Q10.png]]
+![[src_bocconi_finalenaz_2010__q10.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_algebra|Algebra]]

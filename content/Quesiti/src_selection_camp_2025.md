@@ -5,6 +5,10 @@ competition: Japan IMO Selection Camp 2025 — Selection Camp
 family: jcamp
 year: '2025'
 level: CAMP Selection Camp
+description: >-
+  Japan IMO Selection Camp 2025 — Selection Camp: 12 quesiti (CAMP Selection
+  Camp, Giappone). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Equazioni funzionali / successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_selection_camp_2025"></div>
 
@@ -191,7 +195,7 @@ level: CAMP Selection Camp
 
 > Let $ABC$ be a triangle with $AB < AC < BC$ and incenter $I$. Lines $AI$, $BI$, $CI$ meet the circumcircle of $ABC$ again (at the point other than $A$, $B$, $C$) at $M_A$, $M_B$, $M_C$ respectively. Using these points, an auxiliary point $X$ and further points $P$, $Q$ are constructed via additional lines and circles through $M_A$, $M_B$, $M_C$ (see figure). Prove the resulting tangency / collinearity stated in the figure. (Here $UV$ denotes the length of segment $UV$.)
 
-![[src_selection_camp_2025__Q06.png]]
+![[src_selection_camp_2025__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -209,7 +213,7 @@ level: CAMP Selection Camp
 
 > Sia $ABC$ un triangolo con $AB < AC < BC$ e incentro $I$. Le rette $AI$, $BI$, $CI$ incontrano nuovamente la circonferenza circoscritta a $ABC$ (nel punto diverso da $A$, $B$, $C$) rispettivamente nei punti $M_A$, $M_B$, $M_C$. Utilizzando questi punti, si costruiscono un punto ausiliario $X$ e ulteriori punti $P$, $Q$ mediante rette e circonferenze aggiuntive passanti per $M_A$, $M_B$, $M_C$ (vedi figura). Dimostrare la tangenza / collinearità risultante indicata nella figura. (Qui $UV$ denota la lunghezza del segmento $UV$.)
 
-![[src_selection_camp_2025__Q06.png]]
+![[src_selection_camp_2025__q06.png]]
 
 > [!warning] Estratto da una scansione giapponese a bassa risoluzione — l'enunciato tradotto va verificato con la fonte.
 

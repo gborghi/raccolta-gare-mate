@@ -5,6 +5,9 @@ competition: China Mathematical Competition (First Round) 2020
 family: cmc-first-round
 year: '2020'
 level: China Mathematical Competition (First Round)
+description: >-
+  China Mathematical Competition (First Round) 2020: 11 quesiti (Cina).
+  Argomenti principali: Algebra, Geometria analitica, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmc-first-round_2020"></div>
 

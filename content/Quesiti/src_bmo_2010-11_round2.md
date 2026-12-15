@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 2010-11 — Round 2
 family: bmo
 year: '2011'
 level: BMO Round 2
+description: >-
+  British Mathematical Olympiad 2010-11 — Round 2: 4 quesiti (2011, BMO Round 2,
+  Regno Unito). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_2010-11_round2"></div>
 

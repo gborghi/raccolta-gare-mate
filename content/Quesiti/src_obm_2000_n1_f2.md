@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2000 — Nível 1 — Fase 2
 family: obm
 year: '2000'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2000 — Nível 1 — Fase 2: 6 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Logica, giochi, strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2000_n1_f2"></div>
 
@@ -91,7 +95,7 @@ level: OBM Nível 1
 >
 > Qual è la lunghezza del lato del quadrato $I$?
 
-![[src_obm_2000_n1_f2__Q02.png]]
+![[src_obm_2000_n1_f2__q02.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -109,7 +113,7 @@ level: OBM Nível 1
 > 
 > What is the side length of square $I$?
 
-![[src_obm_2000_n1_f2__Q02.png]]
+![[src_obm_2000_n1_f2__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]]
@@ -210,7 +214,7 @@ level: OBM Nível 1
 >
 > c) Quali numeri possono comparire nelle altre cinque posizioni (interne)?
 
-![[src_obm_2000_n1_f2__Q04.png]]
+![[src_obm_2000_n1_f2__q04.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
@@ -232,7 +236,7 @@ level: OBM Nível 1
 > 
 > c) Which numbers can appear in the other five (inner) positions?
 
-![[src_obm_2000_n1_f2__Q04.png]]
+![[src_obm_2000_n1_f2__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_estremalita|Extremal principle]]

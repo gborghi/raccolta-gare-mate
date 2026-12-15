@@ -5,6 +5,9 @@ competition: Kangourou 2009 squadre finale
 family: kangourou
 year: '2009'
 level: squadre
+description: >-
+  Kangourou 2009 squadre finale: 15 quesiti (Italia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2009_squadre_finale"></div>
 

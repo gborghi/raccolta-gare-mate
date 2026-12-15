@@ -5,6 +5,10 @@ competition: Giochi di Archimede 2006 - Gara Biennio
 family: archimede
 year: '2006'
 level: biennio
+description: >-
+  Giochi di Archimede 2006 - Gara Biennio: 20 quesiti (biennio, Italia).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2006_biennio"></div>
 

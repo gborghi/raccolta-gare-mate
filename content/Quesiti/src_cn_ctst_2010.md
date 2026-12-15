@@ -5,6 +5,9 @@ competition: China National Team Selection Test 2010
 family: ctst
 year: '2010'
 level: China National Team Selection Test
+description: >-
+  China National Team Selection Test 2010: 6 quesiti (Cina). Argomenti
+  principali: Combinatoria, Algebra, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_ctst_2010"></div>
 

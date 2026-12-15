@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2001 — Yosen (Preliminary)
 family: jmo
 year: '2001'
 level: JMO Yosen
+description: >-
+  Japan Mathematical Olympiad 2001 — Yosen (Preliminary): 12 quesiti (JMO Yosen,
+  Giappone). Argomenti principali: Combinatoria, Geometria piana, Aritmetica /
+  Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo11yq_yosen"></div>
 
@@ -50,7 +54,7 @@ level: JMO Yosen
 
 > Inside a rectangle of height $8$ and width $7$, five congruent squares are packed as shown in the figure below. Find the length of a side of one of the squares.
 
-![[src_jmo11yq_yosen__Q02.png]]
+![[src_jmo11yq_yosen__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -66,7 +70,7 @@ level: JMO Yosen
 
 > All'interno di un rettangolo di altezza $8$ e larghezza $7$, cinque quadrati congruenti sono disposti a pacchetto come mostrato nella figura sottostante. Determinare la lunghezza del lato di uno dei quadrati.
 
-![[src_jmo11yq_yosen__Q02.png]]
+![[src_jmo11yq_yosen__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -215,7 +219,7 @@ level: JMO Yosen
 > (iii) When the whole grid is divided into four parts by the bold lines as shown in the figure below (the four $2 \times 2$ blocks), each part contains $1, 2, 3, 4$ each exactly once.
 > How many such ways of writing in the digits are there?
 
-![[src_jmo11yq_yosen__Q07.png]]
+![[src_jmo11yq_yosen__q07.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -232,7 +236,7 @@ level: JMO Yosen
 
 > Crea una griglia di celle $4 \times 4$ e inserisci al suo interno le cifre da $1$ a $4$, quattro volte ciascuna (una cifra per cella), rispettando le seguenti tre condizioni: (i) in ogni riga, ciascuna $1, 2, 3, 4$ compare esattamente una volta; (ii) in ogni colonna, ciascuna $1, 2, 3, 4$ compare esattamente una volta; (iii) quando l'intera griglia viene suddivisa in quattro parti dalle linee in grassetto come mostrato nella figura sottostante (i quattro blocchi $2 \times 2$), ciascuna parte contiene ciascuna $1, 2, 3, 4$ esattamente una volta. Quante sono le modalità possibili per inserire le cifre in questo modo?
 
-![[src_jmo11yq_yosen__Q07.png]]
+![[src_jmo11yq_yosen__q07.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]

@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2012 — Nível 2 — Fase 1
 family: obm
 year: '2012'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2012 — Nível 2 — Fase 1: 25 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2012_n2_f1"></div>
 
@@ -206,7 +210,7 @@ level: OBM Nível 2
 >
 > A) 5 \quad B) 8 \quad C) 10 \quad D) 12 \quad E) 20
 
-![[src_obm_2012_n2_f1__Q04.png]]
+![[src_obm_2012_n2_f1__q04.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -225,7 +229,7 @@ level: OBM Nível 2
 > 
 > A) 5 \quad B) 8 \quad C) 10 \quad D) 12 \quad E) 20
 
-![[src_obm_2012_n2_f1__Q04.png]]
+![[src_obm_2012_n2_f1__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Lettura attenta]], [[skill_modellizzazione|Modellizzazione]]
@@ -322,7 +326,7 @@ level: OBM Nível 2
 >
 > A) $\dfrac{1}{8}$ \quad B) $\dfrac{1}{7}$ \quad C) $\dfrac{1}{6}$ \quad D) $\dfrac{1}{5}$ \quad E) $\dfrac{1}{4}$
 
-![[src_obm_2012_n2_f1__Q06.png]]
+![[src_obm_2012_n2_f1__q06.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -342,7 +346,7 @@ level: OBM Nível 2
 > 
 > A) $\dfrac{1}{8}$ \quad B) $\dfrac{1}{7}$ \quad C) $\dfrac{1}{6}$ \quad D) $\dfrac{1}{5}$ \quad E) $\dfrac{1}{4}$
 
-![[src_obm_2012_n2_f1__Q06.png]]
+![[src_obm_2012_n2_f1__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -561,7 +565,7 @@ level: OBM Nível 2
 >
 > A) 2 \quad B) 3 \quad C) 4 \quad D) 5 \quad E) 6
 
-![[src_obm_2012_n2_f1__Q10.png]]
+![[src_obm_2012_n2_f1__q10.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -581,7 +585,7 @@ level: OBM Nível 2
 > 
 > A) 2 \quad B) 3 \quad C) 4 \quad D) 5 \quad E) 6
 
-![[src_obm_2012_n2_f1__Q10.png]]
+![[src_obm_2012_n2_f1__q10.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -852,7 +856,7 @@ level: OBM Nível 2
 >
 > A) 4 \quad B) 6 \quad C) 9 \quad D) 11 \quad E) 16
 
-![[src_obm_2012_n2_f1__Q15.png]]
+![[src_obm_2012_n2_f1__q15.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -872,7 +876,7 @@ level: OBM Nível 2
 > 
 > A) 4 \quad B) 6 \quad C) 9 \quad D) 11 \quad E) 16
 
-![[src_obm_2012_n2_f1__Q15.png]]
+![[src_obm_2012_n2_f1__q15.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_coordinate|Coordinate]]
@@ -971,7 +975,7 @@ level: OBM Nível 2
 >
 > A) 1 \quad B) 3 \quad C) 4 \quad D) 7 \quad E) 12
 
-![[src_obm_2012_n2_f1__Q17.png]]
+![[src_obm_2012_n2_f1__q17.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -991,7 +995,7 @@ level: OBM Nível 2
 > 
 > A) 1 \quad B) 3 \quad C) 4 \quad D) 7 \quad E) 12
 
-![[src_obm_2012_n2_f1__Q17.png]]
+![[src_obm_2012_n2_f1__q17.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -1204,7 +1208,7 @@ level: OBM Nível 2
 >
 > A) $\dfrac{3}{2} + \sqrt{2}$ \quad B) $1 + 2\sqrt{2}$ \quad C) $5 + \dfrac{\sqrt{2}}{2}$ \quad D) $4$ \quad E) $\dfrac{2}{3} + \sqrt{2}$
 
-![[src_obm_2012_n2_f1__Q21.png]]
+![[src_obm_2012_n2_f1__q21.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1224,7 +1228,7 @@ level: OBM Nível 2
 > 
 > A) $\dfrac{3}{2} + \sqrt{2}$ \quad B) $1 + 2\sqrt{2}$ \quad C) $5 + \dfrac{\sqrt{2}}{2}$ \quad D) $4$ \quad E) $\dfrac{2}{3} + \sqrt{2}$
 
-![[src_obm_2012_n2_f1__Q21.png]]
+![[src_obm_2012_n2_f1__q21.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Using symmetry]]
@@ -1379,7 +1383,7 @@ level: OBM Nível 2
 >
 > A) 110 \quad B) 120 \quad C) 130 \quad D) 140 \quad E) 160
 
-![[src_obm_2012_n2_f1__Q24.png]]
+![[src_obm_2012_n2_f1__q24.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1399,7 +1403,7 @@ level: OBM Nível 2
 > 
 > A) 110 \quad B) 120 \quad C) 130 \quad D) 140 \quad E) 160
 
-![[src_obm_2012_n2_f1__Q24.png]]
+![[src_obm_2012_n2_f1__q24.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]

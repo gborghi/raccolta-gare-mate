@@ -5,6 +5,10 @@ competition: IMO 2008 (XLIX International Mathematical Olympiad)
 family: imo
 year: '2008'
 level: IMO
+description: >-
+  IMO 2008 (XLIX International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_2008"></div>
 

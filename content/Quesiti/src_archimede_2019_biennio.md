@@ -5,6 +5,9 @@ competition: Giochi di Archimede 2019 - Biennio (T1)
 family: archimede
 year: '2019'
 level: biennio
+description: >-
+  Giochi di Archimede 2019 - Biennio (T1): 16 quesiti (biennio, Italia).
+  Argomenti principali: Geometria piana, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2019_biennio"></div>
 

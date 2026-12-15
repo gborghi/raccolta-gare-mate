@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2015 — Nível 1 — Fase 3
 family: obm
 year: '2015'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2015 — Nível 1 — Fase 3: 5 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2015_n1_f3"></div>
 
@@ -45,7 +49,7 @@ level: OBM Nível 1
 >
 > c) Esiste un cubo il cui scheletro, una volta costruito, richiede un numero di cubi pari al numero di cubi necessari per riempire gli spazi vuoti di tale scheletro. Se Zuleica vuole costruire lo scheletro di questo cubo, quanti cubi dovrà utilizzare?
 
-![[src_obm_2015_n1_f3__Q01.png]]
+![[src_obm_2015_n1_f3__q01.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]]
@@ -67,7 +71,7 @@ level: OBM Nível 1
 > 
 > c) There exists a cube whose skeleton, once built, requires a number of cubes equal to the number of cubes needed to fill the empty spaces of that skeleton. If Zuleica wants to build the skeleton of this cube, how many cubes will she need to use?
 
-![[src_obm_2015_n1_f3__Q01.png]]
+![[src_obm_2015_n1_f3__q01.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Solid geometry]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -112,7 +116,7 @@ level: OBM Nível 1
 >
 > c) In quanti modi diversi può verificarsi la situazione descritta in (b) (ossia, in quanti modi si possono dividere le $6$ carte pescate in tre coppie, tutte con la stessa somma)?
 
-![[src_obm_2015_n1_f3__Q02.png]]
+![[src_obm_2015_n1_f3__q02.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
@@ -134,7 +138,7 @@ level: OBM Nível 1
 > 
 > c) In how many different ways can the situation described in (b) occur (i.e., in how many ways can the $6$ drawn cards be divided into three pairs all having the same sum)?
 
-![[src_obm_2015_n1_f3__Q02.png]]
+![[src_obm_2015_n1_f3__q02.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -177,7 +181,7 @@ level: OBM Nível 1
 >
 > b) Qual è il valore di $\ell$?
 
-![[src_obm_2015_n1_f3__Q03.png]]
+![[src_obm_2015_n1_f3__q03.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_backward|Backward]]
@@ -197,7 +201,7 @@ level: OBM Nível 1
 > 
 > b) What is the value of $\ell$?
 
-![[src_obm_2015_n1_f3__Q03.png]]
+![[src_obm_2015_n1_f3__q03.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_backward|Backward]]
@@ -307,7 +311,7 @@ level: OBM Nível 1
 >
 > c) Nella figura sottostante, ci sono i quadrati $ABCD$, $EFGH$, $CHIJ$, $LDJM$ e $JGON$. Si sa che $AB = 5$ cm, $BI = 5$ cm, $IE = 5$ cm e $EF = 12$ cm. Qual è l'area del triangolo $MNJ$?
 
-![[src_obm_2015_n1_f3__Q05.png]]
+![[src_obm_2015_n1_f3__q05.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -327,7 +331,7 @@ level: OBM Nível 1
 > 
 > c) In the figure below, there are squares $ABCD$, $EFGH$, $CHIJ$, $LDJM$, and $JGON$. It is known that $AB = 5$ cm, $BI = 5$ cm, $IE = 5$ cm, and $EF = 12$ cm. What is the area of triangle $MNJ$?
 
-![[src_obm_2015_n1_f3__Q05.png]]
+![[src_obm_2015_n1_f3__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_casework|Casework]], [[method_simmetria|Using symmetry]]

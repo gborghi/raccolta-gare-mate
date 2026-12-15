@@ -5,6 +5,10 @@ competition: Olimpiadi Italiane di Matematica 2026 - Finale Cesenatico
 family: archimede
 year: '2026'
 level: nazionale
+description: >-
+  Olimpiadi Italiane di Matematica 2026 - Finale Cesenatico: 6 quesiti
+  (nazionale). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2026_nazionale"></div>
 

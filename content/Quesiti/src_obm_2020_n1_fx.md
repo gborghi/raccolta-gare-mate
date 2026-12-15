@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2020 — Nível 1 — Fase x
 family: obm
 year: '2020'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2020 — Nível 1 — Fase x: 5 quesiti (OBM
+  Nível 1). Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2020_n1_fx"></div>
 
@@ -48,7 +52,7 @@ level: OBM Nível 1
 >
 > c) Qual è l'area del rettangolo giallo?
 
-![[src_obm_2020_n1_fx__Q01.png]]
+![[src_obm_2020_n1_fx__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]]
@@ -71,7 +75,7 @@ level: OBM Nível 1
 > 
 > c) What is the area of the yellow rectangle?
 
-![[src_obm_2020_n1_fx__Q01.png]]
+![[src_obm_2020_n1_fx__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]]
@@ -119,7 +123,7 @@ level: OBM Nível 1
 >
 > b) Considerando il dado quando raggiunge la cella centrale $H$, cioè dallo stesso punto di vista della Figura 2, quali sono i numeri sulle altre due facce visibili? Giustifica la tua risposta.
 
-![[src_obm_2020_n1_fx__Q02.png]]
+![[src_obm_2020_n1_fx__q02.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]], [[topic_logica|Logica]]
@@ -141,7 +145,7 @@ level: OBM Nível 1
 > 
 > b) Considering the die when it reaches the central cell $H$, that is, from the same viewpoint as Figure 2, what are the numbers on the other two visible faces? Justify your answer.
 
-![[src_obm_2020_n1_fx__Q02.png]]
+![[src_obm_2020_n1_fx__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]], [[topic_logica|Logica]]
 **Metodo:** [[method_invarianti|Invarianti]], [[method_casework|Casework]]
@@ -327,7 +331,7 @@ level: OBM Nível 1
 >
 > d) Disegna uno schizzo di un poligono semplice con $21$ lati e $10$ rette tali che queste rette non passino per alcun vertice e che i numeri dei lati intersecati da tali rette siano tutti distinti.
 
-![[src_obm_2020_n1_fx__Q05.png]]
+![[src_obm_2020_n1_fx__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_invarianti|Invarianti]], [[method_doppio_conteggio|Doppio conteggio]], [[method_casework|Casework]]
@@ -351,7 +355,7 @@ level: OBM Nível 1
 > 
 > d) Make a sketch of a simple polygon with $21$ sides and $10$ lines such that these lines do not pass through any vertex and the numbers of sides cut by these lines are all distinct.
 
-![[src_obm_2020_n1_fx__Q05.png]]
+![[src_obm_2020_n1_fx__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_invarianti|Invarianti]], [[method_doppio_conteggio|Doppio conteggio]], [[method_casework|Casework]]

@@ -5,6 +5,9 @@ competition: Indian National Mathematical Olympiad 1991
 family: inmo
 year: '1991'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 1991: 10 quesiti (INMO). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_1991"></div>
 

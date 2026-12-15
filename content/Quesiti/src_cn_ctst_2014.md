@@ -5,6 +5,9 @@ competition: China National Team Selection Test 2014
 family: ctst
 year: '2014'
 level: China National Team Selection Test
+description: >-
+  China National Team Selection Test 2014: 6 quesiti (Cina). Argomenti
+  principali: Combinatoria, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_ctst_2014"></div>
 
@@ -19,7 +22,7 @@ level: China National Team Selection Test
 
 > Let $O$ be the circumcenter of $\triangle ABC$ and $H_1$ be the projection of $A$ onto $BC$. The extension of $AO$ intersects the circumcircle of $\triangle BOC$ at $A'$. The projections of $A'$ onto $AB$ and $AC$ are $D$ and $E$, respectively. Let $O_1$ be the circumcenter of $\triangle DH_1E$. Define $H_2$, $O_2$, $H_3$ and $O_3$ similarly. Prove that $H_1$, $H_2$, $H_3$ and $O_1$, $O_2$, $O_3$ are concurrent.
 
-![[src_cn_ctst_b11_w166__Q01.png]]
+![[src_cn_ctst_b11_w166__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -35,7 +38,7 @@ level: China National Team Selection Test
 
 > Sia $O$ il circocentro di $\triangle ABC$ e sia $H_1$ la proiezione di $A$ su $BC$. Il prolungamento di $AO$ interseca la circonferenza circoscritta a $\triangle BOC$ in $A'$. Le proiezioni di $A'$ su $AB$ e su $AC$ sono rispettivamente $D$ e $E$. Sia $O_1$ il circocentro di $\triangle DH_1E$. Definisci $H_2$, $O_2$, $H_3$ e $O_3$ in modo analogo. Dimostrare che $H_1$, $H_2$, $H_3$ e $O_1$, $O_2$, $O_3$ sono concorrenti.
 
-![[src_cn_ctst_b11_w166__Q01.png]]
+![[src_cn_ctst_b11_w166__q01.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]

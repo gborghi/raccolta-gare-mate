@@ -5,6 +5,10 @@ competition: Kangourou 2007 Benjamin (marzo)
 family: kangourou
 year: '2007'
 level: kangourou
+description: >-
+  Kangourou 2007 Benjamin (marzo): 30 quesiti (kangourou, Italia). Argomenti
+  principali: Geometria piana, Aritmetica / Teoria dei Numeri, Logica, giochi,
+  strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2007_benjamin_marzo"></div>
 

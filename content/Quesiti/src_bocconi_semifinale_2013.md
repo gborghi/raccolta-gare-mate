@@ -5,6 +5,10 @@ competition: Semifinale Campionati Internazionali di Giochi Matematici 2013
 family: bocconi
 year: '2013'
 level: Semifinale Campionati Internazionali di Giochi Matematici
+description: >-
+  Semifinale Campionati Internazionali di Giochi Matematici 2013: 16 quesiti
+  (Italia). Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_semifinale_2013"></div>
 
@@ -58,7 +62,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > 
 > I gettoni mostrano i numeri 1, 2, 3, 4, 5.
 
-![[src_bocconi_semifinale_2013__Q02.png]]
+![[src_bocconi_semifinale_2013__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_colorazione|Colorazione / parita]]
@@ -79,7 +83,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 >
 > The tokens show the numbers 1, 2, 3, 4, 5.
 
-![[src_bocconi_semifinale_2013__Q02.png]]
+![[src_bocconi_semifinale_2013__q02.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_aritmetica|Arithmetic / Number theory]]
@@ -174,7 +178,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > 
 > I tetramini in figura sono etichettati A, B, C, D, E.
 
-![[src_bocconi_semifinale_2013__Q05.png]]
+![[src_bocconi_semifinale_2013__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_colorazione|Colorazione]]
@@ -195,7 +199,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 >
 > The tetrominoes in the figure are labeled A, B, C, D, E.
 
-![[src_bocconi_semifinale_2013__Q05.png]]
+![[src_bocconi_semifinale_2013__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casework|Case analysis]], [[method_colorazione|Colouring / parity]]
@@ -217,7 +221,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > 
 > La configurazione di sinistra mostra le lettere A-I-L-A-T-I e quella di destra mostra I-T-A-L-I-A, ciascuna in una casella di una griglia orizzontale.
 
-![[src_bocconi_semifinale_2013__Q06.png]]
+![[src_bocconi_semifinale_2013__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_invarianti|Invarianti]], [[method_backward|Backward]]
@@ -238,7 +242,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 >
 > The left configuration shows the letters A-I-L-A-T-I, and the right configuration shows I-T-A-L-I-A, each letter in a cell of a horizontal grid.
 
-![[src_bocconi_semifinale_2013__Q06.png]]
+![[src_bocconi_semifinale_2013__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_logica|Logic, games, strategies]]
 **Metodo:** [[method_invarianti|Invariants / monovariants]], [[method_backward|Working backwards]]
@@ -327,7 +331,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > 
 > (In figura si vede una stella a 6 punte con un nodo centrale e nodi alle punte, dove ogni linea passante per il centro contiene 3 numeri.)
 
-![[src_bocconi_semifinale_2013__Q09.png]]
+![[src_bocconi_semifinale_2013__q09.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Simmetria]], [[method_doppio_conteggio|Doppio conteggio]]
@@ -348,7 +352,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 >
 > (In the figure, a six-pointed star is shown, with a central node and nodes at the points; each line passing through the center contains 3 numbers.)
 
-![[src_bocconi_semifinale_2013__Q09.png]]
+![[src_bocconi_semifinale_2013__q09.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]
@@ -405,7 +409,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > 
 > Trovate le misure degli angoli del piccolo triangolo grigio.
 
-![[src_bocconi_semifinale_2013__Q11.png]]
+![[src_bocconi_semifinale_2013__q11.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -424,7 +428,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 >
 > Find the measures of the angles of the small grey triangle.
 
-![[src_bocconi_semifinale_2013__Q11.png]]
+![[src_bocconi_semifinale_2013__q11.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -478,7 +482,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > 
 > (In figura si vede un grafo con nodi collegati da segmenti, dove ogni tripletta allineata deve sommare a 24.)
 
-![[src_bocconi_semifinale_2013__Q13.png]]
+![[src_bocconi_semifinale_2013__q13.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Simmetria]], [[method_doppio_conteggio|Doppio conteggio]]
@@ -497,7 +501,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 >
 > (In the figure, a graph is shown with nodes connected by line segments, where each aligned triple must sum to 24.)
 
-![[src_bocconi_semifinale_2013__Q13.png]]
+![[src_bocconi_semifinale_2013__q13.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]
@@ -594,7 +598,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > 
 > Trovate il rapporto tra l'area della stella bianca e l'area della stella grigia.
 
-![[src_bocconi_semifinale_2013__Q16.png]]
+![[src_bocconi_semifinale_2013__q16.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_coordinate|Coordinate]]
@@ -613,7 +617,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 >
 > Find the ratio of the area of the white star to the area of the grey star.
 
-![[src_bocconi_semifinale_2013__Q16.png]]
+![[src_bocconi_semifinale_2013__q16.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_simmetria|Using symmetry]], [[method_coordinate|Coordinate method]]

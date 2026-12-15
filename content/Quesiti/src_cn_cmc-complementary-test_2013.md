@@ -5,6 +5,9 @@ competition: China Mathematical Competition (Complementary Test) 2013
 family: cmc-complementary-test
 year: '2013'
 level: China Mathematical Competition (Complementary Test)
+description: >-
+  China Mathematical Competition (Complementary Test) 2013: 4 quesiti (Cina).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmc-complementary-test_2013"></div>
 
@@ -20,7 +23,7 @@ level: China Mathematical Competition (Complementary Test)
 > (40 marks) As seen in Fig. 1.1, $AB$ is a chord of circle $\omega$, $P$ is a point on arc $AB$, and $E$, $F$ are 2 points on $AB$ satisfying $AE = EF = FB$. Connect $PE$, $PF$ and extend them to intersect with $\omega$ at $C$, $D$, respectively. Prove
 > $$EF \cdot CD = AC \cdot BD.$$
 
-![[src_cn_cmc-complementary-test_b11_w85__Q01.png]]
+![[src_cn_cmc-complementary-test_b11_w85__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometric techniques]]
@@ -37,7 +40,7 @@ level: China Mathematical Competition (Complementary Test)
 > (40 punti) Come si vede nella Fig. 1.1, $AB$ è una corda del cerchio $\omega$, $P$ è un punto sull'arco $AB$, e $E$, $F$ sono 2 punti su $AB$ tali che vale $AE = EF = FB$. Unisci $PE$, $PF$ e prolunga tali segmenti in modo che intersecchino $\omega$ rispettivamente in $C$, $D$. Dimostra
 > $$EF \cdot CD = AC \cdot BD.$$
 
-![[src_cn_cmc-complementary-test_b11_w85__Q01.png]]
+![[src_cn_cmc-complementary-test_b11_w85__q01.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]

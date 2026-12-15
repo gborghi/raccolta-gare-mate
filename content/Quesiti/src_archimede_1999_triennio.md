@@ -5,6 +5,9 @@ competition: Giochi di Archimede 1999 - Triennio
 family: archimede
 year: '1999'
 level: triennio
+description: >-
+  Giochi di Archimede 1999 - Triennio: 17 quesiti (triennio, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_1999_triennio"></div>
 

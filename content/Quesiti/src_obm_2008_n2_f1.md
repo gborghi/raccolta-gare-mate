@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2008 — Nível 2 — Fase 1
 family: obm
 year: '2008'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2008 — Nível 2 — Fase 1: 25 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2008_n2_f1"></div>
 
@@ -37,7 +41,7 @@ level: OBM Nível 2
 >
 > (A) $\dfrac{3}{5}$ \quad (B) $\dfrac{4}{5}$ \quad (C) $1$ \quad (D) $\dfrac{5}{4}$ \quad (E) $\dfrac{5}{3}$
 
-![[src_obm_2008_n2_f1__Q01.png]]
+![[src_obm_2008_n2_f1__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
@@ -54,7 +58,7 @@ level: OBM Nível 2
 > 
 > (A) $\dfrac{3}{5}$ \quad (B) $\dfrac{4}{5}$ \quad (C) $1$ \quad (D) $\dfrac{5}{4}$ \quad (E) $\dfrac{5}{3}$
 
-![[src_obm_2008_n2_f1__Q01.png]]
+![[src_obm_2008_n2_f1__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
@@ -340,7 +344,7 @@ level: OBM Nível 2
 > Quanti quadrati hanno come vertici i punti della griglia a puntini mostrata accanto?
 > (A) $6$ \quad (B) $7$ \quad (C) $8$ \quad (D) $9$ \quad (E) $10$
 
-![[src_obm_2008_n2_f1__Q07.png]]
+![[src_obm_2008_n2_f1__q07.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
@@ -357,7 +361,7 @@ level: OBM Nível 2
 > How many squares have as vertices the points of the dotted grid (reticulado) shown beside?
 > (A) $6$ \quad (B) $7$ \quad (C) $8$ \quad (D) $9$ \quad (E) $10$
 
-![[src_obm_2008_n2_f1__Q07.png]]
+![[src_obm_2008_n2_f1__q07.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -975,7 +979,7 @@ level: OBM Nível 2
 > Soninha ha molti cartoncini, tutti con lo stesso disegno su una faccia. Userà cinque colori diversi (verde, giallo, blu, rosso e arancione) per colorare ciascuna delle cinque parti del disegno, ogni parte con un colore diverso, in modo che non ci siano due cartoncini colorati allo stesso modo. Nella figura, per esempio, i cartoncini sono uguali, perché uno si può ruotare fino a ottenere l'altro. Quanti cartoncini diversi riuscirà a produrre Soninha?
 > (A) $16$ $\quad$ (B) $25$ $\quad$ (C) $30$ $\quad$ (D) $60$ $\quad$ (E) $120$
 
-![[src_obm_2008_n2_f1__Q19.png]]
+![[src_obm_2008_n2_f1__q19.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]]
@@ -992,7 +996,7 @@ level: OBM Nível 2
 > Soninha has many cards, all with the same design on one face. She will use five different colours (green, yellow, blue, red and orange) to paint each of the five parts of the design, each part a different colour, so that no two cards are painted the same way. In the figure below, for example, the cards are the same, because one of them can be rotated to obtain the other. How many different cards can Soninha produce?
 > (A) $16$ $\quad$ (B) $25$ $\quad$ (C) $30$ $\quad$ (D) $60$ $\quad$ (E) $120$
 
-![[src_obm_2008_n2_f1__Q19.png]]
+![[src_obm_2008_n2_f1__q19.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -1120,7 +1124,7 @@ level: OBM Nível 2
 > Nella figura sottostante, i punti $A$, $B$, $C$ sono allineati, così come i punti $D$, $E$, $F$. Le due rette $ABC$ e $DEF$ sono parallele. Indicando con $A_1$, $A_2$ e $A_3$ le aree delle regioni evidenziate nella figura, possiamo affermare che:
 > (A) $A_3=2A_1=2A_2$ \quad (B) $A_2=A_3-A_1$ \quad (C) $A_3=A_2+A_3$ \quad (D) $A_3=A_1+A_2$ \quad (E) $A_2^{2}=A_1\cdot A_3$
 
-![[src_obm_2008_n2_f1__Q22.png]]
+![[src_obm_2008_n2_f1__q22.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
@@ -1136,7 +1140,7 @@ level: OBM Nível 2
 > In the figure below the points $A$, $B$, $C$ are collinear, as are the points $D$, $E$, $F$. The two lines $ABC$ and $DEF$ are parallel. Letting $A_1$, $A_2$ and $A_3$ be the areas of the highlighted regions in the figure, we may state that:
 > (A) $A_3=2A_1=2A_2$ \quad (B) $A_2=A_3-A_1$ \quad (C) $A_3=A_2+A_3$ \quad (D) $A_3=A_1+A_2$ \quad (E) $A_2^{2}=A_1\cdot A_3$
 
-![[src_obm_2008_n2_f1__Q22.png]]
+![[src_obm_2008_n2_f1__q22.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
@@ -1188,7 +1192,7 @@ level: OBM Nível 2
 > \textit{Osservazione:} Nel gruppo, ogni squadra affronta le altre una volta; una vittoria vale $3$ punti, un pareggio vale $1$ punto per ciascuna, mentre la sconfitta non porta alcun punto; oppure, in caso di pareggio, ogni squadra ottiene $1$ punti.
 > (A) $1\times 0$ \quad (B) $2\times 1$ \quad (C) $2\times 0$ \quad (D) $0\times 0$ \quad (E) Non è possibile saperlo.
 
-![[src_obm_2008_n2_f1__Q23.png]]
+![[src_obm_2008_n2_f1__q23.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
@@ -1211,7 +1215,7 @@ level: OBM Nível 2
 > \textit{Observation:} In the group, each team plays the others once; a victory gives $3$ points, a tie gives $1$ point to each, and the loser gains nothing; or, if there is a tie, each team gains $1$ point.
 > (A) $1\times 0$ \quad (B) $2\times 1$ \quad (C) $2\times 0$ \quad (D) $0\times 0$ \quad (E) It is not possible to know.
 
-![[src_obm_2008_n2_f1__Q23.png]]
+![[src_obm_2008_n2_f1__q23.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]]
@@ -1251,7 +1255,7 @@ level: OBM Nível 2
 > Qui sotto abbiamo un quadrato magico moltiplicativo, cioè il prodotto dei numeri in ogni riga, colonna e diagonale è lo stesso. $\overline{ABCD}$ è un numero di quattro cifre, ogni lettera rappresenta un numero di una cifra, e $\overline{AC}$ rappresenta il numero di due cifre le cui cifre sono $A$ e $C$. Alcune caselle del quadrato contengono i valori assegnati $4$, $\overline{AC}$, $C$ e $24$. La somma $A+B+C+D$ è:
 > (A) $17$ \quad (B) $18$ \quad (C) $19$ \quad (D) $20$ \quad (E) $21$
 
-![[src_obm_2008_n2_f1__Q24.png]]
+![[src_obm_2008_n2_f1__q24.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
@@ -1268,7 +1272,7 @@ level: OBM Nível 2
 > Below we have a multiplicative magic square, that is, the product of the numbers in each line, column and diagonal is the same. $\overline{ABCD}$ is a four-digit number, each letter representing a one-digit number, and $\overline{AC}$ represents the two-digit number whose digits are $A$ and $C$. Some cells of the square contain the given entries $4$, $\overline{AC}$, $C$ and $24$. The sum $A+B+C+D$ is:
 > (A) $17$ \quad (B) $18$ \quad (C) $19$ \quad (D) $20$ \quad (E) $21$
 
-![[src_obm_2008_n2_f1__Q24.png]]
+![[src_obm_2008_n2_f1__q24.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_fattorizzazione|Fattorizzazione]]

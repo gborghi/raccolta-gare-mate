@@ -5,6 +5,9 @@ competition: Coupe Animath Automne 2015
 family: coupe_animath
 year: '2015'
 level: Coupe Animath Automne
+description: >-
+  Coupe Animath Automne 2015: 8 quesiti (Francia). Argomenti principali:
+  Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_canimath_2015_automne"></div>
 
@@ -132,7 +135,7 @@ level: Coupe Animath Automne
 > 
 > **Nota.** Si può usare il teorema di Pitagora, che afferma come segue. Se $XYZ$ è un triangolo rettangolo a $X$, allora $XY^2 + XZ^2 = YZ^2$.
 
-![[src_canimath_2015_automne__Q03.png]]
+![[src_canimath_2015_automne__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]]
@@ -151,7 +154,7 @@ level: Coupe Animath Automne
 > 
 > **Note.** One may use the Pythagorean theorem, which states as follows. If $XYZ$ is a right triangle at $X$, then $XY^2 + XZ^2 = YZ^2$.
 
-![[src_canimath_2015_automne__Q03.png]]
+![[src_canimath_2015_automne__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -332,7 +335,7 @@ level: Coupe Animath Automne
 *Ogni lato di un quadrato unitario è diviso in tre parti uguali; le rette tracciate dai punti di divisione formano un poligono grigio: determinarne l'area.*
 > Ogni lato di un quadrato unitario è diviso in segmenti uguali $3$. Si tratti la figura di seguito da questa partizione. Qual è l'area del poligono grigio? Giustifica la tua risposta.
 
-![[src_canimath_2015_automne__Q07.png]]
+![[src_canimath_2015_automne__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]]
@@ -347,7 +350,7 @@ level: Coupe Animath Automne
 
 > Each side of a unit square is divided into $3$ equal segments. One draws the figure below from this partition. What is the area of the grey polygon? Justify your answer.
 
-![[src_canimath_2015_automne__Q07.png]]
+![[src_canimath_2015_automne__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]

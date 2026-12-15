@@ -5,6 +5,9 @@ competition: IMO 2015 papers
 family: imo
 year: '2015'
 level: IMO
+description: >-
+  IMO 2015 papers: 6 quesiti (Italia). Argomenti principali: Geometria piana,
+  Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_2015"></div>
 

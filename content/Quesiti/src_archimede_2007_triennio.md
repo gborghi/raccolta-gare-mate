@@ -5,6 +5,9 @@ competition: Giochi di Archimede 2007 - Gara Triennio
 family: archimede
 year: '2007'
 level: triennio
+description: >-
+  Giochi di Archimede 2007 - Gara Triennio: 15 quesiti (triennio, Italia).
+  Argomenti principali: Algebra, Combinatoria, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2007_triennio"></div>
 

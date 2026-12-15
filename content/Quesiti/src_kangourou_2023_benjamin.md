@@ -5,6 +5,10 @@ competition: Kangourou 2023 Benjamin — Gara 16 marzo
 family: kangourou
 year: '2023'
 level: kangourou
+description: >-
+  Kangourou 2023 Benjamin — Gara 16 marzo: 30 quesiti (kangourou, Italia).
+  Argomenti principali: Logica, giochi, strategie, Geometria piana, Aritmetica /
+  Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2023_benjamin"></div>
 

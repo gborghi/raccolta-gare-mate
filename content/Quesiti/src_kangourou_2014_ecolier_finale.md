@@ -5,6 +5,10 @@ competition: Kangourou 2014 finale Ecolier
 family: kangourou
 year: '2014'
 level: kangourou
+description: >-
+  Kangourou 2014 finale Ecolier: 6 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Logica, giochi,
+  strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2014_ecolier_finale"></div>
 

@@ -5,6 +5,9 @@ competition: Kangourou 2000 - 3 maggio (individuale)
 family: kangourou
 year: '2000'
 level: kangourou
+description: >-
+  Kangourou 2000 - 3 maggio (individuale): 30 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2000_studenti"></div>
 

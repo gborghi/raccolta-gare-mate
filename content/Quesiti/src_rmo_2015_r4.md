@@ -5,6 +5,10 @@ competition: Regional Mathematical Olympiad 2015 — Region 4
 family: rmo
 year: '2015'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2015 — Region 4: 6 quesiti (RMO, India).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2015_r4"></div>
 
@@ -19,7 +23,7 @@ level: RMO
 
 > Let $ABC$ be a triangle. Let $B'$ denote the reflection of $B$ in the internal angle bisector $\ell$ of $\angle A$. Show that the circumcentre of the triangle $CB'I$ lies on the line $\ell$, where $I$ is the incentre of $ABC$.
 
-![[src_rmo_2015_r4__Q01.png]]
+![[src_rmo_2015_r4__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -35,7 +39,7 @@ level: RMO
 
 > Sia $ABC$ un triangolo. Sia $B'$ la riflessione di $B$ rispetto alla bisettrice interna $\ell$ di $\angle A$. Dimostrare che il circocentro del triangolo $CB'I$ giace sulla retta $\ell$, dove $I$ è l'incentro di $ABC$.
 
-![[src_rmo_2015_r4__Q01.png]]
+![[src_rmo_2015_r4__q01.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -148,7 +152,7 @@ level: RMO
 
 > Two circles $\Gamma$ and $\Sigma$ intersect at two distinct points $A$ and $B$. A line through $B$ intersects $\Gamma$ again at $C$ and $\Sigma$ again at $D$, respectively. Suppose that $CA = CD$. Show that the centre of $\Sigma$ lies on $\Gamma$.
 
-![[src_rmo_2015_r4__Q05.png]]
+![[src_rmo_2015_r4__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -164,7 +168,7 @@ level: RMO
 
 > Due circonferenze $\Gamma$ e $\Sigma$ si intersecano in due punti distinti $A$ e $B$. Una retta passante per $B$ interseca nuovamente $\Gamma$ in $C$ e interseca nuovamente $\Sigma$ in $D$, rispettivamente. Si supponga che $CA = CD$. Dimostrare che il centro di $\Sigma$ giace su $\Gamma$.
 
-![[src_rmo_2015_r4__Q05.png]]
+![[src_rmo_2015_r4__q05.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]

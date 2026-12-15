@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2005 — Nível 2 — Fase 2
 family: obm
 year: '2005'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2005 — Nível 2 — Fase 2: 9 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2005_n2_f2"></div>
 
@@ -82,7 +86,7 @@ level: OBM Nível 2
 
 > Quattro pezzi uguali, ciascuno a forma di triangolo, sono stati disposti in due modi diversi, come mostrato nelle figure sottostanti. I quadrati $ABCD$ e $EFGH$ hanno lati rispettivamente uguali a $3\,\text{cm}$ e $9\,\text{cm}$. Determinare la lunghezza del lato del quadrato $IJKL$.
 
-![[src_obm_2005_n2_f2__Q02.png]]
+![[src_obm_2005_n2_f2__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -98,7 +102,7 @@ level: OBM Nível 2
 
 > Four equal pieces, each in the shape of a triangle, were arranged in two different ways, as shown in the figures below. The squares $ABCD$ and $EFGH$ have sides equal to $3\,\text{cm}$ and $9\,\text{cm}$, respectively. Determine the side length of square $IJKL$.
 
-![[src_obm_2005_n2_f2__Q02.png]]
+![[src_obm_2005_n2_f2__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -133,7 +137,7 @@ level: OBM Nível 2
 >
 > (La figura mostra la disposizione delle scale: la colonna $1$ ha $1$ quadrati, la colonna $2$ ha $2$ quadrati, la colonna $3$ ha $3$ quadrati, e così via; all'interno di ciascuna colonna i quadrati sono numerati $1, 2, 3, \ldots$ dall'alto verso il basso, e le colonne sono ordinate da sinistra a destra.)
 
-![[src_obm_2005_n2_f2__Q03.png]]
+![[src_obm_2005_n2_f2__q03.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_ricorsione|Ricorsione]]
@@ -151,7 +155,7 @@ level: OBM Nível 2
 > 
 > (The figure shows the staircase arrangement: column $1$ has $1$ square, column $2$ has $2$ squares, column $3$ has $3$ squares, and so on, with the squares numbered $1, 2, 3, \ldots$ from top to bottom within each column and columns ordered left to right.)
 
-![[src_obm_2005_n2_f2__Q03.png]]
+![[src_obm_2005_n2_f2__q03.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_ricorsione|Ricorsione]]
@@ -190,7 +194,7 @@ level: OBM Nível 2
 
 > Un terreno di forma quadrilatera è stato suddiviso in quattro lotti più piccoli da due rette che congiungono i punti medi dei lati opposti. Le aree di tre dei quattro lotti sono indicate nella mappa sottostante (in metri quadrati): $200$, $210$ e $250$. Qual è l'area del quarto lotto (rappresentato dalla regione scura nella mappa)?
 
-![[src_obm_2005_n2_f2__Q04.png]]
+![[src_obm_2005_n2_f2__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -206,7 +210,7 @@ level: OBM Nível 2
 
 > A quadrilateral plot of land was divided into four smaller lots by two straight lines connecting the midpoints of opposite sides. The areas of three of the four lots are indicated in the map below (in square meters): $200$, $210$, and $250$. What is the area of the fourth lot (represented by the dark region on the map)?
 
-![[src_obm_2005_n2_f2__Q04.png]]
+![[src_obm_2005_n2_f2__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -338,7 +342,7 @@ level: OBM Nível 2
 
 > Da un pezzo di cartone quadrato si taglia un triangolo rettangolo. La somma delle lunghezze dei due cateti del triangolo tagliato è uguale alla lunghezza del lato del quadrato. Determinare il valore della somma degli angoli $\alpha + \beta$ indicati nella figura, dove il triangolo ha un angolo $27^\circ$ e $\alpha$, $\beta$ sono gli angoli formati tra i lati del triangolo e i lati del cartone rimanente.
 
-![[src_obm_2005_n2_f2__Q07.png]]
+![[src_obm_2005_n2_f2__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -354,7 +358,7 @@ level: OBM Nível 2
 
 > A right triangle is cut from a square piece of cardboard. The sum of the lengths of the two legs of the cut triangle equals the side length of the square. Find the value of the sum of the angles $\alpha + \beta$ marked in the figure, where the triangle has a $27^\circ$ angle and $\alpha$, $\beta$ are angles formed between the sides of the triangle and the sides of the remaining cardboard.
 
-![[src_obm_2005_n2_f2__Q07.png]]
+![[src_obm_2005_n2_f2__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -448,7 +452,7 @@ level: OBM Nível 2
 >
 > (b) Spiega perché non è possibile fare lo stesso con tutti i pezzi $10$ formati utilizzando soltanto i numeri $1$, $2$, $3$ e $4$.
 
-![[src_obm_2005_n2_f2__Q09.png]]
+![[src_obm_2005_n2_f2__q09.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_grafi|Grafi]], [[method_casework|Casework]], [[method_invarianti|Invarianti]]
@@ -468,7 +472,7 @@ level: OBM Nível 2
 > 
 > (b) Explain why it is not possible to do the same with all $10$ pieces formed using only the numbers $1$, $2$, $3$, and $4$.
 
-![[src_obm_2005_n2_f2__Q09.png]]
+![[src_obm_2005_n2_f2__q09.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_grafi|Grafi]], [[method_casework|Casework]], [[method_invarianti|Invarianti]]

@@ -4,6 +4,9 @@ tipo: skill
 concept_id: skill_casework_accurato
 tags:
   - graph/skill
+description: >-
+  Abilità: Casework accurato. 1.397 quesiti che richiedono questa abilità.
+  Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/skill_casework_accurato.webp" alt="" loading="lazy">
 

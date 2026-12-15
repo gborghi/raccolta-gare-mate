@@ -5,6 +5,9 @@ competition: Gara a Squadre 2018 - Semifinale A
 family: archimede
 year: '2018'
 level: squadre
+description: >-
+  Gara a Squadre 2018 - Semifinale A: 16 quesiti (squadre, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_squadre_2018_semifinalea"></div>
 

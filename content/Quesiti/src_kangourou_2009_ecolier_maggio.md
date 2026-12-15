@@ -5,6 +5,10 @@ competition: Kangourou 2009 - Ecolier finale nazionale (Mirabilandia)
 family: kangourou
 year: '2009'
 level: kangourou
+description: >-
+  Kangourou 2009 - Ecolier finale nazionale (Mirabilandia): 6 quesiti
+  (kangourou, Italia). Argomenti principali: Combinatoria, Aritmetica / Teoria
+  dei Numeri, Logica, giochi, strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2009_ecolier_maggio"></div>
 
@@ -49,7 +53,7 @@ level: kangourou
 
 *Minimo numero di carte rimaste levandone due*
 
-![[src_kangourou_2009_ecolier_maggio__probE2.png]]
+![[src_kangourou_2009_ecolier_maggio__probe2.png]]
 
 ```tikz
 \begin{document}
@@ -97,7 +101,7 @@ level: kangourou
 
 *Minimum number of cards left after removing two*
 
-![[src_kangourou_2009_ecolier_maggio__probE2.png]]
+![[src_kangourou_2009_ecolier_maggio__probe2.png]]
 
 ```tikz
 \begin{document}
@@ -147,7 +151,7 @@ level: kangourou
 
 *Quanti modi di sistemare 4 monete su scacchiera 4x4*
 
-![[src_kangourou_2009_ecolier_maggio__probE3.png]]
+![[src_kangourou_2009_ecolier_maggio__probe3.png]]
 
 ```tikz
 \begin{document}
@@ -186,7 +190,7 @@ level: kangourou
 
 *How many ways are there to arrange 4 coins on a 4x4 chessboard?*
 
-![[src_kangourou_2009_ecolier_maggio__probE3.png]]
+![[src_kangourou_2009_ecolier_maggio__probe3.png]]
 
 ```tikz
 \begin{document}

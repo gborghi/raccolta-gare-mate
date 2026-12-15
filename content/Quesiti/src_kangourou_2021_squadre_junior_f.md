@@ -5,6 +5,9 @@ competition: Kangourou Coppa Squadre Junior 2021 Finale
 family: kangourou
 year: '2021'
 level: squadre
+description: >-
+  Kangourou Coppa Squadre Junior 2021 Finale: 15 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2021_squadre_junior_f"></div>
 

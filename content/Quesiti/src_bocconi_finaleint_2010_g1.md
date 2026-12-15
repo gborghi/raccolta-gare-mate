@@ -9,6 +9,10 @@ competition: >-
 family: bocconi
 year: '2010'
 level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Parigi)
+description: >-
+  Finale Internazionale Campionati Internazionali di Giochi Matematici (Parigi)
+  2010 (prova 1): 18 quesiti (Italia). Argomenti principali: Combinatoria,
+  Logica, giochi, strategie, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_finaleint_2010_g1"></div>
 
@@ -23,7 +27,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Mathias ha disposto 16 quadratini identici come nella figura. Propone a Mathilde di formare con questi 16 quadratini un grande quadrato. Quanti quadratini deve spostare Mathilde, al minimo, per formare un grande quadrato?
 
-![[src_bocconi_finaleint_2010_g1__Q01.png]]
+![[src_bocconi_finaleint_2010_g1__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Principio di estremalita]]
@@ -40,7 +44,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Mathias has arranged 16 identical small squares as in the figure. He proposes to Mathilde that they use these 16 small squares to form one large square. At minimum, how many small squares must Mathilde move in order to form a large square?
 
-![[src_bocconi_finaleint_2010_g1__Q01.png]]
+![[src_bocconi_finaleint_2010_g1__q01.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_combinatoria|Combinatorics]]
@@ -59,7 +63,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Dominique usa un gioco di sei domino tutti diversi tra loro. Le due caselle di ogni domino riportano ciascuna la cifra $0$, $1$ o $2$. Dominique ha disposto tutti i domino sul tavolo in modo che due caselle (di domino diversi) che si toccano riportino sempre la stessa cifra. Completa la figura.
 
-![[src_bocconi_finaleint_2010_g1__Q02.png]]
+![[src_bocconi_finaleint_2010_g1__q02.png]]
 
 **Topic:** [[topic_logica|Logica]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]]
@@ -76,7 +80,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Dominique uses a set of six dominoes, all of which are different from one another. Each of the two halves of every domino bears the digit $0$, $1$, or $2$. Dominique has arranged all the dominoes on the table so that two halves (from different dominoes) that touch each other always bear the same digit. Complete the figure.
 
-![[src_bocconi_finaleint_2010_g1__Q02.png]]
+![[src_bocconi_finaleint_2010_g1__q02.png]]
 
 **Topic:** [[topic_logica|Logic, games, strategies]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -94,7 +98,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Completa i dischi vuoti di questa figura in modo che quattro dischi allineati contengano sempre i quattro numeri da $1$ a $4$.
 
-![[src_bocconi_finaleint_2010_g1__Q03.png]]
+![[src_bocconi_finaleint_2010_g1__q03.png]]
 
 **Topic:** [[topic_logica|Logica]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]]
@@ -111,7 +115,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Complete the empty discs in this figure so that four discs in a line always contain the four numbers from $1$ to $4$.
 
-![[src_bocconi_finaleint_2010_g1__Q03.png]]
+![[src_bocconi_finaleint_2010_g1__q03.png]]
 
 **Topic:** [[topic_logica|Logic, games, strategies]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -129,7 +133,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Ciascuno di questi due oggetti e' costituito da sei cubetti di $1$ centimetro di spigolo che sono stati assemblati. Dopo averli eventualmente ruotati e spostati, si incollano insieme questi due oggetti in modo che la superficie del nuovo solido ottenuto sia minima. Quante facce bisogna spalmare di colla? Due facce a contatto devono essere entrambe spalmate di colla e si devono spalmare solo le facce da incollare.
 
-![[src_bocconi_finaleint_2010_g1__Q04.png]]
+![[src_bocconi_finaleint_2010_g1__q04.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Analisi per casi]]
@@ -146,7 +150,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Each of these two objects consists of six small cubes with an edge length of $1$ centimetres that have been assembled. After possibly rotating and moving them, these two objects are glued together so that the surface area of the new solid obtained is minimal. How many faces must be coated with glue? Both of the two faces in contact must be coated with glue, and only the faces to be glued must be coated.
 
-![[src_bocconi_finaleint_2010_g1__Q04.png]]
+![[src_bocconi_finaleint_2010_g1__q04.png]]
 
 
 **Topic:** [[topic_geometria_solida|Solid geometry]]
@@ -165,7 +169,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Ecco la pianta della casa di Archie Tekte. Archie vuole che in ciascuna delle cinque stanze ci siano esattamente tre porte e che almeno una delle porte della casa permetta di uscire dalla casa. Quante porte deve prevedere Archie, al minimo? Nota: si deve poter accedere a tutte le stanze della casa.
 
-![[src_bocconi_finaleint_2010_g1__Q05.png]]
+![[src_bocconi_finaleint_2010_g1__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_grafi|Grafi]], [[method_conteggio|Conteggio]], [[method_doppio_conteggio|Doppio conteggio]]
@@ -182,7 +186,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Here is the floor plan of Archie Tekte's house. Archie wants exactly three doors in each of the five rooms, and at least one of the doors in the house must lead out of the house. What is the minimum number of doors Archie must provide? Note: all the rooms in the house must be accessible.
 
-![[src_bocconi_finaleint_2010_g1__Q05.png]]
+![[src_bocconi_finaleint_2010_g1__q05.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_logica|Logic, games, strategies]]
@@ -232,7 +236,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Mathias sceglie un numero tra $1$ e $9$ ($1$ e $9$ compresi). Parte da una casella qualunque della ruota e applica l'operazione di questa casella sul numero che ha scelto. Percorre poi la ruota nel senso della freccia eseguendo successivamente le cinque altre operazioni. Per esempio, se ha scelto $8$ e la casella $+8$, eseguira' $8 + 8 = 16$; $16 \times 3 = 48$; $48 : 6 = 8$; $8 \times 5 = 40$; $40 + 9 = 49$; $49 + 2 = 51$. La divisione per $6$ deve obbligatoriamente dare un risultato intero perche' il calcolo sia valido. Qual e' il piu' grande risultato finale che Mathias puo' ottenere? Le operazioni della ruota sono $+9$, $+2$, $+8$, $\times 3$, $: 6$, $\times 5$.
 
-![[src_bocconi_finaleint_2010_g1__Q07.png]]
+![[src_bocconi_finaleint_2010_g1__q07.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]
@@ -249,7 +253,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Mathias chooses a number between $1$ and $9$ (including $1$ and $9$). He starts from any cell on the wheel and applies the operation of that cell to the number he has chosen. He then travels around the wheel in the direction of the arrow, performing the other five operations in succession. For example, if he has chosen $8$ and the cell $+8$, he will perform $8 + 8 = 16$; $16 \times 3 = 48$; $48 : 6 = 8$; $8 \times 5 = 40$; $40 + 9 = 49$; $49 + 2 = 51$. Division by $6$ must necessarily yield an integer result for the calculation to be valid. What is the largest final result Mathias can obtain? The operations on the wheel are $+9$, $+2$, $+8$, $\times 3$, $: 6$, $\times 5$.
 
-![[src_bocconi_finaleint_2010_g1__Q07.png]]
+![[src_bocconi_finaleint_2010_g1__q07.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]
@@ -268,7 +272,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > I sei dischi di questa stella contengono i sei numeri da $1$ a $6$. Accanto a ciascun disco si e' scritta la somma dei numeri collegati direttamente a quel disco da un segmento. Completa la stella scrivendo i numeri nei dischi. Le somme indicate sono $11$, $11$, $17$, $8$, $9$, $15$.
 
-![[src_bocconi_finaleint_2010_g1__Q08.png]]
+![[src_bocconi_finaleint_2010_g1__q08.png]]
 
 **Topic:** [[topic_logica|Logica]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -285,7 +289,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > The six discs of this star contain the six numbers from $1$ to $6$. Next to each disc, the sum of the numbers directly connected to that disc by a line segment has been written. Complete the star by writing the numbers in the discs. The sums indicated are $11$, $11$, $17$, $8$, $9$, $15$.
 
-![[src_bocconi_finaleint_2010_g1__Q08.png]]
+![[src_bocconi_finaleint_2010_g1__q08.png]]
 
 
 **Topic:** [[topic_logica|Logic, games, strategies]], [[topic_aritmetica|Arithmetic / Number theory]]
@@ -336,7 +340,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Quanti sono i veri quadrilateri non incrociati interamente disegnati nella figura? Nota: un vero quadrilatero non ha tre vertici allineati.
 
-![[src_bocconi_finaleint_2010_g1__Q10.png]]
+![[src_bocconi_finaleint_2010_g1__q10.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casi_conteggio|Casi e conteggio]]
@@ -353,7 +357,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > How many true, non-crossing quadrilaterals are entirely drawn in the figure? Note: a true quadrilateral does not have three collinear vertices.
 
-![[src_bocconi_finaleint_2010_g1__Q10.png]]
+![[src_bocconi_finaleint_2010_g1__q10.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_conteggio|Combinatorial counting]], [[method_casi_conteggio|Counting by cases]]
@@ -371,7 +375,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Si scrivono i sette numeri da $1$ a $7$ nelle caselle della figura (un numero per casella). Due numeri situati in caselle che hanno un lato comune, in tutto o in parte, non devono avere una differenza uguale a $3$. In quanti modi si puo' completare la figura?
 
-![[src_bocconi_finaleint_2010_g1__Q11.png]]
+![[src_bocconi_finaleint_2010_g1__q11.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -388,7 +392,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Write the seven numbers from $1$ to $7$ in the boxes in the figure (one number per box). Two numbers in boxes that share a side, wholly or partly, must not have a difference equal to $3$. In how many ways can the figure be completed?
 
-![[src_bocconi_finaleint_2010_g1__Q11.png]]
+![[src_bocconi_finaleint_2010_g1__q11.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_logica|Logic, games, strategies]]
 **Metodo:** [[method_casework|Case analysis]], [[method_conteggio|Combinatorial counting]]
@@ -469,7 +473,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Ciascuno dei sette nani ha posato una mela su un tavolo piano. Queste mele sono identiche e, viste dall'alto, disposte come nella figura. La quadrettatura e' regolare, il lato di un quadratino e il raggio di un cerchio hanno la stessa lunghezza. Ogni cerchio e' centrato su un vertice della quadrettatura. Biancaneve vuole dividere il tutto (la superficie grigia della figura) in due parti (superfici) uguali. Ritrova questo taglio rettilineo, sapendo che il tratto deve passare per un nodo (vertice) della quadrettatura.
 
-![[src_bocconi_finaleint_2010_g1__Q14.png]]
+![[src_bocconi_finaleint_2010_g1__q14.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_casework|Casework]]
@@ -486,7 +490,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Each of the seven dwarfs has placed an apple on a flat table. These apples are identical and, viewed from above, are arranged as in the figure. The grid is regular; the side length of a small square and the radius of a circle are equal. Each circle is centered at a vertex of the grid. Snow White wants to divide the whole thing (the grey area in the figure) into two equal parts (areas). She finds this straight-line cut, knowing that the line segment must pass through a node (vertex) of the grid.
 
-![[src_bocconi_finaleint_2010_g1__Q14.png]]
+![[src_bocconi_finaleint_2010_g1__q14.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_simmetria|Using symmetry]], [[method_casework|Case analysis]]
@@ -504,7 +508,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > In questa tabella si sceglie, in ogni riga, due numeri di cui si barrano gli altri tre; poi si sceglie, in ogni colonna, un numero di cui si barrano tutti gli altri. Si sono cosi' scelti, in tutto, cinque numeri che non sono mai barrati. Qual e', al minimo, il prodotto dei cinque numeri che si possono scegliere cosi'?
 
-![[src_bocconi_finaleint_2010_g1__Q15.png]]
+![[src_bocconi_finaleint_2010_g1__q15.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]]
@@ -521,7 +525,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > In this table, in each row, two numbers are chosen and the other three are crossed out; then, in each column, one number is chosen and all the others are crossed out. Thus, in total, five numbers have been chosen that are never crossed out. What is the minimum product of the five numbers that can be chosen in this way?
 
-![[src_bocconi_finaleint_2010_g1__Q15.png]]
+![[src_bocconi_finaleint_2010_g1__q15.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_estremalita|Extremal principle]], [[method_casework|Case analysis]]
@@ -539,7 +543,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Nel senso delle lancette di un orologio, si passa da un numero al successivo: $\bullet$ togliendogli una cifra (se ne ha almeno due), senza cambiare l'ordine delle altre quando sono piu' d'una; $\bullet$ oppure moltiplicandolo per un fattore intero, sempre lo stesso. Qual e' il fattore moltiplicativo? Tutti i numeri sono interi (non nulli), la loro scrittura non comincia mai per $0$. Nella figura, due caselle date contengono $20$ e $10$.
 
-![[src_bocconi_finaleint_2010_g1__Q16.png]]
+![[src_bocconi_finaleint_2010_g1__q16.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_fattorizzazione|Fattorizzazione]], [[method_backward|Ragionamento all'indietro]]
@@ -556,7 +560,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > In the direction of the hands of a clock, one moves from one number to the next: $\bullet$ by removing one digit from it (if it has at least two), without changing the order of the other digits when there is more than one; $\bullet$ or by multiplying it by an integer factor, always the same one. What is the multiplicative factor? All the numbers are integers (non-zero), and their notation never begins with $0$. In the figure, two given boxes contain $20$ and $10$.
 
-![[src_bocconi_finaleint_2010_g1__Q16.png]]
+![[src_bocconi_finaleint_2010_g1__q16.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_logica|Logic, games, strategies]]

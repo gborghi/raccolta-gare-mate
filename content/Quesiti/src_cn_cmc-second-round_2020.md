@@ -5,6 +5,9 @@ competition: China Mathematical Competition (Second Round) 2020
 family: cmc-second-round
 year: '2020'
 level: China Mathematical Competition (Second Round)
+description: >-
+  China Mathematical Competition (Second Round) 2020: 8 quesiti (Cina).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmc-second-round_2020"></div>
 
@@ -19,7 +22,7 @@ level: China Mathematical Competition (Second Round)
 
 > (40 marks) As shown in Fig. 1.1, in isosceles $\triangle ABC$, $AB = BC$, and $I$ is its incentre. $M$ is the midpoint of $BI$. $P$ lies on side $AC$, satisfying $AP = 3PC$. Point $H$ on the extension of $PI$ satisfy $MH \perp PH$. $Q$ is the midpoint of the minor arc of the circumcircle of $\triangle ABC$. Prove that $BH \perp QH$.
 
-![[src_cn_cmc-second-round_2020__Q01.png]]
+![[src_cn_cmc-second-round_2020__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Using symmetry]]
@@ -37,7 +40,7 @@ level: China Mathematical Competition (Second Round)
 
 > (40 punti) Come mostrato nella Fig. 1.1, in un triangolo isoscele $\triangle ABC$, $AB = BC$ e $I$ ne sono l'incentro. $M$ è il punto medio di $BI$. $P$ giace sul lato $AC$, soddisfacendo $AP = 3PC$. Il punto $H$, sull'estensione di $PI$, soddisfa $MH \perp PH$. $Q$ è il punto medio dell'arco minore della circonferenza circoscritta a $\triangle ABC$. Dimostrare che $BH \perp QH$.
 
-![[src_cn_cmc-second-round_2020__Q01.png]]
+![[src_cn_cmc-second-round_2020__q01.png]]
 
 > [!warning] Estratto da verificare con la fonte.
 
@@ -58,7 +61,7 @@ level: China Mathematical Competition (Second Round)
 
 > (40 marks) Given integer $n \ge 3$, let $a_1, a_2, \ldots, a_{2n}, b_1, b_2, \ldots, b_{2n}$ be non-negative real numbers, satisfying $a_1 + a_2 + \cdots + a_{2n} = b_1 + b_2 + \cdots + b_{2n} > 0$. And for any $i = 1, 2, \ldots, 2n$, there is $a_i a_{i+2} \ge b_i + b_{i+1}$, where $a_{2n+1} = a_1$, $a_{2n+2} = a_2$, $b_{2n+1} = b_1$. Find the minimum of $a_1 + a_2 + \cdots + a_{2n}$.
 
-![[src_cn_cmc-second-round_2020__Q02.png]]
+![[src_cn_cmc-second-round_2020__q02.png]]
 
 **Topic:** [[topic_disuguaglianze|Disuguaglianze]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_disuguaglianze|Disuguaglianze]], [[method_estremalita|Estremalità]], [[method_casework|Casework]]
@@ -76,7 +79,7 @@ level: China Mathematical Competition (Second Round)
 
 > (40 punti) Dato l'intero $n \ge 3$, siano $a_1, a_2, \ldots, a_{2n}, b_1, b_2, \ldots, b_{2n}$ numeri reali non negativi, che soddisfano $a_1 + a_2 + \cdots + a_{2n} = b_1 + b_2 + \cdots + b_{2n} > 0$. E per ogni $i = 1, 2, \ldots, 2n$, esiste $a_i a_{i+2} \ge b_i + b_{i+1}$, dove $a_{2n+1} = a_1$, $a_{2n+2} = a_2$, $b_{2n+1} = b_1$. Determinare il minimo di $a_1 + a_2 + \cdots + a_{2n}$.
 
-![[src_cn_cmc-second-round_2020__Q02.png]]
+![[src_cn_cmc-second-round_2020__q02.png]]
 
 > [!warning] Estratto da verificare con la fonte.
 
@@ -96,7 +99,7 @@ level: China Mathematical Competition (Second Round)
 
 > (50 marks) Let $a_1 = 1$, $a_2 = 2$, $a_n = 2a_{n-1} + a_{n-2}$, $n = 3, 4, \ldots$. Prove that for integer $n \ge 5$, $a_n$ must have a prime factor that is congruent to 1 modulo 4.
 
-![[src_cn_cmc-second-round_2020__Q03.png]]
+![[src_cn_cmc-second-round_2020__q03.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_funzionali|Functional equations / sequences]]
 **Metodo:** [[method_congruenze|Congruenze]], [[method_induzione|Induzione]], [[method_fattorizzazione|Fattorizzazione]], [[method_ricorsione|Recursion]]
@@ -114,7 +117,7 @@ level: China Mathematical Competition (Second Round)
 
 > (50 punti) Siano $a_1 = 1$, $a_2 = 2$, $a_n = 2a_{n-1} + a_{n-2}$, $n = 3, 4, \ldots$. Dimostrare che, per un intero $n \ge 5$, $a_n$ deve avere un fattore primo congruente a 1 modulo 4.
 
-![[src_cn_cmc-second-round_2020__Q03.png]]
+![[src_cn_cmc-second-round_2020__q03.png]]
 
 > [!warning] Estratto da verificare con la fonte.
 

@@ -5,6 +5,9 @@ competition: Coupe Animath Automne 2014
 family: coupe_animath
 year: '2014'
 level: Coupe Animath Automne
+description: >-
+  Coupe Animath Automne 2014: 10 quesiti (Francia). Argomenti principali:
+  Combinatoria, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_canimath_2014_automne"></div>
 

@@ -5,6 +5,9 @@ competition: China Mathematical Competition (Complementary Test) 2007
 family: cmc-complementary-test
 year: '2007'
 level: China Mathematical Competition (Complementary Test)
+description: >-
+  China Mathematical Competition (Complementary Test) 2007: 1 quesito (Cina).
+  Argomenti principali: Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmc-complementary-test_2007"></div>
 

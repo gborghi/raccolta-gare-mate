@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2011 — Yosen (Preliminary)
 family: jmo
 year: '2011'
 level: JMO Yosen
+description: >-
+  Japan Mathematical Olympiad 2011 — Yosen (Preliminary): 12 quesiti (JMO Yosen,
+  Giappone). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo21yq_yosen"></div>
 
@@ -119,7 +123,7 @@ level: JMO Yosen
 
 > In the figure below, $O$ is the center (apex) of sector $OAB$. We have $AQ = 5$, $BQ = 6$, $OQ = PQ$. Find the length of the radius of the sector. Here, $XY$ denotes the length of segment $XY$.
 
-![[src_jmo21yq_yosen__Q04.png]]
+![[src_jmo21yq_yosen__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -135,7 +139,7 @@ level: JMO Yosen
 
 > Nella figura sotto, $O$ è il centro (vertice) del settore $OAB$. Si ha $AQ = 5$, $BQ = 6$, $OQ = PQ$. Trovare la lunghezza del raggio del settore. Qui $XY$ indica la lunghezza del segmento $XY$.
 
-![[src_jmo21yq_yosen__Q04.png]]
+![[src_jmo21yq_yosen__q04.png]]
 
 **Argomento:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]]

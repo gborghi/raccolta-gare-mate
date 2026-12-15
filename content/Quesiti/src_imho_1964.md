@@ -5,6 +5,9 @@ competition: IMO 1964 (VI International Olympiad)
 family: imo
 year: '1964'
 level: IMO
+description: >-
+  IMO 1964 (VI International Olympiad): 6 quesiti (Italia). Argomenti
+  principali: Geometria piana, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1964"></div>
 

@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2020 — Yosen (Preliminary)
 family: jmo
 year: '2020'
 level: JMO Yosen
+description: >-
+  Japan Mathematical Olympiad 2020 — Yosen (Preliminary): 12 quesiti (JMO Yosen,
+  Giappone). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo30yq_yosen"></div>
 
@@ -53,7 +57,7 @@ level: JMO Yosen
 
 > A regular hexagon $ABCDEF$ has side length $1$. Let $G$ be the midpoint of side $AB$. A point $H$ is taken inside the hexagon such that triangle $CGH$ is equilateral. Find the area of triangle $EFH$.
 
-![[src_jmo30yq_yosen__Q02.png]]
+![[src_jmo30yq_yosen__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -70,7 +74,7 @@ level: JMO Yosen
 
 > Un esagono regolare $ABCDEF$ ha lato $1$. Sia $G$ il punto medio del lato $AB$. Si prende un punto $H$ interno all'esagono tale che il triangolo $CGH$ sia equilatero. Trovare l'area del triangolo $EFH$.
 
-![[src_jmo30yq_yosen__Q02.png]]
+![[src_jmo30yq_yosen__q02.png]]
 
 **Argomento:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]], [[method_trigonometria|Tecniche trigonometriche]]
@@ -197,7 +201,7 @@ level: JMO Yosen
 
 > There are three squares in the plane. As shown in the figure, two of the four vertices of the smallest square coincide with two vertices of the largest square, and the diagonal extensions of the smallest square pass through the bottom-left vertex of the largest square. The side length of the smallest square is $1$ and the side length of the largest square is $3$. Find the area of the shaded region.
 
-![[src_jmo30yq_yosen__Q06.png]]
+![[src_jmo30yq_yosen__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -214,7 +218,7 @@ level: JMO Yosen
 
 > Nel piano ci sono tre quadrati. Come in figura, due dei quattro vertici del quadrato più piccolo coincidono con due vertici del quadrato più grande, e i prolungamenti della diagonale del quadrato più piccolo passano per il vertice in basso a sinistra del quadrato più grande. Il lato del quadrato più piccolo è $1$ e il lato del quadrato più grande è $3$. Trovare l'area della regione ombreggiata.
 
-![[src_jmo30yq_yosen__Q06.png]]
+![[src_jmo30yq_yosen__q06.png]]
 
 **Argomento:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]]
@@ -357,7 +361,7 @@ level: JMO Yosen
 > 
 > Arrangements that coincide after rotation or reflection are still counted as distinct. How many such arrangements are there?
 
-![[src_jmo30yq_yosen__Q10.png]]
+![[src_jmo30yq_yosen__q10.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]], [[method_inclusione_esclusione|Inclusione-esclusione]], [[method_colorazione|Colouring / parity]]
@@ -376,7 +380,7 @@ level: JMO Yosen
 >
 > Disposizioni che coincidono dopo una rotazione o una riflessione si contano comunque come distinte. Quante sono tali disposizioni?
 
-![[src_jmo30yq_yosen__Q10.png]]
+![[src_jmo30yq_yosen__q10.png]]
 
 **Argomento:** [[topic_combinatoria|Combinatoria]]
 

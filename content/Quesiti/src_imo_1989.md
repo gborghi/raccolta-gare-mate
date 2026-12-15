@@ -5,6 +5,9 @@ competition: 'IMO 1989 (30th IMO, Braunschweig)'
 family: imo
 year: '1989'
 level: IMO
+description: >-
+  IMO 1989 (30th IMO, Braunschweig): 6 quesiti (Italia). Argomenti principali:
+  Combinatoria, Geometria piana, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_1989"></div>
 

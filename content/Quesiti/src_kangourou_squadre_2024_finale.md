@@ -5,6 +5,10 @@ competition: Kangourou Coppa a squadre 2024 - Finale 2 (Cervia)
 family: kangourou
 year: '2024'
 level: squadre
+description: >-
+  Kangourou Coppa a squadre 2024 - Finale 2 (Cervia): 15 quesiti (Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_squadre_2024_finale"></div>
 

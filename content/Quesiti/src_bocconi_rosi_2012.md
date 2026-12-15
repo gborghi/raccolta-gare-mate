@@ -5,6 +5,9 @@ competition: Giochi di Rosi 2012
 family: bocconi
 year: '2012'
 level: Giochi di Rosi
+description: >-
+  Giochi di Rosi 2012: 20 quesiti (Italia). Argomenti principali: Aritmetica /
+  Teoria dei Numeri, Combinatoria, Logica, giochi, strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_rosi_2012"></div>
 
@@ -324,7 +327,7 @@ level: Giochi di Rosi
 
 > **Quanti rettangoli riuscite a vedere in figura?**
 
-![[src_bocconi_rosi_2012__Q10.png]]
+![[src_bocconi_rosi_2012__q10.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -341,7 +344,7 @@ level: Giochi di Rosi
 
 > How many rectangles can you see in the figure?
 
-![[src_bocconi_rosi_2012__Q10.png]]
+![[src_bocconi_rosi_2012__q10.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_conteggio|Combinatorial counting]]
@@ -359,7 +362,7 @@ level: Giochi di Rosi
 
 > **Quanti triangoli riuscite a vedere in figura?**
 
-![[src_bocconi_rosi_2012__Q11.png]]
+![[src_bocconi_rosi_2012__q11.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -376,7 +379,7 @@ level: Giochi di Rosi
 
 > How many triangles can you see in the figure?
 
-![[src_bocconi_rosi_2012__Q11.png]]
+![[src_bocconi_rosi_2012__q11.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_conteggio|Combinatorial counting]]
@@ -613,7 +616,7 @@ level: Giochi di Rosi
 > 
 > **Sapreste ricoprire di cioccolato (annerendoli) 6 triangoli della stella?** Attenzione, però: due triangoli che hanno un lato in comune non possono essere ricoperti entrambi di cioccolato.
 
-![[src_bocconi_rosi_2012__Q18.png]]
+![[src_bocconi_rosi_2012__q18.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_casework|Casework]]
@@ -632,7 +635,7 @@ level: Giochi di Rosi
 >
 > **Could you cover 6 triangles of the star with chocolate (turning them black)?** But beware: two triangles that share a side cannot both be covered with chocolate.
 
-![[src_bocconi_rosi_2012__Q18.png]]
+![[src_bocconi_rosi_2012__q18.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_colorazione|Colouring / parity]], [[method_casework|Case analysis]]

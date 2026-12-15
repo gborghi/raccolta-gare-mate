@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 1967 — Round 3
 family: pol
 year: '1967'
 level: Olimpiade Polacca Round 3
+description: >-
+  Olimpiade Matematica Polacca 1967 — Round 3: 6 quesiti (Olimpiade Polacca
+  Round 3, Polonia). Argomenti principali: Geometria piana, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_1967_r3"></div>
 

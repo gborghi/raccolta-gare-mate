@@ -5,6 +5,9 @@ competition: Kangourou Finale Student 2023
 family: kangourou
 year: '2023'
 level: kangourou
+description: >-
+  Kangourou Finale Student 2023: 6 quesiti (kangourou, Italia). Argomenti
+  principali: Combinatoria, Aritmetica / Teoria dei Numeri, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2023_student_finale"></div>
 
@@ -48,7 +51,7 @@ level: kangourou
 
 *Massimo numero di mentitori su isola a 15 regioni*
 
-![[src_kangourou_2023_student_finale__probS2.png]]
+![[src_kangourou_2023_student_finale__probs2.png]]
 
 > Un'isola è ripartita in 15 regioni come indicato nella figura. In ogni regione vive uno e un solo abitante che o dice sempre la verità o mente sempre. Ogni abitante afferma: "Tra i miei vicini c'è almeno una persona che mente sempre". Quanti possono essere al massimo gli abitanti che mentono sempre? (Due abitanti si intendono vicini quando le loro regioni condividono un segmento del loro bordo, non necessariamente un intero lato di una delle due.) (vedi figura)
 
@@ -65,7 +68,7 @@ level: kangourou
 
 *Maximum number of liars on an island with 15 regions*
 
-![[src_kangourou_2023_student_finale__probS2.png]]
+![[src_kangourou_2023_student_finale__probs2.png]]
 
 > An island has been divided into 15 regions as shown in the figure. In each region, there lives exactly one inhabitant who either always tells the truth or always lies. Each inhabitant states: "Among my neighbors, there is at least one person who always lies." What is the maximum possible number of inhabitants who always lie? (Two inhabitants are considered neighbors when their regions share a line segment of their boundary—not necessarily an entire side of either region.) (see figure)
 
@@ -147,7 +150,7 @@ level: kangourou
 
 *Numero coppie di punti a distanza massima fra n punti*
 
-![[src_kangourou_2023_student_finale__probS5.png]]
+![[src_kangourou_2023_student_finale__probs5.png]]
 
 > Assegnati $n$ punti distinti nel piano ($n \geq 2$), che cosa si può dire, al variare di $n$, sul numero delle coppie di tali punti che realizzano la massima distanza possibile?
 
@@ -163,7 +166,7 @@ level: kangourou
 
 *Number of pairs of points at maximum distance among n points*
 
-![[src_kangourou_2023_student_finale__probS5.png]]
+![[src_kangourou_2023_student_finale__probs5.png]]
 
 > Given $n$ distinct points in the plane ($n \geq 2$), what can be said, as $n$ varies, about the number of pairs of such points that achieve the maximum possible distance?
 

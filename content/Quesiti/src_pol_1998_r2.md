@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 1998 — Round 2
 family: pol
 year: '1998'
 level: Olimpiade Polacca Round 2
+description: >-
+  Olimpiade Matematica Polacca 1998 — Round 2: 6 quesiti (Olimpiade Polacca
+  Round 2, Polonia). Argomenti principali: Algebra, Combinatoria,
+  Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_1998_r2"></div>
 

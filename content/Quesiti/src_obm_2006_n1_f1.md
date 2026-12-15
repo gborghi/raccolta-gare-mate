@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2006 — Nível 1 — Fase 1
 family: obm
 year: '2006'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2006 — Nível 1 — Fase 1: 20 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2006_n1_f1"></div>
 
@@ -111,7 +115,7 @@ level: OBM Nível 1
 > - **(D)** Il mais ha bisogno del doppio dell'acqua della soia.
 > - **(E)** La canna da zucchero è la coltura che richiede la maggior quantità d'acqua per crescere.
 
-![[src_obm_2006_n1_f1__Q02.png]]
+![[src_obm_2006_n1_f1__q02.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]]
@@ -133,7 +137,7 @@ level: OBM Nível 1
 > - **(D)** Maize needs double the water of soya.
 > - **(E)** Sugar cane is the crop that needs the most water to grow.
 
-![[src_obm_2006_n1_f1__Q02.png]]
+![[src_obm_2006_n1_f1__q02.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]]
@@ -443,7 +447,7 @@ level: OBM Nível 1
 > - **(D)** 20
 > - **(E)** 25
 
-![[src_obm_2006_n1_f1__Q07.png]]
+![[src_obm_2006_n1_f1__q07.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_simmetria|Simmetria]]
@@ -465,7 +469,7 @@ level: OBM Nível 1
 > - **(D)** 20
 > - **(E)** 25
 
-![[src_obm_2006_n1_f1__Q07.png]]
+![[src_obm_2006_n1_f1__q07.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_simmetria|Simmetria]]
@@ -706,7 +710,7 @@ level: OBM Nível 1
 > - **(D)** 100
 > - **(E)** 120
 
-![[src_obm_2006_n1_f1__Q11.png]]
+![[src_obm_2006_n1_f1__q11.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -727,7 +731,7 @@ level: OBM Nível 1
 > - **(D)** 100
 > - **(E)** 120
 
-![[src_obm_2006_n1_f1__Q11.png]]
+![[src_obm_2006_n1_f1__q11.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -838,7 +842,7 @@ level: OBM Nível 1
 > - **(D)** 100
 > - **(E)** 121
 
-![[src_obm_2006_n1_f1__Q13.png]]
+![[src_obm_2006_n1_f1__q13.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_ricorsione|Ricorsione]]
@@ -860,7 +864,7 @@ level: OBM Nível 1
 > - **(D)** 100
 > - **(E)** 121
 
-![[src_obm_2006_n1_f1__Q13.png]]
+![[src_obm_2006_n1_f1__q13.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_ricorsione|Ricorsione]]
@@ -911,7 +915,7 @@ level: OBM Nível 1
 > - **(D)** 36104
 > - **(E)** 36108
 
-![[src_obm_2006_n1_f1__Q14.png]]
+![[src_obm_2006_n1_f1__q14.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
@@ -935,7 +939,7 @@ level: OBM Nível 1
 > - **(D)** 36104
 > - **(E)** 36108
 
-![[src_obm_2006_n1_f1__Q14.png]]
+![[src_obm_2006_n1_f1__q14.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_conteggio|Combinatorial counting]]
@@ -982,7 +986,7 @@ level: OBM Nível 1
 > - **(D)** 640
 > - **(E)** 900
 
-![[src_obm_2006_n1_f1__Q15.png]]
+![[src_obm_2006_n1_f1__q15.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
@@ -1004,7 +1008,7 @@ level: OBM Nível 1
 > - **(D)** 640
 > - **(E)** 900
 
-![[src_obm_2006_n1_f1__Q15.png]]
+![[src_obm_2006_n1_f1__q15.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -1177,7 +1181,7 @@ level: OBM Nível 1
 > - **(D)** 12
 > - **(E)** 21.3
 
-![[src_obm_2006_n1_f1__Q18.png]]
+![[src_obm_2006_n1_f1__q18.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -1198,7 +1202,7 @@ level: OBM Nível 1
 > - **(D)** 12
 > - **(E)** 21.3
 
-![[src_obm_2006_n1_f1__Q18.png]]
+![[src_obm_2006_n1_f1__q18.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]

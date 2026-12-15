@@ -5,6 +5,9 @@ competition: Gara a Squadre 2008
 family: bocconi
 year: '2008'
 level: Gara a Squadre
+description: >-
+  Gara a Squadre 2008: 20 quesiti (Italia). Argomenti principali: Aritmetica /
+  Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_squadre_2008"></div>
 
@@ -51,7 +54,7 @@ level: Gara a Squadre
 
 > Quanti triangoli vedi in figura?
 
-![[src_bocconi_squadre_2008__Q02.png]]
+![[src_bocconi_squadre_2008__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -68,7 +71,7 @@ level: Gara a Squadre
 
 > How many triangles do you see in the figure?
 
-![[src_bocconi_squadre_2008__Q02.png]]
+![[src_bocconi_squadre_2008__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_conteggio|Combinatorial counting]], [[method_casework|Case analysis]]
@@ -218,7 +221,7 @@ level: Gara a Squadre
 
 > A partire dal rettangolo della figura di dimensioni $A$ e $B$, sono state disegnate tre circonferenze – tutte centrate in uno dei suoi vertici – che passano rispettivamente per un altro dei vertici del rettangolo. Quanto vale il quadrato della differenza tra le aree delle due regioni più scure?
 
-![[src_bocconi_squadre_2008__Q07.png]]
+![[src_bocconi_squadre_2008__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -235,7 +238,7 @@ level: Gara a Squadre
 
 > Starting from the rectangle in the figure, which has dimensions $A$ and $B$, three circles have been drawn—all centered at one of its vertices—and each passes through another of the rectangle's vertices. What is the square of the difference between the areas of the two darkest regions?
 
-![[src_bocconi_squadre_2008__Q07.png]]
+![[src_bocconi_squadre_2008__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -524,7 +527,7 @@ level: Gara a Squadre
 
 > Inserite tutti i numeri naturali da 3 a 11 nei tre cerchi concentrici liberi, in modo che la somma dei numeri segnati in ogni quadrante sia uguale al numero della regione. Quale (i) numero (i) è (sono) scritto (i) nel cerchio più in alto?
 
-![[src_bocconi_squadre_2008__Q16.png]]
+![[src_bocconi_squadre_2008__q16.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -541,7 +544,7 @@ level: Gara a Squadre
 
 > Insert all the natural numbers from 3 to 11 into the three empty concentric circles so that the sum of the numbers marked in each quadrant equals the number of the region. Which number(s) is/are written in the topmost circle?
 
-![[src_bocconi_squadre_2008__Q16.png]]
+![[src_bocconi_squadre_2008__q16.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casework|Case analysis]], [[method_conteggio|Combinatorial counting]]
@@ -559,7 +562,7 @@ level: Gara a Squadre
 
 > Un cerchio è diviso in tre parti uguali dai raggi (di misura unitaria). Quanto misura il perimetro delle tre parti? (Si ponga $\pi = 3{,}141$ e si esprima il risultato con un numero decimale, con tre cifre dopo la virgola.)
 
-![[src_bocconi_squadre_2008__Q17.png]]
+![[src_bocconi_squadre_2008__q17.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_modellizzazione|Modellizzazione]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
@@ -575,7 +578,7 @@ level: Gara a Squadre
 
 > A circle is divided into three equal parts by radii of unit length. What is the perimeter of the three parts? (Let $\pi = 3{,}141$, and express the result as a decimal number with three digits after the decimal point.)
 
-![[src_bocconi_squadre_2008__Q17.png]]
+![[src_bocconi_squadre_2008__q17.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]

@@ -5,6 +5,9 @@ competition: IMO 2017 (LVIII International Mathematical Olympiad)
 family: imo
 year: '2017'
 level: IMO
+description: >-
+  IMO 2017 (LVIII International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_2017"></div>
 

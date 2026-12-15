@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2006 — Nível 1 — Fase 2
 family: obm
 year: '2006'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2006 — Nível 1 — Fase 2: 9 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria
+  piana, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2006_n1_f2"></div>
 
@@ -78,7 +82,7 @@ level: OBM Nível 1
 
 > Un foglio di carta è lungo $20\,\text{cm}$ e largo $15\,\text{cm}$. Piegiamo il foglio lungo la sua lunghezza. Poi facciamo una piega rettangolare doppia in modo che due vertici opposti coincidano. Quando il foglio viene disteso, le pieghe della seconda piega dividono il foglio in due parti, come mostrato nella figura. Qual è l'area della parte ombreggiata, in $\text{cm}^2$?
 
-![[src_obm_2006_n1_f2__Q02.png]]
+![[src_obm_2006_n1_f2__q02.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -94,7 +98,7 @@ level: OBM Nível 1
 
 > A sheet of paper is $20\,\text{cm}$ long and $15\,\text{cm}$ wide. We fold the sheet along its length. We then make a double rectangular fold so that two opposite vertices coincide. When unfolded, the creases of the second fold divide the sheet into two parts, as shown in the figure. What is the area of the shaded part, in $\text{cm}^2$?
 
-![[src_obm_2006_n1_f2__Q02.png]]
+![[src_obm_2006_n1_f2__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Using symmetry]]
@@ -199,7 +203,7 @@ level: OBM Nível 1
 >
 > In centimetri, qual è il perimetro del foglio originale prima dei tagli?
 
-![[src_obm_2006_n1_f2__Q04.png]]
+![[src_obm_2006_n1_f2__q04.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -217,7 +221,7 @@ level: OBM Nível 1
 > 
 > In centimetres, what is the perimeter of the original sheet before the cuts?
 
-![[src_obm_2006_n1_f2__Q04.png]]
+![[src_obm_2006_n1_f2__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_backward|Backward]]
@@ -348,7 +352,7 @@ level: OBM Nível 1
 >
 > b) Qual è l'area del triangolo $ADF$?
 
-![[src_obm_2006_n1_f2__Q07.png]]
+![[src_obm_2006_n1_f2__q07.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -368,7 +372,7 @@ level: OBM Nível 1
 > 
 > b) What is the area of triangle $ADF$?
 
-![[src_obm_2006_n1_f2__Q07.png]]
+![[src_obm_2006_n1_f2__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate method]]
@@ -460,7 +464,7 @@ level: OBM Nível 1
 >
 > b) Qual è il resto della divisione per $100$ della somma degli elementi della diagonale $2007$?
 
-![[src_obm_2006_n1_f2__Q09.png]]
+![[src_obm_2006_n1_f2__q09.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_congruenze|Congruenze]], [[method_ricorsione|Ricorsione]]
@@ -480,7 +484,7 @@ level: OBM Nível 1
 > 
 > b) What is the remainder when the sum of the elements of diagonal $2007$ is divided by $100$?
 
-![[src_obm_2006_n1_f2__Q09.png]]
+![[src_obm_2006_n1_f2__q09.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_congruenze|Congruenze]], [[method_ricorsione|Ricorsione]]

@@ -5,6 +5,9 @@ competition: ARML 2023 — Team Round (gara a squadre)
 family: arml
 year: '2023'
 level: ARML Team Round
+description: >-
+  ARML 2023 — Team Round (gara a squadre): 10 quesiti (ARML Team Round, Stati
+  Uniti). Argomenti principali: Geometria piana, Combinatoria, Trigonometria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_arml_2023_team"></div>
 

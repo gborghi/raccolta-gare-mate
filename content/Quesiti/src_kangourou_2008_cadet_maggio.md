@@ -5,6 +5,10 @@ competition: Kangourou 2008 - Cadet finale nazionale (Mirabilandia)
 family: kangourou
 year: '2008'
 level: kangourou
+description: >-
+  Kangourou 2008 - Cadet finale nazionale (Mirabilandia): 6 quesiti (kangourou,
+  Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Insiemi e funzioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2008_cadet_maggio"></div>
 
@@ -90,7 +94,7 @@ level: kangourou
 
 *Eliminare due caselle per rendere vera l'uguaglianza*
 
-![[src_kangourou_2008_cadet_maggio__probC3.png]]
+![[src_kangourou_2008_cadet_maggio__probc3.png]]
 
 > Nella griglia sottostante non si può eliminare il simbolo $=$, ma si possono eliminare due caselle, in modo che l'uguaglianza che ne risulta sia verificata.
 > 
@@ -111,7 +115,7 @@ level: kangourou
 
 *Remove two boxes to make the equality true*
 
-![[src_kangourou_2008_cadet_maggio__probC3.png]]
+![[src_kangourou_2008_cadet_maggio__probc3.png]]
 
 > In the grid below, the symbol $=$ cannot be removed, but two cells can be removed so that the resulting equality holds.
 >
@@ -209,7 +213,7 @@ level: kangourou
 
 *Rapporto area triangolo T su quadrato C*
 
-![[src_kangourou_2008_cadet_maggio__probC6.png]]
+![[src_kangourou_2008_cadet_maggio__probc6.png]]
 
 > Cinque quadrati sono disposti come in figura: nota in particolare che esiste una retta che ospita un lato di ciascuno dei due quadrati più piccoli e un vertice del quadrato $C$.
 > 
@@ -227,7 +231,7 @@ level: kangourou
 
 *Ratio of the area of triangle T to the area of square C*
 
-![[src_kangourou_2008_cadet_maggio__probC6.png]]
+![[src_kangourou_2008_cadet_maggio__probc6.png]]
 
 > Five squares are arranged as shown in the figure: note in particular that there is a straight line that contains one side of each of the two smaller squares and one vertex of square $C$.
 >

@@ -5,6 +5,10 @@ competition: International Zhautykov Olympiad 2019 — Day 2
 family: izho
 year: '2019'
 level: Giorno 2
+description: >-
+  International Zhautykov Olympiad 2019 — Day 2: 3 quesiti (Giorno 2,
+  Kazakistan). Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_izho_2019_d2"></div>
 

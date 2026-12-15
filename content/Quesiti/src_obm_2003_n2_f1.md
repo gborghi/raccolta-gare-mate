@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2003 — Nível 2 — Fase 1
 family: obm
 year: '2003'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2003 — Nível 2 — Fase 1: 25 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2003_n2_f1"></div>
 
@@ -42,7 +46,7 @@ level: OBM Nível 2
 > - **(D)** $48$
 > - **(E)** $49$
 
-![[src_obm_2003_n2_f1__Q01.png]]
+![[src_obm_2003_n2_f1__q01.png]]
 
 **Risposta:** C
 
@@ -64,7 +68,7 @@ level: OBM Nível 2
 > 
 > (A) 42 \quad (B) 44 \quad (C) 45 \quad (D) 48 \quad (E) 49
 
-![[src_obm_2003_n2_f1__Q01.png]]
+![[src_obm_2003_n2_f1__q01.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -292,7 +296,7 @@ $$\begin{array}{|c|c|c|}\hline & 14 & x \\ \hline 26 & & 13 \\ \hline & & \\\hli
 >
 > (A) 20 \quad (B) 22 \quad (C) 23 \quad (D) 25 \quad (E) 27
 
-![[src_obm_2003_n2_f1__Q05.png]]
+![[src_obm_2003_n2_f1__q05.png]]
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei numeri]]
 **Metodo:** [[method_simmetria|Sfruttamento della simmetria]]
@@ -316,7 +320,7 @@ $$\begin{array}{|c|c|c|}\hline & 14 & x \\ \hline 26 & & 13 \\ \hline & & \\\hli
 > 
 > (A) 20 \quad (B) 22 \quad (C) 23 \quad (D) 25 \quad (E) 27
 
-![[src_obm_2003_n2_f1__Q05.png]]
+![[src_obm_2003_n2_f1__q05.png]]
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -422,7 +426,7 @@ $$\begin{array}{|c|c|c|}\hline & 14 & x \\ \hline 26 & & 13 \\ \hline & & \\\hli
 >
 > (A) 7 \quad (B) 3 \quad (C) 5 \quad (D) 4 \quad (E) 6
 
-![[src_obm_2003_n2_f1__Q07.png]]
+![[src_obm_2003_n2_f1__q07.png]]
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei numeri]]
 **Metodo:** [[method_ricorsione|Ricorsione]]
@@ -446,7 +450,7 @@ $$\begin{array}{|c|c|c|}\hline & 14 & x \\ \hline 26 & & 13 \\ \hline & & \\\hli
 > 
 > (A) 7 \quad (B) 3 \quad (C) 5 \quad (D) 4 \quad (E) 6
 
-![[src_obm_2003_n2_f1__Q07.png]]
+![[src_obm_2003_n2_f1__q07.png]]
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_ricorsione|Recursion]]
@@ -1000,7 +1004,7 @@ $$\begin{array}{|c|c|c|}\hline & 14 & x \\ \hline 26 & & 13 \\ \hline & & \\\hli
 >
 > (A) 9 \quad (B) $\dfrac{19}{2}$ \quad (C) 10 \quad (D) $\dfrac{21}{2}$ \quad (E) 11
 
-![[src_obm_2003_n2_f1__Q16.png]]
+![[src_obm_2003_n2_f1__q16.png]]
 
 **Risposta:** B
 
@@ -1024,7 +1028,7 @@ $$\begin{array}{|c|c|c|}\hline & 14 & x \\ \hline 26 & & 13 \\ \hline & & \\\hli
 > 
 > (A) 9 \quad (B) $\dfrac{19}{2}$ \quad (C) 10 \quad (D) $\dfrac{21}{2}$ \quad (E) 11
 
-![[src_obm_2003_n2_f1__Q16.png]]
+![[src_obm_2003_n2_f1__q16.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -1065,7 +1069,7 @@ $$\begin{array}{|c|c|c|}\hline & 14 & x \\ \hline 26 & & 13 \\ \hline & & \\\hli
 >
 > (A) 4 \quad (B) 5 \quad (C) 6 \quad (D) 7 \quad (E) 8
 
-![[src_obm_2003_n2_f1__Q17.png]]
+![[src_obm_2003_n2_f1__q17.png]]
 
 **Risposta:** C
 
@@ -1087,7 +1091,7 @@ $$\begin{array}{|c|c|c|}\hline & 14 & x \\ \hline 26 & & 13 \\ \hline & & \\\hli
 > 
 > (A) 4 \quad (B) 5 \quad (C) 6 \quad (D) 7 \quad (E) 8
 
-![[src_obm_2003_n2_f1__Q17.png]]
+![[src_obm_2003_n2_f1__q17.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_casework|Casework]], [[method_simmetria|Simmetria]]
@@ -1515,7 +1519,7 @@ $$\begin{array}{|c|c|c|c|}\hline 1 & 2 & 1 & 1 \\\hline 0 & 2 & 1 & 2 \\\hline 2
 >
 > (A) $\dfrac{1}{4}$ \quad (B) $\dfrac{\sqrt{3}}{4}$ \quad (C) $\dfrac{\sqrt{3}}{4}$ \quad (D) $\dfrac{\sqrt{3}}{12}$ \quad (E) $\dfrac{3}{10}$
 
-![[src_obm_2003_n2_f1__Q24.png]]
+![[src_obm_2003_n2_f1__q24.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -1538,7 +1542,7 @@ $$\begin{array}{|c|c|c|c|}\hline 1 & 2 & 1 & 1 \\\hline 0 & 2 & 1 & 2 \\\hline 2
 > 
 > (A) $\dfrac{1}{4}$ \quad (B) $\dfrac{\sqrt{3}}{4}$ \quad (C) $\dfrac{\sqrt{3}}{4}$ \quad (D) $\dfrac{\sqrt{3}}{12}$ \quad (E) $\dfrac{3}{10}$
 
-![[src_obm_2003_n2_f1__Q24.png]]
+![[src_obm_2003_n2_f1__q24.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]], [[topic_geometria_analitica|Coordinate geometry]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -1577,7 +1581,7 @@ $$\begin{array}{|c|c|c|c|}\hline 1 & 2 & 1 & 1 \\\hline 0 & 2 & 1 & 2 \\\hline 2
 >
 > (A) $30^\circ$ \quad (B) $40^\circ$ \quad (C) $45^\circ$ \quad (D) $60^\circ$ \quad (E) $75^\circ$
 
-![[src_obm_2003_n2_f1__Q25.png]]
+![[src_obm_2003_n2_f1__q25.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]
@@ -1600,7 +1604,7 @@ $$\begin{array}{|c|c|c|c|}\hline 1 & 2 & 1 & 1 \\\hline 0 & 2 & 1 & 2 \\\hline 2
 > 
 > (A) $30^\circ$ \quad (B) $40^\circ$ \quad (C) $45^\circ$ \quad (D) $60^\circ$ \quad (E) $75^\circ$
 
-![[src_obm_2003_n2_f1__Q25.png]]
+![[src_obm_2003_n2_f1__q25.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]], [[topic_geometria_analitica|Coordinate geometry]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]

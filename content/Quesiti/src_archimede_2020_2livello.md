@@ -5,6 +5,10 @@ competition: Archimede Gara di Febbraio 2020 - 2° livello
 family: archimede
 year: '2020'
 level: 2 livello
+description: >-
+  Archimede Gara di Febbraio 2020 - 2° livello: 17 quesiti (2 livello, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2020_2livello"></div>
 

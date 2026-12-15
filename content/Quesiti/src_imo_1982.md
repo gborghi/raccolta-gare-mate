@@ -5,6 +5,10 @@ competition: IMO 1982 (23rd International Mathematical Olympiad)
 family: imo
 year: '1982'
 level: IMO
+description: >-
+  IMO 1982 (23rd International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Geometria piana, Aritmetica / Teoria dei Numeri,
+  Equazioni funzionali / successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_1982"></div>
 

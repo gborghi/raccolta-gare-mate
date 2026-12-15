@@ -4,6 +4,9 @@ tipo: skill
 concept_id: skill_stima
 tags:
   - graph/skill
+description: >-
+  Abilità: Stima e approssimazione. 139 quesiti che richiedono questa abilità.
+  Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/skill_stima.webp" alt="" loading="lazy">
 

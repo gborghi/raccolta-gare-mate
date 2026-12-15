@@ -5,6 +5,9 @@ competition: Giochi di Archimede 2021 - Gara Biennio (tradizionale)
 family: archimede
 year: '2021'
 level: biennio
+description: >-
+  Giochi di Archimede 2021 - Gara Biennio (tradizionale): 12 quesiti (biennio,
+  Italia). Argomenti principali: Geometria piana, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2021_biennio_tradizionale"></div>
 

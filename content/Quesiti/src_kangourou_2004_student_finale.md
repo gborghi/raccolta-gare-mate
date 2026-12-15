@@ -5,6 +5,10 @@ competition: Kangourou 2004 Student finale nazionale
 family: kangourou
 year: '2004'
 level: kangourou
+description: >-
+  Kangourou 2004 Student finale nazionale: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2004_student_finale"></div>
 
@@ -49,7 +53,7 @@ level: kangourou
 
 *Area regione interna a beta esterna a gamma*
 
-![[src_kangourou_2004_student_finale__probS2.png]]
+![[src_kangourou_2004_student_finale__probs2.png]]
 
 ```tikz
 \begin{document}
@@ -89,7 +93,7 @@ level: kangourou
 
 *The area of the region inside one circle and outside the other*
 
-![[src_kangourou_2004_student_finale__probS2.png]]
+![[src_kangourou_2004_student_finale__probs2.png]]
 
 ```tikz
 \begin{document}
@@ -131,7 +135,7 @@ level: kangourou
 
 *Max tessere a croce sulla scacchiera 8x8*
 
-![[src_kangourou_2004_student_finale__probS3.png]]
+![[src_kangourou_2004_student_finale__probs3.png]]
 
 > Sistemiamo in una scacchiera quadrata $8 \times 8$ delle tessere a forma di croce simmetrica come quella in figura, formate dall'accostamento di 5 quadrati di dimensione identica alle celle della scacchiera, in modo che:
 > - ciascuna di esse vada a coprire esattamente (sovrapponendovisi) 5 delle 64 caselle della scacchiera;
@@ -152,7 +156,7 @@ level: kangourou
 
 *The greatest number of cross tiles the chessboard can hold*
 
-![[src_kangourou_2004_student_finale__probS3.png]]
+![[src_kangourou_2004_student_finale__probs3.png]]
 
 > We place on a square chessboard $8 \times 8$ tiles in the shape of a symmetrical cross like the one in the figure, formed by placing side by side 5 squares of the same size as the cells of the chessboard, so that:
 > - each of them covers exactly (by lying on top of them) 5 of the 64 squares of the chessboard;

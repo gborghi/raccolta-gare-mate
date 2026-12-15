@@ -5,6 +5,9 @@ competition: Coupe Animath Printemps 2025
 family: coupe_animath
 year: '2025'
 level: Coupe Animath Printemps
+description: >-
+  Coupe Animath Printemps 2025: 15 quesiti (Francia). Argomenti principali:
+  Combinatoria, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_canimath_2025_printemps"></div>
 

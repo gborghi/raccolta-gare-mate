@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2024 — Nível Universitário
 family: obm
 year: '2024'
 level: OBM Nível Universitário
+description: >-
+  Olimpíada Brasileira de Matemática 2024 — Nível Universitário — Fase x: 6
+  quesiti (OBM Nível Universitário). Argomenti principali: Algebra, Aritmetica /
+  Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2024_nu_fx"></div>
 

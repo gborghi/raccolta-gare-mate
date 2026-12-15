@@ -5,6 +5,9 @@ competition: Japan Junior Mathematical Olympiad 2006
 family: jjmo
 year: '2006'
 level: JJMO
+description: >-
+  Japan Junior Mathematical Olympiad 2006: 12 quesiti (JJMO, Giappone).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo4q"></div>
 
@@ -51,7 +54,7 @@ level: JJMO
 
 > In the figure below, $ABCD$ is a rectangle with $AB = 4$ and $BC = 5$, and points are marked at equal spacing on each side. Find the area of quadrilateral $PQRS$.
 
-![[src_jjmo4q__Q02.png]]
+![[src_jjmo4q__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -67,7 +70,7 @@ level: JJMO
 
 > Nella figura sottostante, $ABCD$ è un rettangolo con $AB = 4$ e $BC = 5$, e sui lati sono segnati dei punti a spaziatura uniforme. Determinare l'area del quadrilatero $PQRS$.
 
-![[src_jjmo4q__Q02.png]]
+![[src_jjmo4q__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -119,7 +122,7 @@ level: JJMO
 
 > Points $D$, $E$, $F$ are the points where the incircle of triangle $ABC$ touches the sides $AB$, $BC$, $CA$ respectively. Given that $\angle BAC = 70^\circ$, find $\angle DEF$.
 
-![[src_jjmo4q__Q04.png]]
+![[src_jjmo4q__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -135,7 +138,7 @@ level: JJMO
 
 > I punti $D$, $E$, $F$ sono i punti in cui l'incircoscritta al triangolo $ABC$ tocca i lati $AB$, $BC$, $CA$ rispettivamente. Dato che $\angle BAC = 70^\circ$, determina $\angle DEF$.
 
-![[src_jjmo4q__Q04.png]]
+![[src_jjmo4q__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -194,7 +197,7 @@ level: JJMO
 > 
 > Now, when the centroids of adjacent faces of a regular octahedron are connected by edges, a cube is formed. Find the volume of this cube as a fraction of the volume of the original regular octahedron.
 
-![[src_jjmo4q__Q06.png]]
+![[src_jjmo4q__q06.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -212,7 +215,7 @@ level: JJMO
 >
 > Ora, quando i baricentri delle facce adiacenti di un ottaedro regolare vengono collegati da spigoli, si forma un cubo. Determinare il volume di questo cubo come frazione del volume dell'ottaedro regolare originale.
 
-![[src_jjmo4q__Q06.png]]
+![[src_jjmo4q__q06.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -404,7 +407,7 @@ level: JJMO
 > 
 > (2) For good pairs $(m, n)$ with $m, n \le 10$, find the number of such pairs. Note that $(9, 6)$ and $(6, 9)$ are counted as different pairs.
 
-![[src_jjmo4q__Q12.png]]
+![[src_jjmo4q__q12.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_casework|Casework]], [[method_invarianti|Invarianti]], [[method_ricorsione|Ricorsione]]
@@ -432,7 +435,7 @@ level: JJMO
 >
 > (2) Per le coppie buone $(m, n)$ con $m, n \le 10$, determina il numero di tali coppie. Si noti che $(9, 6)$ e $(6, 9)$ sono conteggiate come coppie diverse.
 
-![[src_jjmo4q__Q12.png]]
+![[src_jjmo4q__q12.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_casework|Casework]], [[method_invarianti|Invarianti]], [[method_ricorsione|Ricorsione]]

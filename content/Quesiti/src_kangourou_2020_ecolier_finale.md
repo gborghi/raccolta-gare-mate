@@ -5,6 +5,10 @@ competition: Kangourou 2020 Finale nazionale Ecolier
 family: kangourou
 year: '2020'
 level: kangourou
+description: >-
+  Kangourou 2020 Finale nazionale Ecolier: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2020_ecolier_finale"></div>
 
@@ -17,7 +21,7 @@ level: kangourou
 
 *Quante mosse complete con 1000 spilli (gioco a tre per spillo)*
 
-![[src_kangourou_2020_ecolier_finale__probE1.png]]
+![[src_kangourou_2020_ecolier_finale__probe1.png]]
 
 > Faccio il seguente gioco con gli spilli. Metto sul tavolo uno spillo; poi, a ogni mossa successiva, accosto alla capocchia di ciascuno degli spilli deposti nella mossa precedente le punte di altri tre spilli, come suggerito dalla figura. Se ho una scatola contenente $1000$ spilli, quante mosse complete posso fare, compresa quella con cui ho deposto il primo spillo?
 > 
@@ -36,7 +40,7 @@ level: kangourou
 
 *How many complete moves with 1000 pins (three-per-pin game)?*
 
-![[src_kangourou_2020_ecolier_finale__probE1.png]]
+![[src_kangourou_2020_ecolier_finale__probe1.png]]
 
 > I play the following game with pins. I place one pin on the table; then, on each subsequent move, I bring the points of three other pins close to the heads of each of the pins placed on the previous move, as suggested by the figure. If I have a box containing $1000$ pins, how many complete moves can I make, including the move on which I placed the first pin?
 >
@@ -121,7 +125,7 @@ level: kangourou
 
 *Somma dei quattro numeri di Giulia (somme uguali sulle diagonali)*
 
-![[src_kangourou_2020_ecolier_finale__probE4.png]]
+![[src_kangourou_2020_ecolier_finale__probe4.png]]
 
 ```tikz
 \begin{document}
@@ -161,7 +165,7 @@ level: kangourou
 
 *Sum of Giulia's four numbers (equal sums along the diagonals)*
 
-![[src_kangourou_2020_ecolier_finale__probE4.png]]
+![[src_kangourou_2020_ecolier_finale__probe4.png]]
 
 ```tikz
 \begin{document}
@@ -203,7 +207,7 @@ level: kangourou
 
 *Riempire griglia 6x6 con/senza numero in posizione speciale*
 
-![[src_kangourou_2020_ecolier_finale__probE5.png]]
+![[src_kangourou_2020_ecolier_finale__probe5.png]]
 
 ```tikz
 \begin{document}
@@ -234,7 +238,7 @@ level: kangourou
 
 *Fill a 6x6 grid with/without a number in a special position*
 
-![[src_kangourou_2020_ecolier_finale__probE5.png]]
+![[src_kangourou_2020_ecolier_finale__probe5.png]]
 
 ```tikz
 \begin{document}
@@ -268,7 +272,7 @@ level: kangourou
 
 *Somma dei numeri delle candeline per porzione (due tagli)*
 
-![[src_kangourou_2020_ecolier_finale__probE6.png]]
+![[src_kangourou_2020_ecolier_finale__probe6.png]]
 
 ```tikz
 \begin{document}
@@ -307,7 +311,7 @@ level: kangourou
 
 *Sum of the number of candles per portion (two cuts)*
 
-![[src_kangourou_2020_ecolier_finale__probE6.png]]
+![[src_kangourou_2020_ecolier_finale__probe6.png]]
 
 ```tikz
 \begin{document}

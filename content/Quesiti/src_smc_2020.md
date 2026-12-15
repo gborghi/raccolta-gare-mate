@@ -5,6 +5,9 @@ competition: Senior Mathematical Challenge 2020
 family: smc
 year: '2020'
 level: Senior Mathematical Challenge
+description: >-
+  Senior Mathematical Challenge 2020: 25 quesiti (Regno Unito). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_smc_2020"></div>
 
@@ -109,7 +112,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $28$
 > - **(E)** $30$
 
-![[src_smc_2020__Q03.png]]
+![[src_smc_2020__q03.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_casework|Casework]]
@@ -132,7 +135,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $28$
 > - **(E)** $30$
 
-![[src_smc_2020__Q03.png]]
+![[src_smc_2020__q03.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_casework|Casework]]
@@ -454,7 +457,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $4 - 2\sqrt{2}$
 > - **(E)** $6$
 
-![[src_smc_2020__Q11.png]]
+![[src_smc_2020__q11.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -476,7 +479,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $4 - 2\sqrt{2}$
 > - **(E)** $6$
 
-![[src_smc_2020__Q11.png]]
+![[src_smc_2020__q11.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -585,7 +588,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $180$
 > - **(E)** $216$
 
-![[src_smc_2020__Q14.png]]
+![[src_smc_2020__q14.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -608,7 +611,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $180$
 > - **(E)** $216$
 
-![[src_smc_2020__Q14.png]]
+![[src_smc_2020__q14.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -632,7 +635,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $9\pi + 4\sqrt{3}$
 > - **(E)** $6\pi + \frac{9}{2}$
 
-![[src_smc_2020__Q15.png]]
+![[src_smc_2020__q15.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_trigonometria|Trigonometric techniques]], [[method_simmetria|Using symmetry]]
@@ -655,7 +658,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $9\pi + 4\sqrt{3}$
 > - **(E)** $6\pi + \frac{9}{2}$
 
-![[src_smc_2020__Q15.png]]
+![[src_smc_2020__q15.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
@@ -680,7 +683,7 @@ level: Senior Mathematical Challenge
 > - **(D)** graph D (circle or closed curve)
 > - **(E)** graph E (two straight lines crossing: $y = x+2$ and $y = -x$)
 
-![[src_smc_2020__Q16.png]]
+![[src_smc_2020__q16.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]]
@@ -703,7 +706,7 @@ level: Senior Mathematical Challenge
 > - **(D)** grafico D (cerchio o curva chiusa)
 > - **(E)** grafico E (due rette che si intersecano: $y = x+2$ e $y = -x$)
 
-![[src_smc_2020__Q16.png]]
+![[src_smc_2020__q16.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]]
@@ -946,7 +949,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $4\sqrt{3}$
 > - **(E)** $3\sqrt{7}$
 
-![[src_smc_2020__Q22.png]]
+![[src_smc_2020__q22.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -968,7 +971,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $4\sqrt{3}$
 > - **(E)** $3\sqrt{7}$
 
-![[src_smc_2020__Q22.png]]
+![[src_smc_2020__q22.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -1035,7 +1038,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $4$
 > - **(E)** $5$
 
-![[src_smc_2020__Q24.png]]
+![[src_smc_2020__q24.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -1058,7 +1061,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $4$
 > - **(E)** $5$
 
-![[src_smc_2020__Q24.png]]
+![[src_smc_2020__q24.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
@@ -1083,7 +1086,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $50$
 > - **(E)** $100$
 
-![[src_smc_2020__Q25.png]]
+![[src_smc_2020__q25.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]], [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_casework|Casework]]
@@ -1106,7 +1109,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $50$
 > - **(E)** $100$
 
-![[src_smc_2020__Q25.png]]
+![[src_smc_2020__q25.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]

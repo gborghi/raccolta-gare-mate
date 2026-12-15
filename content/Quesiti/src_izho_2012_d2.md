@@ -5,6 +5,10 @@ competition: International Zhautykov Olympiad 2012 — Day 2
 family: izho
 year: '2012'
 level: Giorno 2
+description: >-
+  International Zhautykov Olympiad 2012 — Day 2: 3 quesiti (Giorno 2,
+  Kazakistan). Argomenti principali: Aritmetica / Teoria dei Numeri, Equazioni
+  funzionali / successioni, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_izho_2012_d2"></div>
 

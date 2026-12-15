@@ -5,6 +5,9 @@ competition: Semifinale di Primavera 2007
 family: bocconi
 year: '2007'
 level: Semifinale di Primavera
+description: >-
+  Semifinale di Primavera 2007: 19 quesiti (Italia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_primavera_2007"></div>
 
@@ -541,7 +544,7 @@ level: Semifinale di Primavera
 
 > Completa il quadrato della figura in cui compaiono già alcuni numeri, in modo che in ogni riga e in ogni colonna la somma dei numeri sia sempre uguale a $30$. Puoi utilizzare i numeri $1$, $2$, $3$, $4$, $5$, $6$, $10$, $11$, $12$, $13$, $14$.
 
-![[src_bocconi_primavera_2007__Q16.png]]
+![[src_bocconi_primavera_2007__q16.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]]
@@ -558,7 +561,7 @@ level: Semifinale di Primavera
 
 > Complete the square in the figure where some numbers already appear, so that in each row and each column the sum of the numbers is always equal to $30$. You can use the numbers $1$, $2$, $3$, $4$, $5$, $6$, $10$, $11$, $12$, $13$, $14$.
 
-![[src_bocconi_primavera_2007__Q16.png]]
+![[src_bocconi_primavera_2007__q16.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_logica|Logic, games, strategies]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -578,7 +581,7 @@ level: Semifinale di Primavera
 > 
 > **Che ore sono?**
 
-![[src_bocconi_primavera_2007__Q17.png]]
+![[src_bocconi_primavera_2007__q17.png]]
 
 **Topic:** [[topic_logica|Logica, giochi, strategie]]
 **Metodo:** [[method_simmetria|Sfruttamento della simmetria]]
@@ -597,7 +600,7 @@ level: Semifinale di Primavera
 >
 > **What time is it?**
 
-![[src_bocconi_primavera_2007__Q17.png]]
+![[src_bocconi_primavera_2007__q17.png]]
 
 
 **Topic:** [[topic_logica|Logic, games and strategies]]
@@ -616,7 +619,7 @@ level: Semifinale di Primavera
 
 > **Qual è l'area della parte tratteggiata in figura?**
 
-![[src_bocconi_primavera_2007__Q18.png]]
+![[src_bocconi_primavera_2007__q18.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -632,7 +635,7 @@ level: Semifinale di Primavera
 
 > What is the area of the hatched part in the figure?
 
-![[src_bocconi_primavera_2007__Q18.png]]
+![[src_bocconi_primavera_2007__q18.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
@@ -649,7 +652,7 @@ level: Semifinale di Primavera
 
 > **Qual è il numero che si trova all'interno di tutti i cerchi?**
 
-![[src_bocconi_primavera_2007__Q19.png]]
+![[src_bocconi_primavera_2007__q19.png]]
 
 **Topic:** [[topic_logica|Logica]], [[topic_insiemi_funzioni|Insiemi e funzioni]]
 **Abilita:** [[skill_lettura_attenta|Lettura attenta]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
@@ -665,7 +668,7 @@ level: Semifinale di Primavera
 
 > What is the number that is inside all the circles?
 
-![[src_bocconi_primavera_2007__Q19.png]]
+![[src_bocconi_primavera_2007__q19.png]]
 
 **Topic:** [[topic_logica|Logic, games, strategies]], [[topic_insiemi_funzioni|Sets and functions]]
 **Abilita:** [[skill_lettura_attenta|Careful reading of the text]], [[skill_ragionamento_geometrico|Geometric reasoning]]

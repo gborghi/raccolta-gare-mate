@@ -5,6 +5,9 @@ competition: China Mathematical Competition 2008
 family: cmc
 year: '2008'
 level: China Mathematical Competition
+description: >-
+  China Mathematical Competition 2008: 15 quesiti (Cina). Argomenti principali:
+  Algebra, Disuguaglianze, Insiemi e funzioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmc_2008"></div>
 
@@ -504,7 +507,7 @@ level: China Mathematical Competition
 
 > As is shown in the figure, $P$ is a moving point on the parabola $y^2 = 2x$, points $B$, $C$ are on the $y$ axis, and the circle $(x-1)^2 + y^2 = 1$ is internally tangent to $\triangle PBC$. Find the minimum value of the area of $\triangle PBC$.
 
-![[src_cn_cmc_2008__Q15.png]]
+![[src_cn_cmc_2008__q15.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_estremalita|Estremalità]], [[method_disuguaglianze|Disuguaglianze]]
@@ -521,7 +524,7 @@ level: China Mathematical Competition
 
 > Come mostrato nella figura, $P$ è un punto mobile sulla parabola $y^2 = 2x$; i punti $B$, $C$ giacciono sull'asse $y$, e il cerchio $(x-1)^2 + y^2 = 1$ è tangente internamente a $\triangle PBC$. Determinare il valore minimo dell'area di $\triangle PBC$.
 
-![[src_cn_cmc_2008__Q15.png]]
+![[src_cn_cmc_2008__q15.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_estremalita|Estremalità]], [[method_disuguaglianze|Disuguaglianze]]

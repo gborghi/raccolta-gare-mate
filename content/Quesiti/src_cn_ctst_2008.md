@@ -5,6 +5,9 @@ competition: China National Team Selection Test 2008
 family: ctst
 year: '2008'
 level: China National Team Selection Test
+description: >-
+  China National Team Selection Test 2008: 6 quesiti (Cina). Argomenti
+  principali: Algebra, Combinatoria, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_ctst_2008"></div>
 

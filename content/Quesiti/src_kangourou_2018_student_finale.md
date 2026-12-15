@@ -5,6 +5,10 @@ competition: Kangourou 2018 Finale Nazionale Student
 family: kangourou
 year: '2018'
 level: kangourou
+description: >-
+  Kangourou 2018 Finale Nazionale Student: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2018_student_finale"></div>
 

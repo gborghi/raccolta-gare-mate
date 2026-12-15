@@ -5,6 +5,9 @@ competition: Regional Mathematical Olympiad 1994
 family: rmo
 year: '1994'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 1994: 8 quesiti (RMO, India). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_1994"></div>
 

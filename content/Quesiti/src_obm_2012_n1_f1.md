@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2012 — Nível 1 — Fase 1
 family: obm
 year: '2012'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2012 — Nível 1 — Fase 1: 20 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2012_n1_f1"></div>
 
@@ -193,7 +197,7 @@ level: OBM Nível 1
 >
 > (A) 15 cm \quad (B) 18 cm \quad (C) 26 cm \quad (D) 39 cm \quad (E) 81 cm
 
-![[src_obm_2012_n1_f1__Q04.png]]
+![[src_obm_2012_n1_f1__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Lettura attenta]], [[skill_modellizzazione|Modellizzazione]]
@@ -210,7 +214,7 @@ level: OBM Nível 1
 > 
 > (A) 15 cm \quad (B) 18 cm \quad (C) 26 cm \quad (D) 39 cm \quad (E) 81 cm
 
-![[src_obm_2012_n1_f1__Q04.png]]
+![[src_obm_2012_n1_f1__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Lettura attenta]], [[skill_modellizzazione|Modellizzazione]]
@@ -351,7 +355,7 @@ level: OBM Nível 1
 >
 > (A) 5 cm \quad (B) 9 cm \quad (C) 18 cm \quad (D) 34 cm \quad (E) 36 cm
 
-![[src_obm_2012_n1_f1__Q07.png]]
+![[src_obm_2012_n1_f1__q07.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -369,7 +373,7 @@ level: OBM Nível 1
 > 
 > (A) 5 cm \quad (B) 9 cm \quad (C) 18 cm \quad (D) 34 cm \quad (E) 36 cm
 
-![[src_obm_2012_n1_f1__Q07.png]]
+![[src_obm_2012_n1_f1__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Combinatorial counting]]
@@ -462,7 +466,7 @@ level: OBM Nível 1
 >
 > (A) 6 \quad (B) 12 \quad (C) 60 \quad (D) 120 \quad (E) infiniti
 
-![[src_obm_2012_n1_f1__Q09.png]]
+![[src_obm_2012_n1_f1__q09.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -482,7 +486,7 @@ level: OBM Nível 1
 > 
 > (A) 6 \quad (B) 12 \quad (C) 60 \quad (D) 120 \quad (E) infinitely many
 
-![[src_obm_2012_n1_f1__Q09.png]]
+![[src_obm_2012_n1_f1__q09.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]
@@ -518,7 +522,7 @@ level: OBM Nível 1
 >
 > (A) 5 \quad (B) 10 \quad (C) 12 \quad (D) 20 \quad (E) 20
 
-![[src_obm_2012_n1_f1__Q10.png]]
+![[src_obm_2012_n1_f1__q10.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_modellizzazione|Modellizzazione]]
@@ -535,7 +539,7 @@ level: OBM Nível 1
 > 
 > (A) 5 \quad (B) 10 \quad (C) 12 \quad (D) 20 \quad (E) 20
 
-![[src_obm_2012_n1_f1__Q10.png]]
+![[src_obm_2012_n1_f1__q10.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_modellizzazione|Modellizzazione]]
@@ -978,7 +982,7 @@ level: OBM Nível 1
 >
 > (A) 100 \quad (B) 102 \quad (C) 104 \quad (D) 106 \quad (E) 108
 
-![[src_obm_2012_n1_f1__Q18.png]]
+![[src_obm_2012_n1_f1__q18.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -996,7 +1000,7 @@ level: OBM Nível 1
 > 
 > (A) 100 \quad (B) 102 \quad (C) 104 \quad (D) 106 \quad (E) 108
 
-![[src_obm_2012_n1_f1__Q18.png]]
+![[src_obm_2012_n1_f1__q18.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_congruenze|Modular arithmetic / congruences]]
@@ -1035,7 +1039,7 @@ level: OBM Nível 1
 >
 > (A) 3 \quad (B) 6 \quad (C) 7 \quad (D) 8 \quad (E) 15
 
-![[src_obm_2012_n1_f1__Q19.png]]
+![[src_obm_2012_n1_f1__q19.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -1053,7 +1057,7 @@ level: OBM Nível 1
 > 
 > (A) 3 \quad (B) 6 \quad (C) 7 \quad (D) 8 \quad (E) 15
 
-![[src_obm_2012_n1_f1__Q19.png]]
+![[src_obm_2012_n1_f1__q19.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -1092,7 +1096,7 @@ level: OBM Nível 1
 >
 > (A) 1 \quad (B) 2 \quad (C) 3 \quad (D) 4 \quad (E) 5
 
-![[src_obm_2012_n1_f1__Q20.png]]
+![[src_obm_2012_n1_f1__q20.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -1110,7 +1114,7 @@ level: OBM Nível 1
 > 
 > (A) 1 \quad (B) 2 \quad (C) 3 \quad (D) 4 \quad (E) 5
 
-![[src_obm_2012_n1_f1__Q20.png]]
+![[src_obm_2012_n1_f1__q20.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_casework|Casework]], [[method_doppio_conteggio|Double counting]]

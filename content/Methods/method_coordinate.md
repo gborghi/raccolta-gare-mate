@@ -4,6 +4,9 @@ tipo: method
 concept_id: method_coordinate
 tags:
   - graph/method
+description: >-
+  Metodo: Metodo delle coordinate. 440 quesiti risolti con questo metodo.
+  Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/method_coordinate.webp" alt="" loading="lazy">
 

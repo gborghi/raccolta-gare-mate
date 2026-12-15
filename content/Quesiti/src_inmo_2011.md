@@ -5,6 +5,9 @@ competition: Indian National Mathematical Olympiad 2011
 family: inmo
 year: '2011'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 2011: 6 quesiti (INMO). Argomenti
+  principali: Geometria piana, Algebra, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_2011"></div>
 
@@ -112,7 +115,7 @@ level: INMO
 
 > Suppose five of the nine vertices of a regular nine-sided polygon are arbitrarily chosen. Show that one can select four among these five such that they are the vertices of a trapezium.
 
-![[src_inmo_2011__Q04.png]]
+![[src_inmo_2011__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_cassetti|Principio dei cassetti]], [[method_simmetria|Simmetria]]
@@ -128,7 +131,7 @@ level: INMO
 
 > Siano scelti arbitrariamente cinque dei nove vertici di un ennagono regolare. Dimostrare che è possibile scegliere quattro di questi cinque vertici in modo che essi siano i vertici di un trapezio.
 
-![[src_inmo_2011__Q04.png]]
+![[src_inmo_2011__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_cassetti|Principio dei cassetti]], [[method_simmetria|Simmetria]]

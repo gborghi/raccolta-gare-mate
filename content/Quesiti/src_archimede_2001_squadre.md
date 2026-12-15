@@ -5,6 +5,10 @@ competition: Archimede 2001 - Gara Nazionale a Squadre (Cesenatico)
 family: archimede
 year: '2001'
 level: squadre
+description: >-
+  Archimede 2001 - Gara Nazionale a Squadre (Cesenatico): 25 quesiti (squadre,
+  Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria
+  piana, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2001_squadre"></div>
 

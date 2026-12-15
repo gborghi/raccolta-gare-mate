@@ -5,6 +5,9 @@ competition: Kangourou 2026 Ecolier finale
 family: kangourou
 year: '2026'
 level: kangourou
+description: >-
+  Kangourou 2026 Ecolier finale: 6 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria solida.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2026_ecolier_finale"></div>
 

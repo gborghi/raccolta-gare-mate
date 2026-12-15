@@ -5,6 +5,9 @@ competition: Giochi di Archimede 2026 - Biennio
 family: archimede
 year: '2026'
 level: biennio
+description: >-
+  Giochi di Archimede 2026 - Biennio: 16 quesiti (biennio, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2026_biennio"></div>
 

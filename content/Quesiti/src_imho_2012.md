@@ -5,6 +5,10 @@ competition: IMO 2012 (LIII International Mathematical Olympiad)
 family: imo
 year: '2012'
 level: IMO
+description: >-
+  IMO 2012 (LIII International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_2012"></div>
 

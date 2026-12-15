@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 2014-15 — Round 1
 family: bmo
 year: '2014'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 2014-15 — Round 1: 6 quesiti (BMO Round 1, Regno
+  Unito). Argomenti principali: Aritmetica / Teoria dei Numeri, Equazioni
+  funzionali / successioni, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_2014-15_round1"></div>
 

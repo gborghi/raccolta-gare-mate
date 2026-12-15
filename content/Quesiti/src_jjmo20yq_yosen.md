@@ -5,6 +5,10 @@ competition: Japan Junior Mathematical Olympiad 2022 — Yosen (Preliminary)
 family: jjmo
 year: '2022'
 level: JJMO Yosen
+description: >-
+  Japan Junior Mathematical Olympiad 2022 — Yosen (Preliminary): 12 quesiti
+  (JJMO Yosen, Giappone). Argomenti principali: Combinatoria, Aritmetica /
+  Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo20yq_yosen"></div>
 
@@ -83,7 +87,7 @@ level: JJMO Yosen
 
 > A pentagon $ABCDE$ is inscribed in a circle. The quadrilateral $BCDE$ is a rectangle satisfying $BC = DE - 1$, and $AB = EA = 6$. Find the radius of the circle. (Here $XY$ denotes the length of segment $XY$.)
 
-![[src_jjmo20yq_yosen__Q03.png]]
+![[src_jjmo20yq_yosen__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]
@@ -100,7 +104,7 @@ level: JJMO Yosen
 
 > Un pentagono $ABCDE$ è inscritto in una circonferenza. Il quadrilatero $BCDE$ è un rettangolo che soddisfa $BC = DE - 1$ e $AB = EA = 6$. Determinare il raggio della circonferenza. (Qui $XY$ denota la lunghezza del segmento $XY$.)
 
-![[src_jjmo20yq_yosen__Q03.png]]
+![[src_jjmo20yq_yosen__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]
@@ -180,7 +184,7 @@ level: JJMO Yosen
 
 > Right triangles $ABC$, $ADE$, $EFG$ have right angles at $C$, $E$, $G$ respectively, and are arranged so that they share vertices as shown in the figure below (the figure is a 3D-looking pyramid with $B$, $D$ and $F$, $G$ labeled). The pentagon $ABDGE$ has area $23$, and $AB = 8$. Given that $FD > DG$, find the length $FD$. (Here $XY$ denotes the length of segment $XY$.)
 
-![[src_jjmo20yq_yosen__Q06.png]]
+![[src_jjmo20yq_yosen__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_casework|Casework]]
@@ -197,7 +201,7 @@ level: JJMO Yosen
 
 > I triangoli rettangoli $ABC$, $ADE$, $EFG$ hanno angoli retti rispettivamente in $C$, $E$, $G$, e sono disposti in modo da condividere i vertici come mostrato nella figura sottostante (la figura è una piramide dall'aspetto tridimensionale con $B$, $D$ e $F$, $G$ etichettati). Il pentagono $ABDGE$ ha area $23$, e $AB = 8$. Dato che $FD > DG$, determina la lunghezza $FD$. (Qui $XY$ denota la lunghezza del segmento $XY$.)
 
-![[src_jjmo20yq_yosen__Q06.png]]
+![[src_jjmo20yq_yosen__q06.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -248,7 +252,7 @@ level: JJMO Yosen
 
 > Consider a solid made of $20$ unit cubes ($1 \times 1 \times 1$ blocks), obtained from a $3 \times 3 \times 3$ cube by removing the center block and all six blocks sharing a face with it (so $7$ blocks are removed). Assign one integer from $\{1, 2, 3, 4, 5, 6, 7, 8\}$ to each of the $20$ remaining blocks, using each integer exactly once. For each of the six outer faces of the solid, the $8$ blocks that are visible on that face must receive all $8$ different integers. Two assignments are considered different if they differ on at least one block. Find the number of valid assignments.
 
-![[src_jjmo20yq_yosen__Q08.png]]
+![[src_jjmo20yq_yosen__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_simmetria|Simmetria]]
@@ -265,7 +269,7 @@ level: JJMO Yosen
 
 > Si consideri un solido composto da $20$ cubi unitari ($1 \times 1 \times 1$ blocchi), ottenuto da un cubo $3 \times 3 \times 3$ rimuovendo il blocco centrale e tutti e sei i blocchi ad esso connessi per una faccia (pertanto vengono rimossi $7$ blocchi). Si assegni a ciascuno dei $20$ blocchi rimanenti un intero appartenente a $\{1, 2, 3, 4, 5, 6, 7, 8\}$, utilizzando ciascun intero esattamente una volta. Per ciascuna delle sei facce esterne del solido, i $8$ blocchi visibili su quella faccia devono ricevere tutti i $8$ interi distinti. Due assegnazioni si considerano diverse se differiscono almeno su un blocco. Determinare il numero di assegnazioni valide.
 
-![[src_jjmo20yq_yosen__Q08.png]]
+![[src_jjmo20yq_yosen__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_simmetria|Simmetria]]
@@ -379,7 +383,7 @@ level: JJMO Yosen
 
 > A building has $3$ floors, each containing $40$ rooms arranged along a corridor, as shown in the figure (the rooms are represented by dots $\bullet$ and the corridors connecting adjacent rooms by line segments). In each room, at most one robot may be placed. Each placed robot is assigned exactly one corridor (edge) connected to its room. All robots then simultaneously move along their assigned corridor to the room at the other end, and simultaneously stop. During this movement, no two robots may occupy the same position at the same time (i.e., they must not meet), and the rooms where the robots arrive must all be distinct. Let $N$ be the maximum number of robots that can be placed satisfying these conditions. When $N$ robots are placed, find the number of valid ways to place the $N$ robots and assign each one a corridor. (Robots are considered indistinguishable.)
 
-![[src_jjmo20yq_yosen__Q12.png]]
+![[src_jjmo20yq_yosen__q12.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_grafi|Grafi]]
@@ -396,7 +400,7 @@ level: JJMO Yosen
 
 > Un edificio ha $3$ piani, ciascuno dei quali contiene $40$ stanze disposte lungo un corridoio, come mostrato nella figura (le stanze sono rappresentate da punti $\bullet$ e i corridoi che collegano le stanze adiacenti da segmenti di retta). In ciascuna stanza si può collocare al massimo un robot. A ciascun robot collocato viene assegnato esattamente un corridoio (spigolo) collegato alla sua stanza. Successivamente, tutti i robot si muovono simultaneamente lungo il corridoio assegnato verso la stanza all'altra estremità e si fermano simultaneamente. Durante questo movimento, non due robot possono occupare la stessa posizione nello stesso istante (cioè non devono incontrarsi), e le stanze in cui i robot arrivano devono essere tutte distinte. Sia $N$ il numero massimo di robot che si possono collocare soddisfacendo queste condizioni. Quando vengono collocati $N$ robot, determinare il numero di modi validi per collocare i $N$ robot e assegnare a ciascuno un corridoio. (I robot si considerano indistinguibili.)
 
-![[src_jjmo20yq_yosen__Q12.png]]
+![[src_jjmo20yq_yosen__q12.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_grafi|Grafi]]

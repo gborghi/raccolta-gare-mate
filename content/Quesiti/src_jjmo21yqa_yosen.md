@@ -5,6 +5,10 @@ competition: Japan Junior Mathematical Olympiad 2023 — Yosen (Preliminary)
 family: jjmo
 year: '2023'
 level: JJMO Yosen
+description: >-
+  Japan Junior Mathematical Olympiad 2023 — Yosen (Preliminary): 12 quesiti
+  (JJMO Yosen, Giappone). Argomenti principali: Combinatoria, Geometria piana,
+  Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo21yqa_yosen"></div>
 
@@ -51,7 +55,7 @@ level: JJMO Yosen
 
 > There is a trapezoid $ABCD$ with $AD \parallel BC$, $\angle A = \angle B = 90^\circ$, $AB = 8$, $BC = 11$, and $DA = 6$. Points $P, Q, R, S$ lie on sides $AB$, $BC$, $CD$, $DA$ respectively, and the quadrilateral $PQRS$ is a square. Find the value of $\dfrac{CR}{RD}$. (Here $XY$ denotes the length of segment $XY$.)
 
-![[src_jjmo21yqa_yosen__Q02.png]]
+![[src_jjmo21yqa_yosen__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -68,7 +72,7 @@ level: JJMO Yosen
 
 > C'è un trapezio $ABCD$ con $AD \parallel BC$, $\angle A = \angle B = 90^\circ$, $AB = 8$, $BC = 11$ e $DA = 6$. I punti $P, Q, R, S$ giacciono rispettivamente sui lati $AB$, $BC$, $CD$, $DA$, e il quadrilatero $PQRS$ è un quadrato. Determinare il valore di $\dfrac{CR}{RD}$. (Qui $XY$ denota la lunghezza del segmento $XY$.)
 
-![[src_jjmo21yqa_yosen__Q02.png]]
+![[src_jjmo21yqa_yosen__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -284,7 +288,7 @@ level: JJMO Yosen
 > \item For every good edge, the two small triangles having it as a side are colored the same color.
 > \end{itemize}
 
-![[src_jjmo21yqa_yosen__Q09.png]]
+![[src_jjmo21yqa_yosen__q09.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_invarianti|Invarianti]], [[method_conteggio|Conteggio]]
@@ -304,7 +308,7 @@ level: JJMO Yosen
 > \item Per ogni cella, tra i quattro piccoli triangoli in essa contenuti, il numero colorato in rosso è esattamente $1$ o $3$. \item Per ogni spigolo buono, i due piccoli triangoli che hanno tale spigolo come lato sono colorati dello stesso colore.
 > \end{itemize}
 
-![[src_jjmo21yqa_yosen__Q09.png]]
+![[src_jjmo21yqa_yosen__q09.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]

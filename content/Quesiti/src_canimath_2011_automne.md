@@ -5,6 +5,9 @@ competition: Coupe Animath Automne 2011
 family: coupe_animath
 year: '2011'
 level: Coupe Animath Automne
+description: >-
+  Coupe Animath Automne 2011: 8 quesiti (Francia). Argomenti principali:
+  Algebra, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_canimath_2011_automne"></div>
 

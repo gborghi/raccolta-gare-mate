@@ -5,6 +5,10 @@ competition: Kangourou 2018 Semifinale Ecolier
 family: kangourou
 year: '2018'
 level: kangourou
+description: >-
+  Kangourou 2018 Semifinale Ecolier: 15 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Logica, giochi, strategie,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2018_ecolier_semif"></div>
 

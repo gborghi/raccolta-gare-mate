@@ -5,6 +5,10 @@ competition: Gara a Squadre Archimede 2008 (locale)
 family: archimede
 year: '2008'
 level: squadre
+description: >-
+  Gara a Squadre Archimede 2008 (locale): 24 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_gs_2008"></div>
 

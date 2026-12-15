@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2008 — Nível 1 — Fase 3
 family: obm
 year: '2008'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2008 — Nível 1 — Fase 3: 5 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2008_n1_f3"></div>
 
@@ -40,7 +44,7 @@ level: OBM Nível 1
 > a) Dimostrare che il quadrilatero evidenziato è un quadrato.
 > b) Calcola l'area del quadrato evidenziato.
 
-![[src_obm_2008_n1_f3__Q01.png]]
+![[src_obm_2008_n1_f3__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -59,7 +63,7 @@ level: OBM Nível 1
 > a) Show that the highlighted quadrilateral is a square.
 > b) Calculate the area of the highlighted square.
 
-![[src_obm_2008_n1_f3__Q01.png]]
+![[src_obm_2008_n1_f3__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -165,7 +169,7 @@ level: OBM Nível 1
 > a) Determinare in quanti modi Jade può effettuare un ricoprimento per $n = 1, 2, 3, 4, 5, 6, 7$.
 > b) In quanti modi Jade può ricoprire la tavola per $n = 15$?
 
-![[src_obm_2008_n1_f3__Q03.png]]
+![[src_obm_2008_n1_f3__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -185,7 +189,7 @@ level: OBM Nível 1
 > a) Determine in how many ways Jade can make a covering for $n = 1, 2, 3, 4, 5, 6, 7$.
 > b) In how many ways can Jade cover the board for $n = 15$?
 
-![[src_obm_2008_n1_f3__Q03.png]]
+![[src_obm_2008_n1_f3__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -238,7 +242,7 @@ level: OBM Nível 1
 >
 > b) Sia $ABCDE$ un pentagono con tutti i lati uguali e tale che la misura dell'angolo interno nei vertici $A$ e $B$ sia $m(\hat{A}) = 100^\circ$ e $m(\hat{B}) = 80^\circ$. Dimostrare che è possibile tassellare il piano con copie di questo pentagono, senza sovrapposizioni.
 
-![[src_obm_2008_n1_f3__Q04.png]]
+![[src_obm_2008_n1_f3__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_casework|Casework]]
@@ -266,7 +270,7 @@ level: OBM Nível 1
 > 
 > b) Let $ABCDE$ be a pentagon with all sides equal and such that the measure of the interior angle at vertices $A$ and $B$ is $m(\hat{A}) = 100^\circ$ and $m(\hat{B}) = 80^\circ$. Show that it is possible to tile the plane with copies of this pentagon, without overlaps.
 
-![[src_obm_2008_n1_f3__Q04.png]]
+![[src_obm_2008_n1_f3__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_casework|Casework]]

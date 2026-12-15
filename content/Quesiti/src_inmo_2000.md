@@ -5,6 +5,9 @@ competition: Indian National Mathematical Olympiad 2000
 family: inmo
 year: '2000'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 2000: 6 quesiti (INMO). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_2000"></div>
 

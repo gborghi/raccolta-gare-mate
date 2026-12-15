@@ -5,6 +5,9 @@ competition: Giochi d'Autunno 2008
 family: bocconi
 year: '2008'
 level: Giochi d'Autunno
+description: >-
+  Giochi d'Autunno 2008: 17 quesiti (Italia). Argomenti principali: Aritmetica /
+  Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_autunno_2008"></div>
 
@@ -51,7 +54,7 @@ level: Giochi d'Autunno
 
 > Il puzzle che vedete in figura è formato da due pezzi identici. Evidenziate il contorno di divisione tra i due pezzi (sapendo che uno è stato ribaltato).
 
-![[src_bocconi_autunno_2008__Q02.png]]
+![[src_bocconi_autunno_2008__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_logica|Logica, giochi, strategie]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -68,7 +71,7 @@ level: Giochi d'Autunno
 
 > The puzzle shown in the figure consists of two identical pieces. Highlight the division line between the two pieces (knowing that one has been flipped).
 
-![[src_bocconi_autunno_2008__Q02.png]]
+![[src_bocconi_autunno_2008__q02.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_logica|Logic, games and strategies]]
@@ -121,7 +124,7 @@ level: Giochi d'Autunno
 > - la somma dei numeri scritti nei tre dischi grigi sia uguale a quella dei tre numeri scritti nei dischi bianchi collegati dalle linee tratteggiate.
 > Completa il disegno, scrivendo i numeri da 3 a 7.
 
-![[src_bocconi_autunno_2008__Q04.png]]
+![[src_bocconi_autunno_2008__q04.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]], [[method_doppio_conteggio|Doppio conteggio]]
@@ -141,7 +144,7 @@ level: Giochi d'Autunno
 > - the sum of the numbers written on the three grey discs is equal to the sum of the three numbers written on the white discs connected by the dashed lines.
 > Complete the drawing by writing in the numbers from 3 to 7.
 
-![[src_bocconi_autunno_2008__Q04.png]]
+![[src_bocconi_autunno_2008__q04.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]
@@ -356,7 +359,7 @@ level: Giochi d'Autunno
 
 > Completa la tabella in modo che tutte le operazioni indicate risultino esatte. La prima riga inizia con $6$, $6$, $6$ e il segno $-$; la seconda riga contiene una moltiplicazione con il fattore $3$; le colonne e righe devono essere consistenti con i segni dati.
 
-![[src_bocconi_autunno_2008__Q11.png]]
+![[src_bocconi_autunno_2008__q11.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -373,7 +376,7 @@ level: Giochi d'Autunno
 
 > Complete the table so that all the operations indicated are correct. The first row starts with $6$, $6$, $6$ and the symbol $-$; the second row contains a multiplication with the factor $3$; the columns and rows must be consistent with the given symbols.
 
-![[src_bocconi_autunno_2008__Q11.png]]
+![[src_bocconi_autunno_2008__q11.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -423,7 +426,7 @@ level: Giochi d'Autunno
 
 > Tracciate dei segmenti che colleghino i vertici dei quadratini della figura, in modo da dividerla in due parti identiche (le due parti identiche possono sovrapporsi anche mediante una rotazione).
 
-![[src_bocconi_autunno_2008__Q13.png]]
+![[src_bocconi_autunno_2008__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_casework|Casework]]
@@ -440,7 +443,7 @@ level: Giochi d'Autunno
 
 > Draw line segments connecting the vertices of the small squares in the figure so as to divide the figure into two identical parts (the two identical parts may also be superimposed by rotation).
 
-![[src_bocconi_autunno_2008__Q13.png]]
+![[src_bocconi_autunno_2008__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_simmetria|Using symmetry]], [[method_casework|Case analysis]]
@@ -490,7 +493,7 @@ level: Giochi d'Autunno
 
 > Qual è il numero massimo di caselle che si possono annerire, nella griglia $7 \times 7$ della figura, senza mai formare tre caselle consecutive, allineate orizzontalmente o verticalmente?
 
-![[src_bocconi_autunno_2008__Q15.png]]
+![[src_bocconi_autunno_2008__q15.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_colorazione|Colorazione]], [[method_estremalita|Estremalità]]
@@ -507,7 +510,7 @@ level: Giochi d'Autunno
 
 > What is the maximum number of cells that can be blackened in the $7 \times 7$ grid in the figure without ever forming three consecutive cells aligned horizontally or vertically?
 
-![[src_bocconi_autunno_2008__Q15.png]]
+![[src_bocconi_autunno_2008__q15.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]]

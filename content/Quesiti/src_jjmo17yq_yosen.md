@@ -5,6 +5,10 @@ competition: Japan Junior Mathematical Olympiad 2019 — Yosen (Preliminary)
 family: jjmo
 year: '2019'
 level: JJMO Yosen
+description: >-
+  Japan Junior Mathematical Olympiad 2019 — Yosen (Preliminary): 12 quesiti
+  (JJMO Yosen, Giappone). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo17yq_yosen"></div>
 
@@ -82,7 +86,7 @@ level: JJMO Yosen
 
 > Quadrilateral $ABCD$ and quadrilateral $DEFG$ are both rectangles. The three points $A, D, E$ lie on one straight line in this order, and the three points $C, D, G$ lie on one straight line in this order. Given that $\angle GAD = 36^\circ$, $\angle GCF = 15^\circ$ and $BE = CF$ hold, find the measure of $\angle AEB$. (Here $XY$ denotes the length of segment $XY$.)
 
-![[src_jjmo17yq_yosen__Q03.png]]
+![[src_jjmo17yq_yosen__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_casework|Casework]]
@@ -99,7 +103,7 @@ level: JJMO Yosen
 
 > Il quadrilatero $ABCD$ e il quadrilatero $DEFG$ sono entrambi rettangoli. I tre punti $A, D, E$ giacciono su una stessa retta in questo ordine, e i tre punti $C, D, G$ giacciono su una stessa retta in questo ordine. Dato che valgono $\angle GAD = 36^\circ$, $\angle GCF = 15^\circ$ e $BE = CF$, determina la misura di $\angle AEB$. (Qui $XY$ indica la lunghezza del segmento $XY$.)
 
-![[src_jjmo17yq_yosen__Q03.png]]
+![[src_jjmo17yq_yosen__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_casework|Casework]]

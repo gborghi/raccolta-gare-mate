@@ -5,6 +5,9 @@ competition: Concours Général des Lycées 1995 — Matematica
 family: concours_generale
 year: '1995'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 1995 — Matematica: 4 quesiti (Francia). Argomenti
+  principali: Geometria piana, Geometria analitica, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_1995"></div>
 

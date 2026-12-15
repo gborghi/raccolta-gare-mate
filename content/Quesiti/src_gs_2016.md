@@ -5,6 +5,9 @@ competition: Coppa Gauss 2016 - Gara a squadre (qualificazione)
 family: archimede
 year: '2016'
 level: squadre
+description: >-
+  Coppa Gauss 2016 - Gara a squadre (qualificazione): 24 quesiti (Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_gs_2016"></div>
 

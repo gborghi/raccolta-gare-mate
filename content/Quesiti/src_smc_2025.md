@@ -5,6 +5,9 @@ competition: Senior Mathematical Challenge 2025
 family: smc
 year: '2025'
 level: Senior Mathematical Challenge
+description: >-
+  Senior Mathematical Challenge 2025: 25 quesiti (Regno Unito). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_smc_2025"></div>
 
@@ -66,7 +69,7 @@ level: Senior Mathematical Challenge
 > - **(D)** \frac{3}{9}
 > - **(E)** \frac{4}{9}
 
-![[src_smc_2025__Q02.png]]
+![[src_smc_2025__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Combinatorial counting]]
@@ -87,7 +90,7 @@ level: Senior Mathematical Challenge
 > - **(D)** \frac{3}{9}
 > - **(E)** \frac{4}{9}
 
-![[src_smc_2025__Q02.png]]
+![[src_smc_2025__q02.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -198,7 +201,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 2:3
 > - **(E)** 4:9
 
-![[src_smc_2025__Q05.png]]
+![[src_smc_2025__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -220,7 +223,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 2:3
 > - **(E)** 4:9
 
-![[src_smc_2025__Q05.png]]
+![[src_smc_2025__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -330,7 +333,7 @@ level: Senior Mathematical Challenge
 > - **(D)** \frac{\sqrt{3}}{4}
 > - **(E)** \frac{\sqrt{2}\pi}{9}
 
-![[src_smc_2025__Q08.png]]
+![[src_smc_2025__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometric techniques]], [[method_simmetria|Using symmetry]]
@@ -353,7 +356,7 @@ level: Senior Mathematical Challenge
 > - **(D)** \frac{\sqrt{3}}{4}
 > - **(E)** \frac{\sqrt{2}\pi}{9}
 
-![[src_smc_2025__Q08.png]]
+![[src_smc_2025__q08.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -465,7 +468,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $\frac{17}{\sqrt{2}}$
 > - **(E)** $10\sqrt{2}$
 
-![[src_smc_2025__Q11.png]]
+![[src_smc_2025__q11.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate method]]
@@ -488,7 +491,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $\frac{17}{\sqrt{2}}$
 > - **(E)** $10\sqrt{2}$
 
-![[src_smc_2025__Q11.png]]
+![[src_smc_2025__q11.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -557,7 +560,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $8\pi a^2$
 > - **(E)** $10\pi a^2$
 
-![[src_smc_2025__Q13.png]]
+![[src_smc_2025__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate method]], [[method_simmetria|Using symmetry]]
@@ -580,7 +583,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $8\pi a^2$
 > - **(E)** $10\pi a^2$
 
-![[src_smc_2025__Q13.png]]
+![[src_smc_2025__q13.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -692,7 +695,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $8 - 2\sqrt{2}$
 > - **(E)** $4 + 2\sqrt{3}$
 
-![[src_smc_2025__Q16.png]]
+![[src_smc_2025__q16.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate method]], [[method_trigonometria|Trigonometric techniques]], [[method_simmetria|Using symmetry]]
@@ -715,7 +718,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $8 - 2\sqrt{2}$
 > - **(E)** $4 + 2\sqrt{3}$
 
-![[src_smc_2025__Q16.png]]
+![[src_smc_2025__q16.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -740,7 +743,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 10
 > - **(E)** 11
 
-![[src_smc_2025__Q17.png]]
+![[src_smc_2025__q17.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -763,7 +766,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 10
 > - **(E)** 11
 
-![[src_smc_2025__Q17.png]]
+![[src_smc_2025__q17.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -916,7 +919,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 300
 > - **(E)** 360
 
-![[src_smc_2025__Q21.png]]
+![[src_smc_2025__q21.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Using symmetry]]
@@ -939,7 +942,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 300
 > - **(E)** 360
 
-![[src_smc_2025__Q21.png]]
+![[src_smc_2025__q21.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -1048,7 +1051,7 @@ level: Senior Mathematical Challenge
 > - **(D)** Graph D
 > - **(E)** Graph E
 
-![[src_smc_2025__Q24.png]]
+![[src_smc_2025__q24.png]]
 
 **Topic:** [[topic_insiemi_funzioni|Insiemi e funzioni]]
 **Metodo:** [[method_casework|Casework]]
@@ -1071,7 +1074,7 @@ level: Senior Mathematical Challenge
 > - **(D)** Grafico D
 > - **(E)** Grafico E
 
-![[src_smc_2025__Q24.png]]
+![[src_smc_2025__q24.png]]
 
 **Topic:** [[topic_insiemi_funzioni|Insiemi e funzioni]]
 **Metodo:** [[method_casework|Casework]]
@@ -1095,7 +1098,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 54
 > - **(E)** 60
 
-![[src_smc_2025__Q25.png]]
+![[src_smc_2025__q25.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -1118,7 +1121,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 54
 > - **(E)** 60
 
-![[src_smc_2025__Q25.png]]
+![[src_smc_2025__q25.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]

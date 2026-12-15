@@ -5,6 +5,10 @@ competition: Japan Junior Mathematical Olympiad 2023 — Honsen (Final)
 family: jjmo
 year: '2023'
 level: JJMO Honsen
+description: >-
+  Japan Junior Mathematical Olympiad 2023 — Honsen (Final): 5 quesiti (JJMO
+  Honsen, Giappone). Argomenti principali: Algebra, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo21hq_honsen"></div>
 

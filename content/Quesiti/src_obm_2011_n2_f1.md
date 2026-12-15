@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2011 — Nível 2 — Fase 1
 family: obm
 year: '2011'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2011 — Nível 2 — Fase 1: 25 quesiti (OBM
+  Nível 2). Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2011_n2_f1"></div>
 
@@ -37,7 +41,7 @@ level: OBM Nível 2
 >
 > (A) $11$ \quad (B) $14$ \quad (C) $12$ \quad (D) $10$ \quad (E) $15$
 
-![[src_obm_2011_n2_f1__Q01.png]]
+![[src_obm_2011_n2_f1__q01.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
@@ -55,7 +59,7 @@ level: OBM Nível 2
 > 
 > (A) $11$ \quad (B) $14$ \quad (C) $12$ \quad (D) $10$ \quad (E) $15$
 
-![[src_obm_2011_n2_f1__Q01.png]]
+![[src_obm_2011_n2_f1__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]], [[method_grafi|Graph theory]]
@@ -92,7 +96,7 @@ level: OBM Nível 2
 >
 > (A) $6\,\text{m}$ \quad (B) $8\,\text{m}$ \quad (C) $10\,\text{m}$ \quad (D) $16\,\text{m}$ \quad (E) $24\,\text{m}$
 
-![[src_obm_2011_n2_f1__Q02.png]]
+![[src_obm_2011_n2_f1__q02.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
@@ -110,7 +114,7 @@ level: OBM Nível 2
 > 
 > (A) $6\,\text{m}$ \quad (B) $8\,\text{m}$ \quad (C) $10\,\text{m}$ \quad (D) $16\,\text{m}$ \quad (E) $24\,\text{m}$
 
-![[src_obm_2011_n2_f1__Q02.png]]
+![[src_obm_2011_n2_f1__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]]
@@ -147,7 +151,7 @@ level: OBM Nível 2
 >
 > (A) $6$ \quad (B) $8$ \quad (C) $9$ \quad (D) $10$ \quad (E) $12$
 
-![[src_obm_2011_n2_f1__Q03.png]]
+![[src_obm_2011_n2_f1__q03.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_solida|Geometria solida]], [[topic_combinatoria|Combinatoria]]
@@ -165,7 +169,7 @@ level: OBM Nível 2
 > 
 > (A) $6$ \quad (B) $8$ \quad (C) $9$ \quad (D) $10$ \quad (E) $12$
 
-![[src_obm_2011_n2_f1__Q03.png]]
+![[src_obm_2011_n2_f1__q03.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_solida|Geometria solida]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]
@@ -304,7 +308,7 @@ level: OBM Nível 2
 >
 > (A) $12$ cm \quad (B) $16$ cm \quad (C) $18$ cm \quad (D) $24$ cm \quad (E) $36$ cm
 
-![[src_obm_2011_n2_f1__Q06.png]]
+![[src_obm_2011_n2_f1__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -322,7 +326,7 @@ level: OBM Nível 2
 > 
 > (A) $12$ cm \quad (B) $16$ cm \quad (C) $18$ cm \quad (D) $24$ cm \quad (E) $36$ cm
 
-![[src_obm_2011_n2_f1__Q06.png]]
+![[src_obm_2011_n2_f1__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -813,7 +817,7 @@ level: OBM Nível 2
 
 > Topazio ha disegnato le figure mostrate qui sotto, tranne una, sollevando la matita dal foglio esattamente una volta e senza mai passare due volte sulla stessa linea. Quale delle figure qui sotto è quella che non ha disegnato?
 
-![[src_obm_2011_n2_f1__Q16.png]]
+![[src_obm_2011_n2_f1__q16.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
@@ -829,7 +833,7 @@ level: OBM Nível 2
 
 > Topazio drew the figures shown below, except for one, lifting the pencil from the paper exactly once and never passing over the same line twice. Which of the figures below is the one he did NOT draw?
 
-![[src_obm_2011_n2_f1__Q16.png]]
+![[src_obm_2011_n2_f1__q16.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_grafi|Grafi]], [[method_casework|Casework]]
@@ -866,7 +870,7 @@ level: OBM Nível 2
 >
 > (A) $80$ \quad (B) $90$ \quad (C) $100$ \quad (D) $110$ \quad (E) $120$
 
-![[src_obm_2011_n2_f1__Q17.png]]
+![[src_obm_2011_n2_f1__q17.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -884,7 +888,7 @@ level: OBM Nível 2
 > 
 > (A) $80$ \quad (B) $90$ \quad (C) $100$ \quad (D) $110$ \quad (E) $120$
 
-![[src_obm_2011_n2_f1__Q17.png]]
+![[src_obm_2011_n2_f1__q17.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -1023,7 +1027,7 @@ level: OBM Nível 2
 >
 > (A) $3^4$ \quad (B) $246$ \quad (C) $178$ \quad (D) $150$ \quad (E) $120$
 
-![[src_obm_2011_n2_f1__Q20.png]]
+![[src_obm_2011_n2_f1__q20.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
@@ -1041,7 +1045,7 @@ level: OBM Nível 2
 > 
 > (A) $3^4$ \quad (B) $246$ \quad (C) $178$ \quad (D) $150$ \quad (E) $120$
 
-![[src_obm_2011_n2_f1__Q20.png]]
+![[src_obm_2011_n2_f1__q20.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_grafi|Graph theory]]
@@ -1303,7 +1307,7 @@ level: OBM Nível 2
 >
 > (A) $69$ \quad (B) $58$ \quad (C) $59$ \quad (D) $61$ \quad (E) $57$
 
-![[src_obm_2011_n2_f1__Q25.png]]
+![[src_obm_2011_n2_f1__q25.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -1321,7 +1325,7 @@ level: OBM Nível 2
 > 
 > (A) $69$ \quad (B) $58$ \quad (C) $59$ \quad (D) $61$ \quad (E) $57$
 
-![[src_obm_2011_n2_f1__Q25.png]]
+![[src_obm_2011_n2_f1__q25.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]], [[method_doppio_conteggio|Double counting]]

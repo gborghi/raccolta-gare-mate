@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2022 — Nível 3 — Fase x
 family: obm
 year: '2022'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2022 — Nível 3 — Fase x: 6 quesiti (OBM
+  Nível 3). Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2022_n3_fx"></div>
 

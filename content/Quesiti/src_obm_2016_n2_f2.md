@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2016 — Nível 2 — Fase 2
 family: obm
 year: '2016'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2016 — Nível 2 — Fase 2: 9 quesiti (OBM
+  Nível 2). Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2016_n2_f2"></div>
 
@@ -33,7 +37,7 @@ level: OBM Nível 2
 
 > Nella figura sottostante, $ABCDE$ è un pentagono regolare e $EFG$ è un triangolo equilatero. Determinare la misura, in gradi, dell'angolo $A\widehat{E}G$.
 
-![[src_obm_2016_n2_f2__Q01.png]]
+![[src_obm_2016_n2_f2__q01.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -49,7 +53,7 @@ level: OBM Nível 2
 
 > In the figure below, $ABCDE$ is a regular pentagon and $EFG$ is an equilateral triangle. Determine the measure, in degrees, of angle $A\widehat{E}G$.
 
-![[src_obm_2016_n2_f2__Q01.png]]
+![[src_obm_2016_n2_f2__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -379,7 +383,7 @@ level: OBM Nível 2
 
 > Nella figura sottostante, il triangolo $ABC$ è equilatero e $BD = CE = AF = \frac{AB}{3}$. Determinare il rapporto $\dfrac{EG}{GD}$.
 
-![[src_obm_2016_n2_f2__Q08.png]]
+![[src_obm_2016_n2_f2__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -395,7 +399,7 @@ level: OBM Nível 2
 
 > In the figure below, triangle $ABC$ is equilateral and $BD = CE = AF = \frac{AB}{3}$. Determine the ratio $\dfrac{EG}{GD}$.
 
-![[src_obm_2016_n2_f2__Q08.png]]
+![[src_obm_2016_n2_f2__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]

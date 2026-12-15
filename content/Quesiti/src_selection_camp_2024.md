@@ -5,6 +5,10 @@ competition: Japan IMO Selection Camp 2024 — Selection Camp
 family: jcamp
 year: '2024'
 level: CAMP Selection Camp
+description: >-
+  Japan IMO Selection Camp 2024 — Selection Camp: 12 quesiti (CAMP Selection
+  Camp, Giappone). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Equazioni funzionali / successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_selection_camp_2024"></div>
 
@@ -58,7 +62,7 @@ level: CAMP Selection Camp
 
 > Let $ABC$ be an isosceles triangle with $AB = AC$. Let $D$ be the intersection of the bisector of $\angle BAC$ with side $BC$, and let $E$ be the reflection of $D$ across side $BC$. Let $F$ be a point on segment $AC$. The line through $A$ parallel to $BC$ meets line $DF$ at a point $G$. Let $P$ be the intersection of line $AB$ with line $FG$, and let $Q$ be the intersection of line $EP$ with line $FQ$ (as constructed in the figure). Lines $EP$ and $FQ$ determine points $K$, $R$, $S$, and the circumcircle of triangle $KRS$ meets a further point $X$ (with $X \neq K$). Prove that $\angle BXP = \angle CXQ$.
 
-![[src_selection_camp_2024__Q02.png]]
+![[src_selection_camp_2024__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_trigonometria|Trigonometria]]
@@ -76,7 +80,7 @@ level: CAMP Selection Camp
 
 > Sia $ABC$ un triangolo isoscele con $AB = AC$. Sia $D$ l'intersezione della bisettrice di $\angle BAC$ con il lato $BC$, e sia $E$ il riflesso di $D$ rispetto al lato $BC$. Sia $F$ un punto sul segmento $AC$. La retta passante per $A$ e parallela a $BC$ incontra la retta $DF$ in un punto $G$. Sia $P$ l'intersezione della retta $AB$ con la retta $FG$, e sia $Q$ l'intersezione della retta $EP$ con la retta $FQ$ (come costruito nella figura). Le rette $EP$ e $FQ$ determinano i punti $K$, $R$, $S$, e la circonferenza circoscritta al triangolo $KRS$ incontra un ulteriore punto $X$ (con $X \neq K$). Dimostrare che $\angle BXP = \angle CXQ$.
 
-![[src_selection_camp_2024__Q02.png]]
+![[src_selection_camp_2024__q02.png]]
 
 > [!warning] Estratto da una scansione giapponese a bassa risoluzione — l'enunciato tradotto va verificato con la fonte.
 
@@ -131,7 +135,7 @@ level: CAMP Selection Camp
 
 > Let $ABC$ be a triangle with $AB < AC$, with circumcircle $\Omega$, and let $\Gamma$ be a circle of radius $r$. Let $P$ be the point with $AB = AP$ on the appropriate side, and let $D$ be the second intersection of line $PB$ with $\Omega$ (other than $B$). From $P$ drop the perpendicular to line $BC$ with foot $H$. Let $Q$ be the point on line $HP$ with $QH = r$, so that $H$, $P$, $Q$ lie on line $HP$ in this order. Let $X$ and $Y$ be the resulting intersection points (as constructed in the figure), with the feet of perpendiculars to lines $DQ$ and $AQ$. Prove the stated concurrency/coincidence and find the length of segment $XY$.
 
-![[src_selection_camp_2024__Q04.png]]
+![[src_selection_camp_2024__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]
@@ -149,7 +153,7 @@ level: CAMP Selection Camp
 
 > Sia $ABC$ un triangolo con $AB < AC$, con circonferenza circoscritta $\Omega$, e sia $\Gamma$ una circonferenza di raggio $r$. Sia $P$ il punto con $AB = AP$ sul lato appropriato, e sia $D$ il secondo punto d'intersezione della retta $PB$ con $\Omega$ (diverso da $B$). Da $P$ si abbassi la perpendicolare alla retta $BC$, con piede $H$. Sia $Q$ il punto sulla retta $HP$ con $QH = r$, in modo che $H$, $P$, $Q$ giacciano sulla retta $HP$ in questo ordine. Siano $X$ e $Y$ i punti d'intersezione risultanti (come costruiti nella figura), con i piedi delle perpendicolari alle rette $DQ$ e $AQ$. Dimostrare la concorrenza/coincidenza affermata e trovare la lunghezza del segmento $XY$.
 
-![[src_selection_camp_2024__Q04.png]]
+![[src_selection_camp_2024__q04.png]]
 
 > [!warning] Estratto da una scansione giapponese a bassa risoluzione — l'enunciato tradotto va verificato con la fonte.
 

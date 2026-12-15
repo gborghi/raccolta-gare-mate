@@ -5,6 +5,9 @@ competition: China Western Mathematical Olympiad 2010
 family: cwmo
 year: '2010'
 level: China Western Mathematical Olympiad
+description: >-
+  China Western Mathematical Olympiad 2010: 7 quesiti (Cina). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cwmo_2010"></div>
 
@@ -57,7 +60,7 @@ level: China Western Mathematical Olympiad
 
 > As shown in Fig. 2.1, $AB$ is a diameter of a circle with center $O$. Let $C$ and $D$ be two different points on the circle on the same side of $AB$, and the lines tangent to the circle at points $C$ and $D$ meet at $F$. Lines $EF$ and $AB$ meet at $M$. Prove that $E$, $C$, $M$ and $D$ are concyclic.
 
-![[src_cn_cwmo_b11_w236__Q02.png]]
+![[src_cn_cwmo_b11_w236__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -73,7 +76,7 @@ level: China Western Mathematical Olympiad
 
 > Come mostrato nella Fig. 2.1, $AB$ è un diametro di una circonferenza avente centro $O$. Siano $C$ e $D$ due punti distinti della circonferenza, posti sullo stesso lato rispetto a $AB$; le rette tangenti alla circonferenza nei punti $C$ e $D$ si intersecano in $F$. Le rette $EF$ e $AB$ si intersecano in $M$. Dimostrare che $E$, $C$, $M$ e $D$ sono conciclici.
 
-![[src_cn_cwmo_b11_w236__Q02.png]]
+![[src_cn_cwmo_b11_w236__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -200,7 +203,7 @@ level: China Western Mathematical Olympiad
 
 > As shown in Fig. 6.1, $\triangle ABC$ is a right-angled triangle, $\angle C = 90^\circ$. Draw a circle centered at $B$ with radius $BC$. Let $D$ be a point on the side $AC$, and $DE$ be tangent to the circle at $E$. The line through $C$ perpendicular to $AB$ meets line $DE$ extended at point $F$. Line $AF$ meets $DE$ at point $G$. The line through $A$ parallel to $BG$ meets $DE$ (extended) at $H$. Prove that $GE = GH$.
 
-![[src_cn_cwmo_b11_w236__Q06.png]]
+![[src_cn_cwmo_b11_w236__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]
@@ -216,7 +219,7 @@ level: China Western Mathematical Olympiad
 
 > Come mostrato nella Fig. 6.1, $\triangle ABC$ è un triangolo rettangolo, $\angle C = 90^\circ$. Si tracci una circonferenza con centro in $B$ e raggio $BC$. Sia $D$ un punto sul lato $AC$, e sia $DE$ tangente alla circonferenza in $E$. La retta passante per $C$ e perpendicolare a $AB$ incontra la retta $DE$ prolungata nel punto $F$. La retta $AF$ incontra $DE$ nel punto $G$. La retta passante per $A$ e parallela a $BG$ incontra $DE$ (prolungata) in $H$. Si dimostri che $GE = GH$.
 
-![[src_cn_cwmo_b11_w236__Q06.png]]
+![[src_cn_cwmo_b11_w236__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]

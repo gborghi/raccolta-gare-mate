@@ -5,6 +5,10 @@ competition: Kangourou Squadre 2024 Kangourou Finale 1
 family: kangourou
 year: '2024'
 level: squadre
+description: >-
+  Kangourou Squadre 2024 Kangourou Finale 1: 15 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2024_kangourou_squadre"></div>
 

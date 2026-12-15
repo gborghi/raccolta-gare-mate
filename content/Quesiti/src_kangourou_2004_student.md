@@ -5,6 +5,9 @@ competition: Kangourou 2004 - Student (marzo)
 family: kangourou
 year: '2004'
 level: kangourou
+description: >-
+  Kangourou 2004 - Student (marzo): 30 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2004_student"></div>
 

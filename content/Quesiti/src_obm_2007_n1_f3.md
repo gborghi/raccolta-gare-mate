@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2007 — Nível 1 — Fase 3
 family: obm
 year: '2007'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2007 — Nível 1 — Fase 3: 5 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2007_n1_f3"></div>
 
@@ -43,7 +47,7 @@ level: OBM Nível 1
 >
 > (Il motivo è costituito da un bordo a forma di scala lungo il lato superiore e il lato destro della griglia, come mostrato nella figura allegata.)
 
-![[src_obm_2007_n1_f3__Q01.png]]
+![[src_obm_2007_n1_f3__q01.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]]
@@ -65,7 +69,7 @@ level: OBM Nível 1
 > 
 > (The pattern consists of a staircase-shaped border along the top and right side of the grid, as shown in the accompanying figure.)
 
-![[src_obm_2007_n1_f3__Q01.png]]
+![[src_obm_2007_n1_f3__q01.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -102,7 +106,7 @@ level: OBM Nível 1
 >
 > Sapendo che l'area del tappeto B è il doppio dell'area del tappeto A, calcola l'area (in $\text{m}^2$) della parte del pavimento che è rimasta scoperta dopo che il tappeto B è stato spostato.
 
-![[src_obm_2007_n1_f3__Q02.png]]
+![[src_obm_2007_n1_f3__q02.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -120,7 +124,7 @@ level: OBM Nível 1
 > 
 > Knowing that the area of rug B is double the area of rug A, calculate the area (in $\text{m}^2$) of the part of the floor that became uncovered after rug B was moved.
 
-![[src_obm_2007_n1_f3__Q02.png]]
+![[src_obm_2007_n1_f3__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_inclusione_esclusione|Inclusion–exclusion]]

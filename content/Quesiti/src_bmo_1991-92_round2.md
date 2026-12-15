@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 1991-92 — Round 2
 family: bmo
 year: '1992'
 level: BMO Round 2
+description: >-
+  British Mathematical Olympiad 1991-92 — Round 2: 4 quesiti (1992, BMO Round 2,
+  Regno Unito). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_1991-92_round2"></div>
 

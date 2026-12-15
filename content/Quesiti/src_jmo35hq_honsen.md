@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2025 — Honsen (Final)
 family: jmo
 year: '2025'
 level: JMO Honsen
+description: >-
+  Japan Mathematical Olympiad 2025 — Honsen (Final): 5 quesiti (JMO Honsen,
+  Giappone). Argomenti principali: Geometria piana, Algebra, Aritmetica / Teoria
+  dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo35hq_honsen"></div>
 

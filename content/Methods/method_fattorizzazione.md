@@ -4,6 +4,9 @@ tipo: method
 concept_id: method_fattorizzazione
 tags:
   - graph/method
+description: >-
+  Metodo: Fattorizzazione / manipolazione algebrica. 570 quesiti risolti con
+  questo metodo. Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/method_fattorizzazione.webp" alt="" loading="lazy">
 

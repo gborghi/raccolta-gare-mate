@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2011 — Nível 1 — Fase 3
 family: obm
 year: '2011'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2011 — Nível 1 — Fase 3: 5 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2011_n1_f3"></div>
 
@@ -210,7 +214,7 @@ level: OBM Nível 1
 >
 > b) Calcola l'area del quadrilatero $BCDE$.
 
-![[src_obm_2011_n1_f3__Q04.png]]
+![[src_obm_2011_n1_f3__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -230,7 +234,7 @@ level: OBM Nível 1
 > 
 > b) Calculate the area of the quadrilateral $BCDE$.
 
-![[src_obm_2011_n1_f3__Q04.png]]
+![[src_obm_2011_n1_f3__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]

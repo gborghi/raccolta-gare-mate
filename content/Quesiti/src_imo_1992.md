@@ -5,6 +5,9 @@ competition: 'IMO 1992 (33rd IMO, Moscow)'
 family: imo
 year: '1992'
 level: IMO
+description: >-
+  IMO 1992 (33rd IMO, Moscow): 6 quesiti (Italia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Combinatoria, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_1992"></div>
 

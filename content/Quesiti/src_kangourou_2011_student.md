@@ -5,6 +5,9 @@ competition: Kangourou 2011 Student (gara marzo)
 family: kangourou
 year: '2011'
 level: kangourou
+description: >-
+  Kangourou 2011 Student (gara marzo): 30 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2011_student"></div>
 

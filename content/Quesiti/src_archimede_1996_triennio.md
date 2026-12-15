@@ -5,6 +5,9 @@ competition: Giochi di Archimede 1996 - Triennio
 family: archimede
 year: '1996'
 level: triennio
+description: >-
+  Giochi di Archimede 1996 - Triennio: 21 quesiti (triennio, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_1996_triennio"></div>
 

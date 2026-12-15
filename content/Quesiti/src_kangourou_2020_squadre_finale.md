@@ -5,6 +5,9 @@ competition: Kangourou Coppa squadre 2020 Finale
 family: kangourou
 year: '2020'
 level: squadre
+description: >-
+  Kangourou Coppa squadre 2020 Finale: 15 quesiti (Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2020_squadre_finale"></div>
 

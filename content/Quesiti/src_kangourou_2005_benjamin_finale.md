@@ -5,6 +5,10 @@ competition: Kangourou 2005 - Benjamin (finale nazionale)
 family: kangourou
 year: '2005'
 level: kangourou
+description: >-
+  Kangourou 2005 - Benjamin (finale nazionale): 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2005_benjamin_finale"></div>
 
@@ -49,7 +53,7 @@ level: kangourou
 
 *Eccedenza area del terreno mal delimitato*
 
-![[src_kangourou_2005_benjamin_finale__probB2.png]]
+![[src_kangourou_2005_benjamin_finale__probb2.png]]
 
 > Un geometra doveva delimitare una porzione di terreno in modo da ottenere un quadrato di lato $2005$ m. Il primo lato delimitato è perpendicolare al secondo e il secondo al terzo, ma, per errore, misurano nell'ordine $2005$ m, $2006$ m, $2007$ m (cioè il lato che misura $2005$ m è opposto a quello che misura $2007$ m). Se il quarto lato del poligono viene tracciato congiungendo i due vertici rimasti liberi, di quanti metri quadrati la porzione delimitata risulta più grande del previsto?
 
@@ -66,7 +70,7 @@ level: kangourou
 
 *By how many square metres the marked-out piece is larger than intended*
 
-![[src_kangourou_2005_benjamin_finale__probB2.png]]
+![[src_kangourou_2005_benjamin_finale__probb2.png]]
 
 > A surveyor was to mark out a piece of land so as to obtain a square of side $2005$ m. The first side marked out is perpendicular to the second, and the second to the third, but, by mistake, they measure in order $2005$ m, $2006$ m, $2007$ m (that is, the side that measures $2005$ m is opposite the one that measures $2007$ m). If the fourth side of the polygon is drawn by joining the two vertices left free, by how many square metres is the piece marked out larger than intended?
 
@@ -197,7 +201,7 @@ level: kangourou
 
 *Suddividere esagono regolare in 8 parti uguali*
 
-![[src_kangourou_2005_benjamin_finale__probB6.png]]
+![[src_kangourou_2005_benjamin_finale__probb6.png]]
 
 ```tikz
 \begin{document}
@@ -222,7 +226,7 @@ level: kangourou
 
 *Whether the hexagon can be split into 8 equal parts*
 
-![[src_kangourou_2005_benjamin_finale__probB6.png]]
+![[src_kangourou_2005_benjamin_finale__probb6.png]]
 
 ```tikz
 \begin{document}

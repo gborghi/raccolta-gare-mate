@@ -5,6 +5,10 @@ competition: Kangourou Coppa Squadre 2014 Semifinale A
 family: kangourou
 year: '2014'
 level: squadre
+description: >-
+  Kangourou Coppa Squadre 2014 Semifinale A: 15 quesiti (squadre, Italia).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2014_squadre_a"></div>
 

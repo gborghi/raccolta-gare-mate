@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 1973-74 — Round 2
 family: bmo
 year: '1974'
 level: BMO Round 2
+description: >-
+  British Mathematical Olympiad 1973-74 — Round 2: 4 quesiti (1974, BMO Round 2,
+  Regno Unito). Argomenti principali: Geometria piana, Algebra, Aritmetica /
+  Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_1973-74_round2"></div>
 

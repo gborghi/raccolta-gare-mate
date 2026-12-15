@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 1999 — Nível 1 — Fase 1
 family: obm
 year: '1999'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 1999 — Nível 1 — Fase 1: 20 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_1999_n1_f1"></div>
 
@@ -152,7 +156,7 @@ level: OBM Nível 1
 >
 > (A) R\$\,700{,}00 \quad (B) R\$\,850{,}00 \quad (C) R\$\,650{,}00 \quad (D) R\$\,900{,}00 \quad (E) R\$\,800{,}00
 
-![[src_obm_1999_n1_f1__Q03.png]]
+![[src_obm_1999_n1_f1__q03.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -171,7 +175,7 @@ level: OBM Nível 1
 > 
 > (A) R\$\,700{,}00 \quad (B) R\$\,850{,}00 \quad (C) R\$\,650{,}00 \quad (D) R\$\,900{,}00 \quad (E) R\$\,800{,}00
 
-![[src_obm_1999_n1_f1__Q03.png]]
+![[src_obm_1999_n1_f1__q03.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Abilita:** [[skill_lettura_attenta|Lettura attenta]], [[skill_modellizzazione|Modellizzazione]], [[skill_stima|Estimation and approximation]]
@@ -471,7 +475,7 @@ level: OBM Nível 1
 >
 > (A) 4 \quad (B) 5 \quad (C) 3 \quad (D) 2 \quad (E) 1
 
-![[src_obm_1999_n1_f1__Q09.png]]
+![[src_obm_1999_n1_f1__q09.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]]
@@ -489,7 +493,7 @@ level: OBM Nível 1
 > 
 > (A) 4 \quad (B) 5 \quad (C) 3 \quad (D) 2 \quad (E) 1
 
-![[src_obm_1999_n1_f1__Q09.png]]
+![[src_obm_1999_n1_f1__q09.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]]
@@ -586,7 +590,7 @@ level: OBM Nível 1
 >
 > (A) 1 \quad (B) 2 \quad (C) 3 \quad (D) 5 \quad (E) 9
 
-![[src_obm_1999_n1_f1__Q11.png]]
+![[src_obm_1999_n1_f1__q11.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_simmetria|Simmetria]]
@@ -604,7 +608,7 @@ level: OBM Nível 1
 > 
 > (A) 1 \quad (B) 2 \quad (C) 3 \quad (D) 5 \quad (E) 9
 
-![[src_obm_1999_n1_f1__Q11.png]]
+![[src_obm_1999_n1_f1__q11.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_simmetria|Simmetria]]
@@ -854,7 +858,7 @@ level: OBM Nível 1
 >
 > (A) 250 g \quad (B) 300 g \quad (C) 350 g \quad (D) 400 g \quad (E) 450 g
 
-![[src_obm_1999_n1_f1__Q16.png]]
+![[src_obm_1999_n1_f1__q16.png]]
 
 **Topic:** [[topic_algebra|Algebra]]
 **Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -871,7 +875,7 @@ level: OBM Nível 1
 > 
 > (A) 250\,g \quad (B) 300\,g \quad (C) 350\,g \quad (D) 400\,g \quad (E) 450\,g
 
-![[src_obm_1999_n1_f1__Q16.png]]
+![[src_obm_1999_n1_f1__q16.png]]
 
 **Topic:** [[topic_algebra|Algebra]]
 **Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -908,7 +912,7 @@ level: OBM Nível 1
 >
 > (A) 88\,cm \quad (B) 100\,cm \quad (C) 60\,cm \quad (D) 96\,cm \quad (E) 80\,cm
 
-![[src_obm_1999_n1_f1__Q17.png]]
+![[src_obm_1999_n1_f1__q17.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_modellizzazione|Modellizzazione]]
@@ -925,7 +929,7 @@ level: OBM Nível 1
 > 
 > (A) 88\,cm \quad (B) 100\,cm \quad (C) 60\,cm \quad (D) 96\,cm \quad (E) 80\,cm
 
-![[src_obm_1999_n1_f1__Q17.png]]
+![[src_obm_1999_n1_f1__q17.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_modellizzazione|Modellizzazione]]

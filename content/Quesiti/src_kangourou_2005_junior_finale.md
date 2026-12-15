@@ -5,6 +5,9 @@ competition: Kangourou 2005 - Junior (finale nazionale)
 family: kangourou
 year: '2005'
 level: kangourou
+description: >-
+  Kangourou 2005 - Junior (finale nazionale): 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2005_junior_finale"></div>
 
@@ -93,7 +96,7 @@ level: kangourou
 
 *Suddividere esagono regolare in 8 parti uguali*
 
-![[src_kangourou_2005_junior_finale__probJ3.png]]
+![[src_kangourou_2005_junior_finale__probj3.png]]
 
 ```tikz
 \begin{document}
@@ -118,7 +121,7 @@ level: kangourou
 
 *Divide a regular hexagon into 8 equal parts*
 
-![[src_kangourou_2005_junior_finale__probJ3.png]]
+![[src_kangourou_2005_junior_finale__probj3.png]]
 
 ```tikz
 \begin{document}
@@ -213,7 +216,7 @@ level: kangourou
 
 *Croce greca su scacchiera 7x7 senza angoli*
 
-![[src_kangourou_2005_junior_finale__probJ6.png]]
+![[src_kangourou_2005_junior_finale__probj6.png]]
 
 ```tikz
 \begin{document}
@@ -251,7 +254,7 @@ level: kangourou
 
 *Greek cross on a 7x7 checkerboard with no corners*
 
-![[src_kangourou_2005_junior_finale__probJ6.png]]
+![[src_kangourou_2005_junior_finale__probj6.png]]
 
 ```tikz
 \begin{document}

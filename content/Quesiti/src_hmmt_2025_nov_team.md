@@ -5,6 +5,10 @@ competition: HMMT November 2025 — Team Round (gara a squadre)
 family: hmmt
 year: '2025'
 level: HMMT November Team Round
+description: >-
+  HMMT November 2025 — Team Round (gara a squadre): 10 quesiti (HMMT November
+  Team Round, Stati Uniti). Argomenti principali: Combinatoria, Geometria piana,
+  Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_hmmt_2025_nov_team"></div>
 

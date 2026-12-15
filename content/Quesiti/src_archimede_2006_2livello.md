@@ -5,6 +5,10 @@ competition: Archimede Gara 2° livello 2006 (biennio/triennio)
 family: archimede
 year: '2006'
 level: 2 livello
+description: >-
+  Archimede Gara 2° livello 2006 (biennio/triennio): 17 quesiti (2 livello,
+  Italia). Argomenti principali: Geometria piana, Combinatoria, Aritmetica /
+  Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2006_2livello"></div>
 

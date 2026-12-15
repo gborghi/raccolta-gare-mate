@@ -5,6 +5,10 @@ competition: Kangourou 2012 Finale Ecolier (Mirabilandia)
 family: kangourou
 year: '2012'
 level: kangourou
+description: >-
+  Kangourou 2012 Finale Ecolier (Mirabilandia): 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Logica, giochi,
+  strategie, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2012_ecolier_finale"></div>
 
@@ -149,7 +153,7 @@ level: kangourou
 
 *Minimo numero di triangoli per ritagliare il canguro*
 
-![[src_kangourou_2012_ecolier_finale__probE5.png]]
+![[src_kangourou_2012_ecolier_finale__probe5.png]]
 
 > La figura, tracciata su un foglio a quadretti, rappresenta un canguro. Vuoi ritagliarlo in modo da ottenere soltanto triangoli. Qual è il minimo numero di triangoli che puoi ottenere? (vedi figura)
 
@@ -166,7 +170,7 @@ level: kangourou
 
 *Minimum number of triangles to cut out the kangaroo*
 
-![[src_kangourou_2012_ecolier_finale__probE5.png]]
+![[src_kangourou_2012_ecolier_finale__probe5.png]]
 
 > The figure, drawn on a sheet of squared paper, represents a kangaroo. You want to cut it out so as to obtain only triangles. What is the minimum number of triangles you can obtain? (see figure)
 
@@ -186,7 +190,7 @@ level: kangourou
 
 *Si puo ottenere somma 100 sulle facce visibili dei dadi*
 
-![[src_kangourou_2012_ecolier_finale__probE6.png]]
+![[src_kangourou_2012_ecolier_finale__probe6.png]]
 
 > Pietro vuole mettere in fila un certo numero di dadi tradizionali (la somma dei punti su facce opposte è sempre 7), come mostra la figura. Incolla due facce insieme solo se il numero di punti sulle due facce è uguale, e vuole ottenere una fila in modo che la somma dei punti su tutte le facce visibili sia 100. Può riuscirci? Se sì, quanti dadi deve usare? Se no, perché? (vedi figura)
 
@@ -203,7 +207,7 @@ level: kangourou
 
 *A sum of 100 on the visible faces of the dice*
 
-![[src_kangourou_2012_ecolier_finale__probE6.png]]
+![[src_kangourou_2012_ecolier_finale__probe6.png]]
 
 > Pietro wants to put a certain number of traditional dice in a row (the sum of the pips on opposite faces is always 7), as the figure shows. He glues two faces together only if the number of pips on the two faces is equal, and he wants to obtain a row so that the sum of the pips on all the visible faces is 100. Can he succeed? If so, how many dice must he use? If not, why? (see figure)
 

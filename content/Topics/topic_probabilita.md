@@ -4,6 +4,9 @@ tipo: topic
 concept_id: topic_probabilita
 tags:
   - graph/topic
+description: >-
+  Argomento: Probabilita e statistica. 314 quesiti classificati sotto questo
+  argomento. Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/topic_probabilita.webp" alt="" loading="lazy">
 

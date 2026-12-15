@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 1994 — Round 2
 family: pol
 year: '1994'
 level: Olimpiade Polacca Round 2
+description: >-
+  Olimpiade Matematica Polacca 1994 — Round 2: 6 quesiti (Olimpiade Polacca
+  Round 2, Polonia). Argomenti principali: Algebra, Geometria piana, Aritmetica
+  / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_1994_r2"></div>
 

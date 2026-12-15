@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 1999 — Nível 3 — Fase 3
 family: obm
 year: '1999'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 1999 — Nível 3 — Fase 3: 6 quesiti (OBM
+  Nível 3). Argomenti principali: Combinatoria, Geometria piana, Aritmetica /
+  Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_1999_n3_f3"></div>
 
@@ -34,7 +38,7 @@ level: OBM Nível 3
 
 > Sia $ABCDE$ un pentagono regolare tale che la stella $ACEBD$ abbia area $1$. Sia $P$ l'intersezione di $AC$ e $BE$, e $Q$ l'intersezione di $BD$ e $CE$. Determinare l'area di $APQD$.
 
-![[src_obm_1999_n3_f3__Q01.png]]
+![[src_obm_1999_n3_f3__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -50,7 +54,7 @@ level: OBM Nível 3
 
 > Let $ABCDE$ be a regular pentagon such that the star $ACEBD$ has area $1$. Let $P$ be the intersection of $AC$ and $BE$, and $Q$ the intersection of $BD$ and $CE$. Determine the area of $APQD$.
 
-![[src_obm_1999_n3_f3__Q01.png]]
+![[src_obm_1999_n3_f3__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -281,7 +285,7 @@ level: OBM Nível 3
 > Dato il triangolo $ABC$, mostra come costruire con riga e compasso un triangolo $A'B'C'$ di area minima tale che $C' \in AC$, $A' \in AB$, $B' \in BC$, e
 > $$\angle B'A'C' = \angle BAC, \quad \angle A'C'B' = \angle ABC, \quad \angle A'B'C' = \angle ACB.$$
 
-![[src_obm_1999_n3_f3__Q06.png]]
+![[src_obm_1999_n3_f3__q06.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
@@ -298,7 +302,7 @@ level: OBM Nível 3
 > Given triangle $ABC$, show how to construct with straightedge and compass a triangle $A'B'C'$ of minimum area such that $C' \in AC$, $A' \in AB$, $B' \in BC$, and
 > $$\angle B'A'C' = \angle BAC, \quad \angle A'C'B' = \angle ABC, \quad \angle A'B'C' = \angle ACB.$$
 
-![[src_obm_1999_n3_f3__Q06.png]]
+![[src_obm_1999_n3_f3__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_trigonometria|Trigonometria]]

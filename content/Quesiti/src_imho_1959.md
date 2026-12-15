@@ -5,6 +5,9 @@ competition: IMO 1959 (I International Olympiad)
 family: imo
 year: '1959'
 level: IMO
+description: >-
+  IMO 1959 (I International Olympiad): 6 quesiti (Italia). Argomenti principali:
+  Algebra, Geometria piana, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1959"></div>
 

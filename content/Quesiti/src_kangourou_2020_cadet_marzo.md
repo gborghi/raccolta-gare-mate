@@ -5,6 +5,9 @@ competition: Kangourou 2020 Gara marzo Cadet
 family: kangourou
 year: '2020'
 level: kangourou
+description: >-
+  Kangourou 2020 Gara marzo Cadet: 30 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2020_cadet_marzo"></div>
 

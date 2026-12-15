@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2026 — Nível 1 — Fase x
 family: obm
 year: '2026'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2026 — Nível 1 — Fase x: 5 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2026_n1_fx"></div>
 
@@ -36,7 +40,7 @@ level: OBM Nível 1
 
 *Rettangolo 48 × 15 suddiviso in 6 rettangoli di area uguale; perimetro di quello evidenziato.*
 
-![[src_obm_2026_n1_fx__Q01.png]]
+![[src_obm_2026_n1_fx__q01.png]]
 
 > Il rettangolo sottostante è stato diviso in 6 rettangoli aventi la stessa area. Qual è il perimetro del rettangolo evidenziato, in cm? (Il rettangolo grande misura $48\text{ cm}\times15\text{ cm}$.)
 
@@ -51,7 +55,7 @@ level: OBM Nível 1
 
 *Rectangle 48 × 15 divided into 6 rectangles of equal area; perimeter of the highlighted one.*
 
-![[src_obm_2026_n1_fx__Q01.png]]
+![[src_obm_2026_n1_fx__q01.png]]
 
 > The rectangle below has been divided into 6 rectangles of the same area. What is the perimeter of the highlighted rectangle, in cm? (The large rectangle measures $48\text{ cm}\times15\text{ cm}$.)
 
@@ -233,7 +237,7 @@ level: OBM Nível 1
 
 *Gioco per un solo giocatore in stile 2048 su una scacchiera 3 × 3; somma finale minima e massima.*
 
-![[src_obm_2026_n1_fx__Q04.png]]
+![[src_obm_2026_n1_fx__q04.png]]
 
 > In questo problema studiamo un gioco a un solo giocatore. Il gioco utilizza una scacchiera $3\times3$, inizialmente vuota, e ogni turno è composto da due o tre mosse, tranne l'ultimo turno, che prevede una sola mossa. Prima dell'ultimo turno, le prime due mosse avvengono sempre e la terza dipende dai numeri sulla scacchiera. Le mosse sono:
 >
@@ -265,7 +269,7 @@ level: OBM Nível 1
 
 *One-player 2048-style game on a 3 × 3 board; minimum and maximum final sum.*
 
-![[src_obm_2026_n1_fx__Q04.png]]
+![[src_obm_2026_n1_fx__q04.png]]
 
 > In this problem we study a one-player game. The game uses a $3\times3$ board, initially empty, and each turn consists of two or three steps, except the last turn, which has only one step. Before the last turn, the first two steps always happen and the third depends on the numbers on the board. The steps are:
 >

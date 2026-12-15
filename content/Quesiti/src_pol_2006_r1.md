@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 2006 — Round 1
 family: pol
 year: '2006'
 level: Olimpiade Polacca Round 1
+description: >-
+  Olimpiade Matematica Polacca 2006 — Round 1: 12 quesiti (Olimpiade Polacca
+  Round 1, Polonia). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_2006_r1"></div>
 

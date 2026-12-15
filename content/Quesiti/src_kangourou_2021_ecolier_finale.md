@@ -5,6 +5,10 @@ competition: Kangourou 2021 Ecolier - finale
 family: kangourou
 year: '2021'
 level: kangourou
+description: >-
+  Kangourou 2021 Ecolier - finale: 6 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Logica, giochi,
+  strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2021_ecolier_finale"></div>
 

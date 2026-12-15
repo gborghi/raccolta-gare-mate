@@ -5,6 +5,9 @@ competition: Coupe Animath Automne 2019
 family: coupe_animath
 year: '2019'
 level: Coupe Animath Automne
+description: >-
+  Coupe Animath Automne 2019: 17 quesiti (Francia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_canimath_2019_automne"></div>
 

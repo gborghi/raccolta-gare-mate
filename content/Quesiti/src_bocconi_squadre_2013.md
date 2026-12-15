@@ -5,6 +5,9 @@ competition: Gara a Squadre 2013
 family: bocconi
 year: '2013'
 level: Gara a Squadre
+description: >-
+  Gara a Squadre 2013: 20 quesiti (Italia). Argomenti principali: Aritmetica /
+  Teoria dei Numeri, Algebra, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_squadre_2013"></div>
 
@@ -88,7 +91,7 @@ level: Gara a Squadre
 
 > I moderni artisti si ispirano a forme geometriche. In questo quadro si vede un triangolo rettangolo la cui area vale $60 \text{ cm}^2$ e la misura dei cui lati è espressa da un numero intero di cm. Quanto vale la somma dei due diametri (quello del cerchio grande e quello del cerchio piccolo)?
 
-![[src_bocconi_squadre_2013__Q03.png]]
+![[src_bocconi_squadre_2013__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -105,7 +108,7 @@ level: Gara a Squadre
 
 > Modern artists draw inspiration from geometric shapes. In this painting, a right-angled triangle can be seen; its area is $60 \text{ cm}^2$, and the lengths of its sides are expressed as whole numbers of centimeters. What is the sum of the two diameters (that of the large circle and that of the small circle)?
 
-![[src_bocconi_squadre_2013__Q03.png]]
+![[src_bocconi_squadre_2013__q03.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_aritmetica|Arithmetic / Number theory]]
@@ -296,7 +299,7 @@ level: Gara a Squadre
 > 
 > Qual è, al minimo, la lunghezza del perimetro della terza parte del giardino?
 
-![[src_bocconi_squadre_2013__Q09.png]]
+![[src_bocconi_squadre_2013__q09.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_estremalita|Estremalità]]
@@ -315,7 +318,7 @@ level: Gara a Squadre
 >
 > What is the minimum perimeter of the third part of the garden?
 
-![[src_bocconi_squadre_2013__Q09.png]]
+![[src_bocconi_squadre_2013__q09.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_estremalita|Extremal principle]]
@@ -335,7 +338,7 @@ level: Gara a Squadre
 > 
 > Qual è il rapporto tra l'area della zona scura e quella del cerchio grande?
 
-![[src_bocconi_squadre_2013__Q10.png]]
+![[src_bocconi_squadre_2013__q10.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Tecniche trigonometriche]]
@@ -354,7 +357,7 @@ level: Gara a Squadre
 >
 > What is the ratio of the area of the dark region to the area of the large circle?
 
-![[src_bocconi_squadre_2013__Q10.png]]
+![[src_bocconi_squadre_2013__q10.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_trigonometria|Trigonometry]]
@@ -543,7 +546,7 @@ level: Gara a Squadre
 > 
 > Quante mosse, al minimo, bisogna effettuare perché la lunghezza del tragitto percorso da A nel piano superi i 1000 cm?
 
-![[src_bocconi_squadre_2013__Q16.png]]
+![[src_bocconi_squadre_2013__q16.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]]
@@ -562,7 +565,7 @@ level: Gara a Squadre
 >
 > What is the minimum number of moves required for the length of the path traveled by A in the plane to exceed 1000 cm?
 
-![[src_bocconi_squadre_2013__Q16.png]]
+![[src_bocconi_squadre_2013__q16.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_ricorsione|Recursion]], [[method_induzione|Induction]]
@@ -680,7 +683,7 @@ level: Gara a Squadre
 > 
 > Qual è il valore di d?
 
-![[src_bocconi_squadre_2013__Q20.png]]
+![[src_bocconi_squadre_2013__q20.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -699,7 +702,7 @@ level: Gara a Squadre
 >
 > What is the value of d?
 
-![[src_bocconi_squadre_2013__Q20.png]]
+![[src_bocconi_squadre_2013__q20.png]]
 
 
 **Topic:** [[topic_geometria_solida|Solid geometry]], [[topic_algebra|Algebra]]

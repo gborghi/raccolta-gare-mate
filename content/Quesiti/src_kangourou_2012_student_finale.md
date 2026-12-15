@@ -5,6 +5,10 @@ competition: Kangourou 2012 finale nazionale Student
 family: kangourou
 year: '2012'
 level: kangourou
+description: >-
+  Kangourou 2012 finale nazionale Student: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  solida.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2012_student_finale"></div>
 

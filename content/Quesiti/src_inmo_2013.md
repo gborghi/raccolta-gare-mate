@@ -5,6 +5,9 @@ competition: Indian National Mathematical Olympiad 2013
 family: inmo
 year: '2013'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 2013: 6 quesiti (INMO). Argomenti
+  principali: Algebra, Geometria piana, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_2013"></div>
 
@@ -19,7 +22,7 @@ level: INMO
 
 > Let $\Gamma_1$ and $\Gamma_2$ be two circles touching each other externally at $R$. Let $l_1$ be a line which is tangent to $\Gamma_2$ at $P$ and passing through the center $O_1$ of $\Gamma_1$. Similarly, let $l_2$ be a line which is tangent to $\Gamma_2$ at $Q$ and passing through the center $O_2$ of $\Gamma_2$. Suppose $l_1$ and $l_2$ are not parallel and intersect at $K$. If $KP = KQ$, prove that the triangle $PQR$ is equilateral.
 
-![[src_inmo_2013__Q01.png]]
+![[src_inmo_2013__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -35,7 +38,7 @@ level: INMO
 
 > Siano $\Gamma_1$ e $\Gamma_2$ due circonferenze tangenti esternamente in $R$. Sia $l_1$ una retta tangente a $\Gamma_2$ in $P$ e passante per il centro $O_1$ di $\Gamma_1$. Analogamente, sia $l_2$ una retta tangente a $\Gamma_2$ in $Q$ e passante per il centro $O_2$ di $\Gamma_2$. Si supponga che $l_1$ e $l_2$ non siano parallele e si intersechino in $K$. Se $KP = KQ$, dimostrare che il triangolo $PQR$ è equilatero.
 
-![[src_inmo_2013__Q01.png]]
+![[src_inmo_2013__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]

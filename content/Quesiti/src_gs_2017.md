@@ -5,6 +5,10 @@ competition: Coppa Gauss 2017 - Gara a squadre (qualificazione)
 family: archimede
 year: '2017'
 level: squadre
+description: >-
+  Coppa Gauss 2017 - Gara a squadre (qualificazione): 24 quesiti (Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana, Logica,
+  giochi, strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_gs_2017"></div>
 

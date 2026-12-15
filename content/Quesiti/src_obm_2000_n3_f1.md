@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2000 — Nível 3 — Fase 1
 family: obm
 year: '2000'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2000 — Nível 3 — Fase 1: 25 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2000_n3_f1"></div>
 
@@ -187,7 +191,7 @@ level: OBM Nível 3
 > - **(D)** $\dfrac{11}{12}$
 > - **(E)** $\dfrac{14}{15}$
 
-![[src_obm_2000_n3_f1__Q03.png]]
+![[src_obm_2000_n3_f1__q03.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -211,7 +215,7 @@ level: OBM Nível 3
 > - **(D)** $\dfrac{11}{12}$
 > - **(E)** $\dfrac{14}{15}$
 
-![[src_obm_2000_n3_f1__Q03.png]]
+![[src_obm_2000_n3_f1__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -790,7 +794,7 @@ level: OBM Nível 3
 > - **(D)** 3937
 > - **(E)** 3939
 
-![[src_obm_2000_n3_f1__Q11.png]]
+![[src_obm_2000_n3_f1__q11.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -814,7 +818,7 @@ level: OBM Nível 3
 > - **(D)** 3937
 > - **(E)** 3939
 
-![[src_obm_2000_n3_f1__Q11.png]]
+![[src_obm_2000_n3_f1__q11.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_ricorsione|Ricorsione]]
@@ -936,7 +940,7 @@ level: OBM Nível 3
 > - **(D)** $3\sqrt{2}$
 > - **(E)** $\sqrt{2}+1$
 
-![[src_obm_2000_n3_f1__Q13.png]]
+![[src_obm_2000_n3_f1__q13.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -960,7 +964,7 @@ level: OBM Nível 3
 > - **(D)** $3\sqrt{2}$
 > - **(E)** $\sqrt{2}+1$
 
-![[src_obm_2000_n3_f1__Q13.png]]
+![[src_obm_2000_n3_f1__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Coordinate geometry]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -1361,7 +1365,7 @@ level: OBM Nível 3
 > - **(D)** 2
 > - **(E)** 5
 
-![[src_obm_2000_n3_f1__Q19.png]]
+![[src_obm_2000_n3_f1__q19.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1385,7 +1389,7 @@ level: OBM Nível 3
 > - **(D)** 2
 > - **(E)** 5
 
-![[src_obm_2000_n3_f1__Q19.png]]
+![[src_obm_2000_n3_f1__q19.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -1431,7 +1435,7 @@ level: OBM Nível 3
 > Juliano ha incollato una piccola bandierina grigia su ciascun ingranaggio, come mostrato nella figura sottostante. Gli ingranaggi sono tutti uguali e, quando l'ingranaggio a sinistra ha ruotato un po', la sua piccola bandierina ha occupato la posizione indicata dalla piccola bandierina bianca tratteggiata. In questa situazione, possiamo affermare che la posizione della piccola bandierina sull'ingranaggio a destra è:
 > (A) (B) (C) (D) (E)
 
-![[src_obm_2000_n3_f1__Q20.png]]
+![[src_obm_2000_n3_f1__q20.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1450,7 +1454,7 @@ level: OBM Nível 3
 > Juliano glued a grey little flag onto each gear, as shown in the figure below. The gears are all equal and, when the gear on the left turned a little, its little flag occupied the position indicated by the white dotted little flag. In this situation, we can affirm that the position of the little flag on the gear on the right is:
 > (A) (B) (C) (D) (E)
 
-![[src_obm_2000_n3_f1__Q20.png]]
+![[src_obm_2000_n3_f1__q20.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_logica|Logica]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_casework|Casework]], [[method_colorazione|Colouring / parity]]
@@ -1501,7 +1505,7 @@ level: OBM Nível 3
 > - **(D)** $\dfrac{\sqrt{2}}{2}$
 > - **(E)** $\dfrac{\sqrt{3}}{2}$
 
-![[src_obm_2000_n3_f1__Q21.png]]
+![[src_obm_2000_n3_f1__q21.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1525,7 +1529,7 @@ level: OBM Nível 3
 > - **(D)** $\dfrac{\sqrt{2}}{2}$
 > - **(E)** $\dfrac{\sqrt{3}}{2}$
 
-![[src_obm_2000_n3_f1__Q21.png]]
+![[src_obm_2000_n3_f1__q21.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]

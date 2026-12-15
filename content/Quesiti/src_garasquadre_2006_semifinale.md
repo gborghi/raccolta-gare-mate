@@ -5,6 +5,10 @@ competition: VII Gara Nazionale a Squadre 2006 - Semifinale A
 family: archimede
 year: '2006'
 level: squadre
+description: >-
+  VII Gara Nazionale a Squadre 2006 - Semifinale A: 15 quesiti (squadre,
+  Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria
+  piana, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_garasquadre_2006_semifinale"></div>
 

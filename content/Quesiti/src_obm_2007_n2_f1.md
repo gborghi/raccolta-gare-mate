@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2007 — Nível 2 — Fase 1
 family: obm
 year: '2007'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2007 — Nível 2 — Fase 1: 25 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria
+  piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2007_n2_f1"></div>
 
@@ -106,7 +110,7 @@ level: OBM Nível 2
 >
 > (A) 1 $\quad$ (B) 2 $\quad$ (C) 3 $\quad$ (D) 4 $\quad$ (E) 5
 
-![[src_obm_2007_n2_f1__Q02.png]]
+![[src_obm_2007_n2_f1__q02.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -124,7 +128,7 @@ level: OBM Nível 2
 > 
 > (A) 1 $\quad$ (B) 2 $\quad$ (C) 3 $\quad$ (D) 4 $\quad$ (E) 5
 
-![[src_obm_2007_n2_f1__Q02.png]]
+![[src_obm_2007_n2_f1__q02.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -162,7 +166,7 @@ level: OBM Nível 2
 >
 > (A) $80^\circ$ $\quad$ (B) $90^\circ$ $\quad$ (C) $100^\circ$ $\quad$ (D) $110^\circ$ $\quad$ (E) $120^\circ$
 
-![[src_obm_2007_n2_f1__Q03.png]]
+![[src_obm_2007_n2_f1__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
@@ -179,7 +183,7 @@ level: OBM Nível 2
 > 
 > (A) $80^\circ$ $\quad$ (B) $90^\circ$ $\quad$ (C) $100^\circ$ $\quad$ (D) $110^\circ$ $\quad$ (E) $120^\circ$
 
-![[src_obm_2007_n2_f1__Q03.png]]
+![[src_obm_2007_n2_f1__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
@@ -369,7 +373,7 @@ level: OBM Nível 2
 >
 > (A) 200 $\quad$ (B) $10\sqrt{5}$ $\quad$ (C) 100 $\quad$ (D) $\dfrac{500}{3}$ $\quad$ (E) $\dfrac{100}{3}$
 
-![[src_obm_2007_n2_f1__Q07.png]]
+![[src_obm_2007_n2_f1__q07.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -386,7 +390,7 @@ level: OBM Nível 2
 > 
 > (A) 200 $\quad$ (B) $10\sqrt{5}$ $\quad$ (C) 100 $\quad$ (D) $\dfrac{500}{3}$ $\quad$ (E) $\dfrac{100}{3}$
 
-![[src_obm_2007_n2_f1__Q07.png]]
+![[src_obm_2007_n2_f1__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
@@ -741,7 +745,7 @@ level: OBM Nível 2
 >
 > (A) $3\sqrt{2}$ $\quad$ (B) $4\sqrt{2}$ $\quad$ (C) 6 $\quad$ (D) $6\sqrt{2}$ $\quad$ (E) 8
 
-![[src_obm_2007_n2_f1__Q14.png]]
+![[src_obm_2007_n2_f1__q14.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
@@ -758,7 +762,7 @@ level: OBM Nível 2
 > 
 > (A) $3\sqrt{2}$ $\quad$ (B) $4\sqrt{2}$ $\quad$ (C) 6 $\quad$ (D) $6\sqrt{2}$ $\quad$ (E) 8
 
-![[src_obm_2007_n2_f1__Q14.png]]
+![[src_obm_2007_n2_f1__q14.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
@@ -849,7 +853,7 @@ level: OBM Nível 2
 >
 > (A) 25 $\quad$ (B) 36 $\quad$ (C) 49 $\quad$ (D) 64 $\quad$ (E) 81
 
-![[src_obm_2007_n2_f1__Q16.png]]
+![[src_obm_2007_n2_f1__q16.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_insiemi_funzioni|Insiemi e funzioni]]
@@ -867,7 +871,7 @@ level: OBM Nível 2
 > 
 > (A) 25 $\quad$ (B) 36 $\quad$ (C) 49 $\quad$ (D) 64 $\quad$ (E) 81
 
-![[src_obm_2007_n2_f1__Q16.png]]
+![[src_obm_2007_n2_f1__q16.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_insiemi_funzioni|Insiemi e funzioni]]
 **Metodo:** [[method_inclusione_esclusione|Inclusione-esclusione]]
@@ -966,7 +970,7 @@ level: OBM Nível 2
 >
 > (A) Ovest $\quad$ (B) Est $\quad$ (C) Nord $\quad$ (D) Sud $\quad$ (E) Su
 
-![[src_obm_2007_n2_f1__Q18.png]]
+![[src_obm_2007_n2_f1__q18.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Simmetria]]
@@ -985,7 +989,7 @@ level: OBM Nível 2
 > 
 > (A) West $\quad$ (B) East $\quad$ (C) North $\quad$ (D) South $\quad$ (E) Up
 
-![[src_obm_2007_n2_f1__Q18.png]]
+![[src_obm_2007_n2_f1__q18.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Simmetria]]
@@ -1248,7 +1252,7 @@ level: OBM Nível 2
 >
 > (A) 1 $\quad$ (B) $\dfrac{6}{7}$ $\quad$ (C) $\dfrac{3}{4}$ $\quad$ (D) $\dfrac{2}{3}$ $\quad$ (E) $\dfrac{3}{5}$
 
-![[src_obm_2007_n2_f1__Q23.png]]
+![[src_obm_2007_n2_f1__q23.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -1266,7 +1270,7 @@ level: OBM Nível 2
 > 
 > (A) 1 $\quad$ (B) $\dfrac{6}{7}$ $\quad$ (C) $\dfrac{3}{4}$ $\quad$ (D) $\dfrac{2}{3}$ $\quad$ (E) $\dfrac{3}{5}$
 
-![[src_obm_2007_n2_f1__Q23.png]]
+![[src_obm_2007_n2_f1__q23.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_coordinate|Coordinate]]

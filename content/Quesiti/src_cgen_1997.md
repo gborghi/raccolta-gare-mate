@@ -5,6 +5,9 @@ competition: Concours Général des Lycées 1997 — Matematica
 family: concours_generale
 year: '1997'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 1997 — Matematica: 5 quesiti (Francia). Argomenti
+  principali: Geometria piana, Geometria solida, Insiemi e funzioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_1997"></div>
 

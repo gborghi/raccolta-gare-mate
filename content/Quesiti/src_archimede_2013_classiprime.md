@@ -5,6 +5,9 @@ competition: Gara Nazionale Classi Prime 2013
 family: archimede
 year: '2013'
 level: Classi Prime
+description: >-
+  Gara Nazionale Classi Prime 2013: 20 quesiti (Italia). Argomenti principali:
+  Combinatoria, Aritmetica / Teoria dei Numeri, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2013_classiprime"></div>
 

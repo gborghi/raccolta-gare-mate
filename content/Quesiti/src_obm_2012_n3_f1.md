@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2012 — Nível 3 — Fase 1
 family: obm
 year: '2012'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2012 — Nível 3 — Fase 1: 25 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2012_n3_f1"></div>
 
@@ -190,7 +194,7 @@ level: OBM Nível 3
 >
 > **A)** 1 $\quad$ **B)** 3 $\quad$ **C)** 4 $\quad$ **D)** 7 $\quad$ **E)** 12
 
-![[src_obm_2012_n3_f1__Q04.png]]
+![[src_obm_2012_n3_f1__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -208,7 +212,7 @@ level: OBM Nível 3
 > 
 > **A)** 1 $\quad$ **B)** 3 $\quad$ **C)** 4 $\quad$ **D)** 7 $\quad$ **E)** 12
 
-![[src_obm_2012_n3_f1__Q04.png]]
+![[src_obm_2012_n3_f1__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -347,7 +351,7 @@ level: OBM Nível 3
 >
 > **A)** 2 $\quad$ **B)** 3 $\quad$ **C)** 4 $\quad$ **D)** 5 $\quad$ **E)** 6
 
-![[src_obm_2012_n3_f1__Q07.png]]
+![[src_obm_2012_n3_f1__q07.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
@@ -365,7 +369,7 @@ level: OBM Nível 3
 > 
 > **A)** 2 $\quad$ **B)** 3 $\quad$ **C)** 4 $\quad$ **D)** 5 $\quad$ **E)** 6
 
-![[src_obm_2012_n3_f1__Q07.png]]
+![[src_obm_2012_n3_f1__q07.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -633,7 +637,7 @@ level: OBM Nível 3
 >
 > **A)** 110 $\quad$ **B)** 120 $\quad$ **C)** 130 $\quad$ **D)** 140 $\quad$ **E)** 160
 
-![[src_obm_2012_n3_f1__Q12.png]]
+![[src_obm_2012_n3_f1__q12.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
@@ -652,7 +656,7 @@ level: OBM Nível 3
 > 
 > **A)** 110 $\quad$ **B)** 120 $\quad$ **C)** 130 $\quad$ **D)** 140 $\quad$ **E)** 160
 
-![[src_obm_2012_n3_f1__Q12.png]]
+![[src_obm_2012_n3_f1__q12.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
@@ -741,7 +745,7 @@ level: OBM Nível 3
 >
 > **A)** $1 : (\sqrt{2} + 1)$ $\quad$ **B)** $1 : 3$ $\quad$ **C)** $1 : 2$ $\quad$ **D)** $1 : \sqrt{2}$ $\quad$ **E)** $1 : (2\sqrt{2} + 3)$
 
-![[src_obm_2012_n3_f1__Q14.png]]
+![[src_obm_2012_n3_f1__q14.png]]
 
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
@@ -759,7 +763,7 @@ level: OBM Nível 3
 > 
 > **A)** $1 : (\sqrt{2} + 1)$ $\quad$ **B)** $1 : 3$ $\quad$ **C)** $1 : 2$ $\quad$ **D)** $1 : \sqrt{2}$ $\quad$ **E)** $1 : (2\sqrt{2} + 3)$
 
-![[src_obm_2012_n3_f1__Q14.png]]
+![[src_obm_2012_n3_f1__q14.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_coordinate|Coordinate method]], [[method_simmetria|Using symmetry]]
@@ -1203,7 +1207,7 @@ level: OBM Nível 3
 >
 > **A)** $2\sqrt{2} - \sqrt{6}$ $\quad$ **B)** $\sqrt{3} - \sqrt{2}$ $\quad$ **C)** $\sqrt{6} - 2$ $\quad$ **D)** $2 - \sqrt{3}$ $\quad$ **E)** $2\sqrt{3} - \sqrt{6}$
 
-![[src_obm_2012_n3_f1__Q22.png]]
+![[src_obm_2012_n3_f1__q22.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -1223,7 +1227,7 @@ level: OBM Nível 3
 > 
 > **A)** $2\sqrt{2} - \sqrt{6}$ $\quad$ **B)** $\sqrt{3} - \sqrt{2}$ $\quad$ **C)** $\sqrt{6} - 2$ $\quad$ **D)** $2 - \sqrt{3}$ $\quad$ **E)** $2\sqrt{3} - \sqrt{6}$
 
-![[src_obm_2012_n3_f1__Q22.png]]
+![[src_obm_2012_n3_f1__q22.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]]

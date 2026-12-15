@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2000 — Nível 3 — Fase 3
 family: obm
 year: '2000'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2000 — Nível 3 — Fase 3: 6 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2000_n3_f3"></div>
 
@@ -45,7 +49,7 @@ level: OBM Nível 3
 >
 > Dimostrare che le rette $AA'$ e $AB'$ dividono l'angolo $\alpha$ in tre parti uguali.
 
-![[src_obm_2000_n3_f3__Q01.png]]
+![[src_obm_2000_n3_f3__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -67,7 +71,7 @@ level: OBM Nível 3
 > 
 > Show that lines $AA'$ and $AB'$ divide the angle $\alpha$ into three equal parts.
 
-![[src_obm_2000_n3_f3__Q01.png]]
+![[src_obm_2000_n3_f3__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_simmetria|Simmetria]]

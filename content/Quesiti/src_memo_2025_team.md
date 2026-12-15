@@ -5,6 +5,10 @@ competition: MEMO 2025 — gara a squadre (Chemnitz)
 family: memo
 year: '2025'
 level: MEMO gara a squadre
+description: >-
+  MEMO 2025 — gara a squadre (Chemnitz): 8 quesiti (MEMO gara a squadre,
+  Germania). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_memo_2025_team"></div>
 

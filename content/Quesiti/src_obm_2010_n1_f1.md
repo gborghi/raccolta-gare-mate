@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2010 — Nível 1 — Fase 1
 family: obm
 year: '2010'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2010 — Nível 1 — Fase 1: 20 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2010_n1_f1"></div>
 
@@ -241,7 +245,7 @@ level: OBM Nível 1
 >
 > (A) $7$ \quad (B) $7.5$ \quad (C) $8$ \quad (D) $8.5$ \quad (E) $9$
 
-![[src_obm_2010_n1_f1__Q05.png]]
+![[src_obm_2010_n1_f1__q05.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_solida|Geometria solida]]
@@ -258,7 +262,7 @@ level: OBM Nível 1
 > 
 > (A) $7$ \quad (B) $7.5$ \quad (C) $8$ \quad (D) $8.5$ \quad (E) $9$
 
-![[src_obm_2010_n1_f1__Q05.png]]
+![[src_obm_2010_n1_f1__q05.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_solida|Solid geometry]]
 **Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_stima|Stima]], [[skill_ragionamento_geometrico|Geometric reasoning]]
@@ -402,7 +406,7 @@ level: OBM Nível 1
 >
 > (A) $12$ \quad (B) $14$ \quad (C) $17$ \quad (D) $18$ \quad (E) $19$
 
-![[src_obm_2010_n1_f1__Q08.png]]
+![[src_obm_2010_n1_f1__q08.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -420,7 +424,7 @@ level: OBM Nível 1
 > 
 > (A) $12$ \quad (B) $14$ \quad (C) $17$ \quad (D) $18$ \quad (E) $19$
 
-![[src_obm_2010_n1_f1__Q08.png]]
+![[src_obm_2010_n1_f1__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -511,7 +515,7 @@ level: OBM Nível 1
 >
 > (A) $31$ \quad (B) $34$ \quad (C) $36$ \quad (D) $38$ \quad (E) $41$
 
-![[src_obm_2010_n1_f1__Q10.png]]
+![[src_obm_2010_n1_f1__q10.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Lettura attenta]]
@@ -528,7 +532,7 @@ level: OBM Nível 1
 > 
 > (A) $31$ \quad (B) $34$ \quad (C) $36$ \quad (D) $38$ \quad (E) $41$
 
-![[src_obm_2010_n1_f1__Q10.png]]
+![[src_obm_2010_n1_f1__q10.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Lettura attenta]]
@@ -565,7 +569,7 @@ level: OBM Nível 1
 >
 > (A) $1$ \quad (B) $2$ \quad (C) $4$ \quad (D) $6$ \quad (E) $12$
 
-![[src_obm_2010_n1_f1__Q11.png]]
+![[src_obm_2010_n1_f1__q11.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -582,7 +586,7 @@ level: OBM Nível 1
 > 
 > (A) $1$ \quad (B) $2$ \quad (C) $4$ \quad (D) $6$ \quad (E) $12$
 
-![[src_obm_2010_n1_f1__Q11.png]]
+![[src_obm_2010_n1_f1__q11.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -620,7 +624,7 @@ level: OBM Nível 1
 >
 > (A) $7$ \quad (B) $8$ \quad (C) $8.5$ \quad (D) $9$ \quad (E) $9.5$
 
-![[src_obm_2010_n1_f1__Q12.png]]
+![[src_obm_2010_n1_f1__q12.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -638,7 +642,7 @@ level: OBM Nível 1
 > 
 > (A) $7$ \quad (B) $8$ \quad (C) $8.5$ \quad (D) $9$ \quad (E) $9.5$
 
-![[src_obm_2010_n1_f1__Q12.png]]
+![[src_obm_2010_n1_f1__q12.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -903,7 +907,7 @@ level: OBM Nível 1
 >
 > (A) $29$ \quad (B) $34$ \quad (C) $35$ \quad (D) $40$ \quad (E) $150$
 
-![[src_obm_2010_n1_f1__Q17.png]]
+![[src_obm_2010_n1_f1__q17.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -921,7 +925,7 @@ level: OBM Nível 1
 > 
 > (A) $29$ \quad (B) $34$ \quad (C) $35$ \quad (D) $40$ \quad (E) $150$
 
-![[src_obm_2010_n1_f1__Q17.png]]
+![[src_obm_2010_n1_f1__q17.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -972,7 +976,7 @@ level: OBM Nível 1
 > - **(D)** Scegli le ultime due righe partendo dal basso e contando verso l'alto.
 > - **(E)** Qualsiasi pausa, visto che Fàbio finirà per forza con il quadrato di mandorle.
 
-![[src_obm_2010_n1_f1__Q18.png]]
+![[src_obm_2010_n1_f1__q18.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_backward|Backward]], [[method_invarianti|Invarianti]]
@@ -994,7 +998,7 @@ level: OBM Nível 1
 > - **(D)** Choose the last two lines from the bottom, counting upward.
 > - **(E)** Any break, since F\'{a}bio will forcibly end up with the almond square.
 
-![[src_obm_2010_n1_f1__Q18.png]]
+![[src_obm_2010_n1_f1__q18.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_backward|Backward]], [[method_invarianti|Invarianti]]
@@ -1107,7 +1111,7 @@ level: OBM Nível 1
 >
 > (A) $1$ \quad (B) $2$ \quad (C) $3$ \quad (D) $4$ \quad (E) $5$
 
-![[src_obm_2010_n1_f1__Q20.png]]
+![[src_obm_2010_n1_f1__q20.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_casework|Casework]]
@@ -1125,7 +1129,7 @@ level: OBM Nível 1
 > 
 > (A) $1$ \quad (B) $2$ \quad (C) $3$ \quad (D) $4$ \quad (E) $5$
 
-![[src_obm_2010_n1_f1__Q20.png]]
+![[src_obm_2010_n1_f1__q20.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_casework|Casework]]

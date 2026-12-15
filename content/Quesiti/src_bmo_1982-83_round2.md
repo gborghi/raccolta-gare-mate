@@ -5,6 +5,9 @@ competition: British Mathematical Olympiad 1982-83 — Round 2
 family: bmo
 year: '1983'
 level: BMO Round 2
+description: >-
+  British Mathematical Olympiad 1982-83 — Round 2: 7 quesiti (1983, BMO Round 2,
+  Regno Unito). Argomenti principali: Algebra, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_1982-83_round2"></div>
 

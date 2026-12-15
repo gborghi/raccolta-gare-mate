@@ -5,6 +5,10 @@ competition: Kangourou 2025 Ecolier finale
 family: kangourou
 year: '2025'
 level: kangourou
+description: >-
+  Kangourou 2025 Ecolier finale: 6 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Logica, giochi,
+  strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2025_ecolier_finale"></div>
 
@@ -144,7 +148,7 @@ level: kangourou
 
 *max e min centesimi di Bob*
 
-![[src_kangourou_2025_ecolier_finale__probE5.png]]
+![[src_kangourou_2025_ecolier_finale__probe5.png]]
 
 > Su un tavolo sono disposte sette monete in fila come in figura: 50 cent, 10 cent, 5 cent, 2 euro, 5 cent, 10 cent, 50 cent (da sinistra a destra).
 > 
@@ -169,7 +173,7 @@ level: kangourou
 
 *max and min cents of Bob*
 
-![[src_kangourou_2025_ecolier_finale__probE5.png]]
+![[src_kangourou_2025_ecolier_finale__probe5.png]]
 
 > On a table, seven coins are arranged in a row as shown in the figure: 50 cents, 10 cents, 5 cents, 2 euros, 5 cents, 10 cents, 50 cents (from left to right).
 >

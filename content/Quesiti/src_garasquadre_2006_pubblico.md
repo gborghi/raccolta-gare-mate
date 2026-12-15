@@ -5,6 +5,10 @@ competition: VII Gara Nazionale a Squadre 2006 - Gara del pubblico
 family: archimede
 year: '2006'
 level: squadre
+description: >-
+  VII Gara Nazionale a Squadre 2006 - Gara del pubblico: 24 quesiti (squadre,
+  Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_garasquadre_2006_pubblico"></div>
 

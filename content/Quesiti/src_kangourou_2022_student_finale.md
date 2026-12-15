@@ -5,6 +5,10 @@ competition: Kangourou 2022 Student — Finale (risposta aperta)
 family: kangourou
 year: '2022'
 level: kangourou
+description: >-
+  Kangourou 2022 Student — Finale (risposta aperta): 6 quesiti (kangourou,
+  Italia). Argomenti principali: Geometria piana, Aritmetica / Teoria dei
+  Numeri, Insiemi e funzioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2022_student_finale"></div>
 
@@ -17,7 +21,7 @@ level: kangourou
 
 *Tessere 2×1 al massimo su regione di 36 quadratini*
 
-![[src_kangourou_2022_student_finale__probS1.png]]
+![[src_kangourou_2022_student_finale__probs1.png]]
 
 ```tikz
 \begin{document}
@@ -52,7 +56,7 @@ level: kangourou
 
 *How many tiles of this kind can you place in the region at most?*
 
-![[src_kangourou_2022_student_finale__probS1.png]]
+![[src_kangourou_2022_student_finale__probs1.png]]
 
 > In the picture you see a region of the plane obtained by placing 36 little squares, all equal to one another, side by side, and a tile obtained by placing side by side two little squares identical to those of the region. How many tiles of this kind can you place in the region at most so that each covers exactly two little squares of the region and they do not overlap (not even partly)? You may use the picture to show how to place the tiles, but remember that you must also justify why you cannot place a greater number. (see the picture)
 
@@ -71,7 +75,7 @@ level: kangourou
 
 *lati rossi=verdi*
 
-![[src_kangourou_2022_student_finale__probS2.png]]
+![[src_kangourou_2022_student_finale__probs2.png]]
 
 > Due quadrati congruenti, uno con bordo rosso e l'altro con bordo verde, sono disposti nel piano in modo tale che la loro intersezione sia un ottagono (i centri dei due quadrati possono non coincidere). Dimostra che la somma delle lunghezze dei lati rossi dell'ottagono coincide con la somma delle lunghezze dei lati verdi. (vedi figura)
 
@@ -88,7 +92,7 @@ level: kangourou
 
 *Prove that the sum of the lengths of the red sides of the octagon equals the sum of the lengths of the green sides.*
 
-![[src_kangourou_2022_student_finale__probS2.png]]
+![[src_kangourou_2022_student_finale__probs2.png]]
 
 > Two congruent squares, one with a red border and the other with a green border, are placed in the plane so that their intersection is an octagon (the centres of the two squares need not coincide). Prove that the sum of the lengths of the red sides of the octagon equals the sum of the lengths of the green sides. (see the picture)
 
@@ -139,7 +143,7 @@ level: kangourou
 
 *Area punti del pentagono a distanza >1 da un vertice*
 
-![[src_kangourou_2022_student_finale__probS4.png]]
+![[src_kangourou_2022_student_finale__probs4.png]]
 
 ```tikz
 \begin{document}
@@ -182,7 +186,7 @@ level: kangourou
 
 *Determine the area of the region.*
 
-![[src_kangourou_2022_student_finale__probS4.png]]
+![[src_kangourou_2022_student_finale__probs4.png]]
 
 > Determine the area of the region that is the locus of the points inside a regular pentagon of side 1 that are at a distance greater than 1 from at least one of the vertices. (see the picture)
 
@@ -201,7 +205,7 @@ level: kangourou
 
 *Asse di un segmento con metrica del max (distanza Chebyshev)*
 
-![[src_kangourou_2022_student_finale__probS5.png]]
+![[src_kangourou_2022_student_finale__probs5.png]]
 
 ```tikz
 \begin{document}
@@ -244,7 +248,7 @@ level: kangourou
 
 *Describe the perpendicular bisector of the segment with endpoints (−1, 0) and (1, 0) under the new notion of distance.*
 
-![[src_kangourou_2022_student_finale__probS5.png]]
+![[src_kangourou_2022_student_finale__probs5.png]]
 
 > In the plane equipped with a Cartesian coordinate system $Oxy$ with equal units on the axes, we introduce a new notion of distance: the distance of the point $(x, y)$ from the point $(a, b)$ is the greater of the numbers $|x-a|$ and $|y-b|$ (which may coincide). The perpendicular bisector of a segment is defined, with respect to this new notion of distance, in the usual way, that is, as the locus of the points equidistant from the endpoints of the segment. Describe the perpendicular bisector of the segment with endpoints $(-1, 0)$ and $(1, 0)$ with respect to the new notion of distance (NOT with respect to the Euclidean distance). (see the picture)
 

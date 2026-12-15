@@ -5,6 +5,9 @@ competition: Giochi di Archimede 2000 - Biennio
 family: archimede
 year: '2000'
 level: biennio
+description: >-
+  Giochi di Archimede 2000 - Biennio: 20 quesiti (biennio, Italia). Argomenti
+  principali: Geometria piana, Aritmetica / Teoria dei Numeri, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2000_biennio"></div>
 

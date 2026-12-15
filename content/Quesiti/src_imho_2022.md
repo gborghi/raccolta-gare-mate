@@ -5,6 +5,9 @@ competition: IMO 2022 (LXIII International Mathematical Olympiad)
 family: imo
 year: '2022'
 level: IMO
+description: >-
+  IMO 2022 (LXIII International Mathematical Olympiad): 5 quesiti (Italia).
+  Argomenti principali: Combinatoria, Algebra, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_2022"></div>
 

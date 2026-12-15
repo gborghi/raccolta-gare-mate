@@ -5,6 +5,10 @@ competition: Gara a Squadre Miste GSM (locale Genova) 2026
 family: archimede
 year: '2026'
 level: squadre
+description: >-
+  Gara a Squadre Miste GSM (locale Genova) 2026: 21 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_gsm_2026_squadre"></div>
 

@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2000 — Nível 1 — Fase 3
 family: obm
 year: '2000'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2000 — Nível 1 — Fase 3: 4 quesiti (OBM
+  Nível 1). Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2000_n1_f3"></div>
 
@@ -33,7 +37,7 @@ level: OBM Nível 1
 
 > Paulo ha tre dadi con le stesse incisioni, in modo che su ciascun dado la somma dei numeri sulle facce opposte sia sempre $7$. Incolla i dadi tra loro in modo che ogni coppia di facce a contatto abbia lo stesso numero, poi li posiziona su un tavolo trasparente come mostrato nella figura. La somma di tutti i numeri sulle undici facce visibili è $36$. Qual è la somma dei numeri sulle tre facce a contatto con il tavolo?
 
-![[src_obm_2000_n1_f3__Q01.png]]
+![[src_obm_2000_n1_f3__q01.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_solida|Geometria solida]]
@@ -49,7 +53,7 @@ level: OBM Nível 1
 
 > Paulo has three dice with the same markings, such that on each die the sum of the numbers on opposite faces is always $7$. He glues the dice together so that each pair of touching faces has the same number, then places them on a transparent table as shown in the figure. The sum of all numbers on the eleven visible faces is $36$. What is the sum of the numbers on the three faces that are in contact with the table?
 
-![[src_obm_2000_n1_f3__Q01.png]]
+![[src_obm_2000_n1_f3__q01.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_solida|Solid geometry]]
 **Metodo:** [[method_casework|Casework]]
@@ -82,7 +86,7 @@ level: OBM Nível 1
 
 > Un triangolo equilatero può essere tagliato in triangoli equilateri più piccoli. La figura sottostante mostra come tagliare un triangolo equilatero in $7$ triangoli equilateri più piccoli. Mostra come tagliare un triangolo equilatero in $20$ triangoli equilateri più piccoli.
 
-![[src_obm_2000_n1_f3__Q02.png]]
+![[src_obm_2000_n1_f3__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_invarianti|Invarianti]]
@@ -98,7 +102,7 @@ level: OBM Nível 1
 
 > An equilateral triangle can be cut into smaller equilateral triangles. The figure below shows how to cut an equilateral triangle into $7$ smaller equilateral triangles. Show how to cut an equilateral triangle into $20$ smaller equilateral triangles.
 
-![[src_obm_2000_n1_f3__Q02.png]]
+![[src_obm_2000_n1_f3__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_invarianti|Invarianti]]

@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2002 — Nível 1 — Fase 2
 family: obm
 year: '2002'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2002 — Nível 1 — Fase 2: 6 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2002_n1_f2"></div>
 
@@ -94,7 +98,7 @@ level: OBM Nível 1
 > $$BD = \frac{BC}{4}, \quad AE = \frac{AC}{3}, \quad DF = \frac{DC}{4}, \quad \text{and} \quad EG = GC.$$
 > Il figlio più giovane ha ricevuto il terreno rappresentato dal triangolo più piccolo. Quanti alqueires ha la proprietà originaria, sapendo che il figlio più giovane ha ricevuto 40 alqueires?
 
-![[src_obm_2002_n1_f2__Q02.png]]
+![[src_obm_2002_n1_f2__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -112,7 +116,7 @@ level: OBM Nível 1
 > $$BD = \frac{BC}{4}, \quad AE = \frac{AC}{3}, \quad DF = \frac{DC}{4}, \quad \text{and} \quad EG = GC.$$
 > The youngest child received the land represented by the smallest triangle. How many alqueires does the original property have, given that the youngest child received 40 alqueires?
 
-![[src_obm_2002_n1_f2__Q02.png]]
+![[src_obm_2002_n1_f2__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]

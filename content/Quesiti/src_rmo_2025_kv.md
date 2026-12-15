@@ -5,6 +5,10 @@ competition: Regional Mathematical Olympiad 2025 — KV/JNV
 family: rmo
 year: '2025'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2025 — KV/JNV: 6 quesiti (RMO, India).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2025_kv"></div>
 

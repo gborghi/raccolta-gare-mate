@@ -5,6 +5,10 @@ competition: Kangourou 2020 Finale nazionale Benjamin
 family: kangourou
 year: '2020'
 level: kangourou
+description: >-
+  Kangourou 2020 Finale nazionale Benjamin: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Geometria piana, Aritmetica / Teoria dei Numeri,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2020_benjamin_finale"></div>
 
@@ -49,7 +53,7 @@ level: kangourou
 
 *Area della regione delimitata da quattro archi uguali*
 
-![[src_kangourou_2020_benjamin_finale__probB2.png]]
+![[src_kangourou_2020_benjamin_finale__probb2.png]]
 
 > I quattro archi che delimitano la regione ombreggiata hanno tutti la stessa lunghezza, uguale alla lunghezza dei due archi tratteggiati. Questa lunghezza è un quarto della lunghezza di una circonferenza di raggio 1 cm. Quanti centimetri quadrati misura l'area della regione ombreggiata? (vedi figura)
 
@@ -66,7 +70,7 @@ level: kangourou
 
 *Area of the region bounded by four equal arcs*
 
-![[src_kangourou_2020_benjamin_finale__probB2.png]]
+![[src_kangourou_2020_benjamin_finale__probb2.png]]
 
 > The four arcs that bound the shaded region are all of the same length, equal to the length of the two dashed arcs. This length is one quarter of the circumference of a circle with a radius of 1 cm. What is the area of the shaded region in square centimeters? (see figure)
 
@@ -85,7 +89,7 @@ level: kangourou
 
 *Riempire griglia 6x6 con/senza numero in posizione speciale*
 
-![[src_kangourou_2020_benjamin_finale__probB3.png]]
+![[src_kangourou_2020_benjamin_finale__probb3.png]]
 
 > Qui a lato vedi due griglie quadrate di 6 righe e 6 colonne ciascuna: puoi riempirle in molti modi diversi inserendo, uno per ogni casella, tutti i numeri interi da 1 a 36. Se, dopo aver riempito la griglia, accade che uno dei numeri inseriti è il più grande fra tutti quelli nella sua riga e contemporaneamente il più piccolo fra tutti quelli nella sua colonna, dirai che quel numero è in posizione speciale relativamente al modo in cui hai riempito la griglia. Riempi la prima griglia in modo che ci sia almeno un numero in posizione speciale e la seconda in modo che non ci siano numeri in posizione speciale. Basta che tu riempia le griglie (cerchiando nella prima il numero in posizione speciale), non sono richieste spiegazioni. (vedi figura)
 
@@ -101,7 +105,7 @@ level: kangourou
 
 *Fill a 6x6 grid with/without a number in a special position*
 
-![[src_kangourou_2020_benjamin_finale__probB3.png]]
+![[src_kangourou_2020_benjamin_finale__probb3.png]]
 
 > On the left, you see two square grids, each with 6 rows and 6 columns: you can fill them in many different ways by inserting, one in each cell, all the integers from 1 to 36. If, after filling a grid, one of the numbers inserted turns out to be the largest among all the numbers in its row and at the same time the smallest among all the numbers in its column, you will say that this number is in a special position relative to the way you filled the grid. Fill the first grid so that there is at least one number in a special position, and fill the second grid so that no numbers are in a special position. You only need to fill the grids (by circling in the first grid the number in a special position); no explanations are required. (see figure)
 
@@ -120,7 +124,7 @@ level: kangourou
 
 *Somma dei numeri delle candeline per porzione (due tagli)*
 
-![[src_kangourou_2020_benjamin_finale__probB4.png]]
+![[src_kangourou_2020_benjamin_finale__probb4.png]]
 
 > Sulla torta di compleanno di Rita sono disposte in modo regolare 12 candeline, ciascuna denotata con il suo numero (come se fossero le ore su un orologio, come suggerito dalla figura). Rita fa due tagli rettilinei distinti, che attraversano la torta completamente, e la suddividono in alcune porzioni. Se ogni candelina sta su una sola porzione e le somme dei numeri sulle candeline di ciascuna porzione sono tutte uguali, qual è la somma dei numeri delle candeline su ciascuna porzione? (vedi figura)
 
@@ -137,7 +141,7 @@ level: kangourou
 
 *Sum of the numbers on the candles per portion (two cuts)*
 
-![[src_kangourou_2020_benjamin_finale__probB4.png]]
+![[src_kangourou_2020_benjamin_finale__probb4.png]]
 
 > On Rita's birthday cake, 12 candles are arranged in a regular pattern, each marked with its own number (as if they were the hours on a clock, as suggested by the figure). Rita makes two distinct straight cuts that go completely through the cake and divide it into several pieces. If each candle is on exactly one piece and the sums of the numbers on the candles in each piece are all equal, what is the sum of the numbers on the candles in each piece? (see figure)
 
@@ -156,7 +160,7 @@ level: kangourou
 
 *Distanza di P da A per tragitto minimo C-M (riflessione)*
 
-![[src_kangourou_2020_benjamin_finale__probB5.png]]
+![[src_kangourou_2020_benjamin_finale__probb5.png]]
 
 ```tikz
 \begin{document}
@@ -190,7 +194,7 @@ level: kangourou
 
 *Distance of P from A for the minimum C-M route (reflection)*
 
-![[src_kangourou_2020_benjamin_finale__probB5.png]]
+![[src_kangourou_2020_benjamin_finale__probb5.png]]
 
 ```tikz
 \begin{document}

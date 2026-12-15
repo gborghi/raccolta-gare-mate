@@ -5,6 +5,10 @@ competition: Kangourou 2021 Student finale individuale
 family: kangourou
 year: '2021'
 level: kangourou
+description: >-
+  Kangourou 2021 Student finale individuale: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri, Geometria
+  solida.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2021_student_finale"></div>
 
@@ -47,7 +51,7 @@ level: kangourou
 
 *Numero massimo di travasi per ripristinare i recipienti*
 
-![[src_kangourou_2021_student_finale__probS2.png]]
+![[src_kangourou_2021_student_finale__probs2.png]]
 
 > (**7 punti**) Dieci recipienti, non necessariamente della stessa capacità, che possiamo considerare illimitata, contengono ciascuno acqua, non necessariamente nella stessa quantità. Effettuiamo dei travasi tra i recipienti; per ogni recipiente, ad ogni travaso, annotiamo la quantità di acqua immessa o prelevata. Ad esempio denotati i recipienti con A, B ecc. e usando sempre la stessa unità di misura potremmo avere un'annotazione come:
 > 
@@ -70,7 +74,7 @@ level: kangourou
 
 *How many transfers may be needed, at most?*
 
-![[src_kangourou_2021_student_finale__probS2.png]]
+![[src_kangourou_2021_student_finale__probs2.png]]
 
 > (7 points) Ten vessels, not necessarily of the same capacity, which we may regard as unlimited, each contain water, not necessarily the same amount. We make transfers between the vessels; for each vessel, at each transfer, we record the amount of water put in or taken out. For example, denoting the vessels by A, B and so on, and always using the same unit, we might have a record such as:
 >
@@ -93,7 +97,7 @@ level: kangourou
 
 *Numero di sviluppi piani distinti di un cubo*
 
-![[src_kangourou_2021_student_finale__probS3.png]]
+![[src_kangourou_2021_student_finale__probs3.png]]
 
 ```tikz
 \begin{document}
@@ -129,7 +133,7 @@ level: kangourou
 
 *How many different nets does a cube have?*
 
-![[src_kangourou_2021_student_finale__probS3.png]]
+![[src_kangourou_2021_student_finale__probs3.png]]
 
 > (11 points) The picture shows a net of a cube, that is, one possible arrangement in the plane of the faces of the cube so that the cube can be rebuilt by folding the figure along the sides shared by two faces. How many nets does a cube have that are different from one another, counting as the same two nets that can be obtained from each other by rotations and/or reflections?
 >

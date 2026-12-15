@@ -5,6 +5,10 @@ competition: Kangourou 2017 Pre-Ecolier - Gara 16 marzo
 family: kangourou
 year: '2017'
 level: kangourou
+description: >-
+  Kangourou 2017 Pre-Ecolier - Gara 16 marzo: 24 quesiti (kangourou, Italia).
+  Argomenti principali: Logica, giochi, strategie, Aritmetica / Teoria dei
+  Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2017_preecolier_marzo"></div>
 

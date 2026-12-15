@@ -5,6 +5,9 @@ competition: XXVI Olimpiade Italiana Cesenatico 2010
 family: archimede
 year: '2010'
 level: nazionale
+description: >-
+  XXVI Olimpiade Italiana Cesenatico 2010: 6 quesiti (nazionale). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2010"></div>
 

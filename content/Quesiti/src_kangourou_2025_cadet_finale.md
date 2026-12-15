@@ -5,6 +5,10 @@ competition: Kangourou 2025 Cadet finale
 family: kangourou
 year: '2025'
 level: kangourou
+description: >-
+  Kangourou 2025 Cadet finale: 6 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Logica, giochi,
+  strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2025_cadet_finale"></div>
 
@@ -144,7 +148,7 @@ level: kangourou
 
 *Quante disposizioni cavalieri/furfanti su griglia 5x5*
 
-![[src_kangourou_2025_cadet_finale__probC5.png]]
+![[src_kangourou_2025_cadet_finale__probc5.png]]
 
 ```tikz
 \begin{document}
@@ -183,7 +187,7 @@ level: kangourou
 
 *How many knight/knave arrangements on a 5x5 grid?*
 
-![[src_kangourou_2025_cadet_finale__probC5.png]]
+![[src_kangourou_2025_cadet_finale__probc5.png]]
 
 ```tikz
 \begin{document}
@@ -224,7 +228,7 @@ level: kangourou
 
 *piu lungo del diametro?*
 
-![[src_kangourou_2025_cadet_finale__probC6.png]]
+![[src_kangourou_2025_cadet_finale__probc6.png]]
 
 > Due punti sulla circonferenza di un cerchio $\Gamma$ sono estremi di un arco $\delta$ di un'altra circonferenza. L'arco $\delta$ ripartisce il cerchio $\Gamma$ in due regioni di uguale area. È necessariamente vero che $\delta$ è più lungo del diametro di $\Gamma$?
 
@@ -241,7 +245,7 @@ level: kangourou
 
 *Longer than the diameter?*
 
-![[src_kangourou_2025_cadet_finale__probC6.png]]
+![[src_kangourou_2025_cadet_finale__probc6.png]]
 
 > Two points on the circumference of a circle $\Gamma$ are the endpoints of an arc $\delta$ of another circumference. The arc $\delta$ divides the circle $\Gamma$ into two regions of equal area. Is it necessarily true that $\delta$ is longer than the diameter of $\Gamma$?
 

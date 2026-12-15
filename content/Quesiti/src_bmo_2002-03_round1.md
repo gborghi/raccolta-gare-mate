@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 2002-03 — Round 1
 family: bmo
 year: '2002'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 2002-03 — Round 1: 5 quesiti (BMO Round 1, Regno
+  Unito). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_2002-03_round1"></div>
 

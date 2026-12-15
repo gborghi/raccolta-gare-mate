@@ -5,6 +5,9 @@ competition: Kangourou 2012 Junior (gara marzo)
 family: kangourou
 year: '2012'
 level: kangourou
+description: >-
+  Kangourou 2012 Junior (gara marzo): 30 quesiti (kangourou, Italia). Argomenti
+  principali: Geometria piana, Aritmetica / Teoria dei Numeri, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2012_junior"></div>
 

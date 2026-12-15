@@ -5,6 +5,9 @@ competition: Kangourou 2019 Koala n.6 Pre-Ecolier
 family: kangourou
 year: '2019'
 level: kangourou
+description: >-
+  Kangourou 2019 Koala n.6 Pre-Ecolier: 24 quesiti (kangourou, Italia).
+  Argomenti principali: Logica, giochi, strategie, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2019_koala_preecolier"></div>
 

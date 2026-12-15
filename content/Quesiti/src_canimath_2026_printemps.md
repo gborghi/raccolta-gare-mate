@@ -5,6 +5,9 @@ competition: Coupe Animath Printemps 2026
 family: coupe_animath
 year: '2026'
 level: Coupe Animath Printemps
+description: >-
+  Coupe Animath Printemps 2026: 15 quesiti (Francia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_canimath_2026_printemps"></div>
 

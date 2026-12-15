@@ -5,6 +5,9 @@ competition: Olimpíada Brasileira de Matemática 2008 — Nível 2 — Fase 3
 family: obm
 year: '2008'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2008 — Nível 2 — Fase 3: 6 quesiti (OBM
+  Nível 2). Argomenti principali: Geometria piana, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2008_n2_f3"></div>
 
@@ -51,7 +54,7 @@ level: OBM Nível 2
 >
 > (c) Determina il numero totale di set preziosi.
 
-![[src_obm_2008_n2_f3__Q01.png]]
+![[src_obm_2008_n2_f3__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -77,7 +80,7 @@ level: OBM Nível 2
 > 
 > (c) Determine the total number of precious sets.
 
-![[src_obm_2008_n2_f3__Q01.png]]
+![[src_obm_2008_n2_f3__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -257,7 +260,7 @@ level: OBM Nível 2
 > (a) $2008$ passi?
 > (b) $2009$ passi?
 
-![[src_obm_2008_n2_f3__Q05.png]]
+![[src_obm_2008_n2_f3__q05.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
@@ -275,7 +278,7 @@ level: OBM Nível 2
 > (a) $2008$ steps?
 > (b) $2009$ steps?
 
-![[src_obm_2008_n2_f3__Q05.png]]
+![[src_obm_2008_n2_f3__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_invarianti|Invarianti]], [[method_casework|Casework]], [[method_coordinate|Coordinate method]]

@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2013 — Nível 2 — Fase 1
 family: obm
 year: '2013'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2013 — Nível 2 — Fase 1: 25 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2013_n2_f1"></div>
 
@@ -88,7 +92,7 @@ level: OBM Nível 2
 >
 > (A) 12 \quad (B) 14 \quad (C) 16 \quad (D) 18 \quad (E) 20
 
-![[src_obm_2013_n2_f1__Q02.png]]
+![[src_obm_2013_n2_f1__q02.png]]
 
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_combinatoria|Combinatoria]]
@@ -106,7 +110,7 @@ level: OBM Nível 2
 > 
 > (A) 12 \quad (B) 14 \quad (C) 16 \quad (D) 18 \quad (E) 20
 
-![[src_obm_2013_n2_f1__Q02.png]]
+![[src_obm_2013_n2_f1__q02.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Combinatorial counting]]
@@ -145,7 +149,7 @@ level: OBM Nível 2
 >
 > (A) 2 \quad (B) 3 \quad (C) 4 \quad (D) 5 \quad (E) 6
 
-![[src_obm_2013_n2_f1__Q03.png]]
+![[src_obm_2013_n2_f1__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -163,7 +167,7 @@ level: OBM Nível 2
 > 
 > (A) 2 \quad (B) 3 \quad (C) 4 \quad (D) 5 \quad (E) 6
 
-![[src_obm_2013_n2_f1__Q03.png]]
+![[src_obm_2013_n2_f1__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -201,7 +205,7 @@ level: OBM Nível 2
 >
 > (A) $12.15\,\text{m}^2$ \quad (B) $15.5\,\text{m}^2$ \quad (C) $27\,\text{m}^2$ \quad (D) $32\,\text{m}^2$ \quad (E) $60\,\text{m}^2$
 
-![[src_obm_2013_n2_f1__Q04.png]]
+![[src_obm_2013_n2_f1__q04.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -218,7 +222,7 @@ level: OBM Nível 2
 > 
 > (A) $12.15\,\text{m}^2$ \quad (B) $15.5\,\text{m}^2$ \quad (C) $27\,\text{m}^2$ \quad (D) $32\,\text{m}^2$ \quad (E) $60\,\text{m}^2$
 
-![[src_obm_2013_n2_f1__Q04.png]]
+![[src_obm_2013_n2_f1__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]], [[skill_modellizzazione|Modelling / translating the text]]
@@ -256,7 +260,7 @@ level: OBM Nível 2
 >
 > (A) $A$ \quad (B) $B$ \quad (C) $C$ \quad (D) $D$ \quad (E) $E$
 
-![[src_obm_2013_n2_f1__Q05.png]]
+![[src_obm_2013_n2_f1__q05.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
@@ -274,7 +278,7 @@ level: OBM Nível 2
 > 
 > (A) $A$ \quad (B) $B$ \quad (C) $C$ \quad (D) $D$ \quad (E) $E$
 
-![[src_obm_2013_n2_f1__Q05.png]]
+![[src_obm_2013_n2_f1__q05.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_congruenze|Congruenze]]
@@ -859,7 +863,7 @@ level: OBM Nível 2
 >
 > (A) $10^\circ$ \quad (B) $15^\circ$ \quad (C) $30^\circ$ \quad (D) $45^\circ$ \quad (E) $60^\circ$
 
-![[src_obm_2013_n2_f1__Q15.png]]
+![[src_obm_2013_n2_f1__q15.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -877,7 +881,7 @@ level: OBM Nível 2
 > 
 > (A) $10^\circ$ \quad (B) $15^\circ$ \quad (C) $30^\circ$ \quad (D) $45^\circ$ \quad (E) $60^\circ$
 
-![[src_obm_2013_n2_f1__Q15.png]]
+![[src_obm_2013_n2_f1__q15.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -1023,7 +1027,7 @@ level: OBM Nível 2
 >
 > (A) $35^\circ$ \quad (B) $40^\circ$ \quad (C) $45^\circ$ \quad (D) $50^\circ$ \quad (E) $55^\circ$
 
-![[src_obm_2013_n2_f1__Q18.png]]
+![[src_obm_2013_n2_f1__q18.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -1040,7 +1044,7 @@ level: OBM Nível 2
 > 
 > (A) $35^\circ$ \quad (B) $40^\circ$ \quad (C) $45^\circ$ \quad (D) $50^\circ$ \quad (E) $55^\circ$
 
-![[src_obm_2013_n2_f1__Q18.png]]
+![[src_obm_2013_n2_f1__q18.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -1243,7 +1247,7 @@ level: OBM Nível 2
 >
 > (A) 6 \quad (B) $\sqrt{32}$ \quad (C) 7 \quad (D) $\sqrt{40}$ \quad (E) $\sqrt{60}$
 
-![[src_obm_2013_n2_f1__Q22.png]]
+![[src_obm_2013_n2_f1__q22.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -1261,7 +1265,7 @@ level: OBM Nível 2
 > 
 > (A) 6 \quad (B) $\sqrt{32}$ \quad (C) 7 \quad (D) $\sqrt{40}$ \quad (E) $\sqrt{60}$
 
-![[src_obm_2013_n2_f1__Q22.png]]
+![[src_obm_2013_n2_f1__q22.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate method]]
@@ -1353,7 +1357,7 @@ level: OBM Nível 2
 >
 > (A) $2 + 2\sqrt{2}$ \quad (B) $1 + 2\sqrt{2}$ \quad (C) $1 + \sqrt{2}$ \quad (D) $1 + \sqrt{2}$ \quad (E) $2\sqrt{2}$
 
-![[src_obm_2013_n2_f1__Q24.png]]
+![[src_obm_2013_n2_f1__q24.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]], [[topic_trigonometria|Trigonometria]]
@@ -1371,7 +1375,7 @@ level: OBM Nível 2
 > 
 > (A) $2 + 2\sqrt{2}$ \quad (B) $1 + 2\sqrt{2}$ \quad (C) $1 + \sqrt{2}$ \quad (D) $1 + \sqrt{2}$ \quad (E) $2\sqrt{2}$
 
-![[src_obm_2013_n2_f1__Q24.png]]
+![[src_obm_2013_n2_f1__q24.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_trigonometria|Trigonometria]]

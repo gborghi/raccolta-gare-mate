@@ -5,6 +5,10 @@ competition: Kangourou 2019 Gara di Marzo Ecolier
 family: kangourou
 year: '2019'
 level: kangourou
+description: >-
+  Kangourou 2019 Gara di Marzo Ecolier: 24 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Logica, giochi,
+  strategie, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2019_ecolier_marzo"></div>
 

@@ -5,6 +5,10 @@ competition: Kangourou 2006 Junior finale (maggio)
 family: kangourou
 year: '2006'
 level: kangourou
+description: >-
+  Kangourou 2006 Junior finale (maggio): 6 quesiti (kangourou, Italia).
+  Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2006_junior_maggio"></div>
 
@@ -17,7 +21,7 @@ level: kangourou
 
 *Traiettoria del punto medio della sbarra che scivola*
 
-![[src_kangourou_2006_junior_maggio__probJ1.png]]
+![[src_kangourou_2006_junior_maggio__probj1.png]]
 
 ```tikz
 \begin{document}
@@ -45,7 +49,7 @@ level: kangourou
 
 *Trajectory of the midpoint of the sliding bar*
 
-![[src_kangourou_2006_junior_maggio__probJ1.png]]
+![[src_kangourou_2006_junior_maggio__probj1.png]]
 
 ```tikz
 \begin{document}
@@ -107,7 +111,7 @@ level: kangourou
 
 *Minimo numero di colori per gli spicchi*
 
-![[src_kangourou_2006_junior_maggio__probJ3.png]]
+![[src_kangourou_2006_junior_maggio__probj3.png]]
 
 ```tikz
 \begin{document}
@@ -136,7 +140,7 @@ level: kangourou
 
 *Minimum number of colors for the slices*
 
-![[src_kangourou_2006_junior_maggio__probJ3.png]]
+![[src_kangourou_2006_junior_maggio__probj3.png]]
 
 ```tikz
 \begin{document}

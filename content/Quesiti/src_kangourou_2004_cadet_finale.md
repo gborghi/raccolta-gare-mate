@@ -5,6 +5,10 @@ competition: Kangourou 2004 Cadet finale nazionale
 family: kangourou
 year: '2004'
 level: kangourou
+description: >-
+  Kangourou 2004 Cadet finale nazionale: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2004_cadet_finale"></div>
 
@@ -17,7 +21,7 @@ level: kangourou
 
 *Aumento superficie del solido scavato*
 
-![[src_kangourou_2004_cadet_finale__probC1.png]]
+![[src_kangourou_2004_cadet_finale__probc1.png]]
 
 > In un cubo di legno di 4 decimetri di lato si taglia un cubo di due decimetri di lato per fabbricare il solido raffigurato a destra nella figura. Rispetto alla superficie totale del cubo iniziale, di quanti decimetri quadrati è maggiore la superficie totale esterna del solido? (vedi figura)
 
@@ -33,7 +37,7 @@ level: kangourou
 
 *By how many square decimetres the external surface is greater*
 
-![[src_kangourou_2004_cadet_finale__probC1.png]]
+![[src_kangourou_2004_cadet_finale__probc1.png]]
 
 > In a wooden cube of side 4 decimetres a cube of side two decimetres is cut out, to make the solid shown on the right in the figure. By how many square decimetres is the total external surface of the solid greater than the total surface of the initial cube? (see the figure)
 
@@ -146,7 +150,7 @@ level: kangourou
 
 *Gradi dell'angolo NBM (rotazione)*
 
-![[src_kangourou_2004_cadet_finale__probC5.png]]
+![[src_kangourou_2004_cadet_finale__probc5.png]]
 
 ```tikz
 \begin{document}
@@ -185,7 +189,7 @@ level: kangourou
 
 *How many degrees the angle NBM measures*
 
-![[src_kangourou_2004_cadet_finale__probC5.png]]
+![[src_kangourou_2004_cadet_finale__probc5.png]]
 
 ```tikz
 \begin{document}
@@ -226,7 +230,7 @@ level: kangourou
 
 *Max tessere a croce sulla scacchiera 8x8*
 
-![[src_kangourou_2004_cadet_finale__probC6.png]]
+![[src_kangourou_2004_cadet_finale__probc6.png]]
 
 > Sistemiamo in una scacchiera quadrata $8 \times 8$ delle tessere a forma di croce simmetrica come quella in figura, formate dall'accostamento di 5 quadrati di dimensione identica alle celle della scacchiera, in modo che:
 > - ciascuna di esse vada a coprire esattamente (sovrapponendovisi) 5 delle 64 caselle della scacchiera;
@@ -247,7 +251,7 @@ level: kangourou
 
 *The greatest number of cross tiles the chessboard can hold*
 
-![[src_kangourou_2004_cadet_finale__probC6.png]]
+![[src_kangourou_2004_cadet_finale__probc6.png]]
 
 > We place on a square chessboard $8 \times 8$ tiles in the shape of a symmetrical cross like the one in the figure, formed by placing side by side 5 squares of the same size as the cells of the chessboard, so that:
 > - each of them covers exactly (by lying on top of them) 5 of the 64 squares of the chessboard;

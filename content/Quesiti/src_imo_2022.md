@@ -5,6 +5,9 @@ competition: IMO 2022 papers
 family: imo
 year: '2022'
 level: IMO
+description: >-
+  IMO 2022 papers: 6 quesiti (Italia). Argomenti principali: Combinatoria,
+  Aritmetica / Teoria dei Numeri, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_2022"></div>
 

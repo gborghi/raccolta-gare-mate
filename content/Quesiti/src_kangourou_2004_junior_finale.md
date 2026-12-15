@@ -5,6 +5,9 @@ competition: Kangourou 2004 Junior finale nazionale
 family: kangourou
 year: '2004'
 level: kangourou
+description: >-
+  Kangourou 2004 Junior finale nazionale: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2004_junior_finale"></div>
 

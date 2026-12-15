@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2007 — Yosen (Preliminary)
 family: jmo
 year: '2007'
 level: JMO Yosen
+description: >-
+  Japan Mathematical Olympiad 2007 — Yosen (Preliminary): 12 quesiti (JMO Yosen,
+  Giappone). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo17yq_yosen"></div>
 

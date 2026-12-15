@@ -5,6 +5,10 @@ competition: Japan Junior Mathematical Olympiad 2015 — Yosen (Preliminary)
 family: jjmo
 year: '2015'
 level: JJMO Yosen
+description: >-
+  Japan Junior Mathematical Olympiad 2015 — Yosen (Preliminary): 12 quesiti
+  (JJMO Yosen, Giappone). Argomenti principali: Combinatoria, Geometria piana,
+  Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo13yq_yosen"></div>
 
@@ -19,7 +23,7 @@ level: JJMO Yosen
 
 > A figure made of $6$ squares, each of side length $1$, is inscribed in a circle as shown. Find the area of the region indicated by the hatching (the shaded region). Here, take the ratio of the circumference of a circle to its diameter to be $\pi$.
 
-![[src_jjmo13yq_yosen__Q01.png]]
+![[src_jjmo13yq_yosen__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Using symmetry]]
@@ -36,7 +40,7 @@ level: JJMO Yosen
 
 > Una figura composta da $6$ quadrati, ciascuno di lato $1$, è inscritta in una circonferenza come mostrato. Determinare l'area della regione indicata con l'ombreggiatura (la regione ombreggiata). Qui, si assuma che il rapporto tra la circonferenza di un cerchio e il suo diametro sia $\pi$.
 
-![[src_jjmo13yq_yosen__Q01.png]]
+![[src_jjmo13yq_yosen__q01.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -60,7 +64,7 @@ level: JJMO Yosen
 > \end{itemize}
 > How many such ways are there? Arrangements obtained from one another by rotation or reflection are regarded as the same.
 
-![[src_jjmo13yq_yosen__Q02.png]]
+![[src_jjmo13yq_yosen__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_simmetria|Simmetria]], [[method_grafi|Graph theory]]
@@ -81,7 +85,7 @@ level: JJMO Yosen
 > \end{itemize}
 > Quante disposizioni di questo tipo esistono? Le disposizioni ottenute l'una dall'altra mediante rotazione o riflessione sono considerate identiche.
 
-![[src_jjmo13yq_yosen__Q02.png]]
+![[src_jjmo13yq_yosen__q02.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
@@ -102,7 +106,7 @@ level: JJMO Yosen
 > $$\bigcirc \Rightarrow 0 \text{ or } 6,\qquad \ulcorner \Rightarrow 1 \text{ or } 7,\qquad \varphi \Rightarrow 4 \text{ or } 9.$$
 > The multiplication is written in the standard long-multiplication layout (a two-digit number times a two-digit number, with two partial products that are then added). There are exactly $2$ ways to reconstruct the original multiplication; find the original multiplications and, for each, the number written in the bottom row (the final product). Note: a blank place may hold any digit from $0$ to $9$, and the leading (highest-place) digit of each row must not be $0$.
 
-![[src_jjmo13yq_yosen__Q03.png]]
+![[src_jjmo13yq_yosen__q03.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_congruenze|Congruenze]]
@@ -121,7 +125,7 @@ level: JJMO Yosen
 > $$\bigcirc \Rightarrow 0 \text{ o } 6,\qquad \ulcorner \Rightarrow 1 \text{ o } 7,\qquad \varphi \Rightarrow 4 \text{ o } 9.$$
 > La moltiplicazione è scritta nel formato standard della moltiplicazione in colonna (un numero di due cifre per un numero di due cifre, con due prodotti parziali che vengono poi sommati). Ci sono esattamente $2$ modi per ricostruire la moltiplicazione originale; determina le moltiplicazioni originali e, per ciascuna, il numero scritto nella riga inferiore (il prodotto finale). Nota: una casella vuota può contenere qualsiasi cifra da $0$ a $9$, e la cifra iniziale (della posizione più significativa) di ciascuna riga non deve essere $0$.
 
-![[src_jjmo13yq_yosen__Q03.png]]
+![[src_jjmo13yq_yosen__q03.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_congruenze|Congruenze]]
@@ -171,7 +175,7 @@ level: JJMO Yosen
 
 > In a plane there are three circles $A$, $B$, $O$ (named by their centers). The radius of $A$ is $12$ and the radius of $B$ is $8$. Moreover $A$ and $B$ are mutually external (each lies outside the other), and both lie inside $O$. The center of $O$ is the midpoint of the segment joining the center of $A$ and the center of $B$. (Each of $A$ and $B$ is internally tangent to $O$.) Consider the chords of $O$ that are tangent to both $A$ and $B$; their lengths take $2$ values. Calling these $p$ and $q$ with $p > q$, find $p^2 - q^2$.
 
-![[src_jjmo13yq_yosen__Q05.png]]
+![[src_jjmo13yq_yosen__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]], [[method_simmetria|Using symmetry]]
@@ -188,7 +192,7 @@ level: JJMO Yosen
 
 > In un piano ci sono tre cerchi $A$, $B$, $O$ (denominati in base ai loro centri). Il raggio di $A$ è $12$ e il raggio di $B$ è $8$. Inoltre, $A$ e $B$ sono esterni l'uno all'altro (ciascuno giace all'esterno dell'altro) e entrambi giacciono all'interno di $O$. Il centro di $O$ è il punto medio del segmento che unisce il centro di $A$ e il centro di $B$. (Ciascuno di $A$ e $B$ è tangente internamente a $O$.) Si considerino le corde di $O$ che sono tangenti sia a $A$ sia a $B$; le loro lunghezze assumono $2$ valori. Chiamando queste $p$ e $q$ con $p > q$, si determini $p^2 - q^2$.
 
-![[src_jjmo13yq_yosen__Q05.png]]
+![[src_jjmo13yq_yosen__q05.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]

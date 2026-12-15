@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 1977 — Round 3
 family: pol
 year: '1977'
 level: Olimpiade Polacca Round 3
+description: >-
+  Olimpiade Matematica Polacca 1977 — Round 3: 6 quesiti (Olimpiade Polacca
+  Round 3, Polonia). Argomenti principali: Algebra, Geometria piana, Aritmetica
+  / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_1977_r3"></div>
 

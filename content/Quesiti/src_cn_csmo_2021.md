@@ -5,6 +5,9 @@ competition: China Southeastern Mathematical Olympiad 2021
 family: csmo
 year: '2021'
 level: China Southeastern Mathematical Olympiad
+description: >-
+  China Southeastern Mathematical Olympiad 2021: 15 quesiti (Cina). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_csmo_2021"></div>
 
@@ -182,7 +185,7 @@ level: China Southeastern Mathematical Olympiad
 
 > In the cyclic quadrilateral $ABCD$, let $E$ be an interior point on $BC$, $F$ be a point on $AE$, and $G$ be a point on the exterior bisector of $\angle BCD$, such that $EG = GF$ and $\angle EAG = \frac{1}{2}\angle BAD$, as shown in the figure. Prove that $AB \cdot AF = AD \cdot AE$.
 
-![[src_cn_csmo_2021__Q06.png]]
+![[src_cn_csmo_2021__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_trigonometria|Trigonometria]]
@@ -198,7 +201,7 @@ level: China Southeastern Mathematical Olympiad
 
 > Nel quadrilatero ciclico $ABCD$, sia $E$ un punto interno su $BC$, sia $F$ un punto su $AE$, e sia $G$ un punto sull'asse bisettrice esterno di $\angle BCD$, in modo che $EG = GF$ e $\angle EAG = \frac{1}{2}\angle BAD$, come mostrato nella figura. Dimostrare che $AB \cdot AF = AD \cdot AE$.
 
-![[src_cn_csmo_2021__Q06.png]]
+![[src_cn_csmo_2021__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_trigonometria|Trigonometria]]
@@ -416,7 +419,7 @@ level: China Southeastern Mathematical Olympiad
 
 > As shown in the figure, in the cyclic quadrilateral $ABCD$, the bisector of $\angle BAD$ meets side $BC$ at $E$, and $M$ is the midpoint of $AE$. The exterior bisector of $\angle BCD$ crosses the extension of $AD$ at $F$; the line $MF$ meets side $AB$ at $G$. If $AB = 2AD$, prove that $MF = 2MG$.
 
-![[src_cn_csmo_2021__Q13.png]]
+![[src_cn_csmo_2021__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_trigonometria|Trigonometria]]
@@ -432,7 +435,7 @@ level: China Southeastern Mathematical Olympiad
 
 > Come mostrato nella figura, nel quadrilatero ciclico $ABCD$, la bisettrice di $\angle BAD$ incontra il lato $BC$ in $E$, e $M$ è il punto medio di $AE$. La bisettrice esterna di $\angle BCD$ interseca il prolungamento di $AD$ in $F$; la retta $MF$ incontra il lato $AB$ in $G$. Se $AB = 2AD$, dimostrare che $MF = 2MG$.
 
-![[src_cn_csmo_2021__Q13.png]]
+![[src_cn_csmo_2021__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_trigonometria|Trigonometria]]

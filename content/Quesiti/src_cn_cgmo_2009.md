@@ -5,6 +5,9 @@ competition: China Girls' Mathematical Olympiad 2009
 family: cgmo
 year: '2009'
 level: China Girls' Mathematical Olympiad
+description: >-
+  China Girls' Mathematical Olympiad 2009: 8 quesiti (Cina). Argomenti
+  principali: Algebra, Combinatoria, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cgmo_2009"></div>
 
@@ -54,7 +57,7 @@ level: China Girls' Mathematical Olympiad
 
 > A right triangle $ABC$, with $\angle BAC = 90^\circ$, is inscribed in the circle $\Gamma$. The point $E$ lies in the interior of the arc $\overarc{BC}$ (not containing $A$), with $EA > EC$. The point $F$ lies on the ray $EC$ with $\angle EAC = \angle CAF$. The segment $BF$ meets $\Gamma$ again at $D$ (other than $B$). Let $O$ denote the circumcenter of the triangle $DEF$. Prove that the points $A$, $C$, $O$ are collinear. (Posed by Bian Hongping)
 
-![[src_cn_cgmo_2009__Q02.png]]
+![[src_cn_cgmo_2009__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -72,7 +75,7 @@ level: China Girls' Mathematical Olympiad
 
 > Un triangolo rettangolo $ABC$, con $\angle BAC = 90^\circ$, è inscritto nella circonferenza $\Gamma$. Il punto $E$ giace nell'interno dell'arco $\overarc{BC}$ (che non contiene $A$), con $EA > EC$. Il punto $F$ giace sul semiretta $EC$, con $\angle EAC = \angle CAF$. Il segmento $BF$ incontra nuovamente $\Gamma$ in $D$ (diverso da $B$). Sia $O$ il circocentro del triangolo $DEF$. Dimostrare che i punti $A$, $C$, $O$ sono allineati. (Proposto da Bian Hongping)
 
-![[src_cn_cgmo_2009__Q02.png]]
+![[src_cn_cgmo_2009__q02.png]]
 
 > [!warning] Estratto da verificare con la fonte.
 
@@ -209,7 +212,7 @@ level: China Girls' Mathematical Olympiad
 
 > The circle $\Gamma_1$, with radius $r_1$, is internally tangent to the circle $\Gamma_2$ at $S$. The chord $AB$ of $\Gamma_2$ is tangent to $\Gamma_1$ at $C$. Let $M$ be the midpoint of the arc $\overarc{AB}$ (not containing $S$), and let $N$ be the foot of the perpendicular from $M$ to the line $AB$. Prove that $AC \cdot CB = 2 r_1 \cdot MN$. (Posed by Ye Zhonghao)
 
-![[src_cn_cgmo_2009__Q06.png]]
+![[src_cn_cgmo_2009__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -227,7 +230,7 @@ level: China Girls' Mathematical Olympiad
 
 > Il cerchio $\Gamma_1$, di raggio $r_1$, è tangente internamente al cerchio $\Gamma_2$ nel punto $S$. La corda $AB$ del cerchio $\Gamma_2$ è tangente al cerchio $\Gamma_1$ nel punto $C$. Sia $M$ il punto medio dell'arco $\overarc{AB}$ (che non contiene $S$), e sia $N$ il piede della perpendicolare condotta da $M$ alla retta $AB$. Dimostrare che $AC \cdot CB = 2 r_1 \cdot MN$. (Proposto da Ye Zhonghao)
 
-![[src_cn_cgmo_2009__Q06.png]]
+![[src_cn_cgmo_2009__q06.png]]
 
 > [!warning] Estratto da verificare con la fonte.
 
@@ -247,7 +250,7 @@ level: China Girls' Mathematical Olympiad
 
 > On a $10 \times 10$ chessboard, some $4n$ unit square fields are chosen to form a region $R$. This region $R$ can be tiled by $n$ $1 \times 4$ pieces and also by $n$ $2 \times 2$ pieces. If $R$ can also be tiled by a combination of $n$ pieces of the following types of shapes (with rotations allowed), determine the minimum value of $n$. (Posed by Zhu Huawei)
 
-![[src_cn_cgmo_2009__Q07.png]]
+![[src_cn_cgmo_2009__q07.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_casework|Casework]], [[method_invarianti|Invarianti]]
@@ -266,7 +269,7 @@ level: China Girls' Mathematical Olympiad
 
 > Su una scacchiera $10 \times 10$, alcuni campi quadrati unitari $4n$ vengono scelti per formare una regione $R$. Questa regione $R$ può essere ricoperta con pezzi $n$ $1 \times 4$ e anche con pezzi $n$ $2 \times 2$. Se $R$ può essere ricoperta anche mediante una combinazione di pezzi $n$ di i seguenti tipi di forma (sono ammesse le rotazioni), determinare il valore minimo di $n$. (Proposto da Zhu Huawei)
 
-![[src_cn_cgmo_2009__Q07.png]]
+![[src_cn_cgmo_2009__q07.png]]
 
 > [!warning] Estratto da verificare con la fonte.
 

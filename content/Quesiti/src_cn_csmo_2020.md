@@ -5,6 +5,9 @@ competition: China Southeastern Mathematical Olympiad 2020
 family: csmo
 year: '2020'
 level: China Southeastern Mathematical Olympiad
+description: >-
+  China Southeastern Mathematical Olympiad 2020: 4 quesiti (Cina). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_csmo_2020"></div>
 
@@ -50,7 +53,7 @@ level: China Southeastern Mathematical Olympiad
 
 > As illustrated in Fig. 2.1, in $\triangle ABC$, $AB = AC$, $PB$, $PC$ are tangent to the circumcircle $O$ of $\triangle ABC$. Let $R$ be a point on $\widehat{AC}$ with $AR \parallel BC$, and $Q$ be the other intersection of $PR$ and circle $O$. Let $I$ be the incenter of $\triangle ABC$, $ID \perp BC$ with foot $D$, and $G$ be the other intersection of $QD$ and circle $O$. Suppose that the line through $I$ and perpendicular to $AI$ intersects the lines $AG$, $AC$ at the points $M$, $N$, respectively. Let $S$ be the midpoint of $\widehat{AR}$, $T$ be the other intersection of the line $SN$ and circle $O$. Prove that $M$, $B$, $T$ are collinear.
 
-![[src_cn_csmo_2020__Q02.png]]
+![[src_cn_csmo_2020__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -66,7 +69,7 @@ level: China Southeastern Mathematical Olympiad
 
 > Come illustrato nella Fig. 2.1, in $\triangle ABC$, $AB = AC$, $PB$, $PC$ sono tangenti alla circonferenza circoscritta $O$ di $\triangle ABC$. Sia $R$ un punto su $\widehat{AC}$ tale che $AR \parallel BC$, e sia $Q$ l'altro punto d'intersezione tra $PR$ e la circonferenza $O$. Sia $I$ l'incentro di $\triangle ABC$, $ID \perp BC$ con piede $D$, e sia $G$ l'altro punto d'intersezione tra $QD$ e la circonferenza $O$. Si supponga che la retta passante per $I$ e perpendicolare a $AI$ intersechi le rette $AG$, $AC$ nei punti $M$, $N$, rispettivamente. Sia $S$ il punto medio di $\widehat{AR}$, e sia $T$ l'altro punto d'intersezione tra la retta $SN$ e la circonferenza $O$. Dimostrare che $M$, $B$, $T$ sono allineati.
 
-![[src_cn_csmo_2020__Q02.png]]
+![[src_cn_csmo_2020__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]

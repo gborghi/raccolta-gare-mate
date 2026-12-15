@@ -5,6 +5,9 @@ competition: Indian Olympiad Qualifier in Mathematics (IOQM) 2022
 family: ioqm
 year: '2022'
 level: IOQM
+description: >-
+  Indian Olympiad Qualifier in Mathematics (IOQM) 2022: 24 quesiti. Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_ioqm_2022"></div>
 

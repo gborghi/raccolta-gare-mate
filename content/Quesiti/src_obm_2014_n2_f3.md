@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2014 — Nível 2 — Fase 3
 family: obm
 year: '2014'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2014 — Nível 2 — Fase 3: 6 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2014_n2_f3"></div>
 
@@ -45,7 +49,7 @@ level: OBM Nível 2
 >
 > *Osservazione: esistono due modi per assemblare il superdado, cambiando solo le facce che portano un $2$ e un $5$, come nella figura sottostante; è possibile utilizzare ciascuno di questi due modi quante volte sia necessario.*
 
-![[src_obm_2014_n2_f3__Q01.png]]
+![[src_obm_2014_n2_f3__q01.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]]
@@ -67,7 +71,7 @@ level: OBM Nível 2
 > 
 > *Remark: there exist two ways of assembling the superdado, changing only the faces that carry a $2$ and a $5$, as in the figure below; you may use each of these two ways as many times as necessary.*
 
-![[src_obm_2014_n2_f3__Q01.png]]
+![[src_obm_2014_n2_f3__q01.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Solid geometry]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -100,7 +104,7 @@ level: OBM Nível 2
 
 > Sia $AB$ un diametro di una circonferenza $\Gamma$ e sia $CD$ una corda perpendicolare a tale diametro. Sia $E$ il punto di intersezione di $CD$ e $AB$, e sia $P$ un punto qualsiasi sulla corda $CD$ diverso da $E$. Le rette $AP$ e $BP$ incontrano nuovamente $\Gamma$ rispettivamente in $F$ e in $G$. Se $O$ è il circocentro del triangolo $EFG$, dimostrare che l'area del triangolo $OCD$ è sempre la stessa, qualunque sia il punto $P$ scelto.
 
-![[src_obm_2014_n2_f3__Q02.png]]
+![[src_obm_2014_n2_f3__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -116,7 +120,7 @@ level: OBM Nível 2
 
 > Let $AB$ be a diameter of a circle $\Gamma$ and let $CD$ be a chord perpendicular to that diameter. Let $E$ be the point of intersection of $CD$ and $AB$, and let $P$ be any point on the chord $CD$ different from $E$. The lines $AP$ and $BP$ meet $\Gamma$ again at $F$ and $G$, respectively. If $O$ is the circumcenter of triangle $EFG$, show that the area of triangle $OCD$ is always the same, whatever the chosen point $P$.
 
-![[src_obm_2014_n2_f3__Q02.png]]
+![[src_obm_2014_n2_f3__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -290,7 +294,7 @@ level: OBM Nível 2
 
 > In ogni cella di una scacchiera $2m \times 2n$ è scritto un numero intero. L'operazione consentita consiste nel scegliere tre celle che formano una figura congruente a un tromino a L, come indicato nella figura sottostante, e nell'aggiungere $1$ a ciascuna di queste tre celle. Determinare la condizione necessaria e sufficiente, in termini di $m$, $n$ e dei numeri iniziali, affinché sia possibile rendere tutti i numeri uguali.
 
-![[src_obm_2014_n2_f3__Q06.png]]
+![[src_obm_2014_n2_f3__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_invarianti|Invarianti]], [[method_colorazione|Colorazione]], [[method_congruenze|Congruenze]]
@@ -306,7 +310,7 @@ level: OBM Nível 2
 
 > In each cell of a $2m \times 2n$ board an integer is written. The allowed operation is to choose three cells forming a figure congruent to an L-tromino, as indicated in the figure below, and to add $1$ to each of these three cells. Determine the necessary and sufficient condition, in terms of $m$, $n$ and the initial numbers, for it to be possible to make all the numbers equal.
 
-![[src_obm_2014_n2_f3__Q06.png]]
+![[src_obm_2014_n2_f3__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_invarianti|Invarianti]], [[method_colorazione|Colorazione]], [[method_congruenze|Congruenze]]

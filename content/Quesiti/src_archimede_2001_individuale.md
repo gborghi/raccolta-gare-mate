@@ -5,6 +5,10 @@ competition: Archimede 2001 - Gara Nazionale Individuale (Cesenatico)
 family: archimede
 year: '2001'
 level: nazionale
+description: >-
+  Archimede 2001 - Gara Nazionale Individuale (Cesenatico): 6 quesiti
+  (nazionale, Italia). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2001_individuale"></div>
 

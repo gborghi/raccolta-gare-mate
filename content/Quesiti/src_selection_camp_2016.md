@@ -5,6 +5,10 @@ competition: Japan IMO Selection Camp 2016 — Selection Camp
 family: jcamp
 year: '2016'
 level: CAMP Selection Camp
+description: >-
+  Japan IMO Selection Camp 2016 — Selection Camp: 12 quesiti (CAMP Selection
+  Camp, Giappone). Argomenti principali: Algebra, Aritmetica / Teoria dei
+  Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_selection_camp_2016"></div>
 

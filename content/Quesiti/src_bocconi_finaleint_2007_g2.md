@@ -9,6 +9,10 @@ competition: >-
 family: bocconi
 year: '2007'
 level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Parigi)
+description: >-
+  Finale Internazionale Campionati Internazionali di Giochi Matematici (Parigi)
+  2007 (prova 2): 18 quesiti (Italia). Argomenti principali: Aritmetica / Teoria
+  dei Numeri, Combinatoria, Logica, giochi, strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_finaleint_2007_g2"></div>
 
@@ -170,7 +174,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 > 
 > **Quanti chili di vernice ci vogliono per dipingere interamente il secondo solido?**
 
-![[src_bocconi_finaleint_2007_g2__Q05.png]]
+![[src_bocconi_finaleint_2007_g2__q05.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -189,7 +193,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 >
 > **How many kilograms of paint are needed to paint the second solid entirely?**
 
-![[src_bocconi_finaleint_2007_g2__Q05.png]]
+![[src_bocconi_finaleint_2007_g2__q05.png]]
 
 
 **Topic:** [[topic_geometria_solida|Solid geometry]]
@@ -247,7 +251,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 > 
 > I numeri $1$, $2$ e $10$ sono già piazzati. **A voi di piazzare gli altri.**
 
-![[src_bocconi_finaleint_2007_g2__Q07.png]]
+![[src_bocconi_finaleint_2007_g2__q07.png]]
 
 **Topic:** [[topic_logica|Logica]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -268,7 +272,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 >
 > The numbers $1$, $2$, and $10$ are already placed. **It's up to you to place the others.**
 
-![[src_bocconi_finaleint_2007_g2__Q07.png]]
+![[src_bocconi_finaleint_2007_g2__q07.png]]
 
 **Topic:** [[topic_logica|Logic, games, strategies]], [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -329,7 +333,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 > 
 > Fino a $2007$ incluso, **quanti nombrabars esistono il cui numero totale di barrette è uguale a $20$?**
 
-![[src_bocconi_finaleint_2007_g2__Q09.png]]
+![[src_bocconi_finaleint_2007_g2__q09.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -348,7 +352,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 >
 > Up to and including $2007$, **how many nombrabars are there whose total number of bars is equal to $20$?**
 
-![[src_bocconi_finaleint_2007_g2__Q09.png]]
+![[src_bocconi_finaleint_2007_g2__q09.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_aritmetica|Arithmetic / Number theory]]
@@ -479,7 +483,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 > 
 > **Completate il patron del cubo.** Nota: sul disegno, i colori sono rappresentati dalle cifre da $1$ a $4$. Due patron differenti di uno stesso cubo saranno considerati come una sola e medesima soluzione.
 
-![[src_bocconi_finaleint_2007_g2__Q13.png]]
+![[src_bocconi_finaleint_2007_g2__q13.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_colorazione|Colorazione]]
@@ -500,7 +504,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 >
 > **Complete the cube pattern.** Note: in the drawing, the colors are represented by the digits from $1$ to $4$. Two different patterns of the same cube will be regarded as a single, identical solution.
 
-![[src_bocconi_finaleint_2007_g2__Q13.png]]
+![[src_bocconi_finaleint_2007_g2__q13.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_geometria_solida|Solid geometry]], [[topic_logica|Logic, games, strategies]]
@@ -519,7 +523,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > I due cerchi hanno lo stesso raggio. Nel cerchio di sinistra, ogni casella misura ... Quelle è l'area del grande quadrato grigio nel cerchio di destra?
 
-![[src_bocconi_finaleint_2007_g2__Q14.png]]
+![[src_bocconi_finaleint_2007_g2__q14.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -536,7 +540,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > The two circles have the same radius. In the left circle, each cell measures ... What is the area of the large gray square in the right circle?
 
-![[src_bocconi_finaleint_2007_g2__Q14.png]]
+![[src_bocconi_finaleint_2007_g2__q14.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_coordinate|Coordinate method]]
@@ -556,7 +560,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 > 
 > **Qual è la somma delle ipotenuse dei due triangoli rettangoli, espressa in metri?**
 
-![[src_bocconi_finaleint_2007_g2__Q15.png]]
+![[src_bocconi_finaleint_2007_g2__q15.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_fattorizzazione|Fattorizzazione]]
@@ -575,7 +579,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 >
 > **What is the sum of the hypotenuses of the two right-angled triangles, expressed in meters?**
 
-![[src_bocconi_finaleint_2007_g2__Q15.png]]
+![[src_bocconi_finaleint_2007_g2__q15.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_aritmetica|Arithmetic / Number theory]]

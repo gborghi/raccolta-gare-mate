@@ -5,6 +5,9 @@ competition: Kangourou 2012 marzo Student
 family: kangourou
 year: '2012'
 level: kangourou
+description: >-
+  Kangourou 2012 marzo Student: 30 quesiti (kangourou, Italia). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2012_student"></div>
 

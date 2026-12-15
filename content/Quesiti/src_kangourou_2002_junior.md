@@ -5,6 +5,9 @@ competition: Kangourou 2002 - Junior (21 marzo)
 family: kangourou
 year: '2002'
 level: kangourou
+description: >-
+  Kangourou 2002 - Junior (21 marzo): 30 quesiti (kangourou, Italia). Argomenti
+  principali: Geometria piana, Aritmetica / Teoria dei Numeri, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2002_junior"></div>
 

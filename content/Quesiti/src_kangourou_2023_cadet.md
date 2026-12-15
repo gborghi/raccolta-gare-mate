@@ -5,6 +5,10 @@ competition: Kangourou 2023 Cadet — Gara 16 marzo
 family: kangourou
 year: '2023'
 level: kangourou
+description: >-
+  Kangourou 2023 Cadet — Gara 16 marzo: 30 quesiti (kangourou, Italia).
+  Argomenti principali: Geometria piana, Aritmetica / Teoria dei Numeri,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2023_cadet"></div>
 

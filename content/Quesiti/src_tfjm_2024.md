@@ -5,6 +5,9 @@ competition: Tournoi Français des Jeunes Mathématiciens (TFJM²) 2024
 family: tfjm
 year: '2024'
 level: TFJM²
+description: >-
+  Tournoi Français des Jeunes Mathématiciens (TFJM²) 2024: 8 quesiti (Francia).
+  Argomenti principali: Combinatoria, Geometria analitica, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_tfjm_2024"></div>
 
@@ -87,7 +90,7 @@ level: TFJM²
 > 
 > $\textbf{7.}$ Proporre e studiare altre vie di ricerca.
 
-![[src_tfjm_2024__Q01.png]]
+![[src_tfjm_2024__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio combinatorio]], [[method_casework|Analisi per casi]], [[method_casi_conteggio|Conteggio per casi]], [[method_simmetria|Sfruttamento della simmetria]], [[method_colorazione|Colorazione / parita]]
@@ -130,7 +133,7 @@ level: TFJM²
 > 
 > $\textbf{7.}$ Propose and study other avenues of research.
 
-![[src_tfjm_2024__Q01.png]]
+![[src_tfjm_2024__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]], [[method_casi_conteggio|Casi e conteggio]], [[method_simmetria|Using symmetry]], [[method_colorazione|Colouring / parity]]
@@ -215,7 +218,7 @@ level: TFJM²
 > 
 > $\textbf{8.}$ Proporre e studiare altre vie di ricerca.
 
-![[src_tfjm_2024__Q02.png]]
+![[src_tfjm_2024__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_estremalita|Principio di estremalita]], [[method_conteggio|Conteggio combinatorio]], [[method_doppio_conteggio|Doppio conteggio]]
@@ -256,7 +259,7 @@ level: TFJM²
 > 
 > $\textbf{8.}$ Propose and study other avenues of research.
 
-![[src_tfjm_2024__Q02.png]]
+![[src_tfjm_2024__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]], [[method_conteggio|Conteggio]], [[method_doppio_conteggio|Double counting]]
@@ -335,7 +338,7 @@ level: TFJM²
 > 
 > $\textbf{8.}$ Proporre e studiare altre vie di ricerca.
 
-![[src_tfjm_2024__Q03.png]]
+![[src_tfjm_2024__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica, giochi, strategie]]
 **Metodo:** [[method_invarianti|Invarianti / monovarianti]], [[method_conteggio|Conteggio combinatorio]], [[method_casework|Analisi per casi]]
@@ -373,7 +376,7 @@ level: TFJM²
 > 
 > $\textbf{8.}$ Propose and study other avenues of research.
 
-![[src_tfjm_2024__Q03.png]]
+![[src_tfjm_2024__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_invarianti|Invarianti]], [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -487,7 +490,7 @@ La depolluzione della Senna: un modello dinamico discreto di netto vs. Volumi di
 > 
 > $\textbf{8.}$ Proporre e studiare altre vie di ricerca.
 
-![[src_tfjm_2024__Q04.png]]
+![[src_tfjm_2024__q04.png]]
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_funzionali|Equazioni funzionali / successioni]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_casework|Analisi per casi]], [[method_induzione|Induzione]]
@@ -547,7 +550,7 @@ La depolluzione della Senna: un modello dinamico discreto di netto vs. Volumi di
 > 
 > $\textbf{8.}$ Propose and study other avenues of research.
 
-![[src_tfjm_2024__Q04.png]]
+![[src_tfjm_2024__q04.png]]
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_funzionali|Equazioni funzionali]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_casework|Casework]], [[method_induzione|Induzione]]
@@ -644,7 +647,7 @@ La depolluzione della Senna: un modello dinamico discreto di netto vs. Volumi di
 > 
 > $\textbf{7.}$ Proporre e studiare altre vie di ricerca.
 
-![[src_tfjm_2024__Q05.png]]
+![[src_tfjm_2024__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_simmetria|Sfruttamento della simmetria]], [[method_coordinate|Metodo delle coordinate]], [[method_casework|Analisi per casi]]
@@ -691,7 +694,7 @@ La depolluzione della Senna: un modello dinamico discreto di netto vs. Volumi di
 > 
 > $\textbf{7.}$ Propose and study other avenues of research.
 
-![[src_tfjm_2024__Q05.png]]
+![[src_tfjm_2024__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_coordinate|Coordinate]], [[method_casework|Casework]]
@@ -802,7 +805,7 @@ La depolluzione della Senna: un modello dinamico discreto di netto vs. Volumi di
 > 
 > $\textbf{7.}$ Proporre e studiare altre vie di ricerca.
 
-![[src_tfjm_2024__Q06.png]]
+![[src_tfjm_2024__q06.png]]
 
 **Topic:** [[topic_probabilita|Probabilita e statistica]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_conteggio|Conteggio combinatorio]]
@@ -849,7 +852,7 @@ La depolluzione della Senna: un modello dinamico discreto di netto vs. Volumi di
 > 
 > $\textbf{7.}$ Propose and study other avenues of research.
 
-![[src_tfjm_2024__Q06.png]]
+![[src_tfjm_2024__q06.png]]
 
 **Topic:** [[topic_probabilita|Probabilità]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -974,7 +977,7 @@ La depolluzione della Senna: un modello dinamico discreto di netto vs. Volumi di
 >
 > **8.** Proporre e esplorare altre piste di ricerca, per esempio in dimensione $3$.
 
-![[src_tfjm_2024__Q07.png]]
+![[src_tfjm_2024__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]], [[topic_insiemi_funzioni|Insiemi e funzioni]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_casework|Analisi per casi]], [[method_estremalita|Estremalità]]
@@ -1030,7 +1033,7 @@ La depolluzione della Senna: un modello dinamico discreto di netto vs. Volumi di
 > 
 > $\textbf{8.}$ Propose and explore other avenues of research, for example in dimension $3$.
 
-![[src_tfjm_2024__Q07.png]]
+![[src_tfjm_2024__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]], [[topic_insiemi_funzioni|Insiemi e funzioni]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_casework|Casework]], [[method_estremalita|Estremalità]]
@@ -1113,7 +1116,7 @@ La depolluzione della Senna: un modello dinamico discreto di netto vs. Volumi di
 > 
 > $\textbf{7.}$ Proporre e studiare altre vie di ricerca.
 
-![[src_tfjm_2024__Q08.png]]
+![[src_tfjm_2024__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_congruenze|Aritmetica modulare / congruenze]], [[method_casework|Analisi per casi]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]], [[method_grafi|Teoria dei grafi]]
@@ -1153,7 +1156,7 @@ La depolluzione della Senna: un modello dinamico discreto di netto vs. Volumi di
 > 
 > $\textbf{7.}$ Propose and study other avenues of research.
 
-![[src_tfjm_2024__Q08.png]]
+![[src_tfjm_2024__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_congruenze|Congruenze]], [[method_casework|Casework]], [[method_fattorizzazione|Fattorizzazione]], [[method_grafi|Graph theory]]

@@ -5,6 +5,9 @@ competition: Kangourou 2001 - Student (15 marzo)
 family: kangourou
 year: '2001'
 level: kangourou
+description: >-
+  Kangourou 2001 - Student (15 marzo): 30 quesiti (kangourou, Italia). Argomenti
+  principali: Geometria piana, Aritmetica / Teoria dei Numeri, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2001_student"></div>
 

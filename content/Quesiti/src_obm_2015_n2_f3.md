@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2015 — Nível 2 — Fase 3
 family: obm
 year: '2015'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2015 — Nível 2 — Fase 3: 6 quesiti (OBM
+  Nível 2). Argomenti principali: Combinatoria, Geometria piana, Aritmetica /
+  Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2015_n2_f3"></div>
 
@@ -200,7 +204,7 @@ level: OBM Nível 2
 >
 > Supponiamo ora che $n = 230$ e che inizialmente ci siano 69 foglie. Determinare il numero di giorni in cui il numero di foglie non viene modificato durante alcun processo di riforma che coinvolga tutte le strade nei primi 229 giorni.
 
-![[src_obm_2015_n2_f3__Q04.png]]
+![[src_obm_2015_n2_f3__q04.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
@@ -222,7 +226,7 @@ level: OBM Nível 2
 > 
 > Suppose now that $n = 230$ and there are initially 69 leaves. Determine the number of days in which the number of leaves is not altered during any reform process involving all roads in the first 229 days.
 
-![[src_obm_2015_n2_f3__Q04.png]]
+![[src_obm_2015_n2_f3__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_grafi|Grafi]], [[method_invarianti|Invarianti]], [[method_casework|Casework]]

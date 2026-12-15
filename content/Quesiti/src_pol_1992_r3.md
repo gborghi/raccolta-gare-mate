@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 1992 — Round 3
 family: pol
 year: '1992'
 level: Olimpiade Polacca Round 3
+description: >-
+  Olimpiade Matematica Polacca 1992 — Round 3: 6 quesiti (Olimpiade Polacca
+  Round 3, Polonia). Argomenti principali: Algebra, Aritmetica / Teoria dei
+  Numeri, Equazioni funzionali / successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_1992_r3"></div>
 

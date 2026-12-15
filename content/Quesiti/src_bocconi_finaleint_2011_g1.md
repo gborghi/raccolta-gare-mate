@@ -9,6 +9,10 @@ competition: >-
 family: bocconi
 year: '2011'
 level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Parigi)
+description: >-
+  Finale Internazionale Campionati Internazionali di Giochi Matematici (Parigi)
+  2011 (prova 1): 18 quesiti (Italia). Argomenti principali: Combinatoria,
+  Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_finaleint_2011_g1"></div>
 
@@ -23,7 +27,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Per il suo compleanno, Salomone vuole tagliare la torta raffigurata a lato in quattro parti in modo che tutte le parti siano diverse, o per la dimensione o per forma. I tagli devono seguire le linee della quadrettatura. Salomone vuole che vi sia un uguale numero di ciliegie su ognuna delle parti. **Indicate il suo disegno come deve tagliare.**
 
-![[src_bocconi_finaleint_2011_g1__Q01.png]]
+![[src_bocconi_finaleint_2011_g1__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Simmetria]]
@@ -39,7 +43,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > For his birthday, Salomone wants to cut the cake shown on the side into four pieces so that all the pieces are different, either in size or in shape. The cuts must follow the lines of the grid. Salomone wants the same number of cherries on each piece. **Indicate his diagram showing how he should cut it.**
 
-![[src_bocconi_finaleint_2011_g1__Q01.png]]
+![[src_bocconi_finaleint_2011_g1__q01.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_geometria_piana|Plane geometry]]
@@ -58,7 +62,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Bigio ha 4 biglie nere e 4 bianche. Ha anche 4 scatole. Mette due biglie in ogni scatola. Siccome è piuttosto dispettoso, il numero delle biglie nere (noires) che ha indicato su ogni scatola è falso. Sappiamo che vi sono più biglie bianche nell'ultima scatola a destra che nell'ultima a sinistra. **Dite quante biglie nere ha messo in ogni scatola.**
 
-![[src_bocconi_finaleint_2011_g1__Q02.png]]
+![[src_bocconi_finaleint_2011_g1__q02.png]]
 
 **Topic:** [[topic_logica|Logica]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]]
@@ -75,7 +79,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Bigio has 4 black marbles and 4 white marbles. He also has 4 boxes. He puts two marbles in each box. Since he's rather mischievous, the number of black marbles he has indicated on each box is incorrect. We know that there are more white marbles in the last box on the right than in the last box on the left. **Say how many black marbles he put in each box.**
 
-![[src_bocconi_finaleint_2011_g1__Q02.png]]
+![[src_bocconi_finaleint_2011_g1__q02.png]]
 
 
 **Topic:** [[topic_logica|Logic, games, strategies]], [[topic_combinatoria|Combinatorics]]
@@ -94,7 +98,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Padre Benedetto ha sistemato le sue chiavi in una scatola. Quando l'estremità di una chiave entra nella scanalaura di un'altra chiave, quest'ultima è bloccata e non può essere estratta dalla scatola. Per esempio, per estrarre la chiave 7, occorre prima estrarre la chiave 6 che la blocca. Invece la chiave 2 passa al di sopra della chiave 3 e non la blocca. Analogamente, la chiave 6 passa al di sopra della 8 e non la blocca. Se padre Benedetto vuole recuperare tutte le sue chiavi, **in quale ordine deve estrarle dalla scatola?**
 
-![[src_bocconi_finaleint_2011_g1__Q03.png]]
+![[src_bocconi_finaleint_2011_g1__q03.png]]
 
 **Topic:** [[topic_logica|Logica]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]]
@@ -111,7 +115,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Father Benedetto has placed his keys in a box. When the end of one key enters the groove of another key, the latter is locked in place and cannot be removed from the box. For example, to remove key 7, one must first remove key 6, which is blocking it. Key 2, however, passes over key 3 and does not block it. Similarly, key 6 passes over key 8 and does not block it. If Father Benedetto wants to retrieve all his keys, **in what order must he remove them from the box?**
 
-![[src_bocconi_finaleint_2011_g1__Q03.png]]
+![[src_bocconi_finaleint_2011_g1__q03.png]]
 
 **Topic:** [[topic_logica|Logic, games, strategies]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -129,7 +133,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Le poste del Paese della Matematica emettono dei francobolli aventi quattro diversi valori. Non si devono mai incollare più di due esemplari dello stesso francobollo su di una busta. Tre dei valori dei francobolli emessi sono $1c$, $3c$ e $9c$. Il quarto valore permette di affrancare una busta per un qualsiasi valore totale intero minore o uguale a 80 centesimi. Per spedire in posta rapida una busta fino a 20 grammi occorre affrancarla per un valore di 58 centesimi. **Indicate il valore del quarto francobollo e scrivete sotto ogni francobollo quanti esemplari di tale francobollo devono essere incollati sulla busta per tale spedizione.**
 
-![[src_bocconi_finaleint_2011_g1__Q04.png]]
+![[src_bocconi_finaleint_2011_g1__q04.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_backward|Backward]]
@@ -146,7 +150,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > The post offices of the Country of Mathematics issue stamps with four different denominations. No more than two copies of the same stamp may ever be affixed to an envelope. Three of the denominations of the stamps issued are $1c$, $3c$, and $9c$. The fourth denomination makes it possible to postage-stamp an envelope for any integer total value less than or equal to 80 cents. To send an envelope weighing up to 20 grams by express mail, it must be postage-stamped with a value of 58 cents. **Indicate the value of the fourth stamp, and below each stamp write how many copies of that stamp must be affixed to the envelope for this shipment.**
 
-![[src_bocconi_finaleint_2011_g1__Q04.png]]
+![[src_bocconi_finaleint_2011_g1__q04.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casework|Case analysis]], [[method_backward|Working backwards]]
@@ -196,7 +200,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Toto aveva impostato quattro operazioni, ma ha macchiato con l'inchiostro il risultato dell'ultima. Le prime tre sono giuste. La quarta è tale che la divisione dà un risultato intero e il divisore è diverso da $1$. **Scrivete una cifra da 1 a 9 in ogni casella, utilizzando tutte le nove cifre. In ogni linea le cifre scritte in ogni casella devono essere ordinate da sinistra a destra in ordine decrescente.**
 
-![[src_bocconi_finaleint_2011_g1__Q06.png]]
+![[src_bocconi_finaleint_2011_g1__q06.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_fattorizzazione|Fattorizzazione]]
@@ -213,7 +217,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Toto had set up four operations, but smeared the result of the last one with ink. The first three are correct. The fourth is such that the division yields an integer result and the divisor is different from $1$. **Write a digit from 1 to 9 in each box, using all nine digits. On each line, the digits written in the boxes must be arranged from left to right in descending order.**
 
-![[src_bocconi_finaleint_2011_g1__Q06.png]]
+![[src_bocconi_finaleint_2011_g1__q06.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_logica|Logic, games, strategies]]
 **Metodo:** [[method_casework|Case analysis]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]
@@ -231,7 +235,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Il solido di Ottavio ha otto facce, ognuna delle quali è un triangolo. Si deve scrivere un numero da $1$ a $8$ su ogni faccia, utilizzandoli tutti. La somma dei numeri scritti su ognuno dei quadruple di triangoli con un vertice comune deve essere la stessa. **Scrivere i cinque numeri che mancano.**
 
-![[src_bocconi_finaleint_2011_g1__Q07.png]]
+![[src_bocconi_finaleint_2011_g1__q07.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_casework|Casework]], [[method_doppio_conteggio|Doppio conteggio]]
@@ -247,7 +251,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Ottavio's solid has eight faces, each of which is a triangle. A number from $1$ to $8$ must be written on each face, using all of them. The sum of the numbers written on each set of four triangles sharing a common vertex must be the same. **Write the five missing numbers.**
 
-![[src_bocconi_finaleint_2011_g1__Q07.png]]
+![[src_bocconi_finaleint_2011_g1__q07.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]
@@ -266,7 +270,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Augusto ha una vecchia maglietta che ha disteso sul tavolo. Facendo due tagli rettilinei la ha tagliata in un certo numero di scampoli di tessuto. Per esempio, l'avesse tagliata come indicato nella figura avrebbe ottenuto 4 scampoli; la banda la maglietta fornisce due scampoli, in quanto passa per le aperture delle due maniche e quindi le due facce della maglietta formano due pezzi separati. **Supponendo che Augusto non sia autorizzato a spostare gli scampoli tagliati fra un taglio e un altro né a piegare la maglietta, quanti scampoli può ottenere al massimo con due tagli su tagli rettilinei? Disegnate questi tagli sulla figura.**
 
-![[src_bocconi_finaleint_2011_g1__Q08.png]]
+![[src_bocconi_finaleint_2011_g1__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]
@@ -283,7 +287,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Augusto has an old T-shirt that he has laid out on the table. By making two straight cuts, he has cut it into a certain number of pieces of fabric. For example, if he had cut it as indicated in the figure, he would have obtained 4 pieces; the band of the T-shirt yields two pieces, since it passes through the openings of the two sleeves and therefore the two sides of the T-shirt form two separate pieces. **Assuming that Augusto is not allowed to move the pieces cut between one cut and the next, nor to fold the T-shirt, what is the maximum number of pieces he can obtain with two straight cuts? Draw these cuts on the figure.**
 
-![[src_bocconi_finaleint_2011_g1__Q08.png]]
+![[src_bocconi_finaleint_2011_g1__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casework|Case analysis]], [[method_estremalita|Extremal principle]]
@@ -301,7 +305,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Clodovico aveva un bel vaso (vedi la figura), ma la ha per errore rotto in quattro pezzi. Questo vaso era formato da otto motivi, quattro quadrati e quattro rotondi. Ognuno dei quattro pezzi contiene un motivo quadrato e uno rotondo e le rotture si sono prodotte solo lungo le linee punteggiate. **Disegnate in tratti più spessi sulla figura le linee di rottura del vaso** (avanti: anteriore, arrière: posteriore, gauche: sinistra, droite: destra).
 
-![[src_bocconi_finaleint_2011_g1__Q09.png]]
+![[src_bocconi_finaleint_2011_g1__q09.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]]
@@ -317,7 +321,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Clodovico had a nice vase (see the figure), but he accidentally broke it into four pieces. This vase consisted of eight motifs—four square and four round. Each of the four pieces contains one square motif and one round motif, and the breaks occurred only along the dashed lines. **Draw the vase's break lines in thicker lines on the figure** (avant: front, arrière: back, gauche: left, droite: right).
 
-![[src_bocconi_finaleint_2011_g1__Q09.png]]
+![[src_bocconi_finaleint_2011_g1__q09.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -398,7 +402,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > La figura rappresenta la sezione di un alveare. A ognuno dei $24$ vertici vi sono da $1$ a $6$ api. Le api ai $6$ vertici di ogni esagono devono essere in numero diverso. **Qual è al massimo il numero delle api nell'alveare?**
 
-![[src_bocconi_finaleint_2011_g1__Q12.png]]
+![[src_bocconi_finaleint_2011_g1__q12.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]], [[method_doppio_conteggio|Doppio conteggio]]
@@ -415,7 +419,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > The figure shows a cross-section of a honeycomb. At each of the $24$ vertices, there are from $1$ to $6$ bees. The number of bees at the $6$ vertices of each hexagon must be different. **What is the maximum number of bees in the hive?**
 
-![[src_bocconi_finaleint_2011_g1__Q12.png]]
+![[src_bocconi_finaleint_2011_g1__q12.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_aritmetica|Arithmetic / Number theory]]
@@ -434,7 +438,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Dividete questa figura in cinque parti sovrapponibili secondo le linee della quadrettatura. La sovrapposizione di due parti può richiedere che una delle due venga ribaltata.
 
-![[src_bocconi_finaleint_2011_g1__Q13.png]]
+![[src_bocconi_finaleint_2011_g1__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Simmetria]]
@@ -450,7 +454,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Divide this figure into five parts that can be superimposed according to the grid lines. Superimposing two parts may require one of them to be flipped.
 
-![[src_bocconi_finaleint_2011_g1__Q13.png]]
+![[src_bocconi_finaleint_2011_g1__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casework|Case analysis]], [[method_simmetria|Using symmetry]]
@@ -499,7 +503,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > La figura rappresenta le diverse aperture del dispositivo di una macchina fotografica. Abbiamo tracciato tutti i segmenti che congiungono due punti di una quadrettatura regolare separati fra loro da $7$ unità su un contorno di un quadrato o dei lati misurando $6$ unità. **Al centro, qual è la superficie che non è attraversata da alcun segmento?** Rispondete sotto forma di frazione irriducibile della superficie totale (quella del quadrato $6 \times 6$). Attenzione, l'occhio può ingannare.
 
-![[src_bocconi_finaleint_2011_g1__Q15.png]]
+![[src_bocconi_finaleint_2011_g1__q15.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_casework|Casework]]
@@ -516,7 +520,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > The figure shows the various apertures of a camera device. We have drawn all the line segments that join two points of a regular grid spaced $7$ units apart on the perimeter of a square or on its sides, which measure $6$ units. **At the center, what is the area that is not intersected by any line segment?** Answer in the form of an irreducible fraction of the total area (that of the square $6 \times 6$). Be careful—the eye can deceive.
 
-![[src_bocconi_finaleint_2011_g1__Q15.png]]
+![[src_bocconi_finaleint_2011_g1__q15.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_geometria_analitica|Coordinate geometry]]
 **Metodo:** [[method_coordinate|Coordinate method]], [[method_casework|Case analysis]]
@@ -596,7 +600,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > La figura rappresenta una testa di gufo, i cui occhi sono simmetrici relativamente all'asse verticale. In ogni occhio: $i)$ ogni lato del quadrilatero è tangente al cerchio piccolo; $ii)$ ogni vertice del quadrilatero è situato sul cerchio grande; $iii)$ il raggio del cerchio grande è $7$ volte più grande della distanza fra i centri dei due cerchi (si noti che la figura non rispetta questa proporzione). **Qual è il rapporto fra il raggio del cerchio piccolo e la distanza fra i centri dei due cerchi, in ogni occhio?** Si risponda sotto forma di una frazione irriducibile.
 
-![[src_bocconi_finaleint_2011_g1__Q18.png]]
+![[src_bocconi_finaleint_2011_g1__q18.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -613,7 +617,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > The figure shows an owl's head, whose eyes are symmetric with respect to the vertical axis. In each eye: $i)$ each side of the quadrilateral is tangent to the small circle; $ii)$ each vertex of the quadrilateral lies on the large circle; $iii)$ the radius of the large circle is $7$ times greater than the distance between the centers of the two circles (note that the figure does not reflect this proportion). **What is the ratio of the radius of the small circle to the distance between the centers of the two circles, in each eye?** Answer in the form of an irreducible fraction.
 
-![[src_bocconi_finaleint_2011_g1__Q18.png]]
+![[src_bocconi_finaleint_2011_g1__q18.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_trigonometria|Trigonometric techniques]]
 **Metodo:** [[method_coordinate|Coordinate method]], [[method_simmetria|Using symmetry]]

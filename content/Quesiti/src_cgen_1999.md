@@ -5,6 +5,9 @@ competition: Concours Général des Lycées 1999 — Matematica
 family: concours_generale
 year: '1999'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 1999 — Matematica: 5 quesiti (Francia). Argomenti
+  principali: Geometria piana, Algebra, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_1999"></div>
 

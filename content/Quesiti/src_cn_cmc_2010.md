@@ -5,6 +5,9 @@ competition: China Mathematical Competition 2010
 family: cmc
 year: '2010'
 level: China Mathematical Competition
+description: >-
+  China Mathematical Competition 2010: 10 quesiti (Cina). Argomenti principali:
+  Algebra, Aritmetica / Teoria dei Numeri, Geometria analitica.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmc_2010"></div>
 
@@ -235,7 +238,7 @@ level: China Mathematical Competition
 
 > The lengths of the nine edges of regular triangular prism $ABC$-$A_1B_1C_1$ are equal, $P$ is the midpoint of $CC_1$, and the dihedral angle $B$-$A_1P$-$B_1 = \alpha$. Then $\sin\alpha = $ ________.
 
-![[src_cn_cmc_b11_w26__Q07.png]]
+![[src_cn_cmc_b11_w26__q07.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -254,7 +257,7 @@ level: China Mathematical Competition
 
 > Le lunghezze dei nove spigoli del prisma triangolare regolare $ABC$-$A_1B_1C_1$ sono uguali, $P$ è il punto medio di $CC_1$, e l'angolo diedro $B$-$A_1P$-$B_1 = \alpha$. Allora $\sin\alpha = $ ________.
 
-![[src_cn_cmc_b11_w26__Q07.png]]
+![[src_cn_cmc_b11_w26__q07.png]]
 
 > [!warning] Estratto da verificare con la fonte.
 

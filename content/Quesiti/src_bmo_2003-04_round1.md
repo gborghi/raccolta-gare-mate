@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 2003-04 — Round 1
 family: bmo
 year: '2003'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 2003-04 — Round 1: 5 quesiti (BMO Round 1, Regno
+  Unito). Argomenti principali: Combinatoria, Algebra, Aritmetica / Teoria dei
+  Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_2003-04_round1"></div>
 

@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 1990 — Round 1
 family: bmo
 year: '1990'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 1990 — Round 1: 6 quesiti (BMO Round 1, Regno
+  Unito). Argomenti principali: Geometria piana, Algebra, Aritmetica / Teoria
+  dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo1_1990"></div>
 

@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2015 — Nível 2 — Fase 1
 family: obm
 year: '2015'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2015 — Nível 2 — Fase 1: 25 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2015_n2_f1"></div>
 
@@ -47,7 +51,7 @@ level: OBM Nível 2
 > - **(D)** $B - M - V - A$
 > - **(E)** $B - A - M - V$
 
-![[src_obm_2015_n2_f1__Q01.png]]
+![[src_obm_2015_n2_f1__q01.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -71,7 +75,7 @@ level: OBM Nível 2
 > - **(D)** $B - M - V - A$
 > - **(E)** $B - A - M - V$
 
-![[src_obm_2015_n2_f1__Q01.png]]
+![[src_obm_2015_n2_f1__q01.png]]
 
 **Topic:** [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -169,7 +173,7 @@ level: OBM Nível 2
 >
 > (A) $15^\circ$ (B) $30^\circ$ (C) $45^\circ$ (D) $60^\circ$ (E) $75^\circ$
 
-![[src_obm_2015_n2_f1__Q03.png]]
+![[src_obm_2015_n2_f1__q03.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -189,7 +193,7 @@ level: OBM Nível 2
 > 
 > (A) $15^\circ$ (B) $30^\circ$ (C) $45^\circ$ (D) $60^\circ$ (E) $75^\circ$
 
-![[src_obm_2015_n2_f1__Q03.png]]
+![[src_obm_2015_n2_f1__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -287,7 +291,7 @@ level: OBM Nível 2
 >
 > (A) 3 (B) 4 (C) 5 (D) 6 (E) 7
 
-![[src_obm_2015_n2_f1__Q05.png]]
+![[src_obm_2015_n2_f1__q05.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -307,7 +311,7 @@ level: OBM Nível 2
 > 
 > (A) 3 (B) 4 (C) 5 (D) 6 (E) 7
 
-![[src_obm_2015_n2_f1__Q05.png]]
+![[src_obm_2015_n2_f1__q05.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_colorazione|Colorazione]]
@@ -547,7 +551,7 @@ level: OBM Nível 2
 >
 > (A) 4 (B) 3 (C) 8 (D) 5 (E) 2
 
-![[src_obm_2015_n2_f1__Q09.png]]
+![[src_obm_2015_n2_f1__q09.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -566,7 +570,7 @@ level: OBM Nível 2
 > 
 > (A) 4 (B) 3 (C) 8 (D) 5 (E) 2
 
-![[src_obm_2015_n2_f1__Q09.png]]
+![[src_obm_2015_n2_f1__q09.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
@@ -720,7 +724,7 @@ level: OBM Nível 2
 >
 > (A) 15 (B) 16 (C) 22 (D) 29 (E) 30
 
-![[src_obm_2015_n2_f1__Q12.png]]
+![[src_obm_2015_n2_f1__q12.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -740,7 +744,7 @@ level: OBM Nível 2
 > 
 > (A) 15 (B) 16 (C) 22 (D) 29 (E) 30
 
-![[src_obm_2015_n2_f1__Q12.png]]
+![[src_obm_2015_n2_f1__q12.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_casework|Casework]]
@@ -835,7 +839,7 @@ level: OBM Nível 2
 >
 > (A) 10 (B) 14 (C) 18 (D) 20 (E) 24
 
-![[src_obm_2015_n2_f1__Q14.png]]
+![[src_obm_2015_n2_f1__q14.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -855,7 +859,7 @@ level: OBM Nível 2
 > 
 > (A) 10 (B) 14 (C) 18 (D) 20 (E) 24
 
-![[src_obm_2015_n2_f1__Q14.png]]
+![[src_obm_2015_n2_f1__q14.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -953,7 +957,7 @@ level: OBM Nível 2
 >
 > (A) $\frac{2}{5}$ (B) $\frac{18}{25}$ (C) 1 (D) $\frac{26}{25}$ (E) $\frac{3}{2}$
 
-![[src_obm_2015_n2_f1__Q16.png]]
+![[src_obm_2015_n2_f1__q16.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -973,7 +977,7 @@ level: OBM Nível 2
 > 
 > (A) $\frac{2}{5}$ (B) $\frac{18}{25}$ (C) 1 (D) $\frac{26}{25}$ (E) $\frac{3}{2}$
 
-![[src_obm_2015_n2_f1__Q16.png]]
+![[src_obm_2015_n2_f1__q16.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -1299,7 +1303,7 @@ level: OBM Nível 2
 >
 > (A) $9/4$ (B) 3 (C) 4 (D) $5/4$ (E) 5
 
-![[src_obm_2015_n2_f1__Q22.png]]
+![[src_obm_2015_n2_f1__q22.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1319,7 +1323,7 @@ level: OBM Nível 2
 > 
 > (A) $9/4$ (B) 3 (C) 4 (D) $5/4$ (E) 5
 
-![[src_obm_2015_n2_f1__Q22.png]]
+![[src_obm_2015_n2_f1__q22.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -1360,7 +1364,7 @@ level: OBM Nível 2
 >
 > (A) 1 (B) 2 (C) 3 (D) 4 (E) 5
 
-![[src_obm_2015_n2_f1__Q23.png]]
+![[src_obm_2015_n2_f1__q23.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1380,7 +1384,7 @@ level: OBM Nível 2
 > 
 > (A) 1 (B) 2 (C) 3 (D) 4 (E) 5
 
-![[src_obm_2015_n2_f1__Q23.png]]
+![[src_obm_2015_n2_f1__q23.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_congruenze|Congruenze]], [[method_doppio_conteggio|Double counting]]

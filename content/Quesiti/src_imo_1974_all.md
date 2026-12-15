@@ -5,6 +5,9 @@ competition: IMO 1974 (Sixteenth International Olympiad)
 family: imo
 year: '1974'
 level: IMO
+description: >-
+  IMO 1974 (Sixteenth International Olympiad): 6 quesiti (Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_1974_all"></div>
 

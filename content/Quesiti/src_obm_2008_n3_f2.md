@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2008 — Nível 3 — Fase 2
 family: obm
 year: '2008'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2008 — Nível 3 — Fase 2: 9 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2008_n3_f2"></div>
 

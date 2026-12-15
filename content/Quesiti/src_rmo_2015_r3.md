@@ -5,6 +5,10 @@ competition: Regional Mathematical Olympiad 2015 — Region 3
 family: rmo
 year: '2015'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2015 — Region 3: 6 quesiti (RMO, India).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2015_r3"></div>
 
@@ -19,7 +23,7 @@ level: RMO
 
 > Two circles $\Gamma$ and $\Sigma$, with centres $O$ and $O'$, respectively, are such that $O'$ lies on $\Gamma$. Let $A$ be a point on $\Sigma$ and $M$ the midpoint of the segment $AO'$. If $B$ is a point on $\Sigma$ different from $A$ such that $AB$ is parallel to $OM$, show that the midpoint of $AB$ lies on $\Gamma$.
 
-![[src_rmo_2015_r3__Q01.png]]
+![[src_rmo_2015_r3__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate method]]
@@ -35,7 +39,7 @@ level: RMO
 
 > Due cerchi $\Gamma$ e $\Sigma$, con centri rispettivamente $O$ e $O'$, sono tali che $O'$ giace su $\Gamma$. Sia $A$ un punto su $\Sigma$ e $M$ il punto medio del segmento $AO'$. Se $B$ è un punto su $\Sigma$ diverso da $A$ tale che $AB$ è parallelo a $OM$, dimostrare che il punto medio di $AB$ giace su $\Gamma$.
 
-![[src_rmo_2015_r3__Q01.png]]
+![[src_rmo_2015_r3__q01.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -146,7 +150,7 @@ level: RMO
 
 > Let $ABC$ be a triangle with circumcircle $\Gamma$ and incentre $I$. Let the internal angle bisectors of $\angle A$, $\angle B$ and $\angle C$ meet $\Gamma$ in $A'$, $B'$ and $C'$ respectively. Let $B'C'$ intersect $AA'$ in $P$, and $AC$ in $Q$. Let $BB'$ intersect $AC$ in $R$. Suppose the quadrilateral $PIRQ$ is a kite; that is, $IP = IR$ and $QP = QR$. Prove that $ABC$ is an equilateral triangle.
 
-![[src_rmo_2015_r3__Q05.png]]
+![[src_rmo_2015_r3__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_casework|Casework]]
@@ -162,7 +166,7 @@ level: RMO
 
 > Sia $ABC$ un triangolo con circonferenza circoscritta $\Gamma$ e incentro $I$. Siano le bisettrici interne degli angoli di $\angle A$, $\angle B$ e $\angle C$ a intersecare $\Gamma$ rispettivamente in $A'$, $B'$ e $C'$. Sia $B'C'$ a intersecare $AA'$ in $P$, e $AC$ in $Q$. Sia $BB'$ a intersecare $AC$ in $R$. Si supponga che il quadrilatero $PIRQ$ sia un deltoide; cioè, $IP = IR$ e $QP = QR$. Dimostrare che $ABC$ è un triangolo equilatero.
 
-![[src_rmo_2015_r3__Q05.png]]
+![[src_rmo_2015_r3__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_casework|Casework]]

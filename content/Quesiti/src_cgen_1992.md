@@ -5,6 +5,9 @@ competition: Concours Général des Lycées 1992 — Matematica
 family: concours_generale
 year: '1992'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 1992 — Matematica: 5 quesiti (Francia). Argomenti
+  principali: Geometria piana, Insiemi e funzioni, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_1992"></div>
 

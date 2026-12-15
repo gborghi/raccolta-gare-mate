@@ -5,6 +5,9 @@ competition: Kangourou Squadre 2023 Ecolier Finale 1
 family: kangourou
 year: '2023'
 level: squadre
+description: >-
+  Kangourou Squadre 2023 Ecolier Finale 1: 15 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2023_ecolier_squadre"></div>
 

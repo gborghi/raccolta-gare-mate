@@ -5,6 +5,10 @@ competition: Finale Nazionale Campionati Internazionali di Giochi Matematici 201
 family: bocconi
 year: '2012'
 level: Finale Nazionale Campionati Internazionali di Giochi Matematici
+description: >-
+  Finale Nazionale Campionati Internazionali di Giochi Matematici 2012: 20
+  quesiti (Italia). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_finalenaz_2012"></div>
 
@@ -167,7 +171,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > Completate le caselle del diagramma con l'aiuto di tutti i numeri naturali da $1$ a $10$ (in modo che $5$ e $10$ siano già stati collocati in figura) in modo che gli allineamenti da tre caselle, i due allineamenti da tre caselle, e i sei caselli posti sulla circonferenza abbiano la stessa somma. Qual è questa somma?
 
-![[src_bocconi_finalenaz_2012__Q05.png]]
+![[src_bocconi_finalenaz_2012__q05.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Simmetria]], [[method_doppio_conteggio|Doppio conteggio]]
@@ -186,7 +190,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > Fill in the boxes of the diagram using all the natural numbers from $1$ to $10$ (so that $5$ and $10$ have already been placed in the figure) in such a way that the three-box alignments, the two three-box alignments, and the six boxes on the circumference all have the same sum. What is this sum?
 
-![[src_bocconi_finalenaz_2012__Q05.png]]
+![[src_bocconi_finalenaz_2012__q05.png]]
 
 > [!warning] Excerpt to be verified against the source.
 
@@ -208,7 +212,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 > Inserite dei segni "+" e "-" tra le cifre che vedete sopra (senza cambiare il loro ordine) in modo che le operazioni che diano come risultato 2012.
 > $$1 \quad 2 \quad 3 \quad 4 \quad 5 \quad 6 \quad 7 \quad 8 \quad 9$$
 
-![[src_bocconi_finalenaz_2012__Q06.png]]
+![[src_bocconi_finalenaz_2012__q06.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -228,7 +232,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 > Insert "+" and "-" signs between the digits you see above (without changing their order) so that the calculations yield 2012.
 > $$1 \quad 2 \quad 3 \quad 4 \quad 5 \quad 6 \quad 7 \quad 8 \quad 9$$
 
-![[src_bocconi_finalenaz_2012__Q06.png]]
+![[src_bocconi_finalenaz_2012__q06.png]]
 
 > [!warning] Excerpt to be verified against the source.
 
@@ -283,7 +287,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > (Problema con figura di grafo) Completate le caselle del diagramma in modo che ogni nodo sia connesso agli altri secondo le regole indicate in figura. Qual è la somma?
 
-![[src_bocconi_finalenaz_2012__Q08.png]]
+![[src_bocconi_finalenaz_2012__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_grafi|Grafi]], [[method_casework|Casework]]
@@ -302,7 +306,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > (Problem with graph figure) Complete the boxes in the diagram so that each node is connected to the others according to the rules shown in the figure. What is the sum?
 
-![[src_bocconi_finalenaz_2012__Q08.png]]
+![[src_bocconi_finalenaz_2012__q08.png]]
 
 > [!warning] Excerpt to be verified against the source.
 
@@ -324,7 +328,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 > $$\clubsuit \clubsuit \clubsuit \times 7 = \spadesuit \spadesuit \spadesuit$$
 > Quale è il primo fattore?
 
-![[src_bocconi_finalenaz_2012__Q09.png]]
+![[src_bocconi_finalenaz_2012__q09.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_casework|Casework]]
@@ -345,7 +349,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 > $$\clubsuit \clubsuit \clubsuit \times 7 = \spadesuit \spadesuit \spadesuit$$
 > What is the first factor?
 
-![[src_bocconi_finalenaz_2012__Q09.png]]
+![[src_bocconi_finalenaz_2012__q09.png]]
 
 > [!warning] Excerpt to be verified against the source.
 
@@ -365,7 +369,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > Desiderate dividere la superficie che vedete in figura in due parti che abbiano la stessa area, completando con un segmento che non esca dalla superficie: due tra i punti della sua frontiera indicati in figura con un "pallino". Come fare? (Tracciare nel foglio risposta il segmento in questione)
 
-![[src_bocconi_finalenaz_2012__Q10.png]]
+![[src_bocconi_finalenaz_2012__q10.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_casework|Casework]]
@@ -384,7 +388,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > You want to divide the surface shown in the figure into two parts of equal area, using a line segment that does not extend outside the surface to complete the division: the segment should join two of the points on its boundary marked with a "dot" in the figure. How can you do this? (Draw the line segment in question on the answer sheet.)
 
-![[src_bocconi_finalenaz_2012__Q10.png]]
+![[src_bocconi_finalenaz_2012__q10.png]]
 
 > [!warning] Excerpt to be verified against the source.
 
@@ -476,7 +480,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > Nel quadrato della figura sono stati tracciati dei segmenti che congiungono alcuni vertici opposti e il punto medio di un lato. Si è formata così la parte più scura della figura. Qual è la frazione di superficie più scura rispetto a quella di tutto il quadrato?
 
-![[src_bocconi_finalenaz_2012__Q13.png]]
+![[src_bocconi_finalenaz_2012__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -495,7 +499,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > In the square in the figure, line segments have been drawn connecting certain opposite vertices and the midpoint of one side. This has formed the darkest part of the figure. What fraction of the area is the darkest part relative to the area of the whole square?
 
-![[src_bocconi_finalenaz_2012__Q13.png]]
+![[src_bocconi_finalenaz_2012__q13.png]]
 
 > [!warning] Excerpt to be verified against the source.
 
@@ -548,7 +552,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > Le città di Mathpolis, Analys, Geometry e Logix sono situate ai vertici di un quadrato il cui lato misura 60 km. Ci sono poi le città di Arithmeville e Algebra, allineate con Logix e Geometry. Sapendo che la distanza tra Mathpolis e Algebra è di 156 km, qual è quella tra Arithmeville e Geometry?
 
-![[src_bocconi_finalenaz_2012__Q15.png]]
+![[src_bocconi_finalenaz_2012__q15.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -567,7 +571,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > The cities of Mathpolis, Analys, Geometry, and Logix are located at the vertices of a square whose side measures 60 km. There are also the cities of Arithmeville and Algebra, which lie on the same line as Logix and Geometry. Given that the distance between Mathpolis and Algebra is 156 km, what is the distance between Arithmeville and Geometry?
 
-![[src_bocconi_finalenaz_2012__Q15.png]]
+![[src_bocconi_finalenaz_2012__q15.png]]
 
 > [!warning] Excerpt to be verified against the source.
 
@@ -588,7 +592,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > I tre cerchi della figura, tangenti a due a due, hanno lo stesso raggio. Il triangolo curvilineo, colorato in figura, ha il "lato" di $106$ cm. Qual è la sua area?
 
-![[src_bocconi_finalenaz_2012__Q16.png]]
+![[src_bocconi_finalenaz_2012__q16.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -607,7 +611,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > The three circles in the figure, each pair of which is tangent to one another, have the same radius. The curvilinear triangle, colored in the figure, has a "side" of $106$ cm. What is its area?
 
-![[src_bocconi_finalenaz_2012__Q16.png]]
+![[src_bocconi_finalenaz_2012__q16.png]]
 
 > [!warning] Excerpt to be verified against the source.
 
@@ -628,7 +632,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > Scrivete un numero naturale (non nullo) in ciascuna delle caselle bianche in modo che la loro somma sia la più piccola possibile. Attenzione, però: alle seguenti regole: il numero della casella $b$ deve essere compreso tra quello della casella $a$ e quello della casella $c$; ciascuna casella colorata è immediatamente connessa da una circonferenza con due caselle bianche con le quali è immediatamente connessa e questa somma deve essere un quadrato perfetto.
 
-![[src_bocconi_finalenaz_2012__Q17.png]]
+![[src_bocconi_finalenaz_2012__q17.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]
@@ -647,7 +651,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > Write a (non-zero) natural number in each of the white boxes so that their sum is as small as possible. However, pay attention to the following rules: the number in box $b$ must lie between the number in box $a$ and the number in box $c$; each colored box is directly connected by a circle to two white boxes with which it is directly connected, and this sum must be a perfect square.
 
-![[src_bocconi_finalenaz_2012__Q17.png]]
+![[src_bocconi_finalenaz_2012__q17.png]]
 
 > [!warning] Excerpt to be verified against the source.
 
@@ -668,7 +672,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > A 1 anno, Nando aveva già piantato un albero nella sua foresta privata. A 2 anni, aveva piantato degli altri alberi in modo da formare un triangolo regolare, di lati con due alberi per lato e il primo albero situato in un vertice. A 3 anni, Nando pianta ancora altri alberi in modo da formare un nuovo poligono regolare (sempre di $n$ lati) con tre alberi per lato e due lati che prolungano quelli del poligono dell'anno precedente. E così via. La figura illustra i nei casi in cui $n$ vale $3, 4, 6$ le successive foreste, fino all'età di 4 anni. Oggi, nella foresta coinvolto nei successivi compleanno di Nando, ci sarebbero 969 alberi. Qual è l'età di Nando (ha più di 4 anni e meno di 100)?
 
-![[src_bocconi_finalenaz_2012__Q18.png]]
+![[src_bocconi_finalenaz_2012__q18.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_funzionali|Equazioni funzionali / successioni]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]]
@@ -687,7 +691,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > At 1 year old, Nando had already planted a tree in his private forest. At 2 years old, he had planted some other trees so as to form a regular triangle, with two trees per side and the first tree located at a vertex. At 3 years old, Nando plants yet more trees so as to form a new regular polygon (still with $n$ sides), with three trees per side and two sides that extend those of the polygon from the previous year. And so on. The figure illustrates, in the cases where $n$ equals $3, 4, 6$, the successive forests up to the age of 4. Today, in the forest involved in Nando's subsequent birthdays, there would be 969 trees. What is Nando's age? (He is more than 4 years old and less than 100.)
 
-![[src_bocconi_finalenaz_2012__Q18.png]]
+![[src_bocconi_finalenaz_2012__q18.png]]
 
 > [!warning] Excerpt to be verified against the source.
 
@@ -744,7 +748,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > In un circuito naturale $a$, ci sono $b$ nodi, nelle $c$ celle della figura. Attenzione, però, ogni nodo deve essere collegato (dal più piccolo al più grande, dunque) una volta con un tratto o con una freccia) a ciascuno degli altri numeri. Inoltre, ogni freccia deve essere orientata verso il più grande dei due numeri che collega (dal più piccolo al più grande, dunque).
 
-![[src_bocconi_finalenaz_2012__Q20.png]]
+![[src_bocconi_finalenaz_2012__q20.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_grafi|Grafi]], [[method_casework|Casework]]
@@ -763,7 +767,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > In a natural circuit $a$, there are $b$ nodes in the $c$ cells in the figure. However, note that each node must be connected (thus, from the smallest to the largest) once—by a line segment or an arrow—to each of the other numbers. Furthermore, each arrow must be directed toward the larger of the two numbers it connects (thus, from the smallest to the largest).
 
-![[src_bocconi_finalenaz_2012__Q20.png]]
+![[src_bocconi_finalenaz_2012__q20.png]]
 
 > [!warning] Excerpt to be verified against the source.
 

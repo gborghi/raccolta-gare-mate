@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 1985-86 — Round 2
 family: bmo
 year: '1986'
 level: BMO Round 2
+description: >-
+  British Mathematical Olympiad 1985-86 — Round 2: 5 quesiti (1986, BMO Round 2,
+  Regno Unito). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Geometria analitica.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_1985-86_round2"></div>
 

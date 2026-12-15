@@ -5,6 +5,9 @@ competition: Indian National Mathematical Olympiad 1989
 family: inmo
 year: '1989'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 1989: 7 quesiti (INMO). Argomenti
+  principali: Algebra, Geometria piana, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_1989"></div>
 

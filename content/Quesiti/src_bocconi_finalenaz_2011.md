@@ -5,6 +5,10 @@ competition: Finale Nazionale Campionati Internazionali di Giochi Matematici 201
 family: bocconi
 year: '2011'
 level: Finale Nazionale Campionati Internazionali di Giochi Matematici
+description: >-
+  Finale Nazionale Campionati Internazionali di Giochi Matematici 2011: 17
+  quesiti (Italia). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_finalenaz_2011"></div>
 
@@ -19,7 +23,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > In un mazzo di 52 carte, le carte sono nere e rosse e le carte nere sono tante quante le rosse. Le 52 carte sono state divise in due mazzetti di 26 carte e in quello sopra ci sono 18 carte nere. Quante carte rosse ci sono nel mazzetto di sotto?
 
-![[src_bocconi_finalenaz_2011__Q01.png]]
+![[src_bocconi_finalenaz_2011__q01.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -36,7 +40,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > In a deck of 52 cards, the cards are black and red, and there are as many black cards as red cards. The 52 cards have been divided into two piles of 26 cards each, and the top pile contains 18 black cards. How many red cards are there in the bottom pile?
 
-![[src_bocconi_finalenaz_2011__Q01.png]]
+![[src_bocconi_finalenaz_2011__q01.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -56,7 +60,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 > 
 > Anzichè quattro caselle della mini-scacchiera della figura di destra dove collocate quattro regine in modo che nessuna di loro con una mossa possa spostarsi nella casella indicata con X.
 
-![[src_bocconi_finalenaz_2011__Q02.png]]
+![[src_bocconi_finalenaz_2011__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]]
@@ -75,7 +79,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 >
 > Instead of four squares on the mini-chessboard in the figure on the right, place four queens so that none of them can, in a single move, move to the square marked X.
 
-![[src_bocconi_finalenaz_2011__Q02.png]]
+![[src_bocconi_finalenaz_2011__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_logica|Logic, games, strategies]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -93,7 +97,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > Utilizzando gli otto gettoni della figura, scrivete un'addizione il cui risultato sia uguale a 2011. Elaborazione: però un gettone con il «6», girandolo, può diventare un gettone con il «9» e viceversa. Dovete usare tutti i gettoni e nessun numero può cominciare con 0.
 
-![[src_bocconi_finalenaz_2011__Q03.png]]
+![[src_bocconi_finalenaz_2011__q03.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -110,7 +114,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > Using the eight tokens in the figure, write an addition sum whose result is equal to 2011. Note: however, a token bearing "6" can, when turned over, become a token bearing "9", and vice versa. You must use all the tokens, and no number may begin with 0.
 
-![[src_bocconi_finalenaz_2011__Q03.png]]
+![[src_bocconi_finalenaz_2011__q03.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]
@@ -160,7 +164,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > Con 111 cubetti uguali tra loro, Desiderio vuole realizzare una piramide a base quadrata dove ogni cubetto, a partire dal secondo livello dal basso, poggia su quattro cubetti del livello inferiore (come in figura). Quanti cubetti rimarranno inutilizzati?
 
-![[src_bocconi_finalenaz_2011__Q05.png]]
+![[src_bocconi_finalenaz_2011__q05.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -177,7 +181,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > With 111 identical cubes, Desiderio wants to construct a square-based pyramid in which, starting from the second layer from the bottom, each cube rests on four cubes in the layer below (as shown in the figure). How many cubes will remain unused?
 
-![[src_bocconi_finalenaz_2011__Q05.png]]
+![[src_bocconi_finalenaz_2011__q05.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]], [[topic_geometria_solida|Solid geometry]]
@@ -196,7 +200,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > Dividete la figura in tre parti perfettamente sovrapponibili (per sovrapporle le parti della figura è possibile che qualcuna di loro vada ruotata).
 
-![[src_bocconi_finalenaz_2011__Q06.png]]
+![[src_bocconi_finalenaz_2011__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_casework|Casework]]
@@ -213,7 +217,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > Divide the figure into three perfectly superimposable parts (when superimposing the parts of the figure, some of them may need to be rotated).
 
-![[src_bocconi_finalenaz_2011__Q06.png]]
+![[src_bocconi_finalenaz_2011__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_simmetria|Using symmetry]], [[method_casework|Case analysis]]
@@ -231,7 +235,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > In questo gioco si può spostare nella casella vuota un quadratino situato al suo fianco. Per esempio, nella situazione rappresentata nella figura di sinistra, si può spostare nella casella vuota il quadratino «3» o il quadratino «2». In quante mosse, al minimo, si può passare dalla situazione della figura di sinistra a quella della figura di destra (che sia impossibile effettuare la trasformazione precedente)?
 
-![[src_bocconi_finalenaz_2011__Q07.png]]
+![[src_bocconi_finalenaz_2011__q07.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_backward|Backward]], [[method_invarianti|Invarianti / monovarianti]]
@@ -248,7 +252,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > In this game, you can move a small square that is next to the empty cell into the empty cell. For example, in the situation shown in the left figure, you can move the small square "3" or the small square "2" into the empty cell. What is the minimum number of moves required to go from the situation in the left figure to that in the right figure (assuming that the previous transformation is impossible)?
 
-![[src_bocconi_finalenaz_2011__Q07.png]]
+![[src_bocconi_finalenaz_2011__q07.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_logica|Logic, games, strategies]]
@@ -565,7 +569,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > Desiderio possiede un'isola perfettamente rotonda sulla quale ha collocato quattro barriere perfettamente rettilinee. L'obiettivo di queste barriere è di coprire il bordo dell'isola. Nella figura c'è anche uno stagno, anch'esso perfettamente rotondo, tangente alle quattro barriere. La situazione è illustrata dalla figura che però non rispetta le dimensioni; sono comunque indicate le lunghezze di due barriere (33 m e 77 m) con l'ampiezza dell'angolo da loro formato ($135^\circ$). Qual è la lunghezza della barriera $AB$?
 
-![[src_bocconi_finalenaz_2011__Q17.png]]
+![[src_bocconi_finalenaz_2011__q17.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -582,7 +586,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > Desiderio owns a perfectly round island on which he has placed four perfectly straight barriers. The purpose of these barriers is to cover the edge of the island. In the figure, there is also a pond, also perfectly round, tangent to the four barriers. The situation is illustrated in the figure, which, however, does not reflect the actual dimensions; nevertheless, the lengths of two barriers (33 m and 77 m) and the measure of the angle they form ($135^\circ$) are indicated. What is the length of barrier $AB$?
 
-![[src_bocconi_finalenaz_2011__Q17.png]]
+![[src_bocconi_finalenaz_2011__q17.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_trigonometria|Trigonometry]]

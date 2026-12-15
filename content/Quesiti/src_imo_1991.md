@@ -5,6 +5,9 @@ competition: IMO 1991 (32nd IMO)
 family: imo
 year: '1991'
 level: IMO
+description: >-
+  IMO 1991 (32nd IMO): 6 quesiti (Italia). Argomenti principali: Aritmetica /
+  Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_1991"></div>
 

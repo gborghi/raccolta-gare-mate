@@ -5,6 +5,9 @@ competition: Kangourou Coppa Squadre Ecolier 2020 Finale
 family: kangourou
 year: '2020'
 level: squadre
+description: >-
+  Kangourou Coppa Squadre Ecolier 2020 Finale: 15 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2020_squadre_ecolier_f"></div>
 

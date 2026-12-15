@@ -5,6 +5,9 @@ competition: Giochi di Archimede 2026 - Triennio
 family: archimede
 year: '2026'
 level: triennio
+description: >-
+  Giochi di Archimede 2026 - Triennio: 17 quesiti (triennio, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2026_triennio"></div>
 

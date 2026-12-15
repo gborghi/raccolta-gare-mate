@@ -5,6 +5,9 @@ competition: Kangourou 2014 finale Junior
 family: kangourou
 year: '2014'
 level: kangourou
+description: >-
+  Kangourou 2014 finale Junior: 6 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria analitica.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2014_junior_finale"></div>
 

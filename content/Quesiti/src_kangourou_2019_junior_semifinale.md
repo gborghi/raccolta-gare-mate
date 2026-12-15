@@ -5,6 +5,9 @@ competition: Kangourou 2019 Semifinale Junior
 family: kangourou
 year: '2019'
 level: kangourou
+description: >-
+  Kangourou 2019 Semifinale Junior: 18 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2019_junior_semifinale"></div>
 

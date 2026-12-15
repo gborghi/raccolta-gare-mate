@@ -5,6 +5,10 @@ competition: Kangourou 2011 Ecolier (gara marzo)
 family: kangourou
 year: '2011'
 level: kangourou
+description: >-
+  Kangourou 2011 Ecolier (gara marzo): 24 quesiti (kangourou, Italia). Argomenti
+  principali: Logica, giochi, strategie, Combinatoria, Aritmetica / Teoria dei
+  Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2011_ecolier"></div>
 

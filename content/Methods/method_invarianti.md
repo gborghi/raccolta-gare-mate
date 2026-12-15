@@ -4,6 +4,9 @@ tipo: method
 concept_id: method_invarianti
 tags:
   - graph/method
+description: >-
+  Metodo: Invarianti / monovarianti. 214 quesiti risolti con questo metodo.
+  Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/method_invarianti.webp" alt="" loading="lazy">
 

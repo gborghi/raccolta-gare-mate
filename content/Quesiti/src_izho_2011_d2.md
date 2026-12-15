@@ -5,6 +5,10 @@ competition: International Zhautykov Olympiad 2011 — Day 2
 family: izho
 year: '2011'
 level: Giorno 2
+description: >-
+  International Zhautykov Olympiad 2011 — Day 2: 3 quesiti (Giorno 2,
+  Kazakistan). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_izho_2011_d2"></div>
 

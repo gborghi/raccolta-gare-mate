@@ -5,6 +5,9 @@ competition: Kangourou Coppa squadre 2021 Finale
 family: kangourou
 year: '2021'
 level: squadre
+description: >-
+  Kangourou Coppa squadre 2021 Finale: 15 quesiti (Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2021_squadre_finale"></div>
 

@@ -5,6 +5,10 @@ competition: Olimpiade Italiana (Cesenatico) 2017 - testi e soluzioni
 family: archimede
 year: '2017'
 level: nazionale
+description: >-
+  Olimpiade Italiana (Cesenatico) 2017 - testi e soluzioni: 6 quesiti
+  (nazionale). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Equazioni funzionali / successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2017"></div>
 

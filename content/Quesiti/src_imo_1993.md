@@ -5,6 +5,9 @@ competition: IMO 1993 (34th IMO)
 family: imo
 year: '1993'
 level: IMO
+description: >-
+  IMO 1993 (34th IMO): 6 quesiti (Italia). Argomenti principali: Combinatoria,
+  Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_1993"></div>
 

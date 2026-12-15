@@ -5,6 +5,10 @@ competition: Japan Junior Mathematical Olympiad 2016 — Yosen (Preliminary)
 family: jjmo
 year: '2016'
 level: JJMO Yosen
+description: >-
+  Japan Junior Mathematical Olympiad 2016 — Yosen (Preliminary): 12 quesiti
+  (JJMO Yosen, Giappone). Argomenti principali: Combinatoria, Geometria piana,
+  Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo14yq_yosen"></div>
 
@@ -90,7 +94,7 @@ level: JJMO Yosen
 
 > There is a $6 \times 6$ grid of cells, and some of these $36$ cells are painted black. A transparent board of the same size as the grid is prepared, and one obtains a copy of the painted grid onto this board. By placing this same-sized board on top of the grid in a suitable position (and orientation), it was possible to cover the whole figure so that the black-painted portions of board and grid coincide and the entire painted part is again covered in black. For how many ways of painting the original grid is this possible? Here, paintings that coincide under rotation or reflection are also counted as distinct.
 
-![[src_jjmo14yq_yosen__Q03.png]]
+![[src_jjmo14yq_yosen__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_simmetria|Simmetria]], [[method_casework|Casework]]
@@ -109,7 +113,7 @@ level: JJMO Yosen
 
 > C'è una griglia di $6 \times 6$ celle, e alcune di queste $36$ celle sono dipinte di nero. Si prepara una tavola trasparente delle stesse dimensioni della griglia, e si ottiene una copia della griglia dipinta su questa tavola. Collocando questa tavola, delle stesse dimensioni, sopra la griglia in una posizione (e con un orientamento) adeguati, è stato possibile coprire l'intera figura in modo che le parti dipinte di nero della tavola e della griglia coincidano e che l'intera parte dipinta sia di nuovo ricoperta di nero. In quanti modi di dipingere la griglia originale ciò è possibile? Qui, le pitture che coincidono per rotazione o riflessione sono considerate distinte anch'esse.
 
-![[src_jjmo14yq_yosen__Q03.png]]
+![[src_jjmo14yq_yosen__q03.png]]
 
 > [!warning] Estratto da una scansione giapponese a bassa risoluzione — l'enunciato tradotto va verificato con la fonte.
 
@@ -320,7 +324,7 @@ level: JJMO Yosen
 
 > Fifteen rectangles are arranged as shown in the figure (a pyramid with a bottom row of $5$ rectangles, then rows of $4$, $3$, $2$, $1$ above). Each of these rectangles is to be coloured either red or blue, subject to the following condition: whenever a rectangle that is not in the bottom row is coloured red, then the two rectangles immediately below it must also be coloured red. In how many ways can this colouring be done?
 
-![[src_jjmo14yq_yosen__Q09.png]]
+![[src_jjmo14yq_yosen__q09.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]], [[method_ricorsione|Ricorsione]]
@@ -339,7 +343,7 @@ level: JJMO Yosen
 
 > Quindici rettangoli sono disposti come mostrato nella figura (una piramide con una riga inferiore composta da $5$ rettangoli, e poi, sopra, righe di $4$, $3$, $2$, $1$ rettangoli). Ciascuno di questi rettangoli deve essere colorato in rosso o in blu, con la seguente condizione: ogni volta che un rettangolo che non si trova nella riga inferiore viene colorato in rosso, anche i due rettangoli immediatamente sottostanti devono essere colorati in rosso. In quanti modi si può effettuare questa colorazione?
 
-![[src_jjmo14yq_yosen__Q09.png]]
+![[src_jjmo14yq_yosen__q09.png]]
 
 > [!warning] Estratto da una scansione giapponese a bassa risoluzione — l'enunciato tradotto va verificato con la fonte.
 
@@ -360,7 +364,7 @@ level: JJMO Yosen
 
 > There is a non-convex quadrilateral $ABCD$ whose interior angle at vertex $D$ is greater than $180^\circ$, with $AB : CD = \sqrt{2} : 1$, $AD = 2$, and $BC = 1$. Let $E$ be the intersection of line $BC$ with line $AD$, and let $F$ be the intersection of line $AB$ with line $CD$. Suppose $\angle CED = \angle AFD = 45^\circ$. Find the area of quadrilateral $ABCD$. Here $XY$ denotes the length of segment $XY$.
 
-![[src_jjmo14yq_yosen__Q10.png]]
+![[src_jjmo14yq_yosen__q10.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]
@@ -379,7 +383,7 @@ level: JJMO Yosen
 
 > Esiste un quadrilatero non convesso $ABCD$ il cui angolo interno nel vertice $D$ è maggiore di $180^\circ$, con $AB : CD = \sqrt{2} : 1$, $AD = 2$ e $BC = 1$. Sia $E$ l'intersezione della retta $BC$ con la retta $AD$, e sia $F$ l'intersezione della retta $AB$ con la retta $CD$. Si supponga $\angle CED = \angle AFD = 45^\circ$. Si determini l'area del quadrilatero $ABCD$. Qui $XY$ denota la lunghezza del segmento $XY$.
 
-![[src_jjmo14yq_yosen__Q10.png]]
+![[src_jjmo14yq_yosen__q10.png]]
 
 > [!warning] Estratto da una scansione giapponese a bassa risoluzione — l'enunciato tradotto va verificato con la fonte.
 
@@ -399,7 +403,7 @@ level: JJMO Yosen
 
 > Consider the figure obtained by stacking $2016$ rows in which the $k$-th row contains $k$ downward-pointing small equilateral triangles arranged in a line. Starting from the midpoint of the topmost side and drawing in one continuous stroke (without lifting the pen) so that every side of every downward-pointing small triangle is passed over exactly once, the path crosses over itself $T$ times in the course of the drawing. Find the minimum possible value of $T$.
 
-![[src_jjmo14yq_yosen__Q11.png]]
+![[src_jjmo14yq_yosen__q11.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_grafi|Grafi]], [[method_estremalita|Estremalità]], [[method_ricorsione|Ricorsione]]
@@ -418,7 +422,7 @@ level: JJMO Yosen
 
 > Si consideri la figura ottenuta impilando $2016$ righe, in cui la $k$-esima riga contiene $k$ piccoli triangoli equilateri rivolti verso il basso disposti in retta. Partendo dal punto medio del lato più in alto e tracciando un unico tratto continuo (senza sollevare la penna) in modo che ogni lato di ogni piccolo triangolo rivolto verso il basso venga percorso esattamente una volta, nel corso del disegno il percorso si interseca con se stesso $T$ volte. Si determini il valore minimo possibile di $T$.
 
-![[src_jjmo14yq_yosen__Q11.png]]
+![[src_jjmo14yq_yosen__q11.png]]
 
 > [!warning] Estratto da una scansione giapponese a bassa risoluzione — l'enunciato tradotto va verificato con la fonte.
 

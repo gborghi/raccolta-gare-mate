@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 2006-07 — Round 2
 family: bmo
 year: '2007'
 level: BMO Round 2
+description: >-
+  British Mathematical Olympiad 2006-07 — Round 2: 4 quesiti (2007, BMO Round 2,
+  Regno Unito). Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_2006-07_round2"></div>
 

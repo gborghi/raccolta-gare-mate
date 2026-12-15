@@ -5,6 +5,10 @@ competition: Kangourou 2005 - Ecolier (finale nazionale)
 family: kangourou
 year: '2005'
 level: kangourou
+description: >-
+  Kangourou 2005 - Ecolier (finale nazionale): 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2005_ecolier_finale"></div>
 
@@ -121,7 +125,7 @@ level: kangourou
 
 *Minimo pallini da cancellare per invertire la freccia*
 
-![[src_kangourou_2005_ecolier_finale__probE4.png]]
+![[src_kangourou_2005_ecolier_finale__probe4.png]]
 
 > La maestra ti ha chiesto di disegnare su una pagina del tuo quaderno 10 pallini in modo da rappresentare una freccia da sinistra verso destra, come nella figura A. Tu, per errore, li hai disposti in modo da ottenere una freccia da destra verso sinistra, come nella figura B. Naturalmente non puoi capovolgere il quaderno, ma puoi cancellare dei pallini e ridisegnarli. Qual è il minimo numero di pallini che ti basta cancellare, e dove devi posizionare altrettanti nuovi pallini, per ottenere quanto ti ha chiesto la maestra? (Se vuoi, puoi tracciare una croce sui pallini da cancellare e segnare la posizione in cui collocare i nuovi utilizzando direttamente la figura B, spiegando come meglio credi il motivo per cui non puoi cancellarne di meno.) (vedi figura)
 
@@ -138,7 +142,7 @@ level: kangourou
 
 *Minimum number of dots to erase to reverse the arrow*
 
-![[src_kangourou_2005_ecolier_finale__probE4.png]]
+![[src_kangourou_2005_ecolier_finale__probe4.png]]
 
 > The teacher asked you to draw 10 dots on a page of your notebook so as to represent an arrow going from left to right, as in figure A. By mistake, you arranged them so that you got an arrow going from right to left, as in figure B. Naturally, you can't turn the notebook upside down, but you can erase some dots and redraw them. What is the minimum number of dots you need to erase, and where must you place the same number of new dots, in order to achieve what the teacher asked you to do? (If you like, you can mark an X on the dots to be erased and indicate the positions where to place the new dots directly using figure B, explaining in whatever way you think best why you can't erase fewer dots.) (see figure)
 
@@ -189,7 +193,7 @@ level: kangourou
 
 *Massimo amici con rettangoli diversi di 10 tessere*
 
-![[src_kangourou_2005_ecolier_finale__probE6.png]]
+![[src_kangourou_2005_ecolier_finale__probe6.png]]
 
 > Harry Potter si lamenta con tutti i suoi amici: "Ho perso il mio rettangolo magico. Come farò a partecipare a Kangourou?". Gli amici gli chiedono come fosse fatto il rettangolo magico: "Di pergamena, ottenuto accostando (ma non sovrapponendo!) 10 rettangoli più piccoli, ciascuno dei quali ha i lati che misurano l'uno 2 pollici e l'altro 3 pollici". Dopo una breve ricerca gli amici tornano ciascuno con un rettangolo di pergamena di forma diversa, ma con i requisiti indicati: Harry però asserisce che nessuno è il suo. Quanti amici può avere al massimo Harry?
 
@@ -206,7 +210,7 @@ level: kangourou
 
 *Maximum friends with different rectangles of 10 tiles*
 
-![[src_kangourou_2005_ecolier_finale__probE6.png]]
+![[src_kangourou_2005_ecolier_finale__probe6.png]]
 
 > Harry Potter laments to all his friends: "I've lost my magic rectangle. How am I going to take part in Kangourou?" His friends ask him what the magic rectangle was like: "It was made of parchment and was obtained by placing 10 smaller rectangles side by side (but not overlapping!)—each of which had one side measuring 2 inches and the other side measuring 3 inches." After a brief search, each of the friends comes back with a parchment rectangle of a different shape but meeting the specified requirements. Harry, however, claims that none of them is his. What is the maximum number of friends Harry can have?
 

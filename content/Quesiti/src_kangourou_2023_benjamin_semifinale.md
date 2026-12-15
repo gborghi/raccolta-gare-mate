@@ -5,6 +5,10 @@ competition: Kangourou 2023 Benjamin — Semifinale individuale
 family: kangourou
 year: '2023'
 level: kangourou
+description: >-
+  Kangourou 2023 Benjamin — Semifinale individuale: 18 quesiti (kangourou,
+  Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria
+  piana, Logica, giochi, strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2023_benjamin_semifinale"></div>
 

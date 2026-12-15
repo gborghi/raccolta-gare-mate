@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2019 — Nível 1 — Fase x
 family: obm
 year: '2019'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2019 — Nível 1 — Fase x: 5 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2019_n1_fx"></div>
 
@@ -117,7 +121,7 @@ level: OBM Nível 1
 >
 > d) tutte e dieci le tessere sono posizionate, in modo che in qualsiasi due piccoli quadrati che condividono un lato non ci siano due tessere nere?
 
-![[src_obm_2019_n1_fx__Q02.png]]
+![[src_obm_2019_n1_fx__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_casi_conteggio|Casi e conteggio]]
@@ -143,7 +147,7 @@ level: OBM Nível 1
 > 
 > d) all ten tiles are placed, so that in any two small squares sharing a side there are no two black tiles?
 
-![[src_obm_2019_n1_fx__Q02.png]]
+![[src_obm_2019_n1_fx__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_casi_conteggio|Casi e conteggio]]
@@ -194,7 +198,7 @@ level: OBM Nível 1
 >
 > c) Determina i cateti del triangolo che potrebbero essere utilizzati per calcolare la distanza tra il quadrato $1$ e il quadrato $2019$.
 
-![[src_obm_2019_n1_fx__Q03.png]]
+![[src_obm_2019_n1_fx__q03.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_piana|Geometria piana]]
@@ -220,7 +224,7 @@ level: OBM Nível 1
 > 
 > c) Determine the legs of the triangle that could be used to calculate the distance from square $1$ to square $2019$.
 
-![[src_obm_2019_n1_fx__Q03.png]]
+![[src_obm_2019_n1_fx__q03.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_casework|Casework]], [[method_conteggio|Combinatorial counting]], [[method_coordinate|Coordinate method]]
@@ -267,7 +271,7 @@ level: OBM Nível 1
 >
 > Trovare tutti i valori possibili di $x + y$ e, per ciascun valore, fornisci un esempio di come compilare tutti i numeri.
 
-![[src_obm_2019_n1_fx__Q04.png]]
+![[src_obm_2019_n1_fx__q04.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]], [[topic_combinatoria|Combinatoria]]
@@ -291,7 +295,7 @@ level: OBM Nível 1
 > 
 > Find all possible values of $x + y$ and, for each value, give an example of how to fill in all the numbers.
 
-![[src_obm_2019_n1_fx__Q04.png]]
+![[src_obm_2019_n1_fx__q04.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Simmetria]]
@@ -340,7 +344,7 @@ level: OBM Nível 1
 >
 > c) Dimostrare che esiste un quadrato i cui vertici giacciono sulla griglia e che ha esattamente $84$ punti della rete nel suo interno.
 
-![[src_obm_2019_n1_fx__Q05.png]]
+![[src_obm_2019_n1_fx__q05.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_analitica|Geometria analitica]]
@@ -364,7 +368,7 @@ level: OBM Nível 1
 > 
 > c) Show that there exists a square with vertices on the grid that has exactly $84$ lattice points in its interior.
 
-![[src_obm_2019_n1_fx__Q05.png]]
+![[src_obm_2019_n1_fx__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_analitica|Coordinate geometry]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_coordinate|Coordinate]], [[method_casework|Casework]]

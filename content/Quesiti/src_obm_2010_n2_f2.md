@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2010 — Nível 2 — Fase 2
 family: obm
 year: '2010'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2010 — Nível 2 — Fase 2: 9 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2010_n2_f2"></div>
 
@@ -78,7 +82,7 @@ level: OBM Nível 2
 
 > Nella figura, i triangoli $ABC$ e $ABD$ sono rettangoli rispettivamente in $C$ e $D$. Dato che $AC = 15$ cm, $AB = 16$ cm e $BD = 12$ cm, determina l'area, in $\text{cm}^2$, del triangolo $ABE$, dove $E$ è il punto di intersezione di $AD$ e $BC$.
 
-![[src_obm_2010_n2_f2__Q02.png]]
+![[src_obm_2010_n2_f2__q02.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
@@ -94,7 +98,7 @@ level: OBM Nível 2
 
 > In the figure, triangles $ABC$ and $ABD$ are right-angled at $C$ and $D$, respectively. Given that $AC = 15$ cm, $AB = 16$ cm, and $BD = 12$ cm, find the area, in $\text{cm}^2$, of triangle $ABE$, where $E$ is the intersection point of $AD$ and $BC$.
 
-![[src_obm_2010_n2_f2__Q02.png]]
+![[src_obm_2010_n2_f2__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Coordinate geometry]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -272,7 +276,7 @@ level: OBM Nível 2
 >
 > (Un tromino a L è costituito da tre quadrati unitari disposti a forma di L, come illustrato.)
 
-![[src_obm_2010_n2_f2__Q06.png]]
+![[src_obm_2010_n2_f2__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_ricorsione|Ricorsione]], [[method_invarianti|Invarianti]]
@@ -290,7 +294,7 @@ level: OBM Nível 2
 > 
 > (An L-tromino consists of three unit squares forming an L-shape, as illustrated.)
 
-![[src_obm_2010_n2_f2__Q06.png]]
+![[src_obm_2010_n2_f2__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_ricorsione|Ricorsione]], [[method_invarianti|Invarianti]]

@@ -5,6 +5,10 @@ competition: International Zhautykov Olympiad 2015 — Day 1
 family: izho
 year: '2015'
 level: Giorno 1
+description: >-
+  International Zhautykov Olympiad 2015 — Day 1: 3 quesiti (Giorno 1,
+  Kazakistan). Argomenti principali: Geometria piana, Combinatoria, Equazioni
+  funzionali / successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_izho_2015_d1"></div>
 

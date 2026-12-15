@@ -5,6 +5,10 @@ competition: Japan Junior Mathematical Olympiad 2020 — Honsen (Final)
 family: jjmo
 year: '2020'
 level: JJMO Honsen
+description: >-
+  Japan Junior Mathematical Olympiad 2020 — Honsen (Final): 5 quesiti (JJMO
+  Honsen, Giappone). Argomenti principali: Combinatoria, Algebra, Aritmetica /
+  Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo18hq_honsen"></div>
 
@@ -21,7 +25,7 @@ level: JJMO Honsen
 > 
 > Here $L$ is an L-shaped tromino (three unit cells) and $S$ is an S-shaped tetromino (four unit cells).
 
-![[src_jjmo18hq_honsen__Q01.png]]
+![[src_jjmo18hq_honsen__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_estremalita|Estremalità]], [[method_conteggio|Conteggio]], [[method_congruenze|Modular arithmetic / congruences]]
@@ -39,7 +43,7 @@ level: JJMO Honsen
 >
 > Qui $L$ è un tromino a forma di L (tre celle unitarie) e $S$ è un tetromino a forma di S (quattro celle unitarie).
 
-![[src_jjmo18hq_honsen__Q01.png]]
+![[src_jjmo18hq_honsen__q01.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]

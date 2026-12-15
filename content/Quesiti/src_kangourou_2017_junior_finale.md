@@ -5,6 +5,10 @@ competition: Kangourou 2017 Junior - Finale nazionale Cervia
 family: kangourou
 year: '2017'
 level: kangourou
+description: >-
+  Kangourou 2017 Junior - Finale nazionale Cervia: 6 quesiti (kangourou,
+  Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2017_junior_finale"></div>
 

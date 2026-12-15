@@ -5,6 +5,10 @@ competition: Gara a Squadre GSM (locale Genova) 2022
 family: archimede
 year: '2022'
 level: squadre
+description: >-
+  Gara a Squadre GSM (locale Genova) 2022: 21 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_gsm_2022_squadre"></div>
 

@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2013 — Nível 1 — Fase 2
 family: obm
 year: '2013'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2013 — Nível 1 — Fase 2: 9 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2013_n1_f2"></div>
 
@@ -36,7 +40,7 @@ level: OBM Nível 1
 >
 > (La figura mostra le sei caselle: solo la prima casella contiene $1$ e l'ultima casella contiene $5$, che sono visibili; le quattro caselle centrali sono oscurate. Uno dei due valori non oscurati scritti da Raquel era $7$.)
 
-![[src_obm_2013_n1_f2__Q01.png]]
+![[src_obm_2013_n1_f2__q01.png]]
 
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -54,7 +58,7 @@ level: OBM Nível 1
 > 
 > (The figure shows the six boxes with only the first box containing $1$ and the last box containing $5$ visible; the four middle boxes are blotted out. One of the two non-blotted values written by Raquel was $7$.)
 
-![[src_obm_2013_n1_f2__Q01.png]]
+![[src_obm_2013_n1_f2__q01.png]]
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -180,7 +184,7 @@ level: OBM Nível 1
 >
 > (La figura mostra una addizione verticale di due numeri di tre cifre, il cui risultato è un numero di tre o quattro cifre, con ogni cifra $0$–$7$ utilizzata esattamente una volta tra i due addendi.)
 
-![[src_obm_2013_n1_f2__Q04.png]]
+![[src_obm_2013_n1_f2__q04.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
@@ -198,7 +202,7 @@ level: OBM Nível 1
 > 
 > (The figure shows a vertical addition of two three-digit numbers whose sum is a three-digit or four-digit number, with each digit $0$–$7$ used exactly once across the two addends.)
 
-![[src_obm_2013_n1_f2__Q04.png]]
+![[src_obm_2013_n1_f2__q04.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]
@@ -334,7 +338,7 @@ level: OBM Nível 1
 >
 > b) Qual è la somma dei numeri che compaiono nella riga $2013$? Puoi esprimere la risposta usando le potenze.
 
-![[src_obm_2013_n1_f2__Q07.png]]
+![[src_obm_2013_n1_f2__q07.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]], [[topic_funzionali|Equazioni funzionali / successioni]]
@@ -357,7 +361,7 @@ level: OBM Nível 1
 > 
 > b) What is the sum of the numbers that appear in row $2013$? You may express your answer using powers.
 
-![[src_obm_2013_n1_f2__Q07.png]]
+![[src_obm_2013_n1_f2__q07.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]], [[topic_funzionali|Functional equations / sequences]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]]
@@ -390,7 +394,7 @@ level: OBM Nível 1
 
 > L'orafo Carlos possiede un cubo di legno con spigoli di lunghezza $10\,\text{cm}$. Da ciascun vertice del cubo grande taglia dei cubi di spigolo $2\,\text{cm}$ e incolla una sottile lamina d'oro su tutta la superficie del solido risultante, al prezzo di $8$ reais per centimetro quadrato. Senza sprechi, qual è il costo in reais di questa copertura?
 
-![[src_obm_2013_n1_f2__Q08.png]]
+![[src_obm_2013_n1_f2__q08.png]]
 
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -406,7 +410,7 @@ level: OBM Nível 1
 
 > The goldsmith Carlos has a wooden cube with edges of $10\,\text{cm}$. He cuts cubes of edge $2\,\text{cm}$ from each vertex of the large cube and glues a thin gold foil over the entire surface of the resulting solid, at a price of $8$ reais per square centimetre. Without waste, what is the cost in reais of this covering?
 
-![[src_obm_2013_n1_f2__Q08.png]]
+![[src_obm_2013_n1_f2__q08.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Using symmetry]]
@@ -445,7 +449,7 @@ level: OBM Nível 1
 >
 > b) Nella figura che segue, $BCFE$ è un rettangolo, il triangolo $ABC$ ha area $5\,\text{cm}^2$ e il triangolo $DEF$ ha area $4\,\text{cm}^2$. Calcola l'area del quadrilatero $AGDH$.
 
-![[src_obm_2013_n1_f2__Q09.png]]
+![[src_obm_2013_n1_f2__q09.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -465,7 +469,7 @@ level: OBM Nível 1
 > 
 > b) In the figure that follows, $BCFE$ is a rectangle, triangle $ABC$ has area $5\,\text{cm}^2$ and triangle $DEF$ has area $4\,\text{cm}^2$. Calculate the area of quadrilateral $AGDH$.
 
-![[src_obm_2013_n1_f2__Q09.png]]
+![[src_obm_2013_n1_f2__q09.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]

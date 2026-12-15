@@ -5,6 +5,9 @@ competition: Coppa Fermat 2009 - Gara a squadre
 family: archimede
 year: '2009'
 level: squadre
+description: >-
+  Coppa Fermat 2009 - Gara a squadre: 24 quesiti (Italia). Argomenti principali:
+  Combinatoria, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_gs_2009_squadre"></div>
 

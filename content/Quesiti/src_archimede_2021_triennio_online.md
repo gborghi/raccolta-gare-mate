@@ -5,6 +5,9 @@ competition: Giochi di Archimede 2021 - Gara Triennio (online)
 family: archimede
 year: '2021'
 level: triennio
+description: >-
+  Giochi di Archimede 2021 - Gara Triennio (online): 12 quesiti (triennio,
+  Italia). Argomenti principali: Combinatoria, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2021_triennio_online"></div>
 

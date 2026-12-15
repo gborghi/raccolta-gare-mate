@@ -5,6 +5,9 @@ competition: Coupe Animath Automne 2025
 family: coupe_animath
 year: '2025'
 level: Coupe Animath Automne
+description: >-
+  Coupe Animath Automne 2025: 15 quesiti (Francia). Argomenti principali:
+  Algebra, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_canimath_2025_automne"></div>
 
@@ -86,7 +89,7 @@ level: Coupe Animath Automne
 
 > Nella figura seguente ci sono cerchi $9$. Diciamo che due di questi cerchi sono collegati se sono uniti da un segmento che non passa per nessun altro cerchio. Eva colora ciascuna delle cerchie in verde o rosso. Una volta che tutti i cerchi sono colorati, vince un caramello per ogni coppia di due cerchi collegati di colori diversi. Determina il numero massimo di caramelle che Eva può ottenere in questo modo.
 
-![[src_canimath_2025_automne__Q02.png]]
+![[src_canimath_2025_automne__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_grafi|Teoria dei grafi]], [[method_colorazione|Colorazione / parita]], [[method_estremalita|Principio di estremalita]], [[method_casework|Analisi per casi]], [[method_conteggio|Conteggio combinatorio]]
@@ -101,7 +104,7 @@ level: Coupe Animath Automne
 
 > In the following figure there are $9$ circles. We say that two of these circles are connected if they are joined by a segment that passes through no other circle. Eva colors each of the circles either green or red. Once all the circles are colored, she wins one candy for each pair of two connected circles of different colors. Determine the maximal number of candies that Eva can obtain in this way.
 
-![[src_canimath_2025_automne__Q02.png]]
+![[src_canimath_2025_automne__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_grafi|Grafi]], [[method_colorazione|Colorazione]], [[method_estremalita|Estremalità]], [[method_casework|Casework]], [[method_conteggio|Combinatorial counting]]

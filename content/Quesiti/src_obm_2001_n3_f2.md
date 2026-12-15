@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2001 — Nível 3 — Fase 2
 family: obm
 year: '2001'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2001 — Nível 3 — Fase 2: 6 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2001_n3_f2"></div>
 
@@ -78,7 +82,7 @@ level: OBM Nível 3
 
 > Un rettangolo è diviso in 9 quadrati $A, B, C, D, E, F, G, H$ e $I$. Il quadrato $A$ ha lato di lunghezza $1$. Qual è la lunghezza del lato del quadrato $I$?
 
-![[src_obm_2001_n3_f2__Q02.png]]
+![[src_obm_2001_n3_f2__q02.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -94,7 +98,7 @@ level: OBM Nível 3
 
 > A rectangle is divided into 9 squares $A, B, C, D, E, F, G, H$ and $I$. Square $A$ has side length $1$. What is the side length of square $I$?
 
-![[src_obm_2001_n3_f2__Q02.png]]
+![[src_obm_2001_n3_f2__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -127,7 +131,7 @@ level: OBM Nível 3
 
 > Il trapezio $ABCD$ ha basi $AB \parallel CD$. Il lato $DA$ ha lunghezza $x$ e il lato $BC$ ha lunghezza $2x$. La somma degli angoli è $\angle DAB + \angle ABC = 120^\circ$. Determinare l'angolo $\angle DAB$.
 
-![[src_obm_2001_n3_f2__Q03.png]]
+![[src_obm_2001_n3_f2__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -143,7 +147,7 @@ level: OBM Nível 3
 
 > Trapezoid $ABCD$ has bases $AB \parallel CD$. Side $DA$ has length $x$ and side $BC$ has length $2x$. The sum of angles $\angle DAB + \angle ABC = 120^\circ$. Determine angle $\angle DAB$.
 
-![[src_obm_2001_n3_f2__Q03.png]]
+![[src_obm_2001_n3_f2__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]

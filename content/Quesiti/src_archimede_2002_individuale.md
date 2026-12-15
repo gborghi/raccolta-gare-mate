@@ -5,6 +5,10 @@ competition: Archimede 2002 - Gara Nazionale Individuale (Cesenatico)
 family: archimede
 year: '2002'
 level: nazionale
+description: >-
+  Archimede 2002 - Gara Nazionale Individuale (Cesenatico): 6 quesiti
+  (nazionale, Italia). Argomenti principali: Algebra, Aritmetica / Teoria dei
+  Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2002_individuale"></div>
 

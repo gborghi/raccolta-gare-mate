@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 2014 — Round 2
 family: bmo
 year: '2014'
 level: BMO Round 2
+description: >-
+  British Mathematical Olympiad 2014 — Round 2: 4 quesiti (BMO Round 2, Regno
+  Unito). Argomenti principali: Algebra, Geometria piana, Aritmetica / Teoria
+  dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo2_2014"></div>
 

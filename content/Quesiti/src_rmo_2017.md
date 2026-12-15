@@ -5,6 +5,9 @@ competition: Regional Mathematical Olympiad 2017
 family: rmo
 year: '2017'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2017: 6 quesiti (RMO, India). Argomenti
+  principali: Algebra, Geometria piana, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2017"></div>
 

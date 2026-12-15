@@ -5,6 +5,9 @@ competition: Kangourou Finale Junior 2024
 family: kangourou
 year: '2024'
 level: kangourou
+description: >-
+  Kangourou Finale Junior 2024: 6 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2024_junior_finale"></div>
 
@@ -48,7 +51,7 @@ level: kangourou
 
 *Due triangoli con due lati e un'altezza uguali sono congruenti*
 
-![[src_kangourou_2024_junior_finale__probJ2.png]]
+![[src_kangourou_2024_junior_finale__probj2.png]]
 
 ```tikz
 \begin{document}
@@ -82,7 +85,7 @@ level: kangourou
 
 *Two triangles with two equal sides and an equal height are congruent*
 
-![[src_kangourou_2024_junior_finale__probJ2.png]]
+![[src_kangourou_2024_junior_finale__probj2.png]]
 
 ```tikz
 \begin{document}
@@ -150,7 +153,7 @@ level: kangourou
 
 *Minimo valore di N(P) per un pentagono*
 
-![[src_kangourou_2024_junior_finale__probJ4.png]]
+![[src_kangourou_2024_junior_finale__probj4.png]]
 
 > Per un poligono (piano) $P$, non necessariamente convesso, indichiamo con $N(P)$ il numero di punti che sono intersezioni di diagonali e non sono vertici. Se $P$ è un quadrilatero, $N(P)$ può essere solo $1$ oppure $0$. Se $P$ è un pentagono, il massimo valore possibile per $N(P)$ è $5$ (ad esempio se $P$ è regolare); qual è invece il minimo valore possibile? (In un qualunque poligono, per diagonale si intende un segmento che congiunge due vertici non adiacenti.)
 
@@ -167,7 +170,7 @@ level: kangourou
 
 *Minimum value of N(P) for a pentagon*
 
-![[src_kangourou_2024_junior_finale__probJ4.png]]
+![[src_kangourou_2024_junior_finale__probj4.png]]
 
 > For a (planar) polygon $P$, not necessarily convex, let $N(P)$ denote the number of points that are intersections of diagonals and are not vertices. If $P$ is a quadrilateral, then $N(P)$ can only be $1$ or $0$. If $P$ is a pentagon, the maximum possible value of $N(P)$ is $5$ (for example, if $P$ is regular); what, however, is the minimum possible value? (In any polygon, a diagonal means a line segment joining two non-adjacent vertices.)
 

@@ -5,6 +5,9 @@ competition: Coupe Animath Printemps 2014
 family: coupe_animath
 year: '2014'
 level: Coupe Animath Printemps
+description: >-
+  Coupe Animath Printemps 2014: 7 quesiti (Francia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_canimath_2014_printemps"></div>
 
@@ -38,7 +41,7 @@ level: Coupe Animath Printemps
 > 
 > Sapendo che il piccolo quadrato ha lato $x$ e che i triangoli sono equilaterali, determinare la lunghezza laterale del grande quadrato.
 
-![[src_canimath_2014_printemps__Q01.png]]
+![[src_canimath_2014_printemps__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Tecniche trigonometriche]]
@@ -56,7 +59,7 @@ level: Coupe Animath Printemps
 > 
 > Knowing that the small square has side $x$ and that the triangles are equilateral, determine the side length of the large square.
 
-![[src_canimath_2014_printemps__Q01.png]]
+![[src_canimath_2014_printemps__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]

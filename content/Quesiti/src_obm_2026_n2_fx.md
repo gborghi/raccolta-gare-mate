@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2026 — Nível 2 — Fase x
 family: obm
 year: '2026'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2026 — Nível 2 — Fase x: 6 quesiti (OBM
+  Nível 2). Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2026_n2_fx"></div>
 
@@ -50,7 +54,7 @@ level: OBM Nível 2
 
 *Isole, ciascuna delle quali appartiene esattamente a due percorsi; scambio dei percorsi per collegarle; numero di cicli e mesi minimi.*
 
-![[src_obm_2026_n2_fx__Q01.png]]
+![[src_obm_2026_n2_fx__q01.png]]
 
 > Maria possiede $n$ isole. Alcune coppie di isole distinte sono collegate da rotte marittime, lungo le quali le navi navigano in entrambe le direzioni. Ogni isola appartiene esattamente a due rotte e non esistono due rotte tra la stessa coppia di isole.
 >
@@ -83,7 +87,7 @@ level: OBM Nível 2
 
 *Islands with each island on exactly two routes; swapping routes to connect them; number of cycles and minimum months.*
 
-![[src_obm_2026_n2_fx__Q01.png]]
+![[src_obm_2026_n2_fx__q01.png]]
 
 > Maria owns $n$ islands. Some pairs of distinct islands are joined by sea routes, on which ships sail in both directions. Each island belongs to exactly two routes and there are no two routes between the same pair of islands.
 >
@@ -381,7 +385,7 @@ level: OBM Nível 2
 
 *Tavola 100 × 100 con 50 celle diagonali numerate; numero massimo di celle aggiuntive compilate senza numeri distinti adiacenti.*
 
-![[src_obm_2026_n2_fx__Q06.png]]
+![[src_obm_2026_n2_fx__q06.png]]
 
 > Su una tavola $100\times100$, 50 caselle sono già numerate come mostrato nella figura.
 >
@@ -403,7 +407,7 @@ level: OBM Nível 2
 
 *100 × 100 board with 50 numbered diagonal cells; maximum number of extra cells filled with no adjacent distinct numbers.*
 
-![[src_obm_2026_n2_fx__Q06.png]]
+![[src_obm_2026_n2_fx__q06.png]]
 
 > On a $100\times100$ board, 50 cells are already numbered as shown in the figure.
 >

@@ -4,6 +4,9 @@ tipo: method
 concept_id: method_induzione
 tags:
   - graph/method
+description: >-
+  Metodo: Induzione. 35 quesiti risolti con questo metodo. Raccolta Gare di
+  Matematica.
 ---
 <img class="section-decor" src="../static/decor/method_induzione.webp" alt="" loading="lazy">
 

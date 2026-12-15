@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2021 — Honsen (Final)
 family: jmo
 year: '2021'
 level: JMO Honsen
+description: >-
+  Japan Mathematical Olympiad 2021 — Honsen (Final): 5 quesiti (JMO Honsen,
+  Giappone). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo31hq_honsen"></div>
 

@@ -5,6 +5,10 @@ competition: Finale Nazionale Campionati Internazionali di Giochi Matematici 200
 family: bocconi
 year: '2007'
 level: Finale Nazionale Campionati Internazionali di Giochi Matematici
+description: >-
+  Finale Nazionale Campionati Internazionali di Giochi Matematici 2007: 18
+  quesiti (Italia). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_finalenaz_2007"></div>
 
@@ -53,7 +57,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 > DA 1 A 2007
 > Scrivete i numeri 2; 2002; 2003; 2004; 2005 e 2006 nelle caselle della figura in modo che ogni numero scritto in un rettangolo sia la somma dei due numeri con i quali è direttamente collegato.
 
-![[src_bocconi_finalenaz_2007__Q02.png]]
+![[src_bocconi_finalenaz_2007__q02.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_backward|Backward]], [[method_casework|Casework]]
@@ -71,7 +75,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 > DA 1 A 2007
 > Write the numbers 2; 2002; 2003; 2004; 2005 and 2006 in the boxes in the figure so that each number written in a rectangle is the sum of the two numbers it is directly connected to.
 
-![[src_bocconi_finalenaz_2007__Q02.png]]
+![[src_bocconi_finalenaz_2007__q02.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_algebra|Algebra]]
@@ -200,7 +204,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 > - i numeri di ogni riga siano sistemati in ordine crescente da sinistra a destra;
 > - i numeri della colonna di sinistra siano sistemati in ordine crescente dall'alto verso il basso.
 
-![[src_bocconi_finalenaz_2007__Q06.png]]
+![[src_bocconi_finalenaz_2007__q06.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]]
@@ -220,7 +224,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 > - The numbers in each row should be arranged in ascending order from left to right;
 > - The numbers in the left-hand column should be arranged in ascending order from top to bottom.
 
-![[src_bocconi_finalenaz_2007__Q06.png]]
+![[src_bocconi_finalenaz_2007__q06.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -420,7 +424,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 > - un numero dello schema è dunque individuato da due «coordinate»: il numero della riga e quello della colonna in cui si trova. Ad esempio, 15 ha «coordinate» (10;9).
 > Trovate nello schema le coordinate dell'anno 2007.
 
-![[src_bocconi_finalenaz_2007__Q12.png]]
+![[src_bocconi_finalenaz_2007__q12.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_ricorsione|Ricorsione]]
@@ -443,7 +447,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 > - Thus, a number in the grid is identified by two "coordinates": the row number and the column number in which it is located. For example, 15 has the "coordinates" (10;9).
 > In the diagram, you will find the coordinates for the year 2007.
 
-![[src_bocconi_finalenaz_2007__Q12.png]]
+![[src_bocconi_finalenaz_2007__q12.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]
@@ -534,7 +538,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 > Padre Nando possiede un terreno triangolare i cui lati misurano 65 m, 70 m e 75 m. Decide di dividere il terreno tra i suoi due figli, tracciando una perpendicolare al lato di 70 m, in modo che le due parti del terreno così ottenute abbiano la stessa area.
 > Quale è il quadrato della lunghezza del segmento AB?
 
-![[src_bocconi_finalenaz_2007__Q15.png]]
+![[src_bocconi_finalenaz_2007__q15.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -552,7 +556,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 > Father Nando's Land
 > Father Nando owns a triangular plot of land whose sides measure 65 m, 70 m, and 75 m. He decides to divide the plot between his two sons by drawing a perpendicular to the 70 m side, so that the two resulting parts of the plot have the same area. What is the square of the length of segment AB?
 
-![[src_bocconi_finalenaz_2007__Q15.png]]
+![[src_bocconi_finalenaz_2007__q15.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
@@ -573,7 +577,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 > La figura rappresenta due «ventagli» (con quattro stecche) che si sovrappongono come in figura. Considerate ora la stessa situazione, ma con due ventagli di 2007 stecche.
 > Quanti sono i triangoli che ora potreste «leggere» in figura?
 
-![[src_bocconi_finalenaz_2007__Q16.png]]
+![[src_bocconi_finalenaz_2007__q16.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_ricorsione|Ricorsione]], [[method_casi_conteggio|Conteggio per casi]]
@@ -591,7 +595,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 > The Fans
 > The figure shows two "fans" (with four ribs) that overlap as in the figure. Now consider the same situation, but with two fans having 2007 ribs. How many triangles can you now "read" in the figure?
 
-![[src_bocconi_finalenaz_2007__Q16.png]]
+![[src_bocconi_finalenaz_2007__q16.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_geometria_piana|Plane geometry]]
@@ -613,7 +617,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 > Nel display della mia «modesta» calcolatrice, ci sono solo 4 «matrici» (e quindi possono comparire solo numeri di 4 cifre). Quanti di questi numeri, che non comincino con 0, presentano la proprietà di essere simmetrici rispetto a un punto dello schermo (centro di simmetria)?
 > Nota: La cifra 1 compare sempre a destra della «matrice». Nella simmetria, si prendono in considerazione ovviamente solo i cristalli illuminati.
 
-![[src_bocconi_finalenaz_2007__Q17.png]]
+![[src_bocconi_finalenaz_2007__q17.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Simmetria]]
@@ -631,7 +635,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 > Modest but Symmetrical
 > In the display of a liquid-crystal calculator, each digit from 0 to 9 appears thanks to the illumination of certain crystals within a predetermined "matrix" of 7 liquid crystals, as can be seen in the figure. The "matrices" in the diagram are spaced at regular intervals. In the display of my "modest" calculator, there are only 4 "matrices" (and therefore only 4-digit numbers can appear). How many of these numbers, which do not start with 0, have the property of being symmetric with respect to a point on the screen (the center of symmetry)? Note: The digit 1 always appears to the right of the "matrix". In symmetry, obviously only the illuminated crystals are taken into account.
 
-![[src_bocconi_finalenaz_2007__Q17.png]]
+![[src_bocconi_finalenaz_2007__q17.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_logica|Logic, games, strategies]]
 **Metodo:** [[method_casework|Case analysis]], [[method_simmetria|Using symmetry]]

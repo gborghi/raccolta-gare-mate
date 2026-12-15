@@ -5,6 +5,9 @@ competition: Kangourou 2009 squadre semifinale
 family: kangourou
 year: '2009'
 level: squadre
+description: >-
+  Kangourou 2009 squadre semifinale: 15 quesiti (Italia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2009_squadre_semifinale"></div>
 

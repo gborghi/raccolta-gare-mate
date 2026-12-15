@@ -5,6 +5,9 @@ competition: XXIV Olimpiade Italiana Cesenatico 2008
 family: archimede
 year: '2008'
 level: nazionale
+description: >-
+  XXIV Olimpiade Italiana Cesenatico 2008: 6 quesiti (nazionale). Argomenti
+  principali: Geometria piana, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2008"></div>
 

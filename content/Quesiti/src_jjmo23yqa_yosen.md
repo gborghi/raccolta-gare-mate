@@ -5,6 +5,10 @@ competition: Japan Junior Mathematical Olympiad 2025 — Yosen (Preliminary)
 family: jjmo
 year: '2025'
 level: JJMO Yosen
+description: >-
+  Japan Junior Mathematical Olympiad 2025 — Yosen (Preliminary): 12 quesiti
+  (JJMO Yosen, Giappone). Argomenti principali: Combinatoria, Aritmetica /
+  Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo23yqa_yosen"></div>
 
@@ -52,7 +56,7 @@ level: JJMO Yosen
 
 > As shown in the figure, there are 6 lines and 8 points (marked with $\bullet$). Assign a distinct positive integer to each point (not necessarily consecutive). Count the number of ways to do this such that, for each of the 6 lines, the sum of the integers at the 3 points lying on that line equals $10$. Assignments that differ by a rotation or reflection of the figure are counted as different.
 
-![[src_jjmo23yqa_yosen__Q02.png]]
+![[src_jjmo23yqa_yosen__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_doppio_conteggio|Double counting]]
@@ -69,7 +73,7 @@ level: JJMO Yosen
 
 > Come mostrato nella figura, ci sono 6 rette e 8 punti (contrassegnati con $\bullet$). Assegna un numero intero positivo distinto a ciascun punto (non necessariamente consecutivi). Conta il numero di modi per farlo tali che, per ciascuna delle 6 rette, la somma dei numeri interi associati ai 3 punti che giacciono su quella retta sia uguale a $10$. Le assegnazioni che differiscono per una rotazione o una riflessione della figura sono considerate diverse.
 
-![[src_jjmo23yqa_yosen__Q02.png]]
+![[src_jjmo23yqa_yosen__q02.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
@@ -88,7 +92,7 @@ level: JJMO Yosen
 
 > Triangle $ABC$ has $AC = 5$. Point $D$ lies on side $BC$ (excluding the endpoints) with $CD = 4$. Let $E$ be the second intersection of line $AD$ with the circumcircle of triangle $ABC$ (i.e., the intersection other than $A$). Let $F$ be the intersection of the line through $D$ parallel to $BE$ with side $AB$. Given $DE = 3$ and $DF = 2$, find the length of segment $BD$. (Here $XY$ denotes the length of segment $XY$.)
 
-![[src_jjmo23yqa_yosen__Q03.png]]
+![[src_jjmo23yqa_yosen__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -105,7 +109,7 @@ level: JJMO Yosen
 
 > Il triangolo $ABC$ ha $AC = 5$. Il punto $D$ giace sul lato $BC$ (escludendo gli estremi) con $CD = 4$. Sia $E$ il secondo punto d'intersezione della retta $AD$ con la circonferenza circoscritta al triangolo $ABC$ (ossia l'intersezione diversa da $A$). Sia $F$ l'intersezione della retta passante per $D$ e parallela a $BE$ con il lato $AB$. Dati $DE = 3$ e $DF = 2$, determinare la lunghezza del segmento $BD$. (Qui $XY$ denota la lunghezza del segmento $XY$.)
 
-![[src_jjmo23yqa_yosen__Q03.png]]
+![[src_jjmo23yqa_yosen__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -123,7 +127,7 @@ level: JJMO Yosen
 
 > Consider a figure composed of $48$ equilateral triangles of side length $1$, arranged as shown (forming a larger regular hexagonal shape). Count the number of ways to tile this figure with non-overlapping regular hexagons of side length $1$ (each composed of 6 unit triangles), so that every unit triangle is covered by exactly one hexagon. Tilings that differ by a rotation or reflection of the entire figure are counted as different.
 
-![[src_jjmo23yqa_yosen__Q04.png]]
+![[src_jjmo23yqa_yosen__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -140,7 +144,7 @@ level: JJMO Yosen
 
 > Si consideri una figura composta da $48$ triangoli equilateri di lato $1$, disposti come mostrato (formando una forma esagonale regolare più grande). Si conti il numero di modi per rivestire questa figura con esagoni regolari non sovrapposti di lato $1$ (ciascuno composto da 6 triangoli unitari), in modo che ogni triangolo unitario sia coperto da esattamente un esagono. I rivestimenti che differiscono per una rotazione o una riflessione dell'intera figura sono considerati diversi.
 
-![[src_jjmo23yqa_yosen__Q04.png]]
+![[src_jjmo23yqa_yosen__q04.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]

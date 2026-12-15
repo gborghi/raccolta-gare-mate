@@ -5,6 +5,10 @@ competition: Japan IMO Selection Camp 2018 — Selection Camp
 family: jcamp
 year: '2018'
 level: CAMP Selection Camp
+description: >-
+  Japan IMO Selection Camp 2018 — Selection Camp: 12 quesiti (CAMP Selection
+  Camp, Giappone). Argomenti principali: Combinatoria, Aritmetica / Teoria dei
+  Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_selection_camp_2018"></div>
 

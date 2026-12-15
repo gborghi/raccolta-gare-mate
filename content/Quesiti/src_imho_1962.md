@@ -5,6 +5,9 @@ competition: IMO 1962 (IV International Olympiad)
 family: imo
 year: '1962'
 level: IMO
+description: >-
+  IMO 1962 (IV International Olympiad): 7 quesiti (Italia). Argomenti
+  principali: Geometria piana, Geometria solida, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1962"></div>
 

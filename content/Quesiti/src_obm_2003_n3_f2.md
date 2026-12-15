@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2003 — Nível 3 — Fase 2
 family: obm
 year: '2003'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2003 — Nível 3 — Fase 2: 6 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2003_n3_f2"></div>
 

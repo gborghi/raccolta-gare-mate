@@ -5,6 +5,10 @@ competition: Gara a Squadre Cesenatico 2004 - Finale Nazionale
 family: archimede
 year: '2004'
 level: squadre
+description: >-
+  Gara a Squadre Cesenatico 2004 - Finale Nazionale: 24 quesiti (squadre,
+  Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2004_squadre"></div>
 

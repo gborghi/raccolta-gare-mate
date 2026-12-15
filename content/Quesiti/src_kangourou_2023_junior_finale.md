@@ -5,6 +5,10 @@ competition: Kangourou 2023 Junior — Finale (risposta aperta)
 family: kangourou
 year: '2023'
 level: kangourou
+description: >-
+  Kangourou 2023 Junior — Finale (risposta aperta): 6 quesiti (kangourou,
+  Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2023_junior_finale"></div>
 
@@ -81,7 +85,7 @@ level: kangourou
 
 *max mentitori*
 
-![[src_kangourou_2023_junior_finale__probJ3.png]]
+![[src_kangourou_2023_junior_finale__probj3.png]]
 
 > Un'isola è ripartita in 15 regioni come indicato nella figura. In ogni regione vive uno e un solo abitante che o dice sempre la verità o mente sempre. Ogni abitante afferma: "Tra i miei vicini c'è almeno una persona che mente sempre". Quanti possono essere al massimo gli abitanti che mentono sempre? (Due abitanti si intendono vicini quando le loro regioni condividono un segmento del loro bordo, non necessariamente un intero lato di una delle due.) (vedi figura)
 
@@ -98,7 +102,7 @@ level: kangourou
 
 *How many inhabitants who always lie can there be, at most?*
 
-![[src_kangourou_2023_junior_finale__probJ3.png]]
+![[src_kangourou_2023_junior_finale__probj3.png]]
 
 > An island is divided into 15 regions as indicated in the picture. In each region there lives one and only one inhabitant, who either always tells the truth or always lies. Each inhabitant states: "Among my neighbours there is at least one person who always lies." How many inhabitants who always lie can there be, at most? (Two inhabitants are regarded as neighbours when their regions share a segment of their border, not necessarily a whole side of one of the two.) (see the picture)
 
@@ -117,7 +121,7 @@ level: kangourou
 
 *lunghezza traiettoria di P*
 
-![[src_kangourou_2023_junior_finale__probJ4.png]]
+![[src_kangourou_2023_junior_finale__probj4.png]]
 
 ```tikz
 \begin{document}
@@ -143,7 +147,7 @@ level: kangourou
 
 *Give a qualitative drawing of the path of the point P that can make clear how it was determined, and calculate its length.*
 
-![[src_kangourou_2023_junior_finale__probJ4.png]]
+![[src_kangourou_2023_junior_finale__probj4.png]]
 
 > Look at the picture. The segment $AK$ is 5 long, the side of the square $ABCD$ is 1 long and the point $P$ is the midpoint of the side $AB$. We rotate the square with pivot at the vertex $B$ until the vertex $C$ comes to fall (for the first time) on the segment $AK$; starting from this position of the square, we now carry out the same operation with pivot at $C$, and so on, until the side $AB$ comes to lie again (for the first time after the first rotation) in the segment $AK$. Give a qualitative drawing of the path of the point $P$ that can make clear how it was determined, and calculate its length. (see the picture)
 

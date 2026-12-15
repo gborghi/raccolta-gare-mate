@@ -5,6 +5,10 @@ competition: Kangourou 2018 Benjamin - Gara 15 marzo
 family: kangourou
 year: '2018'
 level: kangourou
+description: >-
+  Kangourou 2018 Benjamin - Gara 15 marzo: 30 quesiti (kangourou, Italia).
+  Argomenti principali: Logica, giochi, strategie, Aritmetica / Teoria dei
+  Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2018_benjamin_marzo"></div>
 

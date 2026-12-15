@@ -5,6 +5,9 @@ competition: Kangourou 2013 marzo Benjamin
 family: kangourou
 year: '2013'
 level: kangourou
+description: >-
+  Kangourou 2013 marzo Benjamin: 30 quesiti (kangourou, Italia). Argomenti
+  principali: Combinatoria, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2013_benjamin"></div>
 

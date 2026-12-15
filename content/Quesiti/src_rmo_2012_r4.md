@@ -5,6 +5,10 @@ competition: Regional Mathematical Olympiad 2012 — Region 4
 family: rmo
 year: '2012'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2012 — Region 4: 5 quesiti (RMO, India).
+  Argomenti principali: Geometria piana, Algebra, Aritmetica / Teoria dei
+  Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2012_r4"></div>
 
@@ -19,7 +23,7 @@ level: RMO
 
 > Let $ABCD$ be a unit square. Draw a quadrant of a circle with $A$ as centre and $B$, $D$ as end points of the arc. Similarly, draw a quadrant of a circle with $B$ as centre and $A$, $C$ as end points of the arc. Inscribe a circle $\Gamma$ touching the arc $AC$ externally, the arc $BD$ internally and also touching the side $AD$. Find the radius of the circle $\Gamma$.
 
-![[src_rmo_2012_r4__Q01.png]]
+![[src_rmo_2012_r4__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -36,7 +40,7 @@ level: RMO
 
 > Sia $ABCD$ un quadrato unitario. Traccia un quadrante di cerchio con centro in $A$ e con $B$, $D$ come estremi dell'arco. Analogamente, traccia un quadrante di cerchio con centro in $B$ e con $A$, $C$ come estremi dell'arco. Inscrivi un cerchio $\Gamma$ che tocchi esternamente l'arco $AC$, internamente l'arco $BD$ e tocchi anche il lato $AD$. Determinare il raggio del cerchio $\Gamma$.
 
-![[src_rmo_2012_r4__Q01.png]]
+![[src_rmo_2012_r4__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -115,7 +119,7 @@ level: RMO
 
 > Let $ABC$ be a triangle. Let $E$ be a point on the segment $BC$ such that $BE = 2EC$. Let $F$ be the mid-point of $AC$. Let $BF$ intersect $AE$ in $Q$. Determine $BQ/QF$.
 
-![[src_rmo_2012_r4__Q05.png]]
+![[src_rmo_2012_r4__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -132,7 +136,7 @@ level: RMO
 
 > Sia $ABC$ un triangolo. Sia $E$ un punto sul segmento $BC$ tale che $BE = 2EC$. Sia $F$ il punto medio di $AC$. Sia $BF$ a intersecare $AE$ in $Q$. Determinare $BQ/QF$.
 
-![[src_rmo_2012_r4__Q05.png]]
+![[src_rmo_2012_r4__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]

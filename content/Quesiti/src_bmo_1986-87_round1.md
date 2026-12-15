@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 1986-87 — Round 1
 family: bmo
 year: '1986'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 1986-87 — Round 1: 7 quesiti (BMO Round 1, Regno
+  Unito). Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_1986-87_round1"></div>
 

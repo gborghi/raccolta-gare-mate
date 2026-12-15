@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2016 — Nível 2 — Fase 1
 family: obm
 year: '2016'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2016 — Nível 2 — Fase 1: 25 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2016_n2_f1"></div>
 
@@ -21,7 +25,7 @@ level: OBM Nível 2
 >
 > (A) $11$ \\quad (B) $20$ \\quad (C) $25$ \\quad (D) $28$ \\quad (E) $33$
 
-![[src_obm_2016_n2_f1__Q01.png]]
+![[src_obm_2016_n2_f1__q01.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_solida|Geometria solida]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_casework|Casework]]
@@ -41,7 +45,7 @@ level: OBM Nível 2
 >
 > (A) $11$ \\quad (B) $20$ \\quad (C) $25$ \\quad (D) $28$ \\quad (E) $33$
 
-![[src_obm_2016_n2_f1__Q01.png]]
+![[src_obm_2016_n2_f1__q01.png]]
 
 
 
@@ -187,7 +191,7 @@ level: OBM Nível 2
 >
 > (A) somente O \\quad (B) somente B \\quad (C) somente M \\quad (D) somente O ou M \\quad (E) qualquer uma
 
-![[src_obm_2016_n2_f1__Q04.png]]
+![[src_obm_2016_n2_f1__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]]
@@ -207,7 +211,7 @@ level: OBM Nível 2
 >
 > (A) soltanto O \\quad (B) soltanto B \\quad (C) soltanto M \\quad (D) soltanto O o M \\quad (E) una qualunque
 
-![[src_obm_2016_n2_f1__Q04.png]]
+![[src_obm_2016_n2_f1__q04.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
@@ -588,7 +592,7 @@ level: OBM Nível 2
 >
 > (A) $2$ \\quad (B) $2{,}5$ \\quad (C) $3$ \\quad (D) $4$ \\quad (E) $5$
 
-![[src_obm_2016_n2_f1__Q11.png]]
+![[src_obm_2016_n2_f1__q11.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -608,7 +612,7 @@ level: OBM Nível 2
 >
 > (A) $2$ \\quad (B) $2{,}5$ \\quad (C) $3$ \\quad (D) $4$ \\quad (E) $5$
 
-![[src_obm_2016_n2_f1__Q11.png]]
+![[src_obm_2016_n2_f1__q11.png]]
 
 
 
@@ -1032,7 +1036,7 @@ level: OBM Nível 2
 >
 > (A) $1$ \\quad (B) $\sqrt{3}$ \\quad (C) $\dfrac{1}{2}$ \\quad (D) $\dfrac{\sqrt{3}}{2}$ \\quad (E) $\dfrac{\sqrt{3}}{3}$
 
-![[src_obm_2016_n2_f1__Q19.png]]
+![[src_obm_2016_n2_f1__q19.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -1052,7 +1056,7 @@ level: OBM Nível 2
 >
 > (A) $1$ \\quad (B) $\sqrt{3}$ \\quad (C) $\dfrac{1}{2}$ \\quad (D) $\dfrac{\sqrt{3}}{2}$ \\quad (E) $\dfrac{\sqrt{3}}{3}$
 
-![[src_obm_2016_n2_f1__Q19.png]]
+![[src_obm_2016_n2_f1__q19.png]]
 
 
 
@@ -1198,7 +1202,7 @@ level: OBM Nível 2
 >
 > (A) $12$ \\quad (B) $18$ \\quad (C) $22$ \\quad (D) $28$ \\quad (E) $36$
 
-![[src_obm_2016_n2_f1__Q22.png]]
+![[src_obm_2016_n2_f1__q22.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casi_conteggio|Casi e conteggio]], [[method_conteggio|Conteggio]]
@@ -1218,7 +1222,7 @@ level: OBM Nível 2
 >
 > (A) $12$ \\quad (B) $18$ \\quad (C) $22$ \\quad (D) $28$ \\quad (E) $36$
 
-![[src_obm_2016_n2_f1__Q22.png]]
+![[src_obm_2016_n2_f1__q22.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]

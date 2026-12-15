@@ -5,6 +5,9 @@ competition: Regional Mathematical Olympiad 2000
 family: rmo
 year: '2000'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2000: 7 quesiti (RMO, India). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2000"></div>
 
@@ -19,7 +22,7 @@ level: RMO
 
 > Let $AC$ be a line segment in the plane and $B$ a point between $A$ and $C$. Construct isosceles triangles $PAB$ and $QBC$ on one side of the segment $AC$ such that $\angle APB = \angle BQC = 120^\circ$, and an isosceles triangle $RAC$ on the other side of $AC$ such that $\angle ARC = 120^\circ$. Show that $PQR$ is an equilateral triangle.
 
-![[src_rmo_2000__Q01.png]]
+![[src_rmo_2000__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -35,7 +38,7 @@ level: RMO
 
 > Sia $AC$ un segmento del piano e $B$ un punto fra $A$ e $C$. Si costruiscano i triangoli isosceli $PAB$ e $QBC$ da una parte del segmento $AC$ in modo che $\angle APB = \angle BQC = 120^\circ$, e un triangolo isoscele $RAC$ dall'altra parte di $AC$ in modo che $\angle ARC = 120^\circ$. Dimostrare che $PQR$ è un triangolo equilatero.
 
-![[src_rmo_2000__Q01.png]]
+![[src_rmo_2000__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -156,7 +159,7 @@ level: RMO
 
 > The internal bisector of angle $A$ in a triangle $ABC$ with $AC > AB$, meets the circumcircle $\Gamma$ of the triangle in $D$. Join $D$ to the centre $O$ of the circle $\Gamma$ and suppose $DO$ meets $AC$ in $E$, possibly when extended. Show that $BE$ is perpendicular to $AD$, show that $AO$ is parallel to $BD$.
 
-![[src_rmo_2000__Q05.png]]
+![[src_rmo_2000__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -172,7 +175,7 @@ level: RMO
 
 > La bisettrice interna dell'angolo $A$ in un triangolo $ABC$ con $AC > AB$ incontra la circonferenza circoscritta $\Gamma$ del triangolo in $D$. Si congiunga $D$ con il centro $O$ della circonferenza $\Gamma$ e si supponga che $DO$ incontri $AC$ in $E$, eventualmente prolungata. Dimostrare che $BE$ è perpendicolare a $AD$, e dimostrare che $AO$ è parallela a $BD$.
 
-![[src_rmo_2000__Q05.png]]
+![[src_rmo_2000__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]

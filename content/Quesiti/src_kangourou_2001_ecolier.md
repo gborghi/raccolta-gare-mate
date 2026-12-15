@@ -5,6 +5,9 @@ competition: Kangourou 2001 - Ecolier (15 marzo)
 family: kangourou
 year: '2001'
 level: kangourou
+description: >-
+  Kangourou 2001 - Ecolier (15 marzo): 24 quesiti (kangourou, Italia). Argomenti
+  principali: Combinatoria, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2001_ecolier"></div>
 

@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 2022-23 — Round 1
 family: bmo
 year: '2022'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 2022-23 — Round 1: 6 quesiti (BMO Round 1, Regno
+  Unito). Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_2022-23_round1"></div>
 

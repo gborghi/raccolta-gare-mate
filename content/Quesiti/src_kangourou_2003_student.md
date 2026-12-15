@@ -5,6 +5,9 @@ competition: Kangourou 2003 Student (20 marzo)
 family: kangourou
 year: '2003'
 level: kangourou
+description: >-
+  Kangourou 2003 Student (20 marzo): 30 quesiti (kangourou, Italia). Argomenti
+  principali: Algebra, Geometria piana, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2003_student"></div>
 

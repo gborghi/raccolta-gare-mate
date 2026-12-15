@@ -5,6 +5,10 @@ competition: Kangourou 2022 Cadet finale individuale
 family: kangourou
 year: '2022'
 level: kangourou
+description: >-
+  Kangourou 2022 Cadet finale individuale: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2022_cadet_finale"></div>
 
@@ -17,7 +21,7 @@ level: kangourou
 
 *Misura dell'angolo evidenziato con tre quadrati accostati*
 
-![[src_kangourou_2022_cadet_finale__probC1.png]]
+![[src_kangourou_2022_cadet_finale__probc1.png]]
 
 ```tikz
 \begin{document}
@@ -51,7 +55,7 @@ level: kangourou
 
 *How many degrees does the highlighted angle measure?*
 
-![[src_kangourou_2022_cadet_finale__probC1.png]]
+![[src_kangourou_2022_cadet_finale__probc1.png]]
 
 > In the picture three squares appear placed side by side. How many degrees does the highlighted angle measure? (see the picture)
 

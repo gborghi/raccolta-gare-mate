@@ -5,6 +5,10 @@ competition: Kangourou 2006 Student finale (maggio)
 family: kangourou
 year: '2006'
 level: kangourou
+description: >-
+  Kangourou 2006 Student finale (maggio): 6 quesiti (kangourou, Italia).
+  Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2006_student_maggio"></div>
 
@@ -81,7 +85,7 @@ level: kangourou
 
 *Differenza diagonali piu lunghe e piu corte nel 9-gono*
 
-![[src_kangourou_2006_student_maggio__probS3.png]]
+![[src_kangourou_2006_student_maggio__probs3.png]]
 
 > Considera, in un poligono regolare di 9 lati, la lunghezza delle diagonali più lunghe e quella delle diagonali più corte. Se il lato del poligono misura 1 centimetro, quanto vale la differenza di queste due lunghezze?
 
@@ -98,7 +102,7 @@ level: kangourou
 
 *Difference between the longer and shorter diagonals in the nonagon*
 
-![[src_kangourou_2006_student_maggio__probS3.png]]
+![[src_kangourou_2006_student_maggio__probs3.png]]
 
 > In a regular nonagon, consider the lengths of the longest diagonals and of the shortest diagonals. If the side of the polygon measures 1 centimeter, what is the difference between these two lengths?
 
@@ -193,7 +197,7 @@ level: kangourou
 
 *Azzeramento numeri su rete triangolare con mosse rombo*
 
-![[src_kangourou_2006_student_maggio__probS6.png]]
+![[src_kangourou_2006_student_maggio__probs6.png]]
 
 > Un triangolo equilatero di lato $n$ ($n$ intero maggiore di 1) è suddiviso in $n^2$ «piccoli» triangoli equilateri utilizzando segmenti paralleli ai lati, come suggerito dalla figura. A tutti i punti della rete (vertici dei triangoli) che viene così realizzata è inizialmente associato il numero 0, tranne ai quattro punti marcati con $\bullet$, cui è associato il numero 1. Vogliamo fare in modo che a tutti i suddetti punti, compresi questi ultimi quattro, finisca per essere associato il numero 0 dopo aver eseguito un numero finito di mosse, ciascuna esclusivamente del tipo seguente: sommare 1 o $-1$ simultaneamente a ciascuno dei numeri nei quattro vertici di un qualunque rombo che sia formato dall'unione di due degli $n^2$ triangoli equilateri «piccoli». Per quali valori di $n$ è possibile realizzare il progetto (e con quale strategia)? (vedi figura)
 
@@ -210,7 +214,7 @@ level: kangourou
 
 *Resetting numbers on a triangular grid with diamond moves*
 
-![[src_kangourou_2006_student_maggio__probS6.png]]
+![[src_kangourou_2006_student_maggio__probs6.png]]
 
 > An equilateral triangle with side $n$ ($n$ is an integer greater than 1) is divided into $n^2$ "small" equilateral triangles using line segments parallel to the sides, as suggested by the figure. Initially, the number 0 is associated with all points of the grid (the vertices of the triangles) thus formed, except for the four points marked with $\bullet$, to which the number 1 is associated. We want to ensure that all the aforementioned points, including these last four, end up associated with the number 0 after performing a finite number of moves, each move being exclusively of the following type: add 1 or $-1$ simultaneously to each of the numbers at the four vertices of any rhombus formed by joining two of the $n^2$ "small" equilateral triangles. For which values of $n$ is it possible to carry out the plan (and by what strategy)? (see figure)
 

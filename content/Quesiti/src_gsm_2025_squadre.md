@@ -5,6 +5,10 @@ competition: Gara a Squadre Miste GSM (locale Genova) 2025
 family: archimede
 year: '2025'
 level: squadre
+description: >-
+  Gara a Squadre Miste GSM (locale Genova) 2025: 21 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Probabilita e
+  statistica, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_gsm_2025_squadre"></div>
 

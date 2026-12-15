@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 1984 — Round 3
 family: pol
 year: '1984'
 level: Olimpiade Polacca Round 3
+description: >-
+  Olimpiade Matematica Polacca 1984 — Round 3: 6 quesiti (Olimpiade Polacca
+  Round 3, Polonia). Argomenti principali: Combinatoria, Algebra,
+  Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_1984_r3"></div>
 

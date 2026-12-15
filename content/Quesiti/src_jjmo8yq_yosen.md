@@ -5,6 +5,10 @@ competition: Japan Junior Mathematical Olympiad 2010 — Yosen (Preliminary)
 family: jjmo
 year: '2010'
 level: JJMO Yosen
+description: >-
+  Japan Junior Mathematical Olympiad 2010 — Yosen (Preliminary): 12 quesiti
+  (JJMO Yosen, Giappone). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo8yq_yosen"></div>
 
@@ -81,7 +85,7 @@ level: JJMO Yosen
 
 > There is a square $ABCD$ with side length $3$. Let $P$ be the point dividing $AB$ in the ratio $2:1$. Let $Q, R$ be the points dividing $CD$ in the ratios $1:2$ and $2:1$ respectively. Let $S, T$ be the points dividing $DA$ in the ratios $1:2$ and $2:1$ respectively. Let $U$ be the intersection of line $PR$ and line $QT$, and let $V$ be the intersection of line $SU$ and line $BC$. Find the length of segment $BV$.
 
-![[src_jjmo8yq_yosen__Q03.png]]
+![[src_jjmo8yq_yosen__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -97,7 +101,7 @@ level: JJMO Yosen
 
 > C'è un quadrato $ABCD$ con lato di lunghezza $3$. Sia $P$ il punto che divide $AB$ nel rapporto $2:1$. Siano $Q, R$ i punti che dividono $CD$ nei rapporti $1:2$ e $2:1$ rispettivamente. Siano $S, T$ i punti che dividono $DA$ nei rapporti $1:2$ e $2:1$ rispettivamente. Sia $U$ l'intersezione della retta $PR$ con la retta $QT$, e sia $V$ l'intersezione della retta $SU$ con la retta $BC$. Determinare la lunghezza del segmento $BV$.
 
-![[src_jjmo8yq_yosen__Q03.png]]
+![[src_jjmo8yq_yosen__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -208,7 +212,7 @@ level: JJMO Yosen
 
 > There is a regular heptagon $ABCDEFG$ with side length $1$. The points $P, Q, R, S$ lie on segments $AB, BC, CD, EF$ respectively, and satisfy $BP = CQ = DR = FS = \frac{1}{3}$. Let $T$ be the intersection of segment $PR$ and segment $QS$. Find the measure of $\angle PTS$. (Here $XY$ denotes the length of segment $XY$.)
 
-![[src_jjmo8yq_yosen__Q07.png]]
+![[src_jjmo8yq_yosen__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -224,7 +228,7 @@ level: JJMO Yosen
 
 > Esiste un eptagono regolare $ABCDEFG$ con lato di lunghezza $1$. I punti $P, Q, R, S$ giacciono rispettivamente sui segmenti $AB, BC, CD, EF$ e soddisfano $BP = CQ = DR = FS = \frac{1}{3}$. Sia $T$ l'intersezione del segmento $PR$ e del segmento $QS$. Determinare la misura di $\angle PTS$. (Qui $XY$ denota la lunghezza del segmento $XY$.)
 
-![[src_jjmo8yq_yosen__Q07.png]]
+![[src_jjmo8yq_yosen__q07.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
@@ -248,7 +252,7 @@ level: JJMO Yosen
 > \end{itemize}
 > How many possible results of the filling are there? (Note: a number may be written two or more times in the right grid, and some numbers need not be written at all.)
 
-![[src_jjmo8yq_yosen__Q08.png]]
+![[src_jjmo8yq_yosen__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]], [[topic_insiemi_funzioni|Sets and functions]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -268,7 +272,7 @@ level: JJMO Yosen
 > \end{itemize}
 > Quanti risultati possibili ci sono per il riempimento? (Nota: un numero può essere scritto due o più volte nella griglia di destra, e alcuni numeri non devono essere scritti affatto.)
 
-![[src_jjmo8yq_yosen__Q08.png]]
+![[src_jjmo8yq_yosen__q08.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]], [[topic_insiemi_funzioni|Insiemi e funzioni]]

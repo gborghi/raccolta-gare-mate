@@ -5,6 +5,9 @@ competition: Kangourou 2011 squadre semifinale turno A
 family: kangourou
 year: '2011'
 level: squadre
+description: >-
+  Kangourou 2011 squadre semifinale turno A: 15 quesiti (Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2011_squadre_semifinale"></div>
 

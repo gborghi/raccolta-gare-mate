@@ -5,6 +5,9 @@ competition: IMO 1985 (XXVI International Mathematical Olympiad)
 family: imo
 year: '1985'
 level: IMO
+description: >-
+  IMO 1985 (XXVI International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1985"></div>
 

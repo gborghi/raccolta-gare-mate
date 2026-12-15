@@ -5,6 +5,10 @@ competition: Kangourou 2011 Finale Ecolier (Mirabilandia)
 family: kangourou
 year: '2011'
 level: kangourou
+description: >-
+  Kangourou 2011 Finale Ecolier (Mirabilandia): 6 quesiti (kangourou, Italia).
+  Argomenti principali: Logica, giochi, strategie, Aritmetica / Teoria dei
+  Numeri, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2011_ecolier_finale"></div>
 

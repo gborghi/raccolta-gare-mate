@@ -5,6 +5,10 @@ competition: Concours Général des Lycées 1994 — Matematica
 family: concours_generale
 year: '1994'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 1994 — Matematica: 5 quesiti (Francia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Equazioni funzionali /
+  successioni, Geometria analitica.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_1994"></div>
 

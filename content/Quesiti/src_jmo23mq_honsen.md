@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2013 — Honsen (Final)
 family: jmo
 year: '2013'
 level: JMO Honsen
+description: >-
+  Japan Mathematical Olympiad 2013 — Honsen (Final): 5 quesiti (JMO Honsen,
+  Giappone). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo23mq_honsen"></div>
 

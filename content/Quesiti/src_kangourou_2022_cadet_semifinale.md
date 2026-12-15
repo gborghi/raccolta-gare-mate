@@ -5,6 +5,10 @@ competition: Kangourou 2022 Cadet semifinale individuale
 family: kangourou
 year: '2022'
 level: kangourou
+description: >-
+  Kangourou 2022 Cadet semifinale individuale: 18 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2022_cadet_semifinale"></div>
 

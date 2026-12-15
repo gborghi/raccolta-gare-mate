@@ -5,6 +5,10 @@ competition: 'HMMT February 2026 — Team Round (gara a squadre, a dimostrazione
 family: hmmt
 year: '2026'
 level: HMMT February Team Round
+description: >-
+  HMMT February 2026 — Team Round (gara a squadre, a dimostrazione): 10 quesiti
+  (HMMT February Team Round, Stati Uniti). Argomenti principali: Combinatoria,
+  Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_hmmt_2026_feb_team"></div>
 

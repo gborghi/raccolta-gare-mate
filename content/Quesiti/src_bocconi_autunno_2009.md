@@ -5,6 +5,9 @@ competition: Giochi d'Autunno 2009
 family: bocconi
 year: '2009'
 level: Giochi d'Autunno
+description: >-
+  Giochi d'Autunno 2009: 18 quesiti (Italia). Argomenti principali: Aritmetica /
+  Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_autunno_2009"></div>
 
@@ -81,7 +84,7 @@ level: Giochi d'Autunno
 
 > I 12 fiammiferi della figura formano 5 quadrati (quello grande e quattro piccoli). Trovate un modo di spostare 2 di questi fiammiferi così da formare adesso 7 quadrati. (Disegnate la nuova figura nel foglio risposte).
 
-![[src_bocconi_autunno_2009__Q03.png]]
+![[src_bocconi_autunno_2009__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]]
@@ -98,7 +101,7 @@ level: Giochi d'Autunno
 
 > The 12 matchsticks in the figure form 5 squares (the large one and four small ones). Find a way to move 2 of these matchsticks so that 7 squares are formed now. (Draw the new figure on the answer sheet.)
 
-![[src_bocconi_autunno_2009__Q03.png]]
+![[src_bocconi_autunno_2009__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -182,7 +185,7 @@ level: Giochi d'Autunno
 > $$- \; - \; - \; = $$
 > $$2 \; 0 \; 1 \; 0$$
 
-![[src_bocconi_autunno_2009__Q06.png]]
+![[src_bocconi_autunno_2009__q06.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]]
@@ -202,7 +205,7 @@ level: Giochi d'Autunno
 > $$- \; - \; - \; = $$
 > $$2 \; 0 \; 1 \; 0$$
 
-![[src_bocconi_autunno_2009__Q06.png]]
+![[src_bocconi_autunno_2009__q06.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -220,7 +223,7 @@ level: Giochi d'Autunno
 
 > Quanti quadrati riuscite a vedere in figura?
 
-![[src_bocconi_autunno_2009__Q07.png]]
+![[src_bocconi_autunno_2009__q07.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casi_conteggio|Conteggio per casi]]
@@ -237,7 +240,7 @@ level: Giochi d'Autunno
 
 > How many squares can you see in the figure?
 
-![[src_bocconi_autunno_2009__Q07.png]]
+![[src_bocconi_autunno_2009__q07.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_geometria_piana|Plane geometry]]
@@ -322,7 +325,7 @@ level: Giochi d'Autunno
 > Scrivete il risultato dell'espressione indicata sotto forma di frazione irriducibile (non più semplificabile).
 > $$1 + \cfrac{1}{1 + \cfrac{1}{1 + \cfrac{1}{1 + \cfrac{1}{1 + \frac{1}{4}}}}}$$
 
-![[src_bocconi_autunno_2009__Q10.png]]
+![[src_bocconi_autunno_2009__q10.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_backward|Backward]], [[method_ricorsione|Ricorsione]]
@@ -340,7 +343,7 @@ level: Giochi d'Autunno
 > Write the result of the given expression as an irreducible fraction (one that cannot be simplified further).
 > $$1 + \cfrac{1}{1 + \cfrac{1}{1 + \cfrac{1}{1 + \cfrac{1}{1 + \frac{1}{4}}}}}$$
 
-![[src_bocconi_autunno_2009__Q10.png]]
+![[src_bocconi_autunno_2009__q10.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_backward|Working backwards]], [[method_ricorsione|Recursion]]
@@ -358,7 +361,7 @@ level: Giochi d'Autunno
 
 > Dividete la figura in due parti sovrapponibili (eventualmente mediante qualche rotazione e qualche ribaltamento).
 
-![[src_bocconi_autunno_2009__Q11.png]]
+![[src_bocconi_autunno_2009__q11.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -375,7 +378,7 @@ level: Giochi d'Autunno
 
 > Divide the figure into two congruent parts (possibly by means of some rotations and some reflections).
 
-![[src_bocconi_autunno_2009__Q11.png]]
+![[src_bocconi_autunno_2009__q11.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -486,7 +489,7 @@ level: Giochi d'Autunno
 
 > Abbiamo cominciato a scrivere i numeri interi (a partire da 0, 1, 2, ecc.) a spirale, come potete vedere in figura. Potete anche vedere che, rispetto agli assi indicati, il numero 25 ad esempio ha coordinate (3;2). Nello stesso sistema di riferimento, quali saranno le coordinate del numero 2010?
 
-![[src_bocconi_autunno_2009__Q15.png]]
+![[src_bocconi_autunno_2009__q15.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_ricorsione|Ricorsione]]
@@ -503,7 +506,7 @@ level: Giochi d'Autunno
 
 > We have started writing the whole numbers (beginning with 0, 1, 2, etc.) in a spiral, as you can see in the figure. You can also see that, relative to the indicated axes, the number 25, for example, has coordinates (3;2). In the same reference system, what will the coordinates of the number 2010 be?
 
-![[src_bocconi_autunno_2009__Q15.png]]
+![[src_bocconi_autunno_2009__q15.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_geometria_analitica|Coordinate geometry]]
 **Metodo:** [[method_ricorsione|Recursion]]
@@ -557,7 +560,7 @@ level: Giochi d'Autunno
 
 > In un cartone quadrato di lato $x + 1$, è stato intagliato un quadrato di lato $x$ (come potete vedere in figura). Nel pezzo di cartone rimasto, si traccia un quarto di circonferenza con centro nel punto A. Quanto vale al massimo $x$ perché la costruzione sia possibile (l'intero quarto di circonferenza sta nel pezzo di cartone rimasto)? Si può sostituire $1{,}414$ a $\sqrt{2}$.
 
-![[src_bocconi_autunno_2009__Q17.png]]
+![[src_bocconi_autunno_2009__q17.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_estremalita|Estremalità]]
@@ -574,7 +577,7 @@ level: Giochi d'Autunno
 
 > In a square piece of cardboard with side $x + 1$, a square with side $x$ has been cut out (as you can see in the figure). In the remaining piece of cardboard, a quarter of a circle is drawn with center at point A. What is the maximum value of $x$ for the construction to be possible (the entire quarter of a circle lies within the remaining piece of cardboard)? $1{,}414$ can be substituted for $\sqrt{2}$.
 
-![[src_bocconi_autunno_2009__Q17.png]]
+![[src_bocconi_autunno_2009__q17.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_coordinate|Coordinate method]], [[method_estremalita|Extremal principle]]

@@ -5,6 +5,9 @@ competition: Kangourou 2022 Koala — Gioco Koala
 family: kangourou
 year: '2022'
 level: kangourou
+description: >-
+  Kangourou 2022 Koala — Gioco Koala: 24 quesiti (kangourou, Italia). Argomenti
+  principali: Geometria piana, Logica, giochi, strategie, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2022_koala"></div>
 

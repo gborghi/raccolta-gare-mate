@@ -5,6 +5,10 @@ competition: Kangourou Categoria Ecolier 2024
 family: kangourou
 year: '2024'
 level: kangourou
+description: >-
+  Kangourou Categoria Ecolier 2024: 24 quesiti (kangourou, Italia). Argomenti
+  principali: Logica, giochi, strategie, Aritmetica / Teoria dei Numeri,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2024_ecolier"></div>
 

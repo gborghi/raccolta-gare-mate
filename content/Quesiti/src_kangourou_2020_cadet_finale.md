@@ -5,6 +5,10 @@ competition: Kangourou 2020 Finale nazionale Cadet
 family: kangourou
 year: '2020'
 level: kangourou
+description: >-
+  Kangourou 2020 Finale nazionale Cadet: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  analitica.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2020_cadet_finale"></div>
 
@@ -17,7 +21,7 @@ level: kangourou
 
 *Area della regione delimitata da quattro archi uguali*
 
-![[src_kangourou_2020_cadet_finale__probC1.png]]
+![[src_kangourou_2020_cadet_finale__probc1.png]]
 
 > I quattro archi che delimitano la regione ombreggiata hanno tutti la stessa lunghezza, uguale alla lunghezza dei due archi tratteggiati. Questa lunghezza è un quarto della lunghezza di una circonferenza di raggio 1 cm. Quanti centimetri quadrati misura l'area della regione ombreggiata? (vedi figura)
 
@@ -34,7 +38,7 @@ level: kangourou
 
 *Area of the region bounded by four equal arcs*
 
-![[src_kangourou_2020_cadet_finale__probC1.png]]
+![[src_kangourou_2020_cadet_finale__probc1.png]]
 
 > The four arcs that bound the shaded region are all of the same length, which is equal to the length of the two dashed arcs. This length is one quarter of the circumference of a circle with a radius of 1 cm. How many square centimetres is the area of the shaded region? (see figure)
 
@@ -160,7 +164,7 @@ level: kangourou
 
 *Piu poligoni convessi che contengono p o che non lo contengono*
 
-![[src_kangourou_2020_cadet_finale__probC5.png]]
+![[src_kangourou_2020_cadet_finale__probc5.png]]
 
 ```tikz
 \begin{document}
@@ -189,7 +193,7 @@ level: kangourou
 
 *More convex polygons that contain p or that do not contain p*
 
-![[src_kangourou_2020_cadet_finale__probC5.png]]
+![[src_kangourou_2020_cadet_finale__probc5.png]]
 
 ```tikz
 \begin{document}

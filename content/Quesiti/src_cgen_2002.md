@@ -5,6 +5,10 @@ competition: Concours Général des Lycées 2002 — Matematica
 family: concours_generale
 year: '2002'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 2002 — Matematica: 4 quesiti (Francia). Argomenti
+  principali: Geometria analitica, Geometria piana, Aritmetica / Teoria dei
+  Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_2002"></div>
 

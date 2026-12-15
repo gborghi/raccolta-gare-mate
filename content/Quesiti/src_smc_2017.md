@@ -5,6 +5,9 @@ competition: Senior Mathematical Challenge 2017
 family: smc
 year: '2017'
 level: Senior Mathematical Challenge
+description: >-
+  Senior Mathematical Challenge 2017: 25 quesiti (Regno Unito). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_smc_2017"></div>
 
@@ -251,7 +254,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $5$
 > - **(E)** $6$
 
-![[src_smc_2017__Q06.png]]
+![[src_smc_2017__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_grafi|Grafi]]
@@ -276,7 +279,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $5$
 > - **(E)** $6$
 
-![[src_smc_2017__Q06.png]]
+![[src_smc_2017__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_grafi|Grafi]]
@@ -393,7 +396,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $13$
 > - **(E)** $12$
 
-![[src_smc_2017__Q09.png]]
+![[src_smc_2017__q09.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -418,7 +421,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $13$
 > - **(E)** $12$
 
-![[src_smc_2017__Q09.png]]
+![[src_smc_2017__q09.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
@@ -447,7 +450,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $\sqrt{3} : 1$
 > - **(E)** $\sqrt{2} : 1$
 
-![[src_smc_2017__Q10.png]]
+![[src_smc_2017__q10.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]]
@@ -474,7 +477,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $\sqrt{3} : 1$
 > - **(E)** $\sqrt{2} : 1$
 
-![[src_smc_2017__Q10.png]]
+![[src_smc_2017__q10.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
@@ -557,7 +560,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $24$
 > - **(E)** $27$
 
-![[src_smc_2017__Q12.png]]
+![[src_smc_2017__q12.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -582,7 +585,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $24$
 > - **(E)** $27$
 
-![[src_smc_2017__Q12.png]]
+![[src_smc_2017__q12.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -668,7 +671,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $115$
 > - **(E)** $120$
 
-![[src_smc_2017__Q14.png]]
+![[src_smc_2017__q14.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -692,7 +695,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $115$
 > - **(E)** $120$
 
-![[src_smc_2017__Q14.png]]
+![[src_smc_2017__q14.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -717,7 +720,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $8$
 > - **(E)** $9$
 
-![[src_smc_2017__Q15.png]]
+![[src_smc_2017__q15.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]]
@@ -742,7 +745,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $8$
 > - **(E)** $9$
 
-![[src_smc_2017__Q15.png]]
+![[src_smc_2017__q15.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
@@ -769,7 +772,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $154$
 > - **(E)** $160$
 
-![[src_smc_2017__Q16.png]]
+![[src_smc_2017__q16.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Pattern recognition]]
@@ -793,7 +796,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $154$
 > - **(E)** $160$
 
-![[src_smc_2017__Q16.png]]
+![[src_smc_2017__q16.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -917,7 +920,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $\dfrac{5\sqrt{6}}{5}$
 > - **(E)** $2$
 
-![[src_smc_2017__Q19.png]]
+![[src_smc_2017__q19.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -942,7 +945,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $\dfrac{5\sqrt{6}}{5}$
 > - **(E)** $2$
 
-![[src_smc_2017__Q19.png]]
+![[src_smc_2017__q19.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -968,7 +971,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $(\sqrt{2} - \tfrac{1}{2})\pi$
 > - **(E)** $2\pi$
 
-![[src_smc_2017__Q20.png]]
+![[src_smc_2017__q20.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate method]], [[method_simmetria|Using symmetry]]
@@ -993,7 +996,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $(\sqrt{2} - \tfrac{1}{2})\pi$
 > - **(E)** $2\pi$
 
-![[src_smc_2017__Q20.png]]
+![[src_smc_2017__q20.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -1063,7 +1066,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $\sqrt{2}$
 > - **(E)** $\dfrac{\sqrt{6}}{2}$
 
-![[src_smc_2017__Q22.png]]
+![[src_smc_2017__q22.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Using symmetry]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]
@@ -1088,7 +1091,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $\sqrt{2}$
 > - **(E)** $\dfrac{\sqrt{6}}{2}$
 
-![[src_smc_2017__Q22.png]]
+![[src_smc_2017__q22.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -1210,7 +1213,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $\dfrac{1 - \sin 40^\circ}{1 + \sin 40^\circ}$
 > - **(E)** $\dfrac{1}{9}$
 
-![[src_smc_2017__Q25.png]]
+![[src_smc_2017__q25.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Using symmetry]]
@@ -1235,7 +1238,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $\dfrac{1 - \sin 40^\circ}{1 + \sin 40^\circ}$
 > - **(E)** $\dfrac{1}{9}$
 
-![[src_smc_2017__Q25.png]]
+![[src_smc_2017__q25.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]

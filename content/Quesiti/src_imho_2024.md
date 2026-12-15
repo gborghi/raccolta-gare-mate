@@ -5,6 +5,10 @@ competition: IMO 2024 (LXV International Mathematical Olympiad)
 family: imo
 year: '2024'
 level: IMO
+description: >-
+  IMO 2024 (LXV International Mathematical Olympiad): 2 quesiti (Italia).
+  Argomenti principali: Algebra, Combinatoria, Equazioni funzionali /
+  successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_2024"></div>
 

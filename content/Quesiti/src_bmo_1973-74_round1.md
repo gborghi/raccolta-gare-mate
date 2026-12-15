@@ -5,6 +5,9 @@ competition: British Mathematical Olympiad 1973-74 — Round 1
 family: bmo
 year: '1973'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 1973-74 — Round 1: 10 quesiti (BMO Round 1,
+  Regno Unito). Argomenti principali: Algebra, Combinatoria, Geometria solida.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_1973-74_round1"></div>
 
@@ -19,7 +22,7 @@ level: BMO Round 1
 
 > The curves $A$, $B$ and $C$ are related in such a way that $B$ "bisects" the area between $A$ and $C$, that is, the area of the region $V$ is equal to the area of the region $W$ at all points of the curve $B$. Find the equation of curve $C$ given that the equation of curve $A$ is $y = \frac{x}{x_0}$ and that the equation of curve $B$ is $y = \frac{x}{x_0^2}$.
 
-![[src_bmo_1973-74_round1__Q01.png]]
+![[src_bmo_1973-74_round1__q01.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -33,7 +36,7 @@ level: BMO Round 1
 
 *L'equazione della curva $C$ se $B$ biseca l'area fra $A$ e $C$*
 
-![[src_bmo_1973-74_round1__Q01.png]]
+![[src_bmo_1973-74_round1__q01.png]]
 
 > Le curve $A$, $B$ e $C$ sono legate in modo che $B$ «biseca» l'area fra $A$ e $C$, cioè l'area della regione $V$ è uguale all'area della regione $W$ in tutti i punti della curva $B$. Trovare l'equazione della curva $C$ sapendo che l'equazione della curva $A$ è $y = \frac{x}{x_0}$ e che l'equazione della curva $B$ è $y = \frac{x}{x_0^2}$.
 

@@ -5,6 +5,9 @@ competition: Indian National Mathematical Olympiad 2008
 family: inmo
 year: '2008'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 2008: 6 quesiti (INMO). Argomenti
+  principali: Algebra, Geometria piana, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_2008"></div>
 

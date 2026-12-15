@@ -5,6 +5,9 @@ competition: IMO 2017 papers
 family: imo
 year: '2017'
 level: IMO
+description: >-
+  IMO 2017 papers: 6 quesiti (Italia). Argomenti principali: Aritmetica / Teoria
+  dei Numeri, Equazioni funzionali / successioni, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_2017"></div>
 

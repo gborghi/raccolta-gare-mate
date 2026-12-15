@@ -5,6 +5,10 @@ competition: Gara a Squadre Roma Tor Vergata 2018 - Qualificazione
 family: archimede
 year: '2018'
 level: squadre
+description: >-
+  Gara a Squadre Roma Tor Vergata 2018 - Qualificazione: 20 quesiti (squadre,
+  Italia). Argomenti principali: Geometria piana, Aritmetica / Teoria dei
+  Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_squadre_2018_roma"></div>
 

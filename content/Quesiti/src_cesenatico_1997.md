@@ -5,6 +5,10 @@ competition: Gara Nazionale Cesenatico 1997
 family: archimede
 year: '1997'
 level: nazionale
+description: >-
+  Gara Nazionale Cesenatico 1997: 6 quesiti (nazionale, Italia). Argomenti
+  principali: Combinatoria, Logica, giochi, strategie, Aritmetica / Teoria dei
+  Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_1997"></div>
 

@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2021 — Nível 2 — Fase x
 family: obm
 year: '2021'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2021 — Nível 2 — Fase x: 6 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria
+  piana, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2021_n2_fx"></div>
 
@@ -200,7 +204,7 @@ level: OBM Nível 2
 >
 > Determinare il rapporto $\dfrac{a}{c}$.
 
-![[src_obm_2021_n2_fx__Q04.png]]
+![[src_obm_2021_n2_fx__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -218,7 +222,7 @@ level: OBM Nível 2
 > 
 > Determine the ratio $\dfrac{a}{c}$.
 
-![[src_obm_2021_n2_fx__Q04.png]]
+![[src_obm_2021_n2_fx__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]

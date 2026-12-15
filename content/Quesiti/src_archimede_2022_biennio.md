@@ -5,6 +5,10 @@ competition: Giochi di Archimede 2022 - Gara Biennio
 family: archimede
 year: '2022'
 level: biennio
+description: >-
+  Giochi di Archimede 2022 - Gara Biennio: 16 quesiti (biennio, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2022_biennio"></div>
 

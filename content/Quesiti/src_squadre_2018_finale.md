@@ -5,6 +5,10 @@ competition: Gara a Squadre 2018 - Finale Nazionale
 family: archimede
 year: '2018'
 level: squadre
+description: >-
+  Gara a Squadre 2018 - Finale Nazionale: 21 quesiti (squadre, Italia).
+  Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_squadre_2018_finale"></div>
 

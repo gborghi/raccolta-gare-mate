@@ -5,6 +5,10 @@ competition: IMO 1967 (IX International Mathematical Olympiad)
 family: imo
 year: '1967'
 level: IMO
+description: >-
+  IMO 1967 (IX International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1967"></div>
 

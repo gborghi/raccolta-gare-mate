@@ -5,6 +5,10 @@ competition: Giochi di Archimede 2014 - Biennio (Testo 1)
 family: archimede
 year: '2014'
 level: biennio
+description: >-
+  Giochi di Archimede 2014 - Biennio (Testo 1): 16 quesiti (biennio, Italia).
+  Argomenti principali: Geometria piana, Aritmetica / Teoria dei Numeri,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2014_biennio"></div>
 

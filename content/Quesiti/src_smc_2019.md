@@ -5,6 +5,9 @@ competition: Senior Mathematical Challenge 2019
 family: smc
 year: '2019'
 level: Senior Mathematical Challenge
+description: >-
+  Senior Mathematical Challenge 2019: 25 quesiti (Regno Unito). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_smc_2019"></div>
 
@@ -200,7 +203,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 4
 > - **(E)** 5
 
-![[src_smc_2019__Q05.png]]
+![[src_smc_2019__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_grafi|Grafi]], [[method_colorazione|Colorazione]]
@@ -225,7 +228,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 4
 > - **(E)** 5
 
-![[src_smc_2019__Q05.png]]
+![[src_smc_2019__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_grafi|Grafi]], [[method_colorazione|Colorazione]]
@@ -251,7 +254,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 20
 > - **(E)** 25
 
-![[src_smc_2019__Q06.png]]
+![[src_smc_2019__q06.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]]
@@ -276,7 +279,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 20
 > - **(E)** 25
 
-![[src_smc_2019__Q06.png]]
+![[src_smc_2019__q06.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]]
@@ -397,7 +400,7 @@ level: Senior Mathematical Challenge
 > - **(D)** D
 > - **(E)** E
 
-![[src_smc_2019__Q09.png]]
+![[src_smc_2019__q09.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_casework|Casework]]
@@ -422,7 +425,7 @@ level: Senior Mathematical Challenge
 > - **(D)** D
 > - **(E)** E
 
-![[src_smc_2019__Q09.png]]
+![[src_smc_2019__q09.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_casework|Casework]]
@@ -539,7 +542,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $3\sqrt{3}$
 > - **(E)** $\frac{8\sqrt{3}}{3}$
 
-![[src_smc_2019__Q12.png]]
+![[src_smc_2019__q12.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -564,7 +567,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $3\sqrt{3}$
 > - **(E)** $\frac{8\sqrt{3}}{3}$
 
-![[src_smc_2019__Q12.png]]
+![[src_smc_2019__q12.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -828,7 +831,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 70
 > - **(E)** 75
 
-![[src_smc_2019__Q18.png]]
+![[src_smc_2019__q18.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Using symmetry]]
@@ -851,7 +854,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 70
 > - **(E)** 75
 
-![[src_smc_2019__Q18.png]]
+![[src_smc_2019__q18.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
@@ -876,7 +879,7 @@ level: Senior Mathematical Challenge
 > - **(D)** D
 > - **(E)** E
 
-![[src_smc_2019__Q19.png]]
+![[src_smc_2019__q19.png]]
 
 **Topic:** [[topic_insiemi_funzioni|Insiemi e funzioni]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Using symmetry]]
@@ -899,7 +902,7 @@ level: Senior Mathematical Challenge
 > - **(D)** D
 > - **(E)** E
 
-![[src_smc_2019__Q19.png]]
+![[src_smc_2019__q19.png]]
 
 
 **Topic:** [[topic_insiemi_funzioni|Insiemi e funzioni]], [[topic_trigonometria|Trigonometria]]
@@ -926,7 +929,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $40^\circ$
 > - **(E)** $45^\circ$
 
-![[src_smc_2019__Q20.png]]
+![[src_smc_2019__q20.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Using symmetry]]
@@ -951,7 +954,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $40^\circ$
 > - **(E)** $45^\circ$
 
-![[src_smc_2019__Q20.png]]
+![[src_smc_2019__q20.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -978,7 +981,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 8
 > - **(E)** 10
 
-![[src_smc_2019__Q21.png]]
+![[src_smc_2019__q21.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_coordinate|Coordinate method]]
@@ -1003,7 +1006,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 8
 > - **(E)** 10
 
-![[src_smc_2019__Q21.png]]
+![[src_smc_2019__q21.png]]
 
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_algebra|Algebra]]
@@ -1078,7 +1081,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $6\sqrt{2}$
 > - **(E)** $8$
 
-![[src_smc_2019__Q23.png]]
+![[src_smc_2019__q23.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Using symmetry]]
@@ -1103,7 +1106,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $6\sqrt{2}$
 > - **(E)** $8$
 
-![[src_smc_2019__Q23.png]]
+![[src_smc_2019__q23.png]]
 
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_geometria_piana|Geometria piana]]
@@ -1177,7 +1180,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $6\sqrt{2} - 8$
 > - **(E)** $\frac{\sqrt{5}}{5}$
 
-![[src_smc_2019__Q25.png]]
+![[src_smc_2019__q25.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -1202,7 +1205,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $6\sqrt{2} - 8$
 > - **(E)** $\frac{\sqrt{5}}{5}$
 
-![[src_smc_2019__Q25.png]]
+![[src_smc_2019__q25.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_coordinate|Coordinate]]

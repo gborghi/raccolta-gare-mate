@@ -5,6 +5,10 @@ competition: Indian National Mathematical Olympiad 2026
 family: inmo
 year: '2026'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 2026: 6 quesiti (INMO). Argomenti
+  principali: Equazioni funzionali / successioni, Aritmetica / Teoria dei
+  Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_2026"></div>
 

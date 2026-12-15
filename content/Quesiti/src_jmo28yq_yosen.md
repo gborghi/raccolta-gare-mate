@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2018 — Yosen (Preliminary)
 family: jmo
 year: '2018'
 level: JMO Yosen
+description: >-
+  Japan Mathematical Olympiad 2018 — Yosen (Preliminary): 12 quesiti (JMO Yosen,
+  Giappone). Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo28yq_yosen"></div>
 
@@ -85,7 +89,7 @@ level: JMO Yosen
 
 > In quadrilateral $ABCD$, $\angle A = \angle B = 90^\circ$, $\angle C = 45^\circ$, $AC = 19$, $BD = 15$. Find its area. Here $XY$ denotes the length of segment $XY$.
 
-![[src_jmo28yq_yosen__Q03.png]]
+![[src_jmo28yq_yosen__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -102,7 +106,7 @@ level: JMO Yosen
 
 > Nel quadrilatero $ABCD$, $\angle A = \angle B = 90^\circ$, $\angle C = 45^\circ$, $AC = 19$, $BD = 15$. Trovare la sua area. Qui $XY$ indica la lunghezza del segmento $XY$.
 
-![[src_jmo28yq_yosen__Q03.png]]
+![[src_jmo28yq_yosen__q03.png]]
 
 **Argomento:** [[topic_geometria_piana|Geometria piana]]
 
@@ -155,7 +159,7 @@ level: JMO Yosen
 
 > Eleven Othello stones are placed in a row as in arrangement (a). The following operation is performed some number of times: choose two stones of the same visible color that are not adjacent and such that all stones strictly between them show the other color; then flip all the stones between them simultaneously. How many distinct sequences of operations lead from arrangement (a) to arrangement (b)? Arrangement (a) is $\bullet\circ\bullet\circ\bullet\circ\bullet\circ\bullet\circ\bullet$ (alternating, starting and ending with black). Arrangement (b) is all eleven stones black: $\bullet\bullet\bullet\bullet\bullet\bullet\bullet\bullet\bullet\bullet\bullet$. Each Othello stone is black ($\bullet$) on one face and white ($\circ$) on the other.
 
-![[src_jmo28yq_yosen__Q05.png]]
+![[src_jmo28yq_yosen__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_invarianti|Invarianti]], [[method_casework|Casework]], [[method_ricorsione|Ricorsione]]
@@ -172,7 +176,7 @@ level: JMO Yosen
 
 > Undici pedine di Othello sono in fila come nella disposizione (a). Si esegue un certo numero di volte l'operazione seguente: si scelgono due pedine dello stesso colore visibile, non adiacenti, tali che tutte le pedine strettamente fra esse mostrino l'altro colore; poi si ribaltano contemporaneamente tutte le pedine fra esse. Quante successioni distinte di operazioni portano dalla disposizione (a) alla disposizione (b)? La disposizione (a) è $\bullet\circ\bullet\circ\bullet\circ\bullet\circ\bullet\circ\bullet$ (alternata, che inizia e finisce con il nero). La disposizione (b) è tutte e undici le pedine nere: $\bullet\bullet\bullet\bullet\bullet\bullet\bullet\bullet\bullet\bullet\bullet$. Ogni pedina di Othello è nera ($\bullet$) su una faccia e bianca ($\circ$) sull'altra.
 
-![[src_jmo28yq_yosen__Q05.png]]
+![[src_jmo28yq_yosen__q05.png]]
 
 **Argomento:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_invarianti|Invarianti / monovarianti]], [[method_casework|Analisi per casi]], [[method_ricorsione|Ricorsione]]

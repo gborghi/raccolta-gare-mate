@@ -5,6 +5,10 @@ competition: Gara a Squadre Cesenatico 2013 - Finale Nazionale
 family: archimede
 year: '2013'
 level: nazionale
+description: >-
+  Gara a Squadre Cesenatico 2013 - Finale Nazionale: 24 quesiti (nazionale,
+  Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2013_finale"></div>
 

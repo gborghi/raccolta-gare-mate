@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2003 — Nível 1 — Fase 1
 family: obm
 year: '2003'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2003 — Nível 1 — Fase 1: 20 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2003_n1_f1"></div>
 
@@ -38,7 +42,7 @@ level: OBM Nível 1
 >
 > (A) 48 (B) 49 (C) 52 (D) 53 (E) 56
 
-![[src_obm_2003_n1_f1__Q01.png]]
+![[src_obm_2003_n1_f1__q01.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei numeri]], [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_casework|Analisi per casi]]
@@ -61,7 +65,7 @@ level: OBM Nível 1
 > 
 > (A) 48 \quad (B) 49 \quad (C) 52 \quad (D) 53 \quad (E) 56
 
-![[src_obm_2003_n1_f1__Q01.png]]
+![[src_obm_2003_n1_f1__q01.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_casework|Casework]]
@@ -279,7 +283,7 @@ $$\begin{array}{|c|c|c|}
 >
 > (A) 20 \quad (B) 22 \quad (C) 23 \quad (D) 25 \quad (E) 27
 
-![[src_obm_2003_n1_f1__Q04.png]]
+![[src_obm_2003_n1_f1__q04.png]]
 
 **Risposta:** E
 
@@ -309,7 +313,7 @@ $$\begin{array}{|c|c|c|}
 > 
 > (A) 20 \quad (B) 22 \quad (C) 23 \quad (D) 25 \quad (E) 27
 
-![[src_obm_2003_n1_f1__Q04.png]]
+![[src_obm_2003_n1_f1__q04.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_casework|Casework]]
@@ -417,7 +421,7 @@ $$\begin{array}{|c|c|c|}
 >
 > (A) 19 (B) 21 (C) 23 (D) 24 (E) 25
 
-![[src_obm_2003_n1_f1__Q06.png]]
+![[src_obm_2003_n1_f1__q06.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Analisi per casi]]
@@ -440,7 +444,7 @@ $$\begin{array}{|c|c|c|}
 > 
 > (A) 19 \quad (B) 21 \quad (C) 23 \quad (D) 24 \quad (E) 25
 
-![[src_obm_2003_n1_f1__Q06.png]]
+![[src_obm_2003_n1_f1__q06.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]]
@@ -483,7 +487,7 @@ $$\begin{array}{|c|c|c|}
 > - **(D)** $48$
 > - **(E)** $49$
 
-![[src_obm_2003_n1_f1__Q07.png]]
+![[src_obm_2003_n1_f1__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_casework|Analisi per casi]]
@@ -506,7 +510,7 @@ $$\begin{array}{|c|c|c|}
 > 
 > (A) 42 \quad (B) 44 \quad (C) 45 \quad (D) 48 \quad (E) 49
 
-![[src_obm_2003_n1_f1__Q07.png]]
+![[src_obm_2003_n1_f1__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_casework|Casework]]
@@ -725,7 +729,7 @@ $$\begin{array}{|c|c|c|}
 >
 > (A) 4 (B) 5 (C) 6 (D) 7 (E) 8
 
-![[src_obm_2003_n1_f1__Q11.png]]
+![[src_obm_2003_n1_f1__q11.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_casework|Analisi per casi]], [[method_simmetria|Sfruttamento della simmetria]], [[method_conteggio|Conteggio combinatorio]]
@@ -750,7 +754,7 @@ $$\begin{array}{|c|c|c|}
 > 
 > (A) 4 \quad (B) 5 \quad (C) 6 \quad (D) 7 \quad (E) 8
 
-![[src_obm_2003_n1_f1__Q11.png]]
+![[src_obm_2003_n1_f1__q11.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_casework|Casework]], [[method_simmetria|Using symmetry]], [[method_conteggio|Combinatorial counting]]
@@ -855,7 +859,7 @@ $$\begin{array}{|c|c|c|}
 >
 > (A) 9 \quad (B) $\dfrac{19}{2}$ \quad (C) 10 \quad (D) $\dfrac{21}{2}$ \quad (E) 11
 
-![[src_obm_2003_n1_f1__Q13.png]]
+![[src_obm_2003_n1_f1__q13.png]]
 
 **Risposta:** B
 
@@ -879,7 +883,7 @@ $$\begin{array}{|c|c|c|}
 > 
 > (A) 9 \quad (B) $\dfrac{19}{2}$ \quad (C) 10 \quad (D) $\dfrac{21}{2}$ \quad (E) 11
 
-![[src_obm_2003_n1_f1__Q13.png]]
+![[src_obm_2003_n1_f1__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -920,7 +924,7 @@ $$\begin{array}{|c|c|c|}
 >
 > (A) $\dfrac{2}{5}$ \quad (B) $\dfrac{11}{25}$ \quad (C) $\dfrac{12}{25}$ \quad (D) $\dfrac{13}{25}$ \quad (E) $\dfrac{3}{5}$
 
-![[src_obm_2003_n1_f1__Q14.png]]
+![[src_obm_2003_n1_f1__q14.png]]
 
 **Risposta:** C
 
@@ -942,7 +946,7 @@ $$\begin{array}{|c|c|c|}
 > 
 > (A) $\dfrac{2}{5}$ \quad (B) $\dfrac{11}{25}$ \quad (C) $\dfrac{12}{25}$ \quad (D) $\dfrac{13}{25}$ \quad (E) $\dfrac{3}{5}$
 
-![[src_obm_2003_n1_f1__Q14.png]]
+![[src_obm_2003_n1_f1__q14.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]]
@@ -981,7 +985,7 @@ $$\begin{array}{|c|c|c|}
 >
 > (A) 1.5 (B) 2.5 (C) 2.7 (D) 2.75 (E) 3
 
-![[src_obm_2003_n1_f1__Q15.png]]
+![[src_obm_2003_n1_f1__q15.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_conteggio|Conteggio combinatorio]]
@@ -1003,7 +1007,7 @@ $$\begin{array}{|c|c|c|}
 > 
 > (A) 1.5 \quad (B) 2.5 \quad (C) 2.7 \quad (D) 2.75 \quad (E) 3
 
-![[src_obm_2003_n1_f1__Q15.png]]
+![[src_obm_2003_n1_f1__q15.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_conteggio|Combinatorial counting]]
@@ -1097,7 +1101,7 @@ $$\begin{array}{|c|c|c|}
 >
 > (A) 85 \quad (B) 87 \quad (C) 92 \quad (D) 95 \quad (E) 96
 
-![[src_obm_2003_n1_f1__Q17.png]]
+![[src_obm_2003_n1_f1__q17.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_casework|Analisi per casi]], [[method_backward|Ragionamento all'indietro]]
@@ -1120,7 +1124,7 @@ $$\begin{array}{|c|c|c|}
 > 
 > (A) 85 \quad (B) 87 \quad (C) 92 \quad (D) 95 \quad (E) 96
 
-![[src_obm_2003_n1_f1__Q17.png]]
+![[src_obm_2003_n1_f1__q17.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_casework|Casework]], [[method_backward|Working backwards]]

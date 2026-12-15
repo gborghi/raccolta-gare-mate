@@ -5,6 +5,9 @@ competition: Coupe Animath Printemps 2009
 family: coupe_animath
 year: '2009'
 level: Coupe Animath Printemps
+description: >-
+  Coupe Animath Printemps 2009: 5 quesiti (Francia). Argomenti principali:
+  Combinatoria, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_canimath_2009_printemps"></div>
 
@@ -49,7 +52,7 @@ level: Coupe Animath Printemps
 > 
 > Calcolare la larghezza $x$ del nastro.
 
-![[src_canimath_2009_printemps__Q02.png]]
+![[src_canimath_2009_printemps__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]], [[method_trigonometria|Tecniche trigonometriche]]
@@ -68,7 +71,7 @@ level: Coupe Animath Printemps
 > 
 > Calculate the width $x$ of the ribbon.
 
-![[src_canimath_2009_printemps__Q02.png]]
+![[src_canimath_2009_printemps__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_solida|Solid geometry]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]

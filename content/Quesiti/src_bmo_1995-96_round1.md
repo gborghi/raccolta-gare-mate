@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 1995-96 — Round 1
 family: bmo
 year: '1996'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 1995-96 — Round 1: 5 quesiti (1996, BMO Round 1,
+  Regno Unito). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_1995-96_round1"></div>
 

@@ -5,6 +5,10 @@ competition: Kangourou 2018 Finale Nazionale Junior
 family: kangourou
 year: '2018'
 level: kangourou
+description: >-
+  Kangourou 2018 Finale Nazionale Junior: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Probabilita e statistica.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2018_junior_finale"></div>
 

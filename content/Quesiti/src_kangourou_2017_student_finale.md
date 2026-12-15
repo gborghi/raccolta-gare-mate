@@ -5,6 +5,10 @@ competition: Kangourou 2017 Student - Finale nazionale Cervia
 family: kangourou
 year: '2017'
 level: kangourou
+description: >-
+  Kangourou 2017 Student - Finale nazionale Cervia: 6 quesiti (kangourou,
+  Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria
+  piana, Insiemi e funzioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2017_student_finale"></div>
 
@@ -149,7 +153,7 @@ level: kangourou
 
 *Filo minimo per percorrere i lati di un reticolo 9x7*
 
-![[src_kangourou_2017_student_finale__probS5.png]]
+![[src_kangourou_2017_student_finale__probs5.png]]
 
 > Un rettangolo $9 \times 7$ è suddiviso in $63$ quadrati di lato $1$, ottenendo un reticolo. Immagina di piantare uno spillo in ciascuno dei vertici dei quadrati (un solo spillo in ogni vertice comune a più quadrati) e di voler passare un filo tendendolo tra uno spillo e l'altro, in modo da percorrere almeno una volta tutti e soli i lati dei quadrati (dunque non le diagonali), senza rompere il filo. Qual è la minima lunghezza sufficiente per il filo? (Trascura il fatto che occorre girare attorno ad alcuni spilli, cioè assumi che lo spessore degli spilli sia $0$).
 
@@ -166,7 +170,7 @@ level: kangourou
 
 *Minimum path length for traversing the sides of a 9x7 grid*
 
-![[src_kangourou_2017_student_finale__probS5.png]]
+![[src_kangourou_2017_student_finale__probs5.png]]
 
 > A rectangle $9 \times 7$ is divided into $63$ squares of side $1$, forming a grid. Imagine inserting a pin at each of the vertices of the squares (only one pin at each vertex shared by multiple squares) and wanting to thread a string tautly from one pin to another so as to traverse, at least once, all and only the sides of the squares (hence not the diagonals), without breaking the string. What is the minimum length sufficient for the string? (Ignore the fact that one must go around some pins; that is, assume the thickness of the pins is $0$.)
 

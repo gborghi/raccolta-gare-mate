@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2010 — Yosen (Preliminary)
 family: jmo
 year: '2010'
 level: JMO Yosen
+description: >-
+  Japan Mathematical Olympiad 2010 — Yosen (Preliminary): 12 quesiti (JMO Yosen,
+  Giappone). Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo20yq_yosen"></div>
 

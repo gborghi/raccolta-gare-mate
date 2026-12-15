@@ -5,6 +5,9 @@ competition: Indian National Mathematical Olympiad 2004
 family: inmo
 year: '2004'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 2004: 6 quesiti (INMO). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_2004"></div>
 
@@ -24,7 +27,7 @@ level: INMO
 > 
 > Prove that $ABCD$ is a square.
 
-![[src_inmo_2004__Q01.png]]
+![[src_inmo_2004__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -45,7 +48,7 @@ level: INMO
 >
 > Dimostrare che $ABCD$ è un quadrato.
 
-![[src_inmo_2004__Q01.png]]
+![[src_inmo_2004__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]

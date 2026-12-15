@@ -5,6 +5,9 @@ competition: Coppa/Gara di febbraio 2005
 family: archimede
 year: '2005'
 level: 2 livello
+description: >-
+  Coppa/Gara di febbraio 2005: 17 quesiti (2 livello, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_febbraio_2005"></div>
 

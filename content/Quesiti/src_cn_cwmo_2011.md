@@ -5,6 +5,9 @@ competition: China Western Mathematical Olympiad 2011
 family: cwmo
 year: '2011'
 level: China Western Mathematical Olympiad
+description: >-
+  China Western Mathematical Olympiad 2011: 6 quesiti (Cina). Argomenti
+  principali: Combinatoria, Aritmetica / Teoria dei Numeri, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cwmo_2011"></div>
 
@@ -121,7 +124,7 @@ level: China Western Mathematical Olympiad
 
 > As shown in the figure, $AB$ and $CD$ are two chords in the circle $\odot O$, meeting at point $E$, and $AB \perp CD$. $\odot I$ is tangent to $\odot O$ internally at point $F$, and is tangent to the chords $AB$ and $CD$ at points $G$ and $H$, respectively. $l$ is a line passing through $O$, meeting $AB$, $CD$ at points $P$, $Q$, respectively, such that $EP = EQ$. Line $l$ meets the line $EF$ at point $M$. Prove that the line through $M$ and parallel to the line $AB$ is tangent to the circle $\odot O$.
 
-![[src_cn_cwmo_b11_w244__Q04.png]]
+![[src_cn_cwmo_b11_w244__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -137,7 +140,7 @@ level: China Western Mathematical Olympiad
 
 > Come mostrato nella figura, $AB$ e $CD$ sono due corde della circonferenza $\odot O$, che si intersecano nel punto $E$, e $AB \perp CD$. $\odot I$ è tangente a $\odot O$ internamente nel punto $F$, ed è tangente alle corde $AB$ e $CD$ nei punti $G$ e $H$, rispettivamente. $l$ è una retta che passa per $O$ e interseca $AB$ e $CD$ nei punti $P$ e $Q$, rispettivamente, in modo che $EP = EQ$. La retta $l$ interseca la retta $EF$ nel punto $M$. Dimostrare che la retta passante per $M$ e parallela alla retta $AB$ è tangente alla circonferenza $\odot O$.
 
-![[src_cn_cwmo_b11_w244__Q04.png]]
+![[src_cn_cwmo_b11_w244__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]

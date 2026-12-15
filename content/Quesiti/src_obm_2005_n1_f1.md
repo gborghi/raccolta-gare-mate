@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2005 — Nível 1 — Fase 1
 family: obm
 year: '2005'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2005 — Nível 1 — Fase 1: 20 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2005_n1_f1"></div>
 
@@ -527,7 +531,7 @@ level: OBM Nível 1
 >
 > A) $210\text{ cm}^2$ \quad B) $280\text{ cm}^2$ \quad C) $430\text{ cm}^2$ \quad D) $504\text{ cm}^2$ \quad E) $588\text{ cm}^2$
 
-![[src_obm_2005_n1_f1__Q10.png]]
+![[src_obm_2005_n1_f1__q10.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -545,7 +549,7 @@ level: OBM Nível 1
 > 
 > A) $210\text{ cm}^2$ \quad B) $280\text{ cm}^2$ \quad C) $430\text{ cm}^2$ \quad D) $504\text{ cm}^2$ \quad E) $588\text{ cm}^2$
 
-![[src_obm_2005_n1_f1__Q10.png]]
+![[src_obm_2005_n1_f1__q10.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]]
@@ -584,7 +588,7 @@ level: OBM Nível 1
 >
 > A) \quad B) \quad C) \quad D) \quad E)
 
-![[src_obm_2005_n1_f1__Q11.png]]
+![[src_obm_2005_n1_f1__q11.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_logica|Logica]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -602,7 +606,7 @@ level: OBM Nível 1
 > 
 > A) \quad B) \quad C) \quad D) \quad E)
 
-![[src_obm_2005_n1_f1__Q11.png]]
+![[src_obm_2005_n1_f1__q11.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_logica|Logica]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -641,7 +645,7 @@ level: OBM Nível 1
 >
 > A) $\dfrac{1}{2}$ \quad B) $\dfrac{1}{3}$ \quad C) $\dfrac{3}{8}$ \quad D) $\dfrac{6}{13}$ \quad E) $\dfrac{7}{11}$
 
-![[src_obm_2005_n1_f1__Q12.png]]
+![[src_obm_2005_n1_f1__q12.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -659,7 +663,7 @@ level: OBM Nível 1
 > 
 > A) $\dfrac{1}{2}$ \quad B) $\dfrac{1}{3}$ \quad C) $\dfrac{3}{8}$ \quad D) $\dfrac{6}{13}$ \quad E) $\dfrac{7}{11}$
 
-![[src_obm_2005_n1_f1__Q12.png]]
+![[src_obm_2005_n1_f1__q12.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -748,7 +752,7 @@ level: OBM Nível 1
 >
 > A) $30^\circ$ \quad B) $40^\circ$ \quad C) $50^\circ$ \quad D) $60^\circ$ \quad E) $70^\circ$
 
-![[src_obm_2005_n1_f1__Q14.png]]
+![[src_obm_2005_n1_f1__q14.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -766,7 +770,7 @@ level: OBM Nível 1
 > 
 > A) $30^\circ$ \quad B) $40^\circ$ \quad C) $50^\circ$ \quad D) $60^\circ$ \quad E) $70^\circ$
 
-![[src_obm_2005_n1_f1__Q14.png]]
+![[src_obm_2005_n1_f1__q14.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -805,7 +809,7 @@ level: OBM Nível 1
 >
 > A) \quad B) \quad C) \quad D) \quad E)
 
-![[src_obm_2005_n1_f1__Q15.png]]
+![[src_obm_2005_n1_f1__q15.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]]
@@ -823,7 +827,7 @@ level: OBM Nível 1
 > 
 > A) \quad B) \quad C) \quad D) \quad E)
 
-![[src_obm_2005_n1_f1__Q15.png]]
+![[src_obm_2005_n1_f1__q15.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]]
@@ -866,7 +870,7 @@ level: OBM Nível 1
 >
 > A) $36$ \quad B) $46$ \quad C) $47$ \quad D) $49$ \quad E) $55$
 
-![[src_obm_2005_n1_f1__Q16.png]]
+![[src_obm_2005_n1_f1__q16.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -886,7 +890,7 @@ level: OBM Nível 1
 > 
 > A) $36$ \quad B) $46$ \quad C) $47$ \quad D) $49$ \quad E) $55$
 
-![[src_obm_2005_n1_f1__Q16.png]]
+![[src_obm_2005_n1_f1__q16.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_grafi|Grafi]], [[method_casework|Casework]]
@@ -925,7 +929,7 @@ level: OBM Nível 1
 >
 > A) $7$ \quad B) $8$ \quad C) $9$ \quad D) $10$ \quad E) $12$
 
-![[src_obm_2005_n1_f1__Q17.png]]
+![[src_obm_2005_n1_f1__q17.png]]
 
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_logica|Logica]]
@@ -943,7 +947,7 @@ level: OBM Nível 1
 > 
 > A) $7$ \quad B) $8$ \quad C) $9$ \quad D) $10$ \quad E) $12$
 
-![[src_obm_2005_n1_f1__Q17.png]]
+![[src_obm_2005_n1_f1__q17.png]]
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_logica|Logica]]
 **Metodo:** [[method_backward|Working backwards]]

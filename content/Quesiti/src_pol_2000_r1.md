@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 2000 — Round 1
 family: pol
 year: '2000'
 level: Olimpiade Polacca Round 1
+description: >-
+  Olimpiade Matematica Polacca 2000 — Round 1: 12 quesiti (Olimpiade Polacca
+  Round 1, Polonia). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Geometria piana, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_2000_r1"></div>
 

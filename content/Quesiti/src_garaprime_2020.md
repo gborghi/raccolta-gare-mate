@@ -5,6 +5,9 @@ competition: Gara Nazionale Classi Prime 2020
 family: archimede
 year: '2020'
 level: Classi Prime
+description: >-
+  Gara Nazionale Classi Prime 2020: 18 quesiti (Italia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_garaprime_2020"></div>
 

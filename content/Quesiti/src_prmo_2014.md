@@ -5,6 +5,10 @@ competition: Pre-Regional Mathematical Olympiad (PRMO) 2014 — Mumbai
 family: prmo
 year: '2014'
 level: PRMO
+description: >-
+  Pre-Regional Mathematical Olympiad (PRMO) 2014 — Mumbai: 20 quesiti (India).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_prmo_2014"></div>
 

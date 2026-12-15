@@ -5,6 +5,9 @@ competition: Kangourou 2007 Student (marzo)
 family: kangourou
 year: '2007'
 level: kangourou
+description: >-
+  Kangourou 2007 Student (marzo): 30 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2007_student_marzo"></div>
 

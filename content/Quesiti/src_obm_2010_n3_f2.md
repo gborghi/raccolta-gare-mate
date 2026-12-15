@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2010 — Nível 3 — Fase 2
 family: obm
 year: '2010'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2010 — Nível 3 — Fase 2: 9 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2010_n3_f2"></div>
 
@@ -129,7 +133,7 @@ level: OBM Nível 3
 
 > Nella figura sottostante, tre cerchi tracciati con linea continua sono tutti tangenti a entrambe le rette $r$ e $s$ che passano per i punti $A$, $B$, $C$, $D$. Inoltre, il cerchio più piccolo è anche tangente a $AD$, il cerchio più grande è anche tangente a $BC$, e il cerchio inscritto nel quadrilatero $ABCD$ è anche tangente a $AD$. I raggi dei due cerchi esterni tangenti al quadrilatero $ABCD$ sono $8$ e $18$. Calcola il raggio $R$ del cerchio inscritto in $ABCD$.
 
-![[src_obm_2010_n3_f2__Q03.png]]
+![[src_obm_2010_n3_f2__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -145,7 +149,7 @@ level: OBM Nível 3
 
 > In the figure below, three circles drawn in continuous trace are all tangent to both lines $r$ and $s$ passing through points $A$, $B$, $C$, $D$. Moreover, the smaller circle is also tangent to $AD$, the larger circle is also tangent to $BC$, and the inscribed circle in the quadrilateral $ABCD$ is also tangent to $AD$. The radii of the two external circles tangent to the quadrilateral $ABCD$ are $8$ and $18$. Calculate the radius $R$ of the circle inscribed in $ABCD$.
 
-![[src_obm_2010_n3_f2__Q03.png]]
+![[src_obm_2010_n3_f2__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -420,7 +424,7 @@ level: OBM Nível 3
 >
 > \emph{Osservazione}: Quando colpisce i lati, la palla subisce una riflessione perfetta, cioè l'angolo di incidenza è uguale all'angolo di riflessione. Si assuma inoltre che la palla sia un punto.
 
-![[src_obm_2010_n3_f2__Q09.png]]
+![[src_obm_2010_n3_f2__q09.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]], [[topic_geometria_analitica|Geometria analitica]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -440,7 +444,7 @@ level: OBM Nível 3
 > 
 > \emph{Observation}: When hitting the sides, the ball undergoes a perfect reflection, that is, the angle of incidence equals the angle of reflection. Also assume that the ball is a point.
 
-![[src_obm_2010_n3_f2__Q09.png]]
+![[src_obm_2010_n3_f2__q09.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]], [[topic_geometria_analitica|Coordinate geometry]], [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_invarianti|Invarianti]], [[method_casework|Casework]], [[method_coordinate|Coordinate]], [[method_simmetria|Using symmetry]]

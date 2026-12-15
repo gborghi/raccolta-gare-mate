@@ -5,6 +5,9 @@ competition: Kangourou 2003 Student finale nazionale
 family: kangourou
 year: '2003'
 level: kangourou
+description: >-
+  Kangourou 2003 Student finale nazionale: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Combinatoria, Algebra, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2003_student_finale"></div>
 
@@ -49,7 +52,7 @@ level: kangourou
 
 *Quanti dispari consecutivi sommano a 1600*
 
-![[src_kangourou_2003_student_finale__probS2.png]]
+![[src_kangourou_2003_student_finale__probs2.png]]
 
 > Partendo da $1$, quanti numeri dispari consecutivi si devono sommare per ottenere $1600$?
 
@@ -66,7 +69,7 @@ level: kangourou
 
 *How many consecutive odd numbers must be added to obtain 1600*
 
-![[src_kangourou_2003_student_finale__probS2.png]]
+![[src_kangourou_2003_student_finale__probs2.png]]
 
 > Starting from $1$, how many consecutive odd numbers must one add in order to obtain $1600$?
 
@@ -85,7 +88,7 @@ level: kangourou
 
 *Ipotenusa da raggi cerchi inscritto/exscritto*
 
-![[src_kangourou_2003_student_finale__probS3.png]]
+![[src_kangourou_2003_student_finale__probs3.png]]
 
 > Determina la lunghezza dell'ipotenusa di un triangolo rettangolo $T$ conoscendo:
 > - il raggio $r$ della circonferenza inscritta in $T$;
@@ -104,7 +107,7 @@ level: kangourou
 
 *The length of the hypotenuse*
 
-![[src_kangourou_2003_student_finale__probS3.png]]
+![[src_kangourou_2003_student_finale__probs3.png]]
 
 > Find the length of the hypotenuse of a right-angled triangle $T$, given:
 > - the radius $r$ of the circle inscribed in $T$;

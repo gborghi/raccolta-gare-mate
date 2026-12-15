@@ -5,6 +5,9 @@ competition: Concours Général des Lycées 2017 — Matematica
 family: concours_generale
 year: '2017'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 2017 — Matematica: 3 quesiti (Francia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Trigonometria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_2017"></div>
 

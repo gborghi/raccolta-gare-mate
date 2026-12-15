@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2005 — Nível Universitário
 family: obm
 year: '2005'
 level: OBM Nível Universitário
+description: >-
+  Olimpíada Brasileira de Matemática 2005 — Nível Universitário — Fase 2: 6
+  quesiti (OBM Nível Universitário). Argomenti principali: Algebra,
+  Combinatoria, Insiemi e funzioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2005_nu_f2"></div>
 

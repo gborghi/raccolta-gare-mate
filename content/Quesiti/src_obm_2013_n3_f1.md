@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2013 — Nível 3 — Fase 1
 family: obm
 year: '2013'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2013 — Nível 3 — Fase 1: 25 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2013_n3_f1"></div>
 
@@ -630,7 +634,7 @@ level: OBM Nível 3
 >
 > (A) $35^\circ$ \quad (B) $10^\circ$ \quad (C) $20^\circ$ \quad (D) $30^\circ$ \quad (E) $55^\circ$
 
-![[src_obm_2013_n3_f1__Q12.png]]
+![[src_obm_2013_n3_f1__q12.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -648,7 +652,7 @@ level: OBM Nível 3
 > 
 > (A) $35^\circ$ \quad (B) $10^\circ$ \quad (C) $20^\circ$ \quad (D) $30^\circ$ \quad (E) $55^\circ$
 
-![[src_obm_2013_n3_f1__Q12.png]]
+![[src_obm_2013_n3_f1__q12.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -686,7 +690,7 @@ level: OBM Nível 3
 >
 > (A) $15\,\text{km/h}$ \quad (B) $30\,\text{km/h}$ \quad (C) $30\sqrt{2}\,\text{km/h}$ \quad (D) $30\sqrt{3}\,\text{km/h}$ \quad (E) $60\,\text{km/h}$
 
-![[src_obm_2013_n3_f1__Q13.png]]
+![[src_obm_2013_n3_f1__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_estremalita|Estremalità]]
@@ -704,7 +708,7 @@ level: OBM Nível 3
 > 
 > (A) $15\,\text{km/h}$ \quad (B) $30\,\text{km/h}$ \quad (C) $30\sqrt{2}\,\text{km/h}$ \quad (D) $30\sqrt{3}\,\text{km/h}$ \quad (E) $60\,\text{km/h}$
 
-![[src_obm_2013_n3_f1__Q13.png]]
+![[src_obm_2013_n3_f1__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_estremalita|Estremalità]]
@@ -858,7 +862,7 @@ level: OBM Nível 3
 >
 > (A) $6$ \quad (B) $7$ \quad (C) $10$ \quad (D) $90$ \quad (E) $n$ può essere arbitrariamente grande
 
-![[src_obm_2013_n3_f1__Q16.png]]
+![[src_obm_2013_n3_f1__q16.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]]
@@ -876,7 +880,7 @@ level: OBM Nível 3
 > 
 > (A) $6$ \quad (B) $7$ \quad (C) $10$ \quad (D) $90$ \quad (E) $n$ can be arbitrarily large
 
-![[src_obm_2013_n3_f1__Q16.png]]
+![[src_obm_2013_n3_f1__q16.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]]

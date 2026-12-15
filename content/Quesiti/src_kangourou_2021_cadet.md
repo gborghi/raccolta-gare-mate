@@ -5,6 +5,9 @@ competition: Kangourou 2021 Cadet - gara marzo
 family: kangourou
 year: '2021'
 level: kangourou
+description: >-
+  Kangourou 2021 Cadet - gara marzo: 30 quesiti (kangourou, Italia). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2021_cadet"></div>
 

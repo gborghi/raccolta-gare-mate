@@ -5,6 +5,9 @@ competition: Indian National Mathematical Olympiad 2006
 family: inmo
 year: '2006'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 2006: 6 quesiti (INMO). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_2006"></div>
 
@@ -23,7 +26,7 @@ level: INMO
 > 
 > (ii) Suppose $BI$ extended meets $AC$ in $K$, and $D$, $E$ are the midpoints of $BC$, $BA$ respectively. Prove that $I$ is the circumcentre of triangle $DKE$.
 
-![[src_inmo_2006__Q01.png]]
+![[src_inmo_2006__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]
@@ -43,7 +46,7 @@ level: INMO
 >
 > (ii) Si supponga che la retta $BI$ prolungata incontri la retta $AC$ in $K$, e che $D$, $E$ siano i punti medi di $BC$, $BA$ rispettivamente. Dimostrare che $I$ è il circocentro del triangolo $DKE$.
 
-![[src_inmo_2006__Q01.png]]
+![[src_inmo_2006__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]
@@ -127,7 +130,7 @@ level: INMO
 
 > Some 46 squares of a $9 \times 9$ board are coloured red. Show that there exists a $2 \times 2$ block of 4 squares of which at least 3 are coloured red.
 
-![[src_inmo_2006__Q04.png]]
+![[src_inmo_2006__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_cassetti|Principio dei cassetti]], [[method_doppio_conteggio|Doppio conteggio]], [[method_casework|Casework]]
@@ -143,7 +146,7 @@ level: INMO
 
 > Circa 46 caselle di una scacchiera $9 \times 9$ sono colorate di rosso. Dimostrare che esiste un blocco $2 \times 2$ di 4 caselle di cui almeno 3 sono colorate di rosso.
 
-![[src_inmo_2006__Q04.png]]
+![[src_inmo_2006__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_cassetti|Principio dei cassetti]], [[method_doppio_conteggio|Doppio conteggio]], [[method_casework|Casework]]
@@ -165,7 +168,7 @@ level: INMO
 > 
 > (ii) $|\sqrt{c + a} - \sqrt{c + b}| = \sqrt{c - a - b}$.
 
-![[src_inmo_2006__Q05.png]]
+![[src_inmo_2006__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]], [[topic_disuguaglianze|Inequalities]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_disuguaglianze|Disuguaglianze]]
@@ -185,7 +188,7 @@ level: INMO
 >
 > (ii) $|\sqrt{c + a} - \sqrt{c + b}| = \sqrt{c - a - b}$.
 
-![[src_inmo_2006__Q05.png]]
+![[src_inmo_2006__q05.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]], [[topic_disuguaglianze|Disuguaglianze]]

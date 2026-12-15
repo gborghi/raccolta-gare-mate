@@ -5,6 +5,9 @@ competition: Gara a Squadre Femminile 2024 - Qualificazione
 family: archimede
 year: '2024'
 level: squadre
+description: >-
+  Gara a Squadre Femminile 2024 - Qualificazione: 21 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_squadre_2024_femminile_qualif"></div>
 

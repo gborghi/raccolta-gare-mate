@@ -5,6 +5,9 @@ competition: Kangourou 2011 Junior (gara marzo)
 family: kangourou
 year: '2011'
 level: kangourou
+description: >-
+  Kangourou 2011 Junior (gara marzo): 30 quesiti (kangourou, Italia). Argomenti
+  principali: Combinatoria, Geometria piana, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2011_junior"></div>
 

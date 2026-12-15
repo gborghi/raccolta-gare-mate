@@ -5,6 +5,10 @@ competition: Concours Général des Lycées 2006 — Matematica
 family: concours_generale
 year: '2006'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 2006 — Matematica: 3 quesiti (Francia). Argomenti
+  principali: Disuguaglianze, Geometria analitica, Aritmetica / Teoria dei
+  Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_2006"></div>
 
@@ -377,7 +381,7 @@ level: Concours Général
 > 
 > 3.2.3 Piani $\mathscr{P}$ che incontrano 6 bordi di $\mathscr{K}$ Considera un piano $\mathscr{P}$ che incontra il bordo $[AB]$ in un punto $M$ delle coordinate $(x, 1, 1)$ e il bordo $[BC]$ in un punto $N$ delle coordinate $(-1, y, 1)$. 1. Dimostrare che $\mathscr{P}$ incontra il bordo $[C'A]$ in un punto $R$ delle coordinate $(-1, -1, z)$. Indicare, su uno schizzo a mano libera, la costruzione geometrica del punto $R$, con i punti $M$ e $N$. 2. Stabilire che i tre numeri reali $x$, $y$ e $z$ sono legati dalla relazione: $$(1) \qquad x + y + z + xyz = 0$$ 3. Disegnare il poligono $\mathscr{A}$ per $x = y = z = 0$ e calcolare la sua superficie. 4. Dimostrare che l'area $S$ di $\mathscr{A}$ soddisfa la relazione: $$S^2 = (3 - x + y + xy)^2 + (3 + x - z + xz)^2 + (3 - y + z + yz)^2$$ Una serie da ora in poi: $$f(x, y, z) = (3 - x + y + xy)^2 + (3 + x - z + xz)^2 + (3 - y + z + yz)^2$$ 5. Determinare l'insieme dei valori di $S$ quando i punti $M$ e $N$ variano in modo tale che $x + y = 0$. 6. Date le valori strettamente positive $u$, $v$ e $w$, impostate $x = \frac{u-1}{u+1}$, $y = \frac{v-1}{v+1}$ e $z = \frac{w-1}{w+1}$. a. Verificare che, quando il triplo $(x, y, z)$ soddisfa la relazione $(1)$, si abbia $uvw = 1$ e $z = \frac{1 - uv}{1 + uv}$. b. Un insieme: $$g(u, v) = f\left(\frac{u-1}{u+1}, \frac{v-1}{v+1}, \frac{1-uv}{1+uv}\right)$$ e uno ammette che si ha la relazione: $$g(u, v) = 32 \frac{(1 + v + uv)^2 \left(1 + u + u^2 + uv + u^2 v + u^2 v^2\right)}{(1 + u)^2 (1 + v)^2 (1 + uv)^2}$$ Mostra che si ha, per ogni coppia $(u, v)$ di reali strettamente positivi, il limite: $$24 \le g(u, v) \le 32$$ Ridurre, in questo caso di figura, il limite migliore possibile sull'area di $\mathscr{A}$ quando $x$ e $y$ variano.
 
-![[src_cgen_2006__Q03.png]]
+![[src_cgen_2006__q03.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_geometria_analitica|Geometria analitica]], [[topic_disuguaglianze|Disuguaglianze]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]], [[method_casework|Analisi per casi]], [[method_disuguaglianze|Disuguaglianze classiche]], [[method_simmetria|Sfruttamento della simmetria]]
@@ -449,7 +453,7 @@ level: Concours Général
 >       $$24 \le g(u, v) \le 32$$
 >       Deduce, in this case of figure, the best possible bound on the area of $\mathscr{A}$ when $x$ and $y$ vary.
 
-![[src_cgen_2006__Q03.png]]
+![[src_cgen_2006__q03.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_geometria_analitica|Geometria analitica]], [[topic_disuguaglianze|Disuguaglianze]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_casework|Casework]], [[method_disuguaglianze|Disuguaglianze]], [[method_simmetria|Simmetria]]

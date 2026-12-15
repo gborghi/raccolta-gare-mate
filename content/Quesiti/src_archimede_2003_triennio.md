@@ -5,6 +5,9 @@ competition: Giochi di Archimede 2003 - Triennio
 family: archimede
 year: '2003'
 level: triennio
+description: >-
+  Giochi di Archimede 2003 - Triennio: 20 quesiti (triennio, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2003_triennio"></div>
 

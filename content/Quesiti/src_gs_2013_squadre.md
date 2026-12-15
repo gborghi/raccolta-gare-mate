@@ -5,6 +5,9 @@ competition: Coppa Galileo 2013 - Gara a squadre
 family: archimede
 year: '2013'
 level: squadre
+description: >-
+  Coppa Galileo 2013 - Gara a squadre: 24 quesiti (Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_gs_2013_squadre"></div>
 

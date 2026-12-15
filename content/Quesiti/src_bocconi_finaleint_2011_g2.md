@@ -9,6 +9,10 @@ competition: >-
 family: bocconi
 year: '2011'
 level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Parigi)
+description: >-
+  Finale Internazionale Campionati Internazionali di Giochi Matematici (Parigi)
+  2011 (prova 2): 18 quesiti (Italia). Argomenti principali: Aritmetica / Teoria
+  dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_finaleint_2011_g2"></div>
 
@@ -23,7 +27,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > La figura rappresenta le monete di cui si vede la testa o la croce. Su ogni moneta è scritto il numero delle monete che toccano quella di cui si vede la croce. Colorate tutte le monete di cui si vede la croce.
 
-![[src_bocconi_finaleint_2011_g2__Q01.png]]
+![[src_bocconi_finaleint_2011_g2__q01.png]]
 
 **Topic:** [[topic_logica|Logica]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]]
@@ -40,7 +44,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > The figure shows coins whose heads or tails are visible. On each coin is written the number of coins that touch the coin whose tails are visible. Color all the coins whose tails are visible.
 
-![[src_bocconi_finaleint_2011_g2__Q01.png]]
+![[src_bocconi_finaleint_2011_g2__q01.png]]
 
 
 **Topic:** [[topic_logica|Logic, games, strategies]], [[topic_combinatoria|Combinatorics]]
@@ -92,7 +96,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Il fratellino di Matilde ha disposto 18 cubi sul tappeto della sala. Quanti fra questi cubi non toccano esattamente altri due? Nota: si considera che due cubi si toccano solo se sono in contatto tramite l'intera faccia.
 
-![[src_bocconi_finaleint_2011_g2__Q03.png]]
+![[src_bocconi_finaleint_2011_g2__q03.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -109,7 +113,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Matilde's little brother arranged 18 cubes on the living room carpet. How many of these cubes do not touch exactly two other cubes? Note: two cubes are considered to be touching only if they are in contact along an entire face.
 
-![[src_bocconi_finaleint_2011_g2__Q03.png]]
+![[src_bocconi_finaleint_2011_g2__q03.png]]
 
 **Topic:** [[topic_geometria_solida|Solid geometry]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casework|Case analysis]], [[method_conteggio|Combinatorial counting]]
@@ -127,7 +131,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Matilde ha trovato in solaio i cinque gettoni qui a lato, disposti su di una base di legno. Ella vorrebbe disporli in un altro modo su questa base, in modo da ottenere un'operazione il cui risultato sia il più grande possibile. Quale sarà questo risultato? Nota: il $6$ può essere girato, in modo da ottenere il $9$.
 
-![[src_bocconi_finaleint_2011_g2__Q04.png]]
+![[src_bocconi_finaleint_2011_g2__q04.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]
@@ -144,7 +148,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Matilde has found the five tokens shown here to the side in the attic; they are arranged on a wooden base. She would like to arrange them differently on this base so as to obtain an operation whose result is as large as possible. What will this result be? Note: the $6$ can be turned to obtain the $9$.
 
-![[src_bocconi_finaleint_2011_g2__Q04.png]]
+![[src_bocconi_finaleint_2011_g2__q04.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casework|Case analysis]], [[method_estremalita|Extremal principle]]
@@ -163,7 +167,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 > Simboli uguali rappresentano la stessa cifra. Il numero rappresentato dalla seconda riga è uguale alla somma delle tre cifre del numero rappresentato dalla prima riga. Il numero rappresentato dalla terza riga è uguale alla somma delle due cifre del numero rappresentato dalla seconda riga. Qual è il numero rappresentato dalla prima riga?
 > $$\blacksquare\heartsuit\clubsuit + \clubsuit = \spadesuit\spadesuit\heartsuit$$
 
-![[src_bocconi_finaleint_2011_g2__Q05.png]]
+![[src_bocconi_finaleint_2011_g2__q05.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_congruenze|Congruenze]]
@@ -181,7 +185,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 > Identical symbols represent the same digit. The number represented by the second row is equal to the sum of the three digits of the number represented by the first row. The number represented by the third row is equal to the sum of the two digits of the number represented by the second row. What is the number represented by the first row?
 > $$\blacksquare\heartsuit\clubsuit + \clubsuit = \spadesuit\spadesuit\heartsuit$$
 
-![[src_bocconi_finaleint_2011_g2__Q05.png]]
+![[src_bocconi_finaleint_2011_g2__q05.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_casework|Case analysis]], [[method_congruenze|Modular arithmetic / congruences]]
@@ -199,7 +203,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Dividete questa figura in due parti sovrapponibili: per questo, seguite le linee tratteggiate. Nota: è possibile che una parte sia sovrapponibile all'altra dopo essere stata ribaltata.
 
-![[src_bocconi_finaleint_2011_g2__Q06.png]]
+![[src_bocconi_finaleint_2011_g2__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_casework|Casework]]
@@ -216,7 +220,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Divide this figure into two parts that can be superimposed: to do this, follow the dashed lines. Note: one part may be superimposable on the other after being flipped.
 
-![[src_bocconi_finaleint_2011_g2__Q06.png]]
+![[src_bocconi_finaleint_2011_g2__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_simmetria|Using symmetry]], [[method_casework|Case analysis]]
@@ -362,7 +366,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Le facce di un dado sono numerate da 1 a 6 in modo tale che la somma di due facce opposte è sempre 7. I tre dadi della figura sono uguali. Due facce in contatto devono avere lo stesso numero. Il prodotto della cifra indicata nella faccia visibile in alto a sinistra moltiplicato dal numero formato dalle due cifre indicate nelle facce visibili in alto a destra è uguale al numero formato dalle tre cifre indicate nelle facce visibili sotto (non si tenga conto della faccia destra della griglia). Ritrovate il numero.
 
-![[src_bocconi_finaleint_2011_g2__Q11.png]]
+![[src_bocconi_finaleint_2011_g2__q11.png]]
 
 **Topic:** [[topic_logica|Logica]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -379,7 +383,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > The faces of a die are numbered from 1 to 6 such that the sum of two opposite faces is always 7. The three dice in the figure are identical. Two faces in contact must have the same number. The product of the digit shown on the face visible at the top left, multiplied by the number formed by the two digits shown on the faces visible at the top right, equals the number formed by the three digits shown on the faces visible below (ignore the right face of the grid). Find the number.
 
-![[src_bocconi_finaleint_2011_g2__Q11.png]]
+![[src_bocconi_finaleint_2011_g2__q11.png]]
 
 **Topic:** [[topic_logica|Logic, games, strategies]], [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_casework|Case analysis]], [[method_conteggio|Combinatorial counting]]
@@ -397,7 +401,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Nel castello di Matematica c'è una vetrata che rappresenta un giglio. Tutti gli archi di cerchio sono dei quarti di cerchio. Tutti i punti di contatto sono perfetti. Qual è la superficie della parte in grigio sulla figura, in percentuale rispetto alla superficie del quadrato più grande? Se necessario, si prenda $2217$ per $\pi$.
 
-![[src_bocconi_finaleint_2011_g2__Q12.png]]
+![[src_bocconi_finaleint_2011_g2__q12.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -414,7 +418,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > In the Castle of Mathematics, there is a stained-glass window depicting a lily. All circular arcs are quarter-circles. All points of contact are perfect. What is the area of the gray part in the figure, as a percentage of the area of the largest square? If necessary, take $2217$ for $\pi$.
 
-![[src_bocconi_finaleint_2011_g2__Q12.png]]
+![[src_bocconi_finaleint_2011_g2__q12.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -432,7 +436,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Spiro disegna una spirale su un foglio quadrettato in modo regolare senza levare la matita dal foglio e seguendo la quadrettatura. Parte dall'origine $(0,0)$ e si sposta di un'unità verso destra raggiungendo la posizione 1 di coordinate $(1,0)$. Poi si sposta verso l'alto fino a quando può piegare a sinistra, poi va verso sinistra fino a raggiungere l'asse verticale, poi si sposta di un'unità verso l'alto, poi va verso destra fino a che può tornare in basso, poi va verso il basso fino all'asse orizzontale, poi si sposta di un'unità verso destra, e così via come indicato in figura. Il punto nero corrisponde alla posizione 13 di coordinate $(2,3)$. Quali sono le coordinate della posizione 2011?
 
-![[src_bocconi_finaleint_2011_g2__Q13.png]]
+![[src_bocconi_finaleint_2011_g2__q13.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_conteggio|Conteggio combinatorio]]
@@ -449,7 +453,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Spiro draws a spiral on a grid paper in a regular manner without lifting the pencil from the paper and following the grid. He starts at the origin $(0,0)$ and moves one unit to the right, reaching position 1 with coordinates $(1,0)$. Then he moves upward until he can turn left; then he goes left until he reaches the vertical axis; then he moves one unit upward; then he goes right until he can go back down; then he goes down to the horizontal axis; then he moves one unit to the right; and so on as indicated in the figure. The black point corresponds to position 13 with coordinates $(2,3)$. What are the coordinates of position 2011?
 
-![[src_bocconi_finaleint_2011_g2__Q13.png]]
+![[src_bocconi_finaleint_2011_g2__q13.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_geometria_analitica|Coordinate geometry]]
@@ -532,7 +536,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Una quadrettatura regolare e orientata, si ricoprono dei rettangoli o quadrati $2\times n$ solamente con dei rettangoli $1\times 2$ o dei quadrati $1\times 1$. In quanti modi diversi può essere ricoperto un rettangolo $2\times 7$?
 
-![[src_bocconi_finaleint_2011_g2__Q16.png]]
+![[src_bocconi_finaleint_2011_g2__q16.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_conteggio|Conteggio]], [[method_casi_conteggio|Conteggio per casi]]
@@ -549,7 +553,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > With a regular, oriented grid, $2\times n$ rectangles or squares are covered only with $1\times 2$ rectangles or $1\times 1$ squares. In how many different ways can a $2\times 7$ rectangle be covered?
 
-![[src_bocconi_finaleint_2011_g2__Q16.png]]
+![[src_bocconi_finaleint_2011_g2__q16.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]]
@@ -568,7 +572,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Il campo di padre Ovo è un rettangolo. Contiene uno stagno ovale (in grigio nella figura) il cui bordo è costituito da quattro archi di cerchio. Ogni arco è tangente a un lato del rettangolo nel suo punto medio e si raccorda tangenzialmente con i due archi vicini. Il raggio dei due archi di sinistra e di destra è di 16 m. Il raggio dei due archi in alto e in basso è di 81 metri. Quali sono la larghezza e la lunghezza del rettangolo, sapendo che sono dei numeri interi di metri? Nota: il centro di un cerchio non è necessariamente posto all'interno del rettangolo.
 
-![[src_bocconi_finaleint_2011_g2__Q17.png]]
+![[src_bocconi_finaleint_2011_g2__q17.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_fattorizzazione|Fattorizzazione]]
@@ -585,7 +589,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Father Ovo's field is a rectangle. It contains an oval pond (shown in gray in the figure), whose boundary consists of four circular arcs. Each arc is tangent to one side of the rectangle at the midpoint of that side and joins tangentially with the two adjacent arcs. The radius of the two arcs on the left and on the right is 16 m. The radius of the two arcs at the top and at the bottom is 81 m. What are the width and the length of the rectangle, given that they are whole numbers of meters? Note: the center of a circle is not necessarily inside the rectangle.
 
-![[src_bocconi_finaleint_2011_g2__Q17.png]]
+![[src_bocconi_finaleint_2011_g2__q17.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_aritmetica|Arithmetic / Number theory]], [[topic_geometria_analitica|Coordinate geometry]]

@@ -5,6 +5,9 @@ competition: Giochi di Archimede 1997 - Triennio
 family: archimede
 year: '1997'
 level: triennio
+description: >-
+  Giochi di Archimede 1997 - Triennio: 22 quesiti (triennio, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_1997_triennio"></div>
 

@@ -5,6 +5,10 @@ competition: China Mathematical Competition (Complementary Test) 2008
 family: cmc-complementary-test
 year: '2008'
 level: China Mathematical Competition (Complementary Test)
+description: >-
+  China Mathematical Competition (Complementary Test) 2008: 3 quesiti (Cina).
+  Argomenti principali: Equazioni funzionali / successioni, Algebra, Aritmetica
+  / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmc-complementary-test_2008"></div>
 
@@ -24,7 +28,7 @@ level: China Mathematical Competition (Complementary Test)
 > $$\frac{AE}{AB} = \frac{\sqrt{3}}{2}, \quad \frac{BC}{EC} = \sqrt{3} - 1, \quad \angle ECB = \frac{1}{2}\angle ECA;$$
 > furthermore, $DA$, $DC$ are tangent to $\odot O$, $AC = \sqrt{2}$. Find the minimum of $f(P)$.
 
-![[src_cn_cmc-complementary-test_2008__Q01.png]]
+![[src_cn_cmc-complementary-test_2008__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_estremalita|Extremal principle]]
@@ -47,7 +51,7 @@ level: China Mathematical Competition (Complementary Test)
 > $$\frac{AE}{AB} = \frac{\sqrt{3}}{2}, \quad \frac{BC}{EC} = \sqrt{3} - 1, \quad \angle ECB = \frac{1}{2}\angle ECA;$$
 > Inoltre, $DA$ e $DC$ sono tangenti a $\odot O$ e $AC = \sqrt{2}$. Trovare il minimo di $f(P)$.
 
-![[src_cn_cmc-complementary-test_2008__Q01.png]]
+![[src_cn_cmc-complementary-test_2008__q01.png]]
 
 > [!warning] Estratto da verificare con la fonte.
 

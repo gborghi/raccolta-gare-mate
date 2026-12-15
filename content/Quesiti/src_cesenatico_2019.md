@@ -5,6 +5,10 @@ competition: Olimpiade Italiana (Cesenatico) 2019 - testi e soluzioni
 family: archimede
 year: '2019'
 level: nazionale
+description: >-
+  Olimpiade Italiana (Cesenatico) 2019 - testi e soluzioni: 6 quesiti
+  (nazionale). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2019"></div>
 

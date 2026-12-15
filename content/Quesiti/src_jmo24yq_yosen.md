@@ -5,6 +5,9 @@ competition: Japan Mathematical Olympiad 2014 — Yosen (Preliminary)
 family: jmo
 year: '2014'
 level: JMO Yosen
+description: >-
+  Japan Mathematical Olympiad 2014 — Yosen (Preliminary): 12 quesiti (JMO Yosen,
+  Giappone). Argomenti principali: Combinatoria, Algebra, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo24yq_yosen"></div>
 
@@ -19,7 +22,7 @@ level: JMO Yosen
 
 > Circle $C_1$ contains circle $C_2$ internally, with the two circles internally tangent. Let $O$ be the centre of $C_2$. Let $A$ be the point of internal tangency of $C_1$ and $C_2$. Let $P$ be a point on $C_1$. The ray from $O$ through $P$ meets $C_2$ at point $Q$ (so $Q$ lies between $O$ and $P$). The tangent to $C_1$ at $A$ meets the line $OP$ extended beyond $P$ at point $R$. Given that $PQ = QR$ and that the radius of $C_2$ is $9$, find the length of segment $PQ$. (Here $\overline{XY}$ denotes the length of segment $XY$.)
 
-![[src_jmo24yq_yosen__Q01.png]]
+![[src_jmo24yq_yosen__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -36,7 +39,7 @@ level: JMO Yosen
 
 > La circonferenza $C_1$ contiene internamente la circonferenza $C_2$, e le due circonferenze sono tangenti internamente. Sia $O$ il centro di $C_2$. Sia $A$ il punto di tangenza interna di $C_1$ e $C_2$. Sia $P$ un punto di $C_1$. Il raggio uscente da $O$ e passante per $P$ incontra $C_2$ nel punto $Q$ (così $Q$ sta fra $O$ e $P$). La tangente a $C_1$ in $A$ incontra la retta $OP$ prolungata oltre $P$ nel punto $R$. Sapendo che $PQ = QR$ e che il raggio di $C_2$ è $9$, trovare la lunghezza del segmento $PQ$. (Qui $\overline{XY}$ indica la lunghezza del segmento $XY$.)
 
-![[src_jmo24yq_yosen__Q01.png]]
+![[src_jmo24yq_yosen__q01.png]]
 
 **Argomento:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]]

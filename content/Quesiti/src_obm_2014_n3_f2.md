@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2014 — Nível 3 — Fase 2
 family: obm
 year: '2014'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2014 — Nível 3 — Fase 2: 9 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria
+  piana, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2014_n3_f2"></div>
 
@@ -33,7 +37,7 @@ level: OBM Nível 3
 
 > Nella figura sottostante, il triangolo $ABC$ è equilatero e $BD = CE = AF = \frac{AB}{3}$. Il rapporto $\frac{EG}{GD}$ può essere scritto nella forma $\frac{m}{n}$ con $\gcd(m,n) = 1$. Qual è il valore di $m + n$?
 
-![[src_obm_2014_n3_f2__Q01.png]]
+![[src_obm_2014_n3_f2__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -49,7 +53,7 @@ level: OBM Nível 3
 
 > In the figure below, triangle $ABC$ is equilateral and $BD = CE = AF = \frac{AB}{3}$. The ratio $\frac{EG}{GD}$ can be written in the form $\frac{m}{n}$ with $\gcd(m,n) = 1$. What is the value of $m + n$?
 
-![[src_obm_2014_n3_f2__Q01.png]]
+![[src_obm_2014_n3_f2__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]

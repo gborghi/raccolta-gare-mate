@@ -5,6 +5,9 @@ competition: Coupe Animath Printemps 2019
 family: coupe_animath
 year: '2019'
 level: Coupe Animath Printemps
+description: >-
+  Coupe Animath Printemps 2019: 8 quesiti (Francia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_canimath_2019_printemps"></div>
 

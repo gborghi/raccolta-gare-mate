@@ -5,6 +5,9 @@ competition: Concours Général des Lycées 2000 — Matematica
 family: concours_generale
 year: '2000'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 2000 — Matematica: 3 quesiti (Francia). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_2000"></div>
 

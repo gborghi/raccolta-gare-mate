@@ -5,6 +5,9 @@ competition: China Western Mathematical Olympiad 2005
 family: cwmo
 year: '2005'
 level: China Western Mathematical Olympiad
+description: >-
+  China Western Mathematical Olympiad 2005: 8 quesiti (Cina). Argomenti
+  principali: Algebra, Disuguaglianze, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cwmo_2005"></div>
 
@@ -51,7 +54,7 @@ level: China Western Mathematical Olympiad
 
 > As shown in the diagram, $PA$, $PB$ are two tangent lines of a circle from a point $P$ outside the circle, and $A$, $B$ are the contact points. $PD$ is a secant line, and it intersects the circle at $C$ and $D$. $BF$ parallels $PA$ and meets the lines $AC$, $AD$ at $E$, $F$ respectively. Prove that $BF = BE$.
 
-![[src_cn_cwmo_2005__Q02.png]]
+![[src_cn_cwmo_2005__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -67,7 +70,7 @@ level: China Western Mathematical Olympiad
 
 > Come mostrato nel diagramma, $PA$ e $PB$ sono le due tangenti a una circonferenza condotte da un punto $P$ esterno alla circonferenza, e $A$, $B$ sono i punti di contatto. $PD$ è una secante e interseca la circonferenza nei punti $C$ e $D$. $BF$ è parallela a $PA$ e incontra le rette $AC$, $AD$ rispettivamente nei punti $E$, $F$. Dimostrare che $BF = BE$.
 
-![[src_cn_cwmo_2005__Q02.png]]
+![[src_cn_cwmo_2005__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -148,7 +151,7 @@ level: China Western Mathematical Olympiad
 
 > The circles $O_1$ and $O_2$ meet at points $A$ and $B$. The line $DC$ passes through $O_1$, intersects the circle $O_1$ at $D$ and is a tangent to the circle $O_2$ at $C$. Also, $CA$ is a tangent to the circle $O_1$ at $A$. The secant $AE$ of the circle $O_2$ is perpendicular to $DC$. $AF$ is perpendicular to and meets $DE$ at $F$. Prove that $BD$ bisects the line segment $AF$.
 
-![[src_cn_cwmo_2005__Q05.png]]
+![[src_cn_cwmo_2005__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -164,7 +167,7 @@ level: China Western Mathematical Olympiad
 
 > I cerchi $O_1$ e $O_2$ si intersecano nei punti $A$ e $B$. La retta $DC$ passa per $O_1$, interseca il cerchio $O_1$ in $D$ ed è tangente al cerchio $O_2$ in $C$. Inoltre, $CA$ è tangente al cerchio $O_1$ in $A$. La secante $AE$ del cerchio $O_2$ è perpendicolare a $DC$. $AF$ è perpendicolare a $DE$ e la interseca in $F$. Dimostrare che $BD$ biseca il segmento $AF$.
 
-![[src_cn_cwmo_2005__Q05.png]]
+![[src_cn_cwmo_2005__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -182,7 +185,7 @@ level: China Western Mathematical Olympiad
 
 > In an isosceles right triangle $\triangle ABC$, $CA = CB = 1$, and $P$ is an arbitrary point on the perimeter of $\triangle ABC$. Find the maximum value of $PA \cdot PB + PC$.
 
-![[src_cn_cwmo_2005__Q06.png]]
+![[src_cn_cwmo_2005__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_disuguaglianze|Disuguaglianze]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_coordinate|Coordinate]], [[method_casework|Case analysis]]
@@ -199,7 +202,7 @@ level: China Western Mathematical Olympiad
 
 > In un triangolo rettangolo isoscele $\triangle ABC$, $CA = CB = 1$ e $P$ è un punto arbitrario sul perimetro di $\triangle ABC$. Determinare il valore massimo di $PA \cdot PB + PC$.
 
-![[src_cn_cwmo_2005__Q06.png]]
+![[src_cn_cwmo_2005__q06.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_disuguaglianze|Disuguaglianze]]

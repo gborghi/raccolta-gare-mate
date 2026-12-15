@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 2001 — Round 1
 family: pol
 year: '2001'
 level: Olimpiade Polacca Round 1
+description: >-
+  Olimpiade Matematica Polacca 2001 — Round 1: 12 quesiti (Olimpiade Polacca
+  Round 1, Polonia). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_2001_r1"></div>
 
@@ -245,7 +249,7 @@ level: Olimpiade Polacca Round 1
 
 > For which positive integers $m, n$ can the $m \times n$ rectangle be cut into pieces congruent to the piece shown in the figure?
 
-![[src_pol_2001_r1__Q08.png]]
+![[src_pol_2001_r1__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_casework|Casework]], [[method_invarianti|Invarianti]]
@@ -261,7 +265,7 @@ level: Olimpiade Polacca Round 1
 
 > Per quali interi positivi $m, n$ il rettangolo $m \times n$ si può tagliare in pezzi congruenti al pezzo mostrato in figura?
 
-![[src_pol_2001_r1__Q08.png]]
+![[src_pol_2001_r1__q08.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]

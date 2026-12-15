@@ -5,6 +5,9 @@ competition: Concours Général des Lycées 2007 — Matematica
 family: concours_generale
 year: '2007'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 2007 — Matematica: 3 quesiti (Francia). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_2007"></div>
 

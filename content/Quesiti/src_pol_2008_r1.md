@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 2008 — Round 1
 family: pol
 year: '2008'
 level: Olimpiade Polacca Round 1
+description: >-
+  Olimpiade Matematica Polacca 2008 — Round 1: 12 quesiti (Olimpiade Polacca
+  Round 1, Polonia). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_2008_r1"></div>
 

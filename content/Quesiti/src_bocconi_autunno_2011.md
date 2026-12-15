@@ -5,6 +5,9 @@ competition: Giochi d'Autunno 2011
 family: bocconi
 year: '2011'
 level: Giochi d'Autunno
+description: >-
+  Giochi d'Autunno 2011: 18 quesiti (Italia). Argomenti principali: Aritmetica /
+  Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_autunno_2011"></div>
 
@@ -19,7 +22,7 @@ level: Giochi d'Autunno
 
 > Debora vuole dividere il cartone della figura in tante parti quadrate e rettangolari. Quante ne ottiene al minimo?
 
-![[src_bocconi_autunno_2011__Q01.png]]
+![[src_bocconi_autunno_2011__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]
@@ -36,7 +39,7 @@ level: Giochi d'Autunno
 
 > Debora wants to divide the cardboard shape into many square and rectangular pieces. What is the minimum number of pieces she can get?
 
-![[src_bocconi_autunno_2011__Q01.png]]
+![[src_bocconi_autunno_2011__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casework|Case analysis]], [[method_estremalita|Extremal principle]]
@@ -54,7 +57,7 @@ level: Giochi d'Autunno
 
 > Nella sottrazione della figura ad ogni simbolo corrisponde sempre una stessa cifra, diversa da quelle corrispondenti agli altri simboli. Quale simbolo (il computer, l'orologio, il telefono) nasconde la cifra più grande?
 
-![[src_bocconi_autunno_2011__Q02.png]]
+![[src_bocconi_autunno_2011__q02.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]]
@@ -71,7 +74,7 @@ level: Giochi d'Autunno
 
 > In the subtraction of the figure, each symbol always corresponds to the same digit, which is different from the digits corresponding to the other symbols. Which symbol (the computer, the clock, the telephone) hides the largest digit?
 
-![[src_bocconi_autunno_2011__Q02.png]]
+![[src_bocconi_autunno_2011__q02.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_logica|Logic, games, strategies]]
@@ -90,7 +93,7 @@ level: Giochi d'Autunno
 
 > Un filo di ferro è stato piegato in modo da assumere la forma di ferro di cavallo (che vedete in figura). Se tracciate due rette, in quanti pezzi al massimo potete suddividere il vostro filo di ferro? (I pezzi ottenuti dopo aver tracciato la prima retta non possono essere spostati)
 
-![[src_bocconi_autunno_2011__Q03.png]]
+![[src_bocconi_autunno_2011__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]
@@ -107,7 +110,7 @@ level: Giochi d'Autunno
 
 > A piece of wire has been bent to take the shape of a horseshoe (which you can see in the figure). If you draw two straight lines, into at most how many pieces can you divide your piece of wire? (The pieces obtained after drawing the first straight line cannot be moved.)
 
-![[src_bocconi_autunno_2011__Q03.png]]
+![[src_bocconi_autunno_2011__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casework|Case analysis]], [[method_estremalita|Extremal principle]]
@@ -125,7 +128,7 @@ level: Giochi d'Autunno
 
 > È una sveglia che, illuminandosi, segnala tutte le ore e i minuti a partire da 00:00 fino a 23:59. Quante volte in 24 ore, illuminandosi, indica contemporaneamente uno "0", un "1" e due "2"?
 
-![[src_bocconi_autunno_2011__Q04.png]]
+![[src_bocconi_autunno_2011__q04.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -142,7 +145,7 @@ level: Giochi d'Autunno
 
 > It is an alarm clock that, when it lights up, indicates all the hours and minutes from 00:00 to 23:59. How many times in 24 hours does it, when it lights up, simultaneously show a "0", a "1", and two "2"s?
 
-![[src_bocconi_autunno_2011__Q04.png]]
+![[src_bocconi_autunno_2011__q04.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_conteggio|Combinatorial counting]], [[method_casework|Case analysis]]
@@ -160,7 +163,7 @@ level: Giochi d'Autunno
 
 > Disponendo 14 quadratini bianchi lungo tutto il perimetro di un rettangolo, si possono "accerchiare" 4 oppure 6 quadratini grigi (come si vede in figura). Adesso Liliana, di quadratini bianchi da disporre lungo il perimetro di un rettangolo di opportune dimensioni, ne ha ben 20. Quanti quadratini grigi può "accerchiare" al massimo?
 
-![[src_bocconi_autunno_2011__Q05.png]]
+![[src_bocconi_autunno_2011__q05.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]]
@@ -177,7 +180,7 @@ level: Giochi d'Autunno
 
 > By placing 14 small white squares along the entire perimeter of a rectangle, you can "encircle" either 4 or 6 small grey squares (as shown in the figure). Now Liliana has a total of 20 small white squares to place along the perimeter of a rectangle of suitable dimensions. What is the maximum number of small grey squares she can "encircle"?
 
-![[src_bocconi_autunno_2011__Q05.png]]
+![[src_bocconi_autunno_2011__q05.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_geometria_piana|Plane geometry]]
@@ -259,7 +262,7 @@ level: Giochi d'Autunno
 
 > Utilizzando i cinque gettoni della figura (tutti o in parte), scrivete un multiplo di 2012.
 
-![[src_bocconi_autunno_2011__Q08.png]]
+![[src_bocconi_autunno_2011__q08.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_congruenze|Congruenze]], [[method_casework|Casework]]
@@ -276,7 +279,7 @@ level: Giochi d'Autunno
 
 > Using the five tokens in the figure (all or some of them), write a multiple of 2012.
 
-![[src_bocconi_autunno_2011__Q08.png]]
+![[src_bocconi_autunno_2011__q08.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_congruenze|Modular arithmetic / congruences]], [[method_casework|Case analysis]]
@@ -294,7 +297,7 @@ level: Giochi d'Autunno
 
 > Jacub ha trovato sette pezzi di carta identici tra loro, tutti a forma di Y (come in figura a destra). Li vuole sistemare, ruotandoli e capovolgerli, in una griglia (come in figura a sinistra) stessa che si sovrappongono. Come fare?
 
-![[src_bocconi_autunno_2011__Q09.png]]
+![[src_bocconi_autunno_2011__q09.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]]
@@ -311,7 +314,7 @@ level: Giochi d'Autunno
 
 > Jacub has found seven pieces of paper that are identical to one another, all shaped like a Y (as in the figure on the right). He wants to arrange them—by rotating and flipping them—in a grid (as in the figure on the left) in which they overlap. How can he do it?
 
-![[src_bocconi_autunno_2011__Q09.png]]
+![[src_bocconi_autunno_2011__q09.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -329,7 +332,7 @@ level: Giochi d'Autunno
 
 > Il rettangolo della figura contiene tutti i numeri interi da 1 a 21. Il rettangolo è "magico" perché la somma dei numeri scritti sulle varie righe sia sempre la stessa e che anche le somme dei numeri nelle stesse colonne stiano tra di loro. Trovate i tredici numeri cancellati.
 
-![[src_bocconi_autunno_2011__Q10.png]]
+![[src_bocconi_autunno_2011__q10.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_congruenze|Congruenze]]
@@ -346,7 +349,7 @@ level: Giochi d'Autunno
 
 > The rectangle in the figure contains all the whole numbers from 1 to 21. The rectangle is "magic" because the sum of the numbers written in the various rows is always the same, and the sums of the numbers in the same columns are also equal to one another. Find the thirteen numbers that have been erased.
 
-![[src_bocconi_autunno_2011__Q10.png]]
+![[src_bocconi_autunno_2011__q10.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_logica|Logic, games, strategies]], [[topic_combinatoria|Combinatorics]]
@@ -396,7 +399,7 @@ level: Giochi d'Autunno
 
 > In figura vedete, all'interno di un quadrato, due triangoli equilateri con il lato che misura 16 cm. Qual è l'area del quadrato?
 
-![[src_bocconi_autunno_2011__Q12.png]]
+![[src_bocconi_autunno_2011__q12.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -413,7 +416,7 @@ level: Giochi d'Autunno
 
 > In the figure, you can see two equilateral triangles inside a square, with sides measuring 16 cm. What is the area of the square?
 
-![[src_bocconi_autunno_2011__Q12.png]]
+![[src_bocconi_autunno_2011__q12.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_coordinate|Coordinate method]]
@@ -431,7 +434,7 @@ level: Giochi d'Autunno
 
 > In figura vedete due quadrati della stessa dimensione, che delimitano nove regioni. Quante regioni complessivamente al massimo si possono avere, aggiungendo sulla figura un terzo quadrato della stessa dimensione?
 
-![[src_bocconi_autunno_2011__Q13.png]]
+![[src_bocconi_autunno_2011__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]
@@ -448,7 +451,7 @@ level: Giochi d'Autunno
 
 > In the figure, you can see two squares of the same size, which delimit nine regions. What is the maximum total number of regions that can be obtained by adding a third square of the same size to the figure?
 
-![[src_bocconi_autunno_2011__Q13.png]]
+![[src_bocconi_autunno_2011__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casework|Case analysis]], [[method_estremalita|Extremal principle]]
@@ -529,7 +532,7 @@ level: Giochi d'Autunno
 
 > La figura di vertici F, O, I, N è un parallelogramma la cui base misura 1001 m e la cui altezza misura 2012 m. Il punto S è situato sulla base NI a 905 m dal vertice I. Qual è l'area del quadrilatero BOIS?
 
-![[src_bocconi_autunno_2011__Q16.png]]
+![[src_bocconi_autunno_2011__q16.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -546,7 +549,7 @@ level: Giochi d'Autunno
 
 > The figure formed by the vertices F, O, I, N is a parallelogram whose base measures 1001 m and whose height measures 2012 m. Point S lies on the base NI, 905 m from vertex I. What is the area of quadrilateral BOIS?
 
-![[src_bocconi_autunno_2011__Q16.png]]
+![[src_bocconi_autunno_2011__q16.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_coordinate|Coordinate method]]
@@ -595,7 +598,7 @@ level: Giochi d'Autunno
 
 > Dividete la superficie della figura in quattro parti uguali della stessa forma (e ribaltamenti).
 
-![[src_bocconi_autunno_2011__Q18.png]]
+![[src_bocconi_autunno_2011__q18.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_casework|Casework]]
@@ -612,7 +615,7 @@ level: Giochi d'Autunno
 
 > Divide the surface of the figure into four equal parts of the same shape (and orientations).
 
-![[src_bocconi_autunno_2011__Q18.png]]
+![[src_bocconi_autunno_2011__q18.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_simmetria|Using symmetry]], [[method_casework|Case analysis]]

@@ -5,6 +5,10 @@ competition: Gara a Squadre Cesenatico 2012 - Semifinale B
 family: archimede
 year: '2012'
 level: nazionale
+description: >-
+  Gara a Squadre Cesenatico 2012 - Semifinale B: 16 quesiti (nazionale, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2012_semifinale_b"></div>
 

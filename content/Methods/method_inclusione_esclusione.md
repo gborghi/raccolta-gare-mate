@@ -4,6 +4,9 @@ tipo: method
 concept_id: method_inclusione_esclusione
 tags:
   - graph/method
+description: >-
+  Metodo: Inclusione-esclusione. 115 quesiti risolti con questo metodo. Raccolta
+  Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/method_inclusione_esclusione.webp" alt="" loading="lazy">
 

@@ -5,6 +5,9 @@ competition: Japan EGMO Selection / Girls MO 2025
 family: jegmo
 year: '2025'
 level: JEGMO
+description: >-
+  Japan EGMO Selection / Girls MO 2025: 5 quesiti (JEGMO, Giappone). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jegmo14q"></div>
 

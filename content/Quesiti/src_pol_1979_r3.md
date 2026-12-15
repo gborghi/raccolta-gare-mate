@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 1979 — Round 3
 family: pol
 year: '1979'
 level: Olimpiade Polacca Round 3
+description: >-
+  Olimpiade Matematica Polacca 1979 — Round 3: 6 quesiti (Olimpiade Polacca
+  Round 3, Polonia). Argomenti principali: Algebra, Insiemi e funzioni,
+  Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_1979_r3"></div>
 

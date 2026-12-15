@@ -5,6 +5,10 @@ competition: Archimede 2003 - Gara Nazionale Individuale (Cesenatico)
 family: archimede
 year: '2003'
 level: nazionale
+description: >-
+  Archimede 2003 - Gara Nazionale Individuale (Cesenatico): 6 quesiti
+  (nazionale, Italia). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Logica, giochi, strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2003_individuale"></div>
 

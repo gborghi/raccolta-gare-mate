@@ -4,6 +4,10 @@ tipo: cluster
 cluster: 'Combinatoria, Logica e Probabilita'
 tags:
   - graph/cluster
+description: >-
+  Macro-area: Combinatoria, Logica e Probabilita. 3.328 quesiti su combinatoria,
+  logica, giochi, strategie e probabilita e statistica. Raccolta Gare di
+  Matematica.
 ---
 <img class="section-decor" src="../static/decor/combinatoria-logica-e-probabilita.webp" alt="" loading="lazy">
 

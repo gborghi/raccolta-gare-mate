@@ -4,6 +4,9 @@ tipo: cluster
 cluster: Aritmetica e Teoria dei Numeri
 tags:
   - graph/cluster
+description: >-
+  Macro-area: Aritmetica e Teoria dei Numeri. 3.259 quesiti su aritmetica /
+  teoria dei numeri. Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/aritmetica-e-teoria-dei-numeri.webp" alt="" loading="lazy">
 

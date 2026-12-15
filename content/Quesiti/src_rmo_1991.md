@@ -5,6 +5,9 @@ competition: Regional Mathematical Olympiad 1991
 family: rmo
 year: '1991'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 1991: 8 quesiti (RMO, India). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_1991"></div>
 

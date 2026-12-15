@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2014 — Nível 2 — Fase 1
 family: obm
 year: '2014'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2014 — Nível 2 — Fase 1: 25 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2014_n2_f1"></div>
 
@@ -270,7 +274,7 @@ level: OBM Nível 2
 >
 > (A) $1200\text{ cm}^2$ $\quad$ (B) $1300\text{ cm}^2$ $\quad$ (C) $1400\text{ cm}^2$ $\quad$ (D) $1500\text{ cm}^2$ $\quad$ (E) $1600\text{ cm}^2$
 
-![[src_obm_2014_n2_f1__Q05.png]]
+![[src_obm_2014_n2_f1__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_induzione|Induzione]]
@@ -288,7 +292,7 @@ level: OBM Nível 2
 > 
 > (A) $1200\text{ cm}^2$ $\quad$ (B) $1300\text{ cm}^2$ $\quad$ (C) $1400\text{ cm}^2$ $\quad$ (D) $1500\text{ cm}^2$ $\quad$ (E) $1600\text{ cm}^2$
 
-![[src_obm_2014_n2_f1__Q05.png]]
+![[src_obm_2014_n2_f1__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_induzione|Induzione]]
@@ -560,7 +564,7 @@ level: OBM Nível 2
 >
 > (A) 4 reais $\quad$ (B) 5 reais $\quad$ (C) 6 reais $\quad$ (D) 9 reais $\quad$ (E) 11 reais
 
-![[src_obm_2014_n2_f1__Q10.png]]
+![[src_obm_2014_n2_f1__q10.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
@@ -578,7 +582,7 @@ level: OBM Nível 2
 > 
 > (A) 4 reais $\quad$ (B) 5 reais $\quad$ (C) 6 reais $\quad$ (D) 9 reais $\quad$ (E) 11 reais
 
-![[src_obm_2014_n2_f1__Q10.png]]
+![[src_obm_2014_n2_f1__q10.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]], [[method_grafi|Graph theory]]
@@ -617,7 +621,7 @@ level: OBM Nível 2
 >
 > (A) $60\text{ m}^2$ $\quad$ (B) $80\text{ m}^2$ $\quad$ (C) $90\text{ m}^2$ $\quad$ (D) $100\text{ m}^2$ $\quad$ (E) Impossibile determinare
 
-![[src_obm_2014_n2_f1__Q11.png]]
+![[src_obm_2014_n2_f1__q11.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -634,7 +638,7 @@ level: OBM Nível 2
 > 
 > (A) $60\text{ m}^2$ $\quad$ (B) $80\text{ m}^2$ $\quad$ (C) $90\text{ m}^2$ $\quad$ (D) $100\text{ m}^2$ $\quad$ (E) Impossible to determine
 
-![[src_obm_2014_n2_f1__Q11.png]]
+![[src_obm_2014_n2_f1__q11.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -673,7 +677,7 @@ level: OBM Nível 2
 >
 > (A) figura A $\quad$ (B) figura B $\quad$ (C) figura C $\quad$ (D) figura D $\quad$ (E) figura E
 
-![[src_obm_2014_n2_f1__Q12.png]]
+![[src_obm_2014_n2_f1__q12.png]]
 
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
@@ -691,7 +695,7 @@ level: OBM Nível 2
 > 
 > (A) figure A $\quad$ (B) figure B $\quad$ (C) figure C $\quad$ (D) figure D $\quad$ (E) figure E
 
-![[src_obm_2014_n2_f1__Q12.png]]
+![[src_obm_2014_n2_f1__q12.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -840,7 +844,7 @@ level: OBM Nível 2
 >
 > (A) 216 $\quad$ (B) 125 $\quad$ (C) 120 $\quad$ (D) 56 $\quad$ (E) 30
 
-![[src_obm_2014_n2_f1__Q15.png]]
+![[src_obm_2014_n2_f1__q15.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
@@ -858,7 +862,7 @@ level: OBM Nível 2
 > 
 > (A) 216 $\quad$ (B) 125 $\quad$ (C) 120 $\quad$ (D) 56 $\quad$ (E) 30
 
-![[src_obm_2014_n2_f1__Q15.png]]
+![[src_obm_2014_n2_f1__q15.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]], [[method_bigezione|Bijection / correspondence]]
@@ -905,7 +909,7 @@ level: OBM Nível 2
 > - **(D)** Non utilizzare alcuna scia.\\
 > - **(E)** Non ci sono informazioni sufficienti per stabilirlo.
 
-![[src_obm_2014_n2_f1__Q16.png]]
+![[src_obm_2014_n2_f1__q16.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]
@@ -927,7 +931,7 @@ level: OBM Nível 2
 > - **(D)** Use neither trail.\\
 > - **(E)** There is not enough information to determine.
 
-![[src_obm_2014_n2_f1__Q16.png]]
+![[src_obm_2014_n2_f1__q16.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]
@@ -949,7 +953,7 @@ level: OBM Nível 2
 >
 > (A) $15^\circ$ $\quad$ (B) $20^\circ$ $\quad$ (C) $30^\circ$ $\quad$ (D) $40^\circ$ $\quad$ (E) $45^\circ$
 >
-> ![[src_obm_2014_n2_f1__Q17.png]]
+> ![[src_obm_2014_n2_f1__q17.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -968,7 +972,7 @@ level: OBM Nível 2
 >
 > (A) $15^\circ$ $\quad$ (B) $20^\circ$ $\quad$ (C) $30^\circ$ $\quad$ (D) $40^\circ$ $\quad$ (E) $45^\circ$
 
-![[src_obm_2014_n2_f1__Q17.png]]
+![[src_obm_2014_n2_f1__q17.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -986,7 +990,7 @@ level: OBM Nível 2
 > 
 > (A) $15^\circ$ $\quad$ (B) $20^\circ$ $\quad$ (C) $30^\circ$ $\quad$ (D) $40^\circ$ $\quad$ (E) $45^\circ$
 
-![[src_obm_2014_n2_f1__Q17.png]]
+![[src_obm_2014_n2_f1__q17.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -1326,7 +1330,7 @@ level: OBM Nível 2
 >
 > (A) $3 \cdot 2^{2014}$ $\quad$ (B) $4 \cdot 2^{2013}$ $\quad$ (C) $4^{2014}$ $\quad$ (D) $2 \cdot 3^{2014}$ $\quad$ (E) $3 \cdot 4^{2014}$
 >
-> ![[src_obm_2014_n2_f1__Q24.png]]
+> ![[src_obm_2014_n2_f1__q24.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -1345,7 +1349,7 @@ level: OBM Nível 2
 >
 > (A) $3 \cdot 2^{2014}$ $\quad$ (B) $4 \cdot 2^{2013}$ $\quad$ (C) $4^{2014}$ $\quad$ (D) $2 \cdot 3^{2014}$ $\quad$ (E) $3 \cdot 4^{2014}$
 
-![[src_obm_2014_n2_f1__Q24.png]]
+![[src_obm_2014_n2_f1__q24.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -1363,7 +1367,7 @@ level: OBM Nível 2
 > 
 > (A) $3 \cdot 2^{2014}$ $\quad$ (B) $4 \cdot 2^{2013}$ $\quad$ (C) $4^{2014}$ $\quad$ (D) $2 \cdot 3^{2014}$ $\quad$ (E) $3 \cdot 4^{2014}$
 
-![[src_obm_2014_n2_f1__Q24.png]]
+![[src_obm_2014_n2_f1__q24.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_conteggio|Conteggio]], [[method_casework|Casework]]

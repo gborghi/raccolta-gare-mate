@@ -5,6 +5,9 @@ competition: IMO 1977 (XIX International Mathematical Olympiad)
 family: imo
 year: '1977'
 level: IMO
+description: >-
+  IMO 1977 (XIX International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1977"></div>
 

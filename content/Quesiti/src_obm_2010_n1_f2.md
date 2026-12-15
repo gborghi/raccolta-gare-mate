@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2010 — Nível 1 — Fase 2
 family: obm
 year: '2010'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2010 — Nível 1 — Fase 2: 9 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2010_n1_f2"></div>
 
@@ -134,7 +138,7 @@ level: OBM Nível 1
 
 > Soninha ha dipinto sei facce di un cubo nel modo seguente: una faccia preta (nera) e la faccia opposta vermelha (rossa), una faccia amarela (gialla) e la faccia opposta azul (blu), una faccia branca (bianca) e la faccia opposta verde (verde). Guardando il cubo in modo da vedere tre facce contemporaneamente, e considerando solo l'insieme dei colori delle tre facce visibili, in quanti modi diversi si può vedere questo cubo?
 
-![[src_obm_2010_n1_f2__Q03.png]]
+![[src_obm_2010_n1_f2__q03.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]]
@@ -150,7 +154,7 @@ level: OBM Nível 1
 
 > Soninha painted six faces of a cube in the following way: one face preta (black) and the opposite face vermelha (red), one face amarela (yellow) and the opposite face azul (blue), one face branca (white) and the opposite face verde (green). Looking at the cube so as to see three faces at once, and considering only the set of colors of the three visible faces, in how many different ways can this cube be seen?
 
-![[src_obm_2010_n1_f2__Q03.png]]
+![[src_obm_2010_n1_f2__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Solid geometry]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -335,7 +339,7 @@ level: OBM Nível 1
 >
 > b) Nella $5$ª figura, qual è l'area del quadrato grigio?
 
-![[src_obm_2010_n1_f2__Q07.png]]
+![[src_obm_2010_n1_f2__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_conteggio|Conteggio]]
@@ -357,7 +361,7 @@ level: OBM Nível 1
 > 
 > b) In the $5$th figure, what is the area of the gray square?
 
-![[src_obm_2010_n1_f2__Q07.png]]
+![[src_obm_2010_n1_f2__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_conteggio|Conteggio]]
@@ -443,7 +447,7 @@ level: OBM Nível 1
 >
 > b) Qual è il numero minimo di tagli necessari per trasformare tre quadrati di aree rispettivamente pari a $4\,\text{cm}^2$, $9\,\text{cm}^2$ e $36\,\text{cm}^2$ in un unico quadrato?
 
-![[src_obm_2010_n1_f2__Q09.png]]
+![[src_obm_2010_n1_f2__q09.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -463,7 +467,7 @@ level: OBM Nível 1
 > 
 > b) What is the minimum number of cuts to transform three squares of areas $4\,\text{cm}^2$, $9\,\text{cm}^2$, and $36\,\text{cm}^2$ respectively into a single square?
 
-![[src_obm_2010_n1_f2__Q09.png]]
+![[src_obm_2010_n1_f2__q09.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]

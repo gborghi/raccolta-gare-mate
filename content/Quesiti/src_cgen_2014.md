@@ -5,6 +5,9 @@ competition: Concours Général des Lycées 2014 — Matematica
 family: concours_generale
 year: '2014'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 2014 — Matematica: 3 quesiti (Francia). Argomenti
+  principali: Combinatoria, Algebra, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_2014"></div>
 

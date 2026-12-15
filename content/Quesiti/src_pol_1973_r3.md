@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 1973 — Round 3
 family: pol
 year: '1973'
 level: Olimpiade Polacca Round 3
+description: >-
+  Olimpiade Matematica Polacca 1973 — Round 3: 6 quesiti (Olimpiade Polacca
+  Round 3, Polonia). Argomenti principali: Algebra, Geometria analitica,
+  Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_1973_r3"></div>
 

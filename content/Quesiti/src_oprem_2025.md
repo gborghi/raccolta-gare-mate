@@ -5,6 +5,10 @@ competition: Olympiades Nationales de Mathématiques (Première) 2025
 family: olympiades_premiere
 year: '2025'
 level: Olympiades Première
+description: >-
+  Olympiades Nationales de Mathématiques (Première) 2025: 16 quesiti (Olympiades
+  Première, Francia). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Algebra, Geometria solida.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_oprem_2025"></div>
 
@@ -47,7 +51,7 @@ level: Olympiades Première
 >
 > **(b)** Come si dovrebbe scegliere $n$ affinché, questa volta, $1 + 12 = 2$? Disegna un orologio corrispondente.
 
-![[src_oprem_2025__Q01.png]]
+![[src_oprem_2025__q01.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
 **Metodo:** [[method_congruenze|Congruenze]]
@@ -71,7 +75,7 @@ level: Olympiades Première
 > 
 > **(b)** How should $n$ be chosen so that, this time, $1 + 12 = 2$? Draw a corresponding clock.
 
-![[src_oprem_2025__Q01.png]]
+![[src_oprem_2025__q01.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
 **Metodo:** [[method_congruenze|Congruenze]]
@@ -159,7 +163,7 @@ level: Olympiades Première
 
 > **3. Chi fa matematica è chi non beve.** Una coppa di champagne conica è piena a raso. Ma la persona a cui è destinata non la vuole. La vuota in altre coppe inizialmente vuote e identiche, riempiendo ciascuna fino a metà della sua altezza $h$. Quante coppe riempie così?
 
-![[src_oprem_2025__Q03.png]]
+![[src_oprem_2025__q03.png]]
 
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
@@ -176,7 +180,7 @@ level: Olympiades Première
 
 > **3. The one who does mathematics is the one who does not drink.** A conical champagne coupe is filled to the brim. But the person for whom it is intended does not want it. She empties it into other initially empty identical coupes, filling each of them up to half of their height $h$. How many coupes does she thereby fill?
 
-![[src_oprem_2025__Q03.png]]
+![[src_oprem_2025__q03.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -212,7 +216,7 @@ level: Olympiades Première
 >
 > **4. O meglio, un po'.** Un bicchiere è costituito da un emisfero (rappresentato di fronte, in sezione trasversale, da un semicerchio ai fini del disegno). Il bicchiere è riempito fino a metà della sua altezza $h$. Qual è l'angolo massimo di inclinazione con cui si può inclinare il bicchiere senza far fuoriuscire il liquido?
 
-![[src_oprem_2025__Q04.png]]
+![[src_oprem_2025__q04.png]]
 
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_trigonometria|Trigonometria]], [[topic_geometria_piana|Geometria piana]]
@@ -230,7 +234,7 @@ level: Olympiades Première
 > 
 > **4. Or rather, a little.** A glass is formed by a hemisphere (represented opposite in cross-section by a semicircle for the drawing). The glass is filled up to half of its height $h$. What is the maximum angle of inclination at which one can tilt the glass without spilling the liquid?
 
-![[src_oprem_2025__Q04.png]]
+![[src_oprem_2025__q04.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_trigonometria|Trigonometria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -330,7 +334,7 @@ level: Olympiades Première
 >
 > **6. E per prendere un dessert.** Si consideri una porzione di torta rappresentata da un settore angolare avente la forma di un quarto di disco (apertura angolare $\frac{\pi}{2}$). Si vuole dividerla in due parti uguali. Ma in modo originale: tagliandola non lungo la bisettrice dell'angolo, bensì lungo l'asse di simmetria, in modo che l'area della parte destra sia uguale all'area della parte sinistra. Dove si deve effettuare il taglio? (Si introdurranno tutte le variabili necessarie per risolvere il problema.)
 
-![[src_oprem_2025__Q06.png]]
+![[src_oprem_2025__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -348,7 +352,7 @@ level: Olympiades Première
 > 
 > **6. And to take a dessert.** Consider a portion of tart represented by an angular sector having the shape of a quarter of a disc (angular opening $\frac{\pi}{2}$). One wishes to divide it into two equal parts. But in an original way: by cutting it not along the angular bisector, but along the axis of symmetry, so that the area of the right piece would equal the area of the left piece. Where should the cut be made? (One will introduce all the variables necessary to solve the problem.)
 
-![[src_oprem_2025__Q06.png]]
+![[src_oprem_2025__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -385,7 +389,7 @@ level: Olympiades Première
 >
 > **7. Pitagora nello spazio (teorema di de Gua).** Dimostrare che, in un tetraedro trirettangolo (con tre angoli retti in un unico vertice), vale a dire in un angolo di un parallelepipedo rettangolo, il quadrato dell'area della faccia obliqua è uguale alla somma dei quadrati delle aree delle altre tre facce.
 
-![[src_oprem_2025__Q07.png]]
+![[src_oprem_2025__q07.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -403,7 +407,7 @@ level: Olympiades Première
 > 
 > **7. 3D Pythagoras (de Gua's theorem).** Show that, in a trirectangular tetrahedron (three right angles at one vertex), that is to say a corner of a rectangular parallelepiped, the square of the area of the oblique face equals the sum of the squares of the areas of the three other faces.
 
-![[src_oprem_2025__Q07.png]]
+![[src_oprem_2025__q07.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_coordinate|Coordinate]]

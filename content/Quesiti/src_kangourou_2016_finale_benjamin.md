@@ -5,6 +5,10 @@ competition: Kangourou 2016 finale nazionale Benjamin
 family: kangourou
 year: '2016'
 level: kangourou
+description: >-
+  Kangourou 2016 finale nazionale Benjamin: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2016_finale_benjamin"></div>
 
@@ -49,7 +53,7 @@ level: kangourou
 
 *lato del triangolo piu grande*
 
-![[src_kangourou_2016_finale_benjamin__probB2.png]]
+![[src_kangourou_2016_finale_benjamin__probb2.png]]
 
 > Osserva la figura. Tutti i triangoli che puoi vedere sono equilateri: i lati di quello nero (il più piccolo) sono lunghi $2$ cm, i lati di quelli grigi sono lunghi tutti $5$ cm. Quanto sono lunghi i lati del triangolo più grande (quello che li contiene tutti)? Come suggerisce la figura, i lati dei triangoli grigi e di quello nero che hanno vertici in comune stanno su una stessa retta. (vedi figura)
 
@@ -66,7 +70,7 @@ level: kangourou
 
 *Side of the larger triangle*
 
-![[src_kangourou_2016_finale_benjamin__probB2.png]]
+![[src_kangourou_2016_finale_benjamin__probb2.png]]
 
 > Observe the figure. All the triangles you can see are equilateral: the sides of the black one (the smallest) are $2$ cm long, and the sides of the grey ones are all $5$ cm long. How long are the sides of the largest triangle (the one that contains all of them)? As the figure suggests, the sides of the grey triangles and of the black triangle that share vertices lie on the same straight line. (see figure)
 

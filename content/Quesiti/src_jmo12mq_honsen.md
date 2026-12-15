@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2002 — Honsen (Final)
 family: jmo
 year: '2002'
 level: JMO Honsen
+description: >-
+  Japan Mathematical Olympiad 2002 — Honsen (Final): 5 quesiti (JMO Honsen,
+  Giappone). Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo12mq_honsen"></div>
 

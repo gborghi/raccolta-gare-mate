@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 2024-25 — Round 1
 family: bmo
 year: '2024'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 2024-25 — Round 1: 6 quesiti (BMO Round 1, Regno
+  Unito). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_2024-25_round1"></div>
 

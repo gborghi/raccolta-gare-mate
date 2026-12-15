@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2001 — Nível 1 — Fase 1
 family: obm
 year: '2001'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2001 — Nível 1 — Fase 1: 20 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2001_n1_f1"></div>
 
@@ -91,7 +95,7 @@ level: OBM Nível 1
 >
 > (A) $4$ \quad (B) $14$ \quad (C) $60$ \quad (D) $120$ \quad (E) $24$
 
-![[src_obm_2001_n1_f1__Q02.png]]
+![[src_obm_2001_n1_f1__q02.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
@@ -109,7 +113,7 @@ level: OBM Nível 1
 > 
 > (A) $4$ \quad (B) $14$ \quad (C) $60$ \quad (D) $120$ \quad (E) $24$
 
-![[src_obm_2001_n1_f1__Q02.png]]
+![[src_obm_2001_n1_f1__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -360,7 +364,7 @@ level: OBM Nível 1
 >
 > (A) $7$ \quad (B) $49$ \quad (C) $13$ \quad (D) $21$ \quad (E) È impossibile formare un triangolo equilatero con questo numero di triangoli $T$
 
-![[src_obm_2001_n1_f1__Q07.png]]
+![[src_obm_2001_n1_f1__q07.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -378,7 +382,7 @@ level: OBM Nível 1
 > 
 > (A) $7$ \quad (B) $49$ \quad (C) $13$ \quad (D) $21$ \quad (E) It is impossible to form an equilateral triangle with this number of triangles $T$
 
-![[src_obm_2001_n1_f1__Q07.png]]
+![[src_obm_2001_n1_f1__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_conteggio|Combinatorial counting]]
@@ -470,7 +474,7 @@ level: OBM Nível 1
 >
 > (A) $30$ \quad (B) $35$ \quad (C) $40$ \quad (D) $45$ \quad (E) $50$
 
-![[src_obm_2001_n1_f1__Q09.png]]
+![[src_obm_2001_n1_f1__q09.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica, giochi, strategie]]
@@ -488,7 +492,7 @@ level: OBM Nível 1
 > 
 > (A) $30$ \quad (B) $35$ \quad (C) $40$ \quad (D) $45$ \quad (E) $50$
 
-![[src_obm_2001_n1_f1__Q09.png]]
+![[src_obm_2001_n1_f1__q09.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logic, games and strategies]]
 **Metodo:** [[method_estremalita|Estremalità]]
@@ -533,7 +537,7 @@ level: OBM Nível 1
 >
 > (A), (B), (C), (D), (E) — vedere le figure nell'originale (ciascuna mostra i numeri $2001$ e $2000$ racchiusi tra parentesi quadre).
 
-![[src_obm_2001_n1_f1__Q10.png]]
+![[src_obm_2001_n1_f1__q10.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_congruenze|Congruenze]]
@@ -551,7 +555,7 @@ level: OBM Nível 1
 > 
 > (A), (B), (C), (D), (E) — see the figures in the original (each shows the numbers $2001$ and $2000$ with a bracket).
 
-![[src_obm_2001_n1_f1__Q10.png]]
+![[src_obm_2001_n1_f1__q10.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_congruenze|Congruenze]]
@@ -1061,7 +1065,7 @@ level: OBM Nível 1
 >
 > (A) $55$ \quad (B) $65$ \quad (C) $75$ \quad (D) $85$ \quad (E) $100$
 
-![[src_obm_2001_n1_f1__Q20.png]]
+![[src_obm_2001_n1_f1__q20.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -1079,7 +1083,7 @@ level: OBM Nível 1
 > 
 > (A) $55$ \quad (B) $65$ \quad (C) $75$ \quad (D) $85$ \quad (E) $100$
 
-![[src_obm_2001_n1_f1__Q20.png]]
+![[src_obm_2001_n1_f1__q20.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_conteggio|Conteggio]]

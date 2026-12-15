@@ -5,6 +5,9 @@ competition: Coupe Animath Printemps 2022
 family: coupe_animath
 year: '2022'
 level: Coupe Animath Printemps
+description: >-
+  Coupe Animath Printemps 2022: 15 quesiti (Francia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_canimath_2022_printemps"></div>
 

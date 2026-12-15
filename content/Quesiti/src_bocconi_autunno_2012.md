@@ -5,6 +5,9 @@ competition: Giochi d'Autunno 2012
 family: bocconi
 year: '2012'
 level: Giochi d'Autunno
+description: >-
+  Giochi d'Autunno 2012: 15 quesiti (Italia). Argomenti principali: Aritmetica /
+  Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_autunno_2012"></div>
 
@@ -118,7 +121,7 @@ level: Giochi d'Autunno
 
 > Angelo si diverte con questo gioco dove l'unico movimento autorizzato è quello di spostare un gettone alla volta dalla casella dove si trova ad una casella adiacente vuota (che ha un lato in comune). In quante mosse, al minimo, Angelo potrà scambiare tra loro i gettoni bianchi con quelli neri?
 
-![[src_bocconi_autunno_2012__Q04.png]]
+![[src_bocconi_autunno_2012__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica, giochi, strategie]]
 **Metodo:** [[method_invarianti|Invarianti]], [[method_estremalita|Estremalità]]
@@ -135,7 +138,7 @@ level: Giochi d'Autunno
 
 > Angelo is amused by this game, in which the only allowed move is to move one token at a time from the square it occupies to an adjacent empty square (one that shares a side with it). In at least how many moves will Angelo be able to swap the white tokens with the black ones?
 
-![[src_bocconi_autunno_2012__Q04.png]]
+![[src_bocconi_autunno_2012__q04.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_logica|Logic, games and strategies]]
@@ -154,7 +157,7 @@ level: Giochi d'Autunno
 
 > Le caselle del triangolo in figura contengono tutti i numeri interi da 1 a 9. Come vedete, due numeri sono stati già scritti. Si sa anche che la somma dei numeri scritti su uno stesso lato del triangolo è sempre uguale a 20. Quale numero bisogna scrivere allora nel vertice in basso a sinistra?
 
-![[src_bocconi_autunno_2012__Q05.png]]
+![[src_bocconi_autunno_2012__q05.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Simmetria]], [[method_doppio_conteggio|Doppio conteggio]]
@@ -171,7 +174,7 @@ level: Giochi d'Autunno
 
 > The cells of the triangle in the figure contain all the integers from 1 to 9. As you can see, two numbers have already been written. It is also known that the sum of the numbers written on the same side of the triangle is always equal to 20. Then which number must be written in the bottom-left vertex?
 
-![[src_bocconi_autunno_2012__Q05.png]]
+![[src_bocconi_autunno_2012__q05.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]
@@ -251,7 +254,7 @@ level: Giochi d'Autunno
 
 > Quante volte compreso l'esempio già tracciato in figura riuscite a leggere la parola «TESTS» seguendo un percorso che vi fa passare da una casella ad un'altra per un loro lato comune, senza però mai passare due volte per una stessa casella?
 
-![[src_bocconi_autunno_2012__Q08.png]]
+![[src_bocconi_autunno_2012__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -268,7 +271,7 @@ level: Giochi d'Autunno
 
 > How many times, including the example already sketched in the figure, can you read the word "TESTS" by following a path that takes you from one cell to another along their common side, without ever passing through the same cell twice?
 
-![[src_bocconi_autunno_2012__Q08.png]]
+![[src_bocconi_autunno_2012__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_conteggio|Combinatorial counting]], [[method_casework|Case analysis]]
@@ -286,7 +289,7 @@ level: Giochi d'Autunno
 
 > Milena sostituisce a ogni simbolo sempre una stessa cifra, facendo in modo che ai simboli diversi corrispondano però cifre diverse. Come vedete, ottiene come risultato dell'addizione un numero di tre cifre in cui le cifre delle centinaia e delle unità sono uguali tra loro. Qual è il più grande valore possibile del primo addendo $\square\!\heartsuit\!\Upsilon\!\Upsilon$?
 
-![[src_bocconi_autunno_2012__Q09.png]]
+![[src_bocconi_autunno_2012__q09.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]
@@ -303,7 +306,7 @@ level: Giochi d'Autunno
 
 > Milena always substitutes the same digit for each symbol, while making sure that different symbols correspond to different digits. As you can see, she gets a three-digit sum in which the hundreds digit and the units digit are equal. What is the greatest possible value of the first addend $\square\!\heartsuit\!\Upsilon\!\Upsilon$?
 
-![[src_bocconi_autunno_2012__Q09.png]]
+![[src_bocconi_autunno_2012__q09.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_casework|Case analysis]], [[method_estremalita|Extremal principle]]
@@ -322,7 +325,7 @@ level: Giochi d'Autunno
 
 > Quanti quadrati riuscite a vedere in questa griglia di 64 caselle?
 
-![[src_bocconi_autunno_2012__Q10.png]]
+![[src_bocconi_autunno_2012__q10.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casi_conteggio|Conteggio per casi]]
@@ -339,7 +342,7 @@ level: Giochi d'Autunno
 
 > How many squares can you see in this 64-square grid?
 
-![[src_bocconi_autunno_2012__Q10.png]]
+![[src_bocconi_autunno_2012__q10.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]]
@@ -358,7 +361,7 @@ level: Giochi d'Autunno
 
 > Dividete la superficie in figura, seguendo le linee della quadrettatura, in cinque parti sovrapponibili (eventualmente mediante qualche rotazione).
 
-![[src_bocconi_autunno_2012__Q11.png]]
+![[src_bocconi_autunno_2012__q11.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_casework|Casework]]
@@ -374,7 +377,7 @@ level: Giochi d'Autunno
 
 > Divide the surface in the figure, following the lines of the grid, into five superposable parts (possibly by means of some rotation).
 
-![[src_bocconi_autunno_2012__Q11.png]]
+![[src_bocconi_autunno_2012__q11.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_simmetria|Using symmetry]], [[method_casework|Case analysis]]
@@ -456,7 +459,7 @@ level: Giochi d'Autunno
 
 > Il quadrato grande è stato ottenuto da quello più piccolo (scuro) prolungando i suoi lati di un segmento, come vedete in figura, e poi congiungendo i punti così trovati. Qual è la lunghezza del lato minore nei quattro triangoli rettangoli, sapendo che l'area del quadrato piccolo (scuro) vale $1\,\text{m}^2$ e che l'area di ciascun triangolo rettangolo è di $0{,}5\,\text{m}^2$? Date la risposta in $\text{cm}$ eventualmente sostituendo $\sqrt{2}$ con $1{,}414$; $\sqrt{3}$ con $1{,}732$; $\sqrt{5}$ con $2{,}236$ e arrotondando poi il risultato al più vicino.
 
-![[src_bocconi_autunno_2012__Q14.png]]
+![[src_bocconi_autunno_2012__q14.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -473,7 +476,7 @@ level: Giochi d'Autunno
 
 > The large square was obtained from the smaller (dark) one by extending its sides by a line segment, as you can see in the figure, and then joining the points thus found. What is the length of the shorter leg in the four right-angled triangles, given that the area of the small (dark) square is $1\,\text{m}^2$ and that the area of each right-angled triangle is $0{,}5\,\text{m}^2$? Give the answer in $\text{cm}$, possibly replacing $\sqrt{2}$ with $1{,}414$; $\sqrt{3}$ with $1{,}732$; $\sqrt{5}$ with $2{,}236$, and then rounding the result to the nearest value.
 
-![[src_bocconi_autunno_2012__Q14.png]]
+![[src_bocconi_autunno_2012__q14.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_algebra|Algebra]]

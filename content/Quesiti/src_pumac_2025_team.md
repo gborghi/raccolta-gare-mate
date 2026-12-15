@@ -5,6 +5,10 @@ competition: PUMaC 2025 — Team Round (gara a squadre)
 family: pumac
 year: '2025'
 level: PUMaC Team Round
+description: >-
+  PUMaC 2025 — Team Round (gara a squadre): 15 quesiti (PUMaC Team Round, Stati
+  Uniti). Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pumac_2025_team"></div>
 

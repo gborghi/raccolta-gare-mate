@@ -5,6 +5,10 @@ competition: Kangourou 2021 Benjamin - semifinale
 family: kangourou
 year: '2021'
 level: kangourou
+description: >-
+  Kangourou 2021 Benjamin - semifinale: 18 quesiti (kangourou, Italia).
+  Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri, Logica,
+  giochi, strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2021_benjamin_semifinale"></div>
 

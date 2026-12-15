@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2001 — Nível 2 — Fase 3
 family: obm
 year: '2001'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2001 — Nível 2 — Fase 3: 6 quesiti (OBM
+  Nível 2). Argomenti principali: Geometria piana, Algebra, Aritmetica / Teoria
+  dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2001_n2_f3"></div>
 
@@ -41,7 +45,7 @@ level: OBM Nível 2
 >
 > **b)** Se la diagonale $AC$ è il doppio della larghezza $AD$, qual è l'area del rombo $AMCN$?
 
-![[src_obm_2001_n2_f3__Q01.png]]
+![[src_obm_2001_n2_f3__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -61,7 +65,7 @@ level: OBM Nível 2
 > 
 > **b)** If the diagonal $AC$ is twice the width $AD$, what is the area of the rhombus $AMCN$?
 
-![[src_obm_2001_n2_f3__Q01.png]]
+![[src_obm_2001_n2_f3__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -108,7 +112,7 @@ level: OBM Nível 2
 >
 > Nel disegno di Maria (a sinistra), due celle adiacenti nella riga superiore contengono $11$ e $20$, e una cella più in basso contiene $31$. Nel disegno di Célia (a destra), due celle adiacenti nella riga superiore contengono $11$ e $20$, e una cella più in basso contiene $31$ (posizionata in una posizione relativa diversa rispetto al disegno di Maria).
 
-![[src_obm_2001_n2_f3__Q02.png]]
+![[src_obm_2001_n2_f3__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_casework|Casework]], [[method_invarianti|Invarianti]]
@@ -130,7 +134,7 @@ level: OBM Nível 2
 > 
 > In Maria's drawing (left), two adjacent cells in the top row contain $11$ and $20$, and a cell lower down contains $31$. In C\u00e9lia's drawing (right), two adjacent cells in the top row contain $11$ and $20$, and a cell lower down contains $31$ (placed in a different relative position than in Maria's drawing).
 
-![[src_obm_2001_n2_f3__Q02.png]]
+![[src_obm_2001_n2_f3__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_casework|Casework]], [[method_invarianti|Invarianti]]
@@ -163,7 +167,7 @@ level: OBM Nível 2
 
 > Dato un numero intero positivo $h$, dimostrare che esiste solo un numero finito di triangoli con lati interi $a$, $b$, $c$ e altezza relativa al lato $c$ pari a $h$.
 
-![[src_obm_2001_n2_f3__Q03.png]]
+![[src_obm_2001_n2_f3__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_disuguaglianze|Disuguaglianze]], [[method_estremalita|Estremalità]]
@@ -179,7 +183,7 @@ level: OBM Nível 2
 
 > Given a positive integer $h$, prove that there exists only a finite number of triangles with integer sides $a$, $b$, $c$ and altitude relative to side $c$ equal to $h$.
 
-![[src_obm_2001_n2_f3__Q03.png]]
+![[src_obm_2001_n2_f3__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_disuguaglianze|Disuguaglianze]], [[method_estremalita|Estremalità]]

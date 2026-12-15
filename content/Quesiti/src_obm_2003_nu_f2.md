@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2003 — Nível Universitário
 family: obm
 year: '2003'
 level: OBM Nível Universitário
+description: >-
+  Olimpíada Brasileira de Matemática 2003 — Nível Universitário — Fase 2: 6
+  quesiti (OBM Nível Universitário). Argomenti principali: Algebra,
+  Disuguaglianze, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2003_nu_f2"></div>
 

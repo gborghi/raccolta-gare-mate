@@ -5,6 +5,9 @@ competition: Kangourou Coppa Squadre 2013 Finale
 family: kangourou
 year: '2013'
 level: squadre
+description: >-
+  Kangourou Coppa Squadre 2013 Finale: 15 quesiti (squadre, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2013_squadre_f"></div>
 

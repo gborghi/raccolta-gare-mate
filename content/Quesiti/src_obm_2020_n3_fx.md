@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2020 — Nível 3 — Fase x
 family: obm
 year: '2020'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2020 — Nível 3 — Fase x: 6 quesiti (OBM
+  Nível 3). Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2020_n3_fx"></div>
 

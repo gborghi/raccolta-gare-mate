@@ -5,6 +5,9 @@ competition: Concours Général des Lycées 2015 — Matematica
 family: concours_generale
 year: '2015'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 2015 — Matematica: 3 quesiti (Francia). Argomenti
+  principali: Algebra, Disuguaglianze, Equazioni funzionali / successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_2015"></div>
 

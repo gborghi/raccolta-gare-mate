@@ -5,6 +5,10 @@ competition: Gara a Squadre Roma Tor Vergata 2017 - Qualificazione
 family: archimede
 year: '2017'
 level: squadre
+description: >-
+  Gara a Squadre Roma Tor Vergata 2017 - Qualificazione: 20 quesiti (squadre,
+  Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_squadre_2017_roma"></div>
 

@@ -5,6 +5,9 @@ competition: Giochi di Archimede 2017 - Biennio
 family: archimede
 year: '2017'
 level: biennio
+description: >-
+  Giochi di Archimede 2017 - Biennio: 16 quesiti (biennio, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2017_biennio"></div>
 

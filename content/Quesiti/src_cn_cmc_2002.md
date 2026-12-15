@@ -5,6 +5,9 @@ competition: China Mathematical Competition 2002
 family: cmc
 year: '2002'
 level: China Mathematical Competition
+description: >-
+  China Mathematical Competition 2002: 14 quesiti (Cina). Argomenti principali:
+  Algebra, Geometria analitica, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmc_2002"></div>
 
@@ -299,7 +302,7 @@ level: China Mathematical Competition
 
 > As shown in the diagram, points $P_1, P_2, \cdots, P_{10}$ are either the vertices or the midpoints of the edges of a tetrahedron respectively. Then there are \underline{\quad} groups of four points $(P_{i_1}, P_{i_2}, P_{i_3}, P_{i_4})$ ($1 \le i_1 < i_2 < i_3 < i_4 \le 10$) on the same plane.
 
-![[src_cn_cmc_2002__Q09.png]]
+![[src_cn_cmc_2002__q09.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -316,7 +319,7 @@ level: China Mathematical Competition
 
 > Come mostrato nel diagramma, i punti $P_1, P_2, \cdots, P_{10}$ sono rispettivamente i vertici o i punti medi degli spigoli di un tetraedro. Inoltre, vi sono \underline{\quad} gruppi di quattro punti $(P_{i_1}, P_{i_2}, P_{i_3}, P_{i_4})$ ($1 \le i_1 < i_2 < i_3 < i_4 \le 10$) su uno stesso piano.
 
-![[src_cn_cmc_2002__Q09.png]]
+![[src_cn_cmc_2002__q09.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]]
@@ -440,7 +443,7 @@ level: China Mathematical Competition
 
 > Given $A(0, 2)$ and two points $B$ and $C$ on the parabola $y^2 = x + 4$ such that $AB \perp BC$, find the range of values for the $y$-coordinate of point $C$.
 
-![[src_cn_cmc_2002__Q13.png]]
+![[src_cn_cmc_2002__q13.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_casework|Casework]]
@@ -456,7 +459,7 @@ level: China Mathematical Competition
 
 > Dati $A(0, 2)$ e due punti $B$ e $C$ sulla parabola $y^2 = x + 4$ tali che $AB \perp BC$, determina l'intervallo di valori della coordinata $y$ del punto $C$.
 
-![[src_cn_cmc_2002__Q13.png]]
+![[src_cn_cmc_2002__q13.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_casework|Casework]]
@@ -477,7 +480,7 @@ level: China Mathematical Competition
 > (1) Find a formula for the general term of the sequence $\{S_k\}$.
 > (2) Find $\lim_{n \to \infty} S_n$.
 
-![[src_cn_cmc_2002__Q14.png]]
+![[src_cn_cmc_2002__q14.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]], [[topic_funzionali|Functional equations / sequences]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]], [[method_telescoping|Telescoping]]
@@ -495,7 +498,7 @@ level: China Mathematical Competition
 >
 > (1) Trova una formula per il termine generale della successione $\{S_k\}$. (2) Trova $\lim_{n \to \infty} S_n$.
 
-![[src_cn_cmc_2002__Q14.png]]
+![[src_cn_cmc_2002__q14.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]], [[topic_funzionali|Equazioni funzionali / successioni]]

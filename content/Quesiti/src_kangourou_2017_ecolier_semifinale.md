@@ -5,6 +5,10 @@ competition: Kangourou 2017 Ecolier - Semifinale individuale
 family: kangourou
 year: '2017'
 level: kangourou
+description: >-
+  Kangourou 2017 Ecolier - Semifinale individuale: 15 quesiti (kangourou,
+  Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Logica, giochi,
+  strategie, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2017_ecolier_semifinale"></div>
 

@@ -5,6 +5,9 @@ competition: IMO 1961 (III International Olympiad)
 family: imo
 year: '1961'
 level: IMO
+description: >-
+  IMO 1961 (III International Olympiad): 6 quesiti (Italia). Argomenti
+  principali: Geometria piana, Trigonometria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1961"></div>
 

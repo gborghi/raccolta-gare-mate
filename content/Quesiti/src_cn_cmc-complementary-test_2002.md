@@ -5,6 +5,9 @@ competition: China Mathematical Competition (Complementary Test) 2002
 family: cmc-complementary-test
 year: '2002'
 level: China Mathematical Competition (Complementary Test)
+description: >-
+  China Mathematical Competition (Complementary Test) 2002: 1 quesito (Cina).
+  Argomenti principali: Algebra, Disuguaglianze, Insiemi e funzioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmc-complementary-test_2002"></div>
 

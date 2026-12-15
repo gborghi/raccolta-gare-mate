@@ -5,6 +5,10 @@ competition: Kangourou 2019 Finale nazionale Ecolier
 family: kangourou
 year: '2019'
 level: kangourou
+description: >-
+  Kangourou 2019 Finale nazionale Ecolier: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Logica, giochi,
+  strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2019_ecolier_finale"></div>
 
@@ -17,7 +21,7 @@ level: kangourou
 
 *Vertice dove si ferma la formica dopo 2019 cm sul percorso ABCDEFCGA*
 
-![[src_kangourou_2019_ecolier_finale__probE1.png]]
+![[src_kangourou_2019_ecolier_finale__probe1.png]]
 
 > Nel disegno vedi due quadrati, ciascuno di lato $3$ cm, uniti per il vertice $C$. Una formica parte dal punto $A$ e percorre il bordo della figura seguendo il tragitto $ABCDEFCGA$. La formica ripete il percorso più volte. Dopo aver percorso una distanza di $2019$ cm, la formica si stanca e si ferma nel vertice in cui si trova in quel momento. Quale lettera lo denota?
 
@@ -34,7 +38,7 @@ level: kangourou
 
 *Vertex where the ant stops after 2019 cm along the path ABCDEFCGA*
 
-![[src_kangourou_2019_ecolier_finale__probE1.png]]
+![[src_kangourou_2019_ecolier_finale__probe1.png]]
 
 > In the drawing, you see two squares, each with a side of $3$ cm, joined at vertex $C$. An ant starts at point $A$ and travels along the edge of the figure following the path $ABCDEFCGA$. The ant repeats the path several times. After traveling a distance of $2019$ cm, the ant gets tired and stops at the vertex where it is at that moment. Which letter denotes it?
 
@@ -176,7 +180,7 @@ level: kangourou
 
 *Minimo numero di scambi per riordinare 4 2 3 9 8 1 7 5 6*
 
-![[src_kangourou_2019_ecolier_finale__probE6.png]]
+![[src_kangourou_2019_ecolier_finale__probe6.png]]
 
 > Ogni giorno un insegnante riordina i $9$ volumi di una piccola enciclopedia di classe, in modo che i numeri che denotano i volumi siano in ordine crescente da sinistra a destra. Per farlo prende due volumi in posizione errata (uno nella mano destra e l'altro nella sinistra) e li scambia. Oggi ha trovato i libri nell'ordine indicato dalla figura ($4\ 2\ 3\ 9\ 8\ 1\ 7\ 5\ 6$). Qual è il minimo numero di scambi che l'insegnante deve fare per riordinare i volumi?
 
@@ -193,7 +197,7 @@ level: kangourou
 
 *Minimum number of swaps to sort 4 2 3 9 8 1 7 5 6*
 
-![[src_kangourou_2019_ecolier_finale__probE6.png]]
+![[src_kangourou_2019_ecolier_finale__probe6.png]]
 
 > Every day, a teacher rearranges the $9$ volumes of a small class encyclopedia so that the numbers denoting the volumes are in ascending order from left to right. To do this, the teacher takes two volumes that are in the wrong positions (one in the right hand and the other in the left hand) and swaps them. Today, the teacher found the books in the order shown in the figure ($4\ 2\ 3\ 9\ 8\ 1\ 7\ 5\ 6$). What is the minimum number of swaps the teacher must make to put the volumes in order?
 

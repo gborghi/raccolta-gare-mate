@@ -5,6 +5,9 @@ competition: 'IMO 1986 (27th IMO, Warsaw)'
 family: imo
 year: '1986'
 level: IMO
+description: >-
+  IMO 1986 (27th IMO, Warsaw): 6 quesiti (Italia). Argomenti principali:
+  Combinatoria, Geometria piana, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_1986"></div>
 

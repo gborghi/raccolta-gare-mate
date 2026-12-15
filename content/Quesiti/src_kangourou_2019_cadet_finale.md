@@ -5,6 +5,10 @@ competition: Kangourou 2019 Finale Nazionale Cadet
 family: kangourou
 year: '2019'
 level: kangourou
+description: >-
+  Kangourou 2019 Finale Nazionale Cadet: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2019_cadet_finale"></div>
 

@@ -5,6 +5,9 @@ competition: China Mathematical Competition 2007
 family: cmc
 year: '2007'
 level: China Mathematical Competition
+description: >-
+  China Mathematical Competition 2007: 8 quesiti (Cina). Argomenti principali:
+  Geometria piana, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmc_2007"></div>
 
@@ -21,7 +24,7 @@ level: China Mathematical Competition
 > 
 > (A) $-\dfrac{1}{2}$ $\quad$ (B) $-\dfrac{1}{3}$ $\quad$ (C) $\dfrac{1}{3}$ $\quad$ (D) $\dfrac{1}{2}$
 
-![[src_cn_b07_w38__Q01.png]]
+![[src_cn_b07_w38__q01.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]
@@ -40,7 +43,7 @@ level: China Mathematical Competition
 >
 > (A) $-\dfrac{1}{2}$ $\quad$ (B) $-\dfrac{1}{3}$ $\quad$ (C) $\dfrac{1}{3}$ $\quad$ (D) $\dfrac{1}{2}$
 
-![[src_cn_b07_w38__Q01.png]]
+![[src_cn_b07_w38__q01.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]
@@ -165,7 +168,7 @@ level: China Mathematical Competition
 > 
 > (A), (B), (C), (D) are four curves shown in the figure.
 
-![[src_cn_b07_w38__Q05.png]]
+![[src_cn_b07_w38__q05.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -184,7 +187,7 @@ level: China Mathematical Competition
 >
 > (A), (B), (C), (D) sono quattro curve mostrate nella figura.
 
-![[src_cn_b07_w38__Q05.png]]
+![[src_cn_b07_w38__q05.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]

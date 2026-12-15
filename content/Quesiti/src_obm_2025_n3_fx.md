@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2025 — Nível 3 — Fase x
 family: obm
 year: '2025'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2025 — Nível 3 — Fase x: 6 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2025_n3_fx"></div>
 

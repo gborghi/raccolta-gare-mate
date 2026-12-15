@@ -5,6 +5,9 @@ competition: China Southeastern Mathematical Olympiad 2007
 family: csmo
 year: '2007'
 level: China Southeastern Mathematical Olympiad
+description: >-
+  China Southeastern Mathematical Olympiad 2007: 6 quesiti (Cina). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_csmo_2007"></div>
 

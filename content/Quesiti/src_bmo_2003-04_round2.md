@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 2003-04 — Round 2
 family: bmo
 year: '2004'
 level: BMO Round 2
+description: >-
+  British Mathematical Olympiad 2003-04 — Round 2: 4 quesiti (2004, BMO Round 2,
+  Regno Unito). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_2003-04_round2"></div>
 

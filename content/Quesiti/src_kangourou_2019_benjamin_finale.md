@@ -5,6 +5,10 @@ competition: Kangourou 2019 Finale Nazionale Benjamin
 family: kangourou
 year: '2019'
 level: kangourou
+description: >-
+  Kangourou 2019 Finale Nazionale Benjamin: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Logica, giochi,
+  strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2019_benjamin_finale"></div>
 

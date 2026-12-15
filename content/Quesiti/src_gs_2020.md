@@ -5,6 +5,10 @@ competition: Coppa Gauss 2020 - Gara a squadre (qualificazione)
 family: archimede
 year: '2020'
 level: squadre
+description: >-
+  Coppa Gauss 2020 - Gara a squadre (qualificazione): 21 quesiti (Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_gs_2020"></div>
 

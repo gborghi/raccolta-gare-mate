@@ -5,6 +5,10 @@ competition: Kangourou 2019 Gara marzo Student (triennio)
 family: kangourou
 year: '2019'
 level: kangourou
+description: >-
+  Kangourou 2019 Gara marzo Student (triennio): 30 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2019_student_marzo"></div>
 

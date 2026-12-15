@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 1995 — Round 1
 family: bmo
 year: '1995'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 1995 — Round 1: 5 quesiti (BMO Round 1, Regno
+  Unito). Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo1_1995"></div>
 
@@ -51,7 +55,7 @@ level: BMO Round 1
 > (a) Find the area of the quadrilateral $AMHN$, where $M$ is the midpoint of $BC$, and $N$ is the midpoint of $EF$.
 > (b) Let $P$ be the midpoint of $AH$, and $Q$ the midpoint of $HE$. Let $AM$ meet $CP$ at $X$ and $HN$ meet $EQ$ at $Y$. Find the area of $XY$.
 
-![[src_bmo1_1995__Q02.png]]
+![[src_bmo1_1995__q02.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -65,7 +69,7 @@ level: BMO Round 1
 
 *Aree di $AMHN$ e di $XY$ in un cubo di lato 2*
 
-![[src_bmo1_1995__Q02.png]]
+![[src_bmo1_1995__q02.png]]
 
 > $ABCDEFGH$ è un cubo di lato 2.
 > (a) Trovare l'area del quadrilatero $AMHN$, dove $M$ è il punto medio di $BC$ e $N$ è il punto medio di $EF$.

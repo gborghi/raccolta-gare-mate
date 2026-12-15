@@ -5,6 +5,10 @@ competition: Japan Junior Mathematical Olympiad 2026 — Honsen (Final)
 family: jjmo
 year: '2026'
 level: JJMO Honsen
+description: >-
+  Japan Junior Mathematical Olympiad 2026 — Honsen (Final): 5 quesiti (JJMO
+  Honsen, Giappone). Argomenti principali: Combinatoria, Algebra, Aritmetica /
+  Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo24hq_honsen"></div>
 

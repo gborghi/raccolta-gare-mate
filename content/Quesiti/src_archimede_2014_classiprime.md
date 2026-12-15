@@ -5,6 +5,9 @@ competition: Gara Nazionale Classi Prime 2014
 family: archimede
 year: '2014'
 level: Classi Prime
+description: >-
+  Gara Nazionale Classi Prime 2014: 18 quesiti (Italia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2014_classiprime"></div>
 

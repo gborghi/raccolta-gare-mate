@@ -5,6 +5,9 @@ competition: Kangourou 2015 finale nazionale Junior
 family: kangourou
 year: '2015'
 level: kangourou
+description: >-
+  Kangourou 2015 finale nazionale Junior: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Combinatoria, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2015_finale_junior"></div>
 
@@ -17,7 +20,7 @@ level: kangourou
 
 *condizioni per incrocio treni*
 
-![[src_kangourou_2015_finale_junior__probJ1.png]]
+![[src_kangourou_2015_finale_junior__probj1.png]]
 
 > Kang è una stazione su una linea a binario unico. In figura vedi lo schema dei binari di Kang, di ciascuno dei quali è indicata la lunghezza: il binario di corsa è quello superiore, mentre il binario inferiore inizia e termina con due tronchi "morti". Tutti i treni circolanti sulla linea sono composti da una locomotiva, che è in testa, e da alcune carrozze: la lunghezza di ogni locomotiva e di ogni carrozza è 19 metri. Quali sono le condizioni meno restrittive da imporre sulla composizione di due treni perché possano incrociarsi in Kang? Tieni presente che è ammesso ogni tipo di manovra (in particolare i treni possono fare retromarcia) e di segnalamento compatibile con lo schema della stazione, incluso lo spezzamento dei treni in gruppi di carrozze. (vedi figura)
 
@@ -34,7 +37,7 @@ level: kangourou
 
 *Conditions for train crossings*
 
-![[src_kangourou_2015_finale_junior__probJ1.png]]
+![[src_kangourou_2015_finale_junior__probj1.png]]
 
 > Kang is a station on a single-track line. In the figure, you can see the track layout at Kang, with the length of each track indicated: the running track is the upper one, while the lower track begins and ends with two "dead" sections. All trains operating on the line consist of a locomotive at the front and several carriages; each locomotive and each carriage is 19 metres long. What are the least restrictive conditions to impose on the composition of two trains so that they can pass each other at Kang? Bear in mind that any kind of shunting maneuver (in particular, trains may reverse) and any signaling arrangement compatible with the station layout are permitted, including splitting the trains into groups of carriages. (See the figure)
 
@@ -53,7 +56,7 @@ level: kangourou
 
 *misura angolo ABC*
 
-![[src_kangourou_2015_finale_junior__probJ2.png]]
+![[src_kangourou_2015_finale_junior__probj2.png]]
 
 ```tikz
 \begin{document}
@@ -89,7 +92,7 @@ level: kangourou
 
 *Measure angle ABC*
 
-![[src_kangourou_2015_finale_junior__probJ2.png]]
+![[src_kangourou_2015_finale_junior__probj2.png]]
 
 ```tikz
 \begin{document}

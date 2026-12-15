@@ -5,6 +5,10 @@ competition: Gara a Squadre Cesenatico 2007 - Finale Nazionale
 family: archimede
 year: '2007'
 level: squadre
+description: >-
+  Gara a Squadre Cesenatico 2007 - Finale Nazionale: 24 quesiti (squadre,
+  Italia). Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2007_squadre_finale"></div>
 

@@ -5,6 +5,10 @@ competition: Giochi di Archimede 2019 - Triennio (T1)
 family: archimede
 year: '2019'
 level: triennio
+description: >-
+  Giochi di Archimede 2019 - Triennio (T1): 20 quesiti (triennio, Italia).
+  Argomenti principali: Geometria piana, Aritmetica / Teoria dei Numeri,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2019_triennio"></div>
 

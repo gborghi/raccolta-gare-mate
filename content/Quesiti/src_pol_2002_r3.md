@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 2002 — Round 3
 family: pol
 year: '2002'
 level: Olimpiade Polacca Round 3
+description: >-
+  Olimpiade Matematica Polacca 2002 — Round 3: 6 quesiti (Olimpiade Polacca
+  Round 3, Polonia). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_2002_r3"></div>
 

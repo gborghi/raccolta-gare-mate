@@ -5,6 +5,9 @@ competition: Giochi di Archimede 2008 - Triennio
 family: archimede
 year: '2008'
 level: triennio
+description: >-
+  Giochi di Archimede 2008 - Triennio: 13 quesiti (triennio, Italia). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2008_triennio"></div>
 

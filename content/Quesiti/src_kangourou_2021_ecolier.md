@@ -5,6 +5,10 @@ competition: Kangourou 2021 Ecolier - gara marzo
 family: kangourou
 year: '2021'
 level: kangourou
+description: >-
+  Kangourou 2021 Ecolier - gara marzo: 24 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Logica, giochi, strategie,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2021_ecolier"></div>
 

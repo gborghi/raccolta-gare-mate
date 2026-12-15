@@ -5,6 +5,10 @@ competition: Gara a Squadre Roma Tor Vergata 2009 - Qualificazione
 family: archimede
 year: '2009'
 level: squadre
+description: >-
+  Gara a Squadre Roma Tor Vergata 2009 - Qualificazione: 20 quesiti (squadre,
+  Italia). Argomenti principali: Geometria piana, Aritmetica / Teoria dei
+  Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_squadre_2009_roma"></div>
 

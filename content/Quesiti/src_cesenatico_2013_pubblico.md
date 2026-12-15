@@ -5,6 +5,10 @@ competition: Gara a Squadre Cesenatico 2013 - Gara del pubblico
 family: archimede
 year: '2013'
 level: gara del pubblico
+description: >-
+  Gara a Squadre Cesenatico 2013 - Gara del pubblico: 16 quesiti (gara del
+  pubblico, Italia). Argomenti principali: Geometria piana, Aritmetica / Teoria
+  dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2013_pubblico"></div>
 

@@ -5,6 +5,10 @@ competition: Gara a Squadre Femminile 2024 - Finale Nazionale
 family: archimede
 year: '2024'
 level: squadre
+description: >-
+  Gara a Squadre Femminile 2024 - Finale Nazionale: 12 quesiti (squadre,
+  Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Equazioni funzionali / successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_squadre_2024_femminile"></div>
 

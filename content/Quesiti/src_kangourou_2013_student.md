@@ -5,6 +5,9 @@ competition: Kangourou 2013 marzo Student
 family: kangourou
 year: '2013'
 level: kangourou
+description: >-
+  Kangourou 2013 marzo Student: 30 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2013_student"></div>
 

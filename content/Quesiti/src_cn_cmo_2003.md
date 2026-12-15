@@ -5,6 +5,9 @@ competition: China Mathematical Olympiad 2003
 family: cmo
 year: '2003'
 level: China Mathematical Olympiad
+description: >-
+  China Mathematical Olympiad 2003: 6 quesiti (Cina). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Combinatoria, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmo_2003"></div>
 

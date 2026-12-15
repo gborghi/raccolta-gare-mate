@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2012 — Nível Universitário
 family: obm
 year: '2012'
 level: OBM Nível Universitário
+description: >-
+  Olimpíada Brasileira de Matemática 2012 — Nível Universitário — Fase 1: 6
+  quesiti (OBM Nível Universitário). Argomenti principali: Algebra, Aritmetica /
+  Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2012_nu_f1"></div>
 

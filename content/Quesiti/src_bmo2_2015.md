@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 2015 — Round 2
 family: bmo
 year: '2015'
 level: BMO Round 2
+description: >-
+  British Mathematical Olympiad 2015 — Round 2: 4 quesiti (BMO Round 2, Regno
+  Unito). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo2_2015"></div>
 

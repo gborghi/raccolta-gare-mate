@@ -5,6 +5,10 @@ competition: Gara a Squadre Roma Tor Vergata 2012 - Qualificazione
 family: archimede
 year: '2012'
 level: squadre
+description: >-
+  Gara a Squadre Roma Tor Vergata 2012 - Qualificazione: 20 quesiti (squadre,
+  Italia). Argomenti principali: Geometria solida, Aritmetica / Teoria dei
+  Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_squadre_2012_roma"></div>
 

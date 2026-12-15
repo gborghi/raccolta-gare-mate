@@ -5,6 +5,10 @@ competition: Kangourou 2008 - Ecolier (gara 28 marzo)
 family: kangourou
 year: '2008'
 level: kangourou
+description: >-
+  Kangourou 2008 - Ecolier (gara 28 marzo): 24 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Logica,
+  giochi, strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2008_ecolier_marzo"></div>
 

@@ -5,6 +5,9 @@ competition: Kangourou 2019 Semifinale Student
 family: kangourou
 year: '2019'
 level: kangourou
+description: >-
+  Kangourou 2019 Semifinale Student: 18 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2019_student_semifinale"></div>
 

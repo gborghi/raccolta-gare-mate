@@ -5,6 +5,10 @@ competition: Kangourou Coppa a squadre 2010 - Semifinale turno A (Mirabilandia)
 family: kangourou
 year: '2010'
 level: squadre
+description: >-
+  Kangourou Coppa a squadre 2010 - Semifinale turno A (Mirabilandia): 15 quesiti
+  (Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_squadre_2010_semifinale"></div>
 

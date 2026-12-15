@@ -4,6 +4,9 @@ tipo: topic
 concept_id: topic_funzionali
 tags:
   - graph/topic
+description: >-
+  Argomento: Equazioni funzionali / successioni. 245 quesiti classificati sotto
+  questo argomento. Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/topic_funzionali.webp" alt="" loading="lazy">
 

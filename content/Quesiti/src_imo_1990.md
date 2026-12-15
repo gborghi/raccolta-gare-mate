@@ -5,6 +5,9 @@ competition: 'IMO 1990 (31st IMO, Beijing)'
 family: imo
 year: '1990'
 level: IMO
+description: >-
+  IMO 1990 (31st IMO, Beijing): 6 quesiti (Italia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_1990"></div>
 

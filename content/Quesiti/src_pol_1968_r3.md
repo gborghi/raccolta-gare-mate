@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 1968 — Round 3
 family: pol
 year: '1968'
 level: Olimpiade Polacca Round 3
+description: >-
+  Olimpiade Matematica Polacca 1968 — Round 3: 6 quesiti (Olimpiade Polacca
+  Round 3, Polonia). Argomenti principali: Combinatoria, Geometria piana,
+  Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_1968_r3"></div>
 

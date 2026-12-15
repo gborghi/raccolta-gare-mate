@@ -5,6 +5,9 @@ competition: IMO 2015 (LVI International Mathematical Olympiad)
 family: imo
 year: '2015'
 level: IMO
+description: >-
+  IMO 2015 (LVI International Mathematical Olympiad): 4 quesiti (Italia).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_2015"></div>
 

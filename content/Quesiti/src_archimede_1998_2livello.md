@@ -5,6 +5,9 @@ competition: Archimede Gara 2º livello 1998
 family: archimede
 year: '1998'
 level: 2 livello
+description: >-
+  Archimede Gara 2º livello 1998: 17 quesiti (2 livello, Italia). Argomenti
+  principali: Geometria piana, Algebra, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_1998_2livello"></div>
 

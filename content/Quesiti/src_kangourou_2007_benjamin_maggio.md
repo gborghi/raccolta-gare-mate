@@ -5,6 +5,10 @@ competition: Kangourou 2007 Benjamin finale (maggio)
 family: kangourou
 year: '2007'
 level: kangourou
+description: >-
+  Kangourou 2007 Benjamin finale (maggio): 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2007_benjamin_maggio"></div>
 
@@ -17,7 +21,7 @@ level: kangourou
 
 *Area del triangolo ADE (parallelogramma)*
 
-![[src_kangourou_2007_benjamin_maggio__probB1.png]]
+![[src_kangourou_2007_benjamin_maggio__probb1.png]]
 
 ```tikz
 \begin{document}
@@ -53,7 +57,7 @@ level: kangourou
 
 *Area of triangle ADE (parallelogram)*
 
-![[src_kangourou_2007_benjamin_maggio__probB1.png]]
+![[src_kangourou_2007_benjamin_maggio__probb1.png]]
 
 ```tikz
 \begin{document}
@@ -90,7 +94,7 @@ level: kangourou
 
 *Minimo monete per triangolo e quadrato*
 
-![[src_kangourou_2007_benjamin_maggio__probB2.png]]
+![[src_kangourou_2007_benjamin_maggio__probb2.png]]
 
 > Puoi appoggiare 15 monete uguali su un tavolo in modo che «formino un triangolo equilatero» (vedi figura), ma non puoi farlo in modo che «formino un quadrato» (manca una moneta). Qual è il minimo numero di monete con cui puoi formare sia un triangolo sia un quadrato?
 
@@ -107,7 +111,7 @@ level: kangourou
 
 *Minimum coins for triangle and square*
 
-![[src_kangourou_2007_benjamin_maggio__probB2.png]]
+![[src_kangourou_2007_benjamin_maggio__probb2.png]]
 
 > You can place 15 identical coins on a table so that they "form an equilateral triangle" (see figure), but you cannot do so that they "form a square" (one coin is missing). What is the minimum number of coins with which you can form both a triangle and a square?
 

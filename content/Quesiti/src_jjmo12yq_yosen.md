@@ -5,6 +5,10 @@ competition: Japan Junior Mathematical Olympiad 2014 — Yosen (Preliminary)
 family: jjmo
 year: '2014'
 level: JJMO Yosen
+description: >-
+  Japan Junior Mathematical Olympiad 2014 — Yosen (Preliminary): 12 quesiti
+  (JJMO Yosen, Giappone). Argomenti principali: Combinatoria, Aritmetica /
+  Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo12yq_yosen"></div>
 
@@ -19,7 +23,7 @@ level: JJMO Yosen
 
 > There are two squares $ABCD$ and $MCEF$. Point $M$ is the midpoint of side $DA$, and points $D$ and $F$ lie on the same side with respect to line $CM$. When the length of segment $AB$ is $1$, find the length of segment $BF$.
 
-![[src_jjmo12yq_yosen__Q01.png]]
+![[src_jjmo12yq_yosen__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Using symmetry]]
@@ -36,7 +40,7 @@ level: JJMO Yosen
 
 > Ci sono due quadrati $ABCD$ e $MCEF$. Il punto $M$ è il punto medio del lato $DA$, e i punti $D$ e $F$ giacciono sullo stesso lato rispetto alla retta $CM$. Quando la lunghezza del segmento $AB$ è $1$, determina la lunghezza del segmento $BF$.
 
-![[src_jjmo12yq_yosen__Q01.png]]
+![[src_jjmo12yq_yosen__q01.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -92,7 +96,7 @@ level: JJMO Yosen
 
 > Starting from the center point of the figure below and moving along an edge to an adjacent point, this is repeated $10$ times so as to return to the center point. In how many ways can this be done? Here, it is allowed to move onto the center point partway through. (The figure is a $3 \times 3$ array of points connected by horizontal and vertical edges of a grid.)
 
-![[src_jjmo12yq_yosen__Q03.png]]
+![[src_jjmo12yq_yosen__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_conteggio|Conteggio]], [[method_grafi|Grafi]]
@@ -109,7 +113,7 @@ level: JJMO Yosen
 
 > Partendo dal punto centrale della figura sottostante e muovendosi lungo un lato fino a un punto adiacente, si ripete questa operazione $10$ volte in modo da tornare al punto centrale. In quanti modi si può fare? Qui è consentito raggiungere il punto centrale a metà percorso. (La figura è una disposizione $3 \times 3$ di punti collegati da lati orizzontali e verticali di una griglia.)
 
-![[src_jjmo12yq_yosen__Q03.png]]
+![[src_jjmo12yq_yosen__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_conteggio|Conteggio]], [[method_grafi|Grafi]]

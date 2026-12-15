@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 1999 — Nível 1 — Fase 3
 family: obm
 year: '1999'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 1999 — Nível 1 — Fase 3: 4 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria solida.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_1999_n1_f3"></div>
 
@@ -33,7 +37,7 @@ level: OBM Nível 1
 
 > Spiega come dividere un cubo in $1999$ cubi piccoli. La figura mostra un modo per dividere un cubo in $15$ cubi piccoli.
 
-![[src_obm_1999_n1_f3__Q01.png]]
+![[src_obm_1999_n1_f3__q01.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -49,7 +53,7 @@ level: OBM Nível 1
 
 > Explain how to divide a cube into $1999$ small cubes. The figure shows one way to divide a cube into $15$ small cubes.
 
-![[src_obm_1999_n1_f3__Q01.png]]
+![[src_obm_1999_n1_f3__q01.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]

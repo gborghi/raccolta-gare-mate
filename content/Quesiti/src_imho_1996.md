@@ -5,6 +5,10 @@ competition: IMO 1996 (XXXVII International Mathematical Olympiad)
 family: imo
 year: '1996'
 level: IMO
+description: >-
+  IMO 1996 (XXXVII International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1996"></div>
 

@@ -5,6 +5,10 @@ competition: ARML 2025 — Team Round (gara a squadre)
 family: arml
 year: '2025'
 level: ARML Team Round
+description: >-
+  ARML 2025 — Team Round (gara a squadre): 10 quesiti (ARML Team Round, Stati
+  Uniti). Argomenti principali: Geometria piana, Algebra, Probabilita e
+  statistica.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_arml_2025_team"></div>
 

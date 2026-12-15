@@ -5,6 +5,9 @@ competition: Kangourou Finale Cadet 2024
 family: kangourou
 year: '2024'
 level: kangourou
+description: >-
+  Kangourou Finale Cadet 2024: 6 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2024_cadet_finale"></div>
 
@@ -79,7 +82,7 @@ level: kangourou
 
 *Due triangoli con due lati e un'altezza uguali sono congruenti*
 
-![[src_kangourou_2024_cadet_finale__probC3.png]]
+![[src_kangourou_2024_cadet_finale__probc3.png]]
 
 ```tikz
 \begin{document}
@@ -113,7 +116,7 @@ level: kangourou
 
 *Two triangles with two equal sides and an equal height are congruent*
 
-![[src_kangourou_2024_cadet_finale__probC3.png]]
+![[src_kangourou_2024_cadet_finale__probc3.png]]
 
 ```tikz
 \begin{document}

@@ -5,6 +5,10 @@ competition: Gara a Squadre Cesenatico 2012 - Finale Nazionale
 family: archimede
 year: '2012'
 level: nazionale
+description: >-
+  Gara a Squadre Cesenatico 2012 - Finale Nazionale: 24 quesiti (nazionale,
+  Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2012_finale"></div>
 

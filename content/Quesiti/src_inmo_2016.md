@@ -5,6 +5,9 @@ competition: Indian National Mathematical Olympiad 2016
 family: inmo
 year: '2016'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 2016: 6 quesiti (INMO). Argomenti
+  principali: Geometria piana, Algebra, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_2016"></div>
 

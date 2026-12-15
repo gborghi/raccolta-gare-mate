@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2001 — Nível 2 — Fase 2
 family: obm
 year: '2001'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2001 — Nível 2 — Fase 2: 6 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2001_n2_f2"></div>
 
@@ -34,7 +38,7 @@ level: OBM Nível 2
 
 > I pezzi di un gioco chiamato Tangram si ottengono tagliando un quadrato in sette parti, come mostrato nella figura: due grandi triangoli rettangoli, un triangolo rettangolo di dimensioni medie, due piccoli triangoli rettangoli, un quadrato e un parallelogramma. Se l'area del grande quadrato è $1$, qual è l'area del parallelogramma?
 
-![[src_obm_2001_n2_f2__Q01.png]]
+![[src_obm_2001_n2_f2__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -50,7 +54,7 @@ level: OBM Nível 2
 
 > The pieces of a game called Tangram are made by cutting a square into seven parts, as shown in the figure: two large right triangles, one medium right triangle, two small right triangles, one square, and one parallelogram. If the area of the large square is $1$, what is the area of the parallelogram?
 
-![[src_obm_2001_n2_f2__Q01.png]]
+![[src_obm_2001_n2_f2__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -84,7 +88,7 @@ level: OBM Nível 2
 
 > I punti della griglia sottostante sono numerati a partire dal vertice in basso a sinistra, seguendo il percorso poligonale indicato nella figura. Si consideri il punto corrispondente al numero $2001$. Quali sono i due numeri dei punti situati immediatamente sotto e immediatamente a sinistra di esso?
 
-![[src_obm_2001_n2_f2__Q02.png]]
+![[src_obm_2001_n2_f2__q02.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -100,7 +104,7 @@ level: OBM Nível 2
 
 > The points of the grid below are numbered starting from the lower-left vertex, following the polygonal path suggested in the figure. Consider the point corresponding to the number $2001$. What are the two numbers of the points situated immediately below and immediately to the left of it?
 
-![[src_obm_2001_n2_f2__Q02.png]]
+![[src_obm_2001_n2_f2__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Combinatorial counting]]
@@ -281,7 +285,7 @@ level: OBM Nível 2
 
 > Il matematico eccentrico Jones, specialista di teoria dei nodi, ha uno stivale con $5$ coppie di fori attraverso i quali i lacci devono passare, nel rispetto delle seguenti regole:\n- i lacci devono essere simmetrici rispetto all'asse verticale;\n- per ciascun foro, il laccio deve passarvi esattamente una volta, indipendentemente dal fatto che vi passi dall'alto o dal basso;\n- il laccio deve iniziare e terminare nei due fori superiori e deve collegare direttamente (ossia senza passare attraverso altri fori) i due fori inferiori.\nVengono mostri alcuni possibili schemi di allacciatura. Qual è il numero totale delle possibilità che il matematico ha di allacciare il proprio stivale rispettando le regole?\n\n*Osservazione:* Le allacciature mostrate si considerano uguali se e solo se l'ordine in cui il laccio passa per i fori è lo stesso.
 
-![[src_obm_2001_n2_f2__Q06.png]]
+![[src_obm_2001_n2_f2__q06.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
@@ -297,7 +301,7 @@ level: OBM Nível 2
 
 > The eccentric mathematician Jones, a specialist in Knot Theory, has a boot with $5$ pairs of holes through which the lace must pass, obeying the following rules:\n- the lace must be symmetric with respect to the vertical axis;\n- the lace must pass through each hole exactly once for each hole, being indifferent whether it does so from above or from below;\n- the lace must begin and end at the two upper holes and must connect directly (that is, without passing through other holes) the two lower holes.\nSome possible lacing patterns are shown. What is the total number of possibilities for the mathematician to lace his boot, following the rules?\n\n*Observation:* Lacings shown are considered equal if and only if the order in which the lace passes through the holes is the same.
 
-![[src_obm_2001_n2_f2__Q06.png]]
+![[src_obm_2001_n2_f2__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_simmetria|Using symmetry]]

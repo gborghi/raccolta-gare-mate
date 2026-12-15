@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2013 — Nível 1 — Fase 3
 family: obm
 year: '2013'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2013 — Nível 1 — Fase 3: 5 quesiti (OBM
+  Nível 1). Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2013_n1_f3"></div>
 
@@ -185,7 +189,7 @@ level: OBM Nível 1
 >
 > Qual è l'area bianca totale della figura composta?
 
-![[src_obm_2013_n1_f3__Q03.png]]
+![[src_obm_2013_n1_f3__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -207,7 +211,7 @@ level: OBM Nível 1
 > 
 > What is the total white area of the combined figure?
 
-![[src_obm_2013_n1_f3__Q03.png]]
+![[src_obm_2013_n1_f3__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]

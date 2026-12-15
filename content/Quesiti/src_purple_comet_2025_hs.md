@@ -5,6 +5,10 @@ competition: Purple Comet! Math Meet 2025 — High School (gara a squadre)
 family: purple_comet
 year: '2025'
 level: Purple Comet High School
+description: >-
+  Purple Comet! Math Meet 2025 — High School (gara a squadre): 30 quesiti
+  (Purple Comet High School, Stati Uniti). Argomenti principali: Aritmetica /
+  Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_purple_comet_2025_hs"></div>
 

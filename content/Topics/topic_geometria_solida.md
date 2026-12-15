@@ -4,6 +4,9 @@ tipo: topic
 concept_id: topic_geometria_solida
 tags:
   - graph/topic
+description: >-
+  Argomento: Geometria solida. 603 quesiti classificati sotto questo argomento.
+  Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/topic_geometria_solida.webp" alt="" loading="lazy">
 

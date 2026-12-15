@@ -5,6 +5,10 @@ competition: Kangourou Categoria Benjamin 2024
 family: kangourou
 year: '2024'
 level: kangourou
+description: >-
+  Kangourou Categoria Benjamin 2024: 30 quesiti (kangourou, Italia). Argomenti
+  principali: Combinatoria, Aritmetica / Teoria dei Numeri, Logica, giochi,
+  strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2024_benjamin"></div>
 

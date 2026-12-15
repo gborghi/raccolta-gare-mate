@@ -5,6 +5,9 @@ competition: Kangourou 2006 Junior (marzo)
 family: kangourou
 year: '2006'
 level: kangourou
+description: >-
+  Kangourou 2006 Junior (marzo): 30 quesiti (kangourou, Italia). Argomenti
+  principali: Geometria piana, Aritmetica / Teoria dei Numeri, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2006_junior_marzo"></div>
 

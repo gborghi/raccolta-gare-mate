@@ -4,6 +4,9 @@ tipo: method
 concept_id: method_backward
 tags:
   - graph/method
+description: >-
+  Metodo: Ragionamento all'indietro. 88 quesiti risolti con questo metodo.
+  Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/method_backward.webp" alt="" loading="lazy">
 

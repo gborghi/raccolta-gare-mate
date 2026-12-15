@@ -5,6 +5,9 @@ competition: Regional Mathematical Olympiad 2002
 family: rmo
 year: '2002'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2002: 7 quesiti (RMO, India). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2002"></div>
 
@@ -21,7 +24,7 @@ level: RMO
 > $$\frac{CD}{CE} = \frac{CA}{CB},\quad \frac{AE}{AF} = \frac{AB}{AC},\quad \frac{BF}{BD} = \frac{BC}{BA}.$$
 > Prove that $AD$, $BE$, $CF$ are the altitudes of $ABC$.
 
-![[src_rmo_2002__Q01.png]]
+![[src_rmo_2002__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometric techniques]]
@@ -39,7 +42,7 @@ level: RMO
 > $$\frac{CD}{CE} = \frac{CA}{CB},\quad \frac{AE}{AF} = \frac{AB}{AC},\quad \frac{BF}{BD} = \frac{BC}{BA}.$$
 > Dimostrare che $AD$, $BE$, $CF$ sono le altezze di $ABC$.
 
-![[src_rmo_2002__Q01.png]]
+![[src_rmo_2002__q01.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -162,7 +165,7 @@ level: RMO
 
 > The circumference of a circle is divided into eight arcs by a convex quadrilateral $ABCD$, with four arcs lying inside the quadrilateral and the remaining four lying outside it. The lengths of the arcs lying inside the quadrilateral are denoted by $p, q, r, s$ in counter-clockwise direction starting from some arc. Suppose $p + r = q + s$. Prove that $ABCD$ is a cyclic quadrilateral.
 
-![[src_rmo_2002__Q05.png]]
+![[src_rmo_2002__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -178,7 +181,7 @@ level: RMO
 
 > La circonferenza di un cerchio viene suddivisa in otto archi da un quadrilatero convesso $ABCD$; quattro archi giacciono all'interno del quadrilatero e i restanti quattro all'esterno di esso. Le lunghezze degli archi che giacciono all'interno del quadrilatero sono indicate con $p, q, r, s$ in senso antiorario, partendo da un certo arco. Si supponga $p + r = q + s$. Dimostrare che $ABCD$ è un quadrilatero ciclico.
 
-![[src_rmo_2002__Q05.png]]
+![[src_rmo_2002__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]

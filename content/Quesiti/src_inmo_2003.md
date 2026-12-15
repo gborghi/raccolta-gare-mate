@@ -5,6 +5,9 @@ competition: Indian National Mathematical Olympiad 2003
 family: inmo
 year: '2003'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 2003: 6 quesiti (INMO). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_2003"></div>
 

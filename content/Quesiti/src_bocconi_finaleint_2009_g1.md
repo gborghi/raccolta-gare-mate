@@ -9,6 +9,10 @@ competition: >-
 family: bocconi
 year: '2009'
 level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Parigi)
+description: >-
+  Finale Internazionale Campionati Internazionali di Giochi Matematici (Parigi)
+  2009 (prova 1): 18 quesiti (Italia). Argomenti principali: Aritmetica / Teoria
+  dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_finaleint_2009_g1"></div>
 
@@ -24,7 +28,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 > 1 - I QUADRAMINI (coefficiente 1)
 > Mathias dispone di una scacchiera rettangolare di $6 \times 5$ caselle e di un gioco di pezzi identici aventi la forma rappresentata in grigio nella figura (un tetramino a L). Quanti pezzi può al massimo collocare Mathias, senza sovrapposizioni, all'interno della scacchiera? Nota: si possono ruotare i pezzi.
 
-![[src_bocconi_finaleint_2009_g1__Q01.png]]
+![[src_bocconi_finaleint_2009_g1__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]
@@ -42,7 +46,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 > 1 - I QUADRAMINI (coefficient 1)
 > Mathias has a rectangular chessboard with $6 \times 5$ squares and a set of identical pieces having the shape shown in grey in the figure (an L tetromino). What is the maximum number of pieces Mathias can place inside the chessboard without overlaps? Note: the pieces can be rotated.
 
-![[src_bocconi_finaleint_2009_g1__Q01.png]]
+![[src_bocconi_finaleint_2009_g1__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_casework|Case analysis]], [[method_estremalita|Extremal principle]]
@@ -200,7 +204,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 > 6 - LA STELLA (coefficiente 6)
 > Collocate i numeri 5, 6, 7 e 9 sui quattro vertici della stella diversi da quello dove e gia collocato il 3 (vedi figura). Per ciascuno dei cinque segmenti, si calcola la somma dei due numeri alle sue estremita. I cinque numeri cosi ottenuti devono essere cinque numeri consecutivi.
 
-![[src_bocconi_finaleint_2009_g1__Q06.png]]
+![[src_bocconi_finaleint_2009_g1__q06.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -218,7 +222,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 > 6 - THE STAR (coefficient 6)
 > Place the numbers 5, 6, 7, and 9 on the four vertices of the star other than the one where 3 is already placed (see figure). For each of the five line segments, calculate the sum of the two numbers at its ends. The five numbers thus obtained must be five consecutive numbers.
 
-![[src_bocconi_finaleint_2009_g1__Q06.png]]
+![[src_bocconi_finaleint_2009_g1__q06.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]
@@ -271,7 +275,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 > 8 - SENZA TRIANGOLO EQUILATERO (coefficiente 8)
 > Su ciascuno dei 9 vertici del reticolo si puo collocare o un pione bianco o un pione nero, oppure lasciare il posto vuoto. Non si devono mai collocare tre pioni dello stesso colore ai vertici di uno stesso triangolo equilatero, qualunque siano la sua dimensione e il suo orientamento. Un pione bianco e gia stato collocato (vedi figura). Collocate il piu grande numero possibile di pioni.
 
-![[src_bocconi_finaleint_2009_g1__Q08.png]]
+![[src_bocconi_finaleint_2009_g1__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_estremalita|Estremalità]], [[method_casework|Casework]]
@@ -289,7 +293,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 > 8 - WITHOUT AN EQUILATERAL TRIANGLE (coefficient 8)
 > At each of the 9 vertices of the lattice, one can place either a white pawn or a black pawn, or leave the spot empty. One must never place three pawns of the same color at the vertices of the same equilateral triangle, regardless of its size or orientation. One white pawn has already been placed (see figure). Place as many pawns as possible.
 
-![[src_bocconi_finaleint_2009_g1__Q08.png]]
+![[src_bocconi_finaleint_2009_g1__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_colorazione|Colouring / parity]], [[method_estremalita|Extremal principle]], [[method_casework|Case analysis]]
@@ -375,7 +379,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 > 11 - DAL RETTANGOLO AL QUADRATO (coefficiente 11)
 > Si ritaglia il rettangolo lungo i sette tratti puntinati. Tutti i segmenti del taglio hanno per lunghezza dei numeri interi di centimetri. Facendo scivolare i due pezzi cosi ottenuti, senza capovolgerli, si puo ricostituire, senza buchi ne sovrapposizioni, un quadrato il cui lato misura un numero intero di centimetri. Qual e, al minimo, in cm, la lunghezza totale del taglio? Nota: la figura non rispetta le proporzioni.
 
-![[src_bocconi_finaleint_2009_g1__Q11.png]]
+![[src_bocconi_finaleint_2009_g1__q11.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -393,7 +397,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 > 11 - FROM RECTANGLE TO SQUARE (coefficient 11)
 > Cut out the rectangle along the seven dotted lines. All the segments of the cut have lengths that are whole numbers of centimeters. By sliding the two pieces thus obtained, without turning them over, one can reassemble, with no gaps or overlaps, a square whose side measures a whole number of centimeters. What is the minimum total length of the cut, in cm? Note: the figure is not drawn to scale.
 
-![[src_bocconi_finaleint_2009_g1__Q11.png]]
+![[src_bocconi_finaleint_2009_g1__q11.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_combinatoria|Combinatorics]], [[topic_aritmetica|Arithmetic / Number theory]]
@@ -580,7 +584,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 > 17 - IL BLASONE (coefficiente 17)
 > Il blasone di Maths-Chateau possiede un asse di simmetria verticale. I quattro archi di cerchio hanno lo stesso raggio. Messi uno di seguito all'altro, un arco piccolo e un arco grande formano esattamente un quarto di cerchio. La tangente all'arco grande e perpendicolare al segmento orizzontale e l'arco piccolo e tangente a ciascuna estremita di questo segmento. Tutti i punti di tangenza e di contatto sono perfetti. I raggi dei due cerchi misurano un numero intero di millimetri. Qual e il rapporto fra il piu grande e il piu piccolo? Si rispondera sotto forma di frazione irriducibile.
 
-![[src_bocconi_finaleint_2009_g1__Q17.png]]
+![[src_bocconi_finaleint_2009_g1__q17.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_casework|Casework]], [[method_simmetria|Sfruttamento della simmetria]]
@@ -598,7 +602,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 > 17 - THE COAT OF ARMS (coefficient 17)
 > The coat of arms of Maths-Chateau has a vertical axis of symmetry. The four circular arcs have the same radius. When placed one after another, a small arc and a large arc together form exactly a quarter of a circle. The tangent to the large arc is perpendicular to the horizontal segment, and the small arc is tangent to each end of this segment. All points of tangency and contact are perfect. The radii of the two circles measure a whole number of millimetres. What is the ratio of the largest to the smallest? The answer should be given as an irreducible fraction.
 
-![[src_bocconi_finaleint_2009_g1__Q17.png]]
+![[src_bocconi_finaleint_2009_g1__q17.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_aritmetica|Arithmetic / Number theory]]
@@ -618,7 +622,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 > 18 - DA 2 A 16 (coefficiente 18)
 > Collocate tutti i numeri da 2 a 16, in ragione di uno solo per disco. La somma dei numeri su ciascuna delle 9 linee tracciate deve essere sempre la stessa. Ai vertici del triangolo, i numeri devono essere collocati in modo che $a < b < c$.
 
-![[src_bocconi_finaleint_2009_g1__Q18.png]]
+![[src_bocconi_finaleint_2009_g1__q18.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Simmetria]], [[method_estremalita|Estremalità]], [[method_doppio_conteggio|Doppio conteggio]]
@@ -636,7 +640,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 > 18 - DA 2 TO 16 (coefficient 18)
 > Place all the numbers from 2 to 16, with exactly one number per disc. The sum of the numbers on each of the 9 drawn lines must always be the same. At the vertices of the triangle, the numbers must be placed so that $a < b < c$.
 
-![[src_bocconi_finaleint_2009_g1__Q18.png]]
+![[src_bocconi_finaleint_2009_g1__q18.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]

@@ -5,6 +5,9 @@ competition: IMO 1972 (Fourteenth International Olympiad)
 family: imo
 year: '1972'
 level: IMO
+description: >-
+  IMO 1972 (Fourteenth International Olympiad): 6 quesiti (Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_1972_all"></div>
 

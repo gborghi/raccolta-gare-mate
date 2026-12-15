@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2026 — Nível 3 — Fase x
 family: obm
 year: '2026'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2026 — Nível 3 — Fase x: 6 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2026_n3_fx"></div>
 
@@ -295,7 +299,7 @@ level: OBM Nível 3
 
 *Tavola 100 × 100 con 50 celle diagonali numerate; numero massimo di celle aggiuntive riempite senza numeri distinti adiacenti.*
 
-![[src_obm_2026_n3_fx__Q05.png]]
+![[src_obm_2026_n3_fx__q05.png]]
 
 > Su una tavola $100\times100$, 50 celle sono già numerate come mostrato nella figura.
 >
@@ -317,7 +321,7 @@ level: OBM Nível 3
 
 *100 × 100 board with 50 numbered diagonal cells; maximum number of extra cells filled with no adjacent distinct numbers.*
 
-![[src_obm_2026_n3_fx__Q05.png]]
+![[src_obm_2026_n3_fx__q05.png]]
 
 > On a $100\times100$ board, 50 cells are already numbered as shown in the figure.
 >

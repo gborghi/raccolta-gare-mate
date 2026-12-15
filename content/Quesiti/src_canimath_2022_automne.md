@@ -5,6 +5,9 @@ competition: Coupe Animath Automne 2022
 family: coupe_animath
 year: '2022'
 level: Coupe Animath Automne
+description: >-
+  Coupe Animath Automne 2022: 15 quesiti (Francia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_canimath_2022_automne"></div>
 

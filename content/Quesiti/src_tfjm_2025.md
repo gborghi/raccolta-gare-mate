@@ -5,6 +5,9 @@ competition: Tournoi Français des Jeunes Mathématiciens (TFJM²) 2025
 family: tfjm
 year: '2025'
 level: TFJM²
+description: >-
+  Tournoi Français des Jeunes Mathématiciens (TFJM²) 2025: 8 quesiti (Francia).
+  Argomenti principali: Combinatoria, Probabilita e statistica, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_tfjm_2025"></div>
 
@@ -139,7 +142,7 @@ level: TFJM²
 >
 > 8. Proporre e studiare altre piste di ricerca.
 
-![[src_tfjm_2025__Q01.png]]
+![[src_tfjm_2025__q01.png]]
 
 **Topic:** [[topic_probabilita|Probabilità]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_grafi|Grafi]], [[method_casework|Analisi per casi]], [[method_ricorsione|Ricorsione]]
@@ -207,7 +210,7 @@ level: TFJM²
 >
 > 8. Propose and study other lines of research.
 
-![[src_tfjm_2025__Q01.png]]
+![[src_tfjm_2025__q01.png]]
 
 **Topic:** [[topic_probabilita|Probability]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_grafi|Graphs]], [[method_casework|Casework]], [[method_ricorsione|Recursion]]
@@ -388,7 +391,7 @@ level: TFJM²
 > 
 > 7. Propose and study other lines of research.
 
-![[src_tfjm_2025__Q02.png]]
+![[src_tfjm_2025__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_invarianti|Invarianti]], [[method_ricorsione|Ricorsione]]
@@ -513,7 +516,7 @@ level: TFJM²
 > 
 > 8. Proporre e esplorare altre linee di ricerca.
 
-![[src_tfjm_2025__Q03.png]]
+![[src_tfjm_2025__q03.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]], [[method_conteggio|Conteggio combinatorio]], [[method_congruenze|Aritmetica modulare / congruenze]]
@@ -556,7 +559,7 @@ level: TFJM²
 > 
 > 8. Propose and explore other lines of research.
 
-![[src_tfjm_2025__Q03.png]]
+![[src_tfjm_2025__q03.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_conteggio|Conteggio]], [[method_congruenze|Congruenze]]
@@ -770,7 +773,7 @@ level: TFJM²
 > 
 > 7. Proporre e studiare altre linee di ricerca.
 
-![[src_tfjm_2025__Q05.png]]
+![[src_tfjm_2025__q05.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]], [[method_simmetria|Sfruttamento della simmetria]], [[method_casework|Analisi per casi]]
@@ -807,7 +810,7 @@ level: TFJM²
 > 
 > 7. Propose and study other lines of research.
 
-![[src_tfjm_2025__Q05.png]]
+![[src_tfjm_2025__q05.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]], [[method_casework|Casework]]
@@ -906,7 +909,7 @@ level: TFJM²
 > 
 > 6. Proporre e studiare altre linee di ricerca.
 
-![[src_tfjm_2025__Q06.png]]
+![[src_tfjm_2025__q06.png]]
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_combinatoria|Combinatoria]], [[topic_probabilita|Probabilita e statistica]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_disuguaglianze|Disuguaglianze classiche]], [[method_casework|Analisi per casi]]
@@ -941,7 +944,7 @@ level: TFJM²
 > 
 > 6. Propose and study other lines of research.
 
-![[src_tfjm_2025__Q06.png]]
+![[src_tfjm_2025__q06.png]]
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_combinatoria|Combinatoria]], [[topic_probabilita|Probabilità]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_disuguaglianze|Disuguaglianze]], [[method_casework|Casework]]
@@ -1038,7 +1041,7 @@ level: TFJM²
 > 
 > 7. Proporre e studiare altre linee di ricerca.
 
-![[src_tfjm_2025__Q07.png]]
+![[src_tfjm_2025__q07.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica, giochi, strategie]]
 **Metodo:** [[method_grafi|Teoria dei grafi]], [[method_estremalita|Principio di estremalita]], [[method_casework|Analisi per casi]]
@@ -1075,7 +1078,7 @@ level: TFJM²
 > 
 > 7. Propose and study other lines of research.
 
-![[src_tfjm_2025__Q07.png]]
+![[src_tfjm_2025__q07.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logic, games and strategies]]
 **Metodo:** [[method_grafi|Grafi]], [[method_estremalita|Estremalità]], [[method_casework|Casework]]
@@ -1192,7 +1195,7 @@ level: TFJM²
 > 
 > 8. Proporre e studiare altre linee di ricerca.
 
-![[src_tfjm_2025__Q08.png]]
+![[src_tfjm_2025__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_probabilita|Probabilita e statistica]], [[topic_logica|Logica, giochi, strategie]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_simmetria|Sfruttamento della simmetria]], [[method_conteggio|Conteggio combinatorio]]
@@ -1241,7 +1244,7 @@ level: TFJM²
 > 
 > 8. Propose and study other lines of research.
 
-![[src_tfjm_2025__Q08.png]]
+![[src_tfjm_2025__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_probabilita|Probabilità]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Simmetria]], [[method_conteggio|Conteggio]]

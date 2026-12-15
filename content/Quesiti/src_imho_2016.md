@@ -5,6 +5,10 @@ competition: IMO 2016 (LVII International Mathematical Olympiad)
 family: imo
 year: '2016'
 level: IMO
+description: >-
+  IMO 2016 (LVII International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_2016"></div>
 

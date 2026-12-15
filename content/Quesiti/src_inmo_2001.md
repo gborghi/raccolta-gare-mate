@@ -5,6 +5,9 @@ competition: Indian National Mathematical Olympiad 2001
 family: inmo
 year: '2001'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 2001: 6 quesiti (INMO). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_2001"></div>
 
@@ -22,7 +25,7 @@ level: INMO
 > (b) If $P$ is the circumcentre of $ABC$, then $P$ is the orthocentre of $A_1B_1C_1$;
 > (c) If $P$ is the orthocentre of $ABC$, then $P$ is either the incentre or an excentre of $A_1B_1C_1$.
 
-![[src_inmo_2001__Q01.png]]
+![[src_inmo_2001__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -41,7 +44,7 @@ level: INMO
 > (b) Se $P$ è il circocentro di $ABC$, allora $P$ è l'ortocentro di $A_1B_1C_1$;
 > (c) Se $P$ è l'ortocentro di $ABC$, allora $P$ è oppure l'incentro oppure un excentro di $A_1B_1C_1$.
 
-![[src_inmo_2001__Q01.png]]
+![[src_inmo_2001__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -155,7 +158,7 @@ level: INMO
 
 > Let $ABC$ be a triangle and $D$ be the mid-point of $BC$. Suppose $\angle DAB = \angle DCA = 15^\circ$. Further, if $O$ is the circumcentre of $ADC$, prove that triangle $AOD$ is equilateral.
 
-![[src_inmo_2001__Q05.png]]
+![[src_inmo_2001__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_casework|Casework]]
@@ -171,7 +174,7 @@ level: INMO
 
 > Sia $ABC$ un triangolo e $D$ il punto medio di $BC$. Si supponga $\angle DAB = \angle DCA = 15^\circ$. Inoltre, se $O$ è il circocentro di $ADC$, si dimostri che il triangolo $AOD$ è equilatero.
 
-![[src_inmo_2001__Q05.png]]
+![[src_inmo_2001__q05.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]

@@ -5,6 +5,9 @@ competition: China Girls' Mathematical Olympiad 2007
 family: cgmo
 year: '2007'
 level: China Girls' Mathematical Olympiad
+description: >-
+  China Girls' Mathematical Olympiad 2007: 5 quesiti (Cina). Argomenti
+  principali: Geometria piana, Trigonometria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cgmo_2007"></div>
 

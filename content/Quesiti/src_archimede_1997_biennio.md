@@ -5,6 +5,9 @@ competition: Giochi di Archimede 1997 - Biennio
 family: archimede
 year: '1997'
 level: biennio
+description: >-
+  Giochi di Archimede 1997 - Biennio: 20 quesiti (biennio, Italia). Argomenti
+  principali: Geometria piana, Algebra, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_1997_biennio"></div>
 

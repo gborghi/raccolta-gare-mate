@@ -5,6 +5,10 @@ competition: Kangourou 2016 finale nazionale Cadet
 family: kangourou
 year: '2016'
 level: kangourou
+description: >-
+  Kangourou 2016 finale nazionale Cadet: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2016_finale_cadet"></div>
 
@@ -17,7 +21,7 @@ level: kangourou
 
 *lato del triangolo piu grande*
 
-![[src_kangourou_2016_finale_cadet__probC1.png]]
+![[src_kangourou_2016_finale_cadet__probc1.png]]
 
 ```tikz
 \begin{document}
@@ -49,7 +53,7 @@ level: kangourou
 
 *Side of the larger triangle*
 
-![[src_kangourou_2016_finale_cadet__probC1.png]]
+![[src_kangourou_2016_finale_cadet__probc1.png]]
 
 ```tikz
 \begin{document}
@@ -153,7 +157,7 @@ level: kangourou
 
 *diametro intero della moneta B*
 
-![[src_kangourou_2016_finale_cadet__probC4.png]]
+![[src_kangourou_2016_finale_cadet__probc4.png]]
 
 ```tikz
 \begin{document}
@@ -184,7 +188,7 @@ level: kangourou
 
 *Total diameter of coin B*
 
-![[src_kangourou_2016_finale_cadet__probC4.png]]
+![[src_kangourou_2016_finale_cadet__probc4.png]]
 
 ```tikz
 \begin{document}
@@ -217,7 +221,7 @@ level: kangourou
 
 *distanza CD*
 
-![[src_kangourou_2016_finale_cadet__probC5.png]]
+![[src_kangourou_2016_finale_cadet__probc5.png]]
 
 ```tikz
 \begin{document}
@@ -249,7 +253,7 @@ level: kangourou
 
 *distance CD*
 
-![[src_kangourou_2016_finale_cadet__probC5.png]]
+![[src_kangourou_2016_finale_cadet__probc5.png]]
 
 ```tikz
 \begin{document}

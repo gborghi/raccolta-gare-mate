@@ -5,6 +5,10 @@ competition: Kangourou Semifinale individuale Benjamin 2024
 family: kangourou
 year: '2024'
 level: kangourou
+description: >-
+  Kangourou Semifinale individuale Benjamin 2024: 18 quesiti (kangourou,
+  Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2024_benjamin_semifinale"></div>
 

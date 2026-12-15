@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2002 — Nível Universitário
 family: obm
 year: '2002'
 level: OBM Nível Universitário
+description: >-
+  Olimpíada Brasileira de Matemática 2002 — Nível Universitário — Fase 2: 6
+  quesiti (OBM Nível Universitário). Argomenti principali: Algebra, Insiemi e
+  funzioni, Geometria analitica.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2002_nu_f2"></div>
 

@@ -5,6 +5,9 @@ competition: Kangourou 2010 squadre semifinale turno A
 family: kangourou
 year: '2010'
 level: squadre
+description: >-
+  Kangourou 2010 squadre semifinale turno A: 15 quesiti (Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2010_squadre_semifinale"></div>
 

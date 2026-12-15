@@ -5,6 +5,9 @@ competition: China Girls' Mathematical Olympiad 2012
 family: cgmo
 year: '2012'
 level: China Girls' Mathematical Olympiad
+description: >-
+  China Girls' Mathematical Olympiad 2012: 6 quesiti (Cina). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cgmo_2012"></div>
 
@@ -57,7 +60,7 @@ level: China Girls' Mathematical Olympiad
 > (2) $\angle ATP + \angle ETP = 180^\circ$.
 > (posed by Xiong Bin)
 
-![[src_cn_cgmo_b11_w209__Q02.png]]
+![[src_cn_cgmo_b11_w209__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -73,7 +76,7 @@ level: China Girls' Mathematical Olympiad
 
 > Come mostrato nella figura, i cerchi $\Gamma_1$ e $\Gamma_2$ sono tangenti esternamente nel punto $T$. I punti $A$ e $E$ giacciono sul cerchio $\Gamma_1$; le rette $AB$ e $DE$ sono tangenti al cerchio $\Gamma_2$ rispettivamente nei punti $B$ e $D$. Le rette $AE$ e $BD$ si incontrano nel punto $P$. Dimostrare che (1) $\dfrac{AB}{AT} = \dfrac{ED}{ET}$; (2) $\angle ATP + \angle ETP = 180^\circ$. (proposto da Xiong Bin)
 
-![[src_cn_cgmo_b11_w209__Q02.png]]
+![[src_cn_cgmo_b11_w209__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -122,7 +125,7 @@ level: China Girls' Mathematical Olympiad
 
 > As shown in Fig. 5-1, the inscribed circle $O$ of $\triangle ABC$ is tangent to the sides $AB$ and $AC$ at points $D$ and $E$, respectively. And $O$ is the circumcenter of $\triangle BCE$. Prove that $\angle ODB = \angle OEC$. (posed by Zhu Huawei)
 
-![[src_cn_cgmo_b11_w217__Q05.png]]
+![[src_cn_cgmo_b11_w217__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -138,7 +141,7 @@ level: China Girls' Mathematical Olympiad
 
 > Come mostrato nella Fig. 5-1, il cerchio inscritto $O$ di $\triangle ABC$ è tangente ai lati $AB$ e $AC$ nei punti $D$ e $E$, rispettivamente. Inoltre, $O$ è il circocentro di $\triangle BCE$. Dimostrare che $\angle ODB = \angle OEC$. (proposto da Zhu Huawei)
 
-![[src_cn_cgmo_b11_w217__Q05.png]]
+![[src_cn_cgmo_b11_w217__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]

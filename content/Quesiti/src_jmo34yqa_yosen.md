@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2024 — Yosen (Preliminary)
 family: jmo
 year: '2024'
 level: JMO Yosen
+description: >-
+  Japan Mathematical Olympiad 2024 — Yosen (Preliminary): 12 quesiti (JMO Yosen,
+  Giappone). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo34yqa_yosen"></div>
 
@@ -86,7 +90,7 @@ level: JMO Yosen
 
 > Let $ABC$ be an equilateral triangle with side length $10$. A circle passing through $A$ is tangent to side $BC$ (excluding endpoints) at point $X$, and meets sides $AB$ and $AC$ again at points $D$ and $E$ (other than $A$) respectively. Given that $BX > CX$ and $AD + AE = 13$, find the length $BX$. (Here $PQ$ denotes the length of segment $PQ$.)
 
-![[src_jmo34yqa_yosen__Q03.png]]
+![[src_jmo34yqa_yosen__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]
@@ -103,7 +107,7 @@ level: JMO Yosen
 
 > Sia $ABC$ un triangolo equilatero di lato $10$. Una circonferenza passante per $A$ è tangente al lato $BC$ (estremi esclusi) nel punto $X$, e incontra di nuovo i lati $AB$ e $AC$ rispettivamente nei punti $D$ e $E$ (diversi da $A$). Sapendo che $BX > CX$ e $AD + AE = 13$, trovare la lunghezza $BX$. (Qui $PQ$ indica la lunghezza del segmento $PQ$.)
 
-![[src_jmo34yqa_yosen__Q03.png]]
+![[src_jmo34yqa_yosen__q03.png]]
 
 **Argomento:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Tecniche trigonometriche]], [[method_coordinate|Metodo delle coordinate]]

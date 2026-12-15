@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2011 — Nível 3 — Fase 1
 family: obm
 year: '2011'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2011 — Nível 3 — Fase 1: 25 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2011_n3_f1"></div>
 
@@ -39,7 +43,7 @@ level: OBM Nível 3
 >
 > (A) 11 (B) 9 (C) 12 (D) 10 (E) 15
 
-![[src_obm_2011_n3_f1__Q01.png]]
+![[src_obm_2011_n3_f1__q01.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -59,7 +63,7 @@ level: OBM Nível 3
 > 
 > (A) 11 (B) 9 (C) 12 (D) 10 (E) 15
 
-![[src_obm_2011_n3_f1__Q01.png]]
+![[src_obm_2011_n3_f1__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_grafi|Grafi]], [[method_estremalita|Estremalità]]
@@ -100,7 +104,7 @@ level: OBM Nível 3
 >
 > (A) 1:2 (B) 1:1 (C) 2:1 (D) 1:3 (E) 2:3
 
-![[src_obm_2011_n3_f1__Q02.png]]
+![[src_obm_2011_n3_f1__q02.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -120,7 +124,7 @@ level: OBM Nível 3
 > 
 > (A) 1:2 (B) 1:1 (C) 2:1 (D) 1:3 (E) 2:3
 
-![[src_obm_2011_n3_f1__Q02.png]]
+![[src_obm_2011_n3_f1__q02.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -933,7 +937,7 @@ level: OBM Nível 3
 >
 > (A) $\dfrac{4}{3}$ (B) $\dfrac{3}{2}$ (C) $\dfrac{8}{5}$ (D) $\dfrac{18}{5}$ (E) $\dfrac{24}{5}$
 
-![[src_obm_2011_n3_f1__Q16.png]]
+![[src_obm_2011_n3_f1__q16.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -953,7 +957,7 @@ level: OBM Nível 3
 > 
 > (A) $\dfrac{4}{3}$ (B) $\dfrac{3}{2}$ (C) $\dfrac{8}{5}$ (D) $\dfrac{18}{5}$ (E) $\dfrac{24}{5}$
 
-![[src_obm_2011_n3_f1__Q16.png]]
+![[src_obm_2011_n3_f1__q16.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -1240,7 +1244,7 @@ level: OBM Nível 3
 >
 > (A) 15 (B) 22,5 (C) 30 (D) 37,5 (E) 45
 
-![[src_obm_2011_n3_f1__Q21.png]]
+![[src_obm_2011_n3_f1__q21.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1260,7 +1264,7 @@ level: OBM Nível 3
 > 
 > (A) 15 (B) 22,5 (C) 30 (D) 37,5 (E) 45
 
-![[src_obm_2011_n3_f1__Q21.png]]
+![[src_obm_2011_n3_f1__q21.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_casework|Casework]]

@@ -5,6 +5,9 @@ competition: China Western Mathematical Olympiad 2009
 family: cwmo
 year: '2009'
 level: China Western Mathematical Olympiad
+description: >-
+  China Western Mathematical Olympiad 2009: 8 quesiti (Cina). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cwmo_2009"></div>
 
@@ -81,7 +84,7 @@ level: China Western Mathematical Olympiad
 
 > Let $H$ be the orthocenter of an acute triangle $ABC$, and $D$ be the midpoint of the side $BC$. A line passing through the point $H$ meets the sides $AB$, $AC$ at the points $F$, $E$ respectively, such that $AE = AF$. The line $EF$ meets the circumcircle of $\triangle ABC$ at the point $P$. Prove that $P$, $A$, $E$, $F$ are concyclic.
 
-![[src_cn_cwmo_2009__Q03.png]]
+![[src_cn_cwmo_2009__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]], [[method_simmetria|Using symmetry]]
@@ -97,7 +100,7 @@ level: China Western Mathematical Olympiad
 
 > Sia $H$ l'ortocentro di un triangolo acuto $ABC$, e sia $D$ il punto medio del lato $BC$. Una retta passante per il punto $H$ interseca i lati $AB$, $AC$ nei punti $F$, $E$ rispettivamente, in modo che $AE = AF$. La retta $EF$ interseca la circonferenza circoscritta di $\triangle ABC$ nel punto $P$. Dimostrare che $P$, $A$, $E$, $F$ sono concyclici.
 
-![[src_cn_cwmo_2009__Q03.png]]
+![[src_cn_cwmo_2009__q03.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -177,7 +180,7 @@ level: China Western Mathematical Olympiad
 
 > Let $D$ be a point on the side $BC$ of an acute triangle $ABC$. The circle with diameter $BD$ meets the lines $AB$ and $AD$ respectively at the points $Y$ and $Q$, which are different from the points $B$ and $D$. The circle with diameter $CD$ meets the lines $AC$ and $AD$ respectively at the points $P$ and $X$, which are different from the points $C$ and $D$. Through the point $A$ draw two lines which are perpendicular to $PX$ and $QY$ with the feet of perpendicular $M$ and $N$ respectively. Prove that $\triangle AMN \odot \triangle ABC$ if and only if $AD$ passes through the circumcenter of $\triangle ABC$.
 
-![[src_cn_cwmo_2009__Q06.png]]
+![[src_cn_cwmo_2009__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -191,7 +194,7 @@ level: China Western Mathematical Olympiad
 *AMN simile ad ABC se e solo se AD passa per il circocentro, tramite le perpendicolari condotte da A a PX e QY.*
 > Sia $D$ un punto sul lato $BC$ di un triangolo acutangolo $ABC$. La circonferenza avente come diametro $BD$ interseca le rette $AB$ e $AD$ rispettivamente nei punti $Y$ e $Q$, i quali sono diversi dai punti $B$ e $D$. La circonferenza avente come diametro $CD$ interseca le rette $AC$ e $AD$ rispettivamente nei punti $P$ e $X$, i quali sono diversi dai punti $C$ e $D$. Passando per il punto $A$, si traccino due rette perpendicolari rispettivamente a $PX$ e a $QY$, con i piedi delle perpendicolari $M$ e $N$ rispettivamente. Dimostrare che $\triangle AMN \odot \triangle ABC$ se e solo se $AD$ passa per il circocentro di $\triangle ABC$.
 
-![[src_cn_cwmo_2009__Q06.png]]
+![[src_cn_cwmo_2009__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]

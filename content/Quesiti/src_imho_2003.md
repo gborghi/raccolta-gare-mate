@@ -5,6 +5,10 @@ competition: IMO 2003 (XLIV International Mathematical Olympiad)
 family: imo
 year: '2003'
 level: IMO
+description: >-
+  IMO 2003 (XLIV International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_2003"></div>
 

@@ -5,6 +5,9 @@ competition: Concours Général des Lycées 2009 — Matematica
 family: concours_generale
 year: '2009'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 2009 — Matematica: 3 quesiti (Francia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_2009"></div>
 

@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 2003 — Round 2
 family: pol
 year: '2003'
 level: Olimpiade Polacca Round 2
+description: >-
+  Olimpiade Matematica Polacca 2003 — Round 2: 6 quesiti (Olimpiade Polacca
+  Round 2, Polonia). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_2003_r2"></div>
 

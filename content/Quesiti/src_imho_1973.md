@@ -5,6 +5,9 @@ competition: IMO 1973 (XV International Mathematical Olympiad)
 family: imo
 year: '1973'
 level: IMO
+description: >-
+  IMO 1973 (XV International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Algebra, Disuguaglianze, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1973"></div>
 

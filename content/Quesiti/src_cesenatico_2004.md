@@ -5,6 +5,10 @@ competition: XX Olimpiade Italiana Cesenatico 2004 - individuale
 family: archimede
 year: '2004'
 level: nazionale
+description: >-
+  XX Olimpiade Italiana Cesenatico 2004 - individuale: 6 quesiti (nazionale).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Equazioni funzionali /
+  successioni, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2004"></div>
 

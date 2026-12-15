@@ -5,6 +5,9 @@ competition: IMO 2018 papers
 family: imo
 year: '2018'
 level: IMO
+description: >-
+  IMO 2018 papers: 6 quesiti (Italia). Argomenti principali: Aritmetica / Teoria
+  dei Numeri, Combinatoria, Equazioni funzionali / successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_2018"></div>
 

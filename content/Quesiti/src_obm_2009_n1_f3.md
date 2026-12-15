@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2009 — Nível 1 — Fase 3
 family: obm
 year: '2009'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2009 — Nível 1 — Fase 3: 5 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2009_n1_f3"></div>
 
@@ -49,7 +53,7 @@ level: OBM Nível 1
 >
 > b) Utilizzando lo stesso procedimento, Esmeralda ha assemblato il quadrato di dimensioni più piccole possibili con lato di lunghezza intera. Con l'aiuto di una figura, mostra come Esmeralda può farlo.
 
-![[src_obm_2009_n1_f3__Q01.png]]
+![[src_obm_2009_n1_f3__q01.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -71,7 +75,7 @@ level: OBM Nível 1
 > 
 > b) Using the same process, Esmeralda assembled the smallest possible square with an integer side length. Show, with the help of a figure, how Esmeralda can do this.
 
-![[src_obm_2009_n1_f3__Q01.png]]
+![[src_obm_2009_n1_f3__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Extremal principle]]
@@ -225,7 +229,7 @@ level: OBM Nível 1
 >
 > Trovare i valori di $a$, $b$, $c$, $d$, $e$, $f$, $x$ e $m$.
 
-![[src_obm_2009_n1_f3__Q03.png]]
+![[src_obm_2009_n1_f3__q03.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -247,7 +251,7 @@ level: OBM Nível 1
 > 
 > Find the values of $a$, $b$, $c$, $d$, $e$, $f$, $x$ and $m$.
 
-![[src_obm_2009_n1_f3__Q03.png]]
+![[src_obm_2009_n1_f3__q03.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]

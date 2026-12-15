@@ -5,6 +5,10 @@ competition: IMO 1968 (X International Mathematical Olympiad)
 family: imo
 year: '1968'
 level: IMO
+description: >-
+  IMO 1968 (X International Mathematical Olympiad): 2 quesiti (Italia).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Insiemi e
+  funzioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1968"></div>
 

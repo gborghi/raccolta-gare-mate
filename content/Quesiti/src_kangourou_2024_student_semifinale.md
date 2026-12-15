@@ -5,6 +5,9 @@ competition: Kangourou 2024 Student semifinale
 family: kangourou
 year: '2024'
 level: kangourou
+description: >-
+  Kangourou 2024 Student semifinale: 18 quesiti (kangourou, Italia). Argomenti
+  principali: Combinatoria, Aritmetica / Teoria dei Numeri, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2024_student_semifinale"></div>
 

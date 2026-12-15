@@ -5,6 +5,10 @@ competition: Kangourou 2009 - Benjamin (gara 19 marzo)
 family: kangourou
 year: '2009'
 level: kangourou
+description: >-
+  Kangourou 2009 - Benjamin (gara 19 marzo): 30 quesiti (kangourou, Italia).
+  Argomenti principali: Logica, giochi, strategie, Aritmetica / Teoria dei
+  Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2009_benjamin_marzo"></div>
 

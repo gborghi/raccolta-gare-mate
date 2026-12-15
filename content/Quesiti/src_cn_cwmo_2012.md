@@ -5,6 +5,9 @@ competition: China Western Mathematical Olympiad 2012
 family: cwmo
 year: '2012'
 level: China Western Mathematical Olympiad
+description: >-
+  China Western Mathematical Olympiad 2012: 8 quesiti (Cina). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cwmo_2012"></div>
 
@@ -118,7 +121,7 @@ level: China Western Mathematical Olympiad
 
 > Let $P$ be any inner point of an acute $\triangle ABC$, $E$, $F$ be the projection points of $P$ onto lines $AC$, $AB$, respectively, and the extended lines of $BP$, $CP$ intersect the circumcircle of $\triangle ABC$ at points $B_1 \ne B$, $C_1 \ne C$, respectively. Let $R$ and $r$ denote the radii of the circumcircle and incircle of $\triangle ABC$, respectively. Prove that $\dfrac{EF}{B_1C_1} \ge \dfrac{r}{R}$, and equality holds if and only if $P$ is the incenter of $\triangle ABC$. (posed by Li Qiusheng)
 
-![[src_cn_cwmo_b11_w252__Q04.png]]
+![[src_cn_cwmo_b11_w252__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_disuguaglianze|Disuguaglianze]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_disuguaglianze|Disuguaglianze]]
@@ -134,7 +137,7 @@ level: China Western Mathematical Olympiad
 
 > Sia $P$ un qualunque punto interno di un $\triangle ABC$ acuto; siano $E$, $F$ i punti di proiezione di $P$ sulle rette $AC$, $AB$, rispettivamente, e le rette estese di $BP$, $CP$ intersechino la circonferenza circoscritta a $\triangle ABC$ nei punti $B_1 \ne B$, $C_1 \ne C$, rispettivamente. Siano $R$ e $r$ i raggi della circonferenza circoscritta e della circonferenza inscritta di $\triangle ABC$, rispettivamente. Dimostrare che $\dfrac{EF}{B_1C_1} \ge \dfrac{r}{R}$, e l'uguaglianza vale se e solo se $P$ è l'incentro di $\triangle ABC$. (proposto da Li Qiusheng)
 
-![[src_cn_cwmo_b11_w252__Q04.png]]
+![[src_cn_cwmo_b11_w252__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_disuguaglianze|Disuguaglianze]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_disuguaglianze|Disuguaglianze]]
@@ -152,7 +155,7 @@ level: China Western Mathematical Olympiad
 
 > Let $H$ and $O$ be the orthocenter and circumcenter of acute triangle $\triangle ABC$, respectively ($A$, $H$, $O$ are non-collinear). Suppose $D$ is the projection of $A$ onto line $BC$, and the perpendicular bisector of the segment $HO$ meets line $BC$ at $E$. Prove that the midpoint $N$ of $OH$ is on the circumcircle of $\triangle ABC$. (posed by Fang Zhiqiang)
 
-![[src_cn_cwmo_b11_w252__Q05.png]]
+![[src_cn_cwmo_b11_w252__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -168,7 +171,7 @@ level: China Western Mathematical Olympiad
 
 > Siano $H$ e $O$ rispettivamente l'ortocentro e il circocentro del triangolo acuto $\triangle ABC$ ($A$, $H$, $O$ non sono allineati). Si supponga che $D$ sia la proiezione di $A$ sulla retta $BC$, e che la mediatrice del segmento $HO$ incontri la retta $BC$ in $E$. Dimostrare che il punto medio $N$ di $OH$ giace sulla circonferenza circoscritta a $\triangle ABC$. (proposto da Fang Zhiqiang)
 
-![[src_cn_cwmo_b11_w252__Q05.png]]
+![[src_cn_cwmo_b11_w252__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]

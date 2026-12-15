@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 2001 — Round 2
 family: pol
 year: '2001'
 level: Olimpiade Polacca Round 2
+description: >-
+  Olimpiade Matematica Polacca 2001 — Round 2: 6 quesiti (Olimpiade Polacca
+  Round 2, Polonia). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Algebra, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_2001_r2"></div>
 

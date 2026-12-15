@@ -5,6 +5,9 @@ competition: Giochi di Archimede 2015 - Triennio
 family: archimede
 year: '2015'
 level: triennio
+description: >-
+  Giochi di Archimede 2015 - Triennio: 6 quesiti (triennio, Italia). Argomenti
+  principali: Combinatoria, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2015_triennio"></div>
 

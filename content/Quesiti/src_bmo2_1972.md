@@ -5,6 +5,9 @@ competition: British Mathematical Olympiad 1972 — Round 2
 family: bmo
 year: '1972'
 level: BMO Round 2
+description: >-
+  British Mathematical Olympiad 1972 — Round 2: 4 quesiti (BMO Round 2, Regno
+  Unito). Argomenti principali: Combinatoria, Disuguaglianze, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo2_1972"></div>
 

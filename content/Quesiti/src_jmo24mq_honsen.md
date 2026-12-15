@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2014 — Honsen (Final)
 family: jmo
 year: '2014'
 level: JMO Honsen
+description: >-
+  Japan Mathematical Olympiad 2014 — Honsen (Final): 5 quesiti (JMO Honsen,
+  Giappone). Argomenti principali: Geometria piana, Aritmetica / Teoria dei
+  Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo24mq_honsen"></div>
 

@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2015 — Honsen (Final)
 family: jmo
 year: '2015'
 level: JMO Honsen
+description: >-
+  Japan Mathematical Olympiad 2015 — Honsen (Final): 5 quesiti (JMO Honsen,
+  Giappone). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Equazioni funzionali / successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo25mq_honsen"></div>
 
@@ -51,7 +55,7 @@ level: JMO Honsen
 
 > Let $n$ be a positive integer. A regular hexagon $ABCDEF$ with side length $n$ is divided into unit equilateral triangles by lines parallel to its sides. A checker is placed at a point $P$ strictly inside the hexagon (not on the boundary). The checker can jump to one of 4 (out of 6) vertices of the unit triangle that contains $P$. For each length-1 edge $PQ$ of the triangulation, the checker can move from $P$ to $Q$ but cannot move from $Q$ to $P$. (Here, $P$ can reach $Q$ in one move means $P$ is a vertex of some unit triangle and $Q$ is one of the 4 allowed vertices of that triangle.) No matter how the triangulation directions are assigned, there always exists a point $k$ on the triangulation grid from which any other grid point can be reached. Find the minimum value of such $k$.
 
-![[src_jmo25mq_honsen__Q02.png]]
+![[src_jmo25mq_honsen__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_grafi|Grafi]], [[method_invarianti|Invarianti]]
@@ -67,7 +71,7 @@ level: JMO Honsen
 
 > Sia $n$ un intero positivo. Un esagono regolare $ABCDEF$ di lato $n$ è diviso in triangoli equilateri unitari da rette parallele ai lati. Una pedina è posta in un punto $P$ strettamente interno all'esagono (non sul bordo). La pedina può saltare su uno di 4 (su 6) vertici del triangolo unitario che contiene $P$. Per ogni spigolo $PQ$ di lunghezza 1 della triangolazione, la pedina può andare da $P$ a $Q$ ma non può andare da $Q$ a $P$. (Qui, $P$ può raggiungere $Q$ in una mossa significa che $P$ è un vertice di qualche triangolo unitario e $Q$ è uno dei 4 vertici ammessi di quel triangolo.) Comunque si assegnino le direzioni della triangolazione, esiste sempre un punto $k$ della griglia della triangolazione dal quale si può raggiungere qualunque altro punto della griglia. Trovare il minimo valore di un tale $k$.
 
-![[src_jmo25mq_honsen__Q02.png]]
+![[src_jmo25mq_honsen__q02.png]]
 
 **Argomento:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Principio di estremalità]], [[method_grafi|Teoria dei grafi]], [[method_invarianti|Invarianti / monovarianti]]

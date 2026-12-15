@@ -5,6 +5,9 @@ competition: Gara a Squadre 2026 - Gara Coordinatori e Responsabili
 family: archimede
 year: '2026'
 level: squadre
+description: >-
+  Gara a Squadre 2026 - Gara Coordinatori e Responsabili: 9 quesiti (squadre,
+  Italia). Argomenti principali: Algebra, Geometria piana, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2026_squadre_gara_cd_rd"></div>
 

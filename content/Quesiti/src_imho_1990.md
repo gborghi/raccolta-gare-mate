@@ -5,6 +5,10 @@ competition: IMO 1990 (XXXI International Mathematical Olympiad)
 family: imo
 year: '1990'
 level: IMO
+description: >-
+  IMO 1990 (XXXI International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1990"></div>
 

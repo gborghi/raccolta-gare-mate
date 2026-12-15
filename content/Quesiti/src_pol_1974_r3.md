@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 1974 — Round 3
 family: pol
 year: '1974'
 level: Olimpiade Polacca Round 3
+description: >-
+  Olimpiade Matematica Polacca 1974 — Round 3: 6 quesiti (Olimpiade Polacca
+  Round 3, Polonia). Argomenti principali: Algebra, Combinatoria, Aritmetica /
+  Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_1974_r3"></div>
 

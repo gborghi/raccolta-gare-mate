@@ -5,6 +5,10 @@ competition: Kangourou 2012 Benjamin (gara marzo)
 family: kangourou
 year: '2012'
 level: kangourou
+description: >-
+  Kangourou 2012 Benjamin (gara marzo): 30 quesiti (kangourou, Italia).
+  Argomenti principali: Geometria piana, Algebra, Aritmetica / Teoria dei
+  Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2012_benjamin"></div>
 

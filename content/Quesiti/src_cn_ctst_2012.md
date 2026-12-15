@@ -5,6 +5,9 @@ competition: China National Team Selection Test 2012
 family: ctst
 year: '2012'
 level: China National Team Selection Test
+description: >-
+  China National Team Selection Test 2012: 5 quesiti (Cina). Argomenti
+  principali: Combinatoria, Aritmetica / Teoria dei Numeri, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_ctst_2012"></div>
 
@@ -19,7 +22,7 @@ level: China National Team Selection Test
 
 > Let $H$ be the orthocenter of an acute-angled $\triangle ABC$ with $\angle A = 60^\circ$. Let points $M$ and $N$ be on sides $AB$ and $AC$ respectively, such that $\angle HMB = 60^\circ = \angle HNC$. Let $O$ be the circumcenter of $\triangle HMN$. Let points $D$ and $A$ be on the same side of line $BC$, such that $\triangle DBH$ is equilateral (see Fig. 5.1). Prove that points $H$, $O$ and $D$ are collinear.
 
-![[src_cn_ctst_b11_w142__Q01.png]]
+![[src_cn_ctst_b11_w142__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]], [[method_simmetria|Using symmetry]]
@@ -35,7 +38,7 @@ level: China National Team Selection Test
 
 > Sia $H$ l'ortocentro di un $\triangle ABC$ acutangolo con $\angle A = 60^\circ$. Siano i punti $M$ e $N$ rispettivamente sui lati $AB$ e $AC$, in modo che $\angle HMB = 60^\circ = \angle HNC$. Sia $O$ il circocentro di $\triangle HMN$. Siano i punti $D$ e $A$ sullo stesso lato della retta $BC$, in modo che $\triangle DBH$ sia equilatero (vedi Fig. 5.1). Dimostrare che i punti $H$, $O$ e $D$ sono allineati.
 
-![[src_cn_ctst_b11_w142__Q01.png]]
+![[src_cn_ctst_b11_w142__q01.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]

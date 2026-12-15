@@ -4,6 +4,9 @@ tipo: method
 concept_id: method_colorazione
 tags:
   - graph/method
+description: >-
+  Metodo: Colorazione / parita. 107 quesiti risolti con questo metodo. Raccolta
+  Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/method_colorazione.webp" alt="" loading="lazy">
 

@@ -5,6 +5,10 @@ competition: International Zhautykov Olympiad 2018 — Day 1
 family: izho
 year: '2018'
 level: Giorno 1
+description: >-
+  International Zhautykov Olympiad 2018 — Day 1: 3 quesiti (Giorno 1,
+  Kazakistan). Argomenti principali: Geometria piana, Aritmetica / Teoria dei
+  Numeri, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_izho_2018_d1"></div>
 

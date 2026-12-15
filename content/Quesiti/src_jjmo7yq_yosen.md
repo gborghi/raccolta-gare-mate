@@ -5,6 +5,10 @@ competition: Japan Junior Mathematical Olympiad 2009 — Yosen (Preliminary)
 family: jjmo
 year: '2009'
 level: JJMO Yosen
+description: >-
+  Japan Junior Mathematical Olympiad 2009 — Yosen (Preliminary): 12 quesiti
+  (JJMO Yosen, Giappone). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo7yq_yosen"></div>
 
@@ -19,7 +23,7 @@ level: JJMO Yosen
 
 > In the figure below, triangles $OAB$, $OBC$, $OCD$ are right isosceles triangles with right angles at $\angle OAB$, $\angle OBC$, $\angle OCD$ respectively. When the area of triangle $OCD$ is $12$, find the area of triangle $OAB$.
 
-![[src_jjmo7yq_yosen__Q01.png]]
+![[src_jjmo7yq_yosen__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -36,7 +40,7 @@ level: JJMO Yosen
 
 > Nella figura sottostante, i triangoli $OAB$, $OBC$, $OCD$ sono triangoli rettangoli isosceli con angoli retti rispettivamente in $\angle OAB$, $\angle OBC$, $\angle OCD$. Quando l'area del triangolo $OCD$ è $12$, determina l'area del triangolo $OAB$.
 
-![[src_jjmo7yq_yosen__Q01.png]]
+![[src_jjmo7yq_yosen__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -54,7 +58,7 @@ level: JJMO Yosen
 
 > There is a grid of $3$ rows and $5$ columns of unit squares (15 squares in total). Let $A$ be the top-right vertex and $B$ be the bottom-left vertex. In each square, a diagonal is drawn from the top-right vertex to the bottom-left vertex (as shown in the figure). Among all paths from $A$ to $B$ that travel only along these diagonals and along the sides of the squares, find the number of paths whose total length is minimum.
 
-![[src_jjmo7yq_yosen__Q02.png]]
+![[src_jjmo7yq_yosen__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -70,7 +74,7 @@ level: JJMO Yosen
 
 > C'è una griglia composta da $3$ righe e $5$ colonne di quadrati unitari (15 quadrati in totale). Sia $A$ il vertice in alto a destra e $B$ il vertice in basso a sinistra. In ogni quadrato, si traccia una diagonale dal vertice in alto a destra al vertice in basso a sinistra (come mostrato nella figura). Tra tutti i percorsi da $A$ a $B$ che si muovono solo lungo queste diagonali e lungo i lati dei quadrati, determinare il numero di percorsi la cui lunghezza totale è minima.
 
-![[src_jjmo7yq_yosen__Q02.png]]
+![[src_jjmo7yq_yosen__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -214,7 +218,7 @@ level: JJMO Yosen
 
 > There are $8$ unit cubes (each with side length $1$). These are stacked together as shown in the figure to form a larger $2 \times 2 \times 2$ cube of side length $2$. How many lines in space pass through at least $2$ vertices of the original unit cubes (vertices of the small cubes)?
 
-![[src_jjmo7yq_yosen__Q07.png]]
+![[src_jjmo7yq_yosen__q07.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -230,7 +234,7 @@ level: JJMO Yosen
 
 > Ci sono $8$ cubi unitari (ciascuno con lato di lunghezza $1$). Questi vengono impilati insieme come mostrato nella figura per formare un cubo più grande $2 \times 2 \times 2$ con lato di lunghezza $2$. Quante rette nello spazio passano per almeno $2$ vertici dei cubi unitari originali (vertici dei cubi piccoli)?
 
-![[src_jjmo7yq_yosen__Q07.png]]
+![[src_jjmo7yq_yosen__q07.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]

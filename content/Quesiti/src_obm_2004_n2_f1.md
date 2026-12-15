@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2004 — Nível 2 — Fase 1
 family: obm
 year: '2004'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2004 — Nível 2 — Fase 1: 25 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria
+  piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2004_n2_f1"></div>
 
@@ -206,7 +210,7 @@ level: OBM Nível 2
 >
 > **A)** $113$ $\quad$ **B)** $123$ $\quad$ **C)** $122$ $\quad$ **D)** $132$ $\quad$ **E)** $152$
 
-![[src_obm_2004_n2_f1__Q04.png]]
+![[src_obm_2004_n2_f1__q04.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_piana|Geometria piana]]
@@ -224,7 +228,7 @@ level: OBM Nível 2
 > 
 > **A)** $113$ $\quad$ **B)** $123$ $\quad$ **C)** $122$ $\quad$ **D)** $132$ $\quad$ **E)** $152$
 
-![[src_obm_2004_n2_f1__Q04.png]]
+![[src_obm_2004_n2_f1__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_ricorsione|Ricorsione]]
@@ -315,7 +319,7 @@ level: OBM Nível 2
 >
 > **A)** $\quad$ **B)** $\quad$ **C)** $\quad$ **D)** $\quad$ **E)** (le opzioni mostrano pentagoni regolari ombreggiati in orientamenti diversi)
 
-![[src_obm_2004_n2_f1__Q06.png]]
+![[src_obm_2004_n2_f1__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -333,7 +337,7 @@ level: OBM Nível 2
 > 
 > **A)** $\quad$ **B)** $\quad$ **C)** $\quad$ **D)** $\quad$ **E)** (the options show shaded regular pentagons in different orientations)
 
-![[src_obm_2004_n2_f1__Q06.png]]
+![[src_obm_2004_n2_f1__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -639,7 +643,7 @@ level: OBM Nível 2
 >
 > **A)** $2$ $\quad$ **B)** $2 + \sqrt{3}$ $\quad$ **C)** $1 + \sqrt{2} + \sqrt{3}$ $\quad$ **D)** $\sqrt{2}\,(1 + \sqrt{3})$ $\quad$ **E)** $5\sqrt{3}$
 
-![[src_obm_2004_n2_f1__Q12.png]]
+![[src_obm_2004_n2_f1__q12.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_trigonometria|Trigonometria]]
@@ -657,7 +661,7 @@ level: OBM Nível 2
 > 
 > **A)** $2$ $\quad$ **B)** $2 + \sqrt{3}$ $\quad$ **C)** $1 + \sqrt{2} + \sqrt{3}$ $\quad$ **D)** $\sqrt{2}\,(1 + \sqrt{3})$ $\quad$ **E)** $5\sqrt{3}$
 
-![[src_obm_2004_n2_f1__Q12.png]]
+![[src_obm_2004_n2_f1__q12.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_trigonometria|Trigonometria]]
@@ -694,7 +698,7 @@ level: OBM Nível 2
 >
 > **A)** $6^\circ$ $\quad$ **B)** $12^\circ$ $\quad$ **C)** $18^\circ$ $\quad$ **D)** $20^\circ$ $\quad$ **E)** $24^\circ$
 
-![[src_obm_2004_n2_f1__Q13.png]]
+![[src_obm_2004_n2_f1__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -712,7 +716,7 @@ level: OBM Nível 2
 > 
 > **A)** $6^\circ$ $\quad$ **B)** $12^\circ$ $\quad$ **C)** $18^\circ$ $\quad$ **D)** $20^\circ$ $\quad$ **E)** $24^\circ$
 
-![[src_obm_2004_n2_f1__Q13.png]]
+![[src_obm_2004_n2_f1__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -855,7 +859,7 @@ level: OBM Nível 2
 >
 > **A)** $\quad$ **B)** $\quad$ **C)** $\quad$ **D)** $\quad$ **E)** (le opzioni mostrano un grafico rettangolare con varie regioni rettangolari ombreggiate e linee di recinzione)
 
-![[src_obm_2004_n2_f1__Q16.png]]
+![[src_obm_2004_n2_f1__q16.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -873,7 +877,7 @@ level: OBM Nível 2
 > 
 > **A)** $\quad$ **B)** $\quad$ **C)** $\quad$ **D)** $\quad$ **E)** (the options show a rectangular plot with various shaded rectangular regions and fence lines)
 
-![[src_obm_2004_n2_f1__Q16.png]]
+![[src_obm_2004_n2_f1__q16.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -963,7 +967,7 @@ level: OBM Nível 2
 >
 > **A)** $\quad$ **B)** $\quad$ **C)** $\quad$ **D)** $\quad$ **E)** (le opzioni mostrano coppie di pezzi di carta piatti)
 
-![[src_obm_2004_n2_f1__Q18.png]]
+![[src_obm_2004_n2_f1__q18.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -981,7 +985,7 @@ level: OBM Nível 2
 > 
 > **A)** $\quad$ **B)** $\quad$ **C)** $\quad$ **D)** $\quad$ **E)** (the options show pairs of flat paper pieces)
 
-![[src_obm_2004_n2_f1__Q18.png]]
+![[src_obm_2004_n2_f1__q18.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -1141,7 +1145,7 @@ level: OBM Nível 2
 >
 > **A)** $2 \text{ cm}^2$ $\quad$ **B)** $1.5 \text{ cm}^2$ $\quad$ **C)** $3 \text{ cm}^2$ $\quad$ **D)** $4.5 \text{ cm}^2$ $\quad$ **E)** $2.5 \text{ cm}^2$
 
-![[src_obm_2004_n2_f1__Q21.png]]
+![[src_obm_2004_n2_f1__q21.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -1159,7 +1163,7 @@ level: OBM Nível 2
 > 
 > **A)** $2 \text{ cm}^2$ $\quad$ **B)** $1.5 \text{ cm}^2$ $\quad$ **C)** $3 \text{ cm}^2$ $\quad$ **D)** $4.5 \text{ cm}^2$ $\quad$ **E)** $2.5 \text{ cm}^2$
 
-![[src_obm_2004_n2_f1__Q21.png]]
+![[src_obm_2004_n2_f1__q21.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]

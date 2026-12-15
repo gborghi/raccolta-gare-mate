@@ -5,6 +5,9 @@ competition: Concours Général des Lycées 2019 — Matematica
 family: concours_generale
 year: '2019'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 2019 — Matematica: 3 quesiti (Francia). Argomenti
+  principali: Algebra, Combinatoria, Equazioni funzionali / successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_2019"></div>
 

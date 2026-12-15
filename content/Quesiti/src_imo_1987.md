@@ -5,6 +5,9 @@ competition: 'IMO 1987 (28th IMO, Havana)'
 family: imo
 year: '1987'
 level: IMO
+description: >-
+  IMO 1987 (28th IMO, Havana): 6 quesiti (Italia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_1987"></div>
 

@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2006 — Nível 2 — Fase 1
 family: obm
 year: '2006'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2006 — Nível 2 — Fase 1: 25 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2006_n2_f1"></div>
 
@@ -97,7 +101,7 @@ level: OBM Nível 2
 >
 > **A)** 50 \quad **B)** 60 \quad **C)** 80 \quad **D)** 100 \quad **E)** 120
 
-![[src_obm_2006_n2_f1__Q02.png]]
+![[src_obm_2006_n2_f1__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -115,7 +119,7 @@ level: OBM Nível 2
 > 
 > **A)** 50 \quad **B)** 60 \quad **C)** 80 \quad **D)** 100 \quad **E)** 120
 
-![[src_obm_2006_n2_f1__Q02.png]]
+![[src_obm_2006_n2_f1__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -260,7 +264,7 @@ level: OBM Nível 2
 >
 > **A)** $10^\circ$ \quad **B)** $20^\circ$ \quad **C)** $15^\circ$ \quad **D)** $30^\circ$ \quad **E)** $5^\circ$
 
-![[src_obm_2006_n2_f1__Q05.png]]
+![[src_obm_2006_n2_f1__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -278,7 +282,7 @@ level: OBM Nível 2
 > 
 > **A)** $10^\circ$ \quad **B)** $20^\circ$ \quad **C)** $15^\circ$ \quad **D)** $30^\circ$ \quad **E)** $5^\circ$
 
-![[src_obm_2006_n2_f1__Q05.png]]
+![[src_obm_2006_n2_f1__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -419,7 +423,7 @@ level: OBM Nível 2
 >
 > **A)** $39^\circ$ \quad **B)** $41^\circ$ \quad **C)** $43^\circ$ \quad **D)** $44^\circ$ \quad **E)** $46^\circ$
 
-![[src_obm_2006_n2_f1__Q08.png]]
+![[src_obm_2006_n2_f1__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Lettura attenta]]
@@ -436,7 +440,7 @@ level: OBM Nível 2
 > 
 > **A)** $39^\circ$ \quad **B)** $41^\circ$ \quad **C)** $43^\circ$ \quad **D)** $44^\circ$ \quad **E)** $46^\circ$
 
-![[src_obm_2006_n2_f1__Q08.png]]
+![[src_obm_2006_n2_f1__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Lettura attenta]]
@@ -527,7 +531,7 @@ level: OBM Nível 2
 >
 > **A)** 18 \quad **B)** 14 \quad **C)** 9 \quad **D)** 20 \quad **E)** 10
 
-![[src_obm_2006_n2_f1__Q10.png]]
+![[src_obm_2006_n2_f1__q10.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
@@ -545,7 +549,7 @@ level: OBM Nível 2
 > 
 > **A)** 18 \quad **B)** 14 \quad **C)** 9 \quad **D)** 20 \quad **E)** 10
 
-![[src_obm_2006_n2_f1__Q10.png]]
+![[src_obm_2006_n2_f1__q10.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -809,7 +813,7 @@ level: OBM Nível 2
 >
 > **A)** 7.6 \quad **B)** 8 \quad **C)** 10.6 \quad **D)** 12 \quad **E)** 21.3
 
-![[src_obm_2006_n2_f1__Q15.png]]
+![[src_obm_2006_n2_f1__q15.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -827,7 +831,7 @@ level: OBM Nível 2
 > 
 > **A)** 7.6 \quad **B)** 8 \quad **C)** 10.6 \quad **D)** 12 \quad **E)** 21.3
 
-![[src_obm_2006_n2_f1__Q15.png]]
+![[src_obm_2006_n2_f1__q15.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -1384,7 +1388,7 @@ level: OBM Nível 2
 >
 > **A)** $\dfrac{1}{2}$ \quad **B)** $1$ \quad **C)** $\dfrac{3}{2}$ \quad **D)** $2$ \quad **E)** Dipende dalle lunghezze dei lati di $ABC$.
 
-![[src_obm_2006_n2_f1__Q25.png]]
+![[src_obm_2006_n2_f1__q25.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_coordinate|Coordinate]]
@@ -1402,7 +1406,7 @@ level: OBM Nível 2
 > 
 > **A)** $\dfrac{1}{2}$ \quad **B)** $1$ \quad **C)** $\dfrac{3}{2}$ \quad **D)** $2$ \quad **E)** Depends on the side lengths of $ABC$.
 
-![[src_obm_2006_n2_f1__Q25.png]]
+![[src_obm_2006_n2_f1__q25.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_coordinate|Coordinate]]

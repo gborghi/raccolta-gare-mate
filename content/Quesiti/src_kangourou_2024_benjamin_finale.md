@@ -5,6 +5,10 @@ competition: Kangourou Finale Benjamin 2024
 family: kangourou
 year: '2024'
 level: kangourou
+description: >-
+  Kangourou Finale Benjamin 2024: 6 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Logica, giochi,
+  strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2024_benjamin_finale"></div>
 
@@ -17,7 +21,7 @@ level: kangourou
 
 *Minimo numero di chiavi e disposizione fra quattro amici*
 
-![[src_kangourou_2024_benjamin_finale__probB1.png]]
+![[src_kangourou_2024_benjamin_finale__probb1.png]]
 
 ```tikz
 \begin{document}
@@ -57,7 +61,7 @@ level: kangourou
 
 *Minimum number of keys and arrangement among four friends*
 
-![[src_kangourou_2024_benjamin_finale__probB1.png]]
+![[src_kangourou_2024_benjamin_finale__probb1.png]]
 
 ```tikz
 \begin{document}

@@ -5,6 +5,10 @@ competition: Giochi di Archimede 2023 - Gara Triennio
 family: archimede
 year: '2023'
 level: triennio
+description: >-
+  Giochi di Archimede 2023 - Gara Triennio: 16 quesiti (triennio, Italia).
+  Argomenti principali: Geometria piana, Aritmetica / Teoria dei Numeri,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2023_triennio"></div>
 

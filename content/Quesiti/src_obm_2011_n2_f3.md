@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2011 — Nível 2 — Fase 3
 family: obm
 year: '2011'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2011 — Nível 2 — Fase 3: 6 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2011_n2_f3"></div>
 

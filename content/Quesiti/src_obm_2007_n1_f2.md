@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2007 — Nível 1 — Fase 2
 family: obm
 year: '2007'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2007 — Nível 1 — Fase 2: 9 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2007_n1_f2"></div>
 
@@ -68,7 +72,7 @@ level: OBM Nível 1
 
 > Uma folha de papel tem $20$ cm de comprimento por $15$ cm de largura. Dobramos essa folha ao meio, paralelamente à sua largura. Em seguida, dobramos a folha retangular dupla, de modo que dois vértices opostos coincidam. Ao desdobrar a folha, as marcas da segunda dobra dividem a folha em duas partes, conforme mostrado na figura. Qual é a área da parte escura, em cm$^2$?
 
-![[src_obm_2007_n1_f2__Q02.png]]
+![[src_obm_2007_n1_f2__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -85,7 +89,7 @@ level: OBM Nível 1
 
 > Un foglio di carta è lungo $20$ cm e largo $15$ cm. Lo si piega a metà, parallelamente alla larghezza. Poi si piega il foglio rettangolare doppio in modo che due vertici opposti coincidano. Riaprendolo, i segni della seconda piega dividono il foglio in due parti, come in figura. Qual è l'area della parte scura, in cm$^2$?
 
-![[src_obm_2007_n1_f2__Q02.png]]
+![[src_obm_2007_n1_f2__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -234,7 +238,7 @@ level: OBM Nível 1
 
 > Um reservatório cúbico internamente tem $2$ metros de lado e contém água até a sua metade. Foram colocados no reservatório $25$ blocos retangulares de madeira, que não absorvem água, de dimensões $20 \times 30 \times 160$ centímetros. Sabendo que $80\%$ do volume de cada bloco permanece submerso na água, calcule, em centímetros, a altura atingida pela água, no reservatório.
 
-![[src_obm_2007_n1_f2__Q05.png]]
+![[src_obm_2007_n1_f2__q05.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
@@ -250,7 +254,7 @@ level: OBM Nível 1
 
 > Un serbatoio cubico misura internamente $2$ metri di lato e contiene acqua fino a metà. Vi si mettono $25$ blocchi rettangolari di legno, che non assorbono acqua, di dimensioni $20 \times 30 \times 160$ centimetri. Sapendo che l'$80\%$ del volume di ogni blocco resta sommerso, calcolare, in centimetri, l'altezza raggiunta dall'acqua nel serbatoio.
 
-![[src_obm_2007_n1_f2__Q05.png]]
+![[src_obm_2007_n1_f2__q05.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_ragionamento_geometrico|Ragionamento geometrico]]
@@ -355,7 +359,7 @@ level: OBM Nível 1
 >
 > b) Qual é a área do triângulo $ADF$?
 
-![[src_obm_2007_n1_f2__Q07.png]]
+![[src_obm_2007_n1_f2__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -375,7 +379,7 @@ level: OBM Nível 1
 >
 > b) Qual è l'area del triangolo $ADF$?
 
-![[src_obm_2007_n1_f2__Q07.png]]
+![[src_obm_2007_n1_f2__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]

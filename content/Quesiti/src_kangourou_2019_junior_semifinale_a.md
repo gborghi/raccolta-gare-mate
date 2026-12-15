@@ -5,6 +5,10 @@ competition: Kangourou Coppa Junior squadre 2019 Semifinale A
 family: kangourou
 year: '2019'
 level: kangourou
+description: >-
+  Kangourou Coppa Junior squadre 2019 Semifinale A: 15 quesiti (kangourou,
+  Italia). Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2019_junior_semifinale_a"></div>
 

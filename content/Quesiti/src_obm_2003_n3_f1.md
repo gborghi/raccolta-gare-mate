@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2003 — Nível 3 — Fase 1
 family: obm
 year: '2003'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2003 — Nível 3 — Fase 1: 25 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2003_n3_f1"></div>
 
@@ -559,7 +563,7 @@ $$S = \frac{1}{2} + \frac{1}{4} + \frac{2}{8} + \frac{3}{16} + \frac{5}{32} + \f
 >
 > A) $2\sqrt{a^2 + b^2}$ B) $a + b$ C) $2\sqrt{ab}$ D) $\dfrac{4ab}{a+b}$ E) $2b - a$
 
-![[src_obm_2003_n3_f1__Q09.png]]
+![[src_obm_2003_n3_f1__q09.png]]
 
 **Risposta:** C
 
@@ -583,7 +587,7 @@ $$S = \frac{1}{2} + \frac{1}{4} + \frac{2}{8} + \frac{3}{16} + \frac{5}{32} + \f
 > 
 > A) $2\sqrt{a^2 + b^2}$ \quad B) $a + b$ \quad C) $2\sqrt{ab}$ \quad D) $\dfrac{4ab}{a+b}$ \quad E) $2b - a$
 
-![[src_obm_2003_n3_f1__Q09.png]]
+![[src_obm_2003_n3_f1__q09.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -1023,7 +1027,7 @@ $$f(x;\, x) = x, \quad f(x;\, y) = f(y;\, x), \quad (x + y)\,f(x;\, y) = (2x + y
 >
 > A) $\dfrac{1}{4}$ \quad B) $\dfrac{1}{4}$ \quad C) $\dfrac{\sqrt{3}}{4}$ \quad D) $\dfrac{\sqrt{3}}{12}$ \quad E) $\dfrac{3}{10}$
 
-![[src_obm_2003_n3_f1__Q16.png]]
+![[src_obm_2003_n3_f1__q16.png]]
 
 **Risposta:** D
 
@@ -1047,7 +1051,7 @@ $$f(x;\, x) = x, \quad f(x;\, y) = f(y;\, x), \quad (x + y)\,f(x;\, y) = (2x + y
 > 
 > A) $\dfrac{1}{4}$ \quad B) $\dfrac{1}{4}$ \quad C) $\dfrac{\sqrt{3}}{4}$ \quad D) $\dfrac{\sqrt{3}}{12}$ \quad E) $\dfrac{3}{10}$
 
-![[src_obm_2003_n3_f1__Q16.png]]
+![[src_obm_2003_n3_f1__q16.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]

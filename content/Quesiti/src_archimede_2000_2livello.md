@@ -5,6 +5,9 @@ competition: Archimede Gara 2º livello 2000
 family: archimede
 year: '2000'
 level: 2 livello
+description: >-
+  Archimede Gara 2º livello 2000: 17 quesiti (2 livello, Italia). Argomenti
+  principali: Algebra, Geometria piana, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2000_2livello"></div>
 

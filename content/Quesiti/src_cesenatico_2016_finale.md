@@ -5,6 +5,10 @@ competition: Gara a Squadre Cesenatico 2016 - Finale Nazionale
 family: archimede
 year: '2016'
 level: nazionale
+description: >-
+  Gara a Squadre Cesenatico 2016 - Finale Nazionale: 24 quesiti (nazionale,
+  Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria
+  piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2016_finale"></div>
 

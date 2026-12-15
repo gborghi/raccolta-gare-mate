@@ -5,6 +5,9 @@ competition: Kangourou 2012 squadre finale
 family: kangourou
 year: '2012'
 level: squadre
+description: >-
+  Kangourou 2012 squadre finale: 15 quesiti (Italia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2012_squadre_finale"></div>
 

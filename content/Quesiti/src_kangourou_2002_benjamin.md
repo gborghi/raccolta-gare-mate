@@ -5,6 +5,10 @@ competition: Kangourou 2002 - Benjamin (21 marzo)
 family: kangourou
 year: '2002'
 level: kangourou
+description: >-
+  Kangourou 2002 - Benjamin (21 marzo): 30 quesiti (kangourou, Italia).
+  Argomenti principali: Combinatoria, Geometria piana, Logica, giochi,
+  strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2002_benjamin"></div>
 

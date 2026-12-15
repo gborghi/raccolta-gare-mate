@@ -5,6 +5,9 @@ competition: Regional Mathematical Olympiad 2005
 family: rmo
 year: '2005'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2005: 7 quesiti (RMO, India). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2005"></div>
 
@@ -19,7 +22,7 @@ level: RMO
 
 > Let $ABCD$ be a convex quadrilateral; $P$, $Q$, $R$, $S$ be the midpoints of $AB$, $BC$, $CD$, $DA$ respectively such that triangles $AQR$ and $CSP$ are equilateral. Prove that $ABCD$ is a rhombus. Determine its angles.
 
-![[src_rmo_2005__Q01.png]]
+![[src_rmo_2005__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -35,7 +38,7 @@ level: RMO
 
 > Sia $ABCD$ un quadrilatero convesso; siano $P$, $Q$, $R$, $S$ i punti medi di $AB$, $BC$, $CD$, $DA$ rispettivamente, in modo che i triangoli $AQR$ e $CSP$ siano equilateri. Dimostrare che $ABCD$ è un rombo. Determinare i suoi angoli.
 
-![[src_rmo_2005__Q01.png]]
+![[src_rmo_2005__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -145,7 +148,7 @@ level: RMO
 
 > In triangle $ABC$, let $D$ be the midpoint of $BC$. If $\angle ACD = 45^\circ$ and $\angle ADC = 30^\circ$, determine $\angle BAD$.
 
-![[src_rmo_2005__Q05.png]]
+![[src_rmo_2005__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_casework|Casework]]
@@ -161,7 +164,7 @@ level: RMO
 
 > Nel triangolo $ABC$, sia $D$ il punto medio di $BC$. Se $\angle ACD = 45^\circ$ e $\angle ADC = 30^\circ$, determina $\angle BAD$.
 
-![[src_rmo_2005__Q05.png]]
+![[src_rmo_2005__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_casework|Casework]]

@@ -5,6 +5,9 @@ competition: Gara Nazionale Cesenatico 1998
 family: archimede
 year: '1998'
 level: nazionale
+description: >-
+  Gara Nazionale Cesenatico 1998: 6 quesiti (nazionale, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_1998"></div>
 

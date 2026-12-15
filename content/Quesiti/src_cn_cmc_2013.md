@@ -5,6 +5,9 @@ competition: China Mathematical Competition 2013
 family: cmc
 year: '2013'
 level: China Mathematical Competition
+description: >-
+  China Mathematical Competition 2013: 10 quesiti (Cina). Argomenti principali:
+  Algebra, Aritmetica / Teoria dei Numeri, Geometria analitica.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmc_2013"></div>
 

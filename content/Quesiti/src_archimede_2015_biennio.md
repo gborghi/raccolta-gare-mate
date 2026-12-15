@@ -5,6 +5,9 @@ competition: Giochi di Archimede 2015 - Biennio
 family: archimede
 year: '2015'
 level: biennio
+description: >-
+  Giochi di Archimede 2015 - Biennio: 16 quesiti (biennio, Italia). Argomenti
+  principali: Combinatoria, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2015_biennio"></div>
 

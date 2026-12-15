@@ -5,6 +5,10 @@ competition: Semifinale Campionati Internazionali di Giochi Matematici 2011
 family: bocconi
 year: '2011'
 level: Semifinale Campionati Internazionali di Giochi Matematici
+description: >-
+  Semifinale Campionati Internazionali di Giochi Matematici 2011: 18 quesiti
+  (Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Logica, giochi, strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_semifinale_2011"></div>
 
@@ -19,7 +23,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > Completate il quadrato in modo che ogni riga e ogni colonna contenga uno "0", due "1" e un "2".
 
-![[src_bocconi_semifinale_2011__Q01.png]]
+![[src_bocconi_semifinale_2011__q01.png]]
 
 **Topic:** [[topic_logica|Logica]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]]
@@ -36,7 +40,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > Complete the square so that each row and each column contains one "0", two "1"s, and one "2".
 
-![[src_bocconi_semifinale_2011__Q01.png]]
+![[src_bocconi_semifinale_2011__q01.png]]
 
 **Topic:** [[topic_logica|Logic, games, strategies]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -54,7 +58,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > Collocate tutti i numeri interi da 1 a 8 nella griglia della figura (in realtà, 3,6,8 sono stati già inseriti) in modo che due interi consecutivi non occupino mai caselle che hanno un lato o un vertice in comune.
 
-![[src_bocconi_semifinale_2011__Q02.png]]
+![[src_bocconi_semifinale_2011__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]]
@@ -71,7 +75,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > Place all the integers from 1 to 8 in the grid in the figure (in fact, 3, 6, and 8 have already been placed) so that two consecutive integers never occupy cells that share a side or a vertex.
 
-![[src_bocconi_semifinale_2011__Q02.png]]
+![[src_bocconi_semifinale_2011__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_logica|Logic, games, strategies]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -89,7 +93,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > Con ciascuna mossa Anna sposta un cubo, dal piedistallo dove si trova, a quello vicino (alla sua destra o alla sua sinistra). Mai però, in nessuna fase del gioco, il cubo "2" può trovarsi sopra al cubo "1". Quante mosse sono necessarie ad Anna, al minimo, per ricostruire la torre sul piedistallo C?
 
-![[src_bocconi_semifinale_2011__Q03.png]]
+![[src_bocconi_semifinale_2011__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]
@@ -106,7 +110,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > With each move, Anna moves a cube from the pedestal where it is located to the adjacent pedestal (to her right or to her left). However, at no point during the game may cube "2" be on top of cube "1". What is the minimum number of moves Anna needs to reassemble the tower on pedestal C?
 
-![[src_bocconi_semifinale_2011__Q03.png]]
+![[src_bocconi_semifinale_2011__q03.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_logica|Logic, games, strategies]]
@@ -156,7 +160,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > Collocate tutte le cifre 1,2,3,4 nelle caselle della figura in modo da ottenere il più piccolo risultato possibile. La figura è $\big(\ \square\,\square - \square\ \big) \times \square$.
 
-![[src_bocconi_semifinale_2011__Q05.png]]
+![[src_bocconi_semifinale_2011__q05.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]
@@ -173,7 +177,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > Place all the digits 1, 2, 3, 4 in the cells of the figure so as to obtain the smallest possible result. The figure is $\big(\ \square\,\square - \square\ \big) \times \square$.
 
-![[src_bocconi_semifinale_2011__Q05.png]]
+![[src_bocconi_semifinale_2011__q05.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_logica|Logic, games, strategies]]
 **Metodo:** [[method_casework|Case analysis]], [[method_estremalita|Extremal principle]]

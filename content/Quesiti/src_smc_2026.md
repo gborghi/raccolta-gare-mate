@@ -5,6 +5,9 @@ competition: Senior Mathematical Challenge 2026
 family: smc
 year: '2026'
 level: Senior Mathematical Challenge
+description: >-
+  Senior Mathematical Challenge 2026: 25 quesiti (Regno Unito). Argomenti
+  principali: Geometria piana, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_smc_2026"></div>
 
@@ -113,7 +116,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $2:3$
 > - **(E)** $1:2$
 
-![[src_smc_2026__Q03.png]]
+![[src_smc_2026__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_trigonometria|Trigonometric techniques]]
@@ -137,7 +140,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $2:3$
 > - **(E)** $1:2$
 
-![[src_smc_2026__Q03.png]]
+![[src_smc_2026__q03.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
@@ -252,7 +255,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $\sqrt5$
 > - **(E)** $\sqrt6$
 
-![[src_smc_2026__Q06.png]]
+![[src_smc_2026__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_coordinate|Coordinate method]]
@@ -276,7 +279,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $\sqrt5$
 > - **(E)** $\sqrt6$
 
-![[src_smc_2026__Q06.png]]
+![[src_smc_2026__q06.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -481,7 +484,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $5:8$
 > - **(E)** $8:13$
 
-![[src_smc_2026__Q11.png]]
+![[src_smc_2026__q11.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_coordinate|Coordinate method]]
@@ -505,7 +508,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $5:8$
 > - **(E)** $8:13$
 
-![[src_smc_2026__Q11.png]]
+![[src_smc_2026__q11.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -575,7 +578,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 21
 > - **(E)** 20
 
-![[src_smc_2026__Q13.png]]
+![[src_smc_2026__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_trigonometria|Trigonometric techniques]]
@@ -599,7 +602,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 21
 > - **(E)** 20
 
-![[src_smc_2026__Q13.png]]
+![[src_smc_2026__q13.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
@@ -714,7 +717,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 7.5
 > - **(E)** $7\sqrt2$
 
-![[src_smc_2026__Q16.png]]
+![[src_smc_2026__q16.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_trigonometria|Trigonometric techniques]]
@@ -738,7 +741,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 7.5
 > - **(E)** $7\sqrt2$
 
-![[src_smc_2026__Q16.png]]
+![[src_smc_2026__q16.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
@@ -763,7 +766,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 3
 > - **(E)** 4
 
-![[src_smc_2026__Q17.png]]
+![[src_smc_2026__q17.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casework|Case analysis]], [[method_colorazione|Colouring / parity]]
@@ -787,7 +790,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 3
 > - **(E)** 4
 
-![[src_smc_2026__Q17.png]]
+![[src_smc_2026__q17.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
@@ -902,7 +905,7 @@ level: Senior Mathematical Challenge
 > - **(D)** Graph D
 > - **(E)** Graph E
 
-![[src_smc_2026__Q20.png]]
+![[src_smc_2026__q20.png]]
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]], [[method_trigonometria|Trigonometric techniques]]
@@ -926,7 +929,7 @@ level: Senior Mathematical Challenge
 > - **(D)** Grafico D
 > - **(E)** Grafico E
 
-![[src_smc_2026__Q20.png]]
+![[src_smc_2026__q20.png]]
 
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_trigonometria|Trigonometria]]
@@ -951,7 +954,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $W$
 > - **(E)** $V$
 
-![[src_smc_2026__Q21.png]]
+![[src_smc_2026__q21.png]]
 
 **Topic:** [[topic_geometria_solida|Solid geometry]], [[topic_logica|Logic, games and strategies]]
 **Metodo:** [[method_colorazione|Colouring / parity]]
@@ -975,7 +978,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $W$
 > - **(E)** $V$
 
-![[src_smc_2026__Q21.png]]
+![[src_smc_2026__q21.png]]
 
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_logica|Logica, giochi, strategie]]
@@ -1000,7 +1003,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $\frac{16}{25}$
 > - **(E)** $\frac{81}{125}$
 
-![[src_smc_2026__Q22.png]]
+![[src_smc_2026__q22.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -1024,7 +1027,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $\frac{16}{25}$
 > - **(E)** $\frac{81}{125}$
 
-![[src_smc_2026__Q22.png]]
+![[src_smc_2026__q22.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -1076,7 +1079,7 @@ level: Senior Mathematical Challenge
 
 > $OPQR$ is a square. The point $S$ lies on $PQ$ such that $PS:SQ=1:2$. Points $S$, $R$ and $T$ lie on a straight line and angle $TOS$ is a right angle. The area of the triangle $ORT$ is 30. What is the area of $OPQR$?
 
-![[src_smc_2026__Q24.png]]
+![[src_smc_2026__q24.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_geometria_analitica|Coordinate geometry]]
 **Metodo:** [[method_coordinate|Coordinate method]]
@@ -1094,7 +1097,7 @@ level: Senior Mathematical Challenge
 
 > $OPQR$ è un quadrato. Il punto $S$ giace su $PQ$ in modo tale che $PS:SQ=1:2$. I punti $S$, $R$ e $T$ giacciono su una retta e l'angolo $TOS$ è un angolo retto. L'area del triangolo $ORT$ è 30. Qual è l'area di $OPQR$?
 
-![[src_smc_2026__Q24.png]]
+![[src_smc_2026__q24.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
@@ -1113,7 +1116,7 @@ level: Senior Mathematical Challenge
 
 > This diagram, built from equilateral triangles of side-length 1, has a total of 18 edges of length 1. Each edge is to be coloured red, white or blue. Note that different colourings of the edges of the diagram which can be made the same by rotation or reflection of the diagram are to be considered as different colourings. How many different coloured diagrams can be made, given that each equilateral triangle of side-length 1 must have edges of all three colours?
 
-![[src_smc_2026__Q25.png]]
+![[src_smc_2026__q25.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casi_conteggio|Counting by cases]]
@@ -1131,7 +1134,7 @@ level: Senior Mathematical Challenge
 
 > Questo diagramma, costruito a partire da triangoli equilateri di lato 1, presenta in totale 18 spigoli di lunghezza 1. Ogni spigolo deve essere colorato di rosso, bianco o blu. Si noti che colorazioni diverse degli spigoli del diagramma che possono essere portate a coincidere mediante una rotazione o una riflessione del diagramma devono essere considerate colorazioni diverse. Quanti diagrammi colorati diversi si possono ottenere, sapendo che ciascun triangolo equilatero di lato 1 deve avere spigoli di tutti e tre i colori?
 
-![[src_smc_2026__Q25.png]]
+![[src_smc_2026__q25.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]

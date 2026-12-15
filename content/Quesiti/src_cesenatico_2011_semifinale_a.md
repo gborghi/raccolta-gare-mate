@@ -5,6 +5,10 @@ competition: Gara a Squadre Cesenatico 2011 - Semifinale A
 family: archimede
 year: '2011'
 level: nazionale
+description: >-
+  Gara a Squadre Cesenatico 2011 - Semifinale A: 16 quesiti (nazionale, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2011_semifinale_a"></div>
 

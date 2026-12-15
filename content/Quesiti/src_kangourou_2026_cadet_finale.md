@@ -5,6 +5,9 @@ competition: Kangourou 2026 Cadet finale
 family: kangourou
 year: '2026'
 level: kangourou
+description: >-
+  Kangourou 2026 Cadet finale: 6 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2026_cadet_finale"></div>
 

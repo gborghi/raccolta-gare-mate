@@ -5,6 +5,10 @@ competition: Kangourou Coppa Squadre Ecolier 2015 Finale
 family: kangourou
 year: '2015'
 level: squadre
+description: >-
+  Kangourou Coppa Squadre Ecolier 2015 Finale: 15 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Logica, giochi,
+  strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2015_squadre_ecolier_f"></div>
 

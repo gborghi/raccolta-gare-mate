@@ -5,6 +5,9 @@ competition: Gara a Squadre 2009
 family: bocconi
 year: '2009'
 level: Gara a Squadre
+description: >-
+  Gara a Squadre 2009: 20 quesiti (Italia). Argomenti principali: Aritmetica /
+  Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_squadre_2009"></div>
 
@@ -278,7 +281,7 @@ level: Gara a Squadre
 
 > Abbiamo misurato gli spigoli della piramide a base rettangolare che vedete in figura (che pure non rispetta le proporzioni): $AB = 90\text{ m}$; $AC = 70\text{ m}$; $AD = 20\text{ m}$. Poi ci siamo stancati. Quanto misura lo spigolo $AE$?
 
-![[src_bocconi_squadre_2009__Q09.png]]
+![[src_bocconi_squadre_2009__q09.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]]
@@ -295,7 +298,7 @@ level: Gara a Squadre
 
 > We measured the edges of the pyramid with a rectangular base that you see in the figure (which doesn't even respect the proportions): $AB = 90\text{ m}$; $AC = 70\text{ m}$; $AD = 20\text{ m}$. Then we got tired. How long is edge $AE$?
 
-![[src_bocconi_squadre_2009__Q09.png]]
+![[src_bocconi_squadre_2009__q09.png]]
 
 
 **Topic:** [[topic_geometria_solida|Solid geometry]]
@@ -477,7 +480,7 @@ level: Gara a Squadre
 
 > Quanti triangoli vedi in figura?
 
-![[src_bocconi_squadre_2009__Q15.png]]
+![[src_bocconi_squadre_2009__q15.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -494,7 +497,7 @@ level: Gara a Squadre
 
 > How many triangles do you see in the figure?
 
-![[src_bocconi_squadre_2009__Q15.png]]
+![[src_bocconi_squadre_2009__q15.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_geometria_piana|Plane geometry]]
@@ -544,7 +547,7 @@ level: Gara a Squadre
 
 > La ruota che vedete in figura (4 cm di diametro) vuole esplorare il triangolo, che vedete sempre in figura, rotolando al suo interno lungo i lati nella direzione indicata fino a tornare al punto di partenza. Alla fine, quale distanza avrà percorso il suo centro?
 
-![[src_bocconi_squadre_2009__Q17.png]]
+![[src_bocconi_squadre_2009__q17.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_modellizzazione|Modellizzazione]]
@@ -560,7 +563,7 @@ level: Gara a Squadre
 
 > The wheel shown in the figure (4 cm in diameter) is to explore the triangle also shown in the figure by rolling inside it along the sides in the indicated direction until it returns to the starting point. In the end, what distance will its center have traveled?
 
-![[src_bocconi_squadre_2009__Q17.png]]
+![[src_bocconi_squadre_2009__q17.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]], [[skill_modellizzazione|Modelling / translating the text]]

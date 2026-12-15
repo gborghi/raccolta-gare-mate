@@ -5,6 +5,10 @@ competition: VII Gara Nazionale a Squadre 2006 - Finale
 family: archimede
 year: '2006'
 level: squadre
+description: >-
+  VII Gara Nazionale a Squadre 2006 - Finale: 20 quesiti (squadre, Italia).
+  Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_garasquadre_2006_finale"></div>
 

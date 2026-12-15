@@ -5,6 +5,9 @@ competition: Giochi di Archimede 2016 - Triennio
 family: archimede
 year: '2016'
 level: triennio
+description: >-
+  Giochi di Archimede 2016 - Triennio: 18 quesiti (triennio, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2016_triennio"></div>
 

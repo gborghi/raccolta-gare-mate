@@ -5,6 +5,9 @@ competition: Concours Général des Lycées 2010 — Matematica
 family: concours_generale
 year: '2010'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 2010 — Matematica: 3 quesiti (Francia). Argomenti
+  principali: Geometria piana, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_2010"></div>
 

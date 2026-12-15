@@ -5,6 +5,10 @@ competition: Gara a Squadre 2023 - Gara del pubblico
 family: archimede
 year: '2023'
 level: squadre
+description: >-
+  Gara a Squadre 2023 - Gara del pubblico: 12 quesiti (squadre, Italia).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_squadre_2023_pubblico"></div>
 

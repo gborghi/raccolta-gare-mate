@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2000 — Nível 2 — Fase 1
 family: obm
 year: '2000'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2000 — Nível 2 — Fase 1: 20 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2000_n2_f1"></div>
 
@@ -144,7 +148,7 @@ level: OBM Nível 2
 >
 > (Le opzioni da A a E mostrano diverse posizioni della bandiera sull'ingranaggio destro.)
 
-![[src_obm_2000_n2_f1__Q03.png]]
+![[src_obm_2000_n2_f1__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -162,7 +166,7 @@ level: OBM Nível 2
 > 
 > (Options A through E show different flag positions on the right gear.)
 
-![[src_obm_2000_n2_f1__Q03.png]]
+![[src_obm_2000_n2_f1__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -393,7 +397,7 @@ level: OBM Nível 2
 >
 > A) $3$ \quad B) $4$ \quad C) $5$ \quad D) $6$ \quad E) $8$
 
-![[src_obm_2000_n2_f1__Q07.png]]
+![[src_obm_2000_n2_f1__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -411,7 +415,7 @@ level: OBM Nível 2
 > 
 > A) $3$ \quad B) $4$ \quad C) $5$ \quad D) $6$ \quad E) $8$
 
-![[src_obm_2000_n2_f1__Q07.png]]
+![[src_obm_2000_n2_f1__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -765,7 +769,7 @@ level: OBM Nível 2
 >
 > A) $\dfrac{9}{10}$ \quad B) $\dfrac{15}{16}$ \quad C) $\dfrac{8}{9}$ \quad D) $\dfrac{11}{12}$ \quad E) $\dfrac{14}{15}$
 
-![[src_obm_2000_n2_f1__Q14.png]]
+![[src_obm_2000_n2_f1__q14.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -783,7 +787,7 @@ level: OBM Nível 2
 > 
 > A) $\dfrac{9}{10}$ \quad B) $\dfrac{15}{16}$ \quad C) $\dfrac{8}{9}$ \quad D) $\dfrac{11}{12}$ \quad E) $\dfrac{14}{15}$
 
-![[src_obm_2000_n2_f1__Q14.png]]
+![[src_obm_2000_n2_f1__q14.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -940,7 +944,7 @@ level: OBM Nível 2
 >
 > A) $3$ \quad B) $4$ \quad C) $7$ \quad D) $2$ \quad E) $5$
 
-![[src_obm_2000_n2_f1__Q17.png]]
+![[src_obm_2000_n2_f1__q17.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -958,7 +962,7 @@ level: OBM Nível 2
 > 
 > A) $3$ \quad B) $4$ \quad C) $7$ \quad D) $2$ \quad E) $5$
 
-![[src_obm_2000_n2_f1__Q17.png]]
+![[src_obm_2000_n2_f1__q17.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -1110,7 +1114,7 @@ level: OBM Nível 2
 >
 > A) $3931$ \quad B) $3933$ \quad C) $3935$ \quad D) $3937$ \quad E) $3939$
 
-![[src_obm_2000_n2_f1__Q20.png]]
+![[src_obm_2000_n2_f1__q20.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -1128,7 +1132,7 @@ level: OBM Nível 2
 > 
 > A) $3931$ \quad B) $3933$ \quad C) $3935$ \quad D) $3937$ \quad E) $3939$
 
-![[src_obm_2000_n2_f1__Q20.png]]
+![[src_obm_2000_n2_f1__q20.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]]

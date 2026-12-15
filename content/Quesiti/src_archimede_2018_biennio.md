@@ -5,6 +5,10 @@ competition: Giochi di Archimede 2018 - Biennio (T1)
 family: archimede
 year: '2018'
 level: biennio
+description: >-
+  Giochi di Archimede 2018 - Biennio (T1): 16 quesiti (biennio, Italia).
+  Argomenti principali: Geometria piana, Algebra, Aritmetica / Teoria dei
+  Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2018_biennio"></div>
 

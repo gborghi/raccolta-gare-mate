@@ -5,6 +5,10 @@ competition: Kangourou 2011 Finale Junior (Mirabilandia)
 family: kangourou
 year: '2011'
 level: kangourou
+description: >-
+  Kangourou 2011 Finale Junior (Mirabilandia): 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2011_junior_finale"></div>
 
@@ -113,7 +117,7 @@ level: kangourou
 
 *numero di C sempre uguale*
 
-![[src_kangourou_2011_junior_finale__probJ4.png]]
+![[src_kangourou_2011_junior_finale__probj4.png]]
 
 > Hai una griglia $7 \times 7$. Vuoi inserire in ogni casella una e una sola delle lettere $A$, $B$, $C$ in modo che:
 > - in ogni riga il numero delle caselle con la lettera $A$ sia non minore del numero delle caselle con la lettera $B$ e del numero delle caselle con la lettera $C$;
@@ -134,7 +138,7 @@ level: kangourou
 
 *C number always the same*
 
-![[src_kangourou_2011_junior_finale__probJ4.png]]
+![[src_kangourou_2011_junior_finale__probj4.png]]
 
 > You have a $7 \times 7$ grid. You want to put one and only one of the letters $A$, $B$, $C$ into each cell so that:
 > - in each row, the number of cells containing the letter $A$ is not less than the number of cells containing the letter $B$ and not less than the number of cells containing the letter $C$;

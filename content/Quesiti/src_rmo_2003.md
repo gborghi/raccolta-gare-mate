@@ -5,6 +5,9 @@ competition: Regional Mathematical Olympiad 2003
 family: rmo
 year: '2003'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2003: 7 quesiti (RMO, India). Argomenti
+  principali: Combinatoria, Algebra, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2003"></div>
 

@@ -5,6 +5,10 @@ competition: IMO 1972 (XIV International Mathematical Olympiad)
 family: imo
 year: '1972'
 level: IMO
+description: >-
+  IMO 1972 (XIV International Mathematical Olympiad): 2 quesiti (Italia).
+  Argomenti principali: Algebra, Disuguaglianze, Equazioni funzionali /
+  successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1972"></div>
 

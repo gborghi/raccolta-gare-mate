@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 1998 — Nível 2 — Fase 3
 family: obm
 year: '1998'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 1998 — Nível 2 — Fase 3: 4 quesiti (OBM
+  Nível 2). Argomenti principali: Geometria piana, Aritmetica / Teoria dei
+  Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_1998_n2_f3"></div>
 

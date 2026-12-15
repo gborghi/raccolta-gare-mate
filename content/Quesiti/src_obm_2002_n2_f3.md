@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2002 — Nível 2 — Fase 3
 family: obm
 year: '2002'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2002 — Nível 2 — Fase 3: 6 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria
+  piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2002_n2_f3"></div>
 
@@ -42,7 +46,7 @@ level: OBM Nível 2
 >
 > Calcola l'area del triangolo $X'Y'Z'$.
 
-![[src_obm_2002_n2_f3__Q01.png]]
+![[src_obm_2002_n2_f3__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -63,7 +67,7 @@ level: OBM Nível 2
 > 
 > Compute the area of the triangle $X'Y'Z'$.
 
-![[src_obm_2002_n2_f3__Q01.png]]
+![[src_obm_2002_n2_f3__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]

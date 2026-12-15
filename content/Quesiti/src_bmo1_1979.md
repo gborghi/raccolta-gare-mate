@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 1979 — Round 1
 family: bmo
 year: '1979'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 1979 — Round 1: 6 quesiti (BMO Round 1, Regno
+  Unito). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo1_1979"></div>
 

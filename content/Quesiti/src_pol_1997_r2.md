@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 1997 — Round 2
 family: pol
 year: '1997'
 level: Olimpiade Polacca Round 2
+description: >-
+  Olimpiade Matematica Polacca 1997 — Round 2: 6 quesiti (Olimpiade Polacca
+  Round 2, Polonia). Argomenti principali: Combinatoria, Algebra, Aritmetica /
+  Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_1997_r2"></div>
 

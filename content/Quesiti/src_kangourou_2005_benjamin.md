@@ -5,6 +5,10 @@ competition: Kangourou 2005 - Benjamin (marzo)
 family: kangourou
 year: '2005'
 level: kangourou
+description: >-
+  Kangourou 2005 - Benjamin (marzo): 30 quesiti (kangourou, Italia). Argomenti
+  principali: Logica, giochi, strategie, Aritmetica / Teoria dei Numeri,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2005_benjamin"></div>
 

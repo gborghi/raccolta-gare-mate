@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2002 — Nível 2 — Fase 1
 family: obm
 year: '2002'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2002 — Nível 2 — Fase 1: 25 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2002_n2_f1"></div>
 
@@ -111,7 +115,7 @@ level: OBM Nível 2
 > - **(D)** volte $16$
 > - **(E)** volte $15$
 
-![[src_obm_2002_n2_f1__Q02.png]]
+![[src_obm_2002_n2_f1__q02.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
@@ -133,7 +137,7 @@ level: OBM Nível 2
 > - **(D)** $16$ times
 > - **(E)** $15$ times
 
-![[src_obm_2002_n2_f1__Q02.png]]
+![[src_obm_2002_n2_f1__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_invarianti|Invarianti]], [[method_simmetria|Using symmetry]]
@@ -496,7 +500,7 @@ level: OBM Nível 2
 > - **(D)** $20$
 > - **(E)** $19$
 
-![[src_obm_2002_n2_f1__Q08.png]]
+![[src_obm_2002_n2_f1__q08.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -518,7 +522,7 @@ level: OBM Nível 2
 > - **(D)** $20$
 > - **(E)** $19$
 
-![[src_obm_2002_n2_f1__Q08.png]]
+![[src_obm_2002_n2_f1__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]], [[method_doppio_conteggio|Double counting]]
@@ -627,7 +631,7 @@ level: OBM Nível 2
 > - **(D)** $\dfrac{1}{3}$
 > - **(E)** $\dfrac{3}{8}$
 
-![[src_obm_2002_n2_f1__Q10.png]]
+![[src_obm_2002_n2_f1__q10.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -649,7 +653,7 @@ level: OBM Nível 2
 > - **(D)** $\dfrac{1}{3}$
 > - **(E)** $\dfrac{3}{8}$
 
-![[src_obm_2002_n2_f1__Q10.png]]
+![[src_obm_2002_n2_f1__q10.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -699,7 +703,7 @@ level: OBM Nível 2
 > - **(D)** Nel semestre, il ricavo totale di $A$ è stato superiore a quello di $B$.
 > - **(E)** La differenza tra i ricavi totali del semestre non ha superato $20$ milioni di reais.
 
-![[src_obm_2002_n2_f1__Q11.png]]
+![[src_obm_2002_n2_f1__q11.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Abilita:** [[skill_lettura_attenta|Lettura attenta]], [[skill_stima|Stima]]
@@ -722,7 +726,7 @@ level: OBM Nível 2
 > - **(D)** In the semester, the total revenue of $A$ was greater than that of $B$.
 > - **(E)** The difference between the total semester revenues did not exceed $20$ million reais.
 
-![[src_obm_2002_n2_f1__Q11.png]]
+![[src_obm_2002_n2_f1__q11.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Abilita:** [[skill_lettura_attenta|Lettura attenta]], [[skill_stima|Stima]]
@@ -904,7 +908,7 @@ level: OBM Nível 2
 > - **(D)** $\dfrac{3}{4}$
 > - **(E)** $1$
 
-![[src_obm_2002_n2_f1__Q14.png]]
+![[src_obm_2002_n2_f1__q14.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -926,7 +930,7 @@ level: OBM Nível 2
 > - **(D)** $\dfrac{3}{4}$
 > - **(E)** $1$
 
-![[src_obm_2002_n2_f1__Q14.png]]
+![[src_obm_2002_n2_f1__q14.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -1100,7 +1104,7 @@ level: OBM Nível 2
 > - **(D)** $50\,\text{cm}^2$
 > - **(E)** $25\,\text{cm}^2$
 
-![[src_obm_2002_n2_f1__Q17.png]]
+![[src_obm_2002_n2_f1__q17.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
@@ -1122,7 +1126,7 @@ level: OBM Nível 2
 > - **(D)** $50\,\text{cm}^2$
 > - **(E)** $25\,\text{cm}^2$
 
-![[src_obm_2002_n2_f1__Q17.png]]
+![[src_obm_2002_n2_f1__q17.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Coordinate geometry]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -1169,7 +1173,7 @@ level: OBM Nível 2
 > - **(D)** $97$
 > - **(E)** $105$
 
-![[src_obm_2002_n2_f1__Q18.png]]
+![[src_obm_2002_n2_f1__q18.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_ricorsione|Ricorsione]]
@@ -1191,7 +1195,7 @@ level: OBM Nível 2
 > - **(D)** $97$
 > - **(E)** $105$
 
-![[src_obm_2002_n2_f1__Q18.png]]
+![[src_obm_2002_n2_f1__q18.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_ricorsione|Ricorsione]]

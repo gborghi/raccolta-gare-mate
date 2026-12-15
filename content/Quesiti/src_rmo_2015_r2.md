@@ -5,6 +5,10 @@ competition: Regional Mathematical Olympiad 2015 — Region 2
 family: rmo
 year: '2015'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2015 — Region 2: 6 quesiti (RMO, India).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2015_r2"></div>
 
@@ -19,7 +23,7 @@ level: RMO
 
 > Let $ABC$ be a triangle. Let $B'$ and $C'$ denote respectively the reflection of $B$ and $C$ in the internal angle bisector of $\angle A$. Show that the triangles $ABC$ and $AB'C'$ have the same incentre.
 
-![[src_rmo_2015_r2__Q01.png]]
+![[src_rmo_2015_r2__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -35,7 +39,7 @@ level: RMO
 
 > Sia $ABC$ un triangolo. Siano $B'$ e $C'$ rispettivamente la riflessione di $B$ e di $C$ rispetto alla bisettrice dell'angolo interno di $\angle A$. Dimostrare che i triangoli $ABC$ e $AB'C'$ hanno lo stesso incentro.
 
-![[src_rmo_2015_r2__Q01.png]]
+![[src_rmo_2015_r2__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -143,7 +147,7 @@ level: RMO
 
 > Two circles $\Gamma$ and $\Sigma$ in the plane intersect at two distinct points $A$ and $B$, and the centre of $\Sigma$ lies on $\Gamma$. Let points $C$ and $D$ be on $\Gamma$ and $\Sigma$, respectively, such that $C$, $B$ and $D$ are collinear. Let point $E$ on $\Sigma$ be such that $DE$ is parallel to $AC$. Show that $AE = AB$.
 
-![[src_rmo_2015_r2__Q05.png]]
+![[src_rmo_2015_r2__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -159,7 +163,7 @@ level: RMO
 
 > Due cerchi $\Gamma$ e $\Sigma$ nel piano si intersecano in due punti distinti $A$ e $B$, e il centro di $\Sigma$ giace su $\Gamma$. Siano i punti $C$ e $D$ rispettivamente su $\Gamma$ e $\Sigma$, in modo che $C$, $B$ e $D$ siano allineati. Sia il punto $E$ su $\Sigma$ tale che $DE$ sia parallelo a $AC$. Dimostrare che $AE = AB$.
 
-![[src_rmo_2015_r2__Q05.png]]
+![[src_rmo_2015_r2__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]

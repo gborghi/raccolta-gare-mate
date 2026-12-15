@@ -5,6 +5,10 @@ competition: China Mathematical Competition (First Round) 2021
 family: cmc-first-round
 year: '2021'
 level: China Mathematical Competition (First Round)
+description: >-
+  China Mathematical Competition (First Round) 2021: 55 quesiti (Cina).
+  Argomenti principali: Algebra, Equazioni funzionali / successioni, Geometria
+  analitica.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmc-first-round_2021"></div>
 
@@ -370,7 +374,7 @@ level: China Mathematical Competition (First Round)
 
 > [Test Paper A, Problem 11] (20 marks) The edge length of cube $ABCD-EFGH$ is $2$. Take any point $P_1$ on the incircle of square $ABFE$, take any point $P_2$ on the incircle of square $BCGF$, and take any point $P_3$ on the incircle of square $EFGH$. Find the minimum and maximum of $|P_1P_2|+|P_2P_3|+|P_3P_1|$.
 
-![[src_cn_cmc-first-round_2021__Q11.png]]
+![[src_cn_cmc-first-round_2021__q11.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_trigonometria|Trigonometria]], [[topic_disuguaglianze|Inequalities]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_disuguaglianze|Disuguaglianze]], [[method_trigonometria|Trigonometria]], [[method_estremalita|Extremal principle]]
@@ -387,7 +391,7 @@ level: China Mathematical Competition (First Round)
 *Cubo di spigolo 2; punti P1, P2, P3 sui cerchi inscritti di tre facce; minimo e massimo di |P1P2|+|P2P3|+|P3P1|.*
 > [Esercizio A, Problema 11] (20 punti) Il lato del cubo $ABCD-EFGH$ misura $2$. Si prenda un punto qualsiasi $P_1$ sull'incirconferenza del quadrato $ABFE$, un punto qualsiasi $P_2$ sull'incirconferenza del quadrato $BCGF$ e un punto qualsiasi $P_3$ sull'incirconferenza del quadrato $EFGH$. Si determinino il minimo e il massimo di $|P_1P_2|+|P_2P_3|+|P_3P_1|$.
 
-![[src_cn_cmc-first-round_2021__Q11.png]]
+![[src_cn_cmc-first-round_2021__q11.png]]
 
 > [!warning] Estratto da verificare con la fonte.
 

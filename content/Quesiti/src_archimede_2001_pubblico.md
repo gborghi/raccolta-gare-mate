@@ -5,6 +5,10 @@ competition: Archimede 2001 - Gara del Pubblico (Cesenatico)
 family: archimede
 year: '2001'
 level: gara del pubblico
+description: >-
+  Archimede 2001 - Gara del Pubblico (Cesenatico): 20 quesiti (gara del
+  pubblico, Italia). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Geometria piana, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2001_pubblico"></div>
 

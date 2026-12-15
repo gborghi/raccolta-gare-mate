@@ -4,6 +4,9 @@ tipo: method
 concept_id: method_estremalita
 tags:
   - graph/method
+description: >-
+  Metodo: Principio di estremalita. 424 quesiti risolti con questo metodo.
+  Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/method_estremalita.webp" alt="" loading="lazy">
 

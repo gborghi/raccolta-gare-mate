@@ -5,6 +5,10 @@ competition: Kangourou Coppa a squadre 2009 - Finale (Mirabilandia)
 family: kangourou
 year: '2009'
 level: squadre
+description: >-
+  Kangourou Coppa a squadre 2009 - Finale (Mirabilandia): 15 quesiti (Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_squadre_2009_finale"></div>
 

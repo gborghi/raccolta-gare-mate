@@ -5,6 +5,10 @@ competition: Kangourou 2021 Student gara individuale
 family: kangourou
 year: '2021'
 level: kangourou
+description: >-
+  Kangourou 2021 Student gara individuale: 30 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2021_student_gara"></div>
 

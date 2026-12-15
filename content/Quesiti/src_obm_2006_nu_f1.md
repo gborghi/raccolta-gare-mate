@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2006 — Nível Universitário
 family: obm
 year: '2006'
 level: OBM Nível Universitário
+description: >-
+  Olimpíada Brasileira de Matemática 2006 — Nível Universitário — Fase 1: 6
+  quesiti (OBM Nível Universitário). Argomenti principali: Insiemi e funzioni,
+  Geometria analitica, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2006_nu_f1"></div>
 

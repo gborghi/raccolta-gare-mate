@@ -5,6 +5,9 @@ competition: China National Team Selection Test 2011
 family: ctst
 year: '2011'
 level: China National Team Selection Test
+description: >-
+  China National Team Selection Test 2011: 6 quesiti (Cina). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_ctst_2011"></div>
 
@@ -119,7 +122,7 @@ level: China National Team Selection Test
 
 > Let $H$ be the orthocenter of acute-angled $\triangle ABC$. Let $P$ be a point on arc $\widehat{BC}$ of the circumcircle of $\triangle ABC$ (not containing $A$). $PH$ intersects arc $\widehat{AC}$ at $M$. There exists a point $K$ on $AB$ such that the line $KM$ is parallel to the Simson line of $P$ with respect to $\triangle ABC$. Let $Q$ be the point on the circumcircle such that $QP \perp BC$; the chord $KQ$ intersects $BC$ at point $J$. Prove that $\triangle JKM$ is isosceles. (posed by Xiong Bin)
 
-![[src_cn_ctst_b11_w134__Q04.png]]
+![[src_cn_ctst_b11_w134__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -135,7 +138,7 @@ level: China National Team Selection Test
 
 > Sia $H$ l'ortocentro di $\triangle ABC$, un triangolo acutangolo. Sia $P$ un punto sull'arco $\widehat{BC}$ della circonferenza circoscritta a $\triangle ABC$ (l'arco che non contiene $A$). $PH$ interseca l'arco $\widehat{AC}$ in $M$. Esiste un punto $K$ su $AB$ tale che la retta $KM$ è parallela alla retta di Simson di $P$ rispetto a $\triangle ABC$. Sia $Q$ il punto sulla circonferenza circoscritta tale che $QP \perp BC$; la corda $KQ$ interseca $BC$ nel punto $J$. Dimostrare che $\triangle JKM$ è isoscele. (proposto da Xiong Bin)
 
-![[src_cn_ctst_b11_w134__Q04.png]]
+![[src_cn_ctst_b11_w134__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]

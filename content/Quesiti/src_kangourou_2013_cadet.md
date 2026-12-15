@@ -5,6 +5,9 @@ competition: Kangourou 2013 marzo Cadet
 family: kangourou
 year: '2013'
 level: kangourou
+description: >-
+  Kangourou 2013 marzo Cadet: 30 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2013_cadet"></div>
 

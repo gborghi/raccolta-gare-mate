@@ -5,6 +5,9 @@ competition: IMO 1988 (XXIX International Mathematical Olympiad)
 family: imo
 year: '1988'
 level: IMO
+description: >-
+  IMO 1988 (XXIX International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1988"></div>
 

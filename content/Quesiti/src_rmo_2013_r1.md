@@ -5,6 +5,10 @@ competition: Regional Mathematical Olympiad 2013 — Region 1
 family: rmo
 year: '2013'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2013 — Region 1: 6 quesiti (RMO, India).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2013_r1"></div>
 

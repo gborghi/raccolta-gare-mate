@@ -5,6 +5,9 @@ competition: Gara Nazionale Cesenatico 2000
 family: archimede
 year: '2000'
 level: nazionale
+description: >-
+  Gara Nazionale Cesenatico 2000: 6 quesiti (nazionale, Italia). Argomenti
+  principali: Geometria piana, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2000"></div>
 

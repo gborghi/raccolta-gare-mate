@@ -5,6 +5,9 @@ competition: Pre-Regional Mathematical Olympiad (PRMO) 2017
 family: prmo
 year: '2017'
 level: PRMO
+description: >-
+  Pre-Regional Mathematical Olympiad (PRMO) 2017: 30 quesiti (India). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_prmo_2017"></div>
 

@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 1997 — Round 3
 family: pol
 year: '1997'
 level: Olimpiade Polacca Round 3
+description: >-
+  Olimpiade Matematica Polacca 1997 — Round 3: 6 quesiti (Olimpiade Polacca
+  Round 3, Polonia). Argomenti principali: Algebra, Aritmetica / Teoria dei
+  Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_1997_r3"></div>
 

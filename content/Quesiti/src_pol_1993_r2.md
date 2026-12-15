@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 1993 — Round 2
 family: pol
 year: '1993'
 level: Olimpiade Polacca Round 2
+description: >-
+  Olimpiade Matematica Polacca 1993 — Round 2: 6 quesiti (Olimpiade Polacca
+  Round 2, Polonia). Argomenti principali: Disuguaglianze, Geometria piana,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_1993_r2"></div>
 

@@ -5,6 +5,9 @@ competition: Kangourou 2021 Cadet - finale
 family: kangourou
 year: '2021'
 level: kangourou
+description: >-
+  Kangourou 2021 Cadet - finale: 6 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria solida.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2021_cadet_finale"></div>
 

@@ -5,6 +5,10 @@ competition: International Zhautykov Olympiad 2023 — Day 2
 family: izho
 year: '2023'
 level: Giorno 2
+description: >-
+  International Zhautykov Olympiad 2023 — Day 2: 3 quesiti (Giorno 2,
+  Kazakistan). Argomenti principali: Algebra, Combinatoria, Aritmetica / Teoria
+  dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_izho_2023_d2"></div>
 

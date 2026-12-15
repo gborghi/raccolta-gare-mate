@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2003 — Nível 2 — Fase 2
 family: obm
 year: '2003'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2003 — Nível 2 — Fase 2: 6 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2003_n2_f2"></div>
 
@@ -35,7 +39,7 @@ level: OBM Nível 2
 
 > Nel disegno a lato il quadrato $ABCD$ ha area $30\,\text{cm}^2$ e il quadrato $FHIJ$ ha area $20\,\text{cm}^2$. I vertici $A$, $D$, $E$, $H$ e $I$ dei due quadrati stanno sulla stessa retta. Calcolare l'area del quadrato $BEFG$.
 
-![[src_obm_2003_n2_f2__Q01.png]]
+![[src_obm_2003_n2_f2__q01.png]]
 
 **Argomento:** [[topic_geometria_piana|Geometria piana]]
 
@@ -54,7 +58,7 @@ level: OBM Nível 2
 
 > In the drawing alongside, square $ABCD$ has area $30\,\text{cm}^2$ and square $FHIJ$ has area $20\,\text{cm}^2$. The vertices $A$, $D$, $E$, $H$ and $I$ of the two squares lie on a same straight line. Calculate the area of square $BEFG$.
 
-![[src_obm_2003_n2_f2__Q01.png]]
+![[src_obm_2003_n2_f2__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Coordinate geometry]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -148,7 +152,7 @@ level: OBM Nível 2
 
 > Un foglio rettangolare $ABCD$ di area $300\,\text{cm}^2$ è stato piegato a metà e poi riaperto (segmento $MN$); piegato di nuovo e riaperto (segmento $MC$) e infine piegato e riaperto lungo la diagonale $BD$. Calcolare l'area del pezzo di carta delimitato dalle linee punteggiate (la regione scura in figura).
 
-![[src_obm_2003_n2_f2__Q03.png]]
+![[src_obm_2003_n2_f2__q03.png]]
 
 **Argomento:** [[topic_geometria_piana|Geometria piana]]
 
@@ -167,7 +171,7 @@ level: OBM Nível 2
 
 > A rectangular sheet $ABCD$ of area $300\,\text{cm}^2$ was folded in half and then unfolded (segment $MN$); it was folded again and unfolded (segment $MC$) and finally folded and unfolded along the diagonal $BD$. Calculate the area of the piece of paper bounded by the dotted lines (the dark region in the figure).
 
-![[src_obm_2003_n2_f2__Q03.png]]
+![[src_obm_2003_n2_f2__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Using symmetry]]

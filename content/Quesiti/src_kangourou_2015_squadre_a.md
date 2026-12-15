@@ -5,6 +5,10 @@ competition: Kangourou Coppa Squadre 2015 Semifinale A
 family: kangourou
 year: '2015'
 level: squadre
+description: >-
+  Kangourou Coppa Squadre 2015 Semifinale A: 15 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2015_squadre_a"></div>
 

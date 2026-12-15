@@ -5,6 +5,9 @@ competition: China Mathematical Olympiad 2013
 family: cmo
 year: '2013'
 level: China Mathematical Olympiad
+description: >-
+  China Mathematical Olympiad 2013: 8 quesiti (Cina). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmo_2013"></div>
 
@@ -23,7 +26,7 @@ level: China Mathematical Olympiad
 > 
 > (2) Prove that the lengths of $CA$, $AP$ and $PE$ are the side lengths of a right triangle.
 
-![[src_cn_cmo_b11_w109__Q01.png]]
+![[src_cn_cmo_b11_w109__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Using symmetry]]
@@ -43,7 +46,7 @@ level: China Mathematical Olympiad
 >
 > (2) Dimostrare che le lunghezze di $CA$, $AP$ e $PE$ sono le lunghezze dei lati di un triangolo rettangolo.
 
-![[src_cn_cmo_b11_w109__Q01.png]]
+![[src_cn_cmo_b11_w109__q01.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]

@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 2005 — Round 3
 family: pol
 year: '2005'
 level: Olimpiade Polacca Round 3
+description: >-
+  Olimpiade Matematica Polacca 2005 — Round 3: 6 quesiti (Olimpiade Polacca
+  Round 3, Polonia). Argomenti principali: Algebra, Aritmetica / Teoria dei
+  Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_2005_r3"></div>
 

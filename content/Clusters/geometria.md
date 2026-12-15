@@ -4,6 +4,9 @@ tipo: cluster
 cluster: Geometria
 tags:
   - graph/cluster
+description: >-
+  Macro-area: Geometria. 2.832 quesiti su geometria piana, geometria solida,
+  geometria analitica e trigonometria. Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/geometria.webp" alt="" loading="lazy">
 

@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 2013 — Round 2
 family: bmo
 year: '2013'
 level: BMO Round 2
+description: >-
+  British Mathematical Olympiad 2013 — Round 2: 4 quesiti (BMO Round 2, Regno
+  Unito). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo2_2013"></div>
 

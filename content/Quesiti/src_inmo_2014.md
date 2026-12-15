@@ -5,6 +5,9 @@ competition: Indian National Mathematical Olympiad 2014
 family: inmo
 year: '2014'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 2014: 6 quesiti (INMO). Argomenti
+  principali: Combinatoria, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_2014"></div>
 

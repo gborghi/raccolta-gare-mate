@@ -5,6 +5,10 @@ competition: Regional Mathematical Olympiad 2014 — Region 3
 family: rmo
 year: '2014'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2014 — Region 3: 6 quesiti (RMO, India).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2014_r3"></div>
 
@@ -19,7 +23,7 @@ level: RMO
 
 > Let $ABC$ be an acute-angled triangle and suppose $\angle ABC$ is the largest angle of the triangle. Let $R$ be its circumcentre. Suppose the circumcircle of triangle $ARB$ cuts $AC$ again in $X$. Prove that $RX$ is perpendicular to $BC$.
 
-![[src_rmo_2014_r3__Q01.png]]
+![[src_rmo_2014_r3__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -34,7 +38,7 @@ level: RMO
 
 > Sia $ABC$ un triangolo acutangolo e si supponga che $\angle ABC$ sia il suo angolo maggiore. Sia $R$ il suo circocentro. Si supponga che la circonferenza circoscritta al triangolo $ARB$ intersechi nuovamente $AC$ in $X$. Dimostrare che $RX$ è perpendicolare a $BC$.
 
-![[src_rmo_2014_r3__Q01.png]]
+![[src_rmo_2014_r3__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -146,7 +150,7 @@ level: RMO
 
 > Let $ABC$ be a triangle. Let $X$ be on the segment $BC$ such that $AB = AX$. Let $AX$ meet the circumcircle $\Gamma$ of triangle $ABC$ again at $D$. Show that the circumcentre of $\triangle BDX$ lies on $\Gamma$.
 
-![[src_rmo_2014_r3__Q05.png]]
+![[src_rmo_2014_r3__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -161,7 +165,7 @@ level: RMO
 
 > Sia $ABC$ un triangolo. Sia $X$ sul segmento $BC$ in modo che $AB = AX$. Sia $AX$ che incontra nuovamente la circonferenza circoscritta $\Gamma$ del triangolo $ABC$ in $D$. Dimostrare che il circocentro di $\triangle BDX$ giace su $\Gamma$.
 
-![[src_rmo_2014_r3__Q05.png]]
+![[src_rmo_2014_r3__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]

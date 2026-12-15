@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 2022-23 — Round 2
 family: bmo
 year: '2023'
 level: BMO Round 2
+description: >-
+  British Mathematical Olympiad 2022-23 — Round 2: 4 quesiti (2023, BMO Round 2,
+  Regno Unito). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_2022-23_round2"></div>
 

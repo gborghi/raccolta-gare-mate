@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2013 — Nível 2 — Fase 3
 family: obm
 year: '2013'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2013 — Nível 2 — Fase 3: 6 quesiti (OBM
+  Nível 2). Argomenti principali: Geometria piana, Aritmetica / Teoria dei
+  Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2013_n2_f3"></div>
 
@@ -43,7 +47,7 @@ level: OBM Nível 2
 >
 > b) Determina il numero di associazioni curiose che esistono.
 
-![[src_obm_2013_n2_f3__Q01.png]]
+![[src_obm_2013_n2_f3__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_grafi|Grafi]]
@@ -63,7 +67,7 @@ level: OBM Nível 2
 > 
 > b) Determine the number of curious associations that exist.
 
-![[src_obm_2013_n2_f3__Q01.png]]
+![[src_obm_2013_n2_f3__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_grafi|Grafi]]

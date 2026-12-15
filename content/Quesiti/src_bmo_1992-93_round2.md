@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 1992-93 — Round 2
 family: bmo
 year: '1993'
 level: BMO Round 2
+description: >-
+  British Mathematical Olympiad 1992-93 — Round 2: 4 quesiti (1993, BMO Round 2,
+  Regno Unito). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria
+  piana, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_1992-93_round2"></div>
 
@@ -23,7 +27,7 @@ level: BMO Round 2
 > 
 > Find the smallest possible value of $a + b + c$ for which such an angle unit can be chosen, and mark the corresponding values of the angles $a$ to $\ell$ in the diagram.
 
-![[src_bmo_1992-93_round2__Q01.png]]
+![[src_bmo_1992-93_round2__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]
@@ -37,7 +41,7 @@ level: BMO Round 2
 
 *Il minimo valore possibile di $a + b + c$, con gli angoli tutti distinti*
 
-![[src_bmo_1992-93_round2__Q01.png]]
+![[src_bmo_1992-93_round2__q01.png]]
 
 > Di solito si misurano gli angoli in gradi, ma si può usare qualunque altra unità. Per esempio, se si usa $30^\circ$ come nuova unità, allora gli angoli di un triangolo di $30^\circ$, $60^\circ$, $90^\circ$ sarebbero uguali rispettivamente a $1$, $2$, $3$ nuove unità.
 >

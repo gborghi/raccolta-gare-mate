@@ -5,6 +5,9 @@ competition: IMO 2021 papers
 family: imo
 year: '2021'
 level: IMO
+description: >-
+  IMO 2021 papers: 6 quesiti (Italia). Argomenti principali: Combinatoria,
+  Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_2021"></div>
 

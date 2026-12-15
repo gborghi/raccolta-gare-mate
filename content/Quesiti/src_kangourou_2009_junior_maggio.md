@@ -5,6 +5,10 @@ competition: Kangourou 2009 - Junior finale nazionale (Mirabilandia)
 family: kangourou
 year: '2009'
 level: kangourou
+description: >-
+  Kangourou 2009 - Junior finale nazionale (Mirabilandia): 6 quesiti (kangourou,
+  Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2009_junior_maggio"></div>
 
@@ -113,7 +117,7 @@ level: kangourou
 
 *Cammino minimo della formica e punto piu lontano*
 
-![[src_kangourou_2009_junior_maggio__probJ4.png]]
+![[src_kangourou_2009_junior_maggio__probj4.png]]
 
 > *(14 punti)* Una formica è libera di muoversi sulla superficie di un parallelepipedo rettangolo di dimensioni $1 \times 1 \times 2$ metri, ma non di entrarne all'interno. Partendo da un vertice, vuole raggiungere il vertice antipodo (cioè quello di esso più lontano) muovendosi lungo il cammino più breve possibile: quanta strada deve percorrere? Il vertice opposto è il punto del parallelepipedo più lontano dal vertice di partenza (sempre se si è vincolati a muoversi sulla superficie)?
 
@@ -130,7 +134,7 @@ level: kangourou
 
 *Ant's shortest path and the farthest point*
 
-![[src_kangourou_2009_junior_maggio__probJ4.png]]
+![[src_kangourou_2009_junior_maggio__probj4.png]]
 
 > *(14 points)* An ant is free to move on the surface of a rectangular parallelepiped measuring $1 \times 1 \times 2$ metres, but cannot enter its interior. Starting from one vertex, it wants to reach the antipodal vertex (that is, the one farthest from it) by following the shortest possible path: how far must it travel? Is the opposite vertex the point on the parallelepiped farthest from the starting vertex (provided one is constrained to move on the surface)?
 

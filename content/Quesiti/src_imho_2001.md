@@ -5,6 +5,9 @@ competition: IMO 2001 (XLII International Mathematical Olympiad)
 family: imo
 year: '2001'
 level: IMO
+description: >-
+  IMO 2001 (XLII International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_2001"></div>
 

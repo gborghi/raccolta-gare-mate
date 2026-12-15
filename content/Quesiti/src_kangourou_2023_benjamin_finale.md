@@ -5,6 +5,10 @@ competition: Kangourou 2023 Benjamin — Finale (risposta aperta)
 family: kangourou
 year: '2023'
 level: kangourou
+description: >-
+  Kangourou 2023 Benjamin — Finale (risposta aperta): 6 quesiti (kangourou,
+  Italia). Argomenti principali: Logica, giochi, strategie, Aritmetica / Teoria
+  dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2023_benjamin_finale"></div>
 
@@ -49,7 +53,7 @@ level: kangourou
 
 *somma dei due numeri mancanti*
 
-![[src_kangourou_2023_benjamin_finale__probB2.png]]
+![[src_kangourou_2023_benjamin_finale__probb2.png]]
 
 > In ogni casella dello schema in figura deve comparire uno dei numeri 1, 2, 3, 4 in modo che:
 > - ognuno di essi appaia una sola volta in ogni riga e in ogni colonna;
@@ -70,7 +74,7 @@ level: kangourou
 
 *What is the sum of the numbers to be entered in the two cells with the question mark?*
 
-![[src_kangourou_2023_benjamin_finale__probB2.png]]
+![[src_kangourou_2023_benjamin_finale__probb2.png]]
 
 > In each cell of the grid in the picture one of the numbers 1, 2, 3, 4 must appear, so that:
 >
@@ -126,7 +130,7 @@ level: kangourou
 
 *minimo gettoni*
 
-![[src_kangourou_2023_benjamin_finale__probB4.png]]
+![[src_kangourou_2023_benjamin_finale__probb4.png]]
 
 ```tikz
 \begin{document}
@@ -151,7 +155,7 @@ level: kangourou
 
 *What is the least number of counters that lets the aim be achieved?*
 
-![[src_kangourou_2023_benjamin_finale__probB4.png]]
+![[src_kangourou_2023_benjamin_finale__probb4.png]]
 
 > One wants to place some counters in as many square cells of a $2 \times 9$ grid so that every cell either contains a counter or shares a side with some cell that contains a counter. What is the least number of counters that lets the aim be achieved?
 
@@ -202,7 +206,7 @@ level: kangourou
 
 *max mentitori*
 
-![[src_kangourou_2023_benjamin_finale__probB6.png]]
+![[src_kangourou_2023_benjamin_finale__probb6.png]]
 
 > Un'isola è ripartita in 15 regioni come indicato nella figura. In ogni regione vive uno e un solo abitante che o dice sempre la verità o mente sempre. Ogni abitante afferma: "Tra i miei vicini c'è almeno una persona che mente sempre". Quanti possono essere al massimo gli abitanti che mentono sempre? (Due abitanti si intendono vicini quando le loro regioni condividono un segmento del loro bordo, non necessariamente un intero lato di una delle due.) (vedi figura)
 
@@ -219,7 +223,7 @@ level: kangourou
 
 *How many inhabitants who always lie can there be, at most?*
 
-![[src_kangourou_2023_benjamin_finale__probB6.png]]
+![[src_kangourou_2023_benjamin_finale__probb6.png]]
 
 > An island is divided into 15 regions as indicated in the picture. In each region there lives one and only one inhabitant, who either always tells the truth or always lies. Each inhabitant states: "Among my neighbours there is at least one person who always lies." How many inhabitants who always lie can there be, at most? (Two inhabitants are regarded as neighbours when their regions share a segment of their border, not necessarily a whole side of one of the two.) (see the picture)
 

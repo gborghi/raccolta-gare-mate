@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2022 — Nível 1 — Fase x
 family: obm
 year: '2022'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2022 — Nível 1 — Fase x: 5 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2022_n1_fx"></div>
 
@@ -45,7 +49,7 @@ level: OBM Nível 1
 >
 > (c) Quanti cubi avranno esattamente 1 faccia dipinta?
 
-![[src_obm_2022_n1_fx__Q01.png]]
+![[src_obm_2022_n1_fx__q01.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]]
@@ -67,7 +71,7 @@ level: OBM Nível 1
 > 
 > (c) How many cubes will have exactly 1 face painted?
 
-![[src_obm_2022_n1_fx__Q01.png]]
+![[src_obm_2022_n1_fx__q01.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Solid geometry]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -177,7 +181,7 @@ level: OBM Nível 1
 >
 > (d) Determina la lunghezza del segmento $E_1 E_2$.
 
-![[src_obm_2022_n1_fx__Q03.png]]
+![[src_obm_2022_n1_fx__q03.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -203,7 +207,7 @@ level: OBM Nível 1
 > 
 > (d) Determine the length of segment $E_1 E_2$.
 
-![[src_obm_2022_n1_fx__Q03.png]]
+![[src_obm_2022_n1_fx__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_casework|Casework]], [[method_simmetria|Using symmetry]]

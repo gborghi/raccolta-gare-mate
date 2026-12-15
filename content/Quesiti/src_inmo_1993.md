@@ -5,6 +5,9 @@ competition: Indian National Mathematical Olympiad 1993
 family: inmo
 year: '1993'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 1993: 9 quesiti (INMO). Argomenti
+  principali: Geometria piana, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_1993"></div>
 

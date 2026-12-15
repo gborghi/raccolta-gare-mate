@@ -5,6 +5,9 @@ competition: China Girls' Mathematical Olympiad 2006
 family: cgmo
 year: '2006'
 level: China Girls' Mathematical Olympiad
+description: >-
+  China Girls' Mathematical Olympiad 2006: 8 quesiti (Cina). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cgmo_2006"></div>
 

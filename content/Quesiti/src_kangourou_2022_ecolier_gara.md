@@ -5,6 +5,10 @@ competition: Kangourou 2022 Ecolier gara individuale
 family: kangourou
 year: '2022'
 level: kangourou
+description: >-
+  Kangourou 2022 Ecolier gara individuale: 24 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Logica, giochi,
+  strategie, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2022_ecolier_gara"></div>
 

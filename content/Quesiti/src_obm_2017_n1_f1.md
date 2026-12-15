@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2017 — Nível 1 — Fase 1
 family: obm
 year: '2017'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2017 — Nível 1 — Fase 1: 6 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2017_n1_f1"></div>
 

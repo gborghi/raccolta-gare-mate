@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2009 — Honsen (Final)
 family: jmo
 year: '2009'
 level: JMO Honsen
+description: >-
+  Japan Mathematical Olympiad 2009 — Honsen (Final): 5 quesiti (JMO Honsen,
+  Giappone). Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo19mq_honsen"></div>
 

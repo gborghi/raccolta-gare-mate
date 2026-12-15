@@ -5,6 +5,9 @@ competition: 'IMO 1997 (38th IMO, Mar del Plata)'
 family: imo
 year: '1997'
 level: IMO
+description: >-
+  IMO 1997 (38th IMO, Mar del Plata): 6 quesiti (Italia). Argomenti principali:
+  Combinatoria, Aritmetica / Teoria dei Numeri, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_1997"></div>
 

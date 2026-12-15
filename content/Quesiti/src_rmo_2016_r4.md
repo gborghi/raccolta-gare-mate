@@ -5,6 +5,10 @@ competition: Regional Mathematical Olympiad 2016 — Region 4
 family: rmo
 year: '2016'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2016 — Region 4: 6 quesiti (RMO, India).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2016_r4"></div>
 

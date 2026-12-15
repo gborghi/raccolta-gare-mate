@@ -4,6 +4,9 @@ tipo: method
 concept_id: method_bigezione
 tags:
   - graph/method
+description: >-
+  Metodo: Bigezione / corrispondenza. 12 quesiti risolti con questo metodo.
+  Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/method_bigezione.webp" alt="" loading="lazy">
 

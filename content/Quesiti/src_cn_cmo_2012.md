@@ -5,6 +5,9 @@ competition: China Mathematical Olympiad 2012
 family: cmo
 year: '2012'
 level: China Mathematical Olympiad
+description: >-
+  China Mathematical Olympiad 2012: 4 quesiti (Cina). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmo_2012"></div>
 
@@ -19,7 +22,7 @@ level: China Mathematical Olympiad
 
 > As shown in Fig. 1.1, $\angle A$ is the biggest angle in triangle $ABC$. On the circumcircle of $\triangle ABC$, the points $D$ and $E$ are the midpoints of arc $ABC$ and arc $ACB$, respectively. Denote by $\odot O_1$ the circle passing through $A$ and $B$, and tangent to line $AC$; by $\odot O_2$ the circle passing through $A$ and $E$, and tangent to line $AD$. $\odot O_1$ intersects $\odot O_2$ at points $A$ and $P$. Prove that $AP$ is the bisector of $\angle BAC$.
 
-![[src_cn_cmo_b11_w101__Q01.png]]
+![[src_cn_cmo_b11_w101__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -37,7 +40,7 @@ level: China Mathematical Olympiad
 
 > Come mostrato nella Fig. 1.1, $\angle A$ è l'angolo più grande nel triangolo $ABC$. Sulla circonferenza circoscritta a $\triangle ABC$, i punti $D$ e $E$ sono rispettivamente i punti medi dell'arco $ABC$ e dell'arco $ACB$. Si indichi con $\odot O_1$ la circonferenza passante per $A$ e $B$ e tangente alla retta $AC$; con $\odot O_2$ la circonferenza passante per $A$ e $E$ e tangente alla retta $AD$. $\odot O_1$ interseca $\odot O_2$ nei punti $A$ e $P$. Dimostrare che $AP$ è la bisettrice di $\angle BAC$.
 
-![[src_cn_cmo_b11_w101__Q01.png]]
+![[src_cn_cmo_b11_w101__q01.png]]
 
 > [!warning] Estratto da verificare con la fonte.
 

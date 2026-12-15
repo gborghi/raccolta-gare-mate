@@ -5,6 +5,10 @@ competition: IMO 2004 (XLV International Mathematical Olympiad)
 family: imo
 year: '2004'
 level: IMO
+description: >-
+  IMO 2004 (XLV International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Geometria piana, Aritmetica / Teoria dei Numeri,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_2004"></div>
 
@@ -89,7 +93,7 @@ level: IMO
 > \item no part of a hook covers area outside the rectangle.
 > \end{itemize}
 
-![[src_imho_2004__Q03.png]]
+![[src_imho_2004__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_invarianti|Invarianti]], [[method_casework|Casework]]
@@ -110,7 +114,7 @@ level: IMO
 > \item il rettangolo è coperto senza lacune e senza sovrapposizioni \item nessuna parte di un gancio copre aree esterne al rettangolo.
 > \end{itemize}
 
-![[src_imho_2004__Q03.png]]
+![[src_imho_2004__q03.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]

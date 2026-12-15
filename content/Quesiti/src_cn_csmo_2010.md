@@ -5,6 +5,9 @@ competition: China Southeastern Mathematical Olympiad 2010
 family: csmo
 year: '2010'
 level: China Southeastern Mathematical Olympiad
+description: >-
+  China Southeastern Mathematical Olympiad 2010: 8 quesiti (Cina). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_csmo_2010"></div>
 
@@ -80,7 +83,7 @@ level: China Southeastern Mathematical Olympiad
 
 > As shown in Fig. 3.1. Let the inscribed circle $I$ of $\triangle ABC$ touch $BC$ and $AB$ at $D$ and $F$, respectively. Let $I$ intersect the segments $AD$ and $CF$ at $H$ and $K$, respectively. Prove that $$\frac{FD \times HK}{FH \times DK} = 3.$$
 
-![[src_cn_csmo_b11_w277__Q03.png]]
+![[src_cn_csmo_b11_w277__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -96,7 +99,7 @@ level: China Southeastern Mathematical Olympiad
 
 > Come mostrato nella Fig. 3.1. Sia $I$ il cerchio inscritto in $\triangle ABC$; esso tocchi $BC$ e $AB$ rispettivamente in $D$ e $F$. Sia $I$ tale che intersechi i segmenti $AD$ e $CF$ rispettivamente in $H$ e $K$. Dimostrare che $$\frac{FD \times HK}{FH \times DK} = 3.$$
 
-![[src_cn_csmo_b11_w277__Q03.png]]
+![[src_cn_csmo_b11_w277__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -144,7 +147,7 @@ level: China Southeastern Mathematical Olympiad
 
 > As shown in Fig. 5.1. Let $C$ be the right angle of $\triangle ABC$. Let $M_1$ and $M_2$ be two arbitrary points inside $\triangle ABC$, and let $M$ be the midpoint of $M_1 M_2$. The extensions of $BM_1$, $BM_2$, and $BM$ intersect $AC$ at $N_1$, $N_2$, and $N$, respectively. Prove that $$\frac{M_1 N_1}{BM_1} + \frac{M_2 N_2}{BM_2} \ge \frac{MN}{BM}.$$
 
-![[src_cn_csmo_b11_w277__Q05.png]]
+![[src_cn_csmo_b11_w277__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_disuguaglianze|Disuguaglianze]]
 **Metodo:** [[method_disuguaglianze|Disuguaglianze]], [[method_simmetria|Simmetria]]
@@ -160,7 +163,7 @@ level: China Southeastern Mathematical Olympiad
 
 > Come mostrato nella Fig. 5.1. Sia $C$ l'angolo retto di $\triangle ABC$. Siano $M_1$ e $M_2$ due punti arbitrari all'interno di $\triangle ABC$, e sia $M$ il punto medio di $M_1 M_2$. Le estensioni di $BM_1$, $BM_2$ e $BM$ intersecano $AC$ rispettivamente in $N_1$, $N_2$ e $N$. Dimostrare che $$\frac{M_1 N_1}{BM_1} + \frac{M_2 N_2}{BM_2} \ge \frac{MN}{BM}.$$
 
-![[src_cn_csmo_b11_w277__Q05.png]]
+![[src_cn_csmo_b11_w277__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_disuguaglianze|Disuguaglianze]]
 **Metodo:** [[method_disuguaglianze|Disuguaglianze]], [[method_simmetria|Simmetria]]
@@ -243,7 +246,7 @@ level: China Southeastern Mathematical Olympiad
 
 > Given eight points $A_1, A_2, \ldots, A_8$ on a circle, determine the smallest positive integer $n$ such that among any $n$ triangles with vertices in these eight points, there are two which have a common side.
 
-![[src_cn_csmo_b11_w285__Q08.png]]
+![[src_cn_csmo_b11_w285__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]], [[method_cassetti|Principio dei cassetti]], [[method_grafi|Graph theory]], [[method_conteggio|Combinatorial counting]]
@@ -260,7 +263,7 @@ level: China Southeastern Mathematical Olympiad
 
 > Dati otto punti $A_1, A_2, \ldots, A_8$ su una circonferenza, determina il più piccolo intero positivo $n$ tale che, tra qualsiasi insieme di $n$ triangoli i cui vertici siano tra questi otto punti, vi siano due triangoli che hanno un lato in comune.
 
-![[src_cn_csmo_b11_w285__Q08.png]]
+![[src_cn_csmo_b11_w285__q08.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]

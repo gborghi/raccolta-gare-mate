@@ -5,6 +5,10 @@ competition: Regional Mathematical Olympiad 2012 — Mumbai
 family: rmo
 year: '2012'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2012 — Mumbai: 8 quesiti (RMO, India).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2012_mumbai"></div>
 
@@ -111,7 +115,7 @@ level: RMO
 
 > Let $AEB$ be such that $\angle AEB = 90^\circ$ and let $ED$ be perpendicular to $AB$. Prove that $AD \cdot DB = HD \cdot CD$, i.e.\ that $\dfrac{AD}{CD} = \dfrac{HD}{DB}$, where the points $C$, $E$, $H$, $D$ are as in the accompanying figure (with $\angle DAH = \angle BCD$ and $\angle DAH = \angle CDB$ so that triangles $ADH$ and $CDB$ are similar).
 
-![[src_rmo_2012_mumbai__Q04.png]]
+![[src_rmo_2012_mumbai__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -126,7 +130,7 @@ level: RMO
 
 > Sia $AEB$ tale che $\angle AEB = 90^\circ$ e sia $ED$ perpendicolare a $AB$. Dimostrare che $AD \cdot DB = HD \cdot CD$, cioè che $\dfrac{AD}{CD} = \dfrac{HD}{DB}$, dove i punti $C$, $E$, $H$, $D$ sono come nella figura allegata (con $\angle DAH = \angle BCD$ e $\angle DAH = \angle CDB$ in modo che i triangoli $ADH$ e $CDB$ siano simili).
 
-![[src_rmo_2012_mumbai__Q04.png]]
+![[src_rmo_2012_mumbai__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -206,7 +210,7 @@ level: RMO
 
 > In the given configuration, $O$, $E$, $X$ are collinear, $A$, $B$, $C$, $D$ lie on a circle, and triangles $OCX$ and $CEX$ are similar so that $XC/XO = XE/XC$, i.e.\ $XC^2 = XO\cdot XE$; also $XC^2 = XB\cdot XA$, hence $XB\cdot XA = XE\cdot XO$ and so $O$, $A$, $B$, $E$ are concyclic. Given $\angle OAB = 180^\circ - \angle OEB = 40^\circ$, prove that $\angle AOB = 180^\circ - 2\,\angle OAB = 100^\circ$.
 
-![[src_rmo_2012_mumbai__Q07.png]]
+![[src_rmo_2012_mumbai__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Lettura attenta]]
@@ -222,7 +226,7 @@ level: RMO
 
 > Nella configurazione data, $O$, $E$, $X$ sono allineati, $A$, $B$, $C$, $D$ giacciono su una circonferenza, e i triangoli $OCX$ e $CEX$ sono simili, cosicché $XC/XO = XE/XC$, cioè $XC^2 = XO\cdot XE$; inoltre $XC^2 = XB\cdot XA$, quindi $XB\cdot XA = XE\cdot XO$ e così $O$, $A$, $B$, $E$ sono conciclici. Dato $\angle OAB = 180^\circ - \angle OEB = 40^\circ$, si dimostri che $\angle AOB = 180^\circ - 2\,\angle OAB = 100^\circ$.
 
-![[src_rmo_2012_mumbai__Q07.png]]
+![[src_rmo_2012_mumbai__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Lettura attenta]]

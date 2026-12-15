@@ -5,6 +5,9 @@ competition: Kangourou Coppa Squadre Junior 2018 Finale
 family: kangourou
 year: '2018'
 level: squadre
+description: >-
+  Kangourou Coppa Squadre Junior 2018 Finale: 14 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2018_squadre_junior_f"></div>
 

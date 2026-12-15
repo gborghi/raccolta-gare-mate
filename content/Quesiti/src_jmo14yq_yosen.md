@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2004 — Yosen (Preliminary)
 family: jmo
 year: '2004'
 level: JMO Yosen
+description: >-
+  Japan Mathematical Olympiad 2004 — Yosen (Preliminary): 12 quesiti (JMO Yosen,
+  Giappone). Argomenti principali: Algebra, Combinatoria, Aritmetica / Teoria
+  dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo14yq_yosen"></div>
 

@@ -5,6 +5,10 @@ competition: Olimpiade Italiana (Cesenatico) 2012 - testi e soluzioni
 family: archimede
 year: '2012'
 level: nazionale
+description: >-
+  Olimpiade Italiana (Cesenatico) 2012 - testi e soluzioni: 6 quesiti
+  (nazionale). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria
+  piana, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2012"></div>
 

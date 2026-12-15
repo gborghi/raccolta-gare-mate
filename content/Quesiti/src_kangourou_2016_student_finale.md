@@ -5,6 +5,10 @@ competition: Kangourou 2016 Student (finale Cervia)
 family: kangourou
 year: '2016'
 level: kangourou
+description: >-
+  Kangourou 2016 Student (finale Cervia): 6 quesiti (kangourou, Italia).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2016_student_finale"></div>
 
@@ -151,7 +155,7 @@ level: kangourou
 
 *Massimo rapporto area parallelogramma su esagono regolare*
 
-![[src_kangourou_2016_student_finale__probS5.png]]
+![[src_kangourou_2016_student_finale__probs5.png]]
 
 ```tikz
 \begin{document}
@@ -190,7 +194,7 @@ level: kangourou
 
 *Maximum ratio of the area of a parallelogram to that of a regular hexagon*
 
-![[src_kangourou_2016_student_finale__probS5.png]]
+![[src_kangourou_2016_student_finale__probs5.png]]
 
 ```tikz
 \begin{document}
@@ -231,7 +235,7 @@ level: kangourou
 
 *Affermazioni su piastrellamenti del piano (convesse)*
 
-![[src_kangourou_2016_student_finale__probS6.png]]
+![[src_kangourou_2016_student_finale__probs6.png]]
 
 > Per **piastrellamento del piano** intendiamo una famiglia di figure convesse (eventualmente diverse tra loro per forma e dimensione), ciascuna comprensiva del proprio bordo, contenuta in qualche cerchio e contenente qualche cerchio, tale che ogni punto del piano appartenga a qualche figura, ma figure diverse abbiano in comune al più solo punti dei loro bordi. Le figure vengono dette **piastrelle**.
 > 
@@ -258,7 +262,7 @@ level: kangourou
 
 *Statements about (convex) plane tilings*
 
-![[src_kangourou_2016_student_finale__probS6.png]]
+![[src_kangourou_2016_student_finale__probs6.png]]
 
 > By **tiling of the plane** we mean a family of convex figures (possibly differing from one another in shape and size), each including its own boundary, contained in some circle and containing some circle, such that every point of the plane belongs to some figure, but distinct figures share at most only points of their boundaries. The figures are called **tiles**.
 >

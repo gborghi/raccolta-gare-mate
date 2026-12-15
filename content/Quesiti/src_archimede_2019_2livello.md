@@ -5,6 +5,10 @@ competition: Archimede Gara di Febbraio 2019 - 2° livello
 family: archimede
 year: '2019'
 level: 2 livello
+description: >-
+  Archimede Gara di Febbraio 2019 - 2° livello: 17 quesiti (2 livello, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2019_2livello"></div>
 

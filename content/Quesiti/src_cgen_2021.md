@@ -5,6 +5,9 @@ competition: Concours Général des Lycées 2021 — Matematica
 family: concours_generale
 year: '2021'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 2021 — Matematica: 4 quesiti (Francia). Argomenti
+  principali: Combinatoria, Algebra, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_2021"></div>
 

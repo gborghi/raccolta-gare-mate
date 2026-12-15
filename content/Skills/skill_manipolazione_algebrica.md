@@ -4,6 +4,9 @@ tipo: skill
 concept_id: skill_manipolazione_algebrica
 tags:
   - graph/skill
+description: >-
+  Abilità: Manipolazione algebrica. 1.367 quesiti che richiedono questa abilità.
+  Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/skill_manipolazione_algebrica.webp" alt="" loading="lazy">
 

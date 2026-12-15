@@ -5,6 +5,10 @@ competition: Gara a Squadre Cesenatico 2013 - Semifinale B
 family: archimede
 year: '2013'
 level: nazionale
+description: >-
+  Gara a Squadre Cesenatico 2013 - Semifinale B: 16 quesiti (nazionale, Italia).
+  Argomenti principali: Geometria piana, Aritmetica / Teoria dei Numeri,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2013_semifinale_b"></div>
 

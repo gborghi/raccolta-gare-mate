@@ -5,6 +5,9 @@ competition: Gara a Squadre 2024 - Semifinale 1
 family: archimede
 year: '2024'
 level: squadre
+description: >-
+  Gara a Squadre 2024 - Semifinale 1: 16 quesiti (squadre, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_squadre_2024_semifinale1"></div>
 

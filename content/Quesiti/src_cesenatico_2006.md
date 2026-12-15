@@ -5,6 +5,10 @@ competition: XXII Olimpiade Italiana Cesenatico 2006
 family: archimede
 year: '2006'
 level: nazionale
+description: >-
+  XXII Olimpiade Italiana Cesenatico 2006: 6 quesiti (nazionale). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Logica, giochi, strategie,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2006"></div>
 

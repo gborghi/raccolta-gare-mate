@@ -5,6 +5,10 @@ competition: Giochi di Archimede 2007 - Gara Biennio
 family: archimede
 year: '2007'
 level: biennio
+description: >-
+  Giochi di Archimede 2007 - Gara Biennio: 20 quesiti (biennio, Italia).
+  Argomenti principali: Algebra, Geometria piana, Aritmetica / Teoria dei
+  Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2007_biennio"></div>
 

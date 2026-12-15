@@ -5,6 +5,9 @@ competition: 'IMO 1995 (36th IMO, Toronto)'
 family: imo
 year: '1995'
 level: IMO
+description: >-
+  IMO 1995 (36th IMO, Toronto): 6 quesiti (Italia). Argomenti principali:
+  Disuguaglianze, Geometria piana, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_1995"></div>
 

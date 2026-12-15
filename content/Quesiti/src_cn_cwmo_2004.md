@@ -5,6 +5,9 @@ competition: China Western Mathematical Olympiad 2004
 family: cwmo
 year: '2004'
 level: China Western Mathematical Olympiad
+description: >-
+  China Western Mathematical Olympiad 2004: 6 quesiti (Cina). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cwmo_2004"></div>
 
@@ -175,7 +178,7 @@ level: China Western Mathematical Olympiad
 
 > Let $l$ be the perimeter of an acute triangle $\triangle ABC$ which is not equilateral. $P$ is a variable point inside $\triangle ABC$, and $D$, $E$ and $F$ are the projections of $P$ on $BC$, $CA$ and $AB$ respectively. Prove that $2(AF + BD + CE) = l$ if and only if $P$ is collinear with the incenter and circumcenter of $\triangle ABC$.
 
-![[src_cn_cwmo_2004__Q07.png]]
+![[src_cn_cwmo_2004__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -191,7 +194,7 @@ level: China Western Mathematical Olympiad
 
 > Sia $l$ il perimetro di un triangolo acuto $\triangle ABC$ che non è equilatero. $P$ è un punto variabile all'interno di $\triangle ABC$, e $D$, $E$ e $F$ sono le proiezioni di $P$ su $BC$, $CA$ e $AB$ rispettivamente. Dimostrare che $2(AF + BD + CE) = l$ se e solo se $P$ è allineato con l'incentro e il circocentro di $\triangle ABC$.
 
-![[src_cn_cwmo_2004__Q07.png]]
+![[src_cn_cwmo_2004__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]

@@ -5,6 +5,10 @@ competition: Japan EGMO Selection / Girls MO 2024
 family: jegmo
 year: '2024'
 level: JEGMO
+description: >-
+  Japan EGMO Selection / Girls MO 2024: 5 quesiti (JEGMO, Giappone). Argomenti
+  principali: Combinatoria, Aritmetica / Teoria dei Numeri, Equazioni funzionali
+  / successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jegmo13q"></div>
 

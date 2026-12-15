@@ -5,6 +5,9 @@ competition: Kangourou 2019 Semifinale Cadet
 family: kangourou
 year: '2019'
 level: kangourou
+description: >-
+  Kangourou 2019 Semifinale Cadet: 18 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2019_cadet_semif"></div>
 

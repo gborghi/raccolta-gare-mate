@@ -5,6 +5,9 @@ competition: Japan Junior Mathematical Olympiad 2007
 family: jjmo
 year: '2007'
 level: JJMO
+description: >-
+  Japan Junior Mathematical Olympiad 2007: 9 quesiti (JJMO, Giappone). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo5q"></div>
 

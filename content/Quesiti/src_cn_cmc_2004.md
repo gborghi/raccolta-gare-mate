@@ -5,6 +5,9 @@ competition: China Mathematical Competition 2004
 family: cmc
 year: '2004'
 level: China Mathematical Competition
+description: >-
+  China Mathematical Competition 2004: 15 quesiti (Cina). Argomenti principali:
+  Algebra, Geometria piana, Insiemi e funzioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmc_2004"></div>
 
@@ -198,7 +201,7 @@ level: China Mathematical Competition
 > 
 > (A) $\dfrac{\sqrt{5}}{2}$ \quad (B) $\dfrac{\sqrt{3}}{2}$ \quad (C) $\dfrac{2\sqrt{5}}{3}$ \quad (D) $\dfrac{2\sqrt{6}}{3}$
 
-![[src_cn_cmc_2004__Q06.png]]
+![[src_cn_cmc_2004__q06.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -217,7 +220,7 @@ level: China Mathematical Competition
 >
 > (A) $\dfrac{\sqrt{5}}{2}$ \quad (B) $\dfrac{\sqrt{3}}{2}$ \quad (C) $\dfrac{2\sqrt{5}}{3}$ \quad (D) $\dfrac{2\sqrt{6}}{3}$
 
-![[src_cn_cmc_2004__Q06.png]]
+![[src_cn_cmc_2004__q06.png]]
 
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_geometria_piana|Geometria piana]]
@@ -303,7 +306,7 @@ level: China Mathematical Competition
 
 > In the diagram, $ABCD$-$A_1B_1C_1D_1$ is a cube. Draw line segments $\overline{D_1C}$ and $\overline{D_1B}$. Draw $CE$ such that $CE \perp D_1B$ and $CE$ intersects $\overline{D_1B}$ at $F$. $AE$ intersects $\overline{D_1B}$ at $G$. The dihedral angle $A$-$BD_1$-$A_1$ in degrees is ___.
 
-![[src_cn_cmc_2004__Q09.png]]
+![[src_cn_cmc_2004__q09.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometric techniques]]
@@ -320,7 +323,7 @@ level: China Mathematical Competition
 
 > Nel diagramma, $ABCD$-$A_1B_1C_1D_1$ è un cubo. Traccia i segmenti di retta $\overline{D_1C}$ e $\overline{D_1B}$. Traccia $CE$ in modo che $CE \perp D_1B$ e $CE$ intersecano $\overline{D_1B}$ in $F$. $AE$ interseca $\overline{D_1B}$ in $G$. L'angolo diedro $A$-$BD_1$-$A_1$, in gradi, è ___.
 
-![[src_cn_cmc_2004__Q09.png]]
+![[src_cn_cmc_2004__q09.png]]
 
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_trigonometria|Trigonometria]]

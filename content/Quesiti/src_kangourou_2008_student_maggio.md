@@ -5,6 +5,10 @@ competition: Kangourou 2008 - Student finale nazionale (Mirabilandia)
 family: kangourou
 year: '2008'
 level: kangourou
+description: >-
+  Kangourou 2008 - Student finale nazionale (Mirabilandia): 6 quesiti
+  (kangourou, Italia). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2008_student_maggio"></div>
 
@@ -152,7 +156,7 @@ level: kangourou
 
 *Esiste retta che interseca tutti i poligoni*
 
-![[src_kangourou_2008_student_maggio__probS5.png]]
+![[src_kangourou_2008_student_maggio__probs5.png]]
 
 > *(18 punti)* Nel piano sono assegnati alcuni poligoni, non necessariamente convessi, in numero finito. Essi sono disposti in modo tale che due qualsiasi fra loro abbiano almeno un punto in comune. Dimostrare che esiste una retta che li interseca tutti.
 > 
@@ -171,7 +175,7 @@ level: kangourou
 
 *There exists a straight line that intersects all polygons*
 
-![[src_kangourou_2008_student_maggio__probS5.png]]
+![[src_kangourou_2008_student_maggio__probs5.png]]
 
 > *(18 points)* In the plane, some polygons—not necessarily convex—are given, in finite number. They are arranged in such a way that any two of them have at least one point in common. Prove that there exists a line that intersects all of them.
 >

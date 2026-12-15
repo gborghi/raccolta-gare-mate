@@ -5,6 +5,9 @@ competition: Indian National Mathematical Olympiad 2024
 family: inmo
 year: '2024'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 2024: 6 quesiti (INMO). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_2024"></div>
 

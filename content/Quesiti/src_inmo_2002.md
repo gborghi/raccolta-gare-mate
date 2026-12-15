@@ -5,6 +5,9 @@ competition: Indian National Mathematical Olympiad 2002
 family: inmo
 year: '2002'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 2002: 6 quesiti (INMO). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_2002"></div>
 

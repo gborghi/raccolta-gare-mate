@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 1999 — Nível 1 — Fase 2
 family: obm
 year: '1999'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 1999 — Nível 1 — Fase 2: 6 quesiti (OBM
+  Nível 1). Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_1999_n1_f2"></div>
 
@@ -147,7 +151,7 @@ level: OBM Nível 1
 >
 > b) Quale frazione dell'area del triangolo $ABC$ rappresenta l'area ombreggiata?
 
-![[src_obm_1999_n1_f2__Q03.png]]
+![[src_obm_1999_n1_f2__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -168,7 +172,7 @@ level: OBM Nível 1
 > 
 > b) What fraction of the area of triangle $ABC$ does the shaded area represent?
 
-![[src_obm_1999_n1_f2__Q03.png]]
+![[src_obm_1999_n1_f2__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -336,7 +340,7 @@ level: OBM Nível 1
 >
 > \textit{Nota:} Il piastrellamento significa ricoprire completamente, senza sovrapporre i pezzi, in modo che nessun pezzo sporgano all'esterno del tavolo.
 
-![[src_obm_1999_n1_f2__Q06.png]]
+![[src_obm_1999_n1_f2__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_casework|Casework]]
@@ -358,7 +362,7 @@ level: OBM Nível 1
 > 
 > \textit{Note:} Tiling means completely covering, without overlapping pieces, so that no piece extends outside the table.
 
-![[src_obm_1999_n1_f2__Q06.png]]
+![[src_obm_1999_n1_f2__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_casework|Casework]]

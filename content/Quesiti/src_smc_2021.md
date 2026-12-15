@@ -5,6 +5,9 @@ competition: Senior Mathematical Challenge 2021
 family: smc
 year: '2021'
 level: Senior Mathematical Challenge
+description: >-
+  Senior Mathematical Challenge 2021: 25 quesiti (Regno Unito). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_smc_2021"></div>
 
@@ -109,7 +112,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 40
 > - **(E)** 45
 
-![[src_smc_2021__Q03.png]]
+![[src_smc_2021__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -131,7 +134,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 40
 > - **(E)** 45
 
-![[src_smc_2021__Q03.png]]
+![[src_smc_2021__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -241,7 +244,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $1:4:9$
 > - **(E)** $1:8:27$
 
-![[src_smc_2021__Q06.png]]
+![[src_smc_2021__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_trigonometria|Trigonometric techniques]]
@@ -264,7 +267,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $1:4:9$
 > - **(E)** $1:8:27$
 
-![[src_smc_2021__Q06.png]]
+![[src_smc_2021__q06.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
@@ -333,7 +336,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 48
 > - **(E)** more information needed
 
-![[src_smc_2021__Q08.png]]
+![[src_smc_2021__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate method]]
@@ -356,7 +359,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 48
 > - **(E)** servono ulteriori informazioni
 
-![[src_smc_2021__Q08.png]]
+![[src_smc_2021__q08.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -425,7 +428,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 90
 > - **(E)** 180
 
-![[src_smc_2021__Q10.png]]
+![[src_smc_2021__q10.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_probabilita|Probabilità]]
 **Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]]
@@ -448,7 +451,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 90
 > - **(E)** 180
 
-![[src_smc_2021__Q10.png]]
+![[src_smc_2021__q10.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_probabilita|Probabilità]]
@@ -692,7 +695,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 12
 > - **(E)** 24
 
-![[src_smc_2021__Q16.png]]
+![[src_smc_2021__q16.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -715,7 +718,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 12
 > - **(E)** 24
 
-![[src_smc_2021__Q16.png]]
+![[src_smc_2021__q16.png]]
 
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -740,7 +743,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $\frac{r^2}{2}$
 > - **(E)** $(\sqrt{2}-1)\pi r^2$
 
-![[src_smc_2021__Q17.png]]
+![[src_smc_2021__q17.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -762,7 +765,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $\frac{r^2}{2}$
 > - **(E)** $(\sqrt{2}-1)\pi r^2$
 
-![[src_smc_2021__Q17.png]]
+![[src_smc_2021__q17.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -828,7 +831,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $1:2$
 > - **(E)** $1:3$
 
-![[src_smc_2021__Q19.png]]
+![[src_smc_2021__q19.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_trigonometria|Trigonometric techniques]]
@@ -851,7 +854,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $1:2$
 > - **(E)** $1:3$
 
-![[src_smc_2021__Q19.png]]
+![[src_smc_2021__q19.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
@@ -961,7 +964,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $6\sqrt{3}$
 > - **(E)** $3 + \sqrt{3}$
 
-![[src_smc_2021__Q22.png]]
+![[src_smc_2021__q22.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -984,7 +987,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $6\sqrt{3}$
 > - **(E)** $3 + \sqrt{3}$
 
-![[src_smc_2021__Q22.png]]
+![[src_smc_2021__q22.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -1092,7 +1095,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 11
 > - **(E)** 12
 
-![[src_smc_2021__Q25.png]]
+![[src_smc_2021__q25.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate method]]
@@ -1115,7 +1118,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 11
 > - **(E)** 12
 
-![[src_smc_2021__Q25.png]]
+![[src_smc_2021__q25.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]

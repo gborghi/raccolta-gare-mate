@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2010 — Nível 2 — Fase 1
 family: obm
 year: '2010'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2010 — Nível 2 — Fase 1: 25 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2010_n2_f1"></div>
 
@@ -240,7 +244,7 @@ level: OBM Nível 2
 > - **(D)** $6$
 > - **(E)** $7$
 
-![[src_obm_2010_n2_f1__Q04.png]]
+![[src_obm_2010_n2_f1__q04.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
@@ -262,7 +266,7 @@ level: OBM Nível 2
 > - **(D)** $6$
 > - **(E)** $7$
 
-![[src_obm_2010_n2_f1__Q04.png]]
+![[src_obm_2010_n2_f1__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -438,7 +442,7 @@ level: OBM Nível 2
 > - **(D)** $40$
 > - **(E)** $150$
 
-![[src_obm_2010_n2_f1__Q07.png]]
+![[src_obm_2010_n2_f1__q07.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
@@ -460,7 +464,7 @@ level: OBM Nível 2
 > - **(D)** $40$
 > - **(E)** $150$
 
-![[src_obm_2010_n2_f1__Q07.png]]
+![[src_obm_2010_n2_f1__q07.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_conteggio|Conteggio]]
@@ -901,7 +905,7 @@ level: OBM Nível 2
 > - **(D)** $18$
 > - **(E)** $22$
 
-![[src_obm_2010_n2_f1__Q14.png]]
+![[src_obm_2010_n2_f1__q14.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -923,7 +927,7 @@ level: OBM Nível 2
 > - **(D)** $18$
 > - **(E)** $22$
 
-![[src_obm_2010_n2_f1__Q14.png]]
+![[src_obm_2010_n2_f1__q14.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometric techniques]]
@@ -1031,7 +1035,7 @@ level: OBM Nível 2
 > - **(D)** $108$
 > - **(E)** $27$
 
-![[src_obm_2010_n2_f1__Q16.png]]
+![[src_obm_2010_n2_f1__q16.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
@@ -1053,7 +1057,7 @@ level: OBM Nível 2
 > - **(D)** $108$
 > - **(E)** $27$
 
-![[src_obm_2010_n2_f1__Q16.png]]
+![[src_obm_2010_n2_f1__q16.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_grafi|Grafi]], [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -1098,7 +1102,7 @@ level: OBM Nível 2
 > - **(D)** $27$
 > - **(E)** $40$
 
-![[src_obm_2010_n2_f1__Q17.png]]
+![[src_obm_2010_n2_f1__q17.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -1120,7 +1124,7 @@ level: OBM Nível 2
 > - **(D)** $27$
 > - **(E)** $40$
 
-![[src_obm_2010_n2_f1__Q17.png]]
+![[src_obm_2010_n2_f1__q17.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -1165,7 +1169,7 @@ level: OBM Nível 2
 > - **(D)** $4$
 > - **(E)** $5$
 
-![[src_obm_2010_n2_f1__Q18.png]]
+![[src_obm_2010_n2_f1__q18.png]]
 
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_combinatoria|Combinatoria]]
@@ -1187,7 +1191,7 @@ level: OBM Nível 2
 > - **(D)** $4$
 > - **(E)** $5$
 
-![[src_obm_2010_n2_f1__Q18.png]]
+![[src_obm_2010_n2_f1__q18.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]]
@@ -1295,7 +1299,7 @@ level: OBM Nível 2
 > - **(D)** $\dfrac{81}{8}$
 > - **(E)** $\dfrac{32}{3}$
 
-![[src_obm_2010_n2_f1__Q20.png]]
+![[src_obm_2010_n2_f1__q20.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
@@ -1317,7 +1321,7 @@ level: OBM Nível 2
 > - **(D)** $\dfrac{81}{8}$
 > - **(E)** $\dfrac{32}{3}$
 
-![[src_obm_2010_n2_f1__Q20.png]]
+![[src_obm_2010_n2_f1__q20.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Coordinate geometry]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -1488,7 +1492,7 @@ level: OBM Nível 2
 > - **(D)** $18$
 > - **(E)** $19$
 
-![[src_obm_2010_n2_f1__Q23.png]]
+![[src_obm_2010_n2_f1__q23.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_solida|Geometria solida]]
@@ -1510,7 +1514,7 @@ level: OBM Nível 2
 > - **(D)** $18$
 > - **(E)** $19$
 
-![[src_obm_2010_n2_f1__Q23.png]]
+![[src_obm_2010_n2_f1__q23.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_solida|Solid geometry]]
 **Metodo:** [[method_casework|Casework]]
@@ -1555,7 +1559,7 @@ level: OBM Nível 2
 > - **(D)** $20^\circ$
 > - **(E)** $25^\circ$
 
-![[src_obm_2010_n2_f1__Q24.png]]
+![[src_obm_2010_n2_f1__q24.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
@@ -1577,7 +1581,7 @@ level: OBM Nível 2
 > - **(D)** $20^\circ$
 > - **(E)** $25^\circ$
 
-![[src_obm_2010_n2_f1__Q24.png]]
+![[src_obm_2010_n2_f1__q24.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_trigonometria|Trigonometric techniques]]

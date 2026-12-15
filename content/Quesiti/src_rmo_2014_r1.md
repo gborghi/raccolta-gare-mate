@@ -5,6 +5,10 @@ competition: Regional Mathematical Olympiad 2014 — Region 1
 family: rmo
 year: '2014'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2014 — Region 1: 6 quesiti (RMO, India).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2014_r1"></div>
 
@@ -19,7 +23,7 @@ level: RMO
 
 > Let $ABC$ be a triangle and let $AD$ be the perpendicular from $A$ to $BC$. Let $K$, $L$, $M$ be points on $AD$ such that $AK = KL = LM = MD$. If the sum of the areas of the shaded regions is equal to the sum of the areas of the unshaded regions, prove that $BD = DC$.
 
-![[src_rmo_2014_r1__Q01.png]]
+![[src_rmo_2014_r1__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -35,7 +39,7 @@ level: RMO
 
 > Sia $ABC$ un triangolo e sia $AD$ la perpendicolare condotta da $A$ a $BC$. Siano $K$, $L$, $M$ dei punti su $AD$ tali che $AK = KL = LM = MD$. Se la somma delle aree delle regioni ombreggiate è uguale alla somma delle aree delle regioni non ombreggiate, dimostrare che $BD = DC$.
 
-![[src_rmo_2014_r1__Q01.png]]
+![[src_rmo_2014_r1__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -119,7 +123,7 @@ level: RMO
 
 > Is it possible to write the numbers $17, 18, 19, \ldots, 32$ in a $4 \times 4$ grid of unit squares, with one number in each square, such that the product of the numbers in each $2 \times 2$ sub-grid $AMRG$, $GRND$, $MBHR$ and $RHCN$ is divisible by $16$?
 
-![[src_rmo_2014_r1__Q04.png]]
+![[src_rmo_2014_r1__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_fattorizzazione|Fattorizzazione]]
@@ -135,7 +139,7 @@ level: RMO
 
 > È possibile scrivere i numeri $17, 18, 19, \ldots, 32$ in una griglia $4 \times 4$ di quadrati unitari, con un numero in ciascun quadrato, in modo che il prodotto dei numeri in ciascuna sottogriglia $2 \times 2$ $AMRG$, $GRND$, $MBHR$ e $RHCN$ sia divisibile per $16$?
 
-![[src_rmo_2014_r1__Q04.png]]
+![[src_rmo_2014_r1__q04.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]

@@ -5,6 +5,10 @@ competition: Gara a Squadre Cesenatico 2011 - Gara del pubblico
 family: archimede
 year: '2011'
 level: gara del pubblico
+description: >-
+  Gara a Squadre Cesenatico 2011 - Gara del pubblico: 16 quesiti (gara del
+  pubblico, Italia). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Probabilita e statistica, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2011_pubblico"></div>
 

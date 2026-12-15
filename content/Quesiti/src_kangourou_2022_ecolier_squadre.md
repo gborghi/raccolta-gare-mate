@@ -5,6 +5,10 @@ competition: Kangourou Squadre 2022 Ecolier Finale 2
 family: kangourou
 year: '2022'
 level: squadre
+description: >-
+  Kangourou Squadre 2022 Ecolier Finale 2: 15 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Logica,
+  giochi, strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2022_ecolier_squadre"></div>
 

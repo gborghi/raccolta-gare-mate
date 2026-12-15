@@ -5,6 +5,10 @@ competition: Regional Mathematical Olympiad 2004
 family: rmo
 year: '2004'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2004: 7 quesiti (RMO, India). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Equazioni funzionali /
+  successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2004"></div>
 
@@ -19,7 +23,7 @@ level: RMO
 
 > Consider in the plane a circle $\Gamma$ with center $O$ and a line $l$ not intersecting circle $\Gamma$. Prove that there is a unique point $Q$ on the perpendicular drawn from $O$ to the line $l$, such that for any point $P$ on the line $l$, $PQ$ represents the length of the tangent from $P$ to the circle $\Gamma$.
 
-![[src_rmo_2004__Q01.png]]
+![[src_rmo_2004__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate method]]
@@ -35,7 +39,7 @@ level: RMO
 
 > Si consideri nel piano una circonferenza $\Gamma$ con centro $O$ e una retta $l$ che non interseca la circonferenza $\Gamma$. Dimostrare che esiste un unico punto $Q$ sulla perpendicolare condotta da $O$ alla retta $l$, tale che, per ogni punto $P$ sulla retta $l$, $PQ$ rappresenti la lunghezza della tangente condotta da $P$ alla circonferenza $\Gamma$.
 
-![[src_rmo_2004__Q01.png]]
+![[src_rmo_2004__q01.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -123,7 +127,7 @@ level: RMO
 
 > Prove that the number of triples $(A, B, C)$ where $A$, $B$, $C$ are subsets of $\{1, 2, \cdots, n\}$ such that $A \cap B \cap C = \emptyset$, $A \cap B \ne \emptyset$, $B \cap C \ne \emptyset$ is $7^n - 6^n + 5^n$.
 
-![[src_rmo_2004__Q04.png]]
+![[src_rmo_2004__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_inclusione_esclusione|Inclusione-esclusione]], [[method_casework|Casework]]
@@ -139,7 +143,7 @@ level: RMO
 
 > Dimostrare che il numero di triple $(A, B, C)$ in cui $A$, $B$, $C$ sono sottoinsiemi di $\{1, 2, \cdots, n\}$ tali che $A \cap B \cap C = \emptyset$, $A \cap B \ne \emptyset$, $B \cap C \ne \emptyset$ è $7^n - 6^n + 5^n$.
 
-![[src_rmo_2004__Q04.png]]
+![[src_rmo_2004__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_inclusione_esclusione|Inclusione-esclusione]], [[method_casework|Casework]]
@@ -161,7 +165,7 @@ level: RMO
 > 
 > (b) the areas of the quadrilaterals $APOS$, $BQOP$, $CROQ$, $DSOR$ are all equal.
 
-![[src_rmo_2004__Q05.png]]
+![[src_rmo_2004__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -181,7 +185,7 @@ level: RMO
 >
 > (b) Le aree dei quadrilateri $APOS$, $BQOP$, $CROQ$, $DSOR$ sono tutte uguali.
 
-![[src_rmo_2004__Q05.png]]
+![[src_rmo_2004__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]

@@ -5,6 +5,9 @@ competition: Kangourou 2005 - Cadet (finale nazionale)
 family: kangourou
 year: '2005'
 level: kangourou
+description: >-
+  Kangourou 2005 - Cadet (finale nazionale): 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2005_cadet_finale"></div>
 
@@ -81,7 +84,7 @@ level: kangourou
 
 *Area rettangolo ombreggiato in triangolo rettangolo*
 
-![[src_kangourou_2005_cadet_finale__probC3.png]]
+![[src_kangourou_2005_cadet_finale__probc3.png]]
 
 ```tikz
 \begin{document}
@@ -113,7 +116,7 @@ level: kangourou
 
 *Area of the shaded rectangle in a right triangle*
 
-![[src_kangourou_2005_cadet_finale__probC3.png]]
+![[src_kangourou_2005_cadet_finale__probc3.png]]
 
 ```tikz
 \begin{document}
@@ -147,7 +150,7 @@ level: kangourou
 
 *Prossima eclissi di due pianeti in rotazione*
 
-![[src_kangourou_2005_cadet_finale__probC4.png]]
+![[src_kangourou_2005_cadet_finale__probc4.png]]
 
 > Kang è una stella immaginaria che possiede due pianeti: Enigma e Math. Essi si muovono in uno stesso piano, descrivendo ciascuno un'orbita circolare centrata in Kang con velocità angolare costante, ma diversa l'uno dall'altro. Infatti Enigma, il più lontano, ruota attorno a Kang in senso orario in 7 giorni, mentre Math impiega 5 giorni, ruotando in senso antiorario. In questo istante si può osservare un'eclissi di Enigma da parte di Math (osserva la figura). Tra quanto tempo si verificherà la prossima eclissi? (vedi figura)
 
@@ -164,7 +167,7 @@ level: kangourou
 
 *Next eclipse of two rotating planets*
 
-![[src_kangourou_2005_cadet_finale__probC4.png]]
+![[src_kangourou_2005_cadet_finale__probc4.png]]
 
 > Kang is an imaginary star that has two planets: Enigma and Math. They move in the same plane, each tracing a circular orbit centered on Kang with constant but different angular velocities. Indeed, Enigma, the farther one, orbits Kang clockwise in 7 days, while Math takes 5 days, orbiting counterclockwise. At this moment, an eclipse of Enigma by Math can be observed (see the figure). How much time will pass before the next eclipse occurs? (see the figure)
 

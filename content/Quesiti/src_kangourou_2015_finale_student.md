@@ -5,6 +5,9 @@ competition: Kangourou 2015 finale nazionale Student
 family: kangourou
 year: '2015'
 level: kangourou
+description: >-
+  Kangourou 2015 finale nazionale Student: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Combinatoria, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2015_finale_student"></div>
 
@@ -17,7 +20,7 @@ level: kangourou
 
 *misura angolo ABC*
 
-![[src_kangourou_2015_finale_student__probS1.png]]
+![[src_kangourou_2015_finale_student__probs1.png]]
 
 > La figura mostra due quadrati uguali che hanno in comune esattamente un vertice. È possibile precisare la misura dell'angolo $ABC$? (vedi figura)
 
@@ -34,7 +37,7 @@ level: kangourou
 
 *Measure angle ABC*
 
-![[src_kangourou_2015_finale_student__probS1.png]]
+![[src_kangourou_2015_finale_student__probs1.png]]
 
 > The figure shows two equal squares that share exactly one vertex. Is it possible to specify the measure of angle $ABC$? (see figure)
 

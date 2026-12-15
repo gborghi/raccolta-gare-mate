@@ -5,6 +5,10 @@ competition: Kangourou 2022 Junior finale individuale
 family: kangourou
 year: '2022'
 level: kangourou
+description: >-
+  Kangourou 2022 Junior finale individuale: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2022_junior_finale"></div>
 
@@ -47,7 +51,7 @@ level: kangourou
 
 *Raggio del cerchio interno alle tre circonferenze*
 
-![[src_kangourou_2022_junior_finale__probJ2.png]]
+![[src_kangourou_2022_junior_finale__probj2.png]]
 
 ```tikz
 \begin{document}
@@ -75,7 +79,7 @@ level: kangourou
 
 *What is the radius of this last circle?*
 
-![[src_kangourou_2022_junior_finale__probJ2.png]]
+![[src_kangourou_2022_junior_finale__probj2.png]]
 
 > In the picture you see three circles of radius $1$, each passing through the centre of the other two, and a smaller circle contained in each of the three and internally tangent to them. What is the radius of this last circle? (see the picture)
 
@@ -94,7 +98,7 @@ level: kangourou
 
 *Massimo numero di tessere 2x1 nella regione di 36 quadratini*
 
-![[src_kangourou_2022_junior_finale__probJ3.png]]
+![[src_kangourou_2022_junior_finale__probj3.png]]
 
 > In figura vedi una regione di piano ottenuta accostando $36$ quadratini tutti uguali fra loro, e una tessera ottenuta accostando due quadratini identici a quelli della regione (tessera $2 \times 1$). Quante tessere di questo tipo puoi disporre al massimo nella regione in modo che ognuna copra esattamente due quadratini della regione e non si sovrappongano (neppure parzialmente)? Puoi utilizzare la figura per indicare come disporre le tessere, ma ricorda che devi anche giustificare il motivo per il quale non ne puoi collocare un numero maggiore. (vedi figura)
 
@@ -111,7 +115,7 @@ level: kangourou
 
 *How many tiles of this kind can you place in the region at most?*
 
-![[src_kangourou_2022_junior_finale__probJ3.png]]
+![[src_kangourou_2022_junior_finale__probj3.png]]
 
 > In the picture you see a region of the plane obtained by placing $36$ little squares, all equal to one another, side by side, and a tile obtained by placing side by side two little squares identical to those of the region (a $2 \times 1$ tile). How many tiles of this kind can you place in the region at most so that each covers exactly two little squares of the region and they do not overlap (not even partly)? You may use the picture to show how to place the tiles, but remember that you must also justify why you cannot place a greater number. (see the picture)
 
@@ -165,7 +169,7 @@ level: kangourou
 
 *Lati rossi e verdi dell'ottagono hanno somma uguale*
 
-![[src_kangourou_2022_junior_finale__probJ5.png]]
+![[src_kangourou_2022_junior_finale__probj5.png]]
 
 > Due quadrati congruenti, uno con bordo rosso e l'altro con bordo verde, sono disposti nel piano in modo tale che la loro intersezione sia un ottagono (i centri dei due quadrati possono non coincidere). Dimostra che la somma delle lunghezze dei lati rossi dell'ottagono coincide con la somma delle lunghezze dei lati verdi.
 
@@ -181,7 +185,7 @@ level: kangourou
 
 *Prove that the sum of the lengths of the red sides of the octagon equals the sum of the lengths of the green sides.*
 
-![[src_kangourou_2022_junior_finale__probJ5.png]]
+![[src_kangourou_2022_junior_finale__probj5.png]]
 
 > Two congruent squares, one with a red border and the other with a green border, are placed in the plane so that their intersection is an octagon (the centres of the two squares need not coincide). Prove that the sum of the lengths of the red sides of the octagon equals the sum of the lengths of the green sides.
 

@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 1977-78 — Round 1
 family: bmo
 year: '1977'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 1977-78 — Round 1: 6 quesiti (BMO Round 1, Regno
+  Unito). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Geometria solida.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_1977-78_round1"></div>
 

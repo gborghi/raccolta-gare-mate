@@ -5,6 +5,10 @@ competition: International Zhautykov Olympiad 2022 — Day 2
 family: izho
 year: '2022'
 level: Giorno 2
+description: >-
+  International Zhautykov Olympiad 2022 — Day 2: 3 quesiti (Giorno 2,
+  Kazakistan). Argomenti principali: Algebra, Equazioni funzionali /
+  successioni, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_izho_2022_d2"></div>
 

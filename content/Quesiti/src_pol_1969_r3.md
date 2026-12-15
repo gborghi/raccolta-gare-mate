@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 1969 — Round 3
 family: pol
 year: '1969'
 level: Olimpiade Polacca Round 3
+description: >-
+  Olimpiade Matematica Polacca 1969 — Round 3: 6 quesiti (Olimpiade Polacca
+  Round 3, Polonia). Argomenti principali: Algebra, Aritmetica / Teoria dei
+  Numeri, Geometria solida.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_1969_r3"></div>
 

@@ -5,6 +5,9 @@ competition: XXI Olimpiade Italiana Cesenatico 2005
 family: archimede
 year: '2005'
 level: nazionale
+description: >-
+  XXI Olimpiade Italiana Cesenatico 2005: 6 quesiti (nazionale). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2005"></div>
 

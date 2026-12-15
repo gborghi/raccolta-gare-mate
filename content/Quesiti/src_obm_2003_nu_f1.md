@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2003 — Nível Universitário
 family: obm
 year: '2003'
 level: OBM Nível Universitário
+description: >-
+  Olimpíada Brasileira de Matemática 2003 — Nível Universitário — Fase 1: 6
+  quesiti (OBM Nível Universitário). Argomenti principali: Algebra, Aritmetica /
+  Teoria dei Numeri, Insiemi e funzioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2003_nu_f1"></div>
 
@@ -34,7 +38,7 @@ level: OBM Nível Universitário
 
 > Sia $X \subseteq \mathbb{R}^3$ il poliedro convesso i cui vertici sono tutti i punti $(x, y, z) \in \mathbb{Z}^3$ con $x^2 + y^2 + z^2 = 2$. Calcola il volume di $X$.
 
-![[src_obm_2003_nu_f1__Q01.png]]
+![[src_obm_2003_nu_f1__q01.png]]
 
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -51,7 +55,7 @@ level: OBM Nível Universitário
 
 > Let $X \subseteq \mathbb{R}^3$ be the convex polyhedron whose vertices are all points $(x, y, z) \in \mathbb{Z}^3$ with $x^2 + y^2 + z^2 = 2$. Calculate the volume of $X$.
 
-![[src_obm_2003_nu_f1__Q01.png]]
+![[src_obm_2003_nu_f1__q01.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_casework|Case analysis]], [[method_simmetria|Using symmetry]]

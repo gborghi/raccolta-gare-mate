@@ -5,6 +5,10 @@ competition: Giochi di Archimede 2024 - Gara Biennio (riserva)
 family: archimede
 year: '2024'
 level: biennio
+description: >-
+  Giochi di Archimede 2024 - Gara Biennio (riserva): 16 quesiti (biennio,
+  Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2024_biennio_rec"></div>
 

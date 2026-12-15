@@ -5,6 +5,10 @@ competition: Purple Comet! Math Meet 2026 — Middle School (gara a squadre)
 family: purple_comet
 year: '2026'
 level: Purple Comet Middle School
+description: >-
+  Purple Comet! Math Meet 2026 — Middle School (gara a squadre): 20 quesiti
+  (Purple Comet Middle School, Stati Uniti). Argomenti principali: Aritmetica /
+  Teoria dei Numeri, Algebra, Probabilita e statistica.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_purple_comet_2026_ms"></div>
 

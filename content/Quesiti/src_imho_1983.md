@@ -5,6 +5,10 @@ competition: IMO 1983 (XXIV International Mathematical Olympiad)
 family: imo
 year: '1983'
 level: IMO
+description: >-
+  IMO 1983 (XXIV International Mathematical Olympiad): 3 quesiti (Italia).
+  Argomenti principali: Combinatoria, Geometria piana, Aritmetica / Teoria dei
+  Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1983"></div>
 

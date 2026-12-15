@@ -5,6 +5,9 @@ competition: Kangourou 2004 Ecolier finale nazionale
 family: kangourou
 year: '2004'
 level: kangourou
+description: >-
+  Kangourou 2004 Ecolier finale nazionale: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2004_ecolier_finale"></div>
 
@@ -17,7 +20,7 @@ level: kangourou
 
 *Mossa vincente nel TRIS*
 
-![[src_kangourou_2004_ecolier_finale__probE1.png]]
+![[src_kangourou_2004_ecolier_finale__probe1.png]]
 
 ```tikz
 \begin{document}
@@ -53,7 +56,7 @@ level: kangourou
 
 *Where to place X so as to be sure of winning*
 
-![[src_kangourou_2004_ecolier_finale__probE1.png]]
+![[src_kangourou_2004_ecolier_finale__probe1.png]]
 
 ```tikz
 \begin{document}
@@ -123,7 +126,7 @@ level: kangourou
 
 *Quante tessere del domino 0-0..8-8*
 
-![[src_kangourou_2004_ecolier_finale__probE3.png]]
+![[src_kangourou_2004_ecolier_finale__probe3.png]]
 
 > Una variante del gioco del domino contiene tutte le tessere con le coppie di numeri tra doppio zero e doppio otto. Ogni coppia di numeri si trova esattamente una volta. Per esempio la tessera in figura è la $2 \times 4$ ma anche la $4 \times 2$. Quante tessere si hanno a disposizione per il gioco? (vedi figura)
 
@@ -140,7 +143,7 @@ level: kangourou
 
 *How many tiles one has for the game*
 
-![[src_kangourou_2004_ecolier_finale__probE3.png]]
+![[src_kangourou_2004_ecolier_finale__probe3.png]]
 
 > A variant of the game of dominoes contains all the tiles with the pairs of numbers from double zero to double eight. Each pair of numbers appears exactly once. For example the tile in the figure is the $2 \times 4$ but also the $4 \times 2$. How many tiles does one have available for the game? (see the figure)
 

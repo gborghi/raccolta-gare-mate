@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 1979-80 — Round 2
 family: bmo
 year: '1980'
 level: BMO Round 2
+description: >-
+  British Mathematical Olympiad 1979-80 — Round 2: 4 quesiti (1980, BMO Round 2,
+  Regno Unito). Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_1979-80_round2"></div>
 

@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2020 — Nível 2 — Fase x
 family: obm
 year: '2020'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2020 — Nível 2 — Fase x: 6 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2020_n2_fx"></div>
 

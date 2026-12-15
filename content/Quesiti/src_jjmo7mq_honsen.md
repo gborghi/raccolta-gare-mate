@@ -5,6 +5,10 @@ competition: Japan Junior Mathematical Olympiad 2009 — Honsen (Final)
 family: jjmo
 year: '2009'
 level: JJMO Honsen
+description: >-
+  Japan Junior Mathematical Olympiad 2009 — Honsen (Final): 5 quesiti (JJMO
+  Honsen, Giappone). Argomenti principali: Algebra, Disuguaglianze, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo7mq_honsen"></div>
 

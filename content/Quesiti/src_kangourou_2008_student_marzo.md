@@ -5,6 +5,9 @@ competition: Kangourou 2008 - Student (gara 28 marzo)
 family: kangourou
 year: '2008'
 level: kangourou
+description: >-
+  Kangourou 2008 - Student (gara 28 marzo): 30 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2008_student_marzo"></div>
 

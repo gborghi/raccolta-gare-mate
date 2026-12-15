@@ -5,6 +5,9 @@ competition: Indian National Mathematical Olympiad 2005
 family: inmo
 year: '2005'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 2005: 6 quesiti (INMO). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_2005"></div>
 
@@ -19,7 +22,7 @@ level: INMO
 
 > Let $M$ be the midpoint of side $BC$ of a triangle $ABC$. Let the median $AM$ intersect the incircle of $ABC$ at $K$ and $L$, $K$ being nearer to $A$ than $L$. If $AK = KL = LM$, prove that the sides of triangle $ABC$ are in the ratio $5 : 10 : 13$ in some order.
 
-![[src_inmo_2005__Q01.png]]
+![[src_inmo_2005__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]
@@ -35,7 +38,7 @@ level: INMO
 
 > Sia $M$ il punto medio del lato $BC$ di un triangolo $ABC$. Sia $AM$ la mediana che interseca l'incirconferenza di $ABC$ nei punti $K$ e $L$, con $K$ più vicino a $A$ di $L$. Se $AK = KL = LM$, dimostrare che i lati del triangolo $ABC$ sono in rapporto $5 : 10 : 13$ in qualche ordine.
 
-![[src_inmo_2005__Q01.png]]
+![[src_inmo_2005__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]

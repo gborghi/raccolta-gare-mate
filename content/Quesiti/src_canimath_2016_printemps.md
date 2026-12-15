@@ -5,6 +5,9 @@ competition: Coupe Animath Printemps 2016
 family: coupe_animath
 year: '2016'
 level: Coupe Animath Printemps
+description: >-
+  Coupe Animath Printemps 2016: 8 quesiti (Francia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_canimath_2016_printemps"></div>
 

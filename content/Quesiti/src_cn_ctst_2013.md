@@ -5,6 +5,9 @@ competition: China National Team Selection Test 2013
 family: ctst
 year: '2013'
 level: China National Team Selection Test
+description: >-
+  China National Team Selection Test 2013: 4 quesiti (Cina). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_ctst_2013"></div>
 

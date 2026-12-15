@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2011 — Nível 1 — Fase 2
 family: obm
 year: '2011'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2011 — Nível 1 — Fase 2: 9 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2011_n1_f2"></div>
 
@@ -33,7 +37,7 @@ level: OBM Nível 1
 
 > Nella figura, i vertici del rettangolo $PQRS$ giacciono sui lati del rettangolo $ABCD$. Dati $AP = 3$ cm, $AS = 4$ cm, $SC = 6$ cm e $CR = 8$ cm, qual è l'area del rettangolo $PQRS$, in cm$^2$?
 
-![[src_obm_2011_n1_f2__Q01.png]]
+![[src_obm_2011_n1_f2__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -49,7 +53,7 @@ level: OBM Nível 1
 
 > In the figure, the vertices of rectangle $PQRS$ lie on the sides of rectangle $ABCD$. Given $AP = 3$ cm, $AS = 4$ cm, $SC = 6$ cm, and $CR = 8$ cm, what is the area of rectangle $PQRS$, in cm$^2$?
 
-![[src_obm_2011_n1_f2__Q01.png]]
+![[src_obm_2011_n1_f2__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -456,7 +460,7 @@ level: OBM Nível 1
 >
 > b) Diamantino sostiene di poter ottenere $11$ quadrati sul proprio geoplano. Dimostra di poter ottenere la stessa quantità anche sulla griglia di chiodi $5 \times 5$ mostrata di seguito. Non dimenticare di segnare le frecce sul disegno.
 
-![[src_obm_2011_n1_f2__Q09.png]]
+![[src_obm_2011_n1_f2__q09.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]], [[method_invarianti|Invarianti]]
@@ -476,7 +480,7 @@ level: OBM Nível 1
 > 
 > b) Diamantino claims he can obtain $11$ squares on his own geoplane. Show that you can also obtain the same quantity on the $5 \times 5$ grid of nails shown below. Do not forget to mark the arrows on the drawing.
 
-![[src_obm_2011_n1_f2__Q09.png]]
+![[src_obm_2011_n1_f2__q09.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]], [[method_invarianti|Invarianti]]

@@ -5,6 +5,9 @@ competition: Kangourou 2021 Benjamin - finale
 family: kangourou
 year: '2021'
 level: kangourou
+description: >-
+  Kangourou 2021 Benjamin - finale: 6 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2021_benjamin_finale"></div>
 

@@ -5,6 +5,10 @@ competition: Kangourou 2006 - Cadet (finale nazionale)
 family: kangourou
 year: '2006'
 level: kangourou
+description: >-
+  Kangourou 2006 - Cadet (finale nazionale): 6 quesiti (kangourou, Italia).
+  Argomenti principali: Geometria piana, Aritmetica / Teoria dei Numeri,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2006_cadet_finale"></div>
 
@@ -17,7 +21,7 @@ level: kangourou
 
 *Frazione grigia tra cerchi concentrici*
 
-![[src_kangourou_2006_cadet_finale__probC1.png]]
+![[src_kangourou_2006_cadet_finale__probc1.png]]
 
 ```tikz
 \begin{document}
@@ -48,7 +52,7 @@ level: kangourou
 
 *Grey fraction between concentric circles*
 
-![[src_kangourou_2006_cadet_finale__probC1.png]]
+![[src_kangourou_2006_cadet_finale__probc1.png]]
 
 ```tikz
 \begin{document}
@@ -81,7 +85,7 @@ level: kangourou
 
 *Traiettoria del punto medio della sbarra che scivola*
 
-![[src_kangourou_2006_cadet_finale__probC2.png]]
+![[src_kangourou_2006_cadet_finale__probc2.png]]
 
 ```tikz
 \begin{document}
@@ -111,7 +115,7 @@ level: kangourou
 
 *Trajectory of the midpoint of the sliding bar*
 
-![[src_kangourou_2006_cadet_finale__probC2.png]]
+![[src_kangourou_2006_cadet_finale__probc2.png]]
 
 ```tikz
 \begin{document}
@@ -143,7 +147,7 @@ level: kangourou
 
 *Relazione area e perimetro del rettangolo con quadrato*
 
-![[src_kangourou_2006_cadet_finale__probC3.png]]
+![[src_kangourou_2006_cadet_finale__probc3.png]]
 
 ```tikz
 \begin{document}
@@ -170,7 +174,7 @@ level: kangourou
 
 *Relationship between the area and perimeter of a rectangle and a square*
 
-![[src_kangourou_2006_cadet_finale__probC3.png]]
+![[src_kangourou_2006_cadet_finale__probc3.png]]
 
 ```tikz
 \begin{document}
@@ -199,7 +203,7 @@ level: kangourou
 
 *Minimo numero di colori per gli spicchi del cerchio*
 
-![[src_kangourou_2006_cadet_finale__probC4.png]]
+![[src_kangourou_2006_cadet_finale__probc4.png]]
 
 > Un cerchio è stato diviso in un certo numero di spicchi (almeno 4), ad esempio come in figura. Sei stato incaricato di colorare l'interno di ogni spicchio in modo che tra due spicchi di ugual colore ce ne siano sempre almeno due di colore diverso, ma non conosci il numero degli spicchi del cerchio (quello in figura è solo un esempio!). Qual è il più piccolo numero di colori che ti garantirà di riuscirci, indipendentemente dal numero degli spicchi? (vedi figura)
 
@@ -216,7 +220,7 @@ level: kangourou
 
 *Minimum number of colors for the sectors of the circle*
 
-![[src_kangourou_2006_cadet_finale__probC4.png]]
+![[src_kangourou_2006_cadet_finale__probc4.png]]
 
 > A circle has been divided into a certain number of sectors (at least 4), for example as shown in the figure. You have been tasked with coloring the interior of each sector so that between two sectors of the same color there are always at least two sectors of a different color, but you do not know how many sectors the circle has (the one in the figure is just an example!). What is the smallest number of colors that will guarantee you can succeed, regardless of the number of sectors? (see figure)
 
@@ -235,7 +239,7 @@ level: kangourou
 
 *Risultato della somma ORE+ORE+ORE=VIVE*
 
-![[src_kangourou_2006_cadet_finale__probC5.png]]
+![[src_kangourou_2006_cadet_finale__probc5.png]]
 
 > Nell'operazione indicata, ogni lettera rappresenta una cifra: lettere uguali rappresentano cifre uguali e lettere diverse rappresentano cifre diverse; inoltre nessuna lettera rappresenta la cifra $0$. Quanto vale il risultato?
 > 
@@ -254,7 +258,7 @@ level: kangourou
 
 *Result of the sum HOURS+HOURS+HOURS=LIVE*
 
-![[src_kangourou_2006_cadet_finale__probC5.png]]
+![[src_kangourou_2006_cadet_finale__probc5.png]]
 
 > In the indicated operation, each letter represents a digit: identical letters represent identical digits, and different letters represent different digits; moreover, no letter represents the digit $0$. What is the value of the result?
 >

@@ -4,6 +4,9 @@ tipo: method
 concept_id: method_simmetria
 tags:
   - graph/method
+description: >-
+  Metodo: Sfruttamento della simmetria. 248 quesiti risolti con questo metodo.
+  Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/method_simmetria.webp" alt="" loading="lazy">
 

@@ -5,6 +5,9 @@ competition: Olimpíada Brasileira de Matemática 2017 — Nível 1 — Fase 2
 family: obm
 year: '2017'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2017 — Nível 1 — Fase 2: 6 quesiti (OBM
+  Nível 1). Argomenti principali: Algebra, Combinatoria, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2017_n1_f2"></div>
 

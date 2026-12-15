@@ -5,6 +5,10 @@ competition: Gara a Squadre Cesenatico 2011 - Finale Nazionale
 family: archimede
 year: '2011'
 level: nazionale
+description: >-
+  Gara a Squadre Cesenatico 2011 - Finale Nazionale: 24 quesiti (nazionale,
+  Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Probabilita e
+  statistica, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2011_finale"></div>
 

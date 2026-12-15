@@ -5,6 +5,10 @@ competition: Japan IMO Selection Camp 2019 — Selection Camp
 family: jcamp
 year: '2019'
 level: CAMP Selection Camp
+description: >-
+  Japan IMO Selection Camp 2019 — Selection Camp: 12 quesiti (CAMP Selection
+  Camp, Giappone). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_selection_camp_2019"></div>
 

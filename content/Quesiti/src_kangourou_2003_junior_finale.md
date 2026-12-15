@@ -5,6 +5,10 @@ competition: Kangourou 2003 Junior finale nazionale
 family: kangourou
 year: '2003'
 level: kangourou
+description: >-
+  Kangourou 2003 Junior finale nazionale: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana, Logica,
+  giochi, strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2003_junior_finale"></div>
 
@@ -99,7 +103,7 @@ level: kangourou
 
 *Area del max cerchio inscritto nel triangolo mistilineo*
 
-![[src_kangourou_2003_junior_finale__probJ3.png]]
+![[src_kangourou_2003_junior_finale__probj3.png]]
 
 ```tikz
 \begin{document}
@@ -132,7 +136,7 @@ level: kangourou
 
 *The area of the largest circle that can be inscribed in the triangle*
 
-![[src_kangourou_2003_junior_finale__probJ3.png]]
+![[src_kangourou_2003_junior_finale__probj3.png]]
 
 ```tikz
 \begin{document}

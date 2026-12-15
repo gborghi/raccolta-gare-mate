@@ -5,6 +5,10 @@ competition: Gara a Squadre Femminile 2025 - Qualificazione
 family: archimede
 year: '2025'
 level: squadre
+description: >-
+  Gara a Squadre Femminile 2025 - Qualificazione: 21 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_squadre_2025_femminile_qualif"></div>
 

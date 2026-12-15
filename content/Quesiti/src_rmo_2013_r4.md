@@ -5,6 +5,9 @@ competition: Regional Mathematical Olympiad 2013 — Region 4
 family: rmo
 year: '2013'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2013 — Region 4: 6 quesiti (RMO, India).
+  Argomenti principali: Geometria piana, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2013_r4"></div>
 

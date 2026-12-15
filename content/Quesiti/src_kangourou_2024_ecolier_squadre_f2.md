@@ -5,6 +5,9 @@ competition: Kangourou Squadre 2024 Ecolier Finale 2
 family: kangourou
 year: '2024'
 level: squadre
+description: >-
+  Kangourou Squadre 2024 Ecolier Finale 2: 12 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2024_ecolier_squadre_f2"></div>
 

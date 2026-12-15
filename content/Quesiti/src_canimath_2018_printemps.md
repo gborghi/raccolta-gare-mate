@@ -5,6 +5,9 @@ competition: Coupe Animath Printemps 2018
 family: coupe_animath
 year: '2018'
 level: Coupe Animath Printemps
+description: >-
+  Coupe Animath Printemps 2018: 8 quesiti (Francia). Argomenti principali:
+  Algebra, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_canimath_2018_printemps"></div>
 

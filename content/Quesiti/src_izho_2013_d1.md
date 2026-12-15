@@ -5,6 +5,10 @@ competition: International Zhautykov Olympiad 2013 — Day 1
 family: izho
 year: '2013'
 level: Giorno 1
+description: >-
+  International Zhautykov Olympiad 2013 — Day 1: 3 quesiti (Giorno 1,
+  Kazakistan). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Disuguaglianze, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_izho_2013_d1"></div>
 

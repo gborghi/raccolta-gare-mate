@@ -5,6 +5,9 @@ competition: Kangourou 2002 - Ecolier (21 marzo)
 family: kangourou
 year: '2002'
 level: kangourou
+description: >-
+  Kangourou 2002 - Ecolier (21 marzo): 24 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2002_ecolier"></div>
 

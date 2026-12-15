@@ -5,6 +5,9 @@ competition: Kangourou 2026 Junior finale
 family: kangourou
 year: '2026'
 level: kangourou
+description: >-
+  Kangourou 2026 Junior finale: 6 quesiti (kangourou, Italia). Argomenti
+  principali: Geometria piana, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2026_junior_finale"></div>
 

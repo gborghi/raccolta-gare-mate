@@ -5,6 +5,10 @@ competition: Giochi di Archimede 2020/2021 - Gara di riserva Biennio (BB01)
 family: archimede
 year: '2020'
 level: biennio
+description: >-
+  Giochi di Archimede 2020/2021 - Gara di riserva Biennio (BB01): 12 quesiti
+  (biennio, Italia). Argomenti principali: Combinatoria, Geometria piana,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2020_riserva_biennio"></div>
 

@@ -5,6 +5,9 @@ competition: Concours Général des Lycées 2024 — Matematica
 family: concours_generale
 year: '2024'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 2024 — Matematica: 3 quesiti (Francia). Argomenti
+  principali: Insiemi e funzioni, Algebra, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_2024"></div>
 

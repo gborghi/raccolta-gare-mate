@@ -4,6 +4,9 @@ tipo: topic
 concept_id: topic_algebra
 tags:
   - graph/topic
+description: >-
+  Argomento: Algebra. 1.504 quesiti classificati sotto questo argomento.
+  Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/topic_algebra.webp" alt="" loading="lazy">
 

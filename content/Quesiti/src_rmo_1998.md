@@ -5,6 +5,9 @@ competition: Regional Mathematical Olympiad 1998
 family: rmo
 year: '1998'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 1998: 6 quesiti (RMO, India). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_1998"></div>
 

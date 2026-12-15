@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2011 — Nível 1 — Fase 1
 family: obm
 year: '2011'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2011 — Nível 1 — Fase 1: 20 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2011_n1_f1"></div>
 
@@ -182,7 +186,7 @@ level: OBM Nível 1
 > - **(D)** nessun paio di prodotti ha mai avuto lo stesso prezzo
 > - **(E)** il prodotto con la variazione di prezzo più piccola è stato il fagiolo
 
-![[src_obm_2011_n1_f1__Q03.png]]
+![[src_obm_2011_n1_f1__q03.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -206,7 +210,7 @@ level: OBM Nível 1
 > - **(D)** no two products ever had the same price
 > - **(E)** the product with the smallest price variation was beans
 
-![[src_obm_2011_n1_f1__Q03.png]]
+![[src_obm_2011_n1_f1__q03.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -308,7 +312,7 @@ level: OBM Nível 1
 >
 > (A) 14 \quad (B) 16 \quad (C) 17 \quad (D) 18 \quad (E) 25
 
-![[src_obm_2011_n1_f1__Q05.png]]
+![[src_obm_2011_n1_f1__q05.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -328,7 +332,7 @@ level: OBM Nível 1
 > 
 > (A) 14 \quad (B) 16 \quad (C) 17 \quad (D) 18 \quad (E) 25
 
-![[src_obm_2011_n1_f1__Q05.png]]
+![[src_obm_2011_n1_f1__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]]
@@ -486,7 +490,7 @@ level: OBM Nível 1
 >
 > (A) 180 \quad (B) 240 \quad (C) 300 \quad (D) 360 \quad (E) 450
 
-![[src_obm_2011_n1_f1__Q08.png]]
+![[src_obm_2011_n1_f1__q08.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -506,7 +510,7 @@ level: OBM Nível 1
 > 
 > (A) 180 \quad (B) 240 \quad (C) 300 \quad (D) 360 \quad (E) 450
 
-![[src_obm_2011_n1_f1__Q08.png]]
+![[src_obm_2011_n1_f1__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_casework|Casework]]
@@ -721,7 +725,7 @@ level: OBM Nível 1
 >
 > (A) 12 cm \quad (B) 16 cm \quad (C) 18 cm \quad (D) 24 cm \quad (E) 36 cm
 
-![[src_obm_2011_n1_f1__Q12.png]]
+![[src_obm_2011_n1_f1__q12.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -741,7 +745,7 @@ level: OBM Nível 1
 > 
 > (A) 12 cm \quad (B) 16 cm \quad (C) 18 cm \quad (D) 24 cm \quad (E) 36 cm
 
-![[src_obm_2011_n1_f1__Q12.png]]
+![[src_obm_2011_n1_f1__q12.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -900,7 +904,7 @@ level: OBM Nível 1
 >
 > (A) 1:2 \quad (B) 1:1 \quad (C) 2:1 \quad (D) 1:3 \quad (E) 2:3
 
-![[src_obm_2011_n1_f1__Q15.png]]
+![[src_obm_2011_n1_f1__q15.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -920,7 +924,7 @@ level: OBM Nível 1
 > 
 > (A) 1:2 \quad (B) 1:1 \quad (C) 2:1 \quad (D) 1:3 \quad (E) 2:3
 
-![[src_obm_2011_n1_f1__Q15.png]]
+![[src_obm_2011_n1_f1__q15.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -1079,7 +1083,7 @@ level: OBM Nível 1
 >
 > (A) 6 \quad (B) 8 \quad (C) 9 \quad (D) 10 \quad (E) 12
 
-![[src_obm_2011_n1_f1__Q18.png]]
+![[src_obm_2011_n1_f1__q18.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1099,7 +1103,7 @@ level: OBM Nível 1
 > 
 > (A) 6 \quad (B) 8 \quad (C) 9 \quad (D) 10 \quad (E) 12
 
-![[src_obm_2011_n1_f1__Q18.png]]
+![[src_obm_2011_n1_f1__q18.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]]

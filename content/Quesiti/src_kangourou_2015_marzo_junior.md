@@ -5,6 +5,9 @@ competition: Kangourou 2015 gara 19 marzo Junior
 family: kangourou
 year: '2015'
 level: kangourou
+description: >-
+  Kangourou 2015 gara 19 marzo Junior: 30 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2015_marzo_junior"></div>
 

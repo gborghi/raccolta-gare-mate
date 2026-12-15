@@ -5,6 +5,9 @@ competition: China Mathematical Competition (Complementary Test) 2009
 family: cmc-complementary-test
 year: '2009'
 level: China Mathematical Competition (Complementary Test)
+description: >-
+  China Mathematical Competition (Complementary Test) 2009: 4 quesiti (Cina).
+  Argomenti principali: Combinatoria, Algebra, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmc-complementary-test_2009"></div>
 
@@ -23,7 +26,7 @@ level: China Mathematical Competition (Complementary Test)
 > 
 > (2) For an arbitrary point $Q$ ($Q \neq A, T, B$) on arc $\widehat{AB}$ (not containing $C$), denote the inner centers of $\triangle AQC$, $\triangle QCB$ by $I_1$, $I_2$ respectively. Prove that $Q$, $I_1$, $I_2$, $T$ are concyclic.
 
-![[src_cn_cmc-complementary-test_2009__Q01.png]]
+![[src_cn_cmc-complementary-test_2009__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -43,7 +46,7 @@ level: China Mathematical Competition (Complementary Test)
 >
 > (2) Per un punto arbitrario $Q$ ($Q \neq A, T, B$) sull'arco $\widehat{AB}$ (che non contiene $C$), si indichino con $I_1$, $I_2$ rispettivamente i centri interni di $\triangle AQC$, $\triangle QCB$. Dimostrare che $Q$, $I_1$, $I_2$, $T$ sono concyclici.
 
-![[src_cn_cmc-complementary-test_2009__Q01.png]]
+![[src_cn_cmc-complementary-test_2009__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]

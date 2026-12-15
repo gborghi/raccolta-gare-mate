@@ -5,6 +5,9 @@ competition: Kangourou Categoria Cadet 2024
 family: kangourou
 year: '2024'
 level: kangourou
+description: >-
+  Kangourou Categoria Cadet 2024: 30 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2024_cadet"></div>
 

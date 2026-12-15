@@ -5,6 +5,10 @@ competition: Kangourou 2009 - Cadet (gara 19 marzo)
 family: kangourou
 year: '2009'
 level: kangourou
+description: >-
+  Kangourou 2009 - Cadet (gara 19 marzo): 30 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2009_cadet_marzo"></div>
 

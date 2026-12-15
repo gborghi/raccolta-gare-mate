@@ -5,6 +5,9 @@ competition: Kangourou 2014 gara 20 marzo Student
 family: kangourou
 year: '2014'
 level: kangourou
+description: >-
+  Kangourou 2014 gara 20 marzo Student: 30 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2014_marzo_student"></div>
 

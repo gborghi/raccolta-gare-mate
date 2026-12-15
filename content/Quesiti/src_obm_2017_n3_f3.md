@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2017 — Nível 3 — Fase 3
 family: obm
 year: '2017'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2017 — Nível 3 — Fase 3: 6 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria
+  piana, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2017_n3_f3"></div>
 
@@ -210,7 +214,7 @@ level: OBM Nível 3
 >
 > Determinare il più piccolo $n$ ($n \ge 4$) tale che, dato un qualsiasi sottoinsieme di $n$ cifre comprese tra $1$ e $9$, sia possibile elaborare una password che includa esattamente quelle cifre in un certo ordine.
 
-![[src_obm_2017_n3_f3__Q04.png]]
+![[src_obm_2017_n3_f3__q04.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
@@ -238,7 +242,7 @@ level: OBM Nível 3
 > 
 > Determine the smallest $n$ ($n \ge 4$) such that, given any subset of $n$ digits from $1$ to $9$, it is possible to elaborate a password that involves exactly those digits in some order.
 
-![[src_obm_2017_n3_f3__Q04.png]]
+![[src_obm_2017_n3_f3__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_estremalita|Estremalità]]

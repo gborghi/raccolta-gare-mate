@@ -5,6 +5,10 @@ competition: Kangourou 2012 Finale Cadet (Mirabilandia)
 family: kangourou
 year: '2012'
 level: kangourou
+description: >-
+  Kangourou 2012 Finale Cadet (Mirabilandia): 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria solida,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2012_cadet_finale"></div>
 
@@ -112,7 +116,7 @@ level: kangourou
 
 *Si puo ottenere somma 2012 sulle facce esposte dei dadi*
 
-![[src_kangourou_2012_cadet_finale__probC4.png]]
+![[src_kangourou_2012_cadet_finale__probc4.png]]
 
 > Pietro vuole mettere in fila un certo numero di dadi tradizionali (la somma dei punti su facce opposte è sempre 7), come ti mostra la figura. Incolla due facce insieme solo se il numero di punti sulle due facce è uguale, e vuole ottenere una fila in modo che la somma dei punti su tutte le facce esposte sia 2012. Può riuscirci e, in caso affermativo, quanti dadi deve usare? (vedi figura)
 
@@ -129,7 +133,7 @@ level: kangourou
 
 *A sum of 2012 can be obtained on the exposed faces of the dice*
 
-![[src_kangourou_2012_cadet_finale__probC4.png]]
+![[src_kangourou_2012_cadet_finale__probc4.png]]
 
 > Pietro wants to line up a certain number of traditional dice (the sum of the dots on opposite faces is always 7), as shown in the figure. Glue two faces together only if the number of dots on the two faces is equal, and he wants to obtain a row such that the sum of the dots on all the exposed faces is 2012. Can he succeed, and if so, how many dice must he use? (see figure)
 
@@ -180,7 +184,7 @@ level: kangourou
 
 *Ogni poliedro ha due facce con stesso numero di spigoli*
 
-![[src_kangourou_2012_cadet_finale__probC6.png]]
+![[src_kangourou_2012_cadet_finale__probc6.png]]
 
 > Dimostra che ogni poliedro (solido la cui superficie è costituita da un numero finito di poligoni) ha almeno due facce che hanno lo stesso numero di spigoli. Esistono poliedri che non hanno (almeno) tre facce con lo stesso numero di spigoli?
 
@@ -197,7 +201,7 @@ level: kangourou
 
 *Every polyhedron has two faces with the same number of edges*
 
-![[src_kangourou_2012_cadet_finale__probC6.png]]
+![[src_kangourou_2012_cadet_finale__probc6.png]]
 
 > Prove that every polyhedron (a solid whose surface consists of a finite number of polygons) has at least two faces with the same number of edges. Are there polyhedra that do not have (at least) three faces with the same number of edges?
 

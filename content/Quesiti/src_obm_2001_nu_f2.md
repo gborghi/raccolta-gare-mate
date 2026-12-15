@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2001 — Nível Universitário
 family: obm
 year: '2001'
 level: OBM Nível Universitário
+description: >-
+  Olimpíada Brasileira de Matemática 2001 — Nível Universitário — Fase 2: 6
+  quesiti (OBM Nível Universitário). Argomenti principali: Geometria analitica,
+  Algebra, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2001_nu_f2"></div>
 
@@ -153,11 +157,11 @@ level: OBM Nível Universitário
 <div class="qlang-switch" data-default="pt"></div>
 
 
-*![[src_obm_2001_nu_f2__Q04.png]]*
+*![[src_obm_2001_nu_f2__q04.png]]*
 
 > Caminhando sobre os segmentos unitários da figura abaixo, determine quantos percursos distintos existem de $A$ até $B$ sem passar duas vezes por um mesmo ponto.
 >
-> ![[src_obm_2001_nu_f2__Q04.png]]
+> ![[src_obm_2001_nu_f2__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_grafi|Grafi]]
@@ -173,7 +177,7 @@ level: OBM Nível Universitário
 
 > Muovendoti lungo i segmenti unitari della figura sottostante, determina quante vie distinte esistono da $A$ a $B$ senza passare per alcun punto più di una volta.
 
-![[src_obm_2001_nu_f2__Q04.png]]
+![[src_obm_2001_nu_f2__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_grafi|Grafi]]
@@ -189,7 +193,7 @@ level: OBM Nível Universitário
 
 > Walking along the unit segments of the figure below, determine how many distinct paths from $A$ to $B$ exist without passing through any point more than once.
 
-![[src_obm_2001_nu_f2__Q04.png]]
+![[src_obm_2001_nu_f2__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_grafi|Grafi]]

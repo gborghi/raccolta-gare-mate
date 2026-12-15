@@ -5,6 +5,9 @@ competition: Archimede Gara di Febbraio 2016 - 2 livello
 family: archimede
 year: '2016'
 level: 2 livello
+description: >-
+  Archimede Gara di Febbraio 2016 - 2 livello: 17 quesiti (Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2016_febb_2livello"></div>
 

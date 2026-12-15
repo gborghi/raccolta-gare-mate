@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2009 — Nível 3 — Fase 1
 family: obm
 year: '2009'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2009 — Nível 3 — Fase 1: 25 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2009_n3_f1"></div>
 
@@ -176,7 +180,7 @@ level: OBM Nível 3
 
 > Nella figura, il quadrato $A'B'C'D'$ è stato ottenuto ruotando in senso orario il quadrato $ABCD$ di $25$° attorno al punto medio di $AB$. Qual è, in gradi, l'angolo acuto tra le rette $AC$ e $B'D'$? (A) $5$ (B) $25$ (C) $45$ (D) $65$ (E) $85$
 
-![[src_obm_2009_n3_f1__Q04.png]]
+![[src_obm_2009_n3_f1__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -192,7 +196,7 @@ level: OBM Nível 3
 
 > In the figure, the square $A'B'C'D'$ was obtained from a clockwise rotation of the square $ABCD$ by $25$ degrees about the midpoint of $AB$. What is the acute angle, in degrees, between the lines $AC$ and $B'D'$? (A) $5$ (B) $25$ (C) $45$ (D) $65$ (E) $85$
 
-![[src_obm_2009_n3_f1__Q04.png]]
+![[src_obm_2009_n3_f1__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -325,7 +329,7 @@ level: OBM Nível 3
 
 > Qual è il valore minimo di $n > 1$ per cui è possibile posizionare $n$ pezzi su una scacchiera di dimensioni $n \times n$ in modo che nessun due pezzi si trovino nella stessa riga, nella stessa colonna o sulla stessa diagonale? Le figure mostrano coppie di pezzi nella stessa riga, nella stessa colonna e sulla stessa diagonale, su diverse scacchiere. (A) $3$ (B) $4$ (C) $5$ (D) $6$ (E) $7$
 
-![[src_obm_2009_n3_f1__Q07.png]]
+![[src_obm_2009_n3_f1__q07.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
@@ -341,7 +345,7 @@ level: OBM Nível 3
 
 > What is the smallest value of $n > 1$ for which it is possible to place $n$ pieces on an $n \times n$ board so that no two pieces are in the same row, the same column, or the same diagonal? The figures show pairs of pieces in the same row, in the same column, and on the same diagonal, on several boards. (A) $3$ (B) $4$ (C) $5$ (D) $6$ (E) $7$
 
-![[src_obm_2009_n3_f1__Q07.png]]
+![[src_obm_2009_n3_f1__q07.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]
@@ -376,7 +380,7 @@ level: OBM Nível 3
 
 > Nella figura, $ABCD$ è un quadrato di lato $4$, $K$ appartiene al lato $AD$, $L$ appartiene al lato $AB$, $M$ appartiene al lato $BC$, e $KLM$ è un triangolo rettangolo isoscele con l'angolo retto in $L$. Allora l'area del quadrilatero $CDKM$ è uguale a: (A) $6$ (B) $8$ (C) $10$ (D) $12$ (E) $14$
 
-![[src_obm_2009_n3_f1__Q08.png]]
+![[src_obm_2009_n3_f1__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -392,7 +396,7 @@ level: OBM Nível 3
 
 > In the figure, $ABCD$ is a square of side $4$, $K$ belongs to side $AD$, $L$ belongs to side $AB$, $M$ belongs to side $BC$, and $KLM$ is an isosceles right triangle with the right angle at $L$. Then the area of the quadrilateral $CDKM$ is equal to: (A) $6$ (B) $8$ (C) $10$ (D) $12$ (E) $14$
 
-![[src_obm_2009_n3_f1__Q08.png]]
+![[src_obm_2009_n3_f1__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -427,7 +431,7 @@ level: OBM Nível 3
 
 > La figura accanto è la mappa di un quartiere: i punti $A$, $B$, $C$ e $D$ sono case, e i segmenti sono strade. Da quante case è possibile partire per percorrere un itinerario che attraversi ciascuna strada esattamente una volta? È consentito passare più di una volta per la stessa casa. (A) $0$ (B) $1$ (C) $2$ (D) $3$ (E) $4$
 
-![[src_obm_2009_n3_f1__Q09.png]]
+![[src_obm_2009_n3_f1__q09.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
@@ -443,7 +447,7 @@ level: OBM Nível 3
 
 > The figure beside is the map of a neighborhood: the points $A$, $B$, $C$ and $D$ are houses and the segments are streets. From how many houses is it possible to make a route that passes exactly once through each of the streets? It is allowed to pass more than once through the same house. (A) $0$ (B) $1$ (C) $2$ (D) $3$ (E) $4$
 
-![[src_obm_2009_n3_f1__Q09.png]]
+![[src_obm_2009_n3_f1__q09.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_grafi|Grafi]], [[method_casework|Casework]]
@@ -486,7 +490,7 @@ level: OBM Nível 3
 
 > L'orologio da parete indica inizialmente mezzogiorno. Le lancette delle ore e dei minuti formeranno un angolo di $145$° per la prima volta: (A) tra le 12:00 e le 12:10. (B) tra le 12:10 e le 12:15. (C) tra le 12:15 e le 12:20. (D) tra le 12:20 e le 12:25. (E) dopo le 12:25.
 
-![[src_obm_2009_n3_f1__Q10.png]]
+![[src_obm_2009_n3_f1__q10.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
@@ -502,7 +506,7 @@ level: OBM Nível 3
 
 > The wall clock initially indicates noon. The hour and minute hands will form an angle of $145$ degrees for the first time: (A) between 12h and 12h10min. (B) between 12h10min and 12h15min. (C) between 12h15min and 12h20min. (D) between 12h20min and 12h25min. (E) after 12h25min.
 
-![[src_obm_2009_n3_f1__Q10.png]]
+![[src_obm_2009_n3_f1__q10.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -735,7 +739,7 @@ level: OBM Nível 3
 
 > Nella figura, $CD = BC$, $\angle BAD = 72^\circ$, $AB$ è il diametro e $O$ è il centro del semicerchio. Determinare la misura dell'angolo $\angle DEC$. (A) $36^\circ$ (B) $42^\circ$ (C) $54^\circ$ (D) $63^\circ$ (E) $18^\circ$
 
-![[src_obm_2009_n3_f1__Q15.png]]
+![[src_obm_2009_n3_f1__q15.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -751,7 +755,7 @@ level: OBM Nível 3
 
 > In the figure, $CD = BC$, $\angle BAD = 72^\circ$, $AB$ is the diameter and $O$ is the center of the semicircle. Determine the measure of the angle $\angle DEC$. (A) $36^\circ$ (B) $42^\circ$ (C) $54^\circ$ (D) $63^\circ$ (E) $18^\circ$
 
-![[src_obm_2009_n3_f1__Q15.png]]
+![[src_obm_2009_n3_f1__q15.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -974,7 +978,7 @@ level: OBM Nível 3
 
 > I cerchi $C_1$ e $C_2$, di raggi rispettivamente $3$ e $4$, sono tangenti esternamente in $T$. Le tangenti comuni esterne toccano $C_1$ in $P$ e $Q$, e $C_2$ in $R$ e $S$. La tangente comune interna in $T$ interseca le tangenti esterne nei punti $M$ e $N$, come mostra la figura. Il rapporto tra le aree dei quadrilateri $MNPQ$ e $MNRS$ è (A) $\frac{1}{7}$ (B) $\frac{9}{16}$ (C) $\frac{3}{4}$ (D) $\frac{\sqrt{3}}{2}$ (E) $\frac{13}{15}$
 
-![[src_obm_2009_n3_f1__Q20.png]]
+![[src_obm_2009_n3_f1__q20.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -990,7 +994,7 @@ level: OBM Nível 3
 
 > The circles $C_1$ and $C_2$, of radii $3$ and $4$ respectively, are tangent externally at $T$. The common external tangents touch $C_1$ at $P$ and $Q$ and $C_2$ at $R$ and $S$. The common internal tangent at $T$ cuts the external tangents at the points $M$ and $N$, as the figure shows. The ratio between the areas of the quadrilaterals $MNPQ$ and $MNRS$ is (A) $\frac{1}{7}$ (B) $\frac{9}{16}$ (C) $\frac{3}{4}$ (D) $\frac{\sqrt{3}}{2}$ (E) $\frac{13}{15}$
 
-![[src_obm_2009_n3_f1__Q20.png]]
+![[src_obm_2009_n3_f1__q20.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -1114,7 +1118,7 @@ level: OBM Nível 3
 
 > Alcuni cubi sono stati impilati formando un blocco. Le figure accanto rappresentano la vista da sinistra e la vista frontale di questo blocco. Guardando il blocco dall'alto, quale delle figure sottostanti \textbf{non} si può vedere? (Ogni opzione mostra una configurazione contrassegnata dalle direzioni "sinistra" (esquerda) e "frontale" (frente).)
 
-![[src_obm_2009_n3_f1__Q23.png]]
+![[src_obm_2009_n3_f1__q23.png]]
 
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_logica|Logica]]
@@ -1130,7 +1134,7 @@ level: OBM Nível 3
 
 > Some cubes were stacked forming a block. The figures beside represent the view from the left and the view from the front of this block. Looking at the block from above, which of the figures below can \textbf{not} be seen? (Each option shows a configuration labeled with 'left' (esquerda) and 'front' (frente) directions.)
 
-![[src_obm_2009_n3_f1__Q23.png]]
+![[src_obm_2009_n3_f1__q23.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]]

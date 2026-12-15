@@ -5,6 +5,10 @@ competition: Archimede Gara Febbraio 2012 (8 feb) - 2 livello
 family: archimede
 year: '2012'
 level: 2 livello
+description: >-
+  Archimede Gara Febbraio 2012 (8 feb) - 2 livello: 17 quesiti (Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2012_febb_2livello"></div>
 

@@ -5,6 +5,10 @@ competition: Kangourou Squadre 2022 Kangourou Finale 1
 family: kangourou
 year: '2022'
 level: squadre
+description: >-
+  Kangourou Squadre 2022 Kangourou Finale 1: 15 quesiti (squadre, Italia).
+  Argomenti principali: Algebra, Geometria piana, Aritmetica / Teoria dei
+  Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2022_kangourou_squadre"></div>
 

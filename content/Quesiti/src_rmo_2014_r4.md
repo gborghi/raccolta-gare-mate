@@ -5,6 +5,10 @@ competition: Regional Mathematical Olympiad 2014 — Region 4
 family: rmo
 year: '2014'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2014 — Region 4: 6 quesiti (RMO, India).
+  Argomenti principali: Geometria piana, Aritmetica / Teoria dei Numeri,
+  Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2014_r4"></div>
 
@@ -113,7 +117,7 @@ level: RMO
 
 > What is the minimal area of a right-angled triangle whose inradius is $1$ unit?
 
-![[src_rmo_2014_r4__Q04.png]]
+![[src_rmo_2014_r4__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_disuguaglianze|Disuguaglianze]]
 **Metodo:** [[method_disuguaglianze|Disuguaglianze]], [[method_estremalita|Estremalità]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]
@@ -130,7 +134,7 @@ level: RMO
 
 > Qual è l'area minima di un triangolo rettangolo il cui raggio incircoscritto è $1$ unità?
 
-![[src_rmo_2014_r4__Q04.png]]
+![[src_rmo_2014_r4__q04.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_disuguaglianze|Disuguaglianze]]
@@ -150,7 +154,7 @@ level: RMO
 
 > Let $ABC$ be an acute-angled triangle and let $I$ be its incentre. Let the incircle of triangle $ABC$ touch $BC$ in $D$. The incircle of triangle $ABD$ touches $AB$ in $E$; the incircle of triangle $ACD$ touches $AC$ in $F$. Prove that $B, E, I, F$ are concyclic.
 
-![[src_rmo_2014_r4__Q05.png]]
+![[src_rmo_2014_r4__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]]
@@ -165,7 +169,7 @@ level: RMO
 
 > Sia $ABC$ un triangolo acutangolo e sia $I$ il suo incentro. Sia $D$ il punto di tangenza tra l'incirconferenza del triangolo $ABC$ e $BC$. L'incirconferenza del triangolo $ABD$ tocca $AB$ in $E$; l'incirconferenza del triangolo $ACD$ tocca $AC$ in $F$. Dimostrare che $B, E, I, F$ sono conciclici.
 
-![[src_rmo_2014_r4__Q05.png]]
+![[src_rmo_2014_r4__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]]
@@ -182,7 +186,7 @@ level: RMO
 
 > In the adjacent figure, can the numbers $1, 2, 3, 4, \cdots, 18$ be placed, one on each line segment, such that the sum of the numbers on the three line segments meeting at each point is divisible by $3$?
 
-![[src_rmo_2014_r4__Q06.png]]
+![[src_rmo_2014_r4__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_congruenze|Congruenze]], [[method_casework|Casework]], [[method_doppio_conteggio|Double counting]]
@@ -198,7 +202,7 @@ level: RMO
 
 > Nella figura adiacente, è possibile collocare i numeri $1, 2, 3, 4, \cdots, 18$, uno su ciascun segmento di retta, in modo che la somma dei numeri sui tre segmenti di retta che si incontrano in ciascun punto sia divisibile per $3$?
 
-![[src_rmo_2014_r4__Q06.png]]
+![[src_rmo_2014_r4__q06.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]

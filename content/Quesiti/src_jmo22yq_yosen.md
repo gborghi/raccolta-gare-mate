@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2012 — Yosen (Preliminary)
 family: jmo
 year: '2012'
 level: JMO Yosen
+description: >-
+  Japan Mathematical Olympiad 2012 — Yosen (Preliminary): 12 quesiti (JMO Yosen,
+  Giappone). Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo22yq_yosen"></div>
 
@@ -21,7 +25,7 @@ level: JMO Yosen
 > 
 > (Here, $XY$ denotes the length of segment $XY$.)
 
-![[src_jmo22yq_yosen__Q01.png]]
+![[src_jmo22yq_yosen__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -40,7 +44,7 @@ level: JMO Yosen
 >
 > (Qui $XY$ indica la lunghezza del segmento $XY$.)
 
-![[src_jmo22yq_yosen__Q01.png]]
+![[src_jmo22yq_yosen__q01.png]]
 
 **Argomento:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]]
@@ -59,7 +63,7 @@ level: JMO Yosen
 
 > Points $A$, $B$, $C$, $D$ lie on a circle in this order. The angle between the tangent to the circle at $B$ and chord $AB$ is $30^\circ$, and the angle between the tangent at $C$ and chord $CD$ is $10^\circ$. Lines $AB$ and $DC$ are parallel, and $B$ and $C$ lie on opposite sides of the centre with respect to the chord $AD$. Find $\angle BDC$.
 
-![[src_jmo22yq_yosen__Q02.png]]
+![[src_jmo22yq_yosen__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -76,7 +80,7 @@ level: JMO Yosen
 
 > I punti $A$, $B$, $C$, $D$ stanno su una circonferenza, in quest'ordine. L'angolo fra la tangente alla circonferenza in $B$ e la corda $AB$ è $30^\circ$, e l'angolo fra la tangente in $C$ e la corda $CD$ è $10^\circ$. Le rette $AB$ e $DC$ sono parallele, e $B$ e $C$ stanno da parti opposte rispetto al centro, rispetto alla corda $AD$. Trovare $\angle BDC$.
 
-![[src_jmo22yq_yosen__Q02.png]]
+![[src_jmo22yq_yosen__q02.png]]
 
 **Argomento:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Tecniche trigonometriche]]
@@ -422,7 +426,7 @@ level: JMO Yosen
 > 
 > (Here, $XY$ denotes the length of segment $XY$.)
 
-![[src_jmo22yq_yosen__Q12.png]]
+![[src_jmo22yq_yosen__q12.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -445,7 +449,7 @@ level: JMO Yosen
 >
 > (Qui $XY$ indica la lunghezza del segmento $XY$.)
 
-![[src_jmo22yq_yosen__Q12.png]]
+![[src_jmo22yq_yosen__q12.png]]
 
 **Argomento:** [[topic_geometria_solida|Geometria solida]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]], [[method_simmetria|Sfruttamento della simmetria]]

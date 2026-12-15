@@ -5,6 +5,9 @@ competition: Regional Mathematical Olympiad 1992
 family: rmo
 year: '1992'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 1992: 9 quesiti (RMO, India). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Trigonometria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_1992"></div>
 

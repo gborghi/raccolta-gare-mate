@@ -5,6 +5,10 @@ competition: Kangourou 2018 Gioco Koala (Marzo)
 family: kangourou
 year: '2018'
 level: kangourou
+description: >-
+  Kangourou 2018 Gioco Koala (Marzo): 24 quesiti (kangourou, Italia). Argomenti
+  principali: Logica, giochi, strategie, Aritmetica / Teoria dei Numeri,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2018_koala_marzo"></div>
 

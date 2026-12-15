@@ -5,6 +5,10 @@ competition: Olimpiade Italiana (Cesenatico) 2024 - testi e soluzioni
 family: archimede
 year: '2024'
 level: nazionale
+description: >-
+  Olimpiade Italiana (Cesenatico) 2024 - testi e soluzioni: 6 quesiti
+  (nazionale). Argomenti principali: Geometria piana, Aritmetica / Teoria dei
+  Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2024"></div>
 

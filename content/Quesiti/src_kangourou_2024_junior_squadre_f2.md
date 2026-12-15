@@ -5,6 +5,10 @@ competition: Kangourou Squadre 2024 Junior Finale 2
 family: kangourou
 year: '2024'
 level: squadre
+description: >-
+  Kangourou Squadre 2024 Junior Finale 2: 15 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2024_junior_squadre_f2"></div>
 

@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 2021 — Round 2
 family: bmo
 year: '2021'
 level: BMO Round 2
+description: >-
+  British Mathematical Olympiad 2021 — Round 2: 4 quesiti (BMO Round 2, Regno
+  Unito). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo2_2021"></div>
 

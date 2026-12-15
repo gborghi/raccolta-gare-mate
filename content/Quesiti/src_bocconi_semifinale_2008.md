@@ -5,6 +5,10 @@ competition: Semifinale Campionati Internazionali di Giochi Matematici 2008
 family: bocconi
 year: '2008'
 level: Semifinale Campionati Internazionali di Giochi Matematici
+description: >-
+  Semifinale Campionati Internazionali di Giochi Matematici 2008: 16 quesiti
+  (Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Logica, giochi, strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_semifinale_2008"></div>
 
@@ -19,7 +23,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > Quanti quadrati si possono contare nel disegno?
 
-![[src_bocconi_semifinale_2008__Q01.png]]
+![[src_bocconi_semifinale_2008__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -35,7 +39,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 *Squares that can be counted in a grid drawing*
 > How many squares can be counted in the drawing?
 
-![[src_bocconi_semifinale_2008__Q01.png]]
+![[src_bocconi_semifinale_2008__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_conteggio|Combinatorial counting]], [[method_casework|Case analysis]]
@@ -148,7 +152,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > Guardate che strano pesce ha trovato Desiderio tra i suoi vecchi giocattoli! Sulle squame, sono riportate le cifre da 1 a 7. Desiderio nota che, quelle figure che sono direttamente collegate da una linea (retta o curva), non sono mai consecutive (come, per esempio, 1 e 2 o 5 e 4). Mettete le cifre da $1$ a $5$.
 
-![[src_bocconi_semifinale_2008__Q05.png]]
+![[src_bocconi_semifinale_2008__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_grafi|Grafi]]
@@ -165,7 +169,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > Look at the strange fish Desiderio found among his old toys! The numbers from 1 to 7 are marked on the scales. Desiderio notices that the figures directly connected by a line (straight or curved) are never consecutive (such as 1 and 2 or 5 and 4, for example). Place the numbers from $1$ to $5$.
 
-![[src_bocconi_semifinale_2008__Q05.png]]
+![[src_bocconi_semifinale_2008__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_logica|Logic, games, strategies]]
 **Metodo:** [[method_casework|Case analysis]], [[method_grafi|Graph theory]]
@@ -183,7 +187,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > Questo grande cubo è formato da $4 \times 4 \times 4$ cubetti incollati tra di loro. Partendo dalle tre facce visibili, abbiamo attraversato il cubo da una parte all'altra, levando delle file intere di cubetti (nella direzione indicata dalle frecce). Se questo cubo bucato pesa $10$ grammi, qual è il peso del "cubo bucato" (cioè dei cubetti rimasti)?
 
-![[src_bocconi_semifinale_2008__Q06.png]]
+![[src_bocconi_semifinale_2008__q06.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]], [[method_inclusione_esclusione|Inclusione-esclusione]]
@@ -200,7 +204,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > This large cube is made up of $4 \times 4 \times 4$ small cubes glued together. Starting from the three visible faces, we went through the cube from one side to the other, removing entire rows of small cubes (in the direction indicated by the arrows). If this hollowed-out cube weighs $10$ grams, what is the weight of the "hollowed-out cube" (that is, of the small cubes that remain)?
 
-![[src_bocconi_semifinale_2008__Q06.png]]
+![[src_bocconi_semifinale_2008__q06.png]]
 
 
 **Topic:** [[topic_geometria_solida|Solid geometry]], [[topic_aritmetica|Arithmetic / Number theory]]
@@ -406,7 +410,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > Una formica si sposta su questo schema a maglie quadrate per andare dal punto $D$ al punto $A$, seguendo il percorso più breve. Deve però evitare ad ogni costo la trappola rappresentata, in nero, in figura. In quanti modi diversi può effettuare questo spostamento? Nota: la formica si sposta unicamente sui segmenti (trattini) orizzontali e verticali.
 
-![[src_bocconi_semifinale_2008__Q13.png]]
+![[src_bocconi_semifinale_2008__q13.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_inclusione_esclusione|Inclusione-esclusione]], [[method_casework|Casework]]
@@ -423,7 +427,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > An ant moves across this square-grid diagram to go from point $D$ to point $A$, following the shortest path. However, it must at all costs avoid the trap shown in black in the figure. In how many different ways can it make this move? Note: the ant moves only along the horizontal and vertical line segments (dashes).
 
-![[src_bocconi_semifinale_2008__Q13.png]]
+![[src_bocconi_semifinale_2008__q13.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_conteggio|Combinatorial counting]], [[method_inclusione_esclusione|Inclusion–exclusion]], [[method_casework|Case analysis]]
@@ -505,7 +509,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > Abbiamo a disposizione delle piastrelle rettangolari la cui larghezza e lunghezza misurano, rispettivamente, $7$ e $10$ centimetri. La figura illustra come la più piccola superficie quadrata che può contenere tre piastrelle può contenere anche una in più. Qual è il minimo numero dispari (maggiore di 1) tale che la più piccola superficie quadrata che può contenere questo numero di piastrelle non possa contenerne anche una in più?
 
-![[src_bocconi_semifinale_2008__Q16.png]]
+![[src_bocconi_semifinale_2008__q16.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -522,7 +526,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > We have rectangular tiles whose width and length measure $7$ and $10$ centimeters, respectively. The figure illustrates how the smallest square region that can contain three tiles can also contain one more tile. What is the smallest odd number greater than 1 such that the smallest square region that can contain this number of tiles cannot also contain one more tile?
 
-![[src_bocconi_semifinale_2008__Q16.png]]
+![[src_bocconi_semifinale_2008__q16.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_estremalita|Extremal principle]], [[method_casework|Case analysis]], [[method_conteggio|Combinatorial counting]]

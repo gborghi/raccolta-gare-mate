@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 1976 — Round 3
 family: pol
 year: '1976'
 level: Olimpiade Polacca Round 3
+description: >-
+  Olimpiade Matematica Polacca 1976 — Round 3: 6 quesiti (Olimpiade Polacca
+  Round 3, Polonia). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Algebra, Equazioni funzionali / successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_1976_r3"></div>
 

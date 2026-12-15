@@ -5,6 +5,9 @@ competition: China National Team Selection Test 2022
 family: ctst
 year: '2022'
 level: China National Team Selection Test
+description: >-
+  China National Team Selection Test 2022: 24 quesiti (Cina). Argomenti
+  principali: Combinatoria, Aritmetica / Teoria dei Numeri, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_ctst_2022"></div>
 
@@ -19,7 +22,7 @@ level: China National Team Selection Test
 
 > As illustrated in Fig. 1.1, $ABCDEF$ is a cyclic hexagon. The extensions of $AB$ and $DC$ meet at $G$; the extensions of $AF$ and $BE$ meet at $H$. Let $M$ and $N$ be the circumcenters of $\triangle BCG$ and $\triangle EFH$, respectively. Prove that the lines $BE$, $CF$, and $MN$ are concurrent.
 
-![[src_cn_ctst_2022__Q01.png]]
+![[src_cn_ctst_2022__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -35,7 +38,7 @@ level: China National Team Selection Test
 
 > Come illustrato nella Fig. 1.1, $ABCDEF$ è un esagono ciclico. Le prolungazioni di $AB$ e $DC$ si incontrano in $G$; le prolungazioni di $AF$ e $BE$ si incontrano in $H$. Siano $M$ e $N$ i circocentri di $\triangle BCG$ e $\triangle EFH$, rispettivamente. Dimostrare che le rette $BE$, $CF$ e $MN$ sono concorrenti.
 
-![[src_cn_ctst_2022__Q01.png]]
+![[src_cn_ctst_2022__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -116,7 +119,7 @@ level: China National Team Selection Test
 
 > As shown in Fig. 4.1, in the acute $\triangle ABC$ with $\angle A \ge 2\angle B$, let $I$ be the incentre of $\triangle ABC$, and let $K$ be the symmetric point of $I$ about $BC$. The extensions of $BA$ and $CK$ meet at $D$. The line through $B$ parallel to $CI$ meets $AC$ at $E$, and meets the circumcircle of $\triangle ABC$ again at $F$. Prove that $FK = AF = AD$.
 
-![[src_cn_ctst_2022__Q04.png]]
+![[src_cn_ctst_2022__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]
@@ -132,7 +135,7 @@ level: China National Team Selection Test
 
 > Come mostrato nella Fig. 4.1, in un $\triangle ABC$ acuto con $\angle A \ge 2\angle B$, sia $I$ l'incentro di $\triangle ABC$, e sia $K$ il punto simmetrico di $I$ rispetto a $BC$. Le estensioni di $BA$ e $CK$ si incontrano in $D$. La retta passante per $B$ e parallela a $CI$ incontra $AC$ in $E$, e incontra nuovamente la circonferenza circoscritta a $\triangle ABC$ in $F$. Dimostrare che $FK = AF = AD$.
 
-![[src_cn_ctst_2022__Q04.png]]
+![[src_cn_ctst_2022__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]
@@ -419,7 +422,7 @@ level: China National Team Selection Test
 
 > Given that circle $\Gamma_2$ is inside circle $\Gamma_1$ on the plane. Prove that there exists a point $P$ on the plane with the following property: if $\ell$ is any line not passing through $P$ that intersects both $\Gamma_1$ and $\Gamma_2$ at distinct points, with $\Gamma_1$ cut at $A$ and $B$ and $\Gamma_2$ cut at $C$ and $D$ (so that $A$, $C$, $D$, $B$ are in this order on $\ell$), then $\angle CPD \ge \angle APB$.
 
-![[src_cn_ctst_2022__Q13.png]]
+![[src_cn_ctst_2022__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]], [[method_estremalita|Estremalità]]
@@ -435,7 +438,7 @@ level: China National Team Selection Test
 
 > Dato che il cerchio $\Gamma_2$ è contenuto nel cerchio $\Gamma_1$ nel piano, dimostrare che esiste un punto $P$ nel piano con la seguente proprietà: se $\ell$ è una qualsiasi retta che non passa per $P$ e interseca sia $\Gamma_1$ sia $\Gamma_2$ in punti distinti, con $\Gamma_1$ tagliato in $A$ e $B$ e $\Gamma_2$ tagliati in $C$ e $D$ (cosicché $A$, $C$, $D$, $B$ siano in quest'ordine su $\ell$), allora $\angle CPD \ge \angle APB$.
 
-![[src_cn_ctst_2022__Q13.png]]
+![[src_cn_ctst_2022__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]], [[method_estremalita|Estremalità]]
@@ -651,7 +654,7 @@ level: China National Team Selection Test
 
 > As shown in Fig. 2.1, in the convex quadrilateral $ABCD$, let $I$ and $J$ be the incentres of $\triangle ABC$ and $\triangle ACD$, respectively. It is known that $IJ$, $AC$, and $BD$ are concurrent at a point $P$. The line through $P$ perpendicular to $BD$ meets the exterior angle bisectors of $\angle BAD$ and $\angle BCD$ at $E$ and $F$, respectively. Prove that $PE = PF$.
 
-![[src_cn_ctst_2022__Q20.png]]
+![[src_cn_ctst_2022__q20.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]
@@ -667,7 +670,7 @@ level: China National Team Selection Test
 
 > Come mostrato nella Fig. 2.1, nel quadrilatero convesso $ABCD$, siano $I$ e $J$ gli incentri di $\triangle ABC$ e $\triangle ACD$, rispettivamente. È noto che $IJ$, $AC$ e $BD$ sono concorrenti in un punto $P$. La retta passante per $P$ e perpendicolare a $BD$ incontra le bisettrici degli angoli esterni di $\angle BAD$ e $\angle BCD$ rispettivamente nei punti $E$ e $F$. Dimostrare che $PE = PF$.
 
-![[src_cn_ctst_2022__Q20.png]]
+![[src_cn_ctst_2022__q20.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]

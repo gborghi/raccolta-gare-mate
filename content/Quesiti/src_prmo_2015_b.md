@@ -5,6 +5,9 @@ competition: Pre-Regional Mathematical Olympiad (PRMO) 2015 — Set B
 family: prmo
 year: '2015'
 level: PRMO
+description: >-
+  Pre-Regional Mathematical Olympiad (PRMO) 2015 — Set B: 20 quesiti (India).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_prmo_2015_b"></div>
 
@@ -250,7 +253,7 @@ level: PRMO
 
 > The figure below shows a broken piece of a circular plate made of glass. $C$ is the midpoint of $AB$, and $D$ is the midpoint of arc $AB$. Given that $AB = 24$ cm and $CD = 6$ cm, what is the radius of the plate in centimetres? (The figure is not drawn to scale.)
 
-![[src_prmo_2015_b__Q08.png]]
+![[src_prmo_2015_b__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -267,7 +270,7 @@ level: PRMO
 
 > La figura qui sotto mostra un pezzo rotto di un piatto circolare di vetro. $C$ è il punto medio di $AB$, e $D$ è il punto medio dell'arco $AB$. Sapendo che $AB = 24$ cm e $CD = 6$ cm, qual è il raggio del piatto in centimetri? La figura non è in scala.
 
-![[src_prmo_2015_b__Q08.png]]
+![[src_prmo_2015_b__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]

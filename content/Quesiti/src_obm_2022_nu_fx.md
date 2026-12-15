@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2022 — Nível Universitário
 family: obm
 year: '2022'
 level: OBM Nível Universitário
+description: >-
+  Olimpíada Brasileira de Matemática 2022 — Nível Universitário — Fase x: 6
+  quesiti (OBM Nível Universitário). Argomenti principali: Algebra, Aritmetica /
+  Teoria dei Numeri, Equazioni funzionali / successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2022_nu_fx"></div>
 

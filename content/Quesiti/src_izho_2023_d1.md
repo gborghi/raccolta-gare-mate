@@ -5,6 +5,10 @@ competition: International Zhautykov Olympiad 2023 — Day 1
 family: izho
 year: '2023'
 level: Giorno 1
+description: >-
+  International Zhautykov Olympiad 2023 — Day 1: 3 quesiti (Giorno 1,
+  Kazakistan). Argomenti principali: Combinatoria, Aritmetica / Teoria dei
+  Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_izho_2023_d1"></div>
 

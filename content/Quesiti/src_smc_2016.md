@@ -5,6 +5,9 @@ competition: Senior Mathematical Challenge 2016
 family: smc
 year: '2016'
 level: Senior Mathematical Challenge
+description: >-
+  Senior Mathematical Challenge 2016: 25 quesiti (Regno Unito). Argomenti
+  principali: Geometria piana, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_smc_2016"></div>
 
@@ -111,7 +114,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $20 - 2\pi$
 > - **(E)** 20
 
-![[src_smc_2016__Q03.png]]
+![[src_smc_2016__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_modellizzazione|Modellizzazione]]
@@ -133,7 +136,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $20 - 2\pi$
 > - **(E)** 20
 
-![[src_smc_2016__Q03.png]]
+![[src_smc_2016__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_modellizzazione|Modellizzazione]]
@@ -200,7 +203,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 5
 > - **(E)** 6
 
-![[src_smc_2016__Q05.png]]
+![[src_smc_2016__q05.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]]
@@ -223,7 +226,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 5
 > - **(E)** 6
 
-![[src_smc_2016__Q05.png]]
+![[src_smc_2016__q05.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
@@ -248,7 +251,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $5\tfrac{5}{8}$
 > - **(E)** $5\tfrac{1}{2}$
 
-![[src_smc_2016__Q06.png]]
+![[src_smc_2016__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -270,7 +273,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $5\tfrac{5}{8}$
 > - **(E)** $5\tfrac{1}{2}$
 
-![[src_smc_2016__Q06.png]]
+![[src_smc_2016__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -337,7 +340,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 840
 > - **(E)** 5040
 
-![[src_smc_2016__Q08.png]]
+![[src_smc_2016__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -360,7 +363,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 840
 > - **(E)** 5040
 
-![[src_smc_2016__Q08.png]]
+![[src_smc_2016__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -384,7 +387,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 4
 > - **(E)** 5
 
-![[src_smc_2016__Q09.png]]
+![[src_smc_2016__q09.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_casework|Casework]]
@@ -407,7 +410,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 4
 > - **(E)** 5
 
-![[src_smc_2016__Q09.png]]
+![[src_smc_2016__q09.png]]
 
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_algebra|Algebra]]
@@ -432,7 +435,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 48
 > - **(E)** 140
 
-![[src_smc_2016__Q10.png]]
+![[src_smc_2016__q10.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_casework|Casework]]
@@ -455,7 +458,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 48
 > - **(E)** 140
 
-![[src_smc_2016__Q10.png]]
+![[src_smc_2016__q10.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_casework|Casework]]
@@ -566,7 +569,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $7.5\pi$
 > - **(E)** $8\pi$
 
-![[src_smc_2016__Q13.png]]
+![[src_smc_2016__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -588,7 +591,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $7.5\pi$
 > - **(E)** $8\pi$
 
-![[src_smc_2016__Q13.png]]
+![[src_smc_2016__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -655,7 +658,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 225
 > - **(E)** 270
 
-![[src_smc_2016__Q15.png]]
+![[src_smc_2016__q15.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Lettura attenta]]
@@ -677,7 +680,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 225
 > - **(E)** 270
 
-![[src_smc_2016__Q15.png]]
+![[src_smc_2016__q15.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Lettura attenta]]
@@ -787,7 +790,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $\sqrt{\pi}$
 > - **(E)** 2
 
-![[src_smc_2016__Q18.png]]
+![[src_smc_2016__q18.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -810,7 +813,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $\sqrt{\pi}$
 > - **(E)** 2
 
-![[src_smc_2016__Q18.png]]
+![[src_smc_2016__q18.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -879,7 +882,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $9\text{ cm}^2$
 > - **(E)** $10\text{ cm}^2$
 
-![[src_smc_2016__Q20.png]]
+![[src_smc_2016__q20.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -902,7 +905,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $9\text{ cm}^2$
 > - **(E)** $10\text{ cm}^2$
 
-![[src_smc_2016__Q20.png]]
+![[src_smc_2016__q20.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -927,7 +930,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $\dfrac{1}{\cos 18^\circ}$
 > - **(E)** $\dfrac{1}{5}$
 
-![[src_smc_2016__Q21.png]]
+![[src_smc_2016__q21.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -950,7 +953,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $\dfrac{1}{\cos 18^\circ}$
 > - **(E)** $\dfrac{1}{5}$
 
-![[src_smc_2016__Q21.png]]
+![[src_smc_2016__q21.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -1062,7 +1065,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $7:6$
 > - **(E)** $9:8$
 
-![[src_smc_2016__Q24.png]]
+![[src_smc_2016__q24.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate method]]
@@ -1085,7 +1088,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $7:6$
 > - **(E)** $9:8$
 
-![[src_smc_2016__Q24.png]]
+![[src_smc_2016__q24.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]

@@ -5,6 +5,10 @@ competition: Giochi di Archimede 2002 - Triennio
 family: archimede
 year: '2002'
 level: triennio
+description: >-
+  Giochi di Archimede 2002 - Triennio: 17 quesiti (triennio, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Logica, giochi,
+  strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2002_triennio"></div>
 

@@ -5,6 +5,9 @@ competition: IMO 1970 (Twelfth International Olympiad)
 family: imo
 year: '1970'
 level: IMO
+description: >-
+  IMO 1970 (Twelfth International Olympiad): 6 quesiti (Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Disuguaglianze, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_1970_all"></div>
 

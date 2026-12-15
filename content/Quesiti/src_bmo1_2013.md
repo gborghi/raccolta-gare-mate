@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 2013 — Round 1
 family: bmo
 year: '2013'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 2013 — Round 1: 6 quesiti (BMO Round 1, Regno
+  Unito). Argomenti principali: Geometria piana, Algebra, Aritmetica / Teoria
+  dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo1_2013"></div>
 

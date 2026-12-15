@@ -5,6 +5,9 @@ competition: Indian National Mathematical Olympiad 2023
 family: inmo
 year: '2023'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 2023: 6 quesiti (INMO). Argomenti
+  principali: Combinatoria, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_2023"></div>
 

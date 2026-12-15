@@ -4,6 +4,9 @@ tipo: topic
 concept_id: topic_disuguaglianze
 tags:
   - graph/topic
+description: >-
+  Argomento: Disuguaglianze. 130 quesiti classificati sotto questo argomento.
+  Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/topic_disuguaglianze.webp" alt="" loading="lazy">
 

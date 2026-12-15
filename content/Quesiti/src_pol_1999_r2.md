@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 1999 — Round 2
 family: pol
 year: '1999'
 level: Olimpiade Polacca Round 2
+description: >-
+  Olimpiade Matematica Polacca 1999 — Round 2: 6 quesiti (Olimpiade Polacca
+  Round 2, Polonia). Argomenti principali: Combinatoria, Geometria piana,
+  Insiemi e funzioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_1999_r2"></div>
 

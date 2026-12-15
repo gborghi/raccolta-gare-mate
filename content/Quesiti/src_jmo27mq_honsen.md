@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2017 — Honsen (Final)
 family: jmo
 year: '2017'
 level: JMO Honsen
+description: >-
+  Japan Mathematical Olympiad 2017 — Honsen (Final): 5 quesiti (JMO Honsen,
+  Giappone). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo27mq_honsen"></div>
 

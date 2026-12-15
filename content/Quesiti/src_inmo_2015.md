@@ -5,6 +5,9 @@ competition: Indian National Mathematical Olympiad 2015
 family: inmo
 year: '2015'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 2015: 6 quesiti (INMO). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_2015"></div>
 

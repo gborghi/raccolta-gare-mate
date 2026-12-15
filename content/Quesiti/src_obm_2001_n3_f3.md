@@ -5,6 +5,9 @@ competition: Olimpíada Brasileira de Matemática 2001 — Nível 3 — Fase 3
 family: obm
 year: '2001'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2001 — Nível 3 — Fase 3: 6 quesiti (OBM
+  Nível 3). Argomenti principali: Algebra, Geometria piana, Trigonometria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2001_n3_f3"></div>
 

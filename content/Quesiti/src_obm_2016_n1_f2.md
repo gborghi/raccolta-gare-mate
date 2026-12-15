@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2016 — Nível 1 — Fase 2
 family: obm
 year: '2016'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2016 — Nível 1 — Fase 2: 9 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2016_n1_f2"></div>
 
@@ -126,7 +130,7 @@ level: OBM Nível 1
 
 > Il quadrato $ABCD$ è diviso in due rettangoli congruenti e due quadrati le cui aree, espresse in metri quadrati, sono indicate nella figura ($64$ e $121$). Qual è l'area del quadrato $ABCD$ in metri quadrati?
 
-![[src_obm_2016_n1_f2__Q03.png]]
+![[src_obm_2016_n1_f2__q03.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -142,7 +146,7 @@ level: OBM Nível 1
 
 > The square $ABCD$ is divided into two congruent rectangles and two squares whose areas, in square metres, are indicated in the figure ($64$ and $121$). What is the area of square $ABCD$ in square metres?
 
-![[src_obm_2016_n1_f2__Q03.png]]
+![[src_obm_2016_n1_f2__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]], [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]], [[method_simmetria|Using symmetry]]
@@ -177,7 +181,7 @@ level: OBM Nível 1
 > Nella moltiplicazione seguente i numeri primi $2$, $3$, $5$ e $7$ sono rappresentati dalle lettere $A$, $B$, $C$, $D$, non necessariamente in quest'ordine. Qual è il numero $ABCD$?
 > $$\begin{array}{r} A\;A\;B \\ \times\quad C\;C \\ \hline D\;C\;D\;B \\ D\;C\;D\;B \\ \hline D\;B\;B\;A\;B \end{array}$$
 
-![[src_obm_2016_n1_f2__Q04.png]]
+![[src_obm_2016_n1_f2__q04.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_congruenze|Congruenze]]
@@ -194,7 +198,7 @@ level: OBM Nível 1
 > In the multiplication below, the prime digits $2$, $3$, $5$ and $7$ are represented by the letters $A$, $B$, $C$, $D$, not necessarily in that order. What is the number $ABCD$?
 > $$\begin{array}{r} A\;A\;B \\ \times\quad C\;C \\ \hline D\;C\;D\;B \\ D\;C\;D\;B \\ \hline D\;B\;B\;A\;B \end{array}$$
 
-![[src_obm_2016_n1_f2__Q04.png]]
+![[src_obm_2016_n1_f2__q04.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_congruenze|Congruenze]]
@@ -227,7 +231,7 @@ level: OBM Nível 1
 
 > Nella figura, i due quadrati grigi condividono un vertice comune, e il quadrato bianco ha un vertice su ciascun lato di quei quadrati grigi. Nella figura sono indicati le misure di alcuni angoli (in gradi): $47^\circ$, $122^\circ$ e $X^\circ$. Qual è il valore di $X$?
 
-![[src_obm_2016_n1_f2__Q05.png]]
+![[src_obm_2016_n1_f2__q05.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -243,7 +247,7 @@ level: OBM Nível 1
 
 > In the figure, the two gray squares share a common vertex, and the white square has one vertex on each side of those gray squares. The measures of some angles (in degrees) are shown in the figure: $47^\circ$, $122^\circ$, and $X^\circ$. What is the value of $X$?
 
-![[src_obm_2016_n1_f2__Q05.png]]
+![[src_obm_2016_n1_f2__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -276,7 +280,7 @@ level: OBM Nível 1
 
 > La figura seguente mostra due tipi di pezzi: il tipo 1, con $4$ quadrati unitari (un tetromino a forma di L), e il tipo 2, con $3$ quadrati unitari (un tromino a forma di L). Una scacchiera con $m$ righe e $n$ colonne è stata ricoperta, senza sovrapposizioni, con pezzi di tipo 1, ad eccezione di esattamente $3$ quadrati unitari lasciati scoperti. Successivamente, la stessa scacchiera è stata ricoperta, sempre senza sovrapposizioni, con pezzi di tipo 2, ad eccezione di esattamente $2$ quadrati unitari lasciati scoperti. I pezzi possono essere ruotati, ma non possono estendersi al di fuori della scacchiera. Qual è il valore minimo possibile del prodotto $m \cdot n$?
 
-![[src_obm_2016_n1_f2__Q06.png]]
+![[src_obm_2016_n1_f2__q06.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -292,7 +296,7 @@ level: OBM Nível 1
 
 > The following figure shows two types of pieces: Type 1, with $4$ unit squares (an L-shaped tetromino), and Type 2, with $3$ unit squares (an L-shaped tromino). A board with $m$ rows and $n$ columns was covered, without overlapping, by Type 1 pieces with the exception of exactly $3$ unit squares left uncovered. Then the same board was covered, also without overlapping, by Type 2 pieces with the exception of exactly $2$ unit squares left uncovered. The pieces may be rotated but may not extend outside the board. What is the smallest possible value of the product $m \cdot n$?
 
-![[src_obm_2016_n1_f2__Q06.png]]
+![[src_obm_2016_n1_f2__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_congruenze|Congruenze]], [[method_casework|Casework]], [[method_invarianti|Invarianti]], [[method_estremalita|Extremal principle]]
@@ -378,7 +382,7 @@ level: OBM Nível 1
 > (b) Quanti segmenti unitari ha la quadrettatura il cui quoziente associato vale $\dfrac{1}{4}$?
 > (c) Il valore assoluto della differenza fra i quozienti associati a due quadrettature consecutive della sequenza vale $\dfrac{1}{190}$. Quanti segmenti unitari ha ciascun lato della quadrettatura più piccola?
 
-![[src_obm_2016_n1_f2__Q08.png]]
+![[src_obm_2016_n1_f2__q08.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_telescoping|Telescoping]], [[method_estremalita|Estremalità]]
@@ -397,7 +401,7 @@ level: OBM Nível 1
 > (b) How many unit segments does the grid have whose associated quotient equals $\dfrac{1}{4}$?
 > (c) The absolute difference between the quotients associated with two consecutive grids in the sequence equals $\dfrac{1}{190}$. How many unit segments does each side of the smaller grid have?
 
-![[src_obm_2016_n1_f2__Q08.png]]
+![[src_obm_2016_n1_f2__q08.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_telescoping|Telescoping]], [[method_estremalita|Estremalità]]
@@ -436,7 +440,7 @@ level: OBM Nível 1
 
 > [Parte B] Ana vuole scrivere le cifre da $1$ a $9$, una per ogni casella del diagramma sottostante (9 caselle in fila), per formare un numero $9$-cifre $N$. Le caselle grigie sono quelle nelle posizioni $1, 3, 5, 7, 9$ (le 5 posizioni a indice dispari), mentre le caselle bianche sono quelle nelle posizioni $2, 4, 6, 8$.\n(a) In quanti modi Ana può formare il numero $N$ scrivendo cifre pari nelle caselle grigie?\n(b) In quanti modi Ana può formare il numero $N$ scrivendo solo cifre dispari nelle caselle grigie?\n(c) In quanti modi può formare $N$ in modo che la somma delle cifre nelle caselle grigie sia il doppio della somma delle cifre nelle caselle bianche?
 
-![[src_obm_2016_n1_f2__Q09.png]]
+![[src_obm_2016_n1_f2__q09.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -452,7 +456,7 @@ level: OBM Nível 1
 
 > [Part B] Ana wants to write the digits from $1$ to $9$, one in each box of the diagram below (9 boxes in a row), to form a $9$-digit number $N$. The gray boxes are the boxes in positions $1, 3, 5, 7, 9$ (the 5 odd-indexed positions), and the white boxes are those in positions $2, 4, 6, 8$.\n(a) In how many ways can Ana form the number $N$ by writing even digits in the gray boxes?\n(b) In how many ways can Ana form the number $N$ by writing only odd digits in the gray boxes?\n(c) In how many ways can she form $N$ such that the sum of the digits in the gray boxes equals twice the sum of the digits in the white boxes?
 
-![[src_obm_2016_n1_f2__Q09.png]]
+![[src_obm_2016_n1_f2__q09.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_inclusione_esclusione|Inclusione-esclusione]], [[method_cassetti|Pigeonhole principle]]

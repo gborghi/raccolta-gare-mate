@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 2007 — Round 3
 family: pol
 year: '2007'
 level: Olimpiade Polacca Round 3
+description: >-
+  Olimpiade Matematica Polacca 2007 — Round 3: 6 quesiti (Olimpiade Polacca
+  Round 3, Polonia). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_2007_r3"></div>
 

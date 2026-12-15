@@ -5,6 +5,10 @@ competition: Kangourou Coppa Squadre Junior 2017 Finale
 family: kangourou
 year: '2017'
 level: squadre
+description: >-
+  Kangourou Coppa Squadre Junior 2017 Finale: 15 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2017_squadre_junior_f"></div>
 

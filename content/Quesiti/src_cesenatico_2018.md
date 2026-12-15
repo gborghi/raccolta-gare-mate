@@ -5,6 +5,9 @@ competition: Olimpiade Italiana (Cesenatico) 2018 - testi
 family: archimede
 year: '2018'
 level: nazionale
+description: >-
+  Olimpiade Italiana (Cesenatico) 2018 - testi: 6 quesiti (nazionale). Argomenti
+  principali: Combinatoria, Geometria piana, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2018"></div>
 

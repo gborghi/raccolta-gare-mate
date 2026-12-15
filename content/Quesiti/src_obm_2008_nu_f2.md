@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2008 — Nível Universitário
 family: obm
 year: '2008'
 level: OBM Nível Universitário
+description: >-
+  Olimpíada Brasileira de Matemática 2008 — Nível Universitário — Fase 2: 6
+  quesiti (OBM Nível Universitário). Argomenti principali: Aritmetica / Teoria
+  dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2008_nu_f2"></div>
 

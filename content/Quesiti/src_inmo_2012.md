@@ -5,6 +5,9 @@ competition: Indian National Mathematical Olympiad 2012
 family: inmo
 year: '2012'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 2012: 6 quesiti (INMO). Argomenti
+  principali: Geometria piana, Algebra, Equazioni funzionali / successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_2012"></div>
 
@@ -19,7 +22,7 @@ level: INMO
 
 > Let $ABCD$ be a quadrilateral inscribed in a circle. Suppose $AB = \sqrt{2 + \sqrt{2}}$ and $AB$ subtends $135^\circ$ at the centre of the circle. Find the maximum possible area of $ABCD$.
 
-![[src_inmo_2012__Q01.png]]
+![[src_inmo_2012__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]], [[topic_disuguaglianze|Inequalities]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_trigonometria|Trigonometria]], [[method_disuguaglianze|Disuguaglianze]]
@@ -36,7 +39,7 @@ level: INMO
 
 > Sia $ABCD$ un quadrilatero inscritto in una circonferenza. Si supponga che $AB = \sqrt{2 + \sqrt{2}}$ e $AB$ sottendano $135^\circ$ al centro della circonferenza. Determinare l'area massima possibile di $ABCD$.
 
-![[src_inmo_2012__Q01.png]]
+![[src_inmo_2012__q01.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]], [[topic_disuguaglianze|Disuguaglianze]]
@@ -154,7 +157,7 @@ level: INMO
 
 > Let $ABC$ be an acute-angled triangle, and let $D$, $E$, $F$ be points on $BC$, $CA$, $AB$ respectively such that $AD$ is the median, $BE$ is the internal angle bisector and $CF$ is the altitude. Suppose $\angle FDE = \angle C$, $\angle DEF = \angle A$ and $\angle EFD = \angle B$. Prove that $ABC$ is equilateral.
 
-![[src_inmo_2012__Q05.png]]
+![[src_inmo_2012__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_casework|Casework]]
@@ -170,7 +173,7 @@ level: INMO
 
 > Sia $ABC$ un triangolo acutangolo, e siano $D$, $E$, $F$ punti rispettivamente su $BC$, $CA$, $AB$ tali che $AD$ sia la mediana, $BE$ sia la bisettrice interna e $CF$ sia l'altezza. Si supponga che valgano $\angle FDE = \angle C$, $\angle DEF = \angle A$ e $\angle EFD = \angle B$. Dimostrare che $ABC$ è equilatero.
 
-![[src_inmo_2012__Q05.png]]
+![[src_inmo_2012__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_casework|Casework]]

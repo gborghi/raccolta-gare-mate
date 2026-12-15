@@ -5,6 +5,9 @@ competition: China Mathematical Olympiad 2004
 family: cmo
 year: '2004'
 level: China Mathematical Olympiad
+description: >-
+  China Mathematical Olympiad 2004: 6 quesiti (Cina). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmo_2004"></div>
 
@@ -19,7 +22,7 @@ level: China Mathematical Olympiad
 
 > Let $EFGH$, $ABCD$ and $E_1F_1G_1H_1$ be three convex quadrilaterals, satisfying: (1) Points $E$, $F$, $G$ and $H$ lie on sides $AB$, $BC$, $CD$ and $DA$, respectively, and $\frac{AE}{EB} \cdot \frac{BF}{FC} \cdot \frac{CG}{GD} \cdot \frac{DH}{HA} = 1$; (2) Points $A$, $B$, $C$ and $D$ lie on sides $H_1E_1$, $E_1F_1$, $F_1G_1$ and $G_1H_1$, respectively, and $E_1F_1 \parallel EF$, $F_1G_1 \parallel FG$, $G_1H_1 \parallel GH$, $H_1E_1 \parallel HE$. Suppose $\frac{E_1A}{AH_1} = \lambda$. Find the expression of $\frac{F_1C}{CG_1}$ in terms of $\lambda$.
 
-![[src_cn_cmo_2004__Q01.png]]
+![[src_cn_cmo_2004__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -38,7 +41,7 @@ level: China Mathematical Olympiad
 
 > Siano $EFGH$, $ABCD$ e $E_1F_1G_1H_1$ tre quadrilateri convessi, tali che: (1) i punti $E$, $F$, $G$ e $H$ giacciono rispettivamente sui lati $AB$, $BC$, $CD$ e $DA$, e su $\frac{AE}{EB} \cdot \frac{BF}{FC} \cdot \frac{CG}{GD} \cdot \frac{DH}{HA} = 1$; (2) i punti $A$, $B$, $C$ e $D$ giacciono rispettivamente sui lati $H_1E_1$, $E_1F_1$, $F_1G_1$ e $G_1H_1$, e su $E_1F_1 \parallel EF$, $F_1G_1 \parallel FG$, $G_1H_1 \parallel GH$, $H_1E_1 \parallel HE$. Si supponga $\frac{E_1A}{AH_1} = \lambda$. Determinare l'espressione di $\frac{F_1C}{CG_1}$ in funzione di $\lambda$.
 
-![[src_cn_cmo_2004__Q01.png]]
+![[src_cn_cmo_2004__q01.png]]
 
 > [!warning] Estratto da verificare con la fonte.
 

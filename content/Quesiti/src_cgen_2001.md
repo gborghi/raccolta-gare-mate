@@ -5,6 +5,9 @@ competition: Concours Général des Lycées 2001 — Matematica
 family: concours_generale
 year: '2001'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 2001 — Matematica: 1 quesito (Francia). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria analitica.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_2001"></div>
 

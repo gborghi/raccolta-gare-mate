@@ -5,6 +5,9 @@ competition: IMO 1969 (Eleventh International Olympiad)
 family: imo
 year: '1969'
 level: IMO
+description: >-
+  IMO 1969 (Eleventh International Olympiad): 6 quesiti (Italia). Argomenti
+  principali: Geometria piana, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_1969_all"></div>
 

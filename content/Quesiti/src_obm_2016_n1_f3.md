@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2016 — Nível 1 — Fase 3
 family: obm
 year: '2016'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2016 — Nível 1 — Fase 3: 6 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2016_n1_f3"></div>
 

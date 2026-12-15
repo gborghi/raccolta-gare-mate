@@ -5,6 +5,10 @@ competition: Kangourou 2003 - Finale nazionale Cadet (Mirabilandia)
 family: kangourou
 year: '2003'
 level: kangourou
+description: >-
+  Kangourou 2003 - Finale nazionale Cadet (Mirabilandia): 6 quesiti (kangourou,
+  Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2003_cadet_finale"></div>
 
@@ -17,7 +21,7 @@ level: kangourou
 
 *Disposizione 1-9 con somme ai vertici 20*
 
-![[src_kangourou_2003_cadet_finale__probC1.png]]
+![[src_kangourou_2003_cadet_finale__probc1.png]]
 
 > La figura rappresenta un quadrato ottenuto accostando 9 quadrati più piccoli. Devi inserire tutti i numeri da $1$ a $9$, uno per ogni quadrato, in modo che la somma dei quattro numeri che circondano ciascuno dei vertici interni, segnati con un pallino nero, valga $20$. I numeri $3$ e $5$ sono già stati posizionati: inserisci i rimanenti. (vedi figura)
 
@@ -34,7 +38,7 @@ level: kangourou
 
 *The remaining numbers in the square of nine squares*
 
-![[src_kangourou_2003_cadet_finale__probC1.png]]
+![[src_kangourou_2003_cadet_finale__probc1.png]]
 
 > The figure shows a square obtained by placing 9 smaller squares side by side. You must enter all the numbers from $1$ to $9$, one in each square, so that the sum of the four numbers surrounding each of the interior vertices, marked with a black dot, equals $20$. The numbers $3$ and $5$ have already been placed: enter the remaining ones. (see the figure)
 
@@ -117,7 +121,7 @@ level: kangourou
 
 *Somma lunghezze dei 7 segmenti paralleli*
 
-![[src_kangourou_2003_cadet_finale__probC4.png]]
+![[src_kangourou_2003_cadet_finale__probc4.png]]
 
 ```tikz
 \begin{document}
@@ -153,7 +157,7 @@ level: kangourou
 
 *The sum of the lengths of the seven segments*
 
-![[src_kangourou_2003_cadet_finale__probC4.png]]
+![[src_kangourou_2003_cadet_finale__probc4.png]]
 
 ```tikz
 \begin{document}

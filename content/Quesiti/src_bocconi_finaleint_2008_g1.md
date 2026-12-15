@@ -9,6 +9,10 @@ competition: >-
 family: bocconi
 year: '2008'
 level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Parigi)
+description: >-
+  Finale Internazionale Campionati Internazionali di Giochi Matematici (Parigi)
+  2008 (prova 1): 18 quesiti (Italia). Argomenti principali: Combinatoria,
+  Logica, giochi, strategie, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_finaleint_2008_g1"></div>
 
@@ -206,7 +210,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Julie ha fabbricato questo solido con l'aiuto di due piramidi a base triangolare intrecciate. Da quanti triangolini è composta la sua superficie?
 
-![[src_bocconi_finaleint_2008_g1__Q07.png]]
+![[src_bocconi_finaleint_2008_g1__q07.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -223,7 +227,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Julie has constructed this solid with the help of two interwoven triangular-based pyramids. How many small triangles make up its surface?
 
-![[src_bocconi_finaleint_2008_g1__Q07.png]]
+![[src_bocconi_finaleint_2008_g1__q07.png]]
 
 **Topic:** [[topic_geometria_solida|Solid geometry]]
 **Metodo:** [[method_conteggio|Combinatorial counting]]
@@ -305,7 +309,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Tracciando un triangolo equilatero e un quadrato, si crea al massimo $7$ regioni chiuse nel piano. Mathias disegna un pentagono regolare non incrociato (figura a $5$ lati) e un esagono regolare (figura a $6$ lati). Quante regioni chiuse del piano otterrà, al massimo?
 
-![[src_bocconi_finaleint_2008_g1__Q10.png]]
+![[src_bocconi_finaleint_2008_g1__q10.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_conteggio|Conteggio]]
@@ -322,7 +326,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > By drawing an equilateral triangle and a square, at most $7$ closed regions are created in the plane. Mathias draws a non-self-intersecting regular pentagon (a figure with $5$ sides) and a regular hexagon (a figure with $6$ sides). At most, how many closed regions in the plane will he obtain?
 
-![[src_bocconi_finaleint_2008_g1__Q10.png]]
+![[src_bocconi_finaleint_2008_g1__q10.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_estremalita|Extremal principle]], [[method_conteggio|Combinatorial counting]]
@@ -340,7 +344,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Completate questo pentagono con l'aiuto di numeri interi strettamente positivi in modo tale che: $\bullet$ i numeri siano tutti differenti; $\bullet$ la somma di tre numeri posti su uno stesso segmento sia sempre la stessa; $\bullet$ il numero più grande sia il più piccolo possibile.
 
-![[src_bocconi_finaleint_2008_g1__Q11.png]]
+![[src_bocconi_finaleint_2008_g1__q11.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]]
@@ -357,7 +361,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Complete this pentagon using strictly positive integers such that: $\bullet$ the numbers are all different; $\bullet$ the sum of three numbers lying on the same segment is always the same; $\bullet$ the largest number is as small as possible.
 
-![[src_bocconi_finaleint_2008_g1__Q11.png]]
+![[src_bocconi_finaleint_2008_g1__q11.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_logica|Logic, games, strategies]], [[topic_aritmetica|Arithmetic / Number theory]]
@@ -376,7 +380,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > La figura rappresenta una carta $6 \times 5$ del porto militare di Maths-Pays e tre delle sue foto aeree prese nello stesso momento. Le caselle occupate da due navi differenti non possono toccarsi, nemmeno in diagonale. Le navi sono tutte di larghezza $1$. C'è una portaerei di lunghezza $3$, due controtorpediniere di lunghezza $2$ e tre scorte di lunghezza $1$. Completate la carta, sapendo che non c'è alcuna foto la cui orientazione sia corretta (ciascuna ha subito una rotazione).
 
-![[src_bocconi_finaleint_2008_g1__Q12.png]]
+![[src_bocconi_finaleint_2008_g1__q12.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]
@@ -393,7 +397,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > The figure shows a chart $6 \times 5$ of the military port of Maths-Pays and three of its aerial photographs taken at the same time. The squares occupied by two different ships cannot touch, not even diagonally. All the ships are $1$ wide. There is one aircraft carrier $3$ long, two destroyers $2$ long, and three escorts $1$ long. Complete the chart, knowing that none of the photographs is correctly oriented (each has been rotated).
 
-![[src_bocconi_finaleint_2008_g1__Q12.png]]
+![[src_bocconi_finaleint_2008_g1__q12.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_logica|Logic, games, strategies]]
@@ -443,7 +447,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Ogni casella contiene una cifra e una sola. Ogni riga e ogni colonna contiene tutte le cifre da $1$ a $5$. I numeri di cinque cifre ottenuti leggendo le righe da sinistra a destra e le colonne dall'alto verso il basso sono tutti differenti. I loro ranghi sono indicati nell'ordine crescente all'esterno della griglia. Riempite la griglia.
 
-![[src_bocconi_finaleint_2008_g1__Q14.png]]
+![[src_bocconi_finaleint_2008_g1__q14.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]]
@@ -460,7 +464,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Each cell contains exactly one digit. Each row and each column contains all the digits from $1$ to $5$. The five-digit numbers obtained by reading the rows from left to right and the columns from top to bottom are all different. Their ranks, in ascending order, are indicated outside the grid. Fill in the grid.
 
-![[src_bocconi_finaleint_2008_g1__Q14.png]]
+![[src_bocconi_finaleint_2008_g1__q14.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_logica|Logic, games, strategies]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -540,7 +544,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Ogni casella della griglia contiene la cifra $1$, $2$ o $3$. Nella riga in basso, le cifre sono in ordine crescente in senso largo (due cifre vicine possono essere uguali) da sinistra a destra. Nella colonna di sinistra, le cifre sono in ordine crescente in senso largo dal basso verso l'alto. Completate la griglia in modo che, in ogni «rettangolo» o «quadrato» di quattro caselle all'intersezione di due righe e di due colonne, le due somme di due cifre in diagonale siano differenti. Così, sulla figura, la somma di $a$ e di $b$ deve essere differente da $3$.
 
-![[src_bocconi_finaleint_2008_g1__Q17.png]]
+![[src_bocconi_finaleint_2008_g1__q17.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]]
@@ -557,7 +561,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > Each cell of the grid contains the digit $1$, $2$, or $3$. In the bottom row, the digits are in broad ascending order from left to right (two adjacent digits may be equal). In the left column, the digits are in broad ascending order from bottom to top. Complete the grid so that, in each "rectangle" or "square" of four cells at the intersection of two rows and two columns, the two sums of two digits along the diagonals are different. Thus, in the figure, the sum of $a$ and $b$ must be different from $3$.
 
-![[src_bocconi_finaleint_2008_g1__Q17.png]]
+![[src_bocconi_finaleint_2008_g1__q17.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_logica|Logic, games, strategies]]
 **Metodo:** [[method_casework|Case analysis]]

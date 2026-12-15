@@ -5,6 +5,9 @@ competition: Kangourou 2007 Ecolier finale (maggio)
 family: kangourou
 year: '2007'
 level: kangourou
+description: >-
+  Kangourou 2007 Ecolier finale (maggio): 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2007_ecolier_maggio"></div>
 
@@ -46,7 +49,7 @@ level: kangourou
 
 *Area del tappeto quadrato di sbieco*
 
-![[src_kangourou_2007_ecolier_maggio__probE2.png]]
+![[src_kangourou_2007_ecolier_maggio__probe2.png]]
 
 > 2) Puoi rimanere con un solo gettone? In che modo (o, in caso negativo, perché no)?
 
@@ -63,7 +66,7 @@ level: kangourou
 
 *Area of the diagonal of the square carpet*
 
-![[src_kangourou_2007_ecolier_maggio__probE2.png]]
+![[src_kangourou_2007_ecolier_maggio__probe2.png]]
 
 > 2) Can you stay with only one token? How (or, if not, why not)?
 
@@ -81,7 +84,7 @@ level: kangourou
 
 *Modi di scegliere tre pezzi per quadrato 3x3*
 
-![[src_kangourou_2007_ecolier_maggio__probE3.png]]
+![[src_kangourou_2007_ecolier_maggio__probe3.png]]
 
 > 3) Puoi eliminare tutti i gettoni? In che modo (o, in caso negativo, perché no)? E6. (22 punti ) Alcuni fra i numeri interi che hanno 6 come cifra delle unità hanno anche questa proprietà: se sposti la cifra 6 delle unità davanti alla prima cifra del numero, ottieni un nuovo numero che è il prodotto del numero di partenza per 4. Trova il più piccolo numero intero con questa proprietà. • Trovane poi altri. •
 
@@ -98,7 +101,7 @@ level: kangourou
 
 *Ways to choose three pieces for a 3x3 square*
 
-![[src_kangourou_2007_ecolier_maggio__probE3.png]]
+![[src_kangourou_2007_ecolier_maggio__probe3.png]]
 
 > 3) Can you remove all the tokens? How? (Or, if not, why not?) E6. (22 points) Some of the integers that have 6 as their units digit also have this property: if you move the 6 in the units place to the front of the first digit of the number, you get a new number that is the product of the original number and 4. Find the smallest integer with this property. • Then find others. •
 

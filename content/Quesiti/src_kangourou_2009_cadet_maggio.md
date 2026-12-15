@@ -5,6 +5,10 @@ competition: Kangourou 2009 - Cadet finale nazionale (Mirabilandia)
 family: kangourou
 year: '2009'
 level: kangourou
+description: >-
+  Kangourou 2009 - Cadet finale nazionale (Mirabilandia): 6 quesiti (kangourou,
+  Italia). Argomenti principali: Geometria piana, Aritmetica / Teoria dei
+  Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2009_cadet_maggio"></div>
 
@@ -142,7 +146,7 @@ level: kangourou
 
 *Cammino minimo della formica e punto piu lontano*
 
-![[src_kangourou_2009_cadet_maggio__probC5.png]]
+![[src_kangourou_2009_cadet_maggio__probc5.png]]
 
 > Una formica è libera di muoversi sulla superficie di un parallelepipedo rettangolo di dimensioni $1 \times 1 \times 2$ metri, ma non di entrarvi all'interno. Partendo da un vertice, vuole raggiungere il vertice antipodale (cioè quello da esso più lontano) muovendosi lungo il cammino più breve possibile: quanta strada deve percorrere?
 > 
@@ -161,7 +165,7 @@ level: kangourou
 
 *Ant's shortest path and the farthest point*
 
-![[src_kangourou_2009_cadet_maggio__probC5.png]]
+![[src_kangourou_2009_cadet_maggio__probc5.png]]
 
 > An ant is free to move on the surface of a rectangular parallelepiped measuring $1 \times 1 \times 2$ metres, but cannot enter its interior. Starting from one vertex, it wants to reach the antipodal vertex (that is, the one farthest from it) by following the shortest possible path: how far must it travel?
 >

@@ -5,6 +5,9 @@ competition: China Mathematical Olympiad 2009
 family: cmo
 year: '2009'
 level: China Mathematical Olympiad
+description: >-
+  China Mathematical Olympiad 2009: 6 quesiti (Cina). Argomenti principali:
+  Combinatoria, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmo_2009"></div>
 
@@ -21,7 +24,7 @@ level: China Mathematical Olympiad
 > (1) Prove that if $A$, $B$, $C$, $D$ are concyclic, then $EM \times FN = EN \times FM$.
 > (2) Are the four points $A$, $B$, $C$, $D$ always concyclic if $EM \times FN = EN \times FM$? Prove your answer.
 
-![[src_cn_cmo_2009__Q01.png]]
+![[src_cn_cmo_2009__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -37,7 +40,7 @@ level: China Mathematical Olympiad
 
 > Sia dato un triangolo acuto $PBC$, $PB \neq PC$. Siano i punti $A$, $D$ posti sui lati $PB$ e $PC$, rispettivamente. Siano $M$, $N$ i punti medi dei segmenti $BC$ e $AD$, rispettivamente. Le rette $AC$ e $BD$ si intersecano nel punto $O$. Si tracci $OE \perp AB$ nel punto $E$ e $OF \perp CD$ nel punto $F$. (1) Dimostrare che, se $A$, $B$, $C$, $D$ sono concyclici, allora $EM \times FN = EN \times FM$. (2) I quattro punti $A$, $B$, $C$, $D$ sono sempre concyclici se $EM \times FN = EN \times FM$? Dimostrare la risposta.
 
-![[src_cn_cmo_2009__Q01.png]]
+![[src_cn_cmo_2009__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]

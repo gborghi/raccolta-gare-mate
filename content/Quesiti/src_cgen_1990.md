@@ -5,6 +5,9 @@ competition: Concours Général des Lycées 1990 — Matematica
 family: concours_generale
 year: '1990'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 1990 — Matematica: 5 quesiti (Francia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_1990"></div>
 
@@ -279,7 +282,7 @@ level: Concours Général
 >
 > Pour un tel triangle, donner une valeur approchée, à un degré près, de la mesure de l'angle en $A$.
 
-![[src_cgen_1990__Q05.png]]
+![[src_cgen_1990__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Géométrie plane]], [[topic_trigonometria|Trigonométrie]], [[topic_insiemi_funzioni|Ensembles et fonctions]]
 **Metodo:** [[method_estremalita|Extrémalité]], [[method_trigonometria|Trigonométrie]]
@@ -305,7 +308,7 @@ level: Concours Général
 >
 > Per un tale triangolo, dare un valore approssimato, a meno di un grado, della misura dell'angolo in $A$.
 
-![[src_cgen_1990__Q05.png]]
+![[src_cgen_1990__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]], [[topic_insiemi_funzioni|Insiemi e funzioni]]
 **Metodo:** [[method_estremalita|Principio di estremalita]], [[method_trigonometria|Tecniche trigonometriche]]
@@ -330,7 +333,7 @@ level: Concours Général
 >
 > For such a triangle, give an approximate value, to the nearest degree, of the measure of the angle at $A$.
 
-![[src_cgen_1990__Q05.png]]
+![[src_cgen_1990__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_trigonometria|Trigonometry]], [[topic_insiemi_funzioni|Sets and functions]]
 **Metodo:** [[method_estremalita|Extremal principle]], [[method_trigonometria|Trigonometric techniques]]

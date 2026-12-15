@@ -5,6 +5,9 @@ competition: Kangourou 2003 Cadet (20 marzo)
 family: kangourou
 year: '2003'
 level: kangourou
+description: >-
+  Kangourou 2003 Cadet (20 marzo): 30 quesiti (kangourou, Italia). Argomenti
+  principali: Geometria piana, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2003_cadet"></div>
 

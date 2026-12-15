@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2018 — Nível 1 — Fase x
 family: obm
 year: '2018'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2018 — Nível 1 — Fase x: 5 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2018_n1_fx"></div>
 
@@ -41,7 +45,7 @@ level: OBM Nível 1
 >
 > b) Si considerino i casi in cui il lato del quadrato interno è un numero intero di centimetri. Quante misure di questo tipo ci sono?
 
-![[src_obm_2018_n1_fx__Q01.png]]
+![[src_obm_2018_n1_fx__q01.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
@@ -61,7 +65,7 @@ level: OBM Nível 1
 > 
 > b) Consider the cases in which the side of the inner square is a whole number of centimeters. How many such measurements are there?
 
-![[src_obm_2018_n1_fx__Q01.png]]
+![[src_obm_2018_n1_fx__q01.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_casework|Casework]]
@@ -183,7 +187,7 @@ level: OBM Nível 1
 >
 > b) Qual è il numero minimo di anelli che Pablo dovrebbe tagliare per ottenere il pagamento giornaliero?
 
-![[src_obm_2018_n1_fx__Q03.png]]
+![[src_obm_2018_n1_fx__q03.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -207,7 +211,7 @@ level: OBM Nível 1
 > 
 > b) What is the minimum number of links Pablo should cut to make the daily payment?
 
-![[src_obm_2018_n1_fx__Q03.png]]
+![[src_obm_2018_n1_fx__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_backward|Backward]]
@@ -323,7 +327,7 @@ level: OBM Nível 1
 >
 > c) In un cubo $n \times n \times n$, quale numero compare più spesso nella numerazione dei cubi unitari? (La tua risposta potrebbe dipendere da $n$.)
 
-![[src_obm_2018_n1_fx__Q05.png]]
+![[src_obm_2018_n1_fx__q05.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -346,7 +350,7 @@ level: OBM Nível 1
 > 
 > c) In an $n \times n \times n$ cube, which number appears most often in the numbering of the unit cubes? (Your answer may depend on $n$.)
 
-![[src_obm_2018_n1_fx__Q05.png]]
+![[src_obm_2018_n1_fx__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_induzione|Induzione]], [[method_coordinate|Coordinate method]]

@@ -5,6 +5,10 @@ competition: Gara a Squadre Cesenatico 2005 - Finale Nazionale
 family: archimede
 year: '2005'
 level: squadre
+description: >-
+  Gara a Squadre Cesenatico 2005 - Finale Nazionale: 20 quesiti (squadre,
+  Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2005_squadre_finale"></div>
 

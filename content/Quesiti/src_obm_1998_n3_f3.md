@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 1998 — Nível 3 — Fase 3
 family: obm
 year: '1998'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 1998 — Nível 3 — Fase 3: 6 quesiti (OBM
+  Nível 3). Argomenti principali: Logica, giochi, strategie, Algebra, Aritmetica
+  / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_1998_n3_f3"></div>
 

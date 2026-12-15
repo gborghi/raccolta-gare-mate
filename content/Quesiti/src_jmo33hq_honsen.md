@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2023 — Honsen (Final)
 family: jmo
 year: '2023'
 level: JMO Honsen
+description: >-
+  Japan Mathematical Olympiad 2023 — Honsen (Final): 5 quesiti (JMO Honsen,
+  Giappone). Argomenti principali: Combinatoria, Algebra, Aritmetica / Teoria
+  dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo33hq_honsen"></div>
 
@@ -21,7 +25,7 @@ level: JMO Honsen
 > 
 > (Tiles may be rotated and reflected.)
 
-![[src_jmo33hq_honsen__Q01.png]]
+![[src_jmo33hq_honsen__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -39,7 +43,7 @@ level: JMO Honsen
 >
 > (Le tessere si possono ruotare e riflettere.)
 
-![[src_jmo33hq_honsen__Q01.png]]
+![[src_jmo33hq_honsen__q01.png]]
 
 **Argomento:** [[topic_combinatoria|Combinatoria]]
 

@@ -5,6 +5,9 @@ competition: Coupe Animath Printemps 2020
 family: coupe_animath
 year: '2020'
 level: Coupe Animath Printemps
+description: >-
+  Coupe Animath Printemps 2020: 17 quesiti (Francia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_canimath_2020_printemps"></div>
 

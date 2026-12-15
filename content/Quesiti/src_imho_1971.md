@@ -5,6 +5,9 @@ competition: IMO 1971 (XIII International Mathematical Olympiad)
 family: imo
 year: '1971'
 level: IMO
+description: >-
+  IMO 1971 (XIII International Mathematical Olympiad): 3 quesiti (Italia).
+  Argomenti principali: Algebra, Disuguaglianze, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1971"></div>
 

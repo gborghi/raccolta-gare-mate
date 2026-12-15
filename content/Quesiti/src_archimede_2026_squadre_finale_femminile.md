@@ -5,6 +5,10 @@ competition: Gara a Squadre Femminile 2026 - IX Finale Nazionale
 family: archimede
 year: '2026'
 level: squadre
+description: >-
+  Gara a Squadre Femminile 2026 - IX Finale Nazionale: 21 quesiti (squadre,
+  Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria
+  piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2026_squadre_finale_femminile"></div>
 

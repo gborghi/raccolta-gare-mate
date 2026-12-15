@@ -5,6 +5,10 @@ competition: Kangourou 2019 Finale nazionale Student
 family: kangourou
 year: '2019'
 level: kangourou
+description: >-
+  Kangourou 2019 Finale nazionale Student: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana, Logica,
+  giochi, strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2019_student_finale"></div>
 
@@ -48,7 +52,7 @@ level: kangourou
 
 *Determinare lo spigolo VD della piramide a base rettangolare*
 
-![[src_kangourou_2019_student_finale__probS2.png]]
+![[src_kangourou_2019_student_finale__probs2.png]]
 
 > Di una piramide a base rettangolare sono note le lunghezze di tre dei quattro spigoli obliqui che ne congiungono il vertice $V$ con i vertici $A$, $B$, $C$, $D$ della base: $VA = 90\text{ m}$; $VB = 70\text{ m}$; $VC = 20\text{ m}$. È possibile determinare la lunghezza dello spigolo $VD$? In caso affermativo determina tale lunghezza, in caso negativo individua le misure di due piramidi che rispettino i dati del problema in cui la lunghezza dello spigolo $VD$ sia diversa.
 
@@ -65,7 +69,7 @@ level: kangourou
 
 *Determine the edge VD of the pyramid with a rectangular base*
 
-![[src_kangourou_2019_student_finale__probS2.png]]
+![[src_kangourou_2019_student_finale__probs2.png]]
 
 > For a pyramid with a rectangular base, the lengths of three of the four lateral edges that join its apex $V$ to the base vertices $A$, $B$, $C$, $D$ are known: $VA = 90\text{ m}$; $VB = 70\text{ m}$; $VC = 20\text{ m}$. Is it possible to determine the length of edge $VD$? If so, determine that length; if not, identify the measurements of two pyramids that satisfy the given data of the problem and in which the length of edge $VD$ is different.
 
@@ -147,7 +151,7 @@ level: kangourou
 
 *Localizzazione del circocentro di AEF (triangolo acutangolo)*
 
-![[src_kangourou_2019_student_finale__probS5.png]]
+![[src_kangourou_2019_student_finale__probs5.png]]
 
 > $ABC$ è un triangolo acutangolo di ortocentro $H$, con il lato $AB$ più lungo del lato $AC$; denota con $E$ il punto simmetrico di $C$ rispetto all'altezza condotta da $A$ e con $F$ l'intersezione della retta passante per $E$ e $H$ con la retta passante per $A$ e $C$. Sulla base di questi soli dati fornisci una localizzazione (rispetto agli elementi dati dal problema) del circocentro del triangolo $AEF$.
 
@@ -163,7 +167,7 @@ level: kangourou
 
 *Location of the circumcenter of AEF (acute-angled triangle)*
 
-![[src_kangourou_2019_student_finale__probS5.png]]
+![[src_kangourou_2019_student_finale__probs5.png]]
 
 > $ABC$ is an acute-angled triangle with orthocenter $H$, in which side $AB$ is longer than side $AC$; denote by $E$ the point symmetric to $C$ with respect to the altitude drawn from $A$, and denote by $F$ the intersection of the line passing through $E$ and $H$ with the line passing through $A$ and $C$. Based solely on these data, provide a location (relative to the elements given in the problem) of the circumcenter of triangle $AEF$.
 
@@ -182,7 +186,7 @@ level: kangourou
 
 *Critica della dimostrazione su pavimentazione con ettagoni*
 
-![[src_kangourou_2019_student_finale__probS6.png]]
+![[src_kangourou_2019_student_finale__probs6.png]]
 
 > Considera la seguente affermazione con successiva dimostrazione. Il tutto ti convince? Giustifica la tua risposta.
 > 
@@ -201,7 +205,7 @@ level: kangourou
 
 *Critique of the proof concerning paving with heptagons*
 
-![[src_kangourou_2019_student_finale__probS6.png]]
+![[src_kangourou_2019_student_finale__probs6.png]]
 
 > Consider the following statement along with the subsequent proof. Does the whole thing convince you? Justify your answer.
 >

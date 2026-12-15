@@ -5,6 +5,10 @@ competition: Japan Junior Mathematical Olympiad 2017 — Yosen (Preliminary)
 family: jjmo
 year: '2017'
 level: JJMO Yosen
+description: >-
+  Japan Junior Mathematical Olympiad 2017 — Yosen (Preliminary): 12 quesiti
+  (JJMO Yosen, Giappone). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo15yq_yosen"></div>
 
@@ -152,7 +156,7 @@ level: JJMO Yosen
 > \item In the leftmost column, among the three integers written, the integer in the topmost cell is the largest and the integer in the bottommost cell is the smallest.
 > \end{itemize}
 
-![[src_jjmo15yq_yosen__Q05.png]]
+![[src_jjmo15yq_yosen__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -172,7 +176,7 @@ level: JJMO Yosen
 > \item In ogni riga, tra i tre interi scritti, l'intero nella cella più a destra è il più grande e l'intero nella cella più a sinistra è il più piccolo. \item Nella colonna più a sinistra, tra i tre interi scritti, l'intero nella cella più in alto è il più grande e l'intero nella cella più in basso è il più piccolo.
 > \end{itemize}
 
-![[src_jjmo15yq_yosen__Q05.png]]
+![[src_jjmo15yq_yosen__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -329,7 +333,7 @@ level: JJMO Yosen
 > \item For every integer $k$ from $1$ to $6$, the difference of the two numbers written in the $(k+1)$-th column from the left is greater than or equal to the difference of the two numbers written in the $k$-th column.
 > \end{itemize}
 
-![[src_jjmo15yq_yosen__Q10.png]]
+![[src_jjmo15yq_yosen__q10.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_ricorsione|Ricorsione]]
@@ -349,7 +353,7 @@ level: JJMO Yosen
 > \item In ogni riga, i sette interi scritti sono disposti in ordine crescente da sinistra a destra. \item Per ogni intero $k$ compreso tra $1$ e $6$, la differenza tra i due numeri scritti nella $(k+1)$-esima colonna partendo da sinistra è maggiore o uguale alla differenza tra i due numeri scritti nella $k$-esima colonna.
 > \end{itemize}
 
-![[src_jjmo15yq_yosen__Q10.png]]
+![[src_jjmo15yq_yosen__q10.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_ricorsione|Ricorsione]]

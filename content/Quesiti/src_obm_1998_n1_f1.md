@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 1998 — Nível 1 — Fase 1
 family: obm
 year: '1998'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 1998 — Nível 1 — Fase 1: 20 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_1998_n1_f1"></div>
 
@@ -505,7 +509,7 @@ level: OBM Nível 1
 > - **(D)** $4$
 > - **(E)** $7$
 
-![[src_obm_1998_n1_f1__Q08.png]]
+![[src_obm_1998_n1_f1__q08.png]]
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_invarianti|Invarianti]]
@@ -531,7 +535,7 @@ level: OBM Nível 1
 > - **(D)** $4$
 > - **(E)** $7$
 
-![[src_obm_1998_n1_f1__Q08.png]]
+![[src_obm_1998_n1_f1__q08.png]]
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_invarianti|Invarianti]]
@@ -578,7 +582,7 @@ level: OBM Nível 1
 > - **(D)** $8$
 > - **(E)** $10$
 
-![[src_obm_1998_n1_f1__Q09.png]]
+![[src_obm_1998_n1_f1__q09.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -600,7 +604,7 @@ level: OBM Nível 1
 > - **(D)** $8$
 > - **(E)** $10$
 
-![[src_obm_1998_n1_f1__Q09.png]]
+![[src_obm_1998_n1_f1__q09.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -836,7 +840,7 @@ level: OBM Nível 1
 > - **(D)** $301$
 > - **(E)** $28$
 
-![[src_obm_1998_n1_f1__Q13.png]]
+![[src_obm_1998_n1_f1__q13.png]]
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]]
@@ -858,7 +862,7 @@ level: OBM Nível 1
 > - **(D)** $301$
 > - **(E)** $28$
 
-![[src_obm_1998_n1_f1__Q13.png]]
+![[src_obm_1998_n1_f1__q13.png]]
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]]
@@ -1230,7 +1234,7 @@ level: OBM Nível 1
 > - **(D)** $48$
 > - **(E)** $60$
 
-![[src_obm_1998_n1_f1__Q19.png]]
+![[src_obm_1998_n1_f1__q19.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -1252,7 +1256,7 @@ level: OBM Nível 1
 > - **(D)** $48$
 > - **(E)** $60$
 
-![[src_obm_1998_n1_f1__Q19.png]]
+![[src_obm_1998_n1_f1__q19.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]

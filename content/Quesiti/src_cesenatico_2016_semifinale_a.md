@@ -5,6 +5,10 @@ competition: Gara a Squadre Cesenatico 2016 - Semifinale A
 family: archimede
 year: '2016'
 level: nazionale
+description: >-
+  Gara a Squadre Cesenatico 2016 - Semifinale A: 16 quesiti (nazionale, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Probabilita e statistica.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2016_semifinale_a"></div>
 

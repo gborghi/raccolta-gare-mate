@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 1999 — Nível 2 — Fase 2
 family: obm
 year: '1999'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 1999 — Nível 2 — Fase 2: 6 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_1999_n2_f2"></div>
 

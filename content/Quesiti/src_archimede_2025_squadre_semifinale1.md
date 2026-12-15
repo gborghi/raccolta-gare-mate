@@ -5,6 +5,10 @@ competition: Gara a Squadre Nazionale 2025 - Semifinale 1
 family: archimede
 year: '2025'
 level: squadre
+description: >-
+  Gara a Squadre Nazionale 2025 - Semifinale 1: 16 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2025_squadre_semifinale1"></div>
 

@@ -5,6 +5,10 @@ competition: Kangourou 2003 - Benjamin (20 marzo)
 family: kangourou
 year: '2003'
 level: kangourou
+description: >-
+  Kangourou 2003 - Benjamin (20 marzo): 30 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2003_benjamin"></div>
 

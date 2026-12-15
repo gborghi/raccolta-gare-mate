@@ -5,6 +5,9 @@ competition: IMO 1995 (XXXVI International Mathematical Olympiad)
 family: imo
 year: '1995'
 level: IMO
+description: >-
+  IMO 1995 (XXXVI International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Geometria piana, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1995"></div>
 

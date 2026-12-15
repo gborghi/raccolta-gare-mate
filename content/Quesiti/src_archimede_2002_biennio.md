@@ -5,6 +5,9 @@ competition: Giochi di Archimede 2002 - Biennio
 family: archimede
 year: '2002'
 level: biennio
+description: >-
+  Giochi di Archimede 2002 - Biennio: 20 quesiti (biennio, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Geometria solida.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2002_biennio"></div>
 

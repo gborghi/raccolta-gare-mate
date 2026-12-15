@@ -5,6 +5,9 @@ competition: Coupe Animath Automne 2016
 family: coupe_animath
 year: '2016'
 level: Coupe Animath Automne
+description: >-
+  Coupe Animath Automne 2016: 8 quesiti (Francia). Argomenti principali:
+  Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_canimath_2016_automne"></div>
 
@@ -93,7 +96,7 @@ La logica: chi ha rotto la finestra tra quattro bambini
 
 > Nella figura di seguito, i triangoli $ABO$, $BCO$, $CDO$, $DEO$ e $FEO$ sono triangoli rettangolari a pieghe uguali. Ci viene data quella $OA = 8$ cm. Determinare la superficie del triangolo $AOF$ in cm$^2$.
 
-![[src_canimath_2016_automne__Q02.png]]
+![[src_canimath_2016_automne__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Analisi per casi]]
@@ -109,7 +112,7 @@ La logica: chi ha rotto la finestra tra quattro bambini
 
 > In the figure below, the triangles $ABO$, $BCO$, $CDO$, $DEO$ and $FEO$ are isosceles right triangles. We are given that $OA = 8$ cm. Determine the area of triangle $AOF$ in cm$^2$.
 
-![[src_canimath_2016_automne__Q02.png]]
+![[src_canimath_2016_automne__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]

@@ -5,6 +5,10 @@ competition: Coppa Gauss 2015 - Gara a squadre (qualificazione)
 family: archimede
 year: '2015'
 level: squadre
+description: >-
+  Coppa Gauss 2015 - Gara a squadre (qualificazione): 24 quesiti (Italia).
+  Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri,
+  Probabilita e statistica.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_gs_2015"></div>
 

@@ -5,6 +5,10 @@ competition: Gara a Squadre Femminile 2017 - Qualificazione
 family: archimede
 year: '2017'
 level: squadre
+description: >-
+  Gara a Squadre Femminile 2017 - Qualificazione: 24 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana, Logica,
+  giochi, strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_squadre_2017_femminile_qualif"></div>
 

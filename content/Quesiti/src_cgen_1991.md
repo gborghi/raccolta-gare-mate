@@ -5,6 +5,9 @@ competition: Concours Général des Lycées 1991 — Matematica
 family: concours_generale
 year: '1991'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 1991 — Matematica: 5 quesiti (Francia). Argomenti
+  principali: Algebra, Insiemi e funzioni, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_1991"></div>
 

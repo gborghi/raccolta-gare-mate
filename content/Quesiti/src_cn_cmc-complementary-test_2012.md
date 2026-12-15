@@ -5,6 +5,10 @@ competition: China Mathematical Competition (Complementary Test) 2012
 family: cmc-complementary-test
 year: '2012'
 level: China Mathematical Competition (Complementary Test)
+description: >-
+  China Mathematical Competition (Complementary Test) 2012: 3 quesiti (Cina).
+  Argomenti principali: Geometria piana, Aritmetica / Teoria dei Numeri,
+  Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmc-complementary-test_2012"></div>
 
@@ -19,7 +23,7 @@ level: China Mathematical Competition (Complementary Test)
 
 > (40 marks) As seen in Fig. 1.1, in acute triangle $\triangle ABC$, $AB > AC$. $M$, $N$ are two different points on $BC$ such that $\angle BAM = \angle CAN$, and $O_1$, $O_2$ are the circumcenters of $\triangle ABC$, $\triangle AMN$, respectively. Prove that $O_1$, $O_2$, $A$ are collinear.
 
-![[src_cn_cmc-complementary-test_b11_w77__Q01.png]]
+![[src_cn_cmc-complementary-test_b11_w77__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]
@@ -35,7 +39,7 @@ level: China Mathematical Competition (Complementary Test)
 
 > (40 punti) Come si vede nella Fig. 1.1, in un triangolo acuto $\triangle ABC$, $AB > AC$. $M$, $N$ sono due punti distinti su $BC$ tali che $\angle BAM = \angle CAN$, e $O_1$, $O_2$ sono i circocentri di $\triangle ABC$, $\triangle AMN$, rispettivamente. Dimostrare che $O_1$, $O_2$, $A$ sono allineati.
 
-![[src_cn_cmc-complementary-test_b11_w77__Q01.png]]
+![[src_cn_cmc-complementary-test_b11_w77__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]

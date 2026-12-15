@@ -5,6 +5,10 @@ competition: Kangourou Finale Ecolier 2024
 family: kangourou
 year: '2024'
 level: kangourou
+description: >-
+  Kangourou Finale Ecolier 2024: 6 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Logica, giochi,
+  strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2024_ecolier_finale"></div>
 
@@ -49,7 +53,7 @@ level: kangourou
 
 *Minimo numero di chiavi e disposizione fra quattro amici*
 
-![[src_kangourou_2024_ecolier_finale__probE2.png]]
+![[src_kangourou_2024_ecolier_finale__probe2.png]]
 
 ```tikz
 \begin{document}
@@ -89,7 +93,7 @@ level: kangourou
 
 *Minimum number of keys and arrangement among four friends*
 
-![[src_kangourou_2024_ecolier_finale__probE2.png]]
+![[src_kangourou_2024_ecolier_finale__probe2.png]]
 
 ```tikz
 \begin{document}

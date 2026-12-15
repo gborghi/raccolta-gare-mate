@@ -5,6 +5,9 @@ competition: Regional Mathematical Olympiad 2010
 family: rmo
 year: '2010'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2010: 6 quesiti (RMO, India). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2010"></div>
 
@@ -19,7 +22,7 @@ level: RMO
 
 > Let $ABCDEF$ be a convex hexagon in which the diagonals $AD$, $BE$, $CF$ are concurrent at $O$. Suppose the area of triangle $OAF$ is the geometric mean of those of $OAB$ and $OEF$; and the area of triangle $OBC$ is the geometric mean of those of $OAB$ and $OCD$. Prove that the area of triangle $OED$ is the geometric mean of those of $OCD$ and $OEF$.
 
-![[src_rmo_2010__Q01.png]]
+![[src_rmo_2010__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_trigonometria|Trigonometric techniques]]
@@ -35,7 +38,7 @@ level: RMO
 
 > Sia $ABCDEF$ un esagono convesso in cui le diagonali $AD$, $BE$, $CF$ sono concorrenti in $O$. Si supponga che l'area del triangolo $OAF$ sia la media geometrica delle aree di $OAB$ e $OEF$; e che l'area del triangolo $OBC$ sia la media geometrica delle aree di $OAB$ e $OCD$. Dimostrare che l'area del triangolo $OED$ è la media geometrica delle aree di $OCD$ e $OEF$.
 
-![[src_rmo_2010__Q01.png]]
+![[src_rmo_2010__q01.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -146,7 +149,7 @@ level: RMO
 
 > Let $ABC$ be a triangle in which $\angle A = 60^\circ$. Let $BE$ and $CF$ be the bisectors of the angles $\angle B$ and $\angle C$ with $E$ on $AC$ and $F$ on $AB$. Let $M$ be the reflection of $A$ in the line $EF$. Prove that $M$ lies on $BC$.
 
-![[src_rmo_2010__Q05.png]]
+![[src_rmo_2010__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -162,7 +165,7 @@ level: RMO
 
 > Sia $ABC$ un triangolo in cui $\angle A = 60^\circ$. Siano $BE$ e $CF$ le bisettrici degli angoli $\angle B$ e $\angle C$, con $E$ su $AC$ e $F$ su $AB$. Sia $M$ la riflessione di $A$ rispetto alla retta $EF$. Dimostrare che $M$ giace su $BC$.
 
-![[src_rmo_2010__Q05.png]]
+![[src_rmo_2010__q05.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]

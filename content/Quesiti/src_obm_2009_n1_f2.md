@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2009 — Nível 1 — Fase 2
 family: obm
 year: '2009'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2009 — Nível 1 — Fase 2: 9 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2009_n1_f2"></div>
 
@@ -33,7 +37,7 @@ level: OBM Nível 1
 
 > La figura accanto mostra case di carte a $1$, $2$ e $3$ livelli. Per costruire queste case di carte, sono state utilizzate rispettivamente $2$, $7$ e $15$ carte. Quante carte saranno necessarie per costruire una casa di carte a $5$ livelli?
 
-![[src_obm_2009_n1_f2__Q01.png]]
+![[src_obm_2009_n1_f2__q01.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
@@ -49,7 +53,7 @@ level: OBM Nível 1
 
 > The figure alongside shows houses of cards of $1$, $2$ and $3$ tiers. To build these houses of cards, $2$, $7$ and $15$ cards were used, respectively. How many cards will be needed to build a house of cards of $5$ tiers?
 
-![[src_obm_2009_n1_f2__Q01.png]]
+![[src_obm_2009_n1_f2__q01.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_conteggio|Conteggio]]
@@ -193,7 +197,7 @@ level: OBM Nível 1
 
 > Mariazinha vuole coprire la superficie superiore di un tavolo rettangolare dalle dimensioni di $88$ cm per $95$ cm con fogli quadrati di cartoncino di lato $10$ cm, partendo da un angolo, come mostrato nella figura. I fogli vengono tagliati da un rotolo largo $10$ cm e disposti in file, senza sovrapposizioni, fino a raggiungere i bordi. Poiché i fogli non devono superare i bordi, vengono piegati oltre i bordi, formando regioni rettangolari con due spessori di fogli (regione grigia) e una regione rettangolare con quattro spessori di fogli (regione grigio scuro). Qual è l'area della regione coperta da quattro fogli?
 
-![[src_obm_2009_n1_f2__Q04.png]]
+![[src_obm_2009_n1_f2__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -210,7 +214,7 @@ level: OBM Nível 1
 
 > Mariazinha wants to cover the top of a rectangular table measuring $88$ cm by $95$ cm with square sheets of cardstock of side $10$ cm, starting from one corner, as shown in the figure. The sheets are cut from a roll $10$ cm wide and placed in rows, without superpositions, up to reaching the borders. Since the sheets must not surpass the edges, they are folded over the borders, forming rectangular regions with two thicknesses of sheets (gray region) and a rectangular region with four thicknesses of sheets (dark gray region). What is the area of the region covered by four sheets?
 
-![[src_obm_2009_n1_f2__Q04.png]]
+![[src_obm_2009_n1_f2__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -348,7 +352,7 @@ level: OBM Nível 1
 >
 > b) Con figure composte da tre triangoli, qual è il perimetro massimo che si può ottenere?
 
-![[src_obm_2009_n1_f2__Q07.png]]
+![[src_obm_2009_n1_f2__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]
@@ -368,7 +372,7 @@ level: OBM Nível 1
 > 
 > b) With figures of three triangles, what is the largest perimeter that can be obtained?
 
-![[src_obm_2009_n1_f2__Q07.png]]
+![[src_obm_2009_n1_f2__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]

@@ -5,6 +5,9 @@ competition: China Mathematical Olympiad 2006
 family: cmo
 year: '2006'
 level: China Mathematical Olympiad
+description: >-
+  China Mathematical Olympiad 2006: 6 quesiti (Cina). Argomenti principali:
+  Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmo_2006"></div>
 

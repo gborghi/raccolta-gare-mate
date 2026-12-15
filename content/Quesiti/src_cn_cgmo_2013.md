@@ -5,6 +5,9 @@ competition: China Girls' Mathematical Olympiad 2013
 family: cgmo
 year: '2013'
 level: China Girls' Mathematical Olympiad
+description: >-
+  China Girls' Mathematical Olympiad 2013: 7 quesiti (Cina). Argomenti
+  principali: Combinatoria, Algebra, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cgmo_2013"></div>
 
@@ -19,7 +22,7 @@ level: China Girls' Mathematical Olympiad
 
 > As shown in Fig. 2.1, in a trapezoid $ABCD$, $AB \parallel CD$, $\odot O_1$ is tangent to the segments $DA$, $AB$, $BC$, $\odot O_2$ is tangent to the segments $BC$, $CD$, $DA$. Let $P$ be the tangent point of $\odot O_1$ with $AB$, and $Q$ be the tangent point of $\odot O_2$ with $CD$. Prove that $AC$, $BD$, $PQ$ are concurrent.
 
-![[src_cn_cgmo_b11_w225__Q02.png]]
+![[src_cn_cgmo_b11_w225__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -35,7 +38,7 @@ level: China Girls' Mathematical Olympiad
 
 > Come mostrato nella Fig. 2.1, in un trapezio $ABCD$, $AB \parallel CD$, $\odot O_1$ è tangente ai segmenti $DA$, $AB$, $BC$, $\odot O_2$ è tangente ai segmenti $BC$, $CD$, $DA$. Sia $P$ il punto di tangenza di $\odot O_1$ con $AB$, e sia $Q$ il punto di tangenza di $\odot O_2$ con $CD$. Dimostrare che $AC$, $BD$, $PQ$ sono concorrenti.
 
-![[src_cn_cgmo_b11_w225__Q02.png]]
+![[src_cn_cgmo_b11_w225__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -185,7 +188,7 @@ level: China Girls' Mathematical Olympiad
 
 > As shown in Fig. 7.1 and Fig. 7.2, $\odot O_1$ and $\odot O_2$ are tangent externally at point $T$. The quadrilateral $ABCD$ is inscribed in $\odot O_1$. The lines $DA$ and $CB$ intersect $\odot O_2$ at points $E$ and $F$, respectively. $BN$, the bisector of $\angle ABF$, intersects the segment $EF$ at point $N$. Line $FT$ intersects the arc $AT$ (which does not contain $B$) at point $M$. Prove that $M$ is the excenter of $\triangle BCN$.
 
-![[src_cn_cgmo_b11_w225__Q07.png]]
+![[src_cn_cgmo_b11_w225__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -201,7 +204,7 @@ level: China Girls' Mathematical Olympiad
 
 > Come mostrato nelle Fig. 7.1 e 7.2, $\odot O_1$ e $\odot O_2$ sono tangenti esternamente nel punto $T$. Il quadrilatero $ABCD$ è inscritto in $\odot O_1$. Le rette $DA$ e $CB$ intersecano $\odot O_2$ nei punti $E$ e $F$, rispettivamente. $BN$, la bisettrice di $\angle ABF$, interseca il segmento $EF$ nel punto $N$. La retta $FT$ interseca l'arco $AT$ (che non contiene $B$) nel punto $M$. Dimostrare che $M$ è l'escentro di $\triangle BCN$.
 
-![[src_cn_cgmo_b11_w225__Q07.png]]
+![[src_cn_cgmo_b11_w225__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]

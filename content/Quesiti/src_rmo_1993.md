@@ -5,6 +5,9 @@ competition: Regional Mathematical Olympiad 1993
 family: rmo
 year: '1993'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 1993: 8 quesiti (RMO, India). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_1993"></div>
 

@@ -5,6 +5,9 @@ competition: Kangourou Coppa squadre 2019 Semifinale A
 family: kangourou
 year: '2019'
 level: squadre
+description: >-
+  Kangourou Coppa squadre 2019 Semifinale A: 15 quesiti (Italia). Argomenti
+  principali: Geometria piana, Aritmetica / Teoria dei Numeri, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2019_squadre_semifinale_a"></div>
 

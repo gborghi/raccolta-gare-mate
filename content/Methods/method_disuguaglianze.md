@@ -4,6 +4,9 @@ tipo: method
 concept_id: method_disuguaglianze
 tags:
   - graph/method
+description: >-
+  Metodo: Disuguaglianze classiche. 200 quesiti risolti con questo metodo.
+  Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/method_disuguaglianze.webp" alt="" loading="lazy">
 

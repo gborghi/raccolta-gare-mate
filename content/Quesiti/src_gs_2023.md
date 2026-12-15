@@ -5,6 +5,10 @@ competition: Coppa Gauss 2023 - Gara a squadre (qualificazione)
 family: archimede
 year: '2023'
 level: squadre
+description: >-
+  Coppa Gauss 2023 - Gara a squadre (qualificazione): 21 quesiti (Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_gs_2023"></div>
 

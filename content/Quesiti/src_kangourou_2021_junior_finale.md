@@ -5,6 +5,9 @@ competition: Kangourou 2021 Junior - finale
 family: kangourou
 year: '2021'
 level: kangourou
+description: >-
+  Kangourou 2021 Junior - finale: 6 quesiti (kangourou, Italia). Argomenti
+  principali: Combinatoria, Algebra, Geometria solida.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2021_junior_finale"></div>
 

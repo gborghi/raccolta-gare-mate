@@ -5,6 +5,10 @@ competition: IMO 1987 (XXVIII International Mathematical Olympiad)
 family: imo
 year: '1987'
 level: IMO
+description: >-
+  IMO 1987 (XXVIII International Mathematical Olympiad): 5 quesiti (Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1987"></div>
 

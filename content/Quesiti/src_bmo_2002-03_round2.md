@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 2002-03 — Round 2
 family: bmo
 year: '2003'
 level: BMO Round 2
+description: >-
+  British Mathematical Olympiad 2002-03 — Round 2: 4 quesiti (2003, BMO Round 2,
+  Regno Unito). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Insiemi e funzioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_2002-03_round2"></div>
 

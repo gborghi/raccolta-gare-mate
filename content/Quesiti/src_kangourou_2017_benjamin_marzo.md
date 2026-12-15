@@ -5,6 +5,9 @@ competition: Kangourou 2017 Benjamin (gara marzo)
 family: kangourou
 year: '2017'
 level: kangourou
+description: >-
+  Kangourou 2017 Benjamin (gara marzo): 30 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2017_benjamin_marzo"></div>
 

@@ -5,6 +5,9 @@ competition: Coppa Galileo 2012 - Gara a squadre
 family: archimede
 year: '2012'
 level: squadre
+description: >-
+  Coppa Galileo 2012 - Gara a squadre: 24 quesiti (Italia). Argomenti
+  principali: Combinatoria, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_gs_2012_squadre"></div>
 

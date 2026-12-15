@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2024 — Nível 3 — Fase x
 family: obm
 year: '2024'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2024 — Nível 3 — Fase x: 6 quesiti (OBM
+  Nível 3). Argomenti principali: Combinatoria, Algebra, Aritmetica / Teoria dei
+  Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2024_n3_fx"></div>
 

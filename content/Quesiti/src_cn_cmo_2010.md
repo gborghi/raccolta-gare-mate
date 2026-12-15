@@ -5,6 +5,9 @@ competition: China Mathematical Olympiad 2010
 family: cmo
 year: '2010'
 level: China Mathematical Olympiad
+description: >-
+  China Mathematical Olympiad 2010: 6 quesiti (Cina). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmo_2010"></div>
 
@@ -19,7 +22,7 @@ level: China Mathematical Olympiad
 
 > As shown below, two circles $\Gamma_1$, $\Gamma_2$ intersect at points $A$, $B$. One line passing through $B$ intersects $\Gamma_1$, $\Gamma_2$ at points $C$, $D$; another line passing through $B$ intersects $\Gamma_1$, $\Gamma_2$ at points $E$, $F$; and line $CF$ intersects $\Gamma_1$, $\Gamma_2$ at points $P$, $Q$, respectively. Let $M$, $N$ be the middle points of arc $\widehat{PB}$ (on $\Gamma_1$) and arc $\widehat{QB}$ (on $\Gamma_2$), respectively. Draw lines $CM$ and $FN$. Prove that $C$, $F$, $M$, $N$ are concyclic. (Posed by Xiong Bin)
 
-![[src_cn_cmo_2010__Q01.png]]
+![[src_cn_cmo_2010__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_trigonometria|Trigonometria]]
@@ -35,7 +38,7 @@ level: China Mathematical Olympiad
 
 > Come mostrato di seguito, due circonferenze $\Gamma_1$, $\Gamma_2$ si intersecano nei punti $A$, $B$. Una retta passante per $B$ interseca $\Gamma_1$, $\Gamma_2$ nei punti $C$, $D$; un'altra retta passante per $B$ interseca $\Gamma_1$, $\Gamma_2$ nei punti $E$, $F$; e la retta $CF$ interseca $\Gamma_1$, $\Gamma_2$ nei punti $P$, $Q$, rispettivamente. Siano $M$, $N$ i punti medi dell'arco $\widehat{PB}$ (su $\Gamma_1$) e dell'arco $\widehat{QB}$ (su $\Gamma_2$), rispettivamente. Tracciare le rette $CM$ e $FN$. Dimostrare che $C$, $F$, $M$, $N$ sono conciclici. (Proposto da Xiong Bin)
 
-![[src_cn_cmo_2010__Q01.png]]
+![[src_cn_cmo_2010__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_trigonometria|Trigonometria]]

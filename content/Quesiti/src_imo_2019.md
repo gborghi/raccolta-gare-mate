@@ -5,6 +5,9 @@ competition: IMO 2019 papers
 family: imo
 year: '2019'
 level: IMO
+description: >-
+  IMO 2019 papers: 6 quesiti (Italia). Argomenti principali: Aritmetica / Teoria
+  dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_2019"></div>
 

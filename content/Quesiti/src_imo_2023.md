@@ -5,6 +5,9 @@ competition: IMO 2023 papers
 family: imo
 year: '2023'
 level: IMO
+description: >-
+  IMO 2023 papers: 6 quesiti (Italia). Argomenti principali: Algebra, Aritmetica
+  / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_2023"></div>
 

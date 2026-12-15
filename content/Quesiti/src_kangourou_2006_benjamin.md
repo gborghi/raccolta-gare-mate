@@ -5,6 +5,9 @@ competition: Kangourou 2006 - Benjamin (marzo)
 family: kangourou
 year: '2006'
 level: kangourou
+description: >-
+  Kangourou 2006 - Benjamin (marzo): 30 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2006_benjamin"></div>
 

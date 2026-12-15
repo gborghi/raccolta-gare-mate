@@ -5,6 +5,10 @@ competition: Japan Junior Mathematical Olympiad 2026 — Yosen (Preliminary)
 family: jjmo
 year: '2026'
 level: JJMO Yosen
+description: >-
+  Japan Junior Mathematical Olympiad 2026 — Yosen (Preliminary): 12 quesiti
+  (JJMO Yosen, Giappone). Argomenti principali: Combinatoria, Geometria piana,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo24yqa_yosen"></div>
 
@@ -19,7 +23,7 @@ level: JJMO Yosen
 
 > Triangle $ABC$ and rectangle $DFGE$ are positioned as shown in the figure, with $BC = 8$ and $FG = 4$. Segment $DE$ intersects segments $AF$ and $AG$ at points $P$ and $Q$ respectively. The areas of triangles $DFP$ and $EGQ$ are $1$ and $2$, respectively. Find the area of triangle $ABC$. (Here $XY$ denotes the length of segment $XY$.)
 
-![[src_jjmo24yqa_yosen__Q01.png]]
+![[src_jjmo24yqa_yosen__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -36,7 +40,7 @@ level: JJMO Yosen
 
 > Il triangolo $ABC$ e il rettangolo $DFGE$ sono disposti come mostrato nella figura, con $BC = 8$ e $FG = 4$. Il segmento $DE$ interseca i segmenti $AF$ e $AG$ nei punti $P$ e $Q$, rispettivamente. Le aree dei triangoli $DFP$ e $EGQ$ sono $1$ e $2$, rispettivamente. Determinare l'area del triangolo $ABC$. (Qui $XY$ denota la lunghezza del segmento $XY$.)
 
-![[src_jjmo24yqa_yosen__Q01.png]]
+![[src_jjmo24yqa_yosen__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -160,7 +164,7 @@ level: JJMO Yosen
 > 
 > Assignments that coincide under rotation or reflection are still counted as distinct.
 
-![[src_jjmo24yqa_yosen__Q05.png]]
+![[src_jjmo24yqa_yosen__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_simmetria|Simmetria]], [[method_doppio_conteggio|Doppio conteggio]]
@@ -182,7 +186,7 @@ level: JJMO Yosen
 >
 > Le assegnazioni che coincidono per rotazione o riflessione sono comunque conteggiate come distinte.
 
-![[src_jjmo24yqa_yosen__Q05.png]]
+![[src_jjmo24yqa_yosen__q05.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]]
@@ -232,7 +236,7 @@ level: JJMO Yosen
 
 > In the $xy$-plane, consider the $37$ lattice points (points whose coordinates are both integers) at distance at most $\sqrt{10}$ from the origin; call these **good points**. An arrangement places coins on one or more good points. A good point $(a,b)$ is called **well-covered** if there exists a good point $(c,d)$ bearing a coin such that $|a-c| = |b-d|$. A **safe arrangement** is an arrangement in which every good point is well-covered. Let $n$ be the minimum number of coins used in any safe arrangement. How many safe arrangements use exactly $n$ coins?
 
-![[src_jjmo24yqa_yosen__Q07.png]]
+![[src_jjmo24yqa_yosen__q07.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -249,7 +253,7 @@ level: JJMO Yosen
 
 > Nel piano $xy$, si considerino i punti della reticolazione $37$ (punti le cui coordinate sono entrambe intere) a distanza non superiore a $\sqrt{10}$ dall'origine; tali punti siano chiamati **punti buoni**. Una disposizione colloca monete su uno o più punti buoni. Un punto buono $(a,b)$ è detto **ben coperto** se esiste un punto buono $(c,d)$ su cui si trova una moneta tale che $|a-c| = |b-d|$. Una **disposizione sicura** è una disposizione in cui ogni punto buono è ben coperto. Sia $n$ il numero minimo di monete impiegate in qualsiasi disposizione sicura. Quante disposizioni sicure utilizzano esattamente $n$ monete?
 
-![[src_jjmo24yqa_yosen__Q07.png]]
+![[src_jjmo24yqa_yosen__q07.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_analitica|Geometria analitica]]

@@ -5,6 +5,9 @@ competition: Coupe Animath Automne 2017
 family: coupe_animath
 year: '2017'
 level: Coupe Animath Automne
+description: >-
+  Coupe Animath Automne 2017: 8 quesiti (Francia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_canimath_2017_automne"></div>
 

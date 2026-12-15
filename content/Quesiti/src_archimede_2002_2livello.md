@@ -5,6 +5,9 @@ competition: Archimede Gara 2º livello 2002
 family: archimede
 year: '2002'
 level: 2 livello
+description: >-
+  Archimede Gara 2º livello 2002: 15 quesiti (2 livello, Italia). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2002_2livello"></div>
 

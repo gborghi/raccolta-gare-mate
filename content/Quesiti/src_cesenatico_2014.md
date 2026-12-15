@@ -5,6 +5,9 @@ competition: Olimpiade Italiana (Cesenatico) 2014 - testi
 family: archimede
 year: '2014'
 level: nazionale
+description: >-
+  Olimpiade Italiana (Cesenatico) 2014 - testi: 6 quesiti (nazionale). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2014"></div>
 

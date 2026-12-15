@@ -5,6 +5,10 @@ competition: Olympiades Nationales de Mathématiques (Première) 2026
 family: olympiades_premiere
 year: '2026'
 level: Olympiades Première
+description: >-
+  Olympiades Nationales de Mathématiques (Première) 2026: 26 quesiti (Olympiades
+  Première, Francia). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Geometria piana, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_oprem_2026"></div>
 
@@ -203,7 +207,7 @@ level: Olympiades Première
 
 > Esercizio 1 (tutti i candidati) - La metà non è stupida. Un secchio ha la forma di un tronco di cono di raggio piccolo $r$, raggio grande $R > r$ e altezza totale $h$. (a) Giustifica che il volume totale è $\mathcal{V} = \frac{\pi h}{3}(r^2 + Rr + R^2)$. (b) Si riempie il secchio fino all'altezza $x$; sia $\rho$ il numero reale appartenente all'intervallo $[0,h]$ tale che, a questa altezza $x$, la superficie dell'acqua sia un disco di raggio $\rho$. Determinare $\rho$ in funzione di $x$, $r$, $R$ e $h$. (c) Supponi che $r = 1$, $R = 1.2$ e $h = 2$. Usando la calcolatrice, dà un valore approssimato di $x$ tale che il secchio sia riempito fino a metà della sua capacità. Perché non si può limitare la ricerca attorno al valore $x = 1$?
 
-![[src_oprem_2026__Q04.png]]
+![[src_oprem_2026__q04.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -221,7 +225,7 @@ level: Olympiades Première
 
 > Exercise 1 (all candidates) - Half is not stupid. A bucket has the shape of a truncated cone of small radius $r$, large radius $R > r$ and total height $h$. (a) Justify that the total volume is $\mathcal{V} = \frac{\pi h}{3}(r^2 + Rr + R^2)$. (b) One fills the bucket up to height $x$; let $\rho$ be the real number belonging to the interval $[0,h]$ such that the surface of the water at this height $x$ is a disc of radius $\rho$. Determine $\rho$ in terms of $x$, $r$, $R$ and $h$. (c) Suppose that $r = 1$, $R = 1.2$ and $h = 2$. Using your calculator, give an approximate value of $x$ so that the bucket is filled to half of its capacity. Why can one not limit the search around the value $x = 1$?
 
-![[src_oprem_2026__Q04.png]]
+![[src_oprem_2026__q04.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_simmetria|Using symmetry]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]
@@ -268,7 +272,7 @@ level: Olympiades Première
 
 > Esercizio 1 (tutti i candidati) - Triominò. I seguenti poligoni, formati da tre quadrati, sono chiamati triominò. Ci interessano le tassellazioni, mediante triominò, di griglie (o, in (b) e (c), di porzioni di griglie) di formato $a \times b$, dove $a$ denota il loro numero di righe e $b$ il loro numero di colonne. La figura a fianco mostra un esempio di tassellazione di una griglia in cui si pone $a = 2$ e $b = 6$. Sia $n$ un numero intero naturale non nullo. (a) È possibile tassellare una griglia di formato $2^n \times 2^n$? (b) Si rimuove il quadrato in alto a sinistra di una tale griglia; è allora possibile tassellare questa griglia così modificata (si parte dalla griglia di dimensioni $n = 1$ e poi $n = 2$ per generalizzare)? (c) Mostrare che il risultato precedente rimane vero quando, all'inizio, si rimuove una qualsiasi delle celle della griglia completa $2^n \times 2^n$.
 
-![[src_oprem_2026__Q05.png]]
+![[src_oprem_2026__q05.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -286,7 +290,7 @@ level: Olympiades Première
 
 > Exercise 1 (all candidates) - Triominoes. The following polygons, formed of three squares, are called triominoes. We are interested in tilings by triominoes of grids (or, in (b) and (c), of pieces of grids) of format $a \times b$, where $a$ denotes their number of lines and $b$ their number of columns. The figure opposite shows an example of a tiling of a grid in which one sets $a = 2$ and $b = 6$. Let $n$ be a non-zero natural integer. (a) Is it possible to tile a grid of format $2^n \times 2^n$? (b) One removes the top-left square of such a grid; is it then possible to tile this so modified grid (one starts from the grid of size $n = 1$ then $n = 2$ in order to generalize)? (c) Show that the preceding result remains true when one removes whichever of the cells of the complete grid $2^n \times 2^n$ at the start.
 
-![[src_oprem_2026__Q05.png]]
+![[src_oprem_2026__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_induzione|Induzione]], [[method_colorazione|Colorazione]], [[method_casework|Casework]], [[method_congruenze|Modular arithmetic / congruences]]
@@ -1093,7 +1097,7 @@ level: Olympiades Première
 
 > Esercizio 3 (candidato del percorso generale CHE NON segue l'indirizzo matematico, e TUTTI i candidati del percorso tecnologico) - Triominò (bis). Torniamo qui alle tassellazioni con triominò (cfr. la domanda 5 dell'esercizio 1) di griglie (qui complete) $a \times b$, rettangolari, eventualmente quadrate, sulle quali vengono poste alcune domande complementari. Si raccomanda di non disegnare le griglie con la penna, ma i triominò con la matita. Per aiutarsi, come bozzetto preliminare, si può disegnare la griglia già tracciata mostrata a fronte. (1) Rappresenta una tassellazione della griglia nel caso in cui $a = 3$ e $b = 6$.
 
-![[src_oprem_2026__Q20.png]]
+![[src_oprem_2026__q20.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1111,7 +1115,7 @@ level: Olympiades Première
 
 > Exercise 3 (general-track candidate NOT following the maths specialty, and ALL candidates of the technological track) - Triominoes (bis). We come back here on the tilings by triominoes (cf. question 5 of exercise 1) of grids (here, complete) $a \times b$, rectangular, possibly square, on which some complementary questions are posed. It is recommended not to draw the grids with a pen, but the triominoes with a pencil. One may, to help oneself, as a rough draft, draw the already traced grids shown opposite. (1) Represent a tiling of the grid in the case where $a = 3$ and $b = 6$.
 
-![[src_oprem_2026__Q20.png]]
+![[src_oprem_2026__q20.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_colorazione|Colorazione]]
@@ -1258,7 +1262,7 @@ level: Olympiades Première
 
 > Esercizio 3 - Lavori manuali. Sulle bande $2 \times 16$ mostrate di fronte, una simmetria di un triomino disegnato in nero rispetto all'asse $\Delta_1$ ha prodotto, all'altra estremità, il triomino tinto di chiaro. Per simmetria di questo nuovo triomino rispetto all'asse $\Delta_2$, poi del triomino nuovo-nuovo rispetto a $\Delta_3$, e così via. (4a) Disegna la tua copia in scala $1/2$ della banda 1) dell'enunciato, poi sostituisci ogni simmetria con un piano chiaro, assicurandoti che i triomini restino visibili. Infine taglia lungo le tue linee. Si ottiene una ghirlanda di $8$ triomini identici. Perché? Anche la seconda banda fornisce $8$ di essi. (4b) Scopri il nastro (con la domanda sulla banda $2 \times 16$) seguendo le parti complementari correlate.
 
-![[src_oprem_2026__Q23.png]]
+![[src_oprem_2026__q23.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1276,7 +1280,7 @@ level: Olympiades Première
 
 > Exercise 3 - Manual works. On the bands $2 \times 16$ shown opposite, a symmetry of a triomino drawn in black with respect to the axis $\Delta_1$ gave the triomino tinted in light at the other end. By symmetry of this new triomino with respect to the axis $\Delta_2$, then of the new-new triomino with respect to $\Delta_3$, and so on. (4a) Draw your copy at scale $1/2$ of band 1) of the statement, then replace each symmetry by a light plane, making sure that the triominoes remain visible. Finally cut along your traits. One obtains a garland of $8$ identical triominoes. Why? The second band also furnishes $8$ of them. (4b) Discover the bandeau (with the question on the $2 \times 16$ band) following the related complementary parts.
 
-![[src_oprem_2026__Q23.png]]
+![[src_oprem_2026__q23.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_casework|Casework]]

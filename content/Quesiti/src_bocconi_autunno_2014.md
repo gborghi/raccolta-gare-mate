@@ -5,6 +5,9 @@ competition: Giochi d'Autunno 2014
 family: bocconi
 year: '2014'
 level: Giochi d'Autunno
+description: >-
+  Giochi d'Autunno 2014: 18 quesiti (Italia). Argomenti principali: Aritmetica /
+  Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_autunno_2014"></div>
 
@@ -81,7 +84,7 @@ level: Giochi d'Autunno
 
 > Collocate nella parte ancora bianca della scacchiera i quattro pezzi attualmente alla sua destra, in modo da ricoprire completamente la scacchiera.
 
-![[src_bocconi_autunno_2014__Q03.png]]
+![[src_bocconi_autunno_2014__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -98,7 +101,7 @@ level: Giochi d'Autunno
 
 > Place the four pieces currently to its right on the still-white part of the chessboard, so as to completely cover the chessboard.
 
-![[src_bocconi_autunno_2014__Q03.png]]
+![[src_bocconi_autunno_2014__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -116,7 +119,7 @@ level: Giochi d'Autunno
 
 > Collocate tutti i numeri $2, 6, 7, 8, 9, 10, 12$ e $14$ nelle caselle ancora vuote del "$5$" della figura, in modo che i numeri scritti in ognuna delle tre righe (orizzontali) di quattro caselle e in ognuna delle due colonne (verticali) di tre caselle abbiano sempre per somma $27$.
 
-![[src_bocconi_autunno_2014__Q04.png]]
+![[src_bocconi_autunno_2014__q04.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_backward|Backward]]
@@ -133,7 +136,7 @@ level: Giochi d'Autunno
 
 > Place all the numbers $2, 6, 7, 8, 9, 10, 12$ and $14$ in the still-empty cells of the "$5$" in the figure, so that the sum of the numbers written in each of the three horizontal rows of four cells and in each of the two vertical columns of three cells is always $27$.
 
-![[src_bocconi_autunno_2014__Q04.png]]
+![[src_bocconi_autunno_2014__q04.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casework|Case analysis]], [[method_backward|Working backwards]]
@@ -151,7 +154,7 @@ level: Giochi d'Autunno
 
 > Completate le caselle ancora vuote del triangolo della figura, sapendo che il numero di ogni casella (a partire dal piano più alto) deve essere la media aritmetica dei numeri delle due caselle sottostanti su cui si appoggia.
 
-![[src_bocconi_autunno_2014__Q05.png]]
+![[src_bocconi_autunno_2014__q05.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_backward|Backward]]
@@ -168,7 +171,7 @@ level: Giochi d'Autunno
 
 > Complete the still-empty cells of the triangle in the figure, knowing that the number in each cell (starting from the top level) must be the arithmetic mean of the numbers in the two cells below it on which it rests.
 
-![[src_bocconi_autunno_2014__Q05.png]]
+![[src_bocconi_autunno_2014__q05.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_backward|Working backwards]]
@@ -217,7 +220,7 @@ level: Giochi d'Autunno
 
 > In figura vedete un solido che, quando è poggiato su un tavolo, ha tutte le sue facce (piane) orizzontali o verticali. Quante facce ha, al minimo, questo solido?
 
-![[src_bocconi_autunno_2014__Q07.png]]
+![[src_bocconi_autunno_2014__q07.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]
@@ -234,7 +237,7 @@ level: Giochi d'Autunno
 
 > In the figure, you see a solid that, when placed on a table, has all its (flat) faces either horizontal or vertical. What is the minimum number of faces this solid can have?
 
-![[src_bocconi_autunno_2014__Q07.png]]
+![[src_bocconi_autunno_2014__q07.png]]
 
 **Topic:** [[topic_geometria_solida|Solid geometry]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casework|Case analysis]], [[method_estremalita|Extremal principle]]
@@ -252,7 +255,7 @@ level: Giochi d'Autunno
 
 > Per terra, nella sua camera, Jacob ha trovato il pezzo di un puzzle che vedete in figura. Qual è la sua area, sapendo che tutti gli archi di circonferenza sono delle semicirconferenze che hanno lo stesso raggio?
 
-![[src_bocconi_autunno_2014__Q08.png]]
+![[src_bocconi_autunno_2014__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Sfruttamento della simmetria]]
@@ -269,7 +272,7 @@ level: Giochi d'Autunno
 
 > On the floor in his room, Jacob found the piece of a puzzle shown in the figure. What is its area, given that all the circular arcs are semicircles with the same radius?
 
-![[src_bocconi_autunno_2014__Q08.png]]
+![[src_bocconi_autunno_2014__q08.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
@@ -292,7 +295,7 @@ level: Giochi d'Autunno
 > 3) Le aree di A e B sono uguali.
 > 4) Le informazioni date non ci permettono di dare una risposta (al confronto tra le aree di A e B).
 
-![[src_bocconi_autunno_2014__Q09.png]]
+![[src_bocconi_autunno_2014__q09.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Sfruttamento della simmetria]]
@@ -313,7 +316,7 @@ level: Giochi d'Autunno
 > 3) The areas of A and B are equal.
 > 4) The information given does not allow us to give an answer (to the comparison between the areas of A and B).
 
-![[src_bocconi_autunno_2014__Q09.png]]
+![[src_bocconi_autunno_2014__q09.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
@@ -370,7 +373,7 @@ level: Giochi d'Autunno
 
 > Mettete $5$ cinque gettoni in un ordine tale per cui compaia un numero di cinque cifre che sia multiplo di $2015$.
 
-![[src_bocconi_autunno_2014__Q11.png]]
+![[src_bocconi_autunno_2014__q11.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_congruenze|Aritmetica modulare / congruenze]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -387,7 +390,7 @@ level: Giochi d'Autunno
 
 > Place $5$ five tokens in such an order that a five-digit number that is a multiple of $2015$ appears.
 
-![[src_bocconi_autunno_2014__Q11.png]]
+![[src_bocconi_autunno_2014__q11.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]
@@ -406,7 +409,7 @@ level: Giochi d'Autunno
 
 > Per decorare la vetrina del suo negozio di articoli sportivi, Nando ha costruito la piramide che vedete e che è formata da $385$ palline da tennis. Ciascun livello della costruzione è un quadrato. Il livello più alto è formato da $1$ sola pallina. Quello sottostante da $4$ palline, quello ancora sottostante da $9$ ecc. Quanti piani ha la piramide?
 
-![[src_bocconi_autunno_2014__Q12.png]]
+![[src_bocconi_autunno_2014__q12.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_conteggio|Conteggio]]
@@ -423,7 +426,7 @@ level: Giochi d'Autunno
 
 > To decorate the window display of his sports goods store, Nando built the pyramid you see, which is made up of $385$ tennis balls. Each level of the structure is a square. The top level consists of just $1$ ball. The level below that consists of $4$ balls, the one below that of $9$, and so on. How many levels does the pyramid have?
 
-![[src_bocconi_autunno_2014__Q12.png]]
+![[src_bocconi_autunno_2014__q12.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_ricorsione|Recursion]], [[method_conteggio|Combinatorial counting]]
@@ -441,7 +444,7 @@ level: Giochi d'Autunno
 
 > Il quadrato grande ha un'area di $3045 \text{ cm}^2$. Guardate al suo interno la stella (più scura): è stata costruita congiungendo i vertici del quadrato grande con i centri dei quadrati più piccoli. Qual è l'area della stella?
 
-![[src_bocconi_autunno_2014__Q13.png]]
+![[src_bocconi_autunno_2014__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Sfruttamento della simmetria]]
@@ -458,7 +461,7 @@ level: Giochi d'Autunno
 
 > The large square has an area of $3045 \text{ cm}^2$. Look inside it at the star (darker): it was constructed by joining the vertices of the large square to the centers of the smaller squares. What is the area of the star?
 
-![[src_bocconi_autunno_2014__Q13.png]]
+![[src_bocconi_autunno_2014__q13.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]

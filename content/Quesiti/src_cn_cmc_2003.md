@@ -5,6 +5,9 @@ competition: China Mathematical Competition 2003
 family: cmc
 year: '2003'
 level: China Mathematical Competition
+description: >-
+  China Mathematical Competition 2003: 15 quesiti (Cina). Argomenti principali:
+  Algebra, Geometria analitica, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmc_2003"></div>
 
@@ -58,7 +61,7 @@ level: China Mathematical Competition
 
 > Suppose $a, b \in \mathbf{R}$, where $ab \neq 0$. Then the graph of the straight line $ax - y + b = 0$ and the graph of the conic section $ax^2 + ay^2 = ab$ is ( ).
 
-![[src_cn_cmc_2003__Q02.png]]
+![[src_cn_cmc_2003__q02.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_casework|Casework]]
@@ -77,7 +80,7 @@ level: China Mathematical Competition
 
 > Sia $a, b \in \mathbf{R}$, dove $ab \neq 0$. Allora il grafico della retta $ax - y + b = 0$ e il grafico della sezione conica $ax^2 + ay^2 = ab$ è ( ).
 
-![[src_cn_cmc_2003__Q02.png]]
+![[src_cn_cmc_2003__q02.png]]
 
 > [!warning] Estratto da verificare con la fonte.
 

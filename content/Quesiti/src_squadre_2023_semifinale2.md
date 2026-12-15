@@ -5,6 +5,9 @@ competition: Gara a Squadre 2023 - Semifinale 2
 family: archimede
 year: '2023'
 level: squadre
+description: >-
+  Gara a Squadre 2023 - Semifinale 2: 16 quesiti (squadre, Italia). Argomenti
+  principali: Geometria piana, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_squadre_2023_semifinale2"></div>
 

@@ -5,6 +5,10 @@ competition: Semifinale Campionati Internazionali di Giochi Matematici 2012
 family: bocconi
 year: '2012'
 level: Semifinale Campionati Internazionali di Giochi Matematici
+description: >-
+  Semifinale Campionati Internazionali di Giochi Matematici 2012: 17 quesiti
+  (Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Logica,
+  giochi, strategie, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_semifinale_2012"></div>
 
@@ -23,7 +27,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > 
 > Quale era il numero di targa della macchina rossa?
 
-![[src_bocconi_semifinale_2012__Q01.png]]
+![[src_bocconi_semifinale_2012__q01.png]]
 
 **Topic:** [[topic_logica|Logica]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -44,7 +48,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 >
 > What was the license plate number of the red car?
 
-![[src_bocconi_semifinale_2012__Q01.png]]
+![[src_bocconi_semifinale_2012__q01.png]]
 
 **Topic:** [[topic_logica|Logic, games, strategies]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -66,7 +70,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > 
 > Nota: ci sono due possibili soluzioni; basta che ne indichiate una.
 
-![[src_bocconi_semifinale_2012__Q02.png]]
+![[src_bocconi_semifinale_2012__q02.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -87,7 +91,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 >
 > Note: there are two possible solutions; you only need to indicate one of them.
 
-![[src_bocconi_semifinale_2012__Q02.png]]
+![[src_bocconi_semifinale_2012__q02.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]], [[topic_logica|Logic, games, strategies]]
 **Metodo:** [[method_casework|Case analysis]], [[method_conteggio|Combinatorial counting]]
@@ -148,7 +152,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > 
 > Quante volte, allora, era passato a fianco della tribuna (indicata con un pallino nero in figura)?
 
-![[src_bocconi_semifinale_2012__Q04.png]]
+![[src_bocconi_semifinale_2012__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_ricorsione|Ricorsione]]
@@ -169,7 +173,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 >
 > So how many times had he passed alongside the grandstand (indicated by a black dot in the figure)?
 
-![[src_bocconi_semifinale_2012__Q04.png]]
+![[src_bocconi_semifinale_2012__q04.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_logica|Logic, games, strategies]], [[topic_geometria_piana|Plane geometry]]
@@ -231,7 +235,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > 
 > Qual è il numero minimo di uova complessivamente depositate perché ciascuna delle otto cassette abbia almeno un uovo e ciascun lato del pollaio contenga esattamente 10 uova?
 
-![[src_bocconi_semifinale_2012__Q06.png]]
+![[src_bocconi_semifinale_2012__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]], [[method_doppio_conteggio|Doppio conteggio]]
@@ -252,7 +256,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 >
 > What is the minimum total number of eggs laid so that each of the eight boxes has at least one egg and each side of the henhouse contains exactly 10 eggs?
 
-![[src_bocconi_semifinale_2012__Q06.png]]
+![[src_bocconi_semifinale_2012__q06.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_logica|Logic, games, strategies]]
@@ -275,7 +279,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > 
 > Quante, al massimo?
 
-![[src_bocconi_semifinale_2012__Q07.png]]
+![[src_bocconi_semifinale_2012__q07.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_colorazione|Colorazione]], [[method_casework|Casework]]
@@ -296,7 +300,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 >
 > What's the maximum number?
 
-![[src_bocconi_semifinale_2012__Q07.png]]
+![[src_bocconi_semifinale_2012__q07.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]]
@@ -359,7 +363,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > 
 > Trovate quella della terza riga.
 
-![[src_bocconi_semifinale_2012__Q09.png]]
+![[src_bocconi_semifinale_2012__q09.png]]
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_doppio_conteggio|Doppio conteggio]]
@@ -380,7 +384,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 >
 > Find the sum for the third row.
 
-![[src_bocconi_semifinale_2012__Q09.png]]
+![[src_bocconi_semifinale_2012__q09.png]]
 
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Arithmetic / Number theory]], [[topic_logica|Logic, games, strategies]]
@@ -447,7 +451,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > 
 > Qual è l'ultimo numero (che indicherete con le ordinarie cifre decimali) che Milena è riuscita a scrivere completamente?
 
-![[src_bocconi_semifinale_2012__Q11.png]]
+![[src_bocconi_semifinale_2012__q11.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -468,7 +472,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 >
 > What is the last number (which you will indicate using ordinary decimal digits) that Milena managed to write in full?
 
-![[src_bocconi_semifinale_2012__Q11.png]]
+![[src_bocconi_semifinale_2012__q11.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_conteggio|Combinatorial counting]], [[method_casework|Case analysis]]
@@ -490,7 +494,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > 
 > Quali sono i numeri della prima riga?
 
-![[src_bocconi_semifinale_2012__Q12.png]]
+![[src_bocconi_semifinale_2012__q12.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]], [[method_doppio_conteggio|Doppio conteggio]]
@@ -511,7 +515,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 >
 > What are the numbers in the first row?
 
-![[src_bocconi_semifinale_2012__Q12.png]]
+![[src_bocconi_semifinale_2012__q12.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]], [[topic_logica|Logic, games, strategies]]
@@ -534,7 +538,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > 
 > Qual è al minimo la superficie del quadrato (in cm$^2$)?
 
-![[src_bocconi_semifinale_2012__Q13.png]]
+![[src_bocconi_semifinale_2012__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_estremalita|Estremalità]]
@@ -555,7 +559,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 >
 > What is the minimum area of the square (in cm$^2$)?
 
-![[src_bocconi_semifinale_2012__Q13.png]]
+![[src_bocconi_semifinale_2012__q13.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_aritmetica|Arithmetic / Number theory]]
@@ -617,7 +621,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > 
 > Quanto vale al massimo questo numero?
 
-![[src_bocconi_semifinale_2012__Q15.png]]
+![[src_bocconi_semifinale_2012__q15.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]], [[method_grafi|Grafi]], [[method_invarianti|Invarianti / monovarianti]]
@@ -638,7 +642,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 >
 > What is the maximum possible value of this number?
 
-![[src_bocconi_semifinale_2012__Q15.png]]
+![[src_bocconi_semifinale_2012__q15.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_logica|Logic, games, strategies]]
@@ -663,7 +667,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > 
 > Nota: se necessario, per scrivere il risultato finale si prenderà $1{,}414$ per $\sqrt{2}$ ; $1{,}732$ per $\sqrt{3}$ ; $2{,}236$ per $\sqrt{5}$.
 
-![[src_bocconi_semifinale_2012__Q16.png]]
+![[src_bocconi_semifinale_2012__q16.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]], [[method_simmetria|Sfruttamento della simmetria]]
@@ -686,7 +690,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 >
 > Note: if necessary, to write the final result, $1{,}414$ will be used for $\sqrt{2}$; $1{,}732$ for $\sqrt{3}$; $2{,}236$ for $\sqrt{5}$.
 
-![[src_bocconi_semifinale_2012__Q16.png]]
+![[src_bocconi_semifinale_2012__q16.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_trigonometria|Trigonometric techniques]]
@@ -709,7 +713,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > 
 > Per N=2012, qual è la carta eliminata subito dopo quella che ha il numero 2012? (Rispondete 0 se pensate che la carta 2012 sia quella che rimane alla fine del gioco).
 
-![[src_bocconi_semifinale_2012__Q17.png]]
+![[src_bocconi_semifinale_2012__q17.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_conteggio|Conteggio]], [[method_casework|Casework]], [[method_congruenze|Aritmetica modulare / congruenze]]
@@ -730,7 +734,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 >
 > For N = 2012, which card is removed immediately after the one numbered 2012? (Answer 0 if you think that card 2012 is the one left at the end of the game.)
 
-![[src_bocconi_semifinale_2012__Q17.png]]
+![[src_bocconi_semifinale_2012__q17.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_aritmetica|Arithmetic / Number theory]], [[topic_logica|Logic, games, strategies]]

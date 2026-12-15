@@ -5,6 +5,10 @@ competition: Kangourou 2013 marzo Pre-Ecolier
 family: kangourou
 year: '2013'
 level: kangourou
+description: >-
+  Kangourou 2013 marzo Pre-Ecolier: 24 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Logica, giochi, strategie,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2013_preecolier"></div>
 

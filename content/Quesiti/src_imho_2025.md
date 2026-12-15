@@ -5,6 +5,10 @@ competition: IMO 2025 (LXVI International Mathematical Olympiad)
 family: imo
 year: '2025'
 level: IMO
+description: >-
+  IMO 2025 (LXVI International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri, Equazioni
+  funzionali / successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_2025"></div>
 

@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2004 — Nível 3 — Fase 1
 family: obm
 year: '2004'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2004 — Nível 3 — Fase 1: 25 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2004_n3_f1"></div>
 
@@ -773,7 +777,7 @@ level: OBM Nível 3
 >
 > (A) 2 (B) $2+\sqrt{3}$ (C) $1+\sqrt{2}+\sqrt{3}$ (D) $\sqrt{2}\left(1+\sqrt{3}\right)$ (E) $5\sqrt{3}$
 
-![[src_obm_2004_n3_f1__Q13.png]]
+![[src_obm_2004_n3_f1__q13.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -793,7 +797,7 @@ level: OBM Nível 3
 > 
 > (A) 2 (B) $2+\sqrt{3}$ (C) $1+\sqrt{2}+\sqrt{3}$ (D) $\sqrt{2}\left(1+\sqrt{3}\right)$ (E) $5\sqrt{3}$
 
-![[src_obm_2004_n3_f1__Q13.png]]
+![[src_obm_2004_n3_f1__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_trigonometria|Trigonometria]]
@@ -1004,7 +1008,7 @@ level: OBM Nível 3
 >
 > (A) 1 (B) $\frac{6}{5}$ (C) $\frac{7}{5}$ (D) $\frac{8}{5}$ (E) $\frac{9}{5}$
 
-![[src_obm_2004_n3_f1__Q17.png]]
+![[src_obm_2004_n3_f1__q17.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1024,7 +1028,7 @@ level: OBM Nível 3
 > 
 > (A) 1 (B) $\frac{6}{5}$ (C) $\frac{7}{5}$ (D) $\frac{8}{5}$ (E) $\frac{9}{5}$
 
-![[src_obm_2004_n3_f1__Q17.png]]
+![[src_obm_2004_n3_f1__q17.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_casework|Case analysis]]
@@ -1135,7 +1139,7 @@ level: OBM Nível 3
 >
 > (A) 13 (B) 14 (C) 15 (D) 16 (E) 17
 
-![[src_obm_2004_n3_f1__Q19.png]]
+![[src_obm_2004_n3_f1__q19.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1157,7 +1161,7 @@ level: OBM Nível 3
 > 
 > (A) 13 (B) 14 (C) 15 (D) 16 (E) 17
 
-![[src_obm_2004_n3_f1__Q19.png]]
+![[src_obm_2004_n3_f1__q19.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_casework|Casework]]
@@ -1198,7 +1202,7 @@ level: OBM Nível 3
 >
 > (A) 113 (B) 123 (C) 122 (D) 132 (E) 152
 
-![[src_obm_2004_n3_f1__Q20.png]]
+![[src_obm_2004_n3_f1__q20.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1218,7 +1222,7 @@ level: OBM Nível 3
 > 
 > (A) 113 (B) 123 (C) 122 (D) 132 (E) 152
 
-![[src_obm_2004_n3_f1__Q20.png]]
+![[src_obm_2004_n3_f1__q20.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_doppio_conteggio|Doppio conteggio]]

@@ -5,6 +5,10 @@ competition: IMO 2010 (LI International Mathematical Olympiad)
 family: imo
 year: '2010'
 level: IMO
+description: >-
+  IMO 2010 (LI International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Equazioni funzionali / successioni, Algebra, Aritmetica
+  / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_2010"></div>
 

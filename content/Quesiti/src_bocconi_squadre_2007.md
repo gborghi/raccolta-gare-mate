@@ -5,6 +5,9 @@ competition: Gara a Squadre 2007
 family: bocconi
 year: '2007'
 level: Gara a Squadre
+description: >-
+  Gara a Squadre 2007: 20 quesiti (Italia). Argomenti principali: Aritmetica /
+  Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_squadre_2007"></div>
 
@@ -121,7 +124,7 @@ level: Gara a Squadre
 > 
 > Determinate il valore del rapporto $S/y$.
 
-![[src_bocconi_squadre_2007__Q04.png]]
+![[src_bocconi_squadre_2007__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -139,7 +142,7 @@ level: Gara a Squadre
 >
 > Determine the value of the ratio $S/y$.
 
-![[src_bocconi_squadre_2007__Q04.png]]
+![[src_bocconi_squadre_2007__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_coordinate|Coordinate method]], [[method_simmetria|Using symmetry]]
@@ -159,7 +162,7 @@ level: Gara a Squadre
 > 
 > Quanto misura il lato del quadro di Amerigo? (Se nel corso dei calcoli incontrate $\sqrt{2}$, $\sqrt{3}$ o $\pi$, dovete approssimarli rispettivamente con 1,41, con 1,73, con 3,14 in modo da esprimere il risultato con un numero con due cifre decimali.)
 
-![[src_bocconi_squadre_2007__Q05.png]]
+![[src_bocconi_squadre_2007__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]], [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_stima|Stima e approssimazione]]
@@ -176,7 +179,7 @@ level: Gara a Squadre
 >
 > How long is the side of Amerigo's square? (If, during the calculations, you encounter $\sqrt{2}$, $\sqrt{3}$, or $\pi$, you must approximate them respectively with 1.41, 1.73, and 3.14 so as to express the result as a number with two decimal places.)
 
-![[src_bocconi_squadre_2007__Q05.png]]
+![[src_bocconi_squadre_2007__q05.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_aritmetica|Arithmetic / Number theory]]
@@ -425,7 +428,7 @@ level: Gara a Squadre
 
 > Quanto misura il percorso più breve per una formica che si trova in $A$ e vuole raggiungere il punto $B$, muovendosi lungo le facce del parallelepipedo in figura? (Dovete approssimare la soluzione per difetto, arrotondando alla prima cifra decimale.)
 
-![[src_bocconi_squadre_2007__Q13.png]]
+![[src_bocconi_squadre_2007__q13.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]]
@@ -441,7 +444,7 @@ level: Gara a Squadre
 
 > What is the length of the shortest path for an ant located at $A$ that wants to reach point $B$, moving along the faces of the parallelepiped shown in the figure? (You must approximate the solution by underestimation, rounding to the first decimal place.)
 
-![[src_bocconi_squadre_2007__Q13.png]]
+![[src_bocconi_squadre_2007__q13.png]]
 
 
 **Topic:** [[topic_geometria_solida|Solid geometry]], [[topic_geometria_piana|Plane geometry]]
@@ -567,7 +570,7 @@ level: Gara a Squadre
 > 
 > Aiutatela a completare la figura in modo da trovare i numeri mancanti!
 
-![[src_bocconi_squadre_2007__Q17.png]]
+![[src_bocconi_squadre_2007__q17.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -587,7 +590,7 @@ level: Gara a Squadre
 >
 > Help her complete the figure so that the missing numbers can be found!
 
-![[src_bocconi_squadre_2007__Q17.png]]
+![[src_bocconi_squadre_2007__q17.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_casework|Case analysis]], [[method_conteggio|Combinatorial counting]]
@@ -607,7 +610,7 @@ level: Gara a Squadre
 > 
 > Quanto vale, al massimo, questo perimetro?
 
-![[src_bocconi_squadre_2007__Q18.png]]
+![[src_bocconi_squadre_2007__q18.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]
@@ -625,7 +628,7 @@ level: Gara a Squadre
 >
 > What is the maximum possible value of this perimeter?
 
-![[src_bocconi_squadre_2007__Q18.png]]
+![[src_bocconi_squadre_2007__q18.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_aritmetica|Arithmetic / Number theory]]
@@ -646,7 +649,7 @@ level: Gara a Squadre
 > 
 > Quali sono le caselle da evitare? (Scrivetele in ordine crescente e scrivete 0 se pensate che non ci siano caselle da evitare.)
 
-![[src_bocconi_squadre_2007__Q19.png]]
+![[src_bocconi_squadre_2007__q19.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_casework|Casework]], [[method_invarianti|Invarianti]]
@@ -664,7 +667,7 @@ level: Gara a Squadre
 >
 > Which squares should be avoided? (Write them in ascending order, and write 0 if you think there are no squares to avoid.)
 
-![[src_bocconi_squadre_2007__Q19.png]]
+![[src_bocconi_squadre_2007__q19.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_logica|Logic, games, strategies]]
 **Metodo:** [[method_colorazione|Colouring / parity]], [[method_casework|Case analysis]], [[method_invarianti|Invariants / monovariants]]

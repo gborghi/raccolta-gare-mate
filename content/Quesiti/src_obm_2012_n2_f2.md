@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2012 — Nível 2 — Fase 2
 family: obm
 year: '2012'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2012 — Nível 2 — Fase 2: 9 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2012_n2_f2"></div>
 
@@ -37,7 +41,7 @@ level: OBM Nível 2
 >
 > *Nota:* Il cavallo si muove a forma di $L$: due caselle in una direzione e poi una casella in direzione perpendicolare, come illustrato nella figura.
 
-![[src_obm_2012_n2_f2__Q01.png]]
+![[src_obm_2012_n2_f2__q01.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
@@ -55,7 +59,7 @@ level: OBM Nível 2
 > 
 > *Note:* The knight moves in an $L$-shape: two squares in one direction and then one square in a perpendicular direction, as illustrated in the figure.
 
-![[src_obm_2012_n2_f2__Q01.png]]
+![[src_obm_2012_n2_f2__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]], [[method_grafi|Graph theory]]
@@ -229,7 +233,7 @@ level: OBM Nível 2
 
 > Una formica deve percorrere le rette nere della figura sottostante dal vertice $A$ al vertice $B$. Sapendo che il vertice $B$ si trova a appena un quadrato in alto a destra rispetto al vertice $A$, e che la formica non può passare attraverso i vertici del piccolo quadrato interno, determina il numero di percorsi diversi che la formica può seguire.
 
-![[src_obm_2012_n2_f2__Q05.png]]
+![[src_obm_2012_n2_f2__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -245,7 +249,7 @@ level: OBM Nível 2
 
 > An ant must walk along the black lines of the figure below from vertex $A$ to vertex $B$. Knowing that vertex $B$ is just one square to the upper-right of vertex $A$, and that the ant cannot pass through the vertices of the small inner square, determine the number of different paths the ant can take.
 
-![[src_obm_2012_n2_f2__Q05.png]]
+![[src_obm_2012_n2_f2__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]

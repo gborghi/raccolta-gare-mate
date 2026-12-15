@@ -5,6 +5,9 @@ competition: Regional Mathematical Olympiad 2008
 family: rmo
 year: '2008'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2008: 6 quesiti (RMO, India). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2008"></div>
 

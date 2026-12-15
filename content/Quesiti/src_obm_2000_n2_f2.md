@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2000 — Nível 2 — Fase 2
 family: obm
 year: '2000'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2000 — Nível 2 — Fase 2: 6 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2000_n2_f2"></div>
 
@@ -133,7 +137,7 @@ level: OBM Nível 2
 >
 > L'angolo $\widehat{FAE}$ misura $20^\circ$. Trovare l'angolo $\widehat{EGB}$.
 
-![[src_obm_2000_n2_f2__Q03.png]]
+![[src_obm_2000_n2_f2__q03.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
@@ -151,7 +155,7 @@ level: OBM Nível 2
 > 
 > The angle $\widehat{FAE}$ measures $20^\circ$. Find the angle $\widehat{EGB}$.
 
-![[src_obm_2000_n2_f2__Q03.png]]
+![[src_obm_2000_n2_f2__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -188,7 +192,7 @@ level: OBM Nível 2
 >
 > Trovare la lunghezza del lato del quadrato $I$.
 
-![[src_obm_2000_n2_f2__Q04.png]]
+![[src_obm_2000_n2_f2__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_casework|Casework]]
@@ -206,7 +210,7 @@ level: OBM Nível 2
 > 
 > Find the side length of square $I$.
 
-![[src_obm_2000_n2_f2__Q04.png]]
+![[src_obm_2000_n2_f2__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_casework|Casework]]

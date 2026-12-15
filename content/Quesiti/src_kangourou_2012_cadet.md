@@ -5,6 +5,9 @@ competition: Kangourou 2012 Cadet (gara marzo)
 family: kangourou
 year: '2012'
 level: kangourou
+description: >-
+  Kangourou 2012 Cadet (gara marzo): 30 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2012_cadet"></div>
 

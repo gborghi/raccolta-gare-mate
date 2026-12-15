@@ -5,6 +5,9 @@ competition: China National Team Selection Test 2009
 family: ctst
 year: '2009'
 level: China National Team Selection Test
+description: >-
+  China National Team Selection Test 2009: 6 quesiti (Cina). Argomenti
+  principali: Combinatoria, Aritmetica / Teoria dei Numeri, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_ctst_2009"></div>
 
@@ -19,7 +22,7 @@ level: China National Team Selection Test
 
 > Let $D$ be a point on side $BC$ of triangle $ABC$ such that $\angle CAD = \angle CBA$. A circle with center $O$ passes through $B$, $D$, and meets segments $AB$, $AD$ at $E$, $F$, respectively. Lines $BF$ and $DE$ meet at point $G$. $M$ is the midpoint of $AG$. Prove that $CM \perp AO$.
 
-![[src_cn_ctst_2009__Q01.png]]
+![[src_cn_ctst_2009__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -35,7 +38,7 @@ level: China National Team Selection Test
 
 > Sia $D$ un punto sul lato $BC$ del triangolo $ABC$ tale che $\angle CAD = \angle CBA$. Una circonferenza avente centro in $O$ passa per $B$ e $D$, e interseca i segmenti $AB$ e $AD$ rispettivamente nei punti $E$ e $F$. Le rette $BF$ e $DE$ si incontrano nel punto $G$. $M$ è il punto medio di $AG$. Dimostrare che $CM \perp AO$.
 
-![[src_cn_ctst_2009__Q01.png]]
+![[src_cn_ctst_2009__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]

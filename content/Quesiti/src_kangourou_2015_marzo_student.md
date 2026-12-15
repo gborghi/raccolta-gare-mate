@@ -5,6 +5,10 @@ competition: Kangourou 2015 gara 19 marzo Student
 family: kangourou
 year: '2015'
 level: kangourou
+description: >-
+  Kangourou 2015 gara 19 marzo Student: 30 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2015_marzo_student"></div>
 

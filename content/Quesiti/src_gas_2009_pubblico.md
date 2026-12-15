@@ -5,6 +5,9 @@ competition: Gara a Squadre 2009 - Gara del Pubblico
 family: archimede
 year: '2009'
 level: squadre
+description: >-
+  Gara a Squadre 2009 - Gara del Pubblico: 20 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_gas_2009_pubblico"></div>
 

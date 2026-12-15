@@ -5,6 +5,10 @@ competition: Gara a Squadre Archimede 2012 (locale)
 family: archimede
 year: '2012'
 level: squadre
+description: >-
+  Gara a Squadre Archimede 2012 (locale): 24 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_gs_2012"></div>
 

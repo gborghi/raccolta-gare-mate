@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 2000 — Round 1
 family: bmo
 year: '2000'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 2000 — Round 1: 5 quesiti (BMO Round 1, Regno
+  Unito). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo1_2000"></div>
 

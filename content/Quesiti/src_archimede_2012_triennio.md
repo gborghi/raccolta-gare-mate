@@ -5,6 +5,9 @@ competition: Giochi di Archimede 2012 - Triennio
 family: archimede
 year: '2012'
 level: triennio
+description: >-
+  Giochi di Archimede 2012 - Triennio: 13 quesiti (triennio, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2012_triennio"></div>
 

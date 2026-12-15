@@ -5,6 +5,9 @@ competition: Gara a Squadre 2010
 family: bocconi
 year: '2010'
 level: Gara a Squadre
+description: >-
+  Gara a Squadre 2010: 20 quesiti (Italia). Argomenti principali: Aritmetica /
+  Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_squadre_2010"></div>
 
@@ -21,7 +24,7 @@ level: Gara a Squadre
 > 
 > Qual è il perimetro di questa parte del campo (gialla o comunque più scura in figura)?
 
-![[src_bocconi_squadre_2010__Q01.png]]
+![[src_bocconi_squadre_2010__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Sfruttamento della simmetria]]
@@ -40,7 +43,7 @@ level: Gara a Squadre
 >
 > What is the perimeter of this part of the field (yellow or otherwise darker in the figure)?
 
-![[src_bocconi_squadre_2010__Q01.png]]
+![[src_bocconi_squadre_2010__q01.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
@@ -63,7 +66,7 @@ level: Gara a Squadre
 > - risulti $a < c$; $d < e \le f \le g$; $h \le i$;
 > - … un piccolo aiuto: $h$ è un numero dispari.
 
-![[src_bocconi_squadre_2010__Q02.png]]
+![[src_bocconi_squadre_2010__q02.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -84,7 +87,7 @@ level: Gara a Squadre
 > - $a < c$; $d < e \le f \le g$; $h \le i$;
 > - … a little hint: $h$ is an odd number.
 
-![[src_bocconi_squadre_2010__Q02.png]]
+![[src_bocconi_squadre_2010__q02.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casework|Case analysis]], [[method_conteggio|Combinatorial counting]]
@@ -395,7 +398,7 @@ level: Gara a Squadre
 > 
 > Seguendo questo criterio, quante carte si devono stampare in tutto?
 
-![[src_bocconi_squadre_2010__Q11.png]]
+![[src_bocconi_squadre_2010__q11.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_inclusione_esclusione|Inclusione-esclusione]], [[method_casework|Casework]]
@@ -414,7 +417,7 @@ level: Gara a Squadre
 >
 > Following this criterion, how many cards must be printed in total?
 
-![[src_bocconi_squadre_2010__Q11.png]]
+![[src_bocconi_squadre_2010__q11.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_aritmetica|Arithmetic / Number theory]]
@@ -579,7 +582,7 @@ level: Gara a Squadre
 > 
 > (attenzione: un quadrato è un particolare rettangolo!)
 
-![[src_bocconi_squadre_2010__Q16.png]]
+![[src_bocconi_squadre_2010__q16.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -598,7 +601,7 @@ level: Gara a Squadre
 >
 > (Note: a square is a special type of rectangle!)
 
-![[src_bocconi_squadre_2010__Q16.png]]
+![[src_bocconi_squadre_2010__q16.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_geometria_piana|Plane geometry]]

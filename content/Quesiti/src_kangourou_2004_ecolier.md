@@ -5,6 +5,9 @@ competition: Kangourou 2004 Ecolier (18 marzo)
 family: kangourou
 year: '2004'
 level: kangourou
+description: >-
+  Kangourou 2004 Ecolier (18 marzo): 24 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2004_ecolier"></div>
 

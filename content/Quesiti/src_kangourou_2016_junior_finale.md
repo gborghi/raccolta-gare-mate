@@ -5,6 +5,10 @@ competition: Kangourou 2016 Junior (finale Cervia)
 family: kangourou
 year: '2016'
 level: kangourou
+description: >-
+  Kangourou 2016 Junior (finale Cervia): 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2016_junior_finale"></div>
 
@@ -91,7 +95,7 @@ level: kangourou
 
 *Diametro moneta B che rotola due giri attorno ad A*
 
-![[src_kangourou_2016_junior_finale__probJ3.png]]
+![[src_kangourou_2016_junior_finale__probj3.png]]
 
 ```tikz
 \begin{document}
@@ -119,7 +123,7 @@ level: kangourou
 
 *Diameter of coin B, which rolls two turns around A*
 
-![[src_kangourou_2016_junior_finale__probJ3.png]]
+![[src_kangourou_2016_junior_finale__probj3.png]]
 
 ```tikz
 \begin{document}
@@ -213,7 +217,7 @@ level: kangourou
 
 *Massimo rapporto area parallelogramma su esagono regolare*
 
-![[src_kangourou_2016_junior_finale__probJ6.png]]
+![[src_kangourou_2016_junior_finale__probj6.png]]
 
 ```tikz
 \begin{document}
@@ -252,7 +256,7 @@ level: kangourou
 
 *Maximum ratio of the area of a parallelogram to that of a regular hexagon*
 
-![[src_kangourou_2016_junior_finale__probJ6.png]]
+![[src_kangourou_2016_junior_finale__probj6.png]]
 
 ```tikz
 \begin{document}

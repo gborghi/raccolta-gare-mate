@@ -4,6 +4,9 @@ tipo: method
 concept_id: method_conteggio
 tags:
   - graph/method
+description: >-
+  Metodo: Conteggio combinatorio. 1.189 quesiti risolti con questo metodo.
+  Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/method_conteggio.webp" alt="" loading="lazy">
 

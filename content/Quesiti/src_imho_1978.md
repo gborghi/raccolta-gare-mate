@@ -5,6 +5,10 @@ competition: IMO 1978 (XX International Mathematical Olympiad)
 family: imo
 year: '1978'
 level: IMO
+description: >-
+  IMO 1978 (XX International Mathematical Olympiad): 3 quesiti (Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1978"></div>
 

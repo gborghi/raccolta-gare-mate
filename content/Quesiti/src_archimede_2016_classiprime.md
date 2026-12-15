@@ -5,6 +5,9 @@ competition: Gara Nazionale Classi Prime 2016
 family: archimede
 year: '2016'
 level: Classi Prime
+description: >-
+  Gara Nazionale Classi Prime 2016: 18 quesiti (Italia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2016_classiprime"></div>
 

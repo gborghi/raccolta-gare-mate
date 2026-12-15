@@ -5,6 +5,10 @@ competition: Kangourou Coppa Ecolier squadre 2019 Semifinale A
 family: kangourou
 year: '2019'
 level: kangourou
+description: >-
+  Kangourou Coppa Ecolier squadre 2019 Semifinale A: 15 quesiti (kangourou,
+  Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2019_ecolier_semifinale_a"></div>
 

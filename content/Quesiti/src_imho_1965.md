@@ -5,6 +5,9 @@ competition: IMO 1965 (VII International Mathematical Olympiad)
 family: imo
 year: '1965'
 level: IMO
+description: >-
+  IMO 1965 (VII International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Algebra, Geometria piana, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1965"></div>
 

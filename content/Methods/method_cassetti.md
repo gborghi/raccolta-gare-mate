@@ -4,6 +4,9 @@ tipo: method
 concept_id: method_cassetti
 tags:
   - graph/method
+description: >-
+  Metodo: Principio dei cassetti. 100 quesiti risolti con questo metodo.
+  Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/method_cassetti.webp" alt="" loading="lazy">
 

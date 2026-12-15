@@ -5,6 +5,10 @@ competition: Kangourou 2008 - Ecolier finale nazionale (Mirabilandia)
 family: kangourou
 year: '2008'
 level: kangourou
+description: >-
+  Kangourou 2008 - Ecolier finale nazionale (Mirabilandia): 6 quesiti
+  (kangourou, Italia). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Logica, giochi, strategie, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2008_ecolier_maggio"></div>
 
@@ -49,7 +53,7 @@ level: kangourou
 
 *Eliminare due caselle per uguaglianza vera*
 
-![[src_kangourou_2008_ecolier_maggio__probE2.png]]
+![[src_kangourou_2008_ecolier_maggio__probe2.png]]
 
 > Nella griglia sottostante non si può eliminare il simbolo $=$, ma si possono eliminare due caselle, in modo che l'uguaglianza che ne risulta sia verificata. Scrivi tale uguaglianza.
 > 
@@ -68,7 +72,7 @@ level: kangourou
 
 *Remove two boxes for true equality*
 
-![[src_kangourou_2008_ecolier_maggio__probE2.png]]
+![[src_kangourou_2008_ecolier_maggio__probe2.png]]
 
 > In the grid below, the symbol $=$ cannot be removed, but two cells can be removed so that the resulting equality holds. Write that equality.
 >
@@ -161,7 +165,7 @@ level: kangourou
 
 *Dopo quanti secondi Pimpy di nuovo accanto ad Arturo*
 
-![[src_kangourou_2008_ecolier_maggio__probE5.png]]
+![[src_kangourou_2008_ecolier_maggio__probe5.png]]
 
 > Arturo il canguro e la sua sorellina Pimpy stanno giocando a correre sul contorno di un'aiuola a forma di triangolo equilatero. Entrambi fanno un salto ogni secondo, ma Arturo copre la distanza di un lato con 10 salti mentre Pimpy ha bisogno di 15 salti. Se partono insieme e continuano entrambi a correre nello stesso verso, dopo quanti secondi Pimpy si trova per la prima volta di nuovo di fianco ad Arturo?
 
@@ -178,7 +182,7 @@ level: kangourou
 
 *After how many seconds will Pimpy be next to Arturo again?*
 
-![[src_kangourou_2008_ecolier_maggio__probE5.png]]
+![[src_kangourou_2008_ecolier_maggio__probe5.png]]
 
 > Arturo the kangaroo and his little sister Pimpy are playing a running game around the perimeter of a triangular flower bed that is equilateral. Both of them jump once every second, but Arturo covers the length of one side in 10 jumps, whereas Pimpy needs 15 jumps. If they start together and both keep running in the same direction, after how many seconds will Pimpy first be alongside Arturo again?
 
@@ -196,7 +200,7 @@ level: kangourou
 
 *Tagliare e ricomporre la torta (due tagli)*
 
-![[src_kangourou_2008_ecolier_maggio__probE6.png]]
+![[src_kangourou_2008_ecolier_maggio__probe6.png]]
 
 > Al pasticcere Claudio è stata commissionata una grande torta avente la forma del triangolo disegnato sul foglio quadrettato a destra (il lato di ogni quadretto rappresenta 5 centimetri). Dopo averla farcita di crema Claudio si accorge di averla fatta delle dimensioni giuste, ma della forma disegnata a sinistra. Naturalmente la torta non può essere capovolta! Il suo aiutante gli suggerisce che per soddisfare il cliente basta che, prima di coprirla con la glassa, tagli due grosse fette e le accosti diversamente a quel che resta della torta. Al posto di Claudio come faresti? (vedi figura)
 
@@ -212,7 +216,7 @@ level: kangourou
 
 *Cut and reassemble the cake (two cuts)*
 
-![[src_kangourou_2008_ecolier_maggio__probE6.png]]
+![[src_kangourou_2008_ecolier_maggio__probe6.png]]
 
 > Confectioner Claudio has been commissioned to make a large cake shaped like the triangle drawn on the grid paper on the right (each square side represents 5 centimetres). After filling the cake with cream, Claudio realizes that he has made it the right size but in the shape drawn on the left. Naturally, the cake can't be turned upside down! His assistant suggests that, to satisfy the customer, all Claudio has to do—before covering the cake with icing—is cut out two large slices and join them to what's left of the cake in a different arrangement. If you were in Claudio's shoes, what would you do? (see figure)
 

@@ -5,6 +5,9 @@ competition: 'IMO 1988 (29th IMO, Canberra)'
 family: imo
 year: '1988'
 level: IMO
+description: >-
+  IMO 1988 (29th IMO, Canberra): 6 quesiti (Italia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Disuguaglianze, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_1988"></div>
 

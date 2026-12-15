@@ -5,6 +5,10 @@ competition: International Zhautykov Olympiad 2018 — Day 2
 family: izho
 year: '2018'
 level: Giorno 2
+description: >-
+  International Zhautykov Olympiad 2018 — Day 2: 3 quesiti (Giorno 2,
+  Kazakistan). Argomenti principali: Combinatoria, Disuguaglianze, Equazioni
+  funzionali / successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_izho_2018_d2"></div>
 

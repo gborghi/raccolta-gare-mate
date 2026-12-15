@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2007 — Nível 1 — Fase 1
 family: obm
 year: '2007'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2007 — Nível 1 — Fase 1: 20 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2007_n1_f1"></div>
 
@@ -228,7 +232,7 @@ level: OBM Nível 1
 >
 > (A) 20 \quad (B) 25 \quad (C) 30 \quad (D) 40 \quad (E) 50
 
-![[src_obm_2007_n1_f1__Q04.png]]
+![[src_obm_2007_n1_f1__q04.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -247,7 +251,7 @@ level: OBM Nível 1
 > 
 > (A) 20 \quad (B) 25 \quad (C) 30 \quad (D) 40 \quad (E) 50
 
-![[src_obm_2007_n1_f1__Q04.png]]
+![[src_obm_2007_n1_f1__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Careful reading of the text]]
@@ -403,7 +407,7 @@ level: OBM Nível 1
 >
 > (A) 1 \quad (B) 2 \quad (C) 3 \quad (D) 4 \quad (E) 5
 
-![[src_obm_2007_n1_f1__Q07.png]]
+![[src_obm_2007_n1_f1__q07.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -423,7 +427,7 @@ level: OBM Nível 1
 > 
 > (A) 1 \quad (B) 2 \quad (C) 3 \quad (D) 4 \quad (E) 5
 
-![[src_obm_2007_n1_f1__Q07.png]]
+![[src_obm_2007_n1_f1__q07.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -574,7 +578,7 @@ level: OBM Nível 1
 >
 > (A) $80^\circ$ \quad (B) $90^\circ$ \quad (C) $100^\circ$ \quad (D) $110^\circ$ \quad (E) $120^\circ$
 
-![[src_obm_2007_n1_f1__Q10.png]]
+![[src_obm_2007_n1_f1__q10.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -594,7 +598,7 @@ level: OBM Nível 1
 > 
 > (A) $80^\circ$ \quad (B) $90^\circ$ \quad (C) $100^\circ$ \quad (D) $110^\circ$ \quad (E) $120^\circ$
 
-![[src_obm_2007_n1_f1__Q10.png]]
+![[src_obm_2007_n1_f1__q10.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -750,7 +754,7 @@ level: OBM Nível 1
 >
 > (A) 6 \quad (B) 7 \quad (C) 12 \quad (D) 14 \quad (E) 26
 
-![[src_obm_2007_n1_f1__Q13.png]]
+![[src_obm_2007_n1_f1__q13.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -770,7 +774,7 @@ level: OBM Nível 1
 > 
 > (A) 6 \quad (B) 7 \quad (C) 12 \quad (D) 14 \quad (E) 26
 
-![[src_obm_2007_n1_f1__Q13.png]]
+![[src_obm_2007_n1_f1__q13.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_congruenze|Congruenze]]
@@ -867,7 +871,7 @@ level: OBM Nível 1
 >
 > (A) 4 \quad (B) 6 \quad (C) 12 \quad (D) 24 \quad (E) 36
 
-![[src_obm_2007_n1_f1__Q15.png]]
+![[src_obm_2007_n1_f1__q15.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -887,7 +891,7 @@ level: OBM Nível 1
 > 
 > (A) 4 \quad (B) 6 \quad (C) 12 \quad (D) 24 \quad (E) 36
 
-![[src_obm_2007_n1_f1__Q15.png]]
+![[src_obm_2007_n1_f1__q15.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -928,7 +932,7 @@ level: OBM Nível 1
 >
 > (A) 28 \quad (B) 32 \quad (C) 33 \quad (D) 34 \quad (E) 35
 
-![[src_obm_2007_n1_f1__Q16.png]]
+![[src_obm_2007_n1_f1__q16.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -948,7 +952,7 @@ level: OBM Nível 1
 > 
 > (A) 28 \quad (B) 32 \quad (C) 33 \quad (D) 34 \quad (E) 35
 
-![[src_obm_2007_n1_f1__Q16.png]]
+![[src_obm_2007_n1_f1__q16.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -1100,7 +1104,7 @@ level: OBM Nível 1
 >
 > (A) 14 \quad (B) 24 \quad (C) 30 \quad (D) 32 \quad (E) 40
 
-![[src_obm_2007_n1_f1__Q19.png]]
+![[src_obm_2007_n1_f1__q19.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1120,7 +1124,7 @@ level: OBM Nível 1
 > 
 > (A) 14 \quad (B) 24 \quad (C) 30 \quad (D) 32 \quad (E) 40
 
-![[src_obm_2007_n1_f1__Q19.png]]
+![[src_obm_2007_n1_f1__q19.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_probabilita|Probabilità]]
 **Metodo:** [[method_conteggio|Conteggio]]

@@ -5,6 +5,10 @@ competition: Gara a Squadre 2015 - Gara di recupero (causa neve)
 family: archimede
 year: '2015'
 level: squadre
+description: >-
+  Gara a Squadre 2015 - Gara di recupero (causa neve): 24 quesiti (squadre,
+  Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_squadre_2015_recupero"></div>
 

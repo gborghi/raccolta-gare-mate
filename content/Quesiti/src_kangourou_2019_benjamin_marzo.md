@@ -5,6 +5,10 @@ competition: Kangourou 2019 Gara di Marzo Benjamin
 family: kangourou
 year: '2019'
 level: kangourou
+description: >-
+  Kangourou 2019 Gara di Marzo Benjamin: 30 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Logica, giochi,
+  strategie, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2019_benjamin_marzo"></div>
 

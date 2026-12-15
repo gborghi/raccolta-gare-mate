@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2017 — Yosen (Preliminary)
 family: jmo
 year: '2017'
 level: JMO Yosen
+description: >-
+  Japan Mathematical Olympiad 2017 — Yosen (Preliminary): 12 quesiti (JMO Yosen,
+  Giappone). Argomenti principali: Combinatoria, Geometria piana, Aritmetica /
+  Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo27yq_yosen"></div>
 
@@ -85,7 +89,7 @@ level: JMO Yosen
 > $$AP=269,\quad PQ=292,\quad QB=223,\qquad AR=387,\quad RS=263,\quad SD=176,$$
 > find the value of (total area of the black regions) $-$ (total area of the white regions). (If the answer contains a radical $\sqrt{XY}$, give the value $XY$ under the radical.)
 
-![[src_jmo27yq_yosen__Q03.png]]
+![[src_jmo27yq_yosen__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_simmetria|Simmetria]]
@@ -106,7 +110,7 @@ level: JMO Yosen
 >
 > trovare il valore di (area totale delle regioni nere) $-$ (area totale delle regioni bianche). (Se la risposta contiene un radicale $\sqrt{XY}$, dare il valore $XY$ sotto il radicale.)
 
-![[src_jmo27yq_yosen__Q03.png]]
+![[src_jmo27yq_yosen__q03.png]]
 
 **Argomento:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio combinatorio]], [[method_simmetria|Sfruttamento della simmetria]]
@@ -125,7 +129,7 @@ level: JMO Yosen
 
 > Three distinct points $D$, $B$, $C$ are collinear with $DB=BC=2$. Point $A$ satisfies $AB=AC$. Suppose there exists a circle $\Gamma$ tangent to line $AC$ at $A$ and tangent to line $DC$ at $D$. Let $E$ be the intersection of $\Gamma$ and line $AB$ other than $A$, and let $F$ be the intersection of line $CE$ and $\Gamma$ other than $E$. Find the length of segment $EF$. (If the answer contains a radical $\sqrt{XY}$, give the value $XY$ under the radical.)
 
-![[src_jmo27yq_yosen__Q04.png]]
+![[src_jmo27yq_yosen__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]
@@ -142,7 +146,7 @@ level: JMO Yosen
 
 > Tre punti distinti $D$, $B$, $C$ sono allineati con $DB=BC=2$. Il punto $A$ soddisfa $AB=AC$. Si supponga che esista una circonferenza $\Gamma$ tangente alla retta $AC$ in $A$ e tangente alla retta $DC$ in $D$. Sia $E$ l'intersezione di $\Gamma$ e della retta $AB$, diversa da $A$, e sia $F$ l'intersezione della retta $CE$ e di $\Gamma$, diversa da $E$. Trovare la lunghezza del segmento $EF$. (Se la risposta contiene un radicale $\sqrt{XY}$, dare il valore $XY$ sotto il radicale.)
 
-![[src_jmo27yq_yosen__Q04.png]]
+![[src_jmo27yq_yosen__q04.png]]
 
 **Argomento:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Tecniche trigonometriche]], [[method_coordinate|Metodo delle coordinate]]

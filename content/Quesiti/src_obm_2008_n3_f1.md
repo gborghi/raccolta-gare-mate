@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2008 — Nível 3 — Fase 1
 family: obm
 year: '2008'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2008 — Nível 3 — Fase 1: 25 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2008_n3_f1"></div>
 
@@ -37,7 +41,7 @@ level: OBM Nível 3
 >
 > (A) $\dfrac{3}{5}$ (B) $\dfrac{4}{5}$ (C) $1$ (D) $\dfrac{5}{4}$ (E) $\dfrac{5}{3}$
 
-![[src_obm_2008_n3_f1__Q01.png]]
+![[src_obm_2008_n3_f1__q01.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -55,7 +59,7 @@ level: OBM Nível 3
 > 
 > (A) $\dfrac{3}{5}$ (B) $\dfrac{4}{5}$ (C) $1$ (D) $\dfrac{5}{4}$ (E) $\dfrac{5}{3}$
 
-![[src_obm_2008_n3_f1__Q01.png]]
+![[src_obm_2008_n3_f1__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -150,7 +154,7 @@ level: OBM Nível 3
 >
 > (A) $\dfrac{9}{81}$ (B) $\dfrac{9}{80}$ (C) $\dfrac{81}{9}$ (D) $\dfrac{82}{9}$ (E) $9$
 
-![[src_obm_2008_n3_f1__Q03.png]]
+![[src_obm_2008_n3_f1__q03.png]]
 
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -170,7 +174,7 @@ level: OBM Nível 3
 > 
 > (A) $\dfrac{9}{81}$ (B) $\dfrac{9}{80}$ (C) $\dfrac{81}{9}$ (D) $\dfrac{82}{9}$ (E) $9$
 
-![[src_obm_2008_n3_f1__Q03.png]]
+![[src_obm_2008_n3_f1__q03.png]]
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]]
@@ -785,7 +789,7 @@ level: OBM Nível 3
 >
 > (A) $16$ (B) $25$ (C) $30$ (D) $60$ (E) $120$
 
-![[src_obm_2008_n3_f1__Q15.png]]
+![[src_obm_2008_n3_f1__q15.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
@@ -803,7 +807,7 @@ level: OBM Nível 3
 > 
 > (A) $16$ (B) $25$ (C) $30$ (D) $60$ (E) $120$
 
-![[src_obm_2008_n3_f1__Q15.png]]
+![[src_obm_2008_n3_f1__q15.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Simmetria]], [[method_conteggio|Combinatorial counting]]
@@ -1151,7 +1155,7 @@ level: OBM Nível 3
 >
 > (A) $1$ (B) $2$ (C) $5 - \sqrt[3]{98}$ (D) $\sqrt[3]{98}$ (E) $1 - \dfrac{\sqrt[3]{98}}{5}$
 
-![[src_obm_2008_n3_f1__Q22.png]]
+![[src_obm_2008_n3_f1__q22.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -1168,7 +1172,7 @@ level: OBM Nível 3
 > 
 > (A) $1$ (B) $2$ (C) $5 - \sqrt[3]{98}$ (D) $\sqrt[3]{98}$ (E) $1 - \dfrac{\sqrt[3]{98}}{5}$
 
-![[src_obm_2008_n3_f1__Q22.png]]
+![[src_obm_2008_n3_f1__q22.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -1209,7 +1213,7 @@ level: OBM Nível 3
 >
 > (A) $17$ (B) $18$ (C) $19$ (D) $20$ (E) $21$
 
-![[src_obm_2008_n3_f1__Q23.png]]
+![[src_obm_2008_n3_f1__q23.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
@@ -1227,7 +1231,7 @@ level: OBM Nível 3
 > 
 > (A) $17$ (B) $18$ (C) $19$ (D) $20$ (E) $21$
 
-![[src_obm_2008_n3_f1__Q23.png]]
+![[src_obm_2008_n3_f1__q23.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_fattorizzazione|Fattorizzazione]]

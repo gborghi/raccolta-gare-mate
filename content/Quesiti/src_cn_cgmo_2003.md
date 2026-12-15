@@ -5,6 +5,9 @@ competition: China Girls' Mathematical Olympiad 2003
 family: cgmo
 year: '2003'
 level: China Girls' Mathematical Olympiad
+description: >-
+  China Girls' Mathematical Olympiad 2003: 6 quesiti (Cina). Argomenti
+  principali: Combinatoria, Disuguaglianze, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cgmo_2003"></div>
 
@@ -22,7 +25,7 @@ level: China Girls' Mathematical Olympiad
 > and
 > $$\sqrt{S_{\triangle ABE}} + \sqrt{S_{\triangle ADF}} \le \sqrt{S_{\triangle ABC}}.$$
 
-![[src_cn_cgmo_2003__Q01.png]]
+![[src_cn_cgmo_2003__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_disuguaglianze|Disuguaglianze]]
 **Metodo:** [[method_disuguaglianze|Disuguaglianze]]
@@ -167,7 +170,7 @@ level: China Girls' Mathematical Olympiad
 > (2) $\angle BAC > 90^\circ$.
 > (posed by Xiong Bin)
 
-![[src_cn_cgmo_2003__Q05.png]]
+![[src_cn_cgmo_2003__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]

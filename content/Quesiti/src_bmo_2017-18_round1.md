@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 2017-18 — Round 1
 family: bmo
 year: '2017'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 2017-18 — Round 1: 6 quesiti (BMO Round 1, Regno
+  Unito). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_2017-18_round1"></div>
 

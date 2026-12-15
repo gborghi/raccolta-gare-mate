@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2015 — Nível 1 — Fase 2
 family: obm
 year: '2015'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2015 — Nível 1 — Fase 2: 9 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2015_n1_f2"></div>
 
@@ -33,7 +37,7 @@ level: OBM Nível 1
 
 > In un quadrato di perimetro $48$ cm, $M$ e $N$ sono i punti medi di due lati adiacenti. $O$ è il centro e $A$ è un vertice. Tagliando il quadrato lungo le linee tratteggiate e riassemblando i tre pezzi, si ottiene un rettangolo avente la stessa area del quadrato originale ma un perimetro diverso. Qual è questo perimetro?
 
-![[src_obm_2015_n1_f2__Q01.png]]
+![[src_obm_2015_n1_f2__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -49,7 +53,7 @@ level: OBM Nível 1
 
 > In a square of perimeter $48$ cm, $M$ and $N$ are midpoints of two adjacent sides. $O$ is the center and $A$ is a vertex. By cutting the square along the dashed lines and rearranging the three pieces, a rectangle is formed with the same area as the original square but a different perimeter. What is this perimeter?
 
-![[src_obm_2015_n1_f2__Q01.png]]
+![[src_obm_2015_n1_f2__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -129,7 +133,7 @@ level: OBM Nível 1
 >
 > (La striscia mostra pezzi rettangolari bianchi e neri alternati, disposti in una riga della lunghezza totale di $100$ cm.)
 
-![[src_obm_2015_n1_f2__Q03.png]]
+![[src_obm_2015_n1_f2__q03.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_piana|Geometria piana]]
@@ -147,7 +151,7 @@ level: OBM Nível 1
 > 
 > (The strip shows alternating black-and-white rectangular pieces arranged in a row of total length $100$ cm.)
 
-![[src_obm_2015_n1_f2__Q03.png]]
+![[src_obm_2015_n1_f2__q03.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -234,7 +238,7 @@ level: OBM Nível 1
 >
 > Nella Figura $30$, quante caselle grigie in più ci sono rispetto alle caselle bianche?
 
-![[src_obm_2015_n1_f2__Q05.png]]
+![[src_obm_2015_n1_f2__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]]
@@ -254,7 +258,7 @@ level: OBM Nível 1
 > 
 > In Figure $30$, how many more gray squares are there than white squares?
 
-![[src_obm_2015_n1_f2__Q05.png]]
+![[src_obm_2015_n1_f2__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]]
@@ -287,7 +291,7 @@ level: OBM Nível 1
 
 > Nella figura ci sono $12$ quadrati. Matilu vuole colorare i vertici di questi $12$ quadrati usando tre colori — verde, giallo e blu — in modo che ciascun quadrato abbia esattamente $2$ vertici verdi e $2$ vertici gialli. In quanti modi diversi si possono colorare questi vertici?
 
-![[src_obm_2015_n1_f2__Q06.png]]
+![[src_obm_2015_n1_f2__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -303,7 +307,7 @@ level: OBM Nível 1
 
 > In the figure there are $12$ squares. Matilu wants to paint the vertices of these $12$ squares using three colors — green, yellow, and blue — so that each square has exactly $2$ green vertices and $2$ yellow vertices. In how many different ways can these vertices be painted?
 
-![[src_obm_2015_n1_f2__Q06.png]]
+![[src_obm_2015_n1_f2__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -427,7 +431,7 @@ level: OBM Nível 1
 >
 > d) Qual è l'area, in $\text{cm}^2$, del triangolo i cui vertici sono i punti medi dei lati $AB$, $CD$ e $EF$?
 
-![[src_obm_2015_n1_f2__Q08.png]]
+![[src_obm_2015_n1_f2__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -451,7 +455,7 @@ level: OBM Nível 1
 > 
 > d) What is the area, in $\text{cm}^2$, of the triangle whose vertices are the midpoints of sides $AB$, $CD$, and $EF$?
 
-![[src_obm_2015_n1_f2__Q08.png]]
+![[src_obm_2015_n1_f2__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]

@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2025 — Nível 2 — Fase x
 family: obm
 year: '2025'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2025 — Nível 2 — Fase x: 6 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2025_n2_fx"></div>
 

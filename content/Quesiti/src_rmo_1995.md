@@ -5,6 +5,9 @@ competition: Regional Mathematical Olympiad 1995
 family: rmo
 year: '1995'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 1995: 7 quesiti (RMO, India). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_1995"></div>
 

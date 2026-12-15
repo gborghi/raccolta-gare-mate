@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 1996 — Round 1
 family: pol
 year: '1996'
 level: Olimpiade Polacca Round 1
+description: >-
+  Olimpiade Matematica Polacca 1996 — Round 1: 12 quesiti (Olimpiade Polacca
+  Round 1, Polonia). Argomenti principali: Algebra, Aritmetica / Teoria dei
+  Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_1996_r1"></div>
 

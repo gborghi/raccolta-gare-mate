@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2013 — Yosen (Preliminary)
 family: jmo
 year: '2013'
 level: JMO Yosen
+description: >-
+  Japan Mathematical Olympiad 2013 — Yosen (Preliminary): 12 quesiti (JMO Yosen,
+  Giappone). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo23yq_yosen"></div>
 
@@ -95,7 +99,7 @@ level: JMO Yosen
 
 > On a circle $O$ of radius $1$, points $A_1, A_2, A_3, A_4, A_5$ lie in this order so that $\angle A_5 A_2 A_4 = \angle A_1 A_3 A_5 = \angle A_2 A_4 A_1 = \angle A_3 A_5 A_2 = \angle A_4 A_1 A_3 = 30^\circ$. Let $B_1$ be the intersection of $A_2 A_4$ and $A_3 A_5$, $B_2$ the intersection of $A_3 A_5$ and $A_4 A_1$, $B_3$ the intersection of $A_4 A_1$ and $A_5 A_2$, $B_4$ the intersection of $A_5 A_2$ and $A_1 A_3$, and $B_5$ the intersection of $A_1 A_3$ and $A_2 A_4$. Find the area of the pentagon $B_1 B_2 B_3 B_4 B_5$.
 
-![[src_jmo23yq_yosen__Q03.png]]
+![[src_jmo23yq_yosen__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -112,7 +116,7 @@ level: JMO Yosen
 
 > Su una circonferenza $O$ di raggio $1$, i punti $A_1, A_2, A_3, A_4, A_5$ stanno in quest'ordine in modo che $\angle A_5 A_2 A_4 = \angle A_1 A_3 A_5 = \angle A_2 A_4 A_1 = \angle A_3 A_5 A_2 = \angle A_4 A_1 A_3 = 30^\circ$. Sia $B_1$ l'intersezione di $A_2 A_4$ e $A_3 A_5$, $B_2$ l'intersezione di $A_3 A_5$ e $A_4 A_1$, $B_3$ l'intersezione di $A_4 A_1$ e $A_5 A_2$, $B_4$ l'intersezione di $A_5 A_2$ e $A_1 A_3$, e $B_5$ l'intersezione di $A_1 A_3$ e $A_2 A_4$. Trovare l'area del pentagono $B_1 B_2 B_3 B_4 B_5$.
 
-![[src_jmo23yq_yosen__Q03.png]]
+![[src_jmo23yq_yosen__q03.png]]
 
 **Argomento:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Tecniche trigonometriche]], [[method_simmetria|Sfruttamento della simmetria]]

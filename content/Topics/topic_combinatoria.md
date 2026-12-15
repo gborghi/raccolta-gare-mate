@@ -4,6 +4,9 @@ tipo: topic
 concept_id: topic_combinatoria
 tags:
   - graph/topic
+description: >-
+  Argomento: Combinatoria. 2.191 quesiti classificati sotto questo argomento.
+  Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/topic_combinatoria.webp" alt="" loading="lazy">
 

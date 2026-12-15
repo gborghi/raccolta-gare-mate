@@ -5,6 +5,9 @@ competition: Coupe Animath Printemps 2021
 family: coupe_animath
 year: '2021'
 level: Coupe Animath Printemps
+description: >-
+  Coupe Animath Printemps 2021: 17 quesiti (Francia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Combinatoria, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_canimath_2021_printemps"></div>
 

@@ -5,6 +5,9 @@ competition: Concours Général des Lycées 1996 — Matematica
 family: concours_generale
 year: '1996'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 1996 — Matematica: 5 quesiti (Francia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Insiemi e funzioni, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_1996"></div>
 

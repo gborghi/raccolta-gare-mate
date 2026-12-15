@@ -5,6 +5,9 @@ competition: Giochi d'Autunno 2013
 family: bocconi
 year: '2013'
 level: Giochi d'Autunno
+description: >-
+  Giochi d'Autunno 2013: 18 quesiti (Italia). Argomenti principali: Aritmetica /
+  Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_autunno_2013"></div>
 
@@ -21,7 +24,7 @@ level: Giochi d'Autunno
 > 
 > Quanti cubi utilizza in totale per questa torre del quarto giorno?
 
-![[src_bocconi_autunno_2013__Q01.png]]
+![[src_bocconi_autunno_2013__q01.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_ricorsione|Ricorsione]]
@@ -40,7 +43,7 @@ level: Giochi d'Autunno
 >
 > How many cubes does he use in total for this fourth-day tower?
 
-![[src_bocconi_autunno_2013__Q01.png]]
+![[src_bocconi_autunno_2013__q01.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_ricorsione|Recursion]]
@@ -128,7 +131,7 @@ level: Giochi d'Autunno
 
 > Collocate nei quadrante i 4 pezzi, che adesso compaiono nella figura in basso, in modo da ricoprirlo completamente (i pezzi possono essere ruotati, ma non capovolti).
 
-![[src_bocconi_autunno_2013__Q04.png]]
+![[src_bocconi_autunno_2013__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -144,7 +147,7 @@ level: Giochi d'Autunno
 
 > Place the 4 pieces, which now appear in the figure below, in the quadrants so as to cover the entire area (the pieces can be rotated but not flipped).
 
-![[src_bocconi_autunno_2013__Q04.png]]
+![[src_bocconi_autunno_2013__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -162,7 +165,7 @@ level: Giochi d'Autunno
 
 > Collocate i numeri interi da 2 a 6 nei dischi vuoti in modo che la differenza tra i numeri di due dischi vicini (il maggiore meno il minore) sia sempre uguale a 1 oppure a 2.
 
-![[src_bocconi_autunno_2013__Q05.png]]
+![[src_bocconi_autunno_2013__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_invarianti|Invarianti]]
@@ -178,7 +181,7 @@ level: Giochi d'Autunno
 
 > Place the integers from 2 to 6 in the empty discs so that the difference between the numbers on two adjacent discs (the larger minus the smaller) is always equal to 1 or 2.
 
-![[src_bocconi_autunno_2013__Q05.png]]
+![[src_bocconi_autunno_2013__q05.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_logica|Logic, games, strategies]]
@@ -269,7 +272,7 @@ level: Giochi d'Autunno
 
 > Collocate i numeri interi da 4 a 10 nelle celle vuote del triangolo in modo che la somma dei tre o quattro numeri situati su uno stesso segmento sia sempre uguale a 20.
 
-![[src_bocconi_autunno_2013__Q08.png]]
+![[src_bocconi_autunno_2013__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Simmetria]]
@@ -285,7 +288,7 @@ level: Giochi d'Autunno
 
 > Place the integers from 4 to 10 in the empty cells of the triangle so that the sum of the three or four numbers on any single line segment is always equal to 20.
 
-![[src_bocconi_autunno_2013__Q08.png]]
+![[src_bocconi_autunno_2013__q08.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_aritmetica|Arithmetic / Number theory]]
@@ -375,7 +378,7 @@ level: Giochi d'Autunno
 
 > Collocate i numeri interi da 1 a 8 nelle sette caselle vuote della figura in modo che la somma dei numeri situati nei vertici di uno stesso triangolo grigio sia sempre uguale a 14.
 
-![[src_bocconi_autunno_2013__Q11.png]]
+![[src_bocconi_autunno_2013__q11.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Simmetria]]
@@ -391,7 +394,7 @@ level: Giochi d'Autunno
 
 > Place the integers from 1 to 8 in the seven empty boxes of the figure so that the sum of the numbers at the vertices of any single grey triangle is always equal to 14.
 
-![[src_bocconi_autunno_2013__Q11.png]]
+![[src_bocconi_autunno_2013__q11.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_aritmetica|Arithmetic / Number theory]]
@@ -416,7 +419,7 @@ level: Giochi d'Autunno
 > 
 > Quali sono le dimensioni del giardino?
 
-![[src_bocconi_autunno_2013__Q12.png]]
+![[src_bocconi_autunno_2013__q12.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -439,7 +442,7 @@ level: Giochi d'Autunno
 >
 > What are the dimensions of the garden?
 
-![[src_bocconi_autunno_2013__Q12.png]]
+![[src_bocconi_autunno_2013__q12.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_geometria_piana|Plane geometry]]
@@ -460,7 +463,7 @@ level: Giochi d'Autunno
 > 
 > Qual è il perimetro del triangolo $ABC$?
 
-![[src_bocconi_autunno_2013__Q13.png]]
+![[src_bocconi_autunno_2013__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -479,7 +482,7 @@ level: Giochi d'Autunno
 >
 > What is the perimeter of triangle $ABC$?
 
-![[src_bocconi_autunno_2013__Q13.png]]
+![[src_bocconi_autunno_2013__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_coordinate|Coordinate method]]
@@ -499,7 +502,7 @@ level: Giochi d'Autunno
 > 
 > Quanti saranno i quadratini bianchi nella tovaglia che dovrebbe figurare nella fig. n.4?
 
-![[src_bocconi_autunno_2013__Q14.png]]
+![[src_bocconi_autunno_2013__q14.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]]
@@ -518,7 +521,7 @@ level: Giochi d'Autunno
 >
 > How many small squares will be white in the tablecloth that should appear in Fig. n.4?
 
-![[src_bocconi_autunno_2013__Q14.png]]
+![[src_bocconi_autunno_2013__q14.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_ricorsione|Recursion]], [[method_induzione|Induction]]

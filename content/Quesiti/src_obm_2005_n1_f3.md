@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2005 — Nível 1 — Fase 3
 family: obm
 year: '2005'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2005 — Nível 1 — Fase 3: 5 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2005_n1_f3"></div>
 
@@ -172,7 +176,7 @@ level: OBM Nível 1
 >
 > b) In quale riga e in quale colonna apparirà il numero $2005$?
 
-![[src_obm_2005_n1_f3__Q03.png]]
+![[src_obm_2005_n1_f3__q03.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -192,7 +196,7 @@ level: OBM Nível 1
 > 
 > b) In which line and column will the number $2005$ appear?
 
-![[src_obm_2005_n1_f3__Q03.png]]
+![[src_obm_2005_n1_f3__q03.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]

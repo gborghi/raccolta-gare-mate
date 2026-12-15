@@ -5,6 +5,10 @@ competition: Semifinale Campionati Internazionali di Giochi Matematici 2009
 family: bocconi
 year: '2009'
 level: Semifinale Campionati Internazionali di Giochi Matematici
+description: >-
+  Semifinale Campionati Internazionali di Giochi Matematici 2009: 17 quesiti
+  (Italia). Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_semifinale_2009"></div>
 
@@ -57,7 +61,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > 
 > Disegnate il percorso di Francesco.
 
-![[src_bocconi_semifinale_2009__Q02.png]]
+![[src_bocconi_semifinale_2009__q02.png]]
 
 **Topic:** [[topic_logica|Logica]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_grafi|Teoria dei grafi]]
@@ -76,7 +80,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 >
 > Draw Francesco's route.
 
-![[src_bocconi_semifinale_2009__Q02.png]]
+![[src_bocconi_semifinale_2009__q02.png]]
 
 
 **Topic:** [[topic_logica|Logic, games, strategies]], [[topic_combinatoria|Combinatorics]]
@@ -189,7 +193,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > Quali rombi (piccoli o grandi) si possono contare nel disegno?
 
-![[src_bocconi_semifinale_2009__Q05.png]]
+![[src_bocconi_semifinale_2009__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -206,7 +210,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > How many rhombuses (small or large) can be counted in the drawing?
 
-![[src_bocconi_semifinale_2009__Q05.png]]
+![[src_bocconi_semifinale_2009__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_conteggio|Combinatorial counting]], [[method_casework|Case analysis]]
@@ -226,7 +230,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > 
 > In quanti modi Mimì può allora saltare da D a A?
 
-![[src_bocconi_semifinale_2009__Q06.png]]
+![[src_bocconi_semifinale_2009__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]], [[method_grafi|Grafi]]
@@ -245,7 +249,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 >
 > In how many ways, then, can Mimì jump from D to A?
 
-![[src_bocconi_semifinale_2009__Q06.png]]
+![[src_bocconi_semifinale_2009__q06.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_geometria_solida|Solid geometry]]
@@ -301,7 +305,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > Colorate nel disegno il maggior numero possibile di dischi in modo da non avere mai quattro dischi colorati ai vertici di un quadrato (con i lati orizzontali o verticali). Magari, c'è più di una soluzione; basta però indicarne una.
 
-![[src_bocconi_semifinale_2009__Q08.png]]
+![[src_bocconi_semifinale_2009__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_estremalita|Estremalità]], [[method_casework|Casework]]
@@ -318,7 +322,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > In the drawing, color as many discs as possible so that you never have four colored discs at the vertices of a square (with horizontal or vertical sides). There may be more than one solution; however, it is enough to give one.
 
-![[src_bocconi_semifinale_2009__Q08.png]]
+![[src_bocconi_semifinale_2009__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_colorazione|Colouring / parity]], [[method_estremalita|Extremal principle]], [[method_casework|Case analysis]]
@@ -338,7 +342,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > - i dieci numeri devono essere tutti diversi e minori di $20$;
 > - in ogni piccolo quadrato, i due "prodotti incrociati" devono essere uguali (per esempio a fianco, abbiano $7 \times 6 = 14 \times 3 = 42$).
 
-![[src_bocconi_semifinale_2009__Q09.png]]
+![[src_bocconi_semifinale_2009__q09.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_fattorizzazione|Fattorizzazione]]
@@ -357,7 +361,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > - The ten numbers must all be different and less than $20$;
 > - In each small square, the two "cross products" must be equal (for example, next to it, let them be $7 \times 6 = 14 \times 3 = 42$).
 
-![[src_bocconi_semifinale_2009__Q09.png]]
+![[src_bocconi_semifinale_2009__q09.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casework|Case analysis]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]
@@ -477,7 +481,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > Debora ha colorato (in grigio) un disco e decide di colorare la parte colorata in grigio. I punti sulla circonferenza sono equidistanti tra loro. Calcolate l'area della parte colorata in grigio, sapendo che l'area totale del disco è $314 \ \text{cm}^2$ (Se occorre: prendete $3{,}14$ per $\pi$).
 
-![[src_bocconi_semifinale_2009__Q13.png]]
+![[src_bocconi_semifinale_2009__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_coordinate|Coordinate]]
@@ -494,7 +498,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > Debora has colored a disk (in gray) and decides to color the part that is already colored gray. The points on the circumference are equally spaced from one another. Calculate the area of the part colored gray, knowing that the total area of the disk is $314 \ \text{cm}^2$ (If necessary: take $3{,}14$ for $\pi$).
 
-![[src_bocconi_semifinale_2009__Q13.png]]
+![[src_bocconi_semifinale_2009__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_simmetria|Using symmetry]], [[method_coordinate|Coordinate method]]
@@ -590,7 +594,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > 
 > Quali sono le tre dimensioni del pacchetto, indicate in ordine crescente?
 
-![[src_bocconi_semifinale_2009__Q16.png]]
+![[src_bocconi_semifinale_2009__q16.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]], [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_casework|Casework]], [[method_fattorizzazione|Fattorizzazione]]
@@ -611,7 +615,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 >
 > What are the three dimensions of the package, listed in ascending order?
 
-![[src_bocconi_semifinale_2009__Q16.png]]
+![[src_bocconi_semifinale_2009__q16.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_algebra|Algebra]], [[topic_geometria_solida|Solid geometry]]

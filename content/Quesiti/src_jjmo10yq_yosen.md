@@ -5,6 +5,10 @@ competition: Japan Junior Mathematical Olympiad 2012 — Yosen (Preliminary)
 family: jjmo
 year: '2012'
 level: JJMO Yosen
+description: >-
+  Japan Junior Mathematical Olympiad 2012 — Yosen (Preliminary): 12 quesiti
+  (JJMO Yosen, Giappone). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo10yq_yosen"></div>
 
@@ -83,7 +87,7 @@ level: JJMO Yosen
 
 > On each side of triangle $ABC$, squares $PQBA$, $RSCB$, and $TUAC$ are constructed on the outside of the triangle. Given $AB = 3$, $BC = 4$, $CA = 3$, find the area of the hexagon $PQRSTU$. Here, $XY$ denotes the length of segment $XY$.
 
-![[src_jjmo10yq_yosen__Q03.png]]
+![[src_jjmo10yq_yosen__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Using symmetry]]
@@ -100,7 +104,7 @@ level: JJMO Yosen
 
 > Su ciascun lato del triangolo $ABC$, all'esterno del triangolo, vengono costruiti i quadrati $PQBA$, $RSCB$ e $TUAC$. Dati $AB = 3$, $BC = 4$, $CA = 3$, determina l'area dell'esagono $PQRSTU$. Qui, $XY$ indica la lunghezza del segmento $XY$.
 
-![[src_jjmo10yq_yosen__Q03.png]]
+![[src_jjmo10yq_yosen__q03.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -119,7 +123,7 @@ level: JJMO Yosen
 
 > Quadrilateral $ABCD$ has a point $E$ on side $DA$, with line $AB$ parallel to line $EC$. Given $AB = 3$, $BC = 3$, $CD = 5$, $DE = 3$, $EA = 2$, find $EC$. Here, $XY$ denotes the length of segment $XY$.
 
-![[src_jjmo10yq_yosen__Q04.png]]
+![[src_jjmo10yq_yosen__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -136,7 +140,7 @@ level: JJMO Yosen
 
 > Il quadrilatero $ABCD$ ha un punto $E$ sul lato $DA$, con la retta $AB$ parallela alla retta $EC$. Dati $AB = 3$, $BC = 3$, $CD = 5$, $DE = 3$, $EA = 2$, si determini $EC$. Qui, $XY$ indica la lunghezza del segmento $XY$.
 
-![[src_jjmo10yq_yosen__Q04.png]]
+![[src_jjmo10yq_yosen__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -187,7 +191,7 @@ level: JJMO Yosen
 
 > There is a regular octagon $ABCDEFGH$ with side length $1$. Let $I$ be the intersection of diagonals $AD$ and $BF$. Find the area of quadrilateral $AIGH$.
 
-![[src_jjmo10yq_yosen__Q06.png]]
+![[src_jjmo10yq_yosen__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]], [[method_trigonometria|Trigonometric techniques]]
@@ -204,7 +208,7 @@ level: JJMO Yosen
 
 > Esiste un ottagono regolare $ABCDEFGH$ con lato di lunghezza $1$. Sia $I$ l'intersezione delle diagonali $AD$ e $BF$. Determinare l'area del quadrilatero $AIGH$.
 
-![[src_jjmo10yq_yosen__Q06.png]]
+![[src_jjmo10yq_yosen__q06.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
@@ -223,7 +227,7 @@ level: JJMO Yosen
 
 > Starting from point $A$ in the figure below, a ball travels along the edges and visits each of the $9$ points exactly once before returning to $A$. How many such routes are there? (Assume the ball cannot stop partway along an edge.)
 
-![[src_jjmo10yq_yosen__Q07.png]]
+![[src_jjmo10yq_yosen__q07.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_grafi|Grafi]]
@@ -240,7 +244,7 @@ level: JJMO Yosen
 
 > Partendo dal punto $A$ nella figura sottostante, una palla percorre i spigoli e visita ciascuno dei $9$ punti esattamente una volta prima di tornare a $A$. Quante di tali traiettorie esistono? (Si assuma che la palla non possa fermarsi a metà di uno spigolo.)
 
-![[src_jjmo10yq_yosen__Q07.png]]
+![[src_jjmo10yq_yosen__q07.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
@@ -386,7 +390,7 @@ level: JJMO Yosen
 
 > Circle $X$ is inscribed in quadrilateral $PQRS$. Also, circles $A$, $B$, $C$, $D$ are each tangent to three of the lines obtained by extending the sides of quadrilateral $PQRS$, as shown in the figure. The radii of circles $A$, $B$, $C$, $X$ are $2$, $1$, $4$, $3$ respectively. Find the radius of circle $D$.
 
-![[src_jjmo10yq_yosen__Q12.png]]
+![[src_jjmo10yq_yosen__q12.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -403,7 +407,7 @@ level: JJMO Yosen
 
 > Il cerchio $X$ è inscritto nel quadrilatero $PQRS$. Inoltre, i cerchi $A$, $B$, $C$, $D$ sono ciascuno tangente a tre delle rette ottenute prolungando i lati del quadrilatero $PQRS$, come mostrato nella figura. I raggi dei cerchi $A$, $B$, $C$, $X$ sono rispettivamente $2$, $1$, $4$, $3$. Determinare il raggio del cerchio $D$.
 
-![[src_jjmo10yq_yosen__Q12.png]]
+![[src_jjmo10yq_yosen__q12.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]

@@ -5,6 +5,9 @@ competition: Gara a Squadre 2010 - Semifinale A
 family: archimede
 year: '2010'
 level: squadre
+description: >-
+  Gara a Squadre 2010 - Semifinale A: 16 quesiti (squadre, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_gas_2010_semifinale_a"></div>
 

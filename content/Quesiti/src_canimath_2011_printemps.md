@@ -5,6 +5,9 @@ competition: Coupe Animath Printemps 2011
 family: coupe_animath
 year: '2011'
 level: Coupe Animath Printemps
+description: >-
+  Coupe Animath Printemps 2011: 4 quesiti (Francia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_canimath_2011_printemps"></div>
 

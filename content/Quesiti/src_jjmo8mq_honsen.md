@@ -5,6 +5,10 @@ competition: Japan Junior Mathematical Olympiad 2010 — Honsen (Final)
 family: jjmo
 year: '2010'
 level: JJMO Honsen
+description: >-
+  Japan Junior Mathematical Olympiad 2010 — Honsen (Final): 5 quesiti (JJMO
+  Honsen, Giappone). Argomenti principali: Geometria piana, Combinatoria,
+  Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo8mq_honsen"></div>
 

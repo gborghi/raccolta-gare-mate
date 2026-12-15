@@ -5,6 +5,10 @@ competition: Japan Junior Mathematical Olympiad 2013 — Yosen (Preliminary)
 family: jjmo
 year: '2013'
 level: JJMO Yosen
+description: >-
+  Japan Junior Mathematical Olympiad 2013 — Yosen (Preliminary): 12 quesiti
+  (JJMO Yosen, Giappone). Argomenti principali: Geometria piana, Aritmetica /
+  Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo11yq_yosen"></div>
 
@@ -19,7 +23,7 @@ level: JJMO Yosen
 
 > In rectangle $ABCD$ there is a point $P$ on side $AB$ and a point $R$ on side $CD$ such that $$AP=2,\quad PB=1,\quad BC=4,\quad CR=2,\quad RD=1,\quad DA=4.$$ Let $Q$ be the intersection of line $BR$ with line $CP$, and let $S$ be the intersection of line $AR$ with line $DP$. Find the area of quadrilateral $PQRS$. Here $\overline{XY}$ denotes the length of segment $XY$.
 
-![[src_jjmo11yq_yosen__Q01.png]]
+![[src_jjmo11yq_yosen__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -36,7 +40,7 @@ level: JJMO Yosen
 
 > Nel rettangolo $ABCD$ vi sono un punto $P$ sul lato $AB$ e un punto $R$ sul lato $CD$ tali che $$AP=2,\quad PB=1,\quad BC=4,\quad CR=2,\quad RD=1,\quad DA=4.$$ Sia $Q$ l'intersezione della retta $BR$ con la retta $CP$, e sia $S$ l'intersezione della retta $AR$ con la retta $DP$. Determinare l'area del quadrilatero $PQRS$. Qui $\overline{XY}$ denota la lunghezza del segmento $XY$.
 
-![[src_jjmo11yq_yosen__Q01.png]]
+![[src_jjmo11yq_yosen__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -86,7 +90,7 @@ level: JJMO Yosen
 
 > A heptagon $PABCDEF$ is inscribed in a circle, and $$AB=BC=CD=DE=EF$$ holds. If $\angle PAB=100^\circ$ and $\angle PFE=120^\circ$, find $\angle FPA$. Here $\overline{XY}$ denotes the length of segment $XY$.
 
-![[src_jjmo11yq_yosen__Q03.png]]
+![[src_jjmo11yq_yosen__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -103,7 +107,7 @@ level: JJMO Yosen
 
 > Un eptagono $PABCDEF$ è inscritto in una circonferenza, e $$AB=BC=CD=DE=EF$$ vale. Se $\angle PAB=100^\circ$ e $\angle PFE=120^\circ$, trova $\angle FPA$. Qui $\overline{XY}$ denota la lunghezza del segmento $XY$.
 
-![[src_jjmo11yq_yosen__Q03.png]]
+![[src_jjmo11yq_yosen__q03.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -122,7 +126,7 @@ level: JJMO Yosen
 
 > As shown below, $10$ points are arranged, and among them $5$ mutually distinct points are marked. Concerning the $5$ straight lines, each passing through $4$ of these $10$ points (the lines actually drawn as solid lines in the figure), it turned out that, for each line, the number of marked points among the $4$ points lying on it was exactly $2$. In total, how many such ways of marking are there? Note that markings coinciding under rotation or reflection are also counted as distinct.
 
-![[src_jjmo11yq_yosen__Q04.png]]
+![[src_jjmo11yq_yosen__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -139,7 +143,7 @@ level: JJMO Yosen
 
 > Come mostrato di seguito, i punti $10$ sono disposti e, tra questi, vengono contrassegnati $5$ punti mutuamente distinti. Per quanto riguarda le rette $5$, ciascuna delle quali passa per $4$ di questi $10$ punti (le rette effettivamente tracciate come rette continue nella figura), è risultato che, per ciascuna retta, il numero di punti contrassegnati tra i punti $4$ che giacciono su di essa era esattamente $2$. In totale, quante sono le modalità di contrassegnamento di questo tipo? Si noti che anche le marcature coincidenti per rotazione o riflessione vengono conteggiate come distinte.
 
-![[src_jjmo11yq_yosen__Q04.png]]
+![[src_jjmo11yq_yosen__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]

@@ -5,6 +5,10 @@ competition: Giochi di Archimede 2021 - Gara Triennio (tradizionale)
 family: archimede
 year: '2021'
 level: triennio
+description: >-
+  Giochi di Archimede 2021 - Gara Triennio (tradizionale): 12 quesiti (triennio,
+  Italia). Argomenti principali: Geometria piana, Algebra, Aritmetica / Teoria
+  dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2021_triennio"></div>
 

@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2019 — Nível Universitário
 family: obm
 year: '2019'
 level: OBM Nível Universitário
+description: >-
+  Olimpíada Brasileira de Matemática 2019 — Nível Universitário — Fase 2: 6
+  quesiti (OBM Nível Universitário). Argomenti principali: Algebra,
+  Combinatoria, Equazioni funzionali / successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2019_nu_f2"></div>
 

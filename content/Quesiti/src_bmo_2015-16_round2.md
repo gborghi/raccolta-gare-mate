@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 2015-16 — Round 2
 family: bmo
 year: '2016'
 level: BMO Round 2
+description: >-
+  British Mathematical Olympiad 2015-16 — Round 2: 4 quesiti (2016, BMO Round 2,
+  Regno Unito). Argomenti principali: Geometria piana, Aritmetica / Teoria dei
+  Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_2015-16_round2"></div>
 

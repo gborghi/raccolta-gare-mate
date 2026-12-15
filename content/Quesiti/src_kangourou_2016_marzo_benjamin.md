@@ -5,6 +5,10 @@ competition: Kangourou 2016 gara 17 marzo Benjamin
 family: kangourou
 year: '2016'
 level: kangourou
+description: >-
+  Kangourou 2016 gara 17 marzo Benjamin: 30 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2016_marzo_benjamin"></div>
 

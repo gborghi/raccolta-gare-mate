@@ -5,6 +5,9 @@ competition: IMO 2024 papers
 family: imo
 year: '2024'
 level: IMO
+description: >-
+  IMO 2024 papers: 6 quesiti (Italia). Argomenti principali: Aritmetica / Teoria
+  dei Numeri, Combinatoria, Equazioni funzionali / successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_2024"></div>
 

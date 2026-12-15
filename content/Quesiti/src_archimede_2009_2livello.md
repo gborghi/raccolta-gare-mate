@@ -5,6 +5,10 @@ competition: Archimede Gara 2° livello 2009 (biennio/triennio)
 family: archimede
 year: '2009'
 level: 2 livello
+description: >-
+  Archimede Gara 2° livello 2009 (biennio/triennio): 17 quesiti (2 livello,
+  Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2009_2livello"></div>
 

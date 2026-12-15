@@ -5,6 +5,9 @@ competition: China Mathematical Olympiad 2020
 family: cmo
 year: '2020'
 level: China Mathematical Olympiad
+description: >-
+  China Mathematical Olympiad 2020: 6 quesiti (Cina). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Combinatoria, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmo_2020"></div>
 
@@ -142,7 +145,7 @@ level: China Mathematical Olympiad
 > As shown in Fig. 4.1, let acute $\triangle ABC$ be inscribed to circle $\omega$, $AB > AC$. $M$ is the midpoint of minor arc $\widehat{BC}$ of circle $\omega$ and $K$ is the antipodal point of point $A$ on circle $\omega$. Construct a parallel line of $AM$ through the center $O$ of circle $\omega$, intersecting segment $AB$ at point $D$ and the extension of $CA$ at point $E$. Suppose that line $BM$ intersects $CK$ at point $P$ and line $CM$ intersects $BK$ at point $Q$. Prove that
 > $$\angle OEB + \angle OPB = \angle ODC + \angle OQC.$$
 
-![[src_cn_cmo_2020__Q04.png]]
+![[src_cn_cmo_2020__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -161,7 +164,7 @@ level: China Mathematical Olympiad
 > Come mostrato nella Fig. 4.1, sia l'angolo acuto $\triangle ABC$ inscritto nella circonferenza $\omega$, $AB > AC$. $M$ è il punto medio dell'arco minore $\widehat{BC}$ della circonferenza $\omega$, e $K$ è il punto antipodale del punto $A$ sulla circonferenza $\omega$. Si costruisca una retta parallela a $AM$ passante per il centro $O$ della circonferenza $\omega$; tale retta interseca il segmento $AB$ nel punto $D$ e il prolungamento di $CA$ nel punto $E$. Si supponga che la retta $BM$ intersechi $CK$ nel punto $P$ e che la retta $CM$ intersechi $BK$ nel punto $Q$. Si dimostri che
 > $$\angle OEB + \angle OPB = \angle ODC + \angle OQC.$$
 
-![[src_cn_cmo_2020__Q04.png]]
+![[src_cn_cmo_2020__q04.png]]
 
 > [!warning] Estratto da verificare con la fonte.
 

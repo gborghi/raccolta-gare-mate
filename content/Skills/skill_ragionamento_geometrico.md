@@ -4,6 +4,9 @@ tipo: skill
 concept_id: skill_ragionamento_geometrico
 tags:
   - graph/skill
+description: >-
+  Abilità: Ragionamento geometrico. 2.275 quesiti che richiedono questa abilità.
+  Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/skill_ragionamento_geometrico.webp" alt="" loading="lazy">
 

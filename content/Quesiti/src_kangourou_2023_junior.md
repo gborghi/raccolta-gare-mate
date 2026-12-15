@@ -5,6 +5,10 @@ competition: Kangourou 2023 Junior — Gara 16 marzo
 family: kangourou
 year: '2023'
 level: kangourou
+description: >-
+  Kangourou 2023 Junior — Gara 16 marzo: 30 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2023_junior"></div>
 

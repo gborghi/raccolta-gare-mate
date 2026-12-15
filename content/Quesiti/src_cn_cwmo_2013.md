@@ -5,6 +5,9 @@ competition: China Western Mathematical Olympiad 2013
 family: cwmo
 year: '2013'
 level: China Western Mathematical Olympiad
+description: >-
+  China Western Mathematical Olympiad 2013: 5 quesiti (Cina). Argomenti
+  principali: Combinatoria, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cwmo_2013"></div>
 
@@ -84,7 +87,7 @@ level: China Western Mathematical Olympiad
 
 > As shown in Fig. 6.1, $PA$, $PB$ are tangent to the circle with centre $O$ at $A$ and $B$, point $C$ (different from $A$, $B$) is on minor arc $AB$. The line $l$ through point $C$ and perpendicular to $PC$ meets the angle bisectors of $\angle AOC$ and $\angle BOC$ at points $D$ and $E$, respectively. Prove that $CD = CE$. (posed by He Yijie)
 
-![[src_cn_cwmo_b11_w268__Q03.png]]
+![[src_cn_cwmo_b11_w268__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -100,7 +103,7 @@ level: China Western Mathematical Olympiad
 
 > Come mostrato nella Fig. 6.1, $PA$ e $PB$ sono tangenti al cerchio di centro $O$ nei punti $A$ e $B$; il punto $C$ (diverso da $A$ e $B$) giace sull'arco minore $AB$. La retta $l$, passante per il punto $C$ e perpendicolare a $PC$, incontra le bisettrici dell'angolo di $\angle AOC$ e di $\angle BOC$ nei punti $D$ e $E$, rispettivamente. Dimostrare che $CD = CE$. (proposto da He Yijie)
 
-![[src_cn_cwmo_b11_w268__Q03.png]]
+![[src_cn_cwmo_b11_w268__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -118,7 +121,7 @@ level: China Western Mathematical Olympiad
 
 > Label the sides of a regular $n$-gon clockwise with $1, 2, \ldots, n$. Determine all integers $n$ ($n \geq 4$) satisfying the following two conditions:\n(1) no two intersecting diagonals in the $n$-gon are both selected, and the chosen $n - 3$ non-crossing diagonals subdivide the $n$-gon into $n - 2$ non-overlapping triangles;\n(2) each of the chosen $n - 3$ diagonals is labeled with a positive integer, such that no two diagonals share the same label, and the sum of the labeled numbers on the three sides of each triangle is equal to the same value. (posed by Zou Jin)
 
-![[src_cn_cwmo_b11_w268__Q04.png]]
+![[src_cn_cwmo_b11_w268__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_congruenze|Congruenze]], [[method_invarianti|Invarianti]]
@@ -135,7 +138,7 @@ level: China Western Mathematical Olympiad
 
 > Etichetta i lati di un $n$-gono regolare in senso orario con $1, 2, \ldots, n$. Determinare tutti gli interi $n$ ($n \geq 4$) che soddisfano le seguenti due condizioni:\n(1) nessuna delle due diagonali che si intersecano in un $n$-gono è selezionata insieme all'altra, e le $n - 3$ diagonali non incidenti scelte suddividono l'$n$-gono in $n - 2$ triangoli non sovrapposti;\n(2) ciascuna delle $n - 3$ diagonali scelte è etichettata con un numero intero positivo, in modo che nessuna coppia di diagonali condivida la stessa etichetta, e la somma dei numeri etichettati sui tre lati di ciascun triangolo è uguale allo stesso valore. (proposto da Zou Jin)
 
-![[src_cn_cwmo_b11_w268__Q04.png]]
+![[src_cn_cwmo_b11_w268__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_congruenze|Congruenze]], [[method_invarianti|Invarianti]]

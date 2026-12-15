@@ -5,6 +5,9 @@ competition: Kangourou 2015 gara 19 marzo Benjamin
 family: kangourou
 year: '2015'
 level: kangourou
+description: >-
+  Kangourou 2015 gara 19 marzo Benjamin: 30 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2015_marzo_benjamin"></div>
 

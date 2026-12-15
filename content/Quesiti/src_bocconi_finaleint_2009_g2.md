@@ -9,6 +9,10 @@ competition: >-
 family: bocconi
 year: '2009'
 level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Parigi)
+description: >-
+  Finale Internazionale Campionati Internazionali di Giochi Matematici (Parigi)
+  2009 (prova 2): 18 quesiti (Italia). Argomenti principali: Aritmetica / Teoria
+  dei Numeri, Combinatoria, Logica, giochi, strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_finaleint_2009_g2"></div>
 
@@ -58,7 +62,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > LA PIRAMIDE. Mathias trova nel granaio una piramide a base quadrata, fatta di sbarre, ereditata dal nonno. Poiché tutte le sbarre di questa piramide erano leggermente intaccate, Mathias decide di tagliarle tutte ordinatamente con l'aiuto di una sega (taglia tutti i vertici). Quanti spigoli possiede il solido ottenuto?
 
-![[src_bocconi_finaleint_2009_g2__Q02.png]]
+![[src_bocconi_finaleint_2009_g2__q02.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Analisi per casi]]
@@ -77,7 +81,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > THE PYRAMID. In the granary, Mathias finds a square-based pyramid made of rods, inherited from his grandfather. Since all the rods of this pyramid were slightly damaged, Mathias decides to cut them all neatly with a saw (he cuts off all the vertices). How many edges does the resulting solid have?
 
-![[src_bocconi_finaleint_2009_g2__Q02.png]]
+![[src_bocconi_finaleint_2009_g2__q02.png]]
 
 > [!warning] Excerpt to be verified against the source.
 
@@ -100,7 +104,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 > - l'$1$ figura una sola volta, il $2$ due volte, il $3$ tre volte, il $4$ quattro volte e il $5$ cinque volte;
 > - nessuna casella adiacente a un'altra (orizzontalmente, verticalmente o in diagonale) contiene una cifra identica.
 
-![[src_bocconi_finaleint_2009_g2__Q03.png]]
+![[src_bocconi_finaleint_2009_g2__q03.png]]
 
 **Topic:** [[topic_logica|Logica]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]]
@@ -120,7 +124,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 > - the $1$ appears once, the $2$ twice, the $3$ three times, the $4$ four times, and the $5$ five times;
 > - no two adjacent cells (horizontally, vertically, or diagonally) contain the same digit.
 
-![[src_bocconi_finaleint_2009_g2__Q03.png]]
+![[src_bocconi_finaleint_2009_g2__q03.png]]
 
 > [!warning] Excerpt to be verified against the source.
 
@@ -141,7 +145,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > QUADRATI BIANCHI. Quanti quadrati interamente disegnati nella figura non contengono alcuna casella grigia? Nota: un quadrato può essere costituito da una sola casellina oppure da più caselline riunite.
 
-![[src_bocconi_finaleint_2009_g2__Q04.png]]
+![[src_bocconi_finaleint_2009_g2__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -160,7 +164,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > WHITE SQUARES. How many squares that are entirely drawn in the figure contain no grey cells? Note: a square can consist of a single cell or of several cells joined together.
 
-![[src_bocconi_finaleint_2009_g2__Q04.png]]
+![[src_bocconi_finaleint_2009_g2__q04.png]]
 
 > [!warning] Excerpt to be verified against the source.
 
@@ -216,7 +220,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > IL GIARDINO DI ROSE. Il giardino di Rose comprende cinque rettangoli identici rappresentati nella figura. Lei vuole piantare delle rose lungo il bordo, distanziate regolarmente. Quante rose deve piantare?
 
-![[src_bocconi_finaleint_2009_g2__Q06.png]]
+![[src_bocconi_finaleint_2009_g2__q06.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -235,7 +239,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > ROSE'S GARDEN. Rose's garden consists of five identical rectangles shown in the figure. She wants to plant roses along the edge, at regular intervals. How many roses must she plant?
 
-![[src_bocconi_finaleint_2009_g2__Q06.png]]
+![[src_bocconi_finaleint_2009_g2__q06.png]]
 
 > [!warning] Excerpt to be verified against the source.
 
@@ -257,7 +261,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 > MOLTIPLICAZIONE. In questa moltiplicazione, certe cifre del prodotto (corretto) erano consecutive (ciascuna differiva dalla precedente di una unità) e ciascuna appariva una sola volta. Tutte le altre cifre maggiori di $4$ sono state cancellate. Ricostruisci l'operazione:
 > $$\begin{array}{r}\_\,\_\,3\\ \times\ \_\,4\\ \hline \_\,\_\,\_\,2\end{array}$$
 
-![[src_bocconi_finaleint_2009_g2__Q07.png]]
+![[src_bocconi_finaleint_2009_g2__q07.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_congruenze|Aritmetica modulare / congruenze]]
@@ -277,7 +281,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 > MULTIPLICATION. In this multiplication, certain digits of the (correct) product were consecutive (each differed from the preceding one by one unit), and each appeared only once. All other digits greater than $4$ have been erased. Reconstruct the operation:
 > $$\begin{array}{r}\_\,\_\,3\\ \times\ \_\,4\\ \hline \_\,\_\,\_\,2\end{array}$$
 
-![[src_bocconi_finaleint_2009_g2__Q07.png]]
+![[src_bocconi_finaleint_2009_g2__q07.png]]
 
 > [!warning] Excerpt to be verified against the source.
 
@@ -298,7 +302,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > IL PATRON DI CUBO INCOMPIUTO. Su una griglia sono già disegnate (in grigio) alcune facce: si vuole il patron (sviluppo piano) di un cubo aperto, costituito dal fondo (la base) e da una sola altra faccia (il coperchio). Sulla griglia ci sono più caselle grigie che caselle bianche. Cerchia tutte le caselle bianche possibili che completano lo sviluppo.
 
-![[src_bocconi_finaleint_2009_g2__Q08.png]]
+![[src_bocconi_finaleint_2009_g2__q08.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]]
@@ -316,7 +320,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > NET OF AN INCOMPLETE CUBE. On a grid, some faces are already drawn (in grey): we want the net of an open cube consisting of the bottom (the base) and only one other face (the lid). There are more grey squares than white squares on the grid. Circle all the possible white squares that complete the net.
 
-![[src_bocconi_finaleint_2009_g2__Q08.png]]
+![[src_bocconi_finaleint_2009_g2__q08.png]]
 
 > [!warning] Excerpt to be verified against the source.
 
@@ -552,7 +556,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > LA CARTA DEL TESORO. Il grande rettangolo della figura rappresenta la carta della valle dove si trova il tesoro. La carta è quadrettata e la zona grigia della figura rappresenta la parte sotto la quale è ripiegata, in modo regolare; il lato di ciascuna casella quadrata vale una certa lunghezza. La scala della carta è $\frac{1}{4}$. Il tesoro si trova in un punto della piega coincidente con l'angolo in alto a sinistra della zona ripiegata, le cui coordinate (orizzontale; verticale) restano da trovare. Quali sono, in decimetri a partire dall'angolo in basso a sinistra, le coordinate (orizzontale; verticale) del tesoro?
 
-![[src_bocconi_finaleint_2009_g2__Q15.png]]
+![[src_bocconi_finaleint_2009_g2__q15.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_casework|Casework]], [[method_simmetria|Sfruttamento della simmetria]]
@@ -571,7 +575,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > THE TREASURE MAP. The large rectangle in the figure represents the map of the valley where the treasure is located. The map is gridded, and the gray area in the figure represents the part that is folded underneath it in an orderly manner; each square cell has a side of a certain length. The scale of the map is $\frac{1}{4}$. The treasure is located at a point on the fold that coincides with the top-left corner of the folded area; its coordinates (horizontal; vertical) remain to be found. In decimeters measured from the bottom-left corner, what are the coordinates (horizontal; vertical) of the treasure?
 
-![[src_bocconi_finaleint_2009_g2__Q15.png]]
+![[src_bocconi_finaleint_2009_g2__q15.png]]
 
 > [!warning] Excerpt to be verified against the source.
 
@@ -592,7 +596,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > IN QUADRATO MAGICO. Nove bambini, Axel, Ben, Cléa, Dave, Elsa, Fred, Gaby, Héra e Inès, prendono ciascuno un pettorale con un numero diverso. L'ordine dei numeri dei pettorali è lo stesso dell'ordine delle iniziali dei nomi nell'alfabeto: il numero del pettorale di Axel è più piccolo di quello di Ben, che è più piccolo di quello di Cléa, ecc. Ciascuno prende posto in una delle caselle di un quadrato $3 \times 3$. Il quadrato è magico: la somma dei tre numeri di una stessa fila (riga, colonna o diagonale) è sempre la stessa, qualunque sia la fila scelta. Il quadrato è orientato in modo che il numero in alto a sinistra sia il più piccolo. Ritrova il posto di ciascuno (rispondi scrivendo le lettere nelle caselle del quadrato).
 
-![[src_bocconi_finaleint_2009_g2__Q16.png]]
+![[src_bocconi_finaleint_2009_g2__q16.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -611,7 +615,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 
 > IN THE MAGIC SQUARE. Nine children—Axel, Ben, Cléa, Dave, Elsa, Fred, Gaby, Héra, and Inès—each take a bib with a different number. The order of the bib numbers is the same as the alphabetical order of the initials of their names: Axel's bib number is smaller than Ben's, which is smaller than Cléa's, and so on. Each one takes a place in one of the cells of a square $3 \times 3$. The square is magic: the sum of the three numbers in any single row (horizontal row, column, or diagonal) is always the same, regardless of which row is chosen. The square is oriented so that the number in the top-left cell is the smallest. Find each person's place (answer by writing the letters in the cells of the square).
 
-![[src_bocconi_finaleint_2009_g2__Q16.png]]
+![[src_bocconi_finaleint_2009_g2__q16.png]]
 
 > [!warning] Excerpt to be verified against the source.
 
@@ -672,7 +676,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 > - la somma dei numeri scritti su ciascuna delle sei facce sia sempre la stessa e sia minima.
 > Quali sono i numeri scritti sulle facce con due, tre, quattro e cinque punti? Sul foglio risposte, i numeri scritti su ciascuna delle quattro facce devono essere scritti in ordine crescente.
 
-![[src_bocconi_finaleint_2009_g2__Q18.png]]
+![[src_bocconi_finaleint_2009_g2__q18.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]], [[method_colorazione|Colorazione / parita]]
@@ -696,7 +700,7 @@ level: Finale Internazionale Campionati Internazionali di Giochi Matematici (Par
 > - the sum of the numbers written on each of the six faces is always the same and is minimal.
 > What numbers are written on the faces with two, three, four, and five dots? On the answer sheet, the numbers written on each of the four faces must be written in ascending order.
 
-![[src_bocconi_finaleint_2009_g2__Q18.png]]
+![[src_bocconi_finaleint_2009_g2__q18.png]]
 
 > [!warning] Excerpt to be verified against the source.
 

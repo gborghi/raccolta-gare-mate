@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2007 — Nível 2 — Fase 2
 family: obm
 year: '2007'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2007 — Nível 2 — Fase 2: 9 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2007_n2_f2"></div>
 
@@ -264,7 +268,7 @@ level: OBM Nível 2
 
 > O triângulo $ABC$ é retângulo em $B$. Sejam $I$ o centro da circunferência inscrita em $ABC$ e $O$ o ponto médio do lado $AC$. Se $\angle AOI = 45^\circ$, quanto mede, em graus, o ângulo $\angle ACB$?
 
-![[src_obm_2007_n2_f2__Q06.png]]
+![[src_obm_2007_n2_f2__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -281,7 +285,7 @@ level: OBM Nível 2
 
 > Il triangolo $ABC$ è rettangolo in $B$. Sia $I$ il centro della circonferenza inscritta in $ABC$ e sia $O$ il punto medio del lato $AC$. Se $\angle AOI = 45^\circ$, quanti gradi misura l'angolo $\angle ACB$?
 
-![[src_obm_2007_n2_f2__Q06.png]]
+![[src_obm_2007_n2_f2__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]

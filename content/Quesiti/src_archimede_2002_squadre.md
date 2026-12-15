@@ -5,6 +5,10 @@ competition: Archimede 2002 - Gara Nazionale a Squadre (Cesenatico)
 family: archimede
 year: '2002'
 level: squadre
+description: >-
+  Archimede 2002 - Gara Nazionale a Squadre (Cesenatico): 25 quesiti (squadre,
+  Italia). Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2002_squadre"></div>
 

@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2004 — Nível 1 — Fase 3
 family: obm
 year: '2004'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2004 — Nível 1 — Fase 3: 5 quesiti (OBM
+  Nível 1). Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2004_n1_f3"></div>
 
@@ -94,7 +98,7 @@ level: OBM Nível 1
 
 > Con quattro triangoli equilateri di lato $1$ è possibile formare un pezzo a forma di triangolo equilatero di lato $2$, come mostrato nella figura. I quattro piccoli triangoli che compongono il pezzo sono colorati con tre colori possibili: bianco, nero e grigio. Due pezzi si considerano uguali quando uno può essere ottenuto dall'altro mediante una rotazione. Quanti pezzi diversi si possono formare nelle condizioni date?
 
-![[src_obm_2004_n1_f3__Q02.png]]
+![[src_obm_2004_n1_f3__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_simmetria|Simmetria]]
@@ -110,7 +114,7 @@ level: OBM Nível 1
 
 > With four equilateral triangles of side $1$ it is possible to form a piece in the shape of an equilateral triangle of side $2$, as shown in the figure. The four small triangles making up the piece are colored in three possible colors: white, black, and gray. Two pieces are considered equal when one can be obtained from the other by rotation. How many different pieces can be formed under the given conditions?
 
-![[src_obm_2004_n1_f3__Q02.png]]
+![[src_obm_2004_n1_f3__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_simmetria|Simmetria]]
@@ -215,7 +219,7 @@ level: OBM Nível 1
 > \item[(a)] $n = 2004$? \item[(b)] $n = 2005$?
 > \end{enumerate}
 
-![[src_obm_2004_n1_f3__Q04.png]]
+![[src_obm_2004_n1_f3__q04.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
@@ -237,7 +241,7 @@ level: OBM Nível 1
 > \item[(b)] $n = 2005$?
 > \end{enumerate}
 
-![[src_obm_2004_n1_f3__Q04.png]]
+![[src_obm_2004_n1_f3__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_invarianti|Invarianti]], [[method_simmetria|Simmetria]], [[method_casework|Casework]]
@@ -278,7 +282,7 @@ level: OBM Nível 1
 >
 > Esiste un poligono con $13$ lati con cui sia possibile tassellare l'intero piano utilizzando le sue copie senza sovrapposizioni? In caso affermativo, si mostri un tale poligono. In caso negativo, si spieghi perché no.
 
-![[src_obm_2004_n1_f3__Q05.png]]
+![[src_obm_2004_n1_f3__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Simmetria]], [[method_invarianti|Invarianti]]
@@ -298,7 +302,7 @@ level: OBM Nível 1
 > 
 > Is there a $13$-sided polygon with which it is possible to tile the entire plane using its copies without overlaps? If yes, exhibit such a polygon. If not, explain why not.
 
-![[src_obm_2004_n1_f3__Q05.png]]
+![[src_obm_2004_n1_f3__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Simmetria]], [[method_invarianti|Invarianti]]

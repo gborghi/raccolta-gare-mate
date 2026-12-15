@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2014 — Nível 3 — Fase 1
 family: obm
 year: '2014'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2014 — Nível 3 — Fase 1: 25 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2014_n3_f1"></div>
 
@@ -534,7 +538,7 @@ level: OBM Nível 3
 >
 > (A) $216$ (B) $125$ (C) $120$ (D) $56$ (E) $30$
 >
-> ![[src_obm_2014_n3_f1__Q11.png]]
+> ![[src_obm_2014_n3_f1__q11.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casi_conteggio|Casi e conteggio]], [[method_conteggio|Conteggio]]
@@ -551,7 +555,7 @@ level: OBM Nível 3
 > Nel gioco del trimino semplificato, un pezzo ha la forma di un triangolo in cui ciascuno dei vertici porta un numero compreso tra $0$ e $5$. Si sa che, per qualsiasi pezzo del trimino semplificato, quando il numero più piccolo viene collocato sul vertice in alto, i numeri sono in ordine crescente in senso orario; in altre parole, il pezzo appartiene al trimino semplificato quando $X \le Y \le Z$ (con $X$ sul vertice in alto, $Y$ sul vertice in basso a destra e $Z$ sul vertice in basso a sinistra). Ad esempio, tra i quattro pezzi mostrati, i primi tre appartengono al gioco, ma il quarto no. Quanti pezzi ci sono in una partita di trimino semplificato?
 > (A) $216$ (B) $125$ (C) $120$ (D) $56$ (E) $30$
 
-![[src_obm_2014_n3_f1__Q11.png]]
+![[src_obm_2014_n3_f1__q11.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casi_conteggio|Casi e conteggio]], [[method_conteggio|Conteggio]]
@@ -568,7 +572,7 @@ level: OBM Nível 3
 > In the game of simplified trimino, a piece has the form of a triangle in which each of the vertices has a number from $0$ to $5$. It is known that for any piece of the simplified trimino, when the smallest of the numbers is placed at the top vertex, the numbers are in increasing order in the clockwise direction, that is, the piece belongs to the simplified trimino when $X \le Y \le Z$ (with $X$ at the top vertex, $Y$ at the bottom-right vertex and $Z$ at the bottom-left vertex). For example, among the four pieces shown, the first three belong to the game, but the fourth does not. How many pieces are there in a game of simplified trimino?
 > (A) $216$ (B) $125$ (C) $120$ (D) $56$ (E) $30$
 
-![[src_obm_2014_n3_f1__Q11.png]]
+![[src_obm_2014_n3_f1__q11.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casi_conteggio|Casi e conteggio]], [[method_conteggio|Conteggio]]
@@ -636,7 +640,7 @@ level: OBM Nível 3
 >
 > (A) $15^\circ$ (B) $20^\circ$ (C) $30^\circ$ (D) $40^\circ$ (E) $45^\circ$
 >
-> ![[src_obm_2014_n3_f1__Q13.png]]
+> ![[src_obm_2014_n3_f1__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -653,7 +657,7 @@ level: OBM Nível 3
 > Si consideri la figura a lato, in cui i punti da $A$ a $I$ giacciono su una circonferenza. Si sa che i triangoli $ABC$ e $GHI$ sono isosceli, che $AB$, $CD$, $EF$ e $GH$ sono segmenti paralleli e che $BC$, $DE$, $FG$ e $HI$ sono segmenti paralleli. Qual è la misura dell'angolo $x$ in gradi?
 > (A) $15^\circ$ (B) $20^\circ$ (C) $30^\circ$ (D) $40^\circ$ (E) $45^\circ$
 
-![[src_obm_2014_n3_f1__Q13.png]]
+![[src_obm_2014_n3_f1__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -670,7 +674,7 @@ level: OBM Nível 3
 > Consider the figure on the side, where the points $A$ through $I$ are on a circumference. It is known that the triangles $ABC$ and $GHI$ are isosceles, that $AB$, $CD$, $EF$ and $GH$ are parallel segments and that $BC$, $DE$, $FG$ and $HI$ are parallel segments. What is the measure of the angle $x$ in degrees?
 > (A) $15^\circ$ (B) $20^\circ$ (C) $30^\circ$ (D) $40^\circ$ (E) $45^\circ$
 
-![[src_obm_2014_n3_f1__Q13.png]]
+![[src_obm_2014_n3_f1__q13.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -1209,7 +1213,7 @@ level: OBM Nível 3
 > Nella figura, $ABC$ e $DEF$ sono triangoli rettangoli isosceli con ipotenuse $BC$ e $EF$ di lunghezza $15$; $D$ giace sulla retta $BC$ e $A$ giace sulla retta $EF$. L'angolo acuto tra le rette $BC$ e $EF$ è $30^\circ$. Il segmento $AD$ misura:
 > (A) $\frac{15\sqrt{2}}{2}$ (B) $\frac{15(\sqrt{6}-\sqrt{2})}{2}$ (C) $\frac{15\sqrt{3}}{2}$ (D) $\frac{15\sqrt{6}}{2}$ (E) $15$
 
-![[src_obm_2014_n3_f1__Q24.png]]
+![[src_obm_2014_n3_f1__q24.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]
@@ -1226,7 +1230,7 @@ level: OBM Nível 3
 > In the figure, $ABC$ and $DEF$ are isosceles right triangles with hypotenuses $BC$ and $EF$ measuring $15$, $D$ is on line $BC$ and $A$ is on line $EF$. The acute angle between the lines $BC$ and $EF$ is $30^\circ$. The segment $AD$ measures:
 > (A) $\frac{15\sqrt{2}}{2}$ (B) $\frac{15(\sqrt{6}-\sqrt{2})}{2}$ (C) $\frac{15\sqrt{3}}{2}$ (D) $\frac{15\sqrt{6}}{2}$ (E) $15$
 
-![[src_obm_2014_n3_f1__Q24.png]]
+![[src_obm_2014_n3_f1__q24.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]

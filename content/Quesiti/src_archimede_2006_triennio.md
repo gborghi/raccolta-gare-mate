@@ -5,6 +5,10 @@ competition: Giochi di Archimede 2006 - Gara Triennio
 family: archimede
 year: '2006'
 level: triennio
+description: >-
+  Giochi di Archimede 2006 - Gara Triennio: 17 quesiti (triennio, Italia).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2006_triennio"></div>
 

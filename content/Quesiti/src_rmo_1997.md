@@ -5,6 +5,9 @@ competition: Regional Mathematical Olympiad 1997
 family: rmo
 year: '1997'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 1997: 6 quesiti (RMO, India). Argomenti
+  principali: Algebra, Disuguaglianze, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_1997"></div>
 

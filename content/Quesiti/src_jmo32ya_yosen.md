@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2022 — Yosen (Preliminary)
 family: jmo
 year: '2022'
 level: JMO Yosen
+description: >-
+  Japan Mathematical Olympiad 2022 — Yosen (Preliminary): 12 quesiti (JMO Yosen,
+  Giappone). Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo32ya_yosen"></div>
 

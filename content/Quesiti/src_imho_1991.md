@@ -5,6 +5,10 @@ competition: IMO 1991 (XXXII International Mathematical Olympiad)
 family: imo
 year: '1991'
 level: IMO
+description: >-
+  IMO 1991 (XXXII International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1991"></div>
 

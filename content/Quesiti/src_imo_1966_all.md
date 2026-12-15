@@ -5,6 +5,9 @@ competition: IMO 1966 (Eighth International Olympiad)
 family: imo
 year: '1966'
 level: IMO
+description: >-
+  IMO 1966 (Eighth International Olympiad): 6 quesiti (Italia). Argomenti
+  principali: Disuguaglianze, Geometria piana, Trigonometria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_1966_all"></div>
 

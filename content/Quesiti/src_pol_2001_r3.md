@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 2001 — Round 3
 family: pol
 year: '2001'
 level: Olimpiade Polacca Round 3
+description: >-
+  Olimpiade Matematica Polacca 2001 — Round 3: 6 quesiti (Olimpiade Polacca
+  Round 3, Polonia). Argomenti principali: Algebra, Aritmetica / Teoria dei
+  Numeri, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_2001_r3"></div>
 

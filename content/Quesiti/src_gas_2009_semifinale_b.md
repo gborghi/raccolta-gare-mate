@@ -5,6 +5,9 @@ competition: Gara a Squadre 2009 - Semifinale B
 family: archimede
 year: '2009'
 level: squadre
+description: >-
+  Gara a Squadre 2009 - Semifinale B: 16 quesiti (squadre, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_gas_2009_semifinale_b"></div>
 

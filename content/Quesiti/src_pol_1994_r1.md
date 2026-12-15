@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 1994 — Round 1
 family: pol
 year: '1994'
 level: Olimpiade Polacca Round 1
+description: >-
+  Olimpiade Matematica Polacca 1994 — Round 1: 12 quesiti (Olimpiade Polacca
+  Round 1, Polonia). Argomenti principali: Geometria piana, Disuguaglianze,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_1994_r1"></div>
 

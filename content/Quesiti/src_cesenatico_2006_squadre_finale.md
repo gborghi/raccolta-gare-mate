@@ -5,6 +5,10 @@ competition: Gara a Squadre Cesenatico 2006 - Finale Nazionale
 family: archimede
 year: '2006'
 level: squadre
+description: >-
+  Gara a Squadre Cesenatico 2006 - Finale Nazionale: 20 quesiti (squadre,
+  Italia). Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri,
+  Logica, giochi, strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2006_squadre_finale"></div>
 

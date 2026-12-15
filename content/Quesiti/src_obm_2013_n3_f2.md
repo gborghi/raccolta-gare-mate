@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2013 — Nível 3 — Fase 2
 family: obm
 year: '2013'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2013 — Nível 3 — Fase 2: 9 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2013_n3_f2"></div>
 
@@ -78,7 +82,7 @@ level: OBM Nível 3
 
 > Un *alfiere* è una pedina degli scacchi che può muoversi in diagonale di qualsiasi numero di caselle in qualsiasi direzione. Nella figura sottostante sono indicate le possibili direzioni di movimento dell'alfiere da una data casella della scacchiera. Diciamo che due alfieri *si attaccano* a vicenda quando uno si trova su una casella raggiungibile dall'altro in una singola mossa. Qual è il numero massimo di alfieri che si possono collocare su una scacchiera $8 \times 8$ in modo che nessun due alfieri si attacchino a vicenda?
 
-![[src_obm_2013_n3_f2__Q02.png]]
+![[src_obm_2013_n3_f2__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_estremalita|Estremalità]]
@@ -94,7 +98,7 @@ level: OBM Nível 3
 
 > A *bishop* is a chess piece that can move diagonally any number of squares in any direction. In the figure below, the possible directions of movement of the bishop from a given square of the board are indicated. We say that two bishops *attack* each other when one is on a square reachable by the other in a single move. What is the maximum number of bishops that can be placed on an $8 \times 8$ board such that no two bishops are attacking each other?
 
-![[src_obm_2013_n3_f2__Q02.png]]
+![[src_obm_2013_n3_f2__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_estremalita|Estremalità]]

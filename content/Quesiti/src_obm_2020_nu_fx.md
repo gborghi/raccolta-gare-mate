@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2020 — Nível Universitário
 family: obm
 year: '2020'
 level: OBM Nível Universitário
+description: >-
+  Olimpíada Brasileira de Matemática 2020 — Nível Universitário — Fase x: 6
+  quesiti (OBM Nível Universitário). Argomenti principali: Algebra,
+  Combinatoria, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2020_nu_fx"></div>
 

@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 1985-86 — Round 1
 family: bmo
 year: '1985'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 1985-86 — Round 1: 6 quesiti (BMO Round 1, Regno
+  Unito). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_1985-86_round1"></div>
 

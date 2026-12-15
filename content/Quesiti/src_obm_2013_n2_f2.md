@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2013 — Nível 2 — Fase 2
 family: obm
 year: '2013'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2013 — Nível 2 — Fase 2: 9 quesiti (OBM
+  Nível 2). Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2013_n2_f2"></div>
 
@@ -189,7 +193,7 @@ level: OBM Nível 2
 
 > Il quadrato $ABCD$ è inscritto in una circonferenza di raggio $30$. La corda $AM$ interseca la diagonale $BD$ nel punto $P$. Se $AM = 50$, determina la lunghezza del segmento $AP$.
 
-![[src_obm_2013_n2_f2__Q04.png]]
+![[src_obm_2013_n2_f2__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -205,7 +209,7 @@ level: OBM Nível 2
 
 > The square $ABCD$ is inscribed in a circle of radius $30$. The chord $AM$ intersects the diagonal $BD$ at point $P$. If $AM = 50$, determine the length of segment $AP$.
 
-![[src_obm_2013_n2_f2__Q04.png]]
+![[src_obm_2013_n2_f2__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -239,7 +243,7 @@ level: OBM Nível 2
 
 > Un \textit{alfiere} è un pezzo degli scacchi che può muoversi solo in diagonale; cioè, può spostarsi di qualsiasi numero di caselle in diagonale. Nella figura sottostante sono indicate le possibili direzioni di movimento di un alfiere da una data casella della scacchiera. Diciamo che due alfieri \textit{si attaccano a vicenda} quando uno di essi si trova in una casella raggiungibile dall'altro. Qual è il numero massimo di alfieri che si possono collocare su una scacchiera $8 \times 8$ in modo che nessun paio di alfieri si attacchi a vicenda?
 
-![[src_obm_2013_n2_f2__Q05.png]]
+![[src_obm_2013_n2_f2__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_estremalita|Estremalità]], [[method_casework|Casework]]
@@ -256,7 +260,7 @@ level: OBM Nível 2
 
 > A \textit{bispo} (bishop) is a chess piece that can only make diagonal moves; that is, it can move any number of squares diagonally. In the figure below, the possible directions of movement of a bishop from a given square of the board are indicated. We say that two bishops \textit{attack each other} when one of them is in a square that can be reached by the other. What is the maximum number of bishops that can be placed on an $8 \times 8$ chessboard such that no two bishops attack each other?
 
-![[src_obm_2013_n2_f2__Q05.png]]
+![[src_obm_2013_n2_f2__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_estremalita|Estremalità]], [[method_casework|Casework]]

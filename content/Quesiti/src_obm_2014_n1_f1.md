@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2014 — Nível 1 — Fase 1
 family: obm
 year: '2014'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2014 — Nível 1 — Fase 1: 20 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Logica, giochi, strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2014_n1_f1"></div>
 
@@ -39,7 +43,7 @@ level: OBM Nível 1
 >
 > (A) $40$ \quad (B) $44$ \quad (C) $45$ \quad (D) $46$ \quad (E) $47$
 
-![[src_obm_2014_n1_f1__Q01.png]]
+![[src_obm_2014_n1_f1__q01.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -59,7 +63,7 @@ level: OBM Nível 1
 > 
 > (A) $40$ \quad (B) $44$ \quad (C) $45$ \quad (D) $46$ \quad (E) $47$
 
-![[src_obm_2014_n1_f1__Q01.png]]
+![[src_obm_2014_n1_f1__q01.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -99,7 +103,7 @@ level: OBM Nível 1
 >
 > (A) $1{:}1$ \quad (B) $4{:}5$ \quad (C) $2{:}3$ \quad (D) $3{:}4$ \quad (E) $1{:}2$
 
-![[src_obm_2014_n1_f1__Q02.png]]
+![[src_obm_2014_n1_f1__q02.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -118,7 +122,7 @@ level: OBM Nível 1
 > 
 > (A) $1{:}1$ \quad (B) $4{:}5$ \quad (C) $2{:}3$ \quad (D) $3{:}4$ \quad (E) $1{:}2$
 
-![[src_obm_2014_n1_f1__Q02.png]]
+![[src_obm_2014_n1_f1__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -272,7 +276,7 @@ level: OBM Nível 1
 >
 > (A) $1200\text{ cm}^2$ \quad (B) $1300\text{ cm}^2$ \quad (C) $1400\text{ cm}^2$ \quad (D) $1500\text{ cm}^2$ \quad (E) $1600\text{ cm}^2$
 
-![[src_obm_2014_n1_f1__Q05.png]]
+![[src_obm_2014_n1_f1__q05.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -292,7 +296,7 @@ level: OBM Nível 1
 > 
 > (A) $1200\text{ cm}^2$ \quad (B) $1300\text{ cm}^2$ \quad (C) $1400\text{ cm}^2$ \quad (D) $1500\text{ cm}^2$ \quad (E) $1600\text{ cm}^2$
 
-![[src_obm_2014_n1_f1__Q05.png]]
+![[src_obm_2014_n1_f1__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -650,7 +654,7 @@ level: OBM Nível 1
 >
 > (A) $40\text{ m}^2$ \quad (B) $65\text{ m}^2$ \quad (C) $75\text{ m}^2$ \quad (D) $80\text{ m}^2$ \quad (E) $100\text{ m}^2$
 
-![[src_obm_2014_n1_f1__Q11.png]]
+![[src_obm_2014_n1_f1__q11.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -669,7 +673,7 @@ level: OBM Nível 1
 > 
 > (A) $40\text{ m}^2$ \quad (B) $65\text{ m}^2$ \quad (C) $75\text{ m}^2$ \quad (D) $80\text{ m}^2$ \quad (E) $100\text{ m}^2$
 
-![[src_obm_2014_n1_f1__Q11.png]]
+![[src_obm_2014_n1_f1__q11.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -879,7 +883,7 @@ level: OBM Nível 1
 >
 > (A) $A$ e $B$ \quad (B) $A$ e $C$ \quad (C) $A$ e $D$ \quad (D) $B$ e $C$ \quad (E) $B$ e $D$
 
-![[src_obm_2014_n1_f1__Q15.png]]
+![[src_obm_2014_n1_f1__q15.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -898,7 +902,7 @@ level: OBM Nível 1
 > 
 > (A) $A$ and $B$ \quad (B) $A$ and $C$ \quad (C) $A$ and $D$ \quad (D) $B$ and $C$ \quad (E) $B$ and $D$
 
-![[src_obm_2014_n1_f1__Q15.png]]
+![[src_obm_2014_n1_f1__q15.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Lettura attenta]]
@@ -1052,7 +1056,7 @@ level: OBM Nível 1
 >
 > (A) $6\text{ cm}^2$ \quad (B) $6{,}5\text{ cm}^2$ \quad (C) $7\text{ cm}^2$ \quad (D) $7{,}5\text{ cm}^2$ \quad (E) $8\text{ cm}^2$
 
-![[src_obm_2014_n1_f1__Q18.png]]
+![[src_obm_2014_n1_f1__q18.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1072,7 +1076,7 @@ level: OBM Nível 1
 > 
 > (A) $6\text{ cm}^2$ \quad (B) $6{,}5\text{ cm}^2$ \quad (C) $7\text{ cm}^2$ \quad (D) $7{,}5\text{ cm}^2$ \quad (E) $8\text{ cm}^2$
 
-![[src_obm_2014_n1_f1__Q18.png]]
+![[src_obm_2014_n1_f1__q18.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Combinatorial counting]]
@@ -1170,7 +1174,7 @@ level: OBM Nível 1
 >
 > (A) \quad (B) \quad (C) \quad (D) \quad (E)
 
-![[src_obm_2014_n1_f1__Q20.png]]
+![[src_obm_2014_n1_f1__q20.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1190,7 +1194,7 @@ level: OBM Nível 1
 > 
 > (A) \quad (B) \quad (C) \quad (D) \quad (E)
 
-![[src_obm_2014_n1_f1__Q20.png]]
+![[src_obm_2014_n1_f1__q20.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_logica|Logica]]
 **Metodo:** [[method_simmetria|Simmetria]]

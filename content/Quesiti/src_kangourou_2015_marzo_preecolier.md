@@ -5,6 +5,10 @@ competition: Kangourou 2015 gara 19 marzo Pre-Ecolier
 family: kangourou
 year: '2015'
 level: kangourou
+description: >-
+  Kangourou 2015 gara 19 marzo Pre-Ecolier: 24 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2015_marzo_preecolier"></div>
 

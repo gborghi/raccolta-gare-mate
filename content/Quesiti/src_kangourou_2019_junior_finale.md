@@ -5,6 +5,10 @@ competition: Kangourou 2019 Finale nazionale Junior
 family: kangourou
 year: '2019'
 level: kangourou
+description: >-
+  Kangourou 2019 Finale nazionale Junior: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Logica, giochi,
+  strategie, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2019_junior_finale"></div>
 
@@ -176,7 +180,7 @@ level: kangourou
 
 *Circocentro di AEF giace sulla semiretta AB (triangolo acutangolo ortocentro)*
 
-![[src_kangourou_2019_junior_finale__probJ6.png]]
+![[src_kangourou_2019_junior_finale__probj6.png]]
 
 > $ABC$ è un triangolo acutangolo di ortocentro $H$, con il lato $AB$ più lungo del lato $AC$; denota con $E$ il punto simmetrico di $C$ rispetto all'altezza condotta da $A$ e con $F$ l'intersezione della retta passante per $E$ e $H$ con la retta passante per $A$ e $C$. Dimostra che il circocentro del triangolo $AEF$ giace sulla semiretta uscente da $A$ e passante per $B$.
 
@@ -192,7 +196,7 @@ level: kangourou
 
 *The circumcenter of AEF lies on the ray AB (orthocenter of an acute triangle)*
 
-![[src_kangourou_2019_junior_finale__probJ6.png]]
+![[src_kangourou_2019_junior_finale__probj6.png]]
 
 > $ABC$ is an acute-angled triangle with orthocenter $H$, and side $AB$ is longer than side $AC$; denote by $E$ the point symmetric to $C$ with respect to the altitude drawn from $A$, and denote by $F$ the intersection of the line passing through $E$ and $H$ with the line passing through $A$ and $C$. Prove that the circumcenter of triangle $AEF$ lies on the ray emanating from $A$ and passing through $B$.
 

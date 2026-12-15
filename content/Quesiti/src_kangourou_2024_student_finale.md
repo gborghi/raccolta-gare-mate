@@ -5,6 +5,9 @@ competition: Kangourou 2024 Student finale
 family: kangourou
 year: '2024'
 level: kangourou
+description: >-
+  Kangourou 2024 Student finale: 6 quesiti (kangourou, Italia). Argomenti
+  principali: Geometria piana, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2024_student_finale"></div>
 
@@ -17,7 +20,7 @@ level: kangourou
 
 *Due triangoli con due lati e un'altezza uguali sono congruenti?*
 
-![[src_kangourou_2024_student_finale__probS1.png]]
+![[src_kangourou_2024_student_finale__probs1.png]]
 
 ```tikz
 \begin{document}
@@ -52,7 +55,7 @@ level: kangourou
 
 *Are two triangles with two equal sides and an equal height congruent?*
 
-![[src_kangourou_2024_student_finale__probS1.png]]
+![[src_kangourou_2024_student_finale__probs1.png]]
 
 ```tikz
 \begin{document}
@@ -121,7 +124,7 @@ level: kangourou
 
 *Minimo N(P) intersezioni diagonali in un pentagono*
 
-![[src_kangourou_2024_student_finale__probS3.png]]
+![[src_kangourou_2024_student_finale__probs3.png]]
 
 > Per un poligono (piano) $P$, non necessariamente convesso, indichiamo con $N(P)$ il numero di punti che sono intersezioni di diagonali e non sono vertici. Se $P$ è un quadrilatero, $N(P)$ può essere solo $1$ oppure $0$. Se $P$ è un pentagono, il massimo valore possibile per $N(P)$ è $5$ (ad esempio se $P$ è regolare); qual è invece il minimo valore possibile? (In un qualunque poligono, per diagonale si intende un segmento che congiunge due vertici non adiacenti.)
 
@@ -138,7 +141,7 @@ level: kangourou
 
 *Minimum number N(P) of diagonal intersections in a pentagon*
 
-![[src_kangourou_2024_student_finale__probS3.png]]
+![[src_kangourou_2024_student_finale__probs3.png]]
 
 > For a (plane) polygon $P$, not necessarily convex, let $N(P)$ denote the number of points that are intersections of diagonals and are not vertices. If $P$ is a quadrilateral, then $N(P)$ can only be $1$ or $0$. If $P$ is a pentagon, the maximum possible value of $N(P)$ is $5$ (for example, if $P$ is regular); what, however, is the minimum possible value? (In any polygon, a diagonal is a line segment joining two non-adjacent vertices.)
 
@@ -189,7 +192,7 @@ level: kangourou
 
 *Lunghezza XE con incerchio raggio 4 e YD=3*
 
-![[src_kangourou_2024_student_finale__probS5.png]]
+![[src_kangourou_2024_student_finale__probs5.png]]
 
 > Sia $ABC$ un triangolo e sia $O$ il centro della sua circonferenza inscritta $\gamma$. Il simbolo $|FG|$ denoti la lunghezza del segmento di estremi $F$ e $G$. Siano:
 > - $D$ il punto medio del lato $BC$,
@@ -212,7 +215,7 @@ level: kangourou
 
 *XE length with a circle of radius 4 and YD=3*
 
-![[src_kangourou_2024_student_finale__probS5.png]]
+![[src_kangourou_2024_student_finale__probs5.png]]
 
 > Let $ABC$ be a triangle and let $O$ be the center of its incircle $\gamma$. Let the symbol $|FG|$ denote the length of the line segment with endpoints $F$ and $G$. Let:
 > - $D$ the midpoint of side $BC$,

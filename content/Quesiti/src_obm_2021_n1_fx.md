@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2021 — Nível 1 — Fase x
 family: obm
 year: '2021'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2021 — Nível 1 — Fase x: 5 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2021_n1_fx"></div>
 
@@ -147,7 +151,7 @@ level: OBM Nível 1
 >
 > c) Pedro vuole dare i lotti ai suoi due figli, José e João. Poiché José non vuole il prato, ma João vuole un passaggio di larghezza $x$ attraverso il lotto di José, come indicato nella figura, lasciando a João il resto del prato. Pedro costruirà una recinzione, calcolando $x$ in modo che le aree dei due lotti rimangano uguali. Quale dovrebbe essere il valore di $x$?
 
-![[src_obm_2021_n1_fx__Q03.png]]
+![[src_obm_2021_n1_fx__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -169,7 +173,7 @@ level: OBM Nível 1
 > 
 > c) Pedro wants to give the lots to his two sons, José and João. Since José does not want the lawn, but João wants a passage of width $x$ through José's lot, as indicated in the figure, leaving the rest of the lawn to João. Pedro will build a fence, calculating $x$ in such a way that the areas of the two lots remain equal. What should the value of $x$ be?
 
-![[src_obm_2021_n1_fx__Q03.png]]
+![[src_obm_2021_n1_fx__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]

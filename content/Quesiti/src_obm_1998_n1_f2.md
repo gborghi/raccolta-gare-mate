@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 1998 — Nível 1 — Fase 2
 family: obm
 year: '1998'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 1998 — Nível 1 — Fase 2: 6 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria solida.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_1998_n1_f2"></div>
 

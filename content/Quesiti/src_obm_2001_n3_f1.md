@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2001 — Nível 3 — Fase 1
 family: obm
 year: '2001'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2001 — Nível 3 — Fase 1: 25 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria
+  piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2001_n3_f1"></div>
 
@@ -91,7 +95,7 @@ level: OBM Nível 3
 >
 > **A)** $75^\circ$ $\quad$ **B)** $65^\circ$ $\quad$ **C)** $70^\circ$ $\quad$ **D)** $45^\circ$ $\quad$ **E)** $55^\circ$
 
-![[src_obm_2001_n3_f1__Q02.png]]
+![[src_obm_2001_n3_f1__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -109,7 +113,7 @@ level: OBM Nível 3
 > 
 > **A)** $75^\circ$ $\quad$ **B)** $65^\circ$ $\quad$ **C)** $70^\circ$ $\quad$ **D)** $45^\circ$ $\quad$ **E)** $55^\circ$
 
-![[src_obm_2001_n3_f1__Q02.png]]
+![[src_obm_2001_n3_f1__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -304,7 +308,7 @@ level: OBM Nível 3
 >
 > **A)** 30 $\quad$ **B)** 35 $\quad$ **C)** 40 $\quad$ **D)** 45 $\quad$ **E)** 50
 
-![[src_obm_2001_n3_f1__Q06.png]]
+![[src_obm_2001_n3_f1__q06.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica, giochi, strategie]]
@@ -322,7 +326,7 @@ level: OBM Nível 3
 > 
 > **A)** 30 $\quad$ **B)** 35 $\quad$ **C)** 40 $\quad$ **D)** 45 $\quad$ **E)** 50
 
-![[src_obm_2001_n3_f1__Q06.png]]
+![[src_obm_2001_n3_f1__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logic, games and strategies]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]]
@@ -843,7 +847,7 @@ level: OBM Nível 3
 >
 > **A)** $a + b$ $\quad$ **B)** $(a + b)\,\dfrac{\sqrt{2}}{2}$ $\quad$ **C)** $(a + b)\,\dfrac{\sqrt{2}}{4}$ $\quad$ **D)** $(2a + b)\,\dfrac{\sqrt{2}}{4}$ $\quad$ **E)** $(a + 2b)\,\dfrac{\sqrt{2}}{4}$
 
-![[src_obm_2001_n3_f1__Q16.png]]
+![[src_obm_2001_n3_f1__q16.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
@@ -861,7 +865,7 @@ level: OBM Nível 3
 > 
 > **A)** $a + b$ $\quad$ **B)** $(a + b)\,\dfrac{\sqrt{2}}{2}$ $\quad$ **C)** $(a + b)\,\dfrac{\sqrt{2}}{4}$ $\quad$ **D)** $(2a + b)\,\dfrac{\sqrt{2}}{4}$ $\quad$ **E)** $(a + 2b)\,\dfrac{\sqrt{2}}{4}$
 
-![[src_obm_2001_n3_f1__Q16.png]]
+![[src_obm_2001_n3_f1__q16.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_trigonometria|Trigonometric techniques]]
@@ -900,7 +904,7 @@ level: OBM Nível 3
 >
 > **A)**, **B)**, **C)**, **D)**, **E)** [cinque diagrammi di sviluppi di cubi mostrati nella figura]
 
-![[src_obm_2001_n3_f1__Q17.png]]
+![[src_obm_2001_n3_f1__q17.png]]
 
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
@@ -918,7 +922,7 @@ level: OBM Nível 3
 > 
 > **A)**, **B)**, **C)**, **D)**, **E)** [five cube-net diagrams shown in the figure]
 
-![[src_obm_2001_n3_f1__Q17.png]]
+![[src_obm_2001_n3_f1__q17.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -1290,7 +1294,7 @@ level: OBM Nível 3
 >
 > **A)** 1 $\quad$ **B)** 3 $\quad$ **C)** $\dfrac{15}{8}$ $\quad$ **D)** 6 $\quad$ **E)** 9
 
-![[src_obm_2001_n3_f1__Q24.png]]
+![[src_obm_2001_n3_f1__q24.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -1307,7 +1311,7 @@ level: OBM Nível 3
 > 
 > **A)** 1 $\quad$ **B)** 3 $\quad$ **C)** $\dfrac{15}{8}$ $\quad$ **D)** 6 $\quad$ **E)** 9
 
-![[src_obm_2001_n3_f1__Q24.png]]
+![[src_obm_2001_n3_f1__q24.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_riconoscimento_pattern|Pattern recognition]]

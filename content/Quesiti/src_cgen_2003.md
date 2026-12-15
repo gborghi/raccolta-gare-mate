@@ -5,6 +5,9 @@ competition: Concours Général des Lycées 2003 — Matematica
 family: concours_generale
 year: '2003'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 2003 — Matematica: 6 quesiti (Francia). Argomenti
+  principali: Geometria piana, Geometria analitica, Insiemi e funzioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_2003"></div>
 

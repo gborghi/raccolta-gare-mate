@@ -5,6 +5,10 @@ competition: IMO 2019 (LX International Mathematical Olympiad)
 family: imo
 year: '2019'
 level: IMO
+description: >-
+  IMO 2019 (LX International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_2019"></div>
 

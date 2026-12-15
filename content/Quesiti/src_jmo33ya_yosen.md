@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2023 — Yosen (Preliminary)
 family: jmo
 year: '2023'
 level: JMO Yosen
+description: >-
+  Japan Mathematical Olympiad 2023 — Yosen (Preliminary): 12 quesiti (JMO Yosen,
+  Giappone). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo33ya_yosen"></div>
 

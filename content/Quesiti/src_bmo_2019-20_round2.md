@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 2019-20 — Round 2
 family: bmo
 year: '2020'
 level: BMO Round 2
+description: >-
+  British Mathematical Olympiad 2019-20 — Round 2: 4 quesiti (2020, BMO Round 2,
+  Regno Unito). Argomenti principali: Algebra, Equazioni funzionali /
+  successioni, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_2019-20_round2"></div>
 

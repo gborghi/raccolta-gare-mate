@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2026 — Honsen (Final)
 family: jmo
 year: '2026'
 level: JMO Honsen
+description: >-
+  Japan Mathematical Olympiad 2026 — Honsen (Final): 5 quesiti (JMO Honsen,
+  Giappone). Argomenti principali: Geometria piana, Algebra, Equazioni
+  funzionali / successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo36hq_honsen"></div>
 

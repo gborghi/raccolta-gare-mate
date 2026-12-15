@@ -5,6 +5,9 @@ competition: IMO 1999 (XL International Mathematical Olympiad)
 family: imo
 year: '1999'
 level: IMO
+description: >-
+  IMO 1999 (XL International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Algebra, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1999"></div>
 

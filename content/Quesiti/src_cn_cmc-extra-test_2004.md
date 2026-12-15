@@ -5,6 +5,9 @@ competition: China Mathematical Competition (Extra Test) 2004
 family: cmc-extra-test
 year: '2004'
 level: China Mathematical Competition (Extra Test)
+description: >-
+  China Mathematical Competition (Extra Test) 2004: 3 quesiti (Cina). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmc-extra-test_2004"></div>
 
@@ -19,7 +22,7 @@ level: China Mathematical Competition (Extra Test)
 
 > In an acute triangle $ABC$, point $H$ is the intersection point of altitude $CE$ to $AB$ and altitude $BD$ to $AC$. A circle with $DE$ as its diameter intersects $AB$ and $AC$ at points $F$ and $G$, respectively. $FG$ and $AH$ intersect at point $K$. If $BC = 25$, $BD = 20$, $BE = 7$, find the length of $AK$.
 
-![[src_cn_cmc-extra-test_2004__Q01.png]]
+![[src_cn_cmc-extra-test_2004__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]
@@ -36,7 +39,7 @@ level: China Mathematical Competition (Extra Test)
 
 > In un triangolo acuto $ABC$, il punto $H$ è il punto di intersezione dell'altezza $CE$ relativa a $AB$ e dell'altezza $BD$ relativa a $AC$. Una circonferenza avente $DE$ come diametro interseca $AB$ e $AC$ nei punti $F$ e $G$, rispettivamente. $FG$ e $AH$ si intersecano nel punto $K$. Se $BC = 25$, $BD = 20$, $BE = 7$, determina la lunghezza di $AK$.
 
-![[src_cn_cmc-extra-test_2004__Q01.png]]
+![[src_cn_cmc-extra-test_2004__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]

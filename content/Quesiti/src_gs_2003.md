@@ -5,6 +5,9 @@ competition: Coppa Fermat 2003 - Gara a squadre (Genova)
 family: archimede
 year: '2003'
 level: squadre
+description: >-
+  Coppa Fermat 2003 - Gara a squadre (Genova): 24 quesiti (Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_gs_2003"></div>
 

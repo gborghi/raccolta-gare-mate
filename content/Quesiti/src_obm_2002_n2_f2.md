@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2002 — Nível 2 — Fase 2
 family: obm
 year: '2002'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2002 — Nível 2 — Fase 2: 6 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria
+  piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2002_n2_f2"></div>
 
@@ -37,7 +41,7 @@ level: OBM Nível 2
 >
 > **Note:** Ciascuno cammina a velocità costante.
 
-![[src_obm_2002_n2_f2__Q01.png]]
+![[src_obm_2002_n2_f2__q01.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_backward|Backward]]
@@ -55,7 +59,7 @@ level: OBM Nível 2
 > 
 > **Note:** Each walks at constant speed.
 
-![[src_obm_2002_n2_f2__Q01.png]]
+![[src_obm_2002_n2_f2__q01.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_backward|Backward]]
@@ -88,7 +92,7 @@ level: OBM Nível 2
 
 > Un pannello di grandi dimensioni a forma di quarto di cerchio era composto da $4$ colori, come indicato nella figura accanto, dove il segmento divide il settore in due parti uguali e l'arco interno è un semicerchio. Qual è il colore che copre l'area maggiore?
 
-![[src_obm_2002_n2_f2__Q02.png]]
+![[src_obm_2002_n2_f2__q02.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -104,7 +108,7 @@ level: OBM Nível 2
 
 > A large panel in the shape of a quarter circle was composed of $4$ colors, as indicated in the figure alongside, where the segment divides the sector into two equal parts and the inner arc is a semicircle. What is the color that covers the largest area?
 
-![[src_obm_2002_n2_f2__Q02.png]]
+![[src_obm_2002_n2_f2__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Using symmetry]]
@@ -190,7 +194,7 @@ level: OBM Nível 2
 >
 > Tutti i nidi e il posto di osservazione si trovano alla stessa altezza dal suolo. La distanza da $B$ a $D$ è di $16$ metri, e $\widehat{BAD} = 45^\circ$. Determinare la distanza dal posto di osservazione a ciascun uccello.
 
-![[src_obm_2002_n2_f2__Q04.png]]
+![[src_obm_2002_n2_f2__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -209,7 +213,7 @@ level: OBM Nível 2
 > 
 > All the nests and the observation post are at the same height above the ground. The distance from $B$ to $D$ is $16$ metres, and $\widehat{BAD} = 45^\circ$. Determine the distance from the post to each bird.
 
-![[src_obm_2002_n2_f2__Q04.png]]
+![[src_obm_2002_n2_f2__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]

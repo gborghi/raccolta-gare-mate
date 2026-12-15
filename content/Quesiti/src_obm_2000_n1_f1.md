@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2000 — Nível 1 — Fase 1
 family: obm
 year: '2000'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2000 — Nível 1 — Fase 1: 20 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Logica, giochi, strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2000_n1_f1"></div>
 
@@ -315,7 +319,7 @@ level: OBM Nível 1
 >
 > (A) $3$ \quad (B) $4$ \quad (C) $5$ \quad (D) $6$ \quad (E) $8$
 
-![[src_obm_2000_n1_f1__Q06.png]]
+![[src_obm_2000_n1_f1__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -333,7 +337,7 @@ level: OBM Nível 1
 > 
 > (A) $3$ \quad (B) $4$ \quad (C) $5$ \quad (D) $6$ \quad (E) $8$
 
-![[src_obm_2000_n1_f1__Q06.png]]
+![[src_obm_2000_n1_f1__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -534,7 +538,7 @@ level: OBM Nível 1
 >
 > (A) [immagine A] \quad (B) [immagine B] \quad (C) [immagine C] \quad (D) [immagine D] \quad (E) [immagine E]
 
-![[src_obm_2000_n1_f1__Q10.png]]
+![[src_obm_2000_n1_f1__q10.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_logica|Logica]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -554,7 +558,7 @@ level: OBM Nível 1
 > 
 > (A) [image A] \quad (B) [image B] \quad (C) [image C] \quad (D) [image D] \quad (E) [image E]
 
-![[src_obm_2000_n1_f1__Q10.png]]
+![[src_obm_2000_n1_f1__q10.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_logica|Logica]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -1129,7 +1133,7 @@ level: OBM Nível 1
 >
 > (A) [immagine A] \quad (B) [immagine B] \quad (C) [immagine C] \quad (D) [immagine D] \quad (E) [immagine E]
 
-![[src_obm_2000_n1_f1__Q20.png]]
+![[src_obm_2000_n1_f1__q20.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_casework|Casework]]
@@ -1149,7 +1153,7 @@ level: OBM Nível 1
 > 
 > (A) [image A] \quad (B) [image B] \quad (C) [image C] \quad (D) [image D] \quad (E) [image E]
 
-![[src_obm_2000_n1_f1__Q20.png]]
+![[src_obm_2000_n1_f1__q20.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_casework|Casework]]

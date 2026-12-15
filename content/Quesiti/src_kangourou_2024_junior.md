@@ -5,6 +5,9 @@ competition: Kangourou Categoria Junior 2024
 family: kangourou
 year: '2024'
 level: kangourou
+description: >-
+  Kangourou Categoria Junior 2024: 30 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2024_junior"></div>
 

@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2013 — Nível 1 — Fase 1
 family: obm
 year: '2013'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2013 — Nível 1 — Fase 1: 20 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2013_n1_f1"></div>
 
@@ -85,7 +89,7 @@ level: OBM Nível 1
 >
 > (A) $3$ \quad (B) $4$ \quad (C) $5$ \quad (D) $6$ \quad (E) $7$
 
-![[src_obm_2013_n1_f1__Q02.png]]
+![[src_obm_2013_n1_f1__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -103,7 +107,7 @@ level: OBM Nível 1
 > 
 > (A) $3$ \quad (B) $4$ \quad (C) $5$ \quad (D) $6$ \quad (E) $7$
 
-![[src_obm_2013_n1_f1__Q02.png]]
+![[src_obm_2013_n1_f1__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -188,7 +192,7 @@ level: OBM Nível 1
 >
 > (A) $12$ \quad (B) $14$ \quad (C) $16$ \quad (D) $18$ \quad (E) $20$
 
-![[src_obm_2013_n1_f1__Q04.png]]
+![[src_obm_2013_n1_f1__q04.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -206,7 +210,7 @@ level: OBM Nível 1
 > 
 > (A) $12$ \quad (B) $14$ \quad (C) $16$ \quad (D) $18$ \quad (E) $20$
 
-![[src_obm_2013_n1_f1__Q04.png]]
+![[src_obm_2013_n1_f1__q04.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -293,7 +297,7 @@ level: OBM Nível 1
 >
 > (A) $\dfrac{1}{12}$ \quad (B) $\dfrac{1}{8}$ \quad (C) $\dfrac{1}{6}$ \quad (D) $\dfrac{1}{5}$ \quad (E) $\dfrac{1}{2}$
 
-![[src_obm_2013_n1_f1__Q06.png]]
+![[src_obm_2013_n1_f1__q06.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]]
@@ -310,7 +314,7 @@ level: OBM Nível 1
 > 
 > (A) $\dfrac{1}{12}$ \quad (B) $\dfrac{1}{8}$ \quad (C) $\dfrac{1}{6}$ \quad (D) $\dfrac{1}{5}$ \quad (E) $\dfrac{1}{2}$
 
-![[src_obm_2013_n1_f1__Q06.png]]
+![[src_obm_2013_n1_f1__q06.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_lettura_attenta|Lettura attenta]]
@@ -346,7 +350,7 @@ level: OBM Nível 1
 >
 > (A) $A$ \quad (B) $B$ \quad (C) $C$ \quad (D) $D$ \quad (E) $E$
 
-![[src_obm_2013_n1_f1__Q07.png]]
+![[src_obm_2013_n1_f1__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_congruenze|Congruenze]]
@@ -364,7 +368,7 @@ level: OBM Nível 1
 > 
 > (A) $A$ \quad (B) $B$ \quad (C) $C$ \quad (D) $D$ \quad (E) $E$
 
-![[src_obm_2013_n1_f1__Q07.png]]
+![[src_obm_2013_n1_f1__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_congruenze|Congruenze]]
@@ -401,7 +405,7 @@ level: OBM Nível 1
 >
 > (A) $10$ \quad (B) $15$ \quad (C) $18$ \quad (D) $20$ \quad (E) $30$
 
-![[src_obm_2013_n1_f1__Q08.png]]
+![[src_obm_2013_n1_f1__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -419,7 +423,7 @@ level: OBM Nível 1
 > 
 > (A) $10$ \quad (B) $15$ \quad (C) $18$ \quad (D) $20$ \quad (E) $30$
 
-![[src_obm_2013_n1_f1__Q08.png]]
+![[src_obm_2013_n1_f1__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -731,7 +735,7 @@ level: OBM Nível 1
 >
 > (A) $12.15$ m$^2$ \quad (B) $15.5$ m$^2$ \quad (C) $27$ m$^2$ \quad (D) $32$ m$^2$ \quad (E) $60$ m$^2$
 
-![[src_obm_2013_n1_f1__Q14.png]]
+![[src_obm_2013_n1_f1__q14.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -748,7 +752,7 @@ level: OBM Nível 1
 > 
 > (A) $12.15$ m$^2$ \quad (B) $15.5$ m$^2$ \quad (C) $27$ m$^2$ \quad (D) $32$ m$^2$ \quad (E) $60$ m$^2$
 
-![[src_obm_2013_n1_f1__Q14.png]]
+![[src_obm_2013_n1_f1__q14.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_modellizzazione|Modellizzazione]], [[skill_lettura_attenta|Careful reading of the text]]
@@ -988,7 +992,7 @@ level: OBM Nível 1
 >
 > (A) $37$ \quad (B) $45$ \quad (C) $50$ \quad (D) $64$ \quad (E) $72$
 
-![[src_obm_2013_n1_f1__Q19.png]]
+![[src_obm_2013_n1_f1__q19.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_insiemi_funzioni|Insiemi e funzioni]]
 **Metodo:** [[method_inclusione_esclusione|Inclusione-esclusione]], [[method_casework|Casework]]
@@ -1006,7 +1010,7 @@ level: OBM Nível 1
 > 
 > (A) $37$ \quad (B) $45$ \quad (C) $50$ \quad (D) $64$ \quad (E) $72$
 
-![[src_obm_2013_n1_f1__Q19.png]]
+![[src_obm_2013_n1_f1__q19.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_insiemi_funzioni|Insiemi e funzioni]]
 **Metodo:** [[method_inclusione_esclusione|Inclusione-esclusione]], [[method_casework|Casework]]
@@ -1043,7 +1047,7 @@ level: OBM Nível 1
 >
 > (A) $2$ \quad (B) $3$ \quad (C) $4$ \quad (D) $5$ \quad (E) $6$
 
-![[src_obm_2013_n1_f1__Q20.png]]
+![[src_obm_2013_n1_f1__q20.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
@@ -1061,7 +1065,7 @@ level: OBM Nível 1
 > 
 > (A) $2$ \quad (B) $3$ \quad (C) $4$ \quad (D) $5$ \quad (E) $6$
 
-![[src_obm_2013_n1_f1__Q20.png]]
+![[src_obm_2013_n1_f1__q20.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]

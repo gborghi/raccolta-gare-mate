@@ -5,6 +5,9 @@ competition: Coupe Animath Printemps 2023
 family: coupe_animath
 year: '2023'
 level: Coupe Animath Printemps
+description: >-
+  Coupe Animath Printemps 2023: 15 quesiti (Francia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_canimath_2023_printemps"></div>
 
@@ -134,7 +137,7 @@ level: Coupe Animath Printemps
 > 
 > Sotto, a sinistra, una griglia di $5 \times 5$ dove è inghiottito un rettangolo di $2 \times 3$, a destra una griglia di $5 \times 5$ dove è inghiottito un rettangolo di $3 \times 2$.)
 
-![[src_canimath_2023_printemps__Q03.png]]
+![[src_canimath_2023_printemps__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Principio di estremalita]], [[method_colorazione|Colorazione / parita]], [[method_casework|Analisi per casi]]
@@ -151,7 +154,7 @@ level: Coupe Animath Printemps
 > 
 > *(Below, on the left a $5 \times 5$ grid where a $2 \times 3$ rectangle is hatched, on the right a $5 \times 5$ grid where a $3 \times 2$ rectangle is hatched.)*
 
-![[src_canimath_2023_printemps__Q03.png]]
+![[src_canimath_2023_printemps__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_colorazione|Colorazione]], [[method_casework|Casework]]

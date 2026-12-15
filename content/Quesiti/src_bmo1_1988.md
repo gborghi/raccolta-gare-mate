@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 1988 — Round 1
 family: bmo
 year: '1988'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 1988 — Round 1: 6 quesiti (BMO Round 1, Regno
+  Unito). Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo1_1988"></div>
 

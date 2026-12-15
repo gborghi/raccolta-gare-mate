@@ -4,6 +4,9 @@ tipo: method
 concept_id: method_casework
 tags:
   - graph/method
+description: >-
+  Metodo: Analisi per casi. 779 quesiti risolti con questo metodo. Raccolta Gare
+  di Matematica.
 ---
 <img class="section-decor" src="../static/decor/method_casework.webp" alt="" loading="lazy">
 

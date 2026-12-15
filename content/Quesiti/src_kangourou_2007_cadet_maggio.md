@@ -5,6 +5,9 @@ competition: Kangourou 2007 Cadet finale (maggio)
 family: kangourou
 year: '2007'
 level: kangourou
+description: >-
+  Kangourou 2007 Cadet finale (maggio): 6 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2007_cadet_maggio"></div>
 
@@ -49,7 +52,7 @@ level: kangourou
 
 *Area del quarto triangolo (diagonali del quadrilatero)*
 
-![[src_kangourou_2007_cadet_maggio__probC2.png]]
+![[src_kangourou_2007_cadet_maggio__probc2.png]]
 
 > Le diagonali dividono il quadrilatero in figura in quattro triangoli; di tre di essi sono indicate le aree (rispettivamente $2$, $3$ e $1$). Qual è l'area del quarto triangolo (rispetto alla stessa unità di misura)? (vedi figura)
 
@@ -65,7 +68,7 @@ level: kangourou
 
 *Area of the fourth triangle (diagonals of the quadrilateral)*
 
-![[src_kangourou_2007_cadet_maggio__probC2.png]]
+![[src_kangourou_2007_cadet_maggio__probc2.png]]
 
 > The diagonals divide the quadrilateral in the figure into four triangles; the areas of three of them are indicated ($2$, $3$, and $1$, respectively). What is the area of the fourth triangle (in the same unit of measurement)? (see figure)
 
@@ -115,7 +118,7 @@ level: kangourou
 
 *Coprire scacchiera 8x8 con 21 piastrelle 1x3*
 
-![[src_kangourou_2007_cadet_maggio__probC4.png]]
+![[src_kangourou_2007_cadet_maggio__probc4.png]]
 
 > È possibile porre $21$ piastrelle rettangolari, i cui lati misurano $1$ cm e $3$ cm, sopra una scacchiera $8 \times 8$ formata da quadrati di lato $1$ cm in modo che non ci siano piastrelle sporgenti dalla griglia, né parzialmente sovrapposte? In caso di risposta affermativa mostra con un disegno come disporresti le piastrelle, in caso di risposta negativa spiega i motivi per cui non è possibile.
 
@@ -132,7 +135,7 @@ level: kangourou
 
 *Cover an 8x8 chessboard with 21 1x3 tiles*
 
-![[src_kangourou_2007_cadet_maggio__probC4.png]]
+![[src_kangourou_2007_cadet_maggio__probc4.png]]
 
 > Is it possible to place $21$ rectangular tiles, whose sides measure $1$ cm and $3$ cm, on a $8 \times 8$ chessboard made up of squares with sides of $1$ cm, in such a way that no tiles extend beyond the grid and no tiles overlap partially? If the answer is yes, show in a drawing how you would arrange the tiles; if the answer is no, explain why it is not possible.
 

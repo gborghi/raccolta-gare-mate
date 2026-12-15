@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 2005-06 — Round 1
 family: bmo
 year: '2005'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 2005-06 — Round 1: 6 quesiti (BMO Round 1, Regno
+  Unito). Argomenti principali: Geometria piana, Combinatoria, Aritmetica /
+  Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_2005-06_round1"></div>
 

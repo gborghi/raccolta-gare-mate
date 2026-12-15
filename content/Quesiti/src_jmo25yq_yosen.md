@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2015 — Yosen (Preliminary)
 family: jmo
 year: '2015'
 level: JMO Yosen
+description: >-
+  Japan Mathematical Olympiad 2015 — Yosen (Preliminary): 12 quesiti (JMO Yosen,
+  Giappone). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo25yq_yosen"></div>
 
@@ -53,7 +57,7 @@ level: JMO Yosen
 > 
 > (Here $XY$ denotes the length of segment $XY$.)
 
-![[src_jmo25yq_yosen__Q02.png]]
+![[src_jmo25yq_yosen__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -72,7 +76,7 @@ level: JMO Yosen
 >
 > (Qui $XY$ indica la lunghezza del segmento $XY$.)
 
-![[src_jmo25yq_yosen__Q02.png]]
+![[src_jmo25yq_yosen__q02.png]]
 
 **Argomento:** [[topic_geometria_piana|Geometria piana]]
 

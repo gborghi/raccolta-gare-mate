@@ -5,6 +5,9 @@ competition: Coupe Animath Printemps 2012
 family: coupe_animath
 year: '2012'
 level: Coupe Animath Printemps
+description: >-
+  Coupe Animath Printemps 2012: 4 quesiti (Francia). Argomenti principali:
+  Algebra, Combinatoria, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_canimath_2012_printemps"></div>
 

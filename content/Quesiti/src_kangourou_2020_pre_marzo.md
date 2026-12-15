@@ -5,6 +5,9 @@ competition: Kangourou 2020 Pre - gara marzo
 family: kangourou
 year: '2020'
 level: kangourou
+description: >-
+  Kangourou 2020 Pre - gara marzo: 24 quesiti (kangourou, Italia). Argomenti
+  principali: Logica, giochi, strategie, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2020_pre_marzo"></div>
 

@@ -5,6 +5,10 @@ competition: Semifinale Campionati Internazionali di Giochi Matematici 2007
 family: bocconi
 year: '2007'
 level: Semifinale Campionati Internazionali di Giochi Matematici
+description: >-
+  Semifinale Campionati Internazionali di Giochi Matematici 2007: 18 quesiti
+  (Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_semifinale_2007"></div>
 
@@ -21,7 +25,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > 
 > Di che numero si tratta?
 
-![[src_bocconi_semifinale_2007__Q01.png]]
+![[src_bocconi_semifinale_2007__q01.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]]
@@ -40,7 +44,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 >
 > What number is it?
 
-![[src_bocconi_semifinale_2007__Q01.png]]
+![[src_bocconi_semifinale_2007__q01.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_logica|Logic, games, strategies]]
@@ -132,7 +136,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > 
 > Quale distanza ha percorso, al massimo, la formica?
 
-![[src_bocconi_semifinale_2007__Q04.png]]
+![[src_bocconi_semifinale_2007__q04.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_grafi|Grafi]], [[method_estremalita|Estremalità]]
@@ -151,7 +155,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 >
 > What is the maximum distance the ant can have traveled?
 
-![[src_bocconi_semifinale_2007__Q04.png]]
+![[src_bocconi_semifinale_2007__q04.png]]
 
 **Topic:** [[topic_geometria_solida|Solid geometry]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_grafi|Graph theory]], [[method_estremalita|Extremal principle]]
@@ -169,7 +173,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > Nello schema a fianco, ogni numero scritto in un quadratino si ottiene moltiplicando i due numeri collegati direttamente con lui. Completate il disegno.
 
-![[src_bocconi_semifinale_2007__Q05.png]]
+![[src_bocconi_semifinale_2007__q05.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_backward|Ragionamento all'indietro]]
@@ -186,7 +190,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > In the diagram beside it, each number written in a small square is obtained by multiplying the two numbers directly connected to it. Complete the drawing.
 
-![[src_bocconi_semifinale_2007__Q05.png]]
+![[src_bocconi_semifinale_2007__q05.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]
@@ -287,7 +291,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > $$10\; \square\; \square\; \square\; \square \longrightarrow 28$$
 > $$11\quad 11 \quad 11 \quad 11 \quad 11$$
 
-![[src_bocconi_semifinale_2007__Q08.png]]
+![[src_bocconi_semifinale_2007__q08.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -308,7 +312,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > $$10\; \square\; \square\; \square\; \square \longrightarrow 28$$
 > $$11\quad 11 \quad 11 \quad 11 \quad 11$$
 
-![[src_bocconi_semifinale_2007__Q08.png]]
+![[src_bocconi_semifinale_2007__q08.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]
@@ -404,7 +408,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > 
 > Qual è il valore di $M$?
 
-![[src_bocconi_semifinale_2007__Q11.png]]
+![[src_bocconi_semifinale_2007__q11.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]], [[method_doppio_conteggio|Doppio conteggio]]
@@ -423,7 +427,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 >
 > What is the value of $M$?
 
-![[src_bocconi_semifinale_2007__Q11.png]]
+![[src_bocconi_semifinale_2007__q11.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]
@@ -626,7 +630,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 > 
 > Quanto vale il rapporto $\frac{AX}{XY}$?
 
-![[src_bocconi_semifinale_2007__Q17.png]]
+![[src_bocconi_semifinale_2007__q17.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -645,7 +649,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 >
 > What is the value of the ratio $\frac{AX}{XY}$?
 
-![[src_bocconi_semifinale_2007__Q17.png]]
+![[src_bocconi_semifinale_2007__q17.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]

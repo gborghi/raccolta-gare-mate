@@ -5,6 +5,10 @@ competition: Tournoi Français des Jeunes Mathématiciens (TFJM²) 2026
 family: tfjm
 year: '2026'
 level: TFJM²
+description: >-
+  Tournoi Français des Jeunes Mathématiciens (TFJM²) 2026: 8 quesiti (Francia).
+  Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri, Logica,
+  giochi, strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_tfjm_2026"></div>
 
@@ -89,7 +93,7 @@ level: TFJM²
 > 
 > Domanda complementare. Proporre e studiare altre direzioni di ricerca.
 
-![[src_tfjm_2026__Q01.png]]
+![[src_tfjm_2026__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica, giochi, strategie]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_backward|Ragionamento all'indietro]], [[method_ricorsione|Ricorsione]], [[method_estremalita|Principio di estremalita]]
@@ -130,7 +134,7 @@ level: TFJM²
 > 
 > Complementary question. Propose and study other directions of research.
 
-![[src_tfjm_2026__Q01.png]]
+![[src_tfjm_2026__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_backward|Backward]], [[method_ricorsione|Ricorsione]], [[method_estremalita|Estremalità]]
@@ -231,7 +235,7 @@ level: TFJM²
 > 
 > Domanda complementare. Proporre e studiare altre direzioni di ricerca.
 
-![[src_tfjm_2026__Q02.png]]
+![[src_tfjm_2026__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_grafi|Teoria dei grafi]], [[method_bigezione|Bigezione / corrispondenza]], [[method_casework|Analisi per casi]], [[method_conteggio|Conteggio combinatorio]], [[method_doppio_conteggio|Doppio conteggio]]
@@ -278,7 +282,7 @@ level: TFJM²
 > 
 > Complementary question. Propose and study other directions of research.
 
-![[src_tfjm_2026__Q02.png]]
+![[src_tfjm_2026__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_grafi|Grafi]], [[method_bigezione|Biiezione]], [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_doppio_conteggio|Double counting]]
@@ -377,7 +381,7 @@ level: TFJM²
 > 
 > 6. Proporre e studiare altre direzioni di ricerca.
 
-![[src_tfjm_2026__Q03.png]]
+![[src_tfjm_2026__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_probabilita|Probabilita e statistica]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_conteggio|Conteggio combinatorio]], [[method_inclusione_esclusione|Inclusione-esclusione]], [[method_cassetti|Principio dei cassetti]]
@@ -421,7 +425,7 @@ level: TFJM²
 > 
 > 6. Propose and study other directions of research.
 
-![[src_tfjm_2026__Q03.png]]
+![[src_tfjm_2026__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_probabilita|Probabilità]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_inclusione_esclusione|Inclusione-esclusione]], [[method_cassetti|Pigeonhole principle]]
@@ -514,7 +518,7 @@ level: TFJM²
 > 
 > Domanda complementare. Proporre e studiare altre direzioni di ricerca.
 
-![[src_tfjm_2026__Q04.png]]
+![[src_tfjm_2026__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_simmetria|Sfruttamento della simmetria]], [[method_conteggio|Conteggio combinatorio]], [[method_casework|Analisi per casi]], [[method_congruenze|Aritmetica modulare / congruenze]]
@@ -559,7 +563,7 @@ level: TFJM²
 > 
 > Complementary question. Propose and study other directions of research.
 
-![[src_tfjm_2026__Q04.png]]
+![[src_tfjm_2026__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_conteggio|Conteggio]], [[method_casework|Casework]], [[method_congruenze|Congruenze]]
@@ -660,7 +664,7 @@ level: TFJM²
 > 
 > Domanda complementare. Proporre e studiare altre direzioni di ricerca.
 
-![[src_tfjm_2026__Q05.png]]
+![[src_tfjm_2026__q05.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_combinatoria|Combinatoria]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]], [[method_conteggio|Conteggio combinatorio]], [[method_casework|Analisi per casi]], [[method_trigonometria|Tecniche trigonometriche]]
@@ -708,7 +712,7 @@ level: TFJM²
 > 
 > Complementary question. Propose and study other directions of research.
 
-![[src_tfjm_2026__Q05.png]]
+![[src_tfjm_2026__q05.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_combinatoria|Combinatoria]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_conteggio|Conteggio]], [[method_casework|Casework]], [[method_trigonometria|Trigonometria]]
@@ -797,7 +801,7 @@ level: TFJM²
 > 
 > Domanda complementare. Proporre e studiare altre direzioni di ricerca.
 
-![[src_tfjm_2026__Q06.png]]
+![[src_tfjm_2026__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_probabilita|Probabilita e statistica]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_conteggio|Conteggio combinatorio]], [[method_estremalita|Principio di estremalita]], [[method_colorazione|Colorazione / parita]]
@@ -837,7 +841,7 @@ level: TFJM²
 > 
 > Complementary question. Propose and study other directions of research.
 
-![[src_tfjm_2026__Q06.png]]
+![[src_tfjm_2026__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_probabilita|Probabilità]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_estremalita|Estremalità]], [[method_colorazione|Colorazione]]
@@ -923,7 +927,7 @@ level: TFJM²
 > 
 > Domanda complementare. Proporre e studiare altre direzioni di ricerca.
 
-![[src_tfjm_2026__Q07.png]]
+![[src_tfjm_2026__q07.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_congruenze|Aritmetica modulare / congruenze]], [[method_casework|Analisi per casi]], [[method_conteggio|Conteggio combinatorio]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -965,7 +969,7 @@ level: TFJM²
 > 
 > Complementary question. Propose and study other directions of research.
 
-![[src_tfjm_2026__Q07.png]]
+![[src_tfjm_2026__q07.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_congruenze|Congruenze]], [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_fattorizzazione|Fattorizzazione]]
@@ -1087,7 +1091,7 @@ level: TFJM²
 > 
 > Domanda complementare. Proporre e studiare altre direzioni di ricerca.
 
-![[src_tfjm_2026__Q08.png]]
+![[src_tfjm_2026__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica, giochi, strategie]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_conteggio|Conteggio combinatorio]], [[method_ricorsione|Ricorsione]], [[method_estremalita|Principio di estremalita]]
@@ -1138,7 +1142,7 @@ level: TFJM²
 > 
 > Complementary question. Propose and study other directions of research.
 
-![[src_tfjm_2026__Q08.png]]
+![[src_tfjm_2026__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_ricorsione|Ricorsione]], [[method_estremalita|Estremalità]]

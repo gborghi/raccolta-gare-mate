@@ -5,6 +5,9 @@ competition: China Mathematical Competition 2011
 family: cmc
 year: '2011'
 level: China Mathematical Competition
+description: >-
+  China Mathematical Competition 2011: 11 quesiti (Cina). Argomenti principali:
+  Algebra, Insiemi e funzioni, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmc_2011"></div>
 
@@ -339,7 +342,7 @@ level: China Mathematical Competition
 > (1) Prove that the center of the inscribed circle of $\triangle PAB$ is on a given line.
 > (2) When $\angle APB = 60^\circ$, find the area of $\triangle PAB$.
 
-![[src_cn_cmc_b11_w42__Q11.png]]
+![[src_cn_cmc_b11_w42__q11.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -356,7 +359,7 @@ level: China Mathematical Competition
 
 > La retta $l$, di pendenza $\dfrac{1}{3}$, interseca l'ellisse $C\colon \dfrac{x^2}{36} + \dfrac{y^2}{4} = 1$ nei punti $A$, $B$, e il punto $P(3\sqrt{2},\, \sqrt{2})$ si trova nell'angolo in alto a sinistra di $l$ (come mostrato nella Fig. 11.1). (1) Dimostrare che il centro del cerchio inscritto in $\triangle PAB$ giace su una retta data. (2) Quando $\angle APB = 60^\circ$, determinare l'area di $\triangle PAB$.
 
-![[src_cn_cmc_b11_w42__Q11.png]]
+![[src_cn_cmc_b11_w42__q11.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]

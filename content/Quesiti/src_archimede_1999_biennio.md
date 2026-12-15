@@ -5,6 +5,9 @@ competition: Giochi di Archimede 1999 - Biennio
 family: archimede
 year: '1999'
 level: biennio
+description: >-
+  Giochi di Archimede 1999 - Biennio: 20 quesiti (biennio, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_1999_biennio"></div>
 

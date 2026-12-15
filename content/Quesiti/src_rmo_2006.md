@@ -5,6 +5,9 @@ competition: Regional Mathematical Olympiad 2006
 family: rmo
 year: '2006'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2006: 7 quesiti (RMO, India). Argomenti
+  principali: Geometria piana, Aritmetica / Teoria dei Numeri, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2006"></div>
 
@@ -19,7 +22,7 @@ level: RMO
 
 > Let $ABC$ be an acute-angled triangle and let $D$, $E$, $F$ be the feet of perpendiculars from $A$, $B$, $C$ respectively to $BC$, $CA$, $AB$. Let the perpendiculars from $F$ to $CB$, $CA$, $AD$, $BE$ meet them in $P$, $Q$, $M$, $N$ respectively. Prove that $P$, $Q$, $M$, $N$ are collinear.
 
-![[src_rmo_2006__Q01.png]]
+![[src_rmo_2006__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate method]]
@@ -35,7 +38,7 @@ level: RMO
 
 > Sia $ABC$ un triangolo acutangolo e siano $D$, $E$, $F$ i piedi delle perpendicolari condotte rispettivamente da $A$, $B$, $C$ alle rette $BC$, $CA$, $AB$. Siano $P$, $Q$, $M$, $N$ i punti in cui le perpendicolari condotte da $F$ alle rette $CB$, $CA$, $AD$, $BE$ le intersecano rispettivamente. Dimostrare che $P$, $Q$, $M$, $N$ sono allineati.
 
-![[src_rmo_2006__Q01.png]]
+![[src_rmo_2006__q01.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -147,7 +150,7 @@ level: RMO
 
 > Let $ABCD$ be a quadrilateral in which $AB$ is parallel to $CD$ and perpendicular to $AD$; $AB = 3CD$; and the area of the quadrilateral is 4. If a circle can be drawn touching all the sides of the quadrilateral, find its radius.
 
-![[src_rmo_2006__Q05.png]]
+![[src_rmo_2006__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -163,7 +166,7 @@ level: RMO
 
 > Sia $ABCD$ un quadrilatero in cui $AB$ è parallelo a $CD$ e perpendicolare a $AD$; $AB = 3CD$; e l'area del quadrilatero è 4. Se si può tracciare una circonferenza tangente a tutti i lati del quadrilatero, determina il suo raggio.
 
-![[src_rmo_2006__Q05.png]]
+![[src_rmo_2006__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]

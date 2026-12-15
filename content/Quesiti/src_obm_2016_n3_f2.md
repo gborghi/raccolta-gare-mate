@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2016 — Nível 3 — Fase 2
 family: obm
 year: '2016'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2016 — Nível 3 — Fase 2: 9 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2016_n3_f2"></div>
 
@@ -123,7 +127,7 @@ level: OBM Nível 3
 
 > Nella figura sottostante, $AB = 4$, $BD = 8$, $CB = BE = 2$ e $AGD$ è un semicerchio di diametro $AD$. Dato che $AG/GD = p/q$, dove $p$ e $q$ sono interi positivi coprimi, determinare $p^q$.
 
-![[src_obm_2016_n3_f2__Q03.png]]
+![[src_obm_2016_n3_f2__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -139,7 +143,7 @@ level: OBM Nível 3
 
 > In the figure below, $AB = 4$, $BD = 8$, $CB = BE = 2$, and $AGD$ is a semicircle of diameter $AD$. Given that $AG/GD = p/q$, where $p$ and $q$ are positive integers that are mutually prime, find $p^q$.
 
-![[src_obm_2016_n3_f2__Q03.png]]
+![[src_obm_2016_n3_f2__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -262,7 +266,7 @@ level: OBM Nível 3
 
 > La figura sottostante mostra due tipi di tessere: il tipo 1, con $4$ caselle, e il tipo 2, con $3$ caselle. Una scacchiera con $m$ righe e $n$ colonne viene rivestita, senza sovrapposizioni, con tessere di tipo 1, ad eccezione di $3$ caselle. La stessa scacchiera viene inoltre rivestita, senza sovrapposizioni, con tessere di tipo 2, ad eccezione di $2$ caselle. Le tessere possono essere ruotate, ma non possono estendersi al di fuori della scacchiera. Qual è il valore minimo possibile del prodotto $m \times n$?
 
-![[src_obm_2016_n3_f2__Q06.png]]
+![[src_obm_2016_n3_f2__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_congruenze|Congruenze]], [[method_casework|Casework]]
@@ -278,7 +282,7 @@ level: OBM Nível 3
 
 > The figure below shows two types of pieces: Type 1, with $4$ squares, and Type 2, with $3$ squares. A board with $m$ rows and $n$ columns is tiled, without overlapping, by pieces of Type 1 with the exception of $3$ squares. The same board is also tiled, without overlapping, by pieces of Type 2 with the exception of $2$ squares. The pieces may be rotated but cannot extend outside the board. What is the smallest possible value of the product $m \times n$?
 
-![[src_obm_2016_n3_f2__Q06.png]]
+![[src_obm_2016_n3_f2__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_congruenze|Congruenze]], [[method_casework|Casework]]

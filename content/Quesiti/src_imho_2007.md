@@ -5,6 +5,9 @@ competition: IMO 2007 (XLVIII International Mathematical Olympiad)
 family: imo
 year: '2007'
 level: IMO
+description: >-
+  IMO 2007 (XLVIII International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Combinatoria, Geometria piana, Trigonometria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_2007"></div>
 

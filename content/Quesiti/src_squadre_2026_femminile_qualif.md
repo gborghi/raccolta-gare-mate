@@ -5,6 +5,9 @@ competition: Gara a Squadre Femminile 2026 - Qualificazione
 family: archimede
 year: '2026'
 level: squadre
+description: >-
+  Gara a Squadre Femminile 2026 - Qualificazione: 21 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_squadre_2026_femminile_qualif"></div>
 

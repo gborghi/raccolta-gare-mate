@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 2007 — Round 1
 family: pol
 year: '2007'
 level: Olimpiade Polacca Round 1
+description: >-
+  Olimpiade Matematica Polacca 2007 — Round 1: 12 quesiti (Olimpiade Polacca
+  Round 1, Polonia). Argomenti principali: Geometria piana, Aritmetica / Teoria
+  dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_2007_r1"></div>
 

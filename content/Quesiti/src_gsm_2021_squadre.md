@@ -5,6 +5,10 @@ competition: Gara a Squadre GSM (locale Genova) 2021
 family: archimede
 year: '2021'
 level: squadre
+description: >-
+  Gara a Squadre GSM (locale Genova) 2021: 21 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  solida.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_gsm_2021_squadre"></div>
 

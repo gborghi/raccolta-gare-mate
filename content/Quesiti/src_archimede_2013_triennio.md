@@ -5,6 +5,9 @@ competition: Giochi di Archimede 2013 - Triennio
 family: archimede
 year: '2013'
 level: triennio
+description: >-
+  Giochi di Archimede 2013 - Triennio: 13 quesiti (triennio, Italia). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2013_triennio"></div>
 

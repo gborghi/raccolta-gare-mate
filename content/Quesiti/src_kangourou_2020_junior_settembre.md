@@ -5,6 +5,9 @@ competition: Kangourou 2020 Junior - finale settembre
 family: kangourou
 year: '2020'
 level: kangourou
+description: >-
+  Kangourou 2020 Junior - finale settembre: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2020_junior_settembre"></div>
 

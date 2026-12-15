@@ -5,6 +5,10 @@ competition: Regional Mathematical Olympiad 2012 — Region 3
 family: rmo
 year: '2012'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2012 — Region 3: 6 quesiti (RMO, India).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2012_r3"></div>
 
@@ -19,7 +23,7 @@ level: RMO
 
 > Let $ABCD$ be a unit square. Draw a quadrant of a circle with $A$ as centre and $B$, $D$ as end points of the arc. Similarly, draw a quadrant of a circle with $B$ as centre and $A$, $C$ as end points of the arc. Inscribe a circle $\Gamma$ touching the arcs $AC$ and $BD$ both externally and also touching the side $CD$. Find the radius of the circle $\Gamma$.
 
-![[src_rmo_2012_r3__Q01.png]]
+![[src_rmo_2012_r3__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate method]], [[method_simmetria|Using symmetry]]
@@ -36,7 +40,7 @@ level: RMO
 
 > Sia $ABCD$ un quadrato unitario. Traccia un quadrante di cerchio con centro in $A$ e con $B$, $D$ come estremi dell'arco. Analogamente, traccia un quadrante di cerchio con centro in $B$ e con $A$, $C$ come estremi dell'arco. Inscrivi un cerchio $\Gamma$ che tocchi esternamente entrambi gli archi $AC$ e $BD$ e che tocchi anche il lato $CD$. Determinare il raggio del cerchio $\Gamma$.
 
-![[src_rmo_2012_r3__Q01.png]]
+![[src_rmo_2012_r3__q01.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -150,7 +154,7 @@ level: RMO
 
 > Let $ABC$ be a triangle. Let $D$, $E$ be points on the segment $BC$ such that $BD = DE = EC$. Let $F$ be the midpoint of $AC$. Let $BF$ intersect $AD$ in $P$ and $AE$ in $Q$ respectively. Determine the ratio of the area of the triangle $APQ$ to that of the quadrilateral $PDEQ$.
 
-![[src_rmo_2012_r3__Q05.png]]
+![[src_rmo_2012_r3__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -167,7 +171,7 @@ level: RMO
 
 > Sia $ABC$ un triangolo. Siano $D$, $E$ dei punti sul segmento $BC$ tali che $BD = DE = EC$. Sia $F$ il punto medio di $AC$. Siano $BF$ e $AE$ incidenti rispettivamente a $AD$ in $P$ e a $Q$. Determinare il rapporto tra l'area del triangolo $APQ$ e l'area del quadrilatero $PDEQ$.
 
-![[src_rmo_2012_r3__Q05.png]]
+![[src_rmo_2012_r3__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]

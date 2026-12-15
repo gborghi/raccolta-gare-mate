@@ -5,6 +5,10 @@ competition: Kangourou 2019 Gara marzo Junior (biennio)
 family: kangourou
 year: '2019'
 level: kangourou
+description: >-
+  Kangourou 2019 Gara marzo Junior (biennio): 30 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2019_junior_marzo"></div>
 

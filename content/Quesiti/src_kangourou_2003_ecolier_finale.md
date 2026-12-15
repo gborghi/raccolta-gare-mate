@@ -5,6 +5,9 @@ competition: Kangourou 2003 Ecolier finale nazionale
 family: kangourou
 year: '2003'
 level: kangourou
+description: >-
+  Kangourou 2003 Ecolier finale nazionale: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2003_ecolier_finale"></div>
 
@@ -145,7 +148,7 @@ level: kangourou
 
 *Inserire 1..9 con somme 20 attorno ai vertici*
 
-![[src_kangourou_2003_ecolier_finale__probE5.png]]
+![[src_kangourou_2003_ecolier_finale__probe5.png]]
 
 ```tikz
 \begin{document}
@@ -176,7 +179,7 @@ level: kangourou
 
 *The remaining numbers in the square of nine squares*
 
-![[src_kangourou_2003_ecolier_finale__probE5.png]]
+![[src_kangourou_2003_ecolier_finale__probe5.png]]
 
 ```tikz
 \begin{document}
@@ -208,7 +211,7 @@ level: kangourou
 
 *Numero di percorsi da P a Q (verso il basso)*
 
-![[src_kangourou_2003_ecolier_finale__probE6.png]]
+![[src_kangourou_2003_ecolier_finale__probe6.png]]
 
 ```tikz
 \begin{document}
@@ -242,7 +245,7 @@ level: kangourou
 
 *How many paths there are from P to Q*
 
-![[src_kangourou_2003_ecolier_finale__probE6.png]]
+![[src_kangourou_2003_ecolier_finale__probe6.png]]
 
 ```tikz
 \begin{document}

@@ -5,6 +5,9 @@ competition: Indian National Mathematical Olympiad 1997
 family: inmo
 year: '1997'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 1997: 6 quesiti (INMO). Argomenti
+  principali: Algebra, Disuguaglianze, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_1997"></div>
 

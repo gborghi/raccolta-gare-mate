@@ -5,6 +5,9 @@ competition: IMO 1975 (Seventeenth International Olympiad)
 family: imo
 year: '1975'
 level: IMO
+description: >-
+  IMO 1975 (Seventeenth International Olympiad): 6 quesiti (Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_1975_all"></div>
 

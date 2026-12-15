@@ -5,6 +5,9 @@ competition: Kangourou 2017 Écolier (gara marzo)
 family: kangourou
 year: '2017'
 level: kangourou
+description: >-
+  Kangourou 2017 Écolier (gara marzo): 24 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2017_ecolier_marzo"></div>
 

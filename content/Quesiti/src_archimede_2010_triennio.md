@@ -5,6 +5,9 @@ competition: Giochi di Archimede 2010 - Triennio
 family: archimede
 year: '2010'
 level: triennio
+description: >-
+  Giochi di Archimede 2010 - Triennio: 16 quesiti (triennio, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2010_triennio"></div>
 

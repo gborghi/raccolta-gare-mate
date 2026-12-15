@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2009 — Nível 1 — Fase 1
 family: obm
 year: '2009'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2009 — Nível 1 — Fase 1: 6 quesiti (OBM
+  Nível 1). Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri,
+  Equazioni funzionali / successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2009_n1_f1"></div>
 

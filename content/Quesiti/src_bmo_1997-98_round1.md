@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 1997-98 — Round 1
 family: bmo
 year: '1998'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 1997-98 — Round 1: 5 quesiti (1998, BMO Round 1,
+  Regno Unito). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria
+  piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_1997-98_round1"></div>
 

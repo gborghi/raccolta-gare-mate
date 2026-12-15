@@ -5,6 +5,9 @@ competition: Indian National Mathematical Olympiad 2020
 family: inmo
 year: '2020'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 2020: 6 quesiti (INMO). Argomenti
+  principali: Combinatoria, Algebra, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_2020"></div>
 

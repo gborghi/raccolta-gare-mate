@@ -5,6 +5,9 @@ competition: IMO 1963 (V International Olympiad)
 family: imo
 year: '1963'
 level: IMO
+description: >-
+  IMO 1963 (V International Olympiad): 6 quesiti (Italia). Argomenti principali:
+  Algebra, Trigonometria, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1963"></div>
 

@@ -5,6 +5,10 @@ competition: IMO 2026 (LXVII International Mathematical Olympiad)
 family: imo
 year: '2026'
 level: IMO
+description: >-
+  IMO 2026 (LXVII International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_2026"></div>
 

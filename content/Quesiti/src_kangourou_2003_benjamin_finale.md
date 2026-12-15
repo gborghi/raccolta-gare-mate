@@ -5,6 +5,10 @@ competition: Kangourou 2003 - Finale nazionale Benjamin (Mirabilandia)
 family: kangourou
 year: '2003'
 level: kangourou
+description: >-
+  Kangourou 2003 - Finale nazionale Benjamin (Mirabilandia): 6 quesiti
+  (kangourou, Italia). Argomenti principali: Algebra, Aritmetica / Teoria dei
+  Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2003_benjamin_finale"></div>
 
@@ -49,7 +53,7 @@ level: kangourou
 
 *Tempo per il giro dell'aiuola*
 
-![[src_kangourou_2003_benjamin_finale__probB2.png]]
+![[src_kangourou_2003_benjamin_finale__probb2.png]]
 
 ```tikz
 \begin{document}
@@ -79,7 +83,7 @@ level: kangourou
 
 *How many minutes a circuit of the flowerbed takes*
 
-![[src_kangourou_2003_benjamin_finale__probB2.png]]
+![[src_kangourou_2003_benjamin_finale__probb2.png]]
 
 ```tikz
 \begin{document}

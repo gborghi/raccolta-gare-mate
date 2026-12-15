@@ -5,6 +5,10 @@ competition: Gara a Squadre Cesenatico 2005 - Semifinale B
 family: archimede
 year: '2005'
 level: squadre
+description: >-
+  Gara a Squadre Cesenatico 2005 - Semifinale B: 15 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2005_squadre_semifinale_b"></div>
 

@@ -5,6 +5,10 @@ competition: Kangourou 2025 Junior finale
 family: kangourou
 year: '2025'
 level: kangourou
+description: >-
+  Kangourou 2025 Junior finale: 6 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Logica, giochi,
+  strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2025_junior_finale"></div>
 
@@ -113,7 +117,7 @@ level: kangourou
 
 *piu lungo del diametro?*
 
-![[src_kangourou_2025_junior_finale__probJ4.png]]
+![[src_kangourou_2025_junior_finale__probj4.png]]
 
 > Due punti sulla circonferenza di un cerchio $\Gamma$ sono estremi di un arco $\delta$ di un'altra circonferenza. L'arco $\delta$ ripartisce il cerchio $\Gamma$ in due regioni di uguale area. È necessariamente vero che $\delta$ è più lungo del diametro di $\Gamma$? (vedi figura)
 
@@ -130,7 +134,7 @@ level: kangourou
 
 *Longer than the diameter?*
 
-![[src_kangourou_2025_junior_finale__probJ4.png]]
+![[src_kangourou_2025_junior_finale__probj4.png]]
 
 > Two points on the circumference of a circle $\Gamma$ are the endpoints of an arc $\delta$ of another circle. The arc $\delta$ divides the circle $\Gamma$ into two regions of equal area. Is it necessarily true that $\delta$ is longer than the diameter of $\Gamma$? (see figure)
 

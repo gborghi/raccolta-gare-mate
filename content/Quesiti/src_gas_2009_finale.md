@@ -5,6 +5,9 @@ competition: Gara a Squadre 2009 - Finale Nazionale
 family: archimede
 year: '2009'
 level: squadre
+description: >-
+  Gara a Squadre 2009 - Finale Nazionale: 24 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_gas_2009_finale"></div>
 

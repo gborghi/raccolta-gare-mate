@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2006 — Nível 3 — Fase 1
 family: obm
 year: '2006'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2006 — Nível 3 — Fase 1: 25 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2006_n3_f1"></div>
 
@@ -216,7 +220,7 @@ level: OBM Nível 3
 >
 > (A) $39^\circ$ \quad (B) $41^\circ$ \quad (C) $43^\circ$ \quad (D) $44^\circ$ \quad (E) $46^\circ$
 
-![[src_obm_2006_n3_f1__Q04.png]]
+![[src_obm_2006_n3_f1__q04.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -241,7 +245,7 @@ level: OBM Nível 3
 > 
 > (A) $39^\circ$ \quad (B) $41^\circ$ \quad (C) $43^\circ$ \quad (D) $44^\circ$ \quad (E) $46^\circ$
 
-![[src_obm_2006_n3_f1__Q04.png]]
+![[src_obm_2006_n3_f1__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
@@ -889,7 +893,7 @@ level: OBM Nível 3
 >
 > (A) $\dfrac{1}{2}$ \quad (B) $1$ \quad (C) $\dfrac{3}{2}$ \quad (D) $2$ \quad (E) Dipende dalle misure dei lati di $ABC$.
 
-![[src_obm_2006_n3_f1__Q15.png]]
+![[src_obm_2006_n3_f1__q15.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -909,7 +913,7 @@ level: OBM Nível 3
 > 
 > (A) $\dfrac{1}{2}$ \quad (B) $1$ \quad (C) $\dfrac{3}{2}$ \quad (D) $2$ \quad (E) Depends on the measures of the sides of $ABC$.
 
-![[src_obm_2006_n3_f1__Q15.png]]
+![[src_obm_2006_n3_f1__q15.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -1007,7 +1011,7 @@ level: OBM Nível 3
 >
 > (A) $2\pi - 2$ \quad (B) $3\pi$ \quad (C) $\pi$ \quad (D) $4$ \quad (E) $2\pi - 4$
 
-![[src_obm_2006_n3_f1__Q17.png]]
+![[src_obm_2006_n3_f1__q17.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1026,7 +1030,7 @@ level: OBM Nível 3
 > 
 > (A) $2\pi - 2$ \quad (B) $3\pi$ \quad (C) $\pi$ \quad (D) $4$ \quad (E) $2\pi - 4$
 
-![[src_obm_2006_n3_f1__Q17.png]]
+![[src_obm_2006_n3_f1__q17.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
@@ -1210,7 +1214,7 @@ level: OBM Nível 3
 >
 > (A), (B), (C), (D), (E) — vedi la figura.
 
-![[src_obm_2006_n3_f1__Q20.png]]
+![[src_obm_2006_n3_f1__q20.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1230,7 +1234,7 @@ level: OBM Nível 3
 > 
 > (A), (B), (C), (D), (E) — see figure.
 
-![[src_obm_2006_n3_f1__Q20.png]]
+![[src_obm_2006_n3_f1__q20.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -1272,7 +1276,7 @@ level: OBM Nível 3
 >
 > (A) 27 \quad (B) 30 \quad (C) 34 \quad (D) 36 \quad (E) 52
 
-![[src_obm_2006_n3_f1__Q21.png]]
+![[src_obm_2006_n3_f1__q21.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1292,7 +1296,7 @@ level: OBM Nível 3
 > 
 > (A) 27 \quad (B) 30 \quad (C) 34 \quad (D) 36 \quad (E) 52
 
-![[src_obm_2006_n3_f1__Q21.png]]
+![[src_obm_2006_n3_f1__q21.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -1509,7 +1513,7 @@ level: OBM Nível 3
 >
 > (A) $\dfrac{1}{4}$ \quad (B) $\dfrac{1}{3}$ \quad (C) $\dfrac{\sqrt{2}}{4}$ \quad (D) $\dfrac{3}{8}$ \quad (E) $\dfrac{1}{2}$
 
-![[src_obm_2006_n3_f1__Q25.png]]
+![[src_obm_2006_n3_f1__q25.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1529,7 +1533,7 @@ level: OBM Nível 3
 > 
 > (A) $\dfrac{1}{4}$ \quad (B) $\dfrac{1}{3}$ \quad (C) $\dfrac{\sqrt{2}}{4}$ \quad (D) $\dfrac{3}{8}$ \quad (E) $\dfrac{1}{2}$
 
-![[src_obm_2006_n3_f1__Q25.png]]
+![[src_obm_2006_n3_f1__q25.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_coordinate|Coordinate method]], [[method_simmetria|Using symmetry]]

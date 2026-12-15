@@ -5,6 +5,9 @@ competition: Indian National Mathematical Olympiad 2009
 family: inmo
 year: '2009'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 2009: 6 quesiti (INMO). Argomenti
+  principali: Geometria piana, Algebra, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_2009"></div>
 

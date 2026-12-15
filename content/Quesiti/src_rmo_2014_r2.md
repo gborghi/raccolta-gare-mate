@@ -5,6 +5,10 @@ competition: Regional Mathematical Olympiad 2014 — Region 2
 family: rmo
 year: '2014'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2014 — Region 2: 6 quesiti (RMO, India).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2014_r2"></div>
 
@@ -148,7 +152,7 @@ level: RMO
 
 > Let $ABC$ be a triangle with $AB > AC$. Let $P$ be a point on the line $AB$ beyond $A$ such that $AP + PC = AB$. Let $M$ be the mid-point of $BC$ and let $Q$ be the point on the side $AB$ such that $CM \perp QM$. Prove that $BQ = 2AP$.
 
-![[src_rmo_2014_r2__Q05.png]]
+![[src_rmo_2014_r2__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate method]]
@@ -164,7 +168,7 @@ level: RMO
 
 > Sia $ABC$ un triangolo con $AB > AC$. Sia $P$ un punto sulla retta $AB$, al di là di $A$, tale che $AP + PC = AB$. Sia $M$ il punto medio di $BC$ e sia $Q$ il punto sul lato $AB$ tale che $CM \perp QM$. Dimostrare che $BQ = 2AP$.
 
-![[src_rmo_2014_r2__Q05.png]]
+![[src_rmo_2014_r2__q05.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]

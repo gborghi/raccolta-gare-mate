@@ -5,6 +5,9 @@ competition: Giochi di Archimede 2024 - Gara Triennio
 family: archimede
 year: '2024'
 level: triennio
+description: >-
+  Giochi di Archimede 2024 - Gara Triennio: 17 quesiti (triennio, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2024_triennio"></div>
 

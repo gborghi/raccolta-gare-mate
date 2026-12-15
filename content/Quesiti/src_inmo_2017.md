@@ -5,6 +5,9 @@ competition: Indian National Mathematical Olympiad 2017
 family: inmo
 year: '2017'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 2017: 6 quesiti (INMO). Argomenti
+  principali: Algebra, Geometria piana, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_2017"></div>
 
@@ -19,7 +22,7 @@ level: INMO
 
 > In the given figure, $ABCD$ is a square sheet of paper. It is folded along $EF$ such that $A$ goes to a point $A'$ different from $B$ and $C$, on the side $BC$ and $D$ goes to $D'$. The line $A'D'$ cuts $CD$ in $G$. Show that the inradius of the triangle $GCA'$ is the sum of the inradii of the triangles $GD'F$ and $A'BE$.
 
-![[src_inmo_2017__Q01.png]]
+![[src_inmo_2017__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -35,7 +38,7 @@ level: INMO
 
 > Nella figura data, $ABCD$ è un foglio di carta quadrato. Viene piegato lungo $EF$ in modo che $A$ vada in un punto $A'$ diverso da $B$ e $C$, sul lato $BC$, e che $D$ vada in $D'$. La retta $A'D'$ interseca $CD$ in $G$. Dimostrare che il raggio incircoscritto del triangolo $GCA'$ è la somma dei raggi incircoscritti dei triangoli $GD'F$ e $A'BE$.
 
-![[src_inmo_2017__Q01.png]]
+![[src_inmo_2017__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]

@@ -5,6 +5,10 @@ competition: IMO 2009 (L International Mathematical Olympiad)
 family: imo
 year: '2009'
 level: IMO
+description: >-
+  IMO 2009 (L International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Combinatoria, Algebra, Equazioni funzionali /
+  successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_2009"></div>
 

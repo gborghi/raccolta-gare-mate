@@ -5,6 +5,9 @@ competition: XI Gara Nazionale Classi Prime 2026
 family: archimede
 year: '2026'
 level: Classi Prime
+description: >-
+  XI Gara Nazionale Classi Prime 2026: 18 quesiti (Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_garaprime_2026"></div>
 

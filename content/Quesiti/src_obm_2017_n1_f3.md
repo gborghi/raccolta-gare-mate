@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2017 — Nível 1 — Fase 3
 family: obm
 year: '2017'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2017 — Nível 1 — Fase 3: 5 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2017_n1_f3"></div>
 
@@ -104,7 +108,7 @@ level: OBM Nível 1
 >
 > b) In quanti modi diversi può ottenere un cubo di volume $64\text{ cm}^3$?
 
-![[src_obm_2017_n1_f3__Q02.png]]
+![[src_obm_2017_n1_f3__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -124,7 +128,7 @@ level: OBM Nível 1
 > 
 > b) In how many different ways can she obtain a cube with volume $64\text{ cm}^3$?
 
-![[src_obm_2017_n1_f3__Q02.png]]
+![[src_obm_2017_n1_f3__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -318,7 +322,7 @@ level: OBM Nível 1
 >
 > c) Quante password diverse di quattro cifre hanno due segmenti collineari (segmenti che giacciono sulla stessa retta)?
 
-![[src_obm_2017_n1_f3__Q05.png]]
+![[src_obm_2017_n1_f3__q05.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]], [[topic_logica|Logica]]
@@ -350,7 +354,7 @@ level: OBM Nível 1
 > 
 > c) How many different passwords of four digits have two collinear segments (segments that lie on the same line)?
 
-![[src_obm_2017_n1_f3__Q05.png]]
+![[src_obm_2017_n1_f3__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_grafi|Graph theory]]

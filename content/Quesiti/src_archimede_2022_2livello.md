@@ -5,6 +5,10 @@ competition: Archimede Gara di Febbraio 2022 - 2° livello
 family: archimede
 year: '2022'
 level: 2 livello
+description: >-
+  Archimede Gara di Febbraio 2022 - 2° livello: 17 quesiti (2 livello, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2022_2livello"></div>
 

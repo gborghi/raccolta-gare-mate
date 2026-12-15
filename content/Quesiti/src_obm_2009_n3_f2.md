@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2009 — Nível 3 — Fase 2
 family: obm
 year: '2009'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2009 — Nível 3 — Fase 2: 9 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2009_n3_f2"></div>
 
@@ -55,7 +59,7 @@ level: OBM Nível 3
 >
 > Alcune celle della tabella sono evidenziate (ombreggiate). Qual è la somma dei numeri evidenziati?
 
-![[src_obm_2009_n3_f2__Q01.png]]
+![[src_obm_2009_n3_f2__q01.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_congruenze|Congruenze]]
@@ -82,7 +86,7 @@ level: OBM Nível 3
 > 
 > Certain cells in the table are highlighted (shaded). What is the sum of the highlighted numbers?
 
-![[src_obm_2009_n3_f2__Q01.png]]
+![[src_obm_2009_n3_f2__q01.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_congruenze|Congruenze]]

@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2012 — Nível 1 — Fase 2
 family: obm
 year: '2012'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2012 — Nível 1 — Fase 2: 9 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2012_n1_f2"></div>
 
@@ -412,7 +416,7 @@ level: OBM Nível 1
 >
 > b) Qual è il perimetro della Figura 10?
 
-![[src_obm_2012_n1_f2__Q08.png]]
+![[src_obm_2012_n1_f2__q08.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
@@ -432,7 +436,7 @@ level: OBM Nível 1
 > 
 > b) What is the perimeter of Figure 10?
 
-![[src_obm_2012_n1_f2__Q08.png]]
+![[src_obm_2012_n1_f2__q08.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_induzione|Induzione]]

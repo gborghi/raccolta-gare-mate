@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2002 — Nível 1 — Fase 3
 family: obm
 year: '2002'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2002 — Nível 1 — Fase 3: 5 quesiti (OBM
+  Nível 1). Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri,
+  Logica, giochi, strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2002_n1_f3"></div>
 
@@ -121,7 +125,7 @@ level: OBM Nível 1
 >
 > Calcola l'area del triangolo $X'Y'Z'$.
 
-![[src_obm_2002_n1_f3__Q02.png]]
+![[src_obm_2002_n1_f3__q02.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -144,7 +148,7 @@ level: OBM Nível 1
 > 
 > Compute the area of triangle $X'Y'Z'$.
 
-![[src_obm_2002_n1_f3__Q02.png]]
+![[src_obm_2002_n1_f3__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_coordinate|Coordinate]]
@@ -182,7 +186,7 @@ level: OBM Nível 1
 
 > Il parco qui sotto ha la forma di un quadrilatero e dispone di diversi cancelli (ingressi): uno in ciascun vertice del quadrilatero e uno su ciascun lato. I cancelli devono essere numerati a gruppi di quattro, in modo che su ciascun lato la somma $T$ dei numeri sia la stessa. Numera i punti in modo che la somma sia sempre lo stesso numero, pari a $T$. Di seguito presenta un esempio di numerazione dei punti che fornisce uno dei valori possibili di $T$.
 
-![[src_obm_2002_n1_f3__Q03.png]]
+![[src_obm_2002_n1_f3__q03.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -200,7 +204,7 @@ level: OBM Nível 1
 
 > The park below has the shape of a quadrilateral and possesses several gates (entrances): one at each vertex of the quadrilateral and one on each side. The gates are to be numbered, four by four, so that on each side the sum $T$ of the numbers is the same. Number the points so that the sum is always the same number, equal to $T$. Present below an example of a numbering of the points that gives one of the possible values of $T$.
 
-![[src_obm_2002_n1_f3__Q03.png]]
+![[src_obm_2002_n1_f3__q03.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -245,7 +249,7 @@ level: OBM Nível 1
 >
 > b) È possibile, girando ogni volta quattro monete consecutive, far sì che tutte mostrino il lato rivolto verso il basso (croce)?
 
-![[src_obm_2002_n1_f3__Q04.png]]
+![[src_obm_2002_n1_f3__q04.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -267,7 +271,7 @@ level: OBM Nível 1
 > 
 > b) Is it possible, turning over four consecutive coins each time, to make all of them show face down (tails)?
 
-![[src_obm_2002_n1_f3__Q04.png]]
+![[src_obm_2002_n1_f3__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
 **Metodo:** [[method_invarianti|Invarianti]], [[method_casework|Casework]]

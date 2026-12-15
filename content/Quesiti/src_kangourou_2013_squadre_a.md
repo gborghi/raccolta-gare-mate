@@ -5,6 +5,9 @@ competition: Kangourou Coppa Squadre 2013 Semifinale A
 family: kangourou
 year: '2013'
 level: squadre
+description: >-
+  Kangourou Coppa Squadre 2013 Semifinale A: 15 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2013_squadre_a"></div>
 

@@ -4,6 +4,9 @@ tipo: method
 concept_id: method_telescoping
 tags:
   - graph/method
+description: >-
+  Metodo: Somme telescopiche. 74 quesiti risolti con questo metodo. Raccolta
+  Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/method_telescoping.webp" alt="" loading="lazy">
 

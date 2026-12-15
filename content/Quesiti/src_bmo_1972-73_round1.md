@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 1972-73 — Round 1
 family: bmo
 year: '1972'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 1972-73 — Round 1: 11 quesiti (BMO Round 1,
+  Regno Unito). Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_1972-73_round1"></div>
 
@@ -127,7 +131,7 @@ level: BMO Round 1
 > 
 > Obviously $n$ cannot be any positive integer. The smallest $n$ is $6$, the next smallest is $10$ and the next $13$. Determine conditions for possible $n$.
 
-![[src_bmo_1972-73_round1__Q04.png]]
+![[src_bmo_1972-73_round1__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -141,7 +145,7 @@ level: BMO Round 1
 
 *Le condizioni sugli $n$ per cui $n$ dischi equilateri formano un esagono equiangolo*
 
-![[src_bmo_1972-73_round1__Q04.png]]
+![[src_bmo_1972-73_round1__q04.png]]
 
 > Si ha sul tavolo un gran numero di dischi triangolari equilateri congruenti e si vogliono accostare $n$ dischi a formare un esagono convesso equiangolo (cioè uno i cui angoli interni siano ciascuno $120^\circ$).
 >

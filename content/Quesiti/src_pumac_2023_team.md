@@ -5,6 +5,10 @@ competition: PUMaC 2023 — Team Round (gara a squadre)
 family: pumac
 year: '2023'
 level: PUMaC Team Round
+description: >-
+  PUMaC 2023 — Team Round (gara a squadre): 15 quesiti (PUMaC Team Round, Stati
+  Uniti). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pumac_2023_team"></div>
 

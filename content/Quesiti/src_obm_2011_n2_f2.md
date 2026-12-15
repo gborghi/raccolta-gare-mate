@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2011 — Nível 2 — Fase 2
 family: obm
 year: '2011'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2011 — Nível 2 — Fase 2: 9 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria
+  piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2011_n2_f2"></div>
 
@@ -213,7 +217,7 @@ level: OBM Nível 2
 
 > Nella figura sottostante, il triangolo $ABC$ è equilatero, l'angolo è $\widehat{BDC} = 30^\circ$ e l'angolo è $\widehat{ACD} = 70^\circ$. Determina, in gradi, la misura dell'angolo $\widehat{BAD}$.
 
-![[src_obm_2011_n2_f2__Q05.png]]
+![[src_obm_2011_n2_f2__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -229,7 +233,7 @@ level: OBM Nível 2
 
 > In the figure below, triangle $ABC$ is equilateral, angle $\widehat{BDC} = 30^\circ$, and angle $\widehat{ACD} = 70^\circ$. Determine, in degrees, the measure of angle $\widehat{BAD}$.
 
-![[src_obm_2011_n2_f2__Q05.png]]
+![[src_obm_2011_n2_f2__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]]
@@ -416,7 +420,7 @@ level: OBM Nível 2
 
 > In un quadrilatero convesso $ABCD$, i punti $X$ e $Y$ dividono il lato $AB$ in tre segmenti uguali, mentre i punti $Z$ e $T$ dividono il lato $DC$ in tre segmenti uguali (vedi la figura sottostante). Se l'area del quadrilatero $ABCD$ è $60$, dimostrare che l'area del quadrilatero $XYZT$ non dipende dalla forma del quadrilatero $ABCD$ e calcolare tale area.
 
-![[src_obm_2011_n2_f2__Q09.png]]
+![[src_obm_2011_n2_f2__q09.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -432,7 +436,7 @@ level: OBM Nível 2
 
 > In a convex quadrilateral $ABCD$, the points $X$ and $Y$ divide side $AB$ into three equal segments, while the points $Z$ and $T$ divide side $DC$ into three equal segments (see figure below). If the area of quadrilateral $ABCD$ is $60$, show that the area of quadrilateral $XYZT$ does not depend on the shape of quadrilateral $ABCD$, and calculate that area.
 
-![[src_obm_2011_n2_f2__Q09.png]]
+![[src_obm_2011_n2_f2__q09.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]

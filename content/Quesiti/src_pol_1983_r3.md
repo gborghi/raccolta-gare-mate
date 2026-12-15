@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 1983 — Round 3
 family: pol
 year: '1983'
 level: Olimpiade Polacca Round 3
+description: >-
+  Olimpiade Matematica Polacca 1983 — Round 3: 6 quesiti (Olimpiade Polacca
+  Round 3, Polonia). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_1983_r3"></div>
 

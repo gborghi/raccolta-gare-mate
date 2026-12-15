@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 2026 — Round 3
 family: pol
 year: '2026'
 level: Olimpiade Polacca Round 3
+description: >-
+  Olimpiade Matematica Polacca 2026 — Round 3: 6 quesiti (Olimpiade Polacca
+  Round 3, Polonia). Argomenti principali: Combinatoria, Algebra, Aritmetica /
+  Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_2026_r3"></div>
 

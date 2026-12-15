@@ -5,6 +5,9 @@ competition: Giochi di Archimede 2010 - Biennio
 family: archimede
 year: '2010'
 level: biennio
+description: >-
+  Giochi di Archimede 2010 - Biennio: 20 quesiti (biennio, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2010_biennio"></div>
 

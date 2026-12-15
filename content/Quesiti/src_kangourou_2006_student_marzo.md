@@ -5,6 +5,9 @@ competition: Kangourou 2006 Student (marzo)
 family: kangourou
 year: '2006'
 level: kangourou
+description: >-
+  Kangourou 2006 Student (marzo): 30 quesiti (kangourou, Italia). Argomenti
+  principali: Algebra, Geometria piana, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2006_student_marzo"></div>
 

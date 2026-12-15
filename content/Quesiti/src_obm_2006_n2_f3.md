@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2006 — Nível 2 — Fase 3
 family: obm
 year: '2006'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2006 — Nível 2 — Fase 3: 6 quesiti (OBM
+  Nível 2). Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2006_n2_f3"></div>
 
@@ -110,7 +114,7 @@ level: OBM Nível 2
 >
 > **Attenzione:** dopo aver disegnato un dodecagono con il numero massimo di vertici allineati, ricorda di dimostrare che nessun altro dodecagono ha più vertici allineati del tuo.
 
-![[src_obm_2006_n2_f3__Q02.png]]
+![[src_obm_2006_n2_f3__q02.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
@@ -130,7 +134,7 @@ level: OBM Nível 2
 > 
 > **Attention:** after drawing a 12-gon with the maximum number of collinear vertices, remember to show that no other 12-gon has more collinear vertices than yours.
 
-![[src_obm_2006_n2_f3__Q02.png]]
+![[src_obm_2006_n2_f3__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]]

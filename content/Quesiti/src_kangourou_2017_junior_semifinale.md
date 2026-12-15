@@ -5,6 +5,10 @@ competition: Kangourou 2017 Junior - Semifinale individuale
 family: kangourou
 year: '2017'
 level: kangourou
+description: >-
+  Kangourou 2017 Junior - Semifinale individuale: 18 quesiti (kangourou,
+  Italia). Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2017_junior_semifinale"></div>
 

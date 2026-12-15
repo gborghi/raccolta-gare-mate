@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 2017-18 — Round 2
 family: bmo
 year: '2018'
 level: BMO Round 2
+description: >-
+  British Mathematical Olympiad 2017-18 — Round 2: 4 quesiti (2018, BMO Round 2,
+  Regno Unito). Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_2017-18_round2"></div>
 

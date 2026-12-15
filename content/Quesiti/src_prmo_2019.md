@@ -5,6 +5,9 @@ competition: Pre-Regional Mathematical Olympiad (PRMO) 2019
 family: prmo
 year: '2019'
 level: PRMO
+description: >-
+  Pre-Regional Mathematical Olympiad (PRMO) 2019: 30 quesiti (India). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_prmo_2019"></div>
 

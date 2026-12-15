@@ -5,6 +5,9 @@ competition: IMO 1994 (XXXV International Mathematical Olympiad)
 family: imo
 year: '1994'
 level: IMO
+description: >-
+  IMO 1994 (XXXV International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1994"></div>
 

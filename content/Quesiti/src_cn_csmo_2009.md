@@ -5,6 +5,9 @@ competition: China Southeastern Mathematical Olympiad 2009
 family: csmo
 year: '2009'
 level: China Southeastern Mathematical Olympiad
+description: >-
+  China Southeastern Mathematical Olympiad 2009: 7 quesiti (Cina). Argomenti
+  principali: Algebra, Combinatoria, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_csmo_2009"></div>
 
@@ -144,7 +147,7 @@ level: China Southeastern Mathematical Olympiad
 
 > Let $O$, $I$ be the circumcenter and incenter of $\triangle ABC$. Prove that for an arbitrary point $D$ on the circle $O$, one can construct a triangle $DEF$, such that $O$, $I$ are the circumcenter and incenter of $\triangle DEF$. (Posed by Tao Pingsheng)
 
-![[src_cn_csmo_2009__Q06.png]]
+![[src_cn_csmo_2009__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -160,7 +163,7 @@ level: China Southeastern Mathematical Olympiad
 
 > Siano $O$ e $I$ il circocentro e l'incentro di $\triangle ABC$. Dimostrare che, per un punto arbitrario $D$ sulla circonferenza $O$, si può costruire un triangolo $DEF$ tale che $O$ e $I$ siano il circocentro e l'incentro di $\triangle DEF$. (Proposto da Tao Pingsheng)
 
-![[src_cn_csmo_2009__Q06.png]]
+![[src_cn_csmo_2009__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -209,7 +212,7 @@ level: China Southeastern Mathematical Olympiad
 
 > On a piece of $8 \times 8$ graph paper, at least how many grids should be taken off, and we cannot cut out a 'T' which has five grids as shown in Fig. 1? (Posed by Sun Wen-Hsien)
 
-![[src_cn_csmo_2009__Q08.png]]
+![[src_cn_csmo_2009__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_estremalita|Estremalità]], [[method_casework|Casework]]
@@ -226,7 +229,7 @@ level: China Southeastern Mathematical Olympiad
 
 > Su un foglio di carta millimetrata $8 \times 8$, quanti riquadri almeno si dovrebbero rimuovere, e non possiamo ritagliare una 'T' composta da cinque riquadri come mostrato nella Fig. 1? (Posta da Sun Wen-Hsien)
 
-![[src_cn_csmo_2009__Q08.png]]
+![[src_cn_csmo_2009__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_estremalita|Estremalità]], [[method_casework|Casework]]

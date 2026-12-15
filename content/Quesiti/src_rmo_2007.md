@@ -5,6 +5,9 @@ competition: Regional Mathematical Olympiad 2007
 family: rmo
 year: '2007'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2007: 6 quesiti (RMO, India). Argomenti
+  principali: Geometria piana, Algebra, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2007"></div>
 

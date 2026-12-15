@@ -5,6 +5,9 @@ competition: Olimpiade Italiana (Cesenatico) 2015 - testi
 family: archimede
 year: '2015'
 level: nazionale
+description: >-
+  Olimpiade Italiana (Cesenatico) 2015 - testi: 6 quesiti (nazionale). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2015"></div>
 

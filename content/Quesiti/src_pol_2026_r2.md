@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 2026 — Round 2
 family: pol
 year: '2026'
 level: Olimpiade Polacca Round 2
+description: >-
+  Olimpiade Matematica Polacca 2026 — Round 2: 6 quesiti (Olimpiade Polacca
+  Round 2, Polonia). Argomenti principali: Geometria piana, Aritmetica / Teoria
+  dei Numeri, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_2026_r2"></div>
 

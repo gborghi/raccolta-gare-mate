@@ -5,6 +5,9 @@ competition: Giochi di Archimede 1998 - Triennio
 family: archimede
 year: '1998'
 level: triennio
+description: >-
+  Giochi di Archimede 1998 - Triennio: 18 quesiti (triennio, Italia). Argomenti
+  principali: Geometria piana, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_1998_triennio"></div>
 

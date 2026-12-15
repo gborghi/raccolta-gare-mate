@@ -5,6 +5,9 @@ competition: Gara a Squadre Archimede 2010 (locale)
 family: archimede
 year: '2010'
 level: squadre
+description: >-
+  Gara a Squadre Archimede 2010 (locale): 24 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_gs_2010"></div>
 

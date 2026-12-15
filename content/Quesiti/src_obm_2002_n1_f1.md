@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2002 — Nível 1 — Fase 1
 family: obm
 year: '2002'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2002 — Nível 1 — Fase 1: 20 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2002_n1_f1"></div>
 
@@ -99,7 +103,7 @@ level: OBM Nível 1
 >
 > (A) $300$ kg (B) $325$ kg (C) $350$ kg (D) $375$ kg (E) $400$ kg
 
-![[src_obm_2002_n1_f1__Q02.png]]
+![[src_obm_2002_n1_f1__q02.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -119,7 +123,7 @@ level: OBM Nível 1
 > 
 > (A) $300$ kg (B) $325$ kg (C) $350$ kg (D) $375$ kg (E) $400$ kg
 
-![[src_obm_2002_n1_f1__Q02.png]]
+![[src_obm_2002_n1_f1__q02.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -162,7 +166,7 @@ level: OBM Nível 1
 >
 > (A) $1$ (B) $2$ (C) $3$ (D) $5$ (E) $6$
 
-![[src_obm_2002_n1_f1__Q03.png]]
+![[src_obm_2002_n1_f1__q03.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -182,7 +186,7 @@ level: OBM Nível 1
 > 
 > (A) $1$ (B) $2$ (C) $3$ (D) $5$ (E) $6$
 
-![[src_obm_2002_n1_f1__Q03.png]]
+![[src_obm_2002_n1_f1__q03.png]]
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]]
@@ -225,7 +229,7 @@ level: OBM Nível 1
 >
 > (A) $23$ (B) $22$ (C) $21$ (D) $20$ (E) $19$
 
-![[src_obm_2002_n1_f1__Q04.png]]
+![[src_obm_2002_n1_f1__q04.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -245,7 +249,7 @@ level: OBM Nível 1
 > 
 > (A) $23$ (B) $22$ (C) $21$ (D) $20$ (E) $19$
 
-![[src_obm_2002_n1_f1__Q04.png]]
+![[src_obm_2002_n1_f1__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]]
@@ -407,7 +411,7 @@ level: OBM Nível 1
 >
 > (A) $\dfrac{1}{2}$ (B) $\dfrac{9}{16}$ (C) $\dfrac{16}{25}$ (D) $\dfrac{3}{4}$ (E) $1$
 
-![[src_obm_2002_n1_f1__Q07.png]]
+![[src_obm_2002_n1_f1__q07.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -429,7 +433,7 @@ level: OBM Nível 1
 > 
 > (A) $\dfrac{1}{2}$ (B) $\dfrac{9}{16}$ (C) $\dfrac{16}{25}$ (D) $\dfrac{3}{4}$ (E) $1$
 
-![[src_obm_2002_n1_f1__Q07.png]]
+![[src_obm_2002_n1_f1__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]]
@@ -472,7 +476,7 @@ level: OBM Nível 1
 >
 > (A) $31$ (B) $88$ (C) $90$ (D) $97$ (E) $105$
 
-![[src_obm_2002_n1_f1__Q08.png]]
+![[src_obm_2002_n1_f1__q08.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -492,7 +496,7 @@ level: OBM Nível 1
 > 
 > (A) $31$ (B) $88$ (C) $90$ (D) $97$ (E) $105$
 
-![[src_obm_2002_n1_f1__Q08.png]]
+![[src_obm_2002_n1_f1__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_ricorsione|Ricorsione]]
@@ -676,7 +680,7 @@ level: OBM Nível 1
 > - **(D)** In nessun semestre il ricavo totale di A è stato superiore a quello di B.
 > - **(E)** Solo in un semestre le entrate totali di quel semestre hanno superato $20$ milioni di reais.
 
-![[src_obm_2002_n1_f1__Q11.png]]
+![[src_obm_2002_n1_f1__q11.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -702,7 +706,7 @@ level: OBM Nível 1
 > - **(D)** in no semester was the total revenue of A greater than that of B.
 > - **(E)** in only one semester did the total revenues of the semester exceed $20$ million reais.
 
-![[src_obm_2002_n1_f1__Q11.png]]
+![[src_obm_2002_n1_f1__q11.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -1014,7 +1018,7 @@ level: OBM Nível 1
 > - **(D)** quattro sesti dell'area del cerchio più grande.
 > - **(E)** tre ottavi dell'area del cerchio più grande.
 
-![[src_obm_2002_n1_f1__Q16.png]]
+![[src_obm_2002_n1_f1__q16.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1038,7 +1042,7 @@ level: OBM Nível 1
 > - **(D)** four sixths of the area of the larger circle.
 > - **(E)** three eighths of the area of the larger circle.
 
-![[src_obm_2002_n1_f1__Q16.png]]
+![[src_obm_2002_n1_f1__q16.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -1083,7 +1087,7 @@ level: OBM Nível 1
 >
 > (A) $2001$ (B) $4004$ (C) $12006$ (D) $10007$ (E) $10010$
 
-![[src_obm_2002_n1_f1__Q17.png]]
+![[src_obm_2002_n1_f1__q17.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1103,7 +1107,7 @@ level: OBM Nível 1
 > 
 > (A) $2001$ (B) $4004$ (C) $12006$ (D) $10007$ (E) $10010$
 
-![[src_obm_2002_n1_f1__Q17.png]]
+![[src_obm_2002_n1_f1__q17.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_ricorsione|Ricorsione]]
@@ -1151,7 +1155,7 @@ level: OBM Nível 1
 >
 > (A) $1000$ (B) $1050$ (C) $1100$ (D) $1150$ (E) $1200$
 
-![[src_obm_2002_n1_f1__Q18.png]]
+![[src_obm_2002_n1_f1__q18.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1173,7 +1177,7 @@ level: OBM Nível 1
 > 
 > (A) $1000$ (B) $1050$ (C) $1100$ (D) $1150$ (E) $1200$
 
-![[src_obm_2002_n1_f1__Q18.png]]
+![[src_obm_2002_n1_f1__q18.png]]
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_lettura_attenta|Lettura attenta]]

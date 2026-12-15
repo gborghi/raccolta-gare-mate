@@ -5,6 +5,9 @@ competition: Kangourou Coppa Squadre 2016 Finale
 family: kangourou
 year: '2016'
 level: squadre
+description: >-
+  Kangourou Coppa Squadre 2016 Finale: 14 quesiti (squadre, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2016_squadre_f"></div>
 

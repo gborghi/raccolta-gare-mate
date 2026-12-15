@@ -4,6 +4,10 @@ tipo: cluster
 cluster: Algebra e Analisi
 tags:
   - graph/cluster
+description: >-
+  Macro-area: Algebra e Analisi. 1.829 quesiti su algebra, equazioni funzionali
+  / successioni, disuguaglianze e insiemi e funzioni. Raccolta Gare di
+  Matematica.
 ---
 <img class="section-decor" src="../static/decor/algebra-e-analisi.webp" alt="" loading="lazy">
 

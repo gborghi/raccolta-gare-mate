@@ -5,6 +5,9 @@ competition: China Western Mathematical Olympiad 2008
 family: cwmo
 year: '2008'
 level: China Western Mathematical Olympiad
+description: >-
+  China Western Mathematical Olympiad 2008: 8 quesiti (Cina). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cwmo_2008"></div>
 
@@ -57,7 +60,7 @@ level: China Western Mathematical Olympiad
 > (2) $\frac{EM}{EN} = \frac{BD}{BP}$.
 > (Posed by Bian Hongping)
 
-![[src_cn_cwmo_2008__Q02.png]]
+![[src_cn_cwmo_2008__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -75,7 +78,7 @@ level: China Western Mathematical Olympiad
 
 > In $\triangle ABC$, $AB = AC$, il cerchio inscritto $I$ è tangente a $BC$, $CA$ e $AB$ nei punti $D$, $E$ e $F$ rispettivamente. $P$ è un punto sull'arco $\widehat{EF}$ (che non contiene $D$). La retta $BP$ interseca il cerchio $I$ in un altro punto, $Q$, e le rette $EP$, $EQ$ incontrano la retta $BC$ in $M$, $N$ rispettivamente. Dimostrare che (1) $P$, $F$, $B$, $M$ sono concyclici. (2) $\frac{EM}{EN} = \frac{BD}{BP}$. (Proposto da Bian Hongping)
 
-![[src_cn_cwmo_2008__Q02.png]]
+![[src_cn_cwmo_2008__q02.png]]
 
 > [!warning] Estratto da verificare con la fonte.
 

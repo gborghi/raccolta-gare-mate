@@ -5,6 +5,10 @@ competition: Giochi di Archimede 2014 - Triennio (Testo 1)
 family: archimede
 year: '2014'
 level: triennio
+description: >-
+  Giochi di Archimede 2014 - Triennio (Testo 1): 13 quesiti (triennio, Italia).
+  Argomenti principali: Algebra, Geometria piana, Aritmetica / Teoria dei
+  Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2014_triennio"></div>
 

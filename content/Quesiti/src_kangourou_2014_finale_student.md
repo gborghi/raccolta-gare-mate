@@ -5,6 +5,10 @@ competition: Kangourou 2014 finale nazionale Student
 family: kangourou
 year: '2014'
 level: kangourou
+description: >-
+  Kangourou 2014 finale nazionale Student: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri, Equazioni
+  funzionali / successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2014_finale_student"></div>
 
@@ -17,7 +21,7 @@ level: kangourou
 
 *misura angolo NMB*
 
-![[src_kangourou_2014_finale_student__probS1.png]]
+![[src_kangourou_2014_finale_student__probs1.png]]
 
 ```tikz
 \begin{document}
@@ -63,7 +67,7 @@ level: kangourou
 
 *Measure angle NMB*
 
-![[src_kangourou_2014_finale_student__probS1.png]]
+![[src_kangourou_2014_finale_student__probs1.png]]
 
 ```tikz
 \begin{document}

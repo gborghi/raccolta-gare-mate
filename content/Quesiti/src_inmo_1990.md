@@ -5,6 +5,9 @@ competition: Indian National Mathematical Olympiad 1990
 family: inmo
 year: '1990'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 1990: 7 quesiti (INMO). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_1990"></div>
 

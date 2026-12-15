@@ -5,6 +5,9 @@ competition: China Mathematical Olympiad 2007
 family: cmo
 year: '2007'
 level: China Mathematical Olympiad
+description: >-
+  China Mathematical Olympiad 2007: 6 quesiti (Cina). Argomenti principali:
+  Algebra, Combinatoria, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmo_2007"></div>
 
@@ -58,7 +61,7 @@ level: China Mathematical Olympiad
 > 
 > Here $(x, y)$ denotes the greatest common divisor of positive integers $x$ and $y$.
 
-![[src_cn_b07_w62__Q02.png]]
+![[src_cn_b07_w62__q02.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_induzione|Induzione]], [[method_casework|Casework]], [[method_cassetti|Principio dei cassetti]], [[method_congruenze|Modular arithmetic / congruences]]
@@ -80,7 +83,7 @@ level: China Mathematical Olympiad
 >
 > Qui $(x, y)$ denota il massimo comune divisore degli interi positivi $x$ e $y$.
 
-![[src_cn_b07_w62__Q02.png]]
+![[src_cn_b07_w62__q02.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]

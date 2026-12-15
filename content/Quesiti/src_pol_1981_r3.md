@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 1981 — Round 3
 family: pol
 year: '1981'
 level: Olimpiade Polacca Round 3
+description: >-
+  Olimpiade Matematica Polacca 1981 — Round 3: 6 quesiti (Olimpiade Polacca
+  Round 3, Polonia). Argomenti principali: Algebra, Disuguaglianze, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_1981_r3"></div>
 

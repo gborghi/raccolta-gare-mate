@@ -5,6 +5,9 @@ competition: IMO 2000 (XLI International Mathematical Olympiad)
 family: imo
 year: '2000'
 level: IMO
+description: >-
+  IMO 2000 (XLI International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_2000"></div>
 

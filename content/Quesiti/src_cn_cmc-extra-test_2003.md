@@ -5,6 +5,9 @@ competition: China Mathematical Competition (Extra Test) 2003
 family: cmc-extra-test
 year: '2003'
 level: China Mathematical Competition (Extra Test)
+description: >-
+  China Mathematical Competition (Extra Test) 2003: 3 quesiti (Cina). Argomenti
+  principali: Combinatoria, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmc-extra-test_2003"></div>
 
@@ -19,7 +22,7 @@ level: China Mathematical Competition (Extra Test)
 
 > From point $P$, outside a circle, draw two tangents to the circle touching at points $A$ and $B$. Draw a secant line intersecting the circle at points $C$ and $D$, with $C$ between $P$ and $D$. Choose point $Q$ on the chord $CD$ such that $\angle DAQ = \angle PBC$. Prove that $\angle DBQ = \angle PAC$.
 
-![[src_cn_cmc-extra-test_2003__Q01.png]]
+![[src_cn_cmc-extra-test_2003__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Using symmetry]], [[method_trigonometria|Trigonometric techniques]]
@@ -35,7 +38,7 @@ level: China Mathematical Competition (Extra Test)
 
 > Dal punto $P$, esterno a una circonferenza, traccia due tangenti alla circonferenza che la toccano nei punti $A$ e $B$. Traccia una secante che interseca la circonferenza nei punti $C$ e $D$, con $C$ compreso tra $P$ e $D$. Scegli il punto $Q$ sulla corda $CD$ in modo che $\angle DAQ = \angle PBC$. Dimostrare che $\angle DBQ = \angle PAC$.
 
-![[src_cn_cmc-extra-test_2003__Q01.png]]
+![[src_cn_cmc-extra-test_2003__q01.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]

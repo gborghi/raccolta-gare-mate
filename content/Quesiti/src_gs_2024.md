@@ -5,6 +5,10 @@ competition: Coppa Gauss 2024 - Gara a squadre (qualificazione)
 family: archimede
 year: '2024'
 level: squadre
+description: >-
+  Coppa Gauss 2024 - Gara a squadre (qualificazione): 21 quesiti (Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_gs_2024"></div>
 

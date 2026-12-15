@@ -5,6 +5,10 @@ competition: Japan Junior Mathematical Olympiad 2024 — Honsen (Final)
 family: jjmo
 year: '2024'
 level: JJMO Honsen
+description: >-
+  Japan Junior Mathematical Olympiad 2024 — Honsen (Final): 5 quesiti (JJMO
+  Honsen, Giappone). Argomenti principali: Algebra, Geometria piana, Aritmetica
+  / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo22hq_honsen"></div>
 

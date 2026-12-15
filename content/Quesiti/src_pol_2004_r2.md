@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 2004 — Round 2
 family: pol
 year: '2004'
 level: Olimpiade Polacca Round 2
+description: >-
+  Olimpiade Matematica Polacca 2004 — Round 2: 6 quesiti (Olimpiade Polacca
+  Round 2, Polonia). Argomenti principali: Algebra, Aritmetica / Teoria dei
+  Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_2004_r2"></div>
 

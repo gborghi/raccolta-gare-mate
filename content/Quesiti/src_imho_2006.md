@@ -5,6 +5,9 @@ competition: IMO 2006 (XLVII International Mathematical Olympiad)
 family: imo
 year: '2006'
 level: IMO
+description: >-
+  IMO 2006 (XLVII International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Disuguaglianze, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_2006"></div>
 

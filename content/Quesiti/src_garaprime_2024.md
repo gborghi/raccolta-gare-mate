@@ -5,6 +5,9 @@ competition: IX Gara Nazionale Classi Prime 2024
 family: archimede
 year: '2024'
 level: Classi Prime
+description: >-
+  IX Gara Nazionale Classi Prime 2024: 18 quesiti (Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_garaprime_2024"></div>
 

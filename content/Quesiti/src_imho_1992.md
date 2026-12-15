@@ -5,6 +5,9 @@ competition: IMO 1992 (XXXIII International Mathematical Olympiad)
 family: imo
 year: '1992'
 level: IMO
+description: >-
+  IMO 1992 (XXXIII International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Algebra, Combinatoria, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1992"></div>
 

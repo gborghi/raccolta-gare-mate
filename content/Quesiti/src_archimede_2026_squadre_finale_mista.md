@@ -5,6 +5,10 @@ competition: Gara a Squadre Nazionale 2026 - Finale Nazionale
 family: archimede
 year: '2026'
 level: squadre
+description: >-
+  Gara a Squadre Nazionale 2026 - Finale Nazionale: 21 quesiti (squadre,
+  Italia). Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2026_squadre_finale_mista"></div>
 

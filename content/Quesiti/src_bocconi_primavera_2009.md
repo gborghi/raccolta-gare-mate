@@ -5,6 +5,9 @@ competition: Semifinale di Primavera 2009
 family: bocconi
 year: '2009'
 level: Semifinale di Primavera
+description: >-
+  Semifinale di Primavera 2009: 20 quesiti (Italia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Logica, giochi, strategie, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_primavera_2009"></div>
 
@@ -52,7 +55,7 @@ level: Semifinale di Primavera
 > 
 > **Come fare?** (Un piccolo aiuto vi avete già ricevuto: tre piccoli triangoli sono stati già colorati ...)
 
-![[src_bocconi_primavera_2009__Q02.png]]
+![[src_bocconi_primavera_2009__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_casework|Casework]]
@@ -73,7 +76,7 @@ level: Semifinale di Primavera
 >
 > **How to do it?** (You've already been given a little help: three small triangles have already been colored ...)
 
-![[src_bocconi_primavera_2009__Q02.png]]
+![[src_bocconi_primavera_2009__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_logica|Logic, games, strategies]]
 **Metodo:** [[method_colorazione|Colouring / parity]], [[method_casework|Case analysis]]
@@ -162,7 +165,7 @@ level: Semifinale di Primavera
 > 
 > **Quale è il numero positivo da inserire nel mattone mediano del livello più basso?**
 
-![[src_bocconi_primavera_2009__Q05.png]]
+![[src_bocconi_primavera_2009__q05.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]]
@@ -181,7 +184,7 @@ level: Semifinale di Primavera
 >
 > **What positive number should be placed in the middle brick of the lowest level?**
 
-![[src_bocconi_primavera_2009__Q05.png]]
+![[src_bocconi_primavera_2009__q05.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_algebra|Algebra]]
@@ -334,7 +337,7 @@ level: Semifinale di Primavera
 
 > **Quanti triangoli vedi in figura?**
 
-![[src_bocconi_primavera_2009__Q10.png]]
+![[src_bocconi_primavera_2009__q10.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casi_conteggio|Casi e conteggio]]
@@ -351,7 +354,7 @@ level: Semifinale di Primavera
 
 > How many triangles do you see in the figure?
 
-![[src_bocconi_primavera_2009__Q10.png]]
+![[src_bocconi_primavera_2009__q10.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_conteggio|Combinatorial counting]], [[method_casi_conteggio|Counting by cases]]
@@ -544,7 +547,7 @@ level: Semifinale di Primavera
 > 
 > **Quali carte Sara deve assolutamente girare per essere sicura che l'affermazione di Sergio sia vera?**
 
-![[src_bocconi_primavera_2009__Q16.png]]
+![[src_bocconi_primavera_2009__q16.png]]
 
 **Topic:** [[topic_logica|Logica]], [[topic_insiemi_funzioni|Insiemi e funzioni]]
 **Metodo:** [[method_casework|Casework]]
@@ -563,7 +566,7 @@ level: Semifinale di Primavera
 >
 > **Which cards must Sara definitely turn over to be sure that Sergio's statement is true?**
 
-![[src_bocconi_primavera_2009__Q16.png]]
+![[src_bocconi_primavera_2009__q16.png]]
 
 **Topic:** [[topic_logica|Logic, games, strategies]], [[topic_insiemi_funzioni|Sets and functions]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -583,7 +586,7 @@ level: Semifinale di Primavera
 > 
 > **Quali carte Sara deve assolutamente girare per essere sicura che l'affermazione di Sergio sia vera?**
 
-![[src_bocconi_primavera_2009__Q17.png]]
+![[src_bocconi_primavera_2009__q17.png]]
 
 **Topic:** [[topic_logica|Logica]], [[topic_insiemi_funzioni|Insiemi e funzioni]]
 **Metodo:** [[method_casework|Casework]]
@@ -602,7 +605,7 @@ level: Semifinale di Primavera
 >
 > **Which cards must Sara definitely turn over to be sure that Sergio's statement is true?**
 
-![[src_bocconi_primavera_2009__Q17.png]]
+![[src_bocconi_primavera_2009__q17.png]]
 
 **Topic:** [[topic_logica|Logic, games, strategies]], [[topic_insiemi_funzioni|Sets and functions]]
 **Metodo:** [[method_casework|Case analysis]]

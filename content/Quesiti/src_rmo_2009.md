@@ -5,6 +5,9 @@ competition: Regional Mathematical Olympiad 2009
 family: rmo
 year: '2009'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2009: 6 quesiti (RMO, India). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2009"></div>
 
@@ -148,7 +151,7 @@ level: RMO
 > 
 > (ii) If $X$ and $Y$ are two distinct points inside $\Gamma$, prove that there exists a point $Z$ on the boundary of $\Gamma$ such that $XZ + YZ \le 1$.
 
-![[src_rmo_2009__Q05.png]]
+![[src_rmo_2009__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_disuguaglianze|Disuguaglianze]]
@@ -168,7 +171,7 @@ level: RMO
 >
 > (ii) Se $X$ e $Y$ sono due punti distinti all'interno di $\Gamma$, dimostrare che esiste un punto $Z$ sul bordo di $\Gamma$ tale che $XZ + YZ \le 1$.
 
-![[src_rmo_2009__Q05.png]]
+![[src_rmo_2009__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_disuguaglianze|Disuguaglianze]]

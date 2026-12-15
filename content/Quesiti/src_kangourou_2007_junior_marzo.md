@@ -5,6 +5,9 @@ competition: Kangourou 2007 Junior (marzo)
 family: kangourou
 year: '2007'
 level: kangourou
+description: >-
+  Kangourou 2007 Junior (marzo): 30 quesiti (kangourou, Italia). Argomenti
+  principali: Combinatoria, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2007_junior_marzo"></div>
 

@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2002 — Yosen (Preliminary)
 family: jmo
 year: '2002'
 level: JMO Yosen
+description: >-
+  Japan Mathematical Olympiad 2002 — Yosen (Preliminary): 12 quesiti (JMO Yosen,
+  Giappone). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo12yq_yosen"></div>
 

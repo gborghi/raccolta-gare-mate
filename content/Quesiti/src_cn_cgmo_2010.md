@@ -5,6 +5,9 @@ competition: China Girls' Mathematical Olympiad 2010
 family: cgmo
 year: '2010'
 level: China Girls' Mathematical Olympiad
+description: >-
+  China Girls' Mathematical Olympiad 2010: 7 quesiti (Cina). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cgmo_2010"></div>
 
@@ -51,7 +54,7 @@ level: China Girls' Mathematical Olympiad
 
 > In triangle $ABC$, $AB = AC$. Point $D$ is the midpoint of side $BC$. Point $E$ lies outside the circle $ABC$ such that $CE \perp AB$ and $BE = BD$. Let $M$ be the midpoint of segment $BE$. Point $F$ lies on the minor arc $AB$ of the circumcircle of triangle $ABD$ such that $MF \perp BE$. Prove that $ED \ge FD$.
 
-![[src_cn_cgmo_b11_w185__Q02.png]]
+![[src_cn_cgmo_b11_w185__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_disuguaglianze|Inequalities]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]
@@ -67,7 +70,7 @@ level: China Girls' Mathematical Olympiad
 
 > Nel triangolo $ABC$, $AB = AC$. Il punto $D$ è il punto medio del lato $BC$. Il punto $E$ giace all'esterno della circonferenza $ABC$ in modo che $CE \perp AB$ e $BE = BD$. Sia $M$ il punto medio del segmento $BE$. Il punto $F$ giace sull'arco minore $AB$ della circonferenza circoscritta al triangolo $ABD$ in modo che $MF \perp BE$. Dimostrare che $ED \ge FD$.
 
-![[src_cn_cgmo_b11_w185__Q02.png]]
+![[src_cn_cgmo_b11_w185__q02.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_disuguaglianze|Disuguaglianze]]
@@ -157,7 +160,7 @@ level: China Girls' Mathematical Olympiad
 
 > In acute triangle $ABC$ with $AB = AC$, let $M$ be the midpoint of side $BC$. The exterior angle bisector of $\angle BAC$ meets ray $BC$ at $P$. Points $K$ and $F$ lie on line $PA$ such that $MF \perp BC$ and $MK \perp PA$. Prove that $BC = PF + AK$.
 
-![[src_cn_cgmo_b11_w193__Q05.png]]
+![[src_cn_cgmo_b11_w193__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -173,7 +176,7 @@ level: China Girls' Mathematical Olympiad
 
 > In un triangolo acuto $ABC$ con $AB = AC$, sia $M$ il punto medio del lato $BC$. La bisettrice esterna dell'angolo $\angle BAC$ incontra il raggio $BC$ nel punto $P$. I punti $K$ e $F$ giacciono sulla retta $PA$ in modo che $MF \perp BC$ e $MK \perp PA$. Dimostrare che $BC = PF + AK$.
 
-![[src_cn_cgmo_b11_w193__Q05.png]]
+![[src_cn_cgmo_b11_w193__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]

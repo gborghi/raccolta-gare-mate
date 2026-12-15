@@ -5,6 +5,9 @@ competition: Gara Nazionale Classi Prime 2019
 family: archimede
 year: '2019'
 level: Classi Prime
+description: >-
+  Gara Nazionale Classi Prime 2019: 18 quesiti (Italia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_garaprime_2019"></div>
 

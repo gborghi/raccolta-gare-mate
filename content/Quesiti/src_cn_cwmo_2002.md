@@ -5,6 +5,9 @@ competition: China Western Mathematical Olympiad 2002
 family: cwmo
 year: '2002'
 level: China Western Mathematical Olympiad
+description: >-
+  China Western Mathematical Olympiad 2002: 7 quesiti (Cina). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cwmo_2002"></div>
 
@@ -54,7 +57,7 @@ level: China Western Mathematical Olympiad
 
 > Suppose $O$ is the circumcenter of an acute triangle $\triangle ABC$. $P$ is a point inside $\triangle AOB$, and $D$, $E$, $F$ are the projections of $P$ on three sides $BC$, $CA$, $AB$ of $\triangle ABC$ respectively. Prove that a parallelogram with $FE$ and $FD$ as adjacent sides lies inside $\triangle ABC$. (posed by Leng Ganpeng)
 
-![[src_cn_cwmo_2002__Q02.png]]
+![[src_cn_cwmo_2002__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -70,7 +73,7 @@ level: China Western Mathematical Olympiad
 
 > Sia $O$ il circocentro di un triangolo acuto $\triangle ABC$. $P$ è un punto interno a $\triangle AOB$, e $D$, $E$, $F$ sono le proiezioni di $P$ sui tre lati $BC$, $CA$, $AB$ di $\triangle ABC$, rispettivamente. Dimostrare che un parallelogramma avente $FE$ e $FD$ come lati adiacenti giace all'interno di $\triangle ABC$. (proposto da Leng Ganpeng)
 
-![[src_cn_cwmo_2002__Q02.png]]
+![[src_cn_cwmo_2002__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -154,7 +157,7 @@ level: China Western Mathematical Olympiad
 
 > In a given trapezium $ABCD$, $AD \parallel BC$. Suppose $E$ is a variable point on $AB$. $O_1$ and $O_2$ are circumcenters of $\triangle AED$ and $\triangle BEC$ respectively. Prove that the length of $O_1O_2$ is a fixed value. (posed by Leng Ganpeng)
 
-![[src_cn_cwmo_2002__Q05.png]]
+![[src_cn_cwmo_2002__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]
@@ -170,7 +173,7 @@ level: China Western Mathematical Olympiad
 
 > In un dato trapezio $ABCD$, $AD \parallel BC$. Si supponga che $E$ sia un punto variabile su $AB$. $O_1$ e $O_2$ sono i circocentri di $\triangle AED$ e $\triangle BEC$ rispettivamente. Dimostrare che la lunghezza di $O_1O_2$ è un valore fisso. (proposto da Leng Ganpeng)
 
-![[src_cn_cwmo_2002__Q05.png]]
+![[src_cn_cwmo_2002__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]

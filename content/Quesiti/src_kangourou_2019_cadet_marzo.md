@@ -5,6 +5,9 @@ competition: Kangourou 2019 Gara di Marzo Cadet
 family: kangourou
 year: '2019'
 level: kangourou
+description: >-
+  Kangourou 2019 Gara di Marzo Cadet: 30 quesiti (kangourou, Italia). Argomenti
+  principali: Combinatoria, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2019_cadet_marzo"></div>
 

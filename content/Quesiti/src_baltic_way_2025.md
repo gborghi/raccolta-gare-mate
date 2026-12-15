@@ -5,6 +5,10 @@ competition: Baltic Way 2025 — gara a squadre (Riga)
 family: baltic_way
 year: '2025'
 level: Baltic Way
+description: >-
+  Baltic Way 2025 — gara a squadre (Riga): 20 quesiti (Lettonia). Argomenti
+  principali: Equazioni funzionali / successioni, Aritmetica / Teoria dei
+  Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_baltic_way_2025"></div>
 

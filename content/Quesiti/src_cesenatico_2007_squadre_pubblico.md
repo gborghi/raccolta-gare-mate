@@ -5,6 +5,10 @@ competition: Gara a Squadre Cesenatico 2007 - Gara del Pubblico
 family: archimede
 year: '2007'
 level: squadre
+description: >-
+  Gara a Squadre Cesenatico 2007 - Gara del Pubblico: 24 quesiti (squadre,
+  Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2007_squadre_pubblico"></div>
 

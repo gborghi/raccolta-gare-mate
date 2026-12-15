@@ -5,6 +5,10 @@ competition: IMO 2013 (LIV International Mathematical Olympiad)
 family: imo
 year: '2013'
 level: IMO
+description: >-
+  IMO 2013 (LIV International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Geometria piana, Algebra, Aritmetica / Teoria dei
+  Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_2013"></div>
 

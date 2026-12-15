@@ -5,6 +5,9 @@ competition: Coupe Animath Printemps 2013
 family: coupe_animath
 year: '2013'
 level: Coupe Animath Printemps
+description: >-
+  Coupe Animath Printemps 2013: 4 quesiti (Francia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_canimath_2013_printemps"></div>
 

@@ -5,6 +5,9 @@ competition: China Girls' Mathematical Olympiad 2011
 family: cgmo
 year: '2011'
 level: China Girls' Mathematical Olympiad
+description: >-
+  China Girls' Mathematical Olympiad 2011: 8 quesiti (Cina). Argomenti
+  principali: Combinatoria, Algebra, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cgmo_2011"></div>
 
@@ -51,7 +54,7 @@ level: China Girls' Mathematical Olympiad
 
 > As shown in Fig. 2.1, the diagonals $AC$, $BD$ of quadrilateral $ABCD$ intersect at point $E$, the midperpendiculars of $AB$ and $CD$ intersect at point $F$, and line $EF$ intersects with $BC$ and $AD$ at points $P$ and $Q$ respectively. Prove that $FP = FQ$.
 
-![[src_cn_cgmo_b11_w193__Q02.png]]
+![[src_cn_cgmo_b11_w193__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_coordinate|Coordinate]]
@@ -67,7 +70,7 @@ level: China Girls' Mathematical Olympiad
 
 > Come mostrato nella Fig. 2.1, le diagonali $AC$, $BD$ del quadrilatero $ABCD$ si intersecano nel punto $E$, le mediatrici di $AB$ e $CD$ si intersecano nel punto $F$, e la retta $EF$ interseca $BC$ e $AD$ nei punti $P$ e $Q$, rispettivamente. Dimostrare che $FP = FQ$.
 
-![[src_cn_cgmo_b11_w193__Q02.png]]
+![[src_cn_cgmo_b11_w193__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_coordinate|Coordinate]]
@@ -150,7 +153,7 @@ level: China Girls' Mathematical Olympiad
 
 > Given a real number $s$, please find the minimum real number $\lambda = \lambda(s)$, such that for any complex numbers $z_1$, $z_2$, $z$, if $|z_1| \le s|z - z_1|$, then $|z_1 - z_2| \le \lambda |z - z_2|$. (posed by Li Shenghong)
 
-![[src_cn_cgmo_b11_w201__Q05.png]]
+![[src_cn_cgmo_b11_w201__q05.png]]
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_trigonometria|Trigonometria]]
@@ -167,7 +170,7 @@ level: China Girls' Mathematical Olympiad
 
 > Dato un numero reale $s$, si determini il numero reale minimo $\lambda = \lambda(s)$ tale che, per qualsiasi numero complesso $z_1$, $z_2$, $z$, se $|z_1| \le s|z - z_1|$, allora $|z_1 - z_2| \le \lambda |z - z_2|$. (proposto da Li Shenghong)
 
-![[src_cn_cgmo_b11_w201__Q05.png]]
+![[src_cn_cgmo_b11_w201__q05.png]]
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_trigonometria|Trigonometria]]
@@ -248,7 +251,7 @@ level: China Girls' Mathematical Olympiad
 
 > As shown in Fig. 8.1, $\odot O$ is the escribed circle touching side $BC$ of $\triangle ABC$ at point $M$, and points $D$, $E$ are on the segments $AB$, $AC$, respectively, satisfying $DE \parallel BC$; $\odot O_1$ is the inscribed circle of $\triangle ADE$ tangent to side $DE$ at point $N$; $O_1B$, $DO$ intersect at point $F$, and $O_1C$, $DO$ intersect at point $G$. Please prove that $MN$ divides segment $FG$ equally. (posed by Bian Hongping)
 
-![[src_cn_cgmo_b11_w209__Q08.png]]
+![[src_cn_cgmo_b11_w209__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -264,7 +267,7 @@ level: China Girls' Mathematical Olympiad
 
 > Come mostrato nella Fig. 8.1, $\odot O$ è il cerchio escritto che tocca il lato $BC$ di $\triangle ABC$ nel punto $M$, e i punti $D$, $E$ giacciono rispettivamente sui segmenti $AB$, $AC$, soddisfacendo $DE \parallel BC$; $\odot O_1$ è il cerchio inscritto in $\triangle ADE$, tangente al lato $DE$ nel punto $N$; $O_1B$ e $DO$ si intersecano nel punto $F$, e $O_1C$ e $DO$ si intersecano nel punto $G$. Si dimostri che $MN$ divide a metà il segmento $FG$. (proposto da Bian Hongping)
 
-![[src_cn_cgmo_b11_w209__Q08.png]]
+![[src_cn_cgmo_b11_w209__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]

@@ -5,6 +5,10 @@ competition: Kangourou 2022 Student — Semifinale individuale
 family: kangourou
 year: '2022'
 level: kangourou
+description: >-
+  Kangourou 2022 Student — Semifinale individuale: 18 quesiti (kangourou,
+  Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2022_student_semifinale"></div>
 

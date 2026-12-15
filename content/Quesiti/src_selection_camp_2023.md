@@ -5,6 +5,10 @@ competition: Japan IMO Selection Camp 2023 — Selection Camp
 family: jcamp
 year: '2023'
 level: CAMP Selection Camp
+description: >-
+  Japan IMO Selection Camp 2023 — Selection Camp: 12 quesiti (CAMP Selection
+  Camp, Giappone). Argomenti principali: Combinatoria, Algebra, Aritmetica /
+  Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_selection_camp_2023"></div>
 
@@ -60,7 +64,7 @@ level: CAMP Selection Camp
 > 
 > Here, tiles may be rotated, but must not extend beyond the grid.
 
-![[src_selection_camp_2023__Q02.png]]
+![[src_selection_camp_2023__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_estremalita|Estremalità]], [[method_casework|Casework]], [[method_conteggio|Combinatorial counting]]
@@ -78,7 +82,7 @@ level: CAMP Selection Camp
 >
 > Qui, le tessere possono essere ruotate, ma non devono estendersi oltre la griglia.
 
-![[src_selection_camp_2023__Q02.png]]
+![[src_selection_camp_2023__q02.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]

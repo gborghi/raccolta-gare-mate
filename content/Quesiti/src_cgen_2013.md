@@ -5,6 +5,9 @@ competition: Concours Général des Lycées 2013 — Matematica
 family: concours_generale
 year: '2013'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 2013 — Matematica: 3 quesiti (Francia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Geometria analitica.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_2013"></div>
 

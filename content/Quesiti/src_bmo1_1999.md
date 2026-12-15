@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 1999 — Round 1
 family: bmo
 year: '1999'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 1999 — Round 1: 5 quesiti (BMO Round 1, Regno
+  Unito). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo1_1999"></div>
 

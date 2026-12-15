@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2011 — Honsen (Final)
 family: jmo
 year: '2011'
 level: JMO Honsen
+description: >-
+  Japan Mathematical Olympiad 2011 — Honsen (Final): 5 quesiti (JMO Honsen,
+  Giappone). Argomenti principali: Algebra, Geometria piana, Aritmetica / Teoria
+  dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo21mq_honsen"></div>
 

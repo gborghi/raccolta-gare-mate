@@ -5,6 +5,10 @@ competition: Regional Mathematical Olympiad 2013 — Mumbai
 family: rmo
 year: '2013'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2013 — Mumbai: 6 quesiti (RMO, India).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2013_mumbai"></div>
 

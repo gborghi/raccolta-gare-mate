@@ -5,6 +5,9 @@ competition: Giochi di Archimede 2025 - Triennio
 family: archimede
 year: '2025'
 level: triennio
+description: >-
+  Giochi di Archimede 2025 - Triennio: 17 quesiti (triennio, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2025_triennio"></div>
 

@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 2004 — Round 3
 family: pol
 year: '2004'
 level: Olimpiade Polacca Round 3
+description: >-
+  Olimpiade Matematica Polacca 2004 — Round 3: 6 quesiti (Olimpiade Polacca
+  Round 3, Polonia). Argomenti principali: Combinatoria, Aritmetica / Teoria dei
+  Numeri, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_2004_r3"></div>
 

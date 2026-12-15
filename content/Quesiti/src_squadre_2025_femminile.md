@@ -5,6 +5,9 @@ competition: Gara a Squadre Femminile 2025 - VIII Finale
 family: archimede
 year: '2025'
 level: squadre
+description: >-
+  Gara a Squadre Femminile 2025 - VIII Finale: 21 quesiti (squadre, Italia).
+  Argomenti principali: Combinatoria, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_squadre_2025_femminile"></div>
 

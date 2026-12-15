@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2018 — Nível 3 — Fase x
 family: obm
 year: '2018'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2018 — Nível 3 — Fase x: 6 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2018_n3_fx"></div>
 
@@ -49,7 +53,7 @@ level: OBM Nível 3
 >
 > c) Nel cubo $n \times n \times n$ con $n = 2018$, quale numero compare più spesso nella numerazione dei cubi unitari? (Se ci sono più di un numero che compare il numero massimo di volte, elencali tutti.)
 
-![[src_obm_2018_n3_fx__Q01.png]]
+![[src_obm_2018_n3_fx__q01.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_solida|Geometria solida]]
@@ -73,7 +77,7 @@ level: OBM Nível 3
 > 
 > c) In the cube $n \times n \times n$ with $n = 2018$, what number appears most often in the numbering of the unit cubes? (If there is more than one number that appears the maximum number of times, list all of them.)
 
-![[src_obm_2018_n3_fx__Q01.png]]
+![[src_obm_2018_n3_fx__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_solida|Solid geometry]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_coordinate|Coordinate method]]

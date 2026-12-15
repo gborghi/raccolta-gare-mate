@@ -5,6 +5,10 @@ competition: Japan Junior Mathematical Olympiad 2004
 family: jjmo
 year: '2004'
 level: JJMO
+description: >-
+  Japan Junior Mathematical Olympiad 2004: 12 quesiti (JJMO, Giappone).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo2q"></div>
 

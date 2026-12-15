@@ -5,6 +5,9 @@ competition: Giochi di Archimede 2001 - Biennio
 family: archimede
 year: '2001'
 level: biennio
+description: >-
+  Giochi di Archimede 2001 - Biennio: 20 quesiti (biennio, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2001_biennio"></div>
 

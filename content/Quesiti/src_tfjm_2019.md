@@ -5,6 +5,9 @@ competition: Tournoi Français des Jeunes Mathématiciens (TFJM²) 2019
 family: tfjm
 year: '2019'
 level: TFJM²
+description: >-
+  Tournoi Français des Jeunes Mathématiciens (TFJM²) 2019: 8 quesiti (Francia).
+  Argomenti principali: Combinatoria, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_tfjm_2019"></div>
 
@@ -48,7 +51,7 @@ level: TFJM²
 >
 > 8. Proposer et étudier d’autres pistes de recherche.
 
-![[src_tfjm_2019__Q01.png]]
+![[src_tfjm_2019__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoire]], [[topic_geometria_piana|Géométrie plane]]
 **Metodo:** [[method_casework|Analyse par cas]], [[method_conteggio|Dénombrement]], [[method_estremalita|Principe d'extrémalité]], [[method_grafi|Théorie des graphes]]
@@ -93,7 +96,7 @@ level: TFJM²
 >
 > 8. Si propongano e si studino altre piste di ricerca.
 
-![[src_tfjm_2019__Q01.png]]
+![[src_tfjm_2019__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_conteggio|Conteggio combinatorio]], [[method_estremalita|Principio di estremalita]], [[method_grafi|Teoria dei grafi]]
@@ -137,7 +140,7 @@ level: TFJM²
 >
 > 8. Propose and study other lines of inquiry.
 
-![[src_tfjm_2019__Q01.png]]
+![[src_tfjm_2019__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_casework|Case analysis]], [[method_conteggio|Combinatorial counting]], [[method_estremalita|Extremal principle]], [[method_grafi|Graph theory]]
@@ -175,7 +178,7 @@ level: TFJM²
 >
 > 6. Proposer et étudier d’autres pistes de recherche.
 
-![[src_tfjm_2019__Q02.png]]
+![[src_tfjm_2019__q02.png]]
 
 **Topic:** [[topic_algebra|Algèbre]], [[topic_combinatoria|Combinatoire]]
 **Metodo:** [[method_estremalita|Principe d'extrémalité]], [[method_casework|Analyse par cas]]
@@ -211,7 +214,7 @@ level: TFJM²
 >
 > 6. Si propongano e si studino altre piste di ricerca.
 
-![[src_tfjm_2019__Q02.png]]
+![[src_tfjm_2019__q02.png]]
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Principio di estremalita]], [[method_casework|Analisi per casi]]
@@ -246,7 +249,7 @@ level: TFJM²
 >
 > 6. Propose and study other lines of inquiry.
 
-![[src_tfjm_2019__Q02.png]]
+![[src_tfjm_2019__q02.png]]
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_estremalita|Extremal principle]], [[method_casework|Case analysis]]
@@ -299,7 +302,7 @@ level: TFJM²
 >
 > 6. Proposer et étudier d’autres pistes de recherche.
 
-![[src_tfjm_2019__Q03.png]]
+![[src_tfjm_2019__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoire]]
 **Metodo:** [[method_casework|Analyse par cas]], [[method_conteggio|Dénombrement]], [[method_estremalita|Principe d'extrémalité]]
@@ -350,7 +353,7 @@ level: TFJM²
 >
 > 6. Si propongano e si studino altre piste di ricerca.
 
-![[src_tfjm_2019__Q03.png]]
+![[src_tfjm_2019__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_conteggio|Conteggio combinatorio]], [[method_estremalita|Principio di estremalita]]
@@ -400,7 +403,7 @@ level: TFJM²
 >
 > 6. Propose and study other lines of inquiry.
 
-![[src_tfjm_2019__Q03.png]]
+![[src_tfjm_2019__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casework|Case analysis]], [[method_conteggio|Combinatorial counting]], [[method_estremalita|Extremal principle]]
@@ -442,7 +445,7 @@ level: TFJM²
 >
 > 6. Proposer et étudier d’autres pistes de recherche.
 
-![[src_tfjm_2019__Q04.png]]
+![[src_tfjm_2019__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoire]], [[topic_probabilita|Probabilités et statistique]], [[topic_logica|Logique, jeux, stratégies]]
 **Metodo:** [[method_casework|Analyse par cas]], [[method_conteggio|Dénombrement]], [[method_estremalita|Principe d'extrémalité]], [[method_backward|Raisonnement à rebours]]
@@ -482,7 +485,7 @@ level: TFJM²
 >
 > 6. Si propongano e si studino altre piste di ricerca.
 
-![[src_tfjm_2019__Q04.png]]
+![[src_tfjm_2019__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_probabilita|Probabilita e statistica]], [[topic_logica|Logica, giochi, strategie]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_conteggio|Conteggio combinatorio]], [[method_estremalita|Principio di estremalita]], [[method_backward|Ragionamento all'indietro]]
@@ -521,7 +524,7 @@ level: TFJM²
 >
 > 6. Propose and study other lines of inquiry.
 
-![[src_tfjm_2019__Q04.png]]
+![[src_tfjm_2019__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_probabilita|Probability and statistics]], [[topic_logica|Logic, games and strategies]]
 **Metodo:** [[method_casework|Case analysis]], [[method_conteggio|Combinatorial counting]], [[method_estremalita|Extremal principle]], [[method_backward|Working backwards]]
@@ -576,7 +579,7 @@ level: TFJM²
 >
 > 6. Proposer et étudier d’autres pistes de recherche.
 
-![[src_tfjm_2019__Q05.png]]
+![[src_tfjm_2019__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Géométrie plane]], [[topic_combinatoria|Combinatoire]]
 **Metodo:** [[method_casework|Analyse par cas]], [[method_estremalita|Principe d'extrémalité]], [[method_simmetria|Exploitation de la symétrie]], [[method_grafi|Théorie des graphes]], [[method_conteggio|Dénombrement]]
@@ -629,7 +632,7 @@ level: TFJM²
 >
 > 6. Si propongano e si studino altre piste di ricerca.
 
-![[src_tfjm_2019__Q05.png]]
+![[src_tfjm_2019__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_estremalita|Principio di estremalita]], [[method_simmetria|Sfruttamento della simmetria]], [[method_grafi|Teoria dei grafi]], [[method_conteggio|Conteggio combinatorio]]
@@ -681,7 +684,7 @@ level: TFJM²
 >
 > 6. Propose and study other lines of inquiry.
 
-![[src_tfjm_2019__Q05.png]]
+![[src_tfjm_2019__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casework|Case analysis]], [[method_estremalita|Extremal principle]], [[method_simmetria|Using symmetry]], [[method_grafi|Graph theory]], [[method_conteggio|Combinatorial counting]]
@@ -736,7 +739,7 @@ level: TFJM²
 >
 > 7. Proposer et étudier d’autres pistes de recherche.
 
-![[src_tfjm_2019__Q06.png]]
+![[src_tfjm_2019__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoire]]
 **Metodo:** [[method_grafi|Théorie des graphes]], [[method_estremalita|Principe d'extrémalité]], [[method_casework|Analyse par cas]], [[method_colorazione|Coloriage / parité]], [[method_invarianti|Invariants]]
@@ -789,7 +792,7 @@ level: TFJM²
 >
 > 7. Si propongano e si studino altre piste di ricerca.
 
-![[src_tfjm_2019__Q06.png]]
+![[src_tfjm_2019__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_grafi|Teoria dei grafi]], [[method_estremalita|Principio di estremalita]], [[method_casework|Analisi per casi]], [[method_colorazione|Colorazione / parita]], [[method_invarianti|Invarianti / monovarianti]]
@@ -841,7 +844,7 @@ level: TFJM²
 >
 > 7. Propose and study other lines of inquiry.
 
-![[src_tfjm_2019__Q06.png]]
+![[src_tfjm_2019__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_grafi|Graph theory]], [[method_estremalita|Extremal principle]], [[method_casework|Case analysis]], [[method_colorazione|Colouring / parity]], [[method_invarianti|Invariants / monovariants]]
@@ -891,7 +894,7 @@ level: TFJM²
 >
 > 8. Proposer et étudier d’autres pistes de recherche.
 
-![[src_tfjm_2019__Q07.png]]
+![[src_tfjm_2019__q07.png]]
 
 **Topic:** [[topic_aritmetica|Arithmétique / théorie des nombres]], [[topic_combinatoria|Combinatoire]]
 **Metodo:** [[method_congruenze|Arithmétique modulaire / congruences]], [[method_conteggio|Dénombrement]], [[method_casework|Analyse par cas]]
@@ -939,7 +942,7 @@ level: TFJM²
 >
 > 8. Si propongano e si studino altre piste di ricerca.
 
-![[src_tfjm_2019__Q07.png]]
+![[src_tfjm_2019__q07.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_congruenze|Aritmetica modulare / congruenze]], [[method_conteggio|Conteggio combinatorio]], [[method_casework|Analisi per casi]]
@@ -986,7 +989,7 @@ level: TFJM²
 >
 > 8. Propose and study other lines of inquiry.
 
-![[src_tfjm_2019__Q07.png]]
+![[src_tfjm_2019__q07.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_congruenze|Modular arithmetic / congruences]], [[method_conteggio|Combinatorial counting]], [[method_casework|Case analysis]]
@@ -1035,7 +1038,7 @@ level: TFJM²
 >
 > 5. Proposer et étudier d’autres pistes de recherche.
 
-![[src_tfjm_2019__Q08.png]]
+![[src_tfjm_2019__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoire]], [[topic_geometria_piana|Géométrie plane]]
 **Metodo:** [[method_colorazione|Coloriage / parité]], [[method_conteggio|Dénombrement]], [[method_invarianti|Invariants / monovariants]], [[method_casework|Analyse par cas]]
@@ -1082,7 +1085,7 @@ level: TFJM²
 >
 > 5. Si propongano e si studino altre piste di ricerca.
 
-![[src_tfjm_2019__Q08.png]]
+![[src_tfjm_2019__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_colorazione|Colorazione / parita]], [[method_conteggio|Conteggio combinatorio]], [[method_invarianti|Invarianti / monovarianti]], [[method_casework|Analisi per casi]]
@@ -1128,7 +1131,7 @@ level: TFJM²
 >
 > 5. Propose and study other lines of inquiry.
 
-![[src_tfjm_2019__Q08.png]]
+![[src_tfjm_2019__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_colorazione|Colouring / parity]], [[method_conteggio|Combinatorial counting]], [[method_invarianti|Invariants / monovariants]], [[method_casework|Case analysis]]

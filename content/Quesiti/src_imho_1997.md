@@ -5,6 +5,9 @@ competition: IMO 1997 (XXXVIII International Mathematical Olympiad)
 family: imo
 year: '1997'
 level: IMO
+description: >-
+  IMO 1997 (XXXVIII International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1997"></div>
 

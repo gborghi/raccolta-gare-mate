@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 1999 — Nível 3 — Fase 2
 family: obm
 year: '1999'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 1999 — Nível 3 — Fase 2: 6 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_1999_n3_f2"></div>
 
@@ -80,7 +84,7 @@ level: OBM Nível 3
 
 > Sia $ABCD$ un quadrato. Scegli i punti $M$, $N$, $P$, $Q$ rispettivamente su $AB$, $BC$, $CD$ e $DA$, in modo che le circonferenze circoscritte ai triangoli $MBN$ e $PDQ$ siano tangenti tra loro all'esterno. Dimostrare che $MN + PQ \ge AC$.
 
-![[src_obm_1999_n3_f2__Q02.png]]
+![[src_obm_1999_n3_f2__q02.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_disuguaglianze|Disuguaglianze]]
@@ -96,7 +100,7 @@ level: OBM Nível 3
 
 > Let $ABCD$ be a square. Choose points $M$, $N$, $P$, $Q$ on $AB$, $BC$, $CD$, and $DA$, respectively, so that the circumscribed circles of triangles $MBN$ and $PDQ$ are tangent to each other externally. Prove that $MN + PQ \ge AC$.
 
-![[src_obm_1999_n3_f2__Q02.png]]
+![[src_obm_1999_n3_f2__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_disuguaglianze|Inequalities]]
 **Metodo:** [[method_disuguaglianze|Disuguaglianze]], [[method_trigonometria|Trigonometria]]

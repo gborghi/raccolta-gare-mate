@@ -5,6 +5,10 @@ competition: Regional Mathematical Olympiad 2025 — Non-KV
 family: rmo
 year: '2025'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2025 — Non-KV: 6 quesiti (RMO, India).
+  Argomenti principali: Algebra, Geometria piana, Aritmetica / Teoria dei
+  Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2025_nonkv"></div>
 

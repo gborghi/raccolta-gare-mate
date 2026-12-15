@@ -5,6 +5,10 @@ competition: Finale Nazionale Campionati Internazionali di Giochi Matematici 200
 family: bocconi
 year: '2008'
 level: Finale Nazionale Campionati Internazionali di Giochi Matematici
+description: >-
+  Finale Nazionale Campionati Internazionali di Giochi Matematici 2008: 18
+  quesiti (Italia). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_finalenaz_2008"></div>
 
@@ -19,7 +23,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > Luca ha disegnato per terra tre figure geometriche: una rettangolare, una triangolare e una ovale. Ha preso poi il suo sacchettino di biglie colorate e ne ha messe 33 nelle sue figure, come nel disegno. Quante biglie si possono contare che appartengono a due qualsiasi delle tre figure, ma non a tutte e tre?
 
-![[src_bocconi_finalenaz_2008__Q01.png]]
+![[src_bocconi_finalenaz_2008__q01.png]]
 
 **Topic:** [[topic_insiemi_funzioni|Insiemi e funzioni]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_inclusione_esclusione|Inclusione-esclusione]], [[method_conteggio|Conteggio]]
@@ -36,7 +40,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > Luca drew three geometric shapes on the ground: one rectangular, one triangular, and one oval. He then took his little bag of colored marbles and put 33 marbles into his shapes, as in the drawing. How many marbles can be counted that belong to any two of the three shapes but not to all three?
 
-![[src_bocconi_finalenaz_2008__Q01.png]]
+![[src_bocconi_finalenaz_2008__q01.png]]
 
 **Topic:** [[topic_insiemi_funzioni|Sets and functions]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_inclusione_esclusione|Inclusion–exclusion]], [[method_conteggio|Combinatorial counting]]
@@ -116,7 +120,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > Sara ha trovato nel solaio del nonno una piramide di legno regolare a base quadrata, riprodotta nella figura di sinistra : chissà a cosa sarà servita? Appassionata di bricolage, decide di "decapitare"tutti i vertici della piramide intervenendo ogni volta a una distanza dal vertice pari a $1/3$ della lunghezza degli spigoli originali (come nella figura di destra). Quanti spigoli avrà l'ex-piramide del nonno quando Sara sarà intervenuta su tutti i suoi vertici ?
 
-![[src_bocconi_finalenaz_2008__Q04.png]]
+![[src_bocconi_finalenaz_2008__q04.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -133,7 +137,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > In her grandfather's attic, Sara found a regular square-based wooden pyramid, shown in the figure on the left: I wonder what it was used for? Being fond of DIY, she decides to "decapitate" all the vertices of the pyramid, each time cutting at a distance from the vertex equal to $1/3$ of the length of the original edges (as in the figure on the right). How many edges will the former pyramid belonging to the grandfather have once Sara has acted on all its vertices?
 
-![[src_bocconi_finalenaz_2008__Q04.png]]
+![[src_bocconi_finalenaz_2008__q04.png]]
 
 **Topic:** [[topic_geometria_solida|Solid geometry]]
 **Metodo:** [[method_conteggio|Combinatorial counting]]
@@ -277,7 +281,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > In questa addizione per scrivere i tre addendi di tre cifre, si possono utilizzare le cifre da 1 a 9, prese ciascuna una sola volta (7 e 9 sono state già impiegate). In ogni colonna le cifre degli addendi sono sistemate, dall'alto verso il basso, dalla più piccola alla più grande. Completate l'addizione, scrivendo in particolare il primo addendo.
 
-![[src_bocconi_finalenaz_2008__Q09.png]]
+![[src_bocconi_finalenaz_2008__q09.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]]
@@ -294,7 +298,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > In this addition, to write the three three-digit addends, the digits from 1 to 9 can be used, each only once (7 and 9 have already been used). In each column, the digits of the addends are arranged from top to bottom, from smallest to largest. Complete the addition, writing in particular the first addend.
 
-![[src_bocconi_finalenaz_2008__Q09.png]]
+![[src_bocconi_finalenaz_2008__q09.png]]
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_logica|Logic, games, strategies]]
@@ -313,7 +317,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > Gli acini di un grappolo d'uva (rappresentati in figura, nel piano, da piccoli cerchi) possono essere di tre qualità : A, B o C. Quando tre cerchi si toccano a due a due, formano un piccolo triangolo (vedi i due esempi tratteggiati in figura). In ognuno di questi triangoli, le tre qualità di acini possono essere o identiche o tutte diverse. Completate la figura scrivendo in particolare (nell'ordine, da sinistra a destra) le lettere degli acini della riga superiore.
 
-![[src_bocconi_finalenaz_2008__Q10.png]]
+![[src_bocconi_finalenaz_2008__q10.png]]
 
 **Topic:** [[topic_logica|Logica]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_invarianti|Invarianti]]
@@ -330,7 +334,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > The grapes on a bunch of grapes (represented in the figure, in the plane, by small circles) can be of three qualities: A, B, or C. When three circles touch each other in pairs, they form a small triangle (see the two dashed examples in the figure). In each of these triangles, the three qualities of the grapes can either all be the same or all be different. Complete the figure by writing, in particular, the letters of the grapes in the top row (in order, from left to right).
 
-![[src_bocconi_finalenaz_2008__Q10.png]]
+![[src_bocconi_finalenaz_2008__q10.png]]
 
 
 **Topic:** [[topic_logica|Logic, games, strategies]], [[topic_combinatoria|Combinatorics]]
@@ -540,7 +544,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > Il disegno rappresenta uno schema di pavimentazione composto da sedici grandi quadrati. Ognuno dei quadrati grandi è a sua volta diviso in quattro quadratini colorati di bianco e di grigio. I quadrati grandi, orientati, sono tutti diversi. Nel disegno sono stati già inseriti cinque quadratini grigi. I quadratini a contatto in due quadrati grandi devono essere identici. Inoltre, l'ultima riga (in basso) deve essere identica alla prima (in alto) e la prima colonna di quadratini (a sinistra) deve essere identica all'ultima (a destra). Terminare la colorazione dello schema.
 
-![[src_bocconi_finalenaz_2008__Q17.png]]
+![[src_bocconi_finalenaz_2008__q17.png]]
 
 **Topic:** [[topic_logica|Logica]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_colorazione|Colorazione]]
@@ -556,7 +560,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > The drawing shows a paving pattern consisting of sixteen large squares. Each of the large squares is in turn divided into four small squares colored white and gray. The oriented large squares are all different. Five gray small squares have already been placed in the drawing. The small squares that touch each other in two large squares must be identical. Furthermore, the last row (at the bottom) must be identical to the first row (at the top), and the first column of small squares (on the left) must be identical to the last column (on the right). Complete the coloring of the pattern.
 
-![[src_bocconi_finalenaz_2008__Q17.png]]
+![[src_bocconi_finalenaz_2008__q17.png]]
 
 
 **Topic:** [[topic_logica|Logic, games, strategies]], [[topic_combinatoria|Combinatorics]]
@@ -575,7 +579,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > La rete della metropolitana di Math City conta nove stazioni (rappresentate dai punti disegnati sul piano). Su ognuno dei nove tratti rettilinei che collegano tre stazioni, il rapporto tra la distanza maggiore e quella minore è sempre lo stesso. L'area del triangolo equilatero più piccolo è di 1 Km$^2$. Qual è in Km$^2$ (arrotondata al Km$^2$ più vicino) l'area del triangolo equilatero più grande ? Si prenderà, se necessario, $1{,}414$ per $\sqrt{2}$ ; $1{,}732$ per $\sqrt{3}$ ; $2{,}236$ per $\sqrt{5}$ ; $2{,}646$ per $\sqrt{7}$.
 
-![[src_bocconi_finalenaz_2008__Q18.png]]
+![[src_bocconi_finalenaz_2008__q18.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_fattorizzazione|Fattorizzazione]]
@@ -592,7 +596,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > The subway network of Math City has nine stations (represented by the points drawn on the plane). On each of the nine straight segments connecting three stations, the ratio of the greatest distance to the smallest distance is always the same. The area of the smallest equilateral triangle is 1 Km$^2$. In Km$^2$ (rounded to the nearest Km$^2$), what is the area of the largest equilateral triangle? If necessary, $1{,}414$ will be taken for $\sqrt{2}$; $1{,}732$ for $\sqrt{3}$; $2{,}236$ for $\sqrt{5}$; $2{,}646$ for $\sqrt{7}$.
 
-![[src_bocconi_finalenaz_2008__Q18.png]]
+![[src_bocconi_finalenaz_2008__q18.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_aritmetica|Arithmetic / Number theory]]

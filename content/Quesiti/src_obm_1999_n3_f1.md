@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 1999 — Nível 3 — Fase 1
 family: obm
 year: '1999'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 1999 — Nível 3 — Fase 1: 25 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria
+  piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_1999_n3_f1"></div>
 
@@ -247,7 +251,7 @@ level: OBM Nível 3
 >
 > A) 80 \quad B) 84 \quad C) 86 \quad D) 88 \quad E) 91
 
-![[src_obm_1999_n3_f1__Q05.png]]
+![[src_obm_1999_n3_f1__q05.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
@@ -265,7 +269,7 @@ level: OBM Nível 3
 > 
 > A) 80 \quad B) 84 \quad C) 86 \quad D) 88 \quad E) 91
 
-![[src_obm_1999_n3_f1__Q05.png]]
+![[src_obm_1999_n3_f1__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]]
@@ -1204,7 +1208,7 @@ level: OBM Nível 3
 >
 > A) 55 m \quad B) 57 m \quad C) 59 m \quad D) 61 m \quad E) 63 m
 
-![[src_obm_1999_n3_f1__Q23.png]]
+![[src_obm_1999_n3_f1__q23.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_stima|Stima]]
@@ -1221,7 +1225,7 @@ level: OBM Nível 3
 > 
 > A) 55 m \quad B) 57 m \quad C) 59 m \quad D) 61 m \quad E) 63 m
 
-![[src_obm_1999_n3_f1__Q23.png]]
+![[src_obm_1999_n3_f1__q23.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_stima|Stima]]

@@ -5,6 +5,10 @@ competition: Finale Nazionale Campionati Internazionali di Giochi Matematici 201
 family: bocconi
 year: '2013'
 level: Finale Nazionale Campionati Internazionali di Giochi Matematici
+description: >-
+  Finale Nazionale Campionati Internazionali di Giochi Matematici 2013: 18
+  quesiti (Italia). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Logica, giochi, strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_finalenaz_2013"></div>
 
@@ -21,7 +25,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 > 
 > Quale risultato ottenete (tenendo presenti le condizioni)?
 
-![[src_bocconi_finalenaz_2013__Q01.png]]
+![[src_bocconi_finalenaz_2013__q01.png]]
 
 **Topic:** [[topic_logica|Logica]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -40,7 +44,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 >
 > What result do you obtain (taking the conditions into account)?
 
-![[src_bocconi_finalenaz_2013__Q01.png]]
+![[src_bocconi_finalenaz_2013__q01.png]]
 
 **Topic:** [[topic_logica|Logic, games, strategies]], [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -60,7 +64,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 > 
 > Quale numero leggerà Milena, leggendo le cifre riportate nelle facce opposte a quelle visibili a Carla?
 
-![[src_bocconi_finalenaz_2013__Q02.png]]
+![[src_bocconi_finalenaz_2013__q02.png]]
 
 **Topic:** [[topic_logica|Logica]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -79,7 +83,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 >
 > What number will Milena read when she reads the digits marked on the faces opposite those visible to Carla?
 
-![[src_bocconi_finalenaz_2013__Q02.png]]
+![[src_bocconi_finalenaz_2013__q02.png]]
 
 **Topic:** [[topic_logica|Logic, games, strategies]], [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -170,7 +174,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 > 
 > Quale numero Luca vede allo specchio? (Tenete presente che i fabbricanti di t-shirt non sono molto competenti in matematica e tra l'altro non sanno che un numero con più cifre non può cominciare con uno "0".)
 
-![[src_bocconi_finalenaz_2013__Q05.png]]
+![[src_bocconi_finalenaz_2013__q05.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_fattorizzazione|Fattorizzazione]]
@@ -189,7 +193,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 >
 > What number does Luca see in the mirror? (Keep in mind that T-shirt manufacturers aren't very good at mathematics and, moreover, don't know that a number with more than one digit can't start with a "0".)
 
-![[src_bocconi_finalenaz_2013__Q05.png]]
+![[src_bocconi_finalenaz_2013__q05.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_logica|Logic, games, strategies]]
 **Metodo:** [[method_casework|Case analysis]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]
@@ -245,7 +249,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 > 
 > Quale è la distanza tra due aeroporti vicini sapendo che Desiderio, quando è tornato in A per la prima volta, ha percorso 45.000 km?
 
-![[src_bocconi_finalenaz_2013__Q07.png]]
+![[src_bocconi_finalenaz_2013__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Simmetria]]
@@ -264,7 +268,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 >
 > What is the distance between two nearby airports, given that when Desiderio returned to A for the first time, he had traveled 45,000 km?
 
-![[src_bocconi_finalenaz_2013__Q07.png]]
+![[src_bocconi_finalenaz_2013__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_logica|Logic, games, strategies]]
 **Metodo:** [[method_casework|Case analysis]], [[method_simmetria|Using symmetry]]
@@ -282,7 +286,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > Amerigo vuole dividere il blocco che vediamo in figura nei suoi 21 cubetti (tutti uguali tra loro). Con quanti tagli ottiene il minimo, sapendo che tra un taglio e l'altro può riassemblare i pezzi ottenuti come vuole?
 
-![[src_bocconi_finalenaz_2013__Q08.png]]
+![[src_bocconi_finalenaz_2013__q08.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]]
@@ -299,7 +303,7 @@ level: Finale Nazionale Campionati Internazionali di Giochi Matematici
 
 > Amerigo wants to divide the block shown in the figure into its 21 little cubes (all of which are identical). With how many cuts will he achieve the minimum number of cuts, knowing that between one cut and the next he can reassemble the pieces obtained however he likes?
 
-![[src_bocconi_finalenaz_2013__Q08.png]]
+![[src_bocconi_finalenaz_2013__q08.png]]
 
 **Topic:** [[topic_geometria_solida|Solid geometry]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_estremalita|Extremal principle]], [[method_casework|Case analysis]]

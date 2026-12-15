@@ -5,6 +5,10 @@ competition: Kangourou 2006 - Ecolier (finale nazionale)
 family: kangourou
 year: '2006'
 level: kangourou
+description: >-
+  Kangourou 2006 - Ecolier (finale nazionale): 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2006_ecolier_finale"></div>
 
@@ -81,7 +85,7 @@ level: kangourou
 
 *Scritta PUZZLES vista riflessa dall'interno*
 
-![[src_kangourou_2006_ecolier_finale__probE3.png]]
+![[src_kangourou_2006_ecolier_finale__probe3.png]]
 
 > *(11 punti)* Sulla vetrina di una cartoleria campeggia la scritta (composta con lettere adesive)
 > 
@@ -102,7 +106,7 @@ level: kangourou
 
 *The word PUZZLES seen in reflection from the inside*
 
-![[src_kangourou_2006_ecolier_finale__probE3.png]]
+![[src_kangourou_2006_ecolier_finale__probe3.png]]
 
 > *(11 points)* On the window display of a stationery shop, the inscription (made with adhesive letters) stands out:
 >
@@ -189,7 +193,7 @@ level: kangourou
 
 *Minimo mattonelle per quadrato lato 7*
 
-![[src_kangourou_2006_ecolier_finale__probE6.png]]
+![[src_kangourou_2006_ecolier_finale__probe6.png]]
 
 > *(22 punti)* Hai a disposizione, nella quantità che desideri, mattonelle quadrate di tre misure diverse: i loro lati sono lunghi 1, 2 o 3 decimetri. Accostandole, senza sovrapporle e senza lasciare zone scoperte, puoi costruire un quadrato il cui lato misura 7 decimetri. Qual è il più piccolo numero di mattonelle che ti basta accostare e come vanno ripartite fra le diverse misure? Utilizza la quadrettatura per disegnare la figura che realizza la soluzione che hai trovato e spiega perché, secondo te, non basta un numero inferiore di mattonelle. (Puoi usare la quadrettatura anche per altri eventuali disegni che possano servire allo scopo.)
 
@@ -206,7 +210,7 @@ level: kangourou
 
 *Minimum number of tiles per square with side 7*
 
-![[src_kangourou_2006_ecolier_finale__probE6.png]]
+![[src_kangourou_2006_ecolier_finale__probe6.png]]
 
 > *(22 points)* You have at your disposal, in any quantity you wish, square tiles of three different sizes: their sides are 1, 2, or 3 decimetres long. By placing them side by side—without overlapping them and without leaving any areas uncovered—you can construct a square whose side measures 7 decimetres. What is the smallest number of tiles you need to place side by side, and how should they be distributed among the different sizes? Use the grid to draw the figure that represents the solution you have found, and explain why, in your opinion, a smaller number of tiles is not enough. (You may also use the grid for any other drawings that might be useful for this purpose.)
 

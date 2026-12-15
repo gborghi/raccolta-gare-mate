@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2021 — Yosen (Preliminary)
 family: jmo
 year: '2021'
 level: JMO Yosen
+description: >-
+  Japan Mathematical Olympiad 2021 — Yosen (Preliminary): 12 quesiti (JMO Yosen,
+  Giappone). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo31yq_yosen"></div>
 
@@ -53,7 +57,7 @@ level: JMO Yosen
 
 > There is a regular decagon (regular $10$-sided polygon) as shown in the figure below. If the total area of the decagon is $1$, find the area of the shaded region.
 
-![[src_jmo31yq_yosen__Q02.png]]
+![[src_jmo31yq_yosen__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -70,7 +74,7 @@ level: JMO Yosen
 
 > C'è un decagono regolare (poligono regolare di $10$ lati), come in figura. Se l'area totale del decagono è $1$, trovare l'area della regione ombreggiata.
 
-![[src_jmo31yq_yosen__Q02.png]]
+![[src_jmo31yq_yosen__q02.png]]
 
 **Argomento:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Sfruttamento della simmetria]]
@@ -89,7 +93,7 @@ level: JMO Yosen
 
 > Let $ABC$ be an isosceles triangle with $AB=AC$, and let $P$ be a point inside it. Let $D$, $E$, $F$ be the feet of the perpendiculars dropped from $P$ to the sides $BC$, $CA$, $AB$ respectively. Suppose $BD=9$, $CD=5$, $PE=2$, $PF=5$. Find the length of side $AB$. Here $XY$ denotes the length of segment $XY$.
 
-![[src_jmo31yq_yosen__Q03.png]]
+![[src_jmo31yq_yosen__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -106,7 +110,7 @@ level: JMO Yosen
 
 > Sia $ABC$ un triangolo isoscele con $AB=AC$, e sia $P$ un punto al suo interno. Siano $D$, $E$, $F$ i piedi delle perpendicolari abbassate da $P$ rispettivamente sui lati $BC$, $CA$, $AB$. Si supponga $BD=9$, $CD=5$, $PE=2$, $PF=5$. Trovare la lunghezza del lato $AB$. Qui $XY$ indica la lunghezza del segmento $XY$.
 
-![[src_jmo31yq_yosen__Q03.png]]
+![[src_jmo31yq_yosen__q03.png]]
 
 **Argomento:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]], [[method_trigonometria|Tecniche trigonometriche]]
@@ -159,7 +163,7 @@ level: JMO Yosen
 
 > As shown in the figure below, there are $4$ kinds of blocks, each formed from $4$ unit cubes of edge length $1$. How many ways are there to place $4$ such blocks into a $2\times 2\times 4$ rectangular box so that nothing protrudes? Blocks of the same kind may be used several times, and blocks may be inserted after rotation. Placements that coincide under a rotation of the entire box are counted as distinct.
 
-![[src_jmo31yq_yosen__Q05.png]]
+![[src_jmo31yq_yosen__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -176,7 +180,7 @@ level: JMO Yosen
 
 > Come in figura, ci sono $4$ tipi di blocchi, ciascuno formato da $4$ cubetti unitari di spigolo $1$. In quanti modi si possono mettere $4$ tali blocchi in una scatola rettangolare $2\times 2\times 4$ senza che nulla sporga? Blocchi dello stesso tipo si possono usare più volte, e i blocchi si possono inserire dopo una rotazione. Disposizioni che coincidono per una rotazione dell'intera scatola si contano come distinte.
 
-![[src_jmo31yq_yosen__Q05.png]]
+![[src_jmo31yq_yosen__q05.png]]
 
 **Argomento:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_conteggio|Conteggio combinatorio]]
@@ -400,7 +404,7 @@ level: JMO Yosen
 > (d) Remove a coin from $X$ and place one coin on each of the cell $1$ left and $1$ below $X$ and the cell $1$ right and $1$ below $X$; however, if only one of these two cells exists, place a coin only on that one cell.
 > If one tries to place a coin on a cell that already has a coin, no coin is placed there. After performing such operations any number of times, find the maximum possible number of coins that can be on the cells.
 
-![[src_jmo31yq_yosen__Q12.png]]
+![[src_jmo31yq_yosen__q12.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_invarianti|Invarianti]], [[method_estremalita|Estremalità]], [[method_casework|Casework]]
@@ -422,7 +426,7 @@ level: JMO Yosen
 > (d) si toglie una moneta da $X$ e se ne pone una sulla casella $1$ a sinistra e $1$ sotto $X$ e sulla casella $1$ a destra e $1$ sotto $X$; però, se esiste solo una di queste due caselle, si pone una moneta solo su quella.
 > Se si tenta di porre una moneta su una casella che ne ha già una, lì non si pone alcuna moneta. Dopo aver eseguito tali operazioni un numero qualunque di volte, trovare il massimo numero possibile di monete che possono stare sulle caselle.
 
-![[src_jmo31yq_yosen__Q12.png]]
+![[src_jmo31yq_yosen__q12.png]]
 
 **Argomento:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_invarianti|Invarianti / monovarianti]], [[method_estremalita|Principio di estremalità]], [[method_casework|Analisi per casi]]

@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2004 — Nível 3 — Fase 3
 family: obm
 year: '2004'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2004 — Nível 3 — Fase 3: 6 quesiti (OBM
+  Nível 3). Argomenti principali: Algebra, Equazioni funzionali / successioni,
+  Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2004_n3_f3"></div>
 
@@ -80,7 +84,7 @@ level: OBM Nível 3
 >
 > Presentiamo una tale suddivisione per $n = 7$: si osservi che in ciascuno dei sei vertici concorrono esattamente quattro segmenti.
 
-![[src_obm_2004_n3_f3__Q02.png]]
+![[src_obm_2004_n3_f3__q02.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
@@ -98,7 +102,7 @@ level: OBM Nível 3
 > 
 > We show such a division for $n = 7$: observe that in each of the six vertices exactly four segments are incident.
 
-![[src_obm_2004_n3_f3__Q02.png]]
+![[src_obm_2004_n3_f3__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_induzione|Induzione]], [[method_grafi|Graph theory]], [[method_doppio_conteggio|Double counting]]

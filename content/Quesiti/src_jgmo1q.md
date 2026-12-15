@@ -5,6 +5,9 @@ competition: Japan EGMO Selection / Girls MO 2026
 family: jegmo
 year: '2026'
 level: JEGMO
+description: >-
+  Japan EGMO Selection / Girls MO 2026: 5 quesiti (JEGMO, Giappone). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jgmo1q"></div>
 

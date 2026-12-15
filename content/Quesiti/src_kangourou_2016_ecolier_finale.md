@@ -5,6 +5,10 @@ competition: Kangourou 2016 Écolier (finale Cervia)
 family: kangourou
 year: '2016'
 level: kangourou
+description: >-
+  Kangourou 2016 Écolier (finale Cervia): 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Logica, giochi,
+  strategie, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2016_ecolier_finale"></div>
 
@@ -81,7 +85,7 @@ level: kangourou
 
 *Ultime cifre possibili se somma e prodotto coincidono*
 
-![[src_kangourou_2016_ecolier_finale__probE3.png]]
+![[src_kangourou_2016_ecolier_finale__probe3.png]]
 
 > Due numeri interi sono tali che il loro prodotto e la loro somma hanno la stessa ultima cifra (cioè quella delle unità). Tra le dieci cifre, quali possono essere l'ultima cifra della somma?
 
@@ -98,7 +102,7 @@ level: kangourou
 
 *Last possible digits if the sum and the product coincide*
 
-![[src_kangourou_2016_ecolier_finale__probE3.png]]
+![[src_kangourou_2016_ecolier_finale__probe3.png]]
 
 > Two integers are such that their product and their sum have the same final digit (that is, the units digit). Among the ten digits, which digits can be the final digit of the sum?
 

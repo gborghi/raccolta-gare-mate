@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2025 — Nível 1 — Fase x
 family: obm
 year: '2025'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2025 — Nível 1 — Fase x: 5 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2025_n1_fx"></div>
 
@@ -102,7 +106,7 @@ level: OBM Nível 1
 >
 > (b) La figura sottostante mostra un ottagono regolare $ABCDEFGH$ di lato $2$ cm. Ciascun angolo interno di un ottagono regolare misura $135^\circ$. All'interno dell'ottagono, sui lati $AB$ e $EF$, rispettivamente, sono stati costruiti i quadrati $ABIJ$ e $EFKL$. Qual è l'area del quadrilatero $IJKL$?
 
-![[src_obm_2025_n1_fx__Q02.png]]
+![[src_obm_2025_n1_fx__q02.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -122,7 +126,7 @@ level: OBM Nível 1
 > 
 > (b) The figure below shows a regular octagon $ABCDEFGH$ of side $2$ cm. Each of the interior angles of a regular octagon measures $135^\circ$. In the interior of the octagon, the squares $ABIJ$ and $EFKL$ were built over the sides $AB$ and $EF$, respectively. What is the area of the quadrilateral $IJKL$?
 
-![[src_obm_2025_n1_fx__Q02.png]]
+![[src_obm_2025_n1_fx__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Using symmetry]]
@@ -313,7 +317,7 @@ level: OBM Nível 1
 >
 > (b) Qual è il numero di $2\times 2025$ carte di questo gioco?
 
-![[src_obm_2025_n1_fx__Q05.png]]
+![[src_obm_2025_n1_fx__q05.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -342,7 +346,7 @@ level: OBM Nível 1
 > 
 > (b) What is the number of $2\times 2025$ cards of this game?
 
-![[src_obm_2025_n1_fx__Q05.png]]
+![[src_obm_2025_n1_fx__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_ricorsione|Ricorsione]], [[method_casework|Casework]]

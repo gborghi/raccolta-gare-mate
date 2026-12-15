@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2012 — Nível 2 — Fase 3
 family: obm
 year: '2012'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2012 — Nível 2 — Fase 3: 6 quesiti (OBM
+  Nível 2). Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2012_n2_f3"></div>
 
@@ -180,7 +184,7 @@ level: OBM Nível 2
 
 > La figura sottostante mostra un pentagono regolare $ABCDE$ inscritto in un triangolo equilatero $MNP$. Determinare la misura dell'angolo $CMD$.
 
-![[src_obm_2012_n2_f3__Q04.png]]
+![[src_obm_2012_n2_f3__q04.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
@@ -196,7 +200,7 @@ level: OBM Nível 2
 
 > The figure below shows a regular pentagon $ABCDE$ inscribed in an equilateral triangle $MNP$. Determine the measure of angle $CMD$.
 
-![[src_obm_2012_n2_f3__Q04.png]]
+![[src_obm_2012_n2_f3__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_casework|Casework]], [[method_trigonometria|Trigonometric techniques]]
@@ -282,7 +286,7 @@ level: OBM Nível 2
 >
 > *Nota:* Esempio di marcatura con $d = 3$, utilizzandolo una volta in verticale e una volta in orizzontale.
 
-![[src_obm_2012_n2_f3__Q06.png]]
+![[src_obm_2012_n2_f3__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_colorazione|Colorazione]], [[method_invarianti|Invarianti]]
@@ -302,7 +306,7 @@ level: OBM Nível 2
 > 
 > *Note:* Example of marking with $d = 3$, using it once vertically and once horizontally.
 
-![[src_obm_2012_n2_f3__Q06.png]]
+![[src_obm_2012_n2_f3__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_colorazione|Colorazione]], [[method_invarianti|Invarianti]]

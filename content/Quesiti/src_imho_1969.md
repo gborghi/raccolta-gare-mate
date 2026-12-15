@@ -5,6 +5,9 @@ competition: IMO 1969 (XI International Mathematical Olympiad)
 family: imo
 year: '1969'
 level: IMO
+description: >-
+  IMO 1969 (XI International Mathematical Olympiad): 5 quesiti (Italia).
+  Argomenti principali: Algebra, Disuguaglianze, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1969"></div>
 

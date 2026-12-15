@@ -5,6 +5,10 @@ competition: Giochi di Archimede 2020/2021 - Gara di riserva Triennio (TT01)
 family: archimede
 year: '2020'
 level: triennio
+description: >-
+  Giochi di Archimede 2020/2021 - Gara di riserva Triennio (TT01): 12 quesiti
+  (triennio, Italia). Argomenti principali: Combinatoria, Geometria piana,
+  Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2020_riserva_triennio"></div>
 

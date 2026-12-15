@@ -5,6 +5,9 @@ competition: XXIII Olimpiade Italiana Cesenatico 2007
 family: archimede
 year: '2007'
 level: nazionale
+description: >-
+  XXIII Olimpiade Italiana Cesenatico 2007: 6 quesiti (nazionale). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2007"></div>
 

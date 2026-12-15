@@ -4,6 +4,9 @@ tipo: skill
 concept_id: skill_riconoscimento_pattern
 tags:
   - graph/skill
+description: >-
+  Abilità: Riconoscimento di pattern. 601 quesiti che richiedono questa abilità.
+  Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/skill_riconoscimento_pattern.webp" alt="" loading="lazy">
 

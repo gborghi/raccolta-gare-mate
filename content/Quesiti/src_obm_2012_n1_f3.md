@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2012 — Nível 1 — Fase 3
 family: obm
 year: '2012'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2012 — Nível 1 — Fase 3: 5 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2012_n1_f3"></div>
 
@@ -232,7 +236,7 @@ level: OBM Nível 1
 >
 > b) Qual è l'area superficiale totale del quarto blocco rettangolare?
 
-![[src_obm_2012_n1_f3__Q04.png]]
+![[src_obm_2012_n1_f3__q04.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -254,7 +258,7 @@ level: OBM Nível 1
 > 
 > b) What is the total surface area of the fourth rectangular block?
 
-![[src_obm_2012_n1_f3__Q04.png]]
+![[src_obm_2012_n1_f3__q04.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]

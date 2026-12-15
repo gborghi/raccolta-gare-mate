@@ -5,6 +5,10 @@ competition: Kangourou Squadre 2023 Junior Finale 1
 family: kangourou
 year: '2023'
 level: squadre
+description: >-
+  Kangourou Squadre 2023 Junior Finale 1: 15 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2023_junior_squadre"></div>
 

@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2003 — Nível 1 — Fase 3
 family: obm
 year: '2003'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2003 — Nível 1 — Fase 3: 5 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2003_n1_f3"></div>
 
@@ -211,7 +215,7 @@ level: OBM Nível 1
 >
 > b) Nella figura seguente il parallelogramma ha lati di misura $12$ cm e $4$ cm e area $40$ cm$^2$. Siano $P$, $Q$, $R$ e $S$ i centri dei quadrati costruiti esternamente sui quattro lati di questo parallelogramma. Sapendo che il quadrilatero $PQRS$ è un quadrato, calcolarne l'area.
 
-![[src_obm_2003_n1_f3__Q04.png]]
+![[src_obm_2003_n1_f3__q04.png]]
 
 **Argomento:** [[topic_geometria_piana|Geometria piana]]
 
@@ -233,7 +237,7 @@ level: OBM Nível 1
 > 
 > b) In the following figure, the parallelogram has sides of measure $12$ cm and $4$ cm and area $40$ cm$^2$. Let $P$, $Q$, $R$ and $S$ be the centers of the squares constructed externally on the four sides of this parallelogram. Knowing that the quadrilateral $PQRS$ is a square, calculate its area.
 
-![[src_obm_2003_n1_f3__Q04.png]]
+![[src_obm_2003_n1_f3__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]

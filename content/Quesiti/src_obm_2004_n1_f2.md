@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2004 — Nível 1 — Fase 2
 family: obm
 year: '2004'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2004 — Nível 1 — Fase 2: 9 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Equazioni funzionali / successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2004_n1_f2"></div>
 
@@ -222,7 +226,7 @@ level: OBM Nível 1
 
 > Utilizzando la parte evidenziata di un foglio di carta rettangolare come sviluppo, si può assemblare un cubo. Se l'area del foglio è $300\,\text{cm}^2$, qual è il volume di questo cubo, in $\text{cm}^3$?
 
-![[src_obm_2004_n1_f2__Q05.png]]
+![[src_obm_2004_n1_f2__q05.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_modellizzazione|Modellizzazione]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -237,7 +241,7 @@ level: OBM Nível 1
 
 > Using the highlighted part of a rectangular sheet of paper as a net, one can assemble a cube. If the area of the sheet is $300\,\text{cm}^2$, what is the volume of this cube, in $\text{cm}^3$?
 
-![[src_obm_2004_n1_f2__Q05.png]]
+![[src_obm_2004_n1_f2__q05.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_modellizzazione|Modellizzazione]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -270,7 +274,7 @@ level: OBM Nível 1
 
 > Nella tabella sottostante, scrivi i numeri da 1 a 9 in ciascuna colonna in modo che la somma dei numeri scritti nelle 9 righe sia la stessa, pari a $Y$. $X$ è la somma dei numeri in ciascuna colonna. Trovare $X + Y$.
 
-![[src_obm_2004_n1_f2__Q06.png]]
+![[src_obm_2004_n1_f2__q06.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_doppio_conteggio|Doppio conteggio]]
@@ -286,7 +290,7 @@ level: OBM Nível 1
 
 > In the table below, write the numbers from 1 to 9 in each column so that the sum of the numbers written in the 9 rows is the same, equal to $Y$. $X$ is the sum of the numbers in each column. Find $X + Y$.
 
-![[src_obm_2004_n1_f2__Q06.png]]
+![[src_obm_2004_n1_f2__q06.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_doppio_conteggio|Doppio conteggio]]
@@ -384,7 +388,7 @@ level: OBM Nível 1
 >
 > (b) Colorando altri quadratini, possiamo aumentare l'area di questa figura senza modificarne il perimetro. Qual è l'area massima che possiamo ottenere?
 
-![[src_obm_2004_n1_f2__Q08.png]]
+![[src_obm_2004_n1_f2__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]]
@@ -404,7 +408,7 @@ level: OBM Nível 1
 > 
 > (b) By coloring other squares, we can increase the area of this figure without changing its perimeter. What is the maximum area we can achieve?
 
-![[src_obm_2004_n1_f2__Q08.png]]
+![[src_obm_2004_n1_f2__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]]

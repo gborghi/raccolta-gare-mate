@@ -5,6 +5,10 @@ competition: Kangourou 2020 Gara marzo Benjamin
 family: kangourou
 year: '2020'
 level: kangourou
+description: >-
+  Kangourou 2020 Gara marzo Benjamin: 30 quesiti (kangourou, Italia). Argomenti
+  principali: Logica, giochi, strategie, Aritmetica / Teoria dei Numeri,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2020_benjamin_marzo"></div>
 

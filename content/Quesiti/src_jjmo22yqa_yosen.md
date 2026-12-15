@@ -5,6 +5,10 @@ competition: Japan Junior Mathematical Olympiad 2024 — Yosen (Preliminary)
 family: jjmo
 year: '2024'
 level: JJMO Yosen
+description: >-
+  Japan Junior Mathematical Olympiad 2024 — Yosen (Preliminary): 12 quesiti
+  (JJMO Yosen, Giappone). Argomenti principali: Combinatoria, Aritmetica /
+  Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo22yqa_yosen"></div>
 
@@ -51,7 +55,7 @@ level: JJMO Yosen
 
 > As shown in the figure below, there are two circles $\Gamma_1$ and $\Gamma_2$ with center $O$. Let $A$ and $B$ be two distinct points on $\Gamma_1$. The segment $AB$ meets $\Gamma_2$ at two distinct points; let $C$ be the one closer to $B$. There is also a point $D$ on $\Gamma_2$ such that the line $AD$ is tangent to $\Gamma_2$. Given that $AC = 9$ and $AD = 6$, find the length $BC$. (Here $XY$ denotes the length of segment $XY$.)
 
-![[src_jjmo22yqa_yosen__Q02.png]]
+![[src_jjmo22yqa_yosen__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -68,7 +72,7 @@ level: JJMO Yosen
 
 > Come mostrato nella figura sottostante, ci sono due cerchi $\Gamma_1$ e $\Gamma_2$ con centro $O$. Siano $A$ e $B$ due punti distinti su $\Gamma_1$. Il segmento $AB$ incontra $\Gamma_2$ in due punti distinti; sia $C$ quello più vicino a $B$. C'è anche un punto $D$ su $\Gamma_2$ tale che la retta $AD$ è tangente a $\Gamma_2$. Dati $AC = 9$ e $AD = 6$, determina la lunghezza $BC$. (Qui $XY$ denota la lunghezza del segmento $XY$.)
 
-![[src_jjmo22yqa_yosen__Q02.png]]
+![[src_jjmo22yqa_yosen__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -308,7 +312,7 @@ level: JJMO Yosen
 > 
 > (Here cells $0$ and $2025$ represent cells $2024$ and $1$, respectively.)
 
-![[src_jjmo22yqa_yosen__Q09.png]]
+![[src_jjmo22yqa_yosen__q09.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_grafi|Grafi]], [[method_conteggio|Conteggio]], [[method_colorazione|Colouring / parity]]
@@ -334,7 +338,7 @@ level: JJMO Yosen
 >
 > (Qui le celle $0$ e $2025$ rappresentano rispettivamente le celle $2024$ e $1$.)
 
-![[src_jjmo22yqa_yosen__Q09.png]]
+![[src_jjmo22yqa_yosen__q09.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]

@@ -5,6 +5,9 @@ competition: Gara a Squadre 2012
 family: bocconi
 year: '2012'
 level: Gara a Squadre
+description: >-
+  Gara a Squadre 2012: 20 quesiti (Italia). Argomenti principali: Aritmetica /
+  Teoria dei Numeri, Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_squadre_2012"></div>
 
@@ -56,7 +59,7 @@ level: Gara a Squadre
 > 
 > **Nei dodici cerchi "liberi" della figura, scrivete tutti i numeri naturali da 1 a 12.** Le somme dei numeri appartenenti ai dodici segmenti congiungenti tre cerchi devono essere sempre uguali.
 
-![[src_bocconi_squadre_2012__Q02.png]]
+![[src_bocconi_squadre_2012__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Simmetria]], [[method_doppio_conteggio|Doppio conteggio]]
@@ -75,7 +78,7 @@ level: Gara a Squadre
 >
 > **In the twelve "free" circles in the figure, write all the natural numbers from 1 to 12.** The sums of the numbers on the twelve segments connecting three circles must always be equal.
 
-![[src_bocconi_squadre_2012__Q02.png]]
+![[src_bocconi_squadre_2012__q02.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_aritmetica|Arithmetic / Number theory]]
@@ -129,7 +132,7 @@ level: Gara a Squadre
 > 
 > **Quanto vale la misura del segmento FG?**
 
-![[src_bocconi_squadre_2012__Q04.png]]
+![[src_bocconi_squadre_2012__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -148,7 +151,7 @@ level: Gara a Squadre
 >
 > **What is the length of segment FG?**
 
-![[src_bocconi_squadre_2012__Q04.png]]
+![[src_bocconi_squadre_2012__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_coordinate|Coordinate method]]
@@ -312,7 +315,7 @@ level: Gara a Squadre
 > 
 > Colonne (somme): $10, 11, 12, 13, 14, 15$. Elementi già inseriti: in riga $25$ col $1$: $2$; in riga $21$ col $3$: $3$; in riga $25$ col $6$: $6$; in riga $39$ col $6$: apparentemente $6$.
 
-![[src_bocconi_squadre_2012__Q09.png]]
+![[src_bocconi_squadre_2012__q09.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -337,7 +340,7 @@ level: Gara a Squadre
 >
 > Columns (sums): $10, 11, 12, 13, 14, 15$. Elements already entered: in row $25$ with $1$: $2$; in row $21$ with $3$: $3$; in row $25$ with $6$: $6$; in row $39$ with $6$: apparently $6$.
 
-![[src_bocconi_squadre_2012__Q09.png]]
+![[src_bocconi_squadre_2012__q09.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_casework|Case analysis]], [[method_conteggio|Combinatorial counting]]
@@ -539,7 +542,7 @@ level: Gara a Squadre
 > 
 > **Quale numero figurerà nell'intersezione tra la 1001.esima riga e la 2002.esima colonna?**
 
-![[src_bocconi_squadre_2012__Q15.png]]
+![[src_bocconi_squadre_2012__q15.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_ricorsione|Ricorsione]]
@@ -569,7 +572,7 @@ level: Gara a Squadre
 >
 > **Which number will appear at the intersection of the 1001st row and the 2002nd column?**
 
-![[src_bocconi_squadre_2012__Q15.png]]
+![[src_bocconi_squadre_2012__q15.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_ricorsione|Recursion]]

@@ -5,6 +5,10 @@ competition: Kangourou 2006 Ecolier (marzo)
 family: kangourou
 year: '2006'
 level: kangourou
+description: >-
+  Kangourou 2006 Ecolier (marzo): 24 quesiti (kangourou, Italia). Argomenti
+  principali: Combinatoria, Logica, giochi, strategie, Aritmetica / Teoria dei
+  Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2006_ecolier_marzo"></div>
 

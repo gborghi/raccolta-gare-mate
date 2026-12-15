@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2006 — Nível 3 — Fase 2
 family: obm
 year: '2006'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2006 — Nível 3 — Fase 2: 9 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2006_n3_f2"></div>
 
@@ -80,7 +84,7 @@ level: OBM Nível 3
 >
 > (Il diagramma mostra i punti $H$, $I$ nella figura; $\alpha$ è l'angolo in $F$ nel triangolo $EFG$, e $H$, $I$ sono gli incroci con i lati del pentagono.)
 
-![[src_obm_2006_n3_f2__Q02.png]]
+![[src_obm_2006_n3_f2__q02.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
@@ -98,7 +102,7 @@ level: OBM Nível 3
 > 
 > (The diagram shows points $H$, $I$ on the figure; $\alpha$ is the angle at $F$ in triangle $EFG$, and $H$, $I$ are intersections with the pentagon sides.)
 
-![[src_obm_2006_n3_f2__Q02.png]]
+![[src_obm_2006_n3_f2__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]

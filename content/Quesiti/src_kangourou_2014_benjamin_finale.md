@@ -5,6 +5,9 @@ competition: Kangourou 2014 finale Benjamin
 family: kangourou
 year: '2014'
 level: kangourou
+description: >-
+  Kangourou 2014 finale Benjamin: 6 quesiti (kangourou, Italia). Argomenti
+  principali: Combinatoria, Aritmetica / Teoria dei Numeri, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2014_benjamin_finale"></div>
 

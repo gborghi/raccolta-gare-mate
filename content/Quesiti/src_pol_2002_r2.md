@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 2002 — Round 2
 family: pol
 year: '2002'
 level: Olimpiade Polacca Round 2
+description: >-
+  Olimpiade Matematica Polacca 2002 — Round 2: 6 quesiti (Olimpiade Polacca
+  Round 2, Polonia). Argomenti principali: Geometria piana, Algebra, Aritmetica
+  / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_2002_r2"></div>
 

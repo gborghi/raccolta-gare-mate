@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2026 — Nível Universitário
 family: obm
 year: '2026'
 level: OBM Nível Universitário
+description: >-
+  Olimpíada Brasileira de Matemática 2026 — Nível Universitário — Fase x: 6
+  quesiti (OBM Nível Universitário). Argomenti principali: Aritmetica / Teoria
+  dei Numeri, Equazioni funzionali / successioni, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2026_nu_fx"></div>
 
@@ -230,7 +234,7 @@ level: OBM Nível Universitário
 
 *Raggio di luce che entra in un triangolo equilatero in un vertice, n riflessioni, esce in un vertice; numero di percorsi per n = 2026, 2027.*
 
-![[src_obm_2026_nu_fx__Q04.png]]
+![[src_obm_2026_nu_fx__q04.png]]
 
 > Si consideri un triangolo equilatero $ABC$.
 >
@@ -254,7 +258,7 @@ level: OBM Nível Universitário
 
 *Light ray entering an equilateral triangle at a vertex, n reflections, exiting at a vertex; number of paths for n = 2026, 2027.*
 
-![[src_obm_2026_nu_fx__Q04.png]]
+![[src_obm_2026_nu_fx__q04.png]]
 
 > Consider an equilateral triangle $ABC$.
 >

@@ -4,6 +4,9 @@ tipo: method
 concept_id: method_ricorsione
 tags:
   - graph/method
+description: >-
+  Metodo: Ricorsione. 242 quesiti risolti con questo metodo. Raccolta Gare di
+  Matematica.
 ---
 <img class="section-decor" src="../static/decor/method_ricorsione.webp" alt="" loading="lazy">
 

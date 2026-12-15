@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2024 — Nível 1 — Fase x
 family: obm
 year: '2024'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2024 — Nível 1 — Fase x: 5 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2024_n1_fx"></div>
 
@@ -114,7 +118,7 @@ level: OBM Nível 1
 >
 > b) Quante configurazioni complete distinte esistono su una scacchiera $3 \times 3$ utilizzando esattamente una torre e due cavalli? Le configurazioni che si ottengono l'una dall'altra mediante rotazioni o riflessioni sono considerate diverse. Ad esempio, le quattro configurazioni mostrate di seguito sono tutte considerate distinte.
 
-![[src_obm_2024_n1_fx__Q02.png]]
+![[src_obm_2024_n1_fx__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -142,7 +146,7 @@ level: OBM Nível 1
 > 
 > b) How many different complete configurations exist on a $3 \times 3$ board using exactly one rook and two knights? Configurations obtained from each other by rotations or reflections are considered different. For example, the four configurations shown below are all considered distinct.
 
-![[src_obm_2024_n1_fx__Q02.png]]
+![[src_obm_2024_n1_fx__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -191,7 +195,7 @@ level: OBM Nível 1
 >
 > \emph{In questo problema, potresti voler utilizzare il teorema di Pitagora: in un triangolo rettangolo con i cateti $a$ e $b$ e l'ipotenusa $c$ (il lato opposto all'angolo $90^\circ$), vale la relazione $a^2 + b^2 = c^2$.}
 
-![[src_obm_2024_n1_fx__Q03.png]]
+![[src_obm_2024_n1_fx__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_casework|Casework]]
@@ -215,7 +219,7 @@ level: OBM Nível 1
 > 
 > \emph{In this problem, you may wish to use the Pythagorean Theorem: in a right triangle with legs $a$ and $b$ and hypotenuse $c$ (the side opposite the $90^\circ$ angle), the relation $a^2 + b^2 = c^2$ holds.}
 
-![[src_obm_2024_n1_fx__Q03.png]]
+![[src_obm_2024_n1_fx__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_casework|Casework]]

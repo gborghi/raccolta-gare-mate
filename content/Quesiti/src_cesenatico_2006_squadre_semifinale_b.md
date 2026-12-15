@@ -5,6 +5,10 @@ competition: Gara a Squadre Cesenatico 2006 - Semifinale B
 family: archimede
 year: '2006'
 level: squadre
+description: >-
+  Gara a Squadre Cesenatico 2006 - Semifinale B: 15 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2006_squadre_semifinale_b"></div>
 

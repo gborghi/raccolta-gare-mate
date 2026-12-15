@@ -5,6 +5,9 @@ competition: Kangourou 2020 Student - finale settembre
 family: kangourou
 year: '2020'
 level: kangourou
+description: >-
+  Kangourou 2020 Student - finale settembre: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2020_student_settembre"></div>
 

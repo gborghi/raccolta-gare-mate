@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2007 — Nível 3 — Fase 1
 family: obm
 year: '2007'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2007 — Nível 3 — Fase 1: 25 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2007_n3_f1"></div>
 
@@ -38,7 +42,7 @@ level: OBM Nível 3
 >
 > (A) $270$ \quad (B) $300$ \quad (C) $330$ \quad (D) $360$ \quad (E) $390$
 
-![[src_obm_2007_n3_f1__Q01.png]]
+![[src_obm_2007_n3_f1__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -56,7 +60,7 @@ level: OBM Nível 3
 > 
 > (A) $270$ \quad (B) $300$ \quad (C) $330$ \quad (D) $360$ \quad (E) $390$
 
-![[src_obm_2007_n3_f1__Q01.png]]
+![[src_obm_2007_n3_f1__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -201,7 +205,7 @@ level: OBM Nível 3
 >
 > (A) Ovest \quad (B) Est \quad (C) Nord \quad (D) Sud \quad (E) Su
 
-![[src_obm_2007_n3_f1__Q04.png]]
+![[src_obm_2007_n3_f1__q04.png]]
 
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_logica|Logica]]
@@ -219,7 +223,7 @@ level: OBM Nível 3
 > 
 > (A) West \quad (B) East \quad (C) North \quad (D) South \quad (E) Up
 
-![[src_obm_2007_n3_f1__Q04.png]]
+![[src_obm_2007_n3_f1__q04.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_invarianti|Invarianti]]
@@ -476,7 +480,7 @@ level: OBM Nível 3
 >
 > (A) $1$ \quad (B) $\dfrac{\sqrt{3}}{2}$ \quad (C) $\dfrac{\pi}{\sqrt{3}}$ \quad (D) $\dfrac{2}{\pi}$ \quad (E) $\dfrac{\pi}{2}$
 
-![[src_obm_2007_n3_f1__Q09.png]]
+![[src_obm_2007_n3_f1__q09.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
@@ -494,7 +498,7 @@ level: OBM Nível 3
 > 
 > (A) $1$ \quad (B) $\dfrac{\sqrt{3}}{2}$ \quad (C) $\dfrac{\pi}{\sqrt{3}}$ \quad (D) $\dfrac{2}{\pi}$ \quad (E) $\dfrac{\pi}{2}$
 
-![[src_obm_2007_n3_f1__Q09.png]]
+![[src_obm_2007_n3_f1__q09.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -1288,7 +1292,7 @@ level: OBM Nível 3
 >
 > (A) $1$ \quad (B) $\dfrac{6}{7}$ \quad (C) $\dfrac{3}{4}$ \quad (D) $\dfrac{2}{3}$ \quad (E) $\dfrac{3}{5}$
 
-![[src_obm_2007_n3_f1__Q23.png]]
+![[src_obm_2007_n3_f1__q23.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_coordinate|Coordinate]]
@@ -1308,7 +1312,7 @@ level: OBM Nível 3
 > 
 > (A) $1$ \quad (B) $\dfrac{6}{7}$ \quad (C) $\dfrac{3}{4}$ \quad (D) $\dfrac{2}{3}$ \quad (E) $\dfrac{3}{5}$
 
-![[src_obm_2007_n3_f1__Q23.png]]
+![[src_obm_2007_n3_f1__q23.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_coordinate|Coordinate]]

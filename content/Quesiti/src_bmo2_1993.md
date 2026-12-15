@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 1993 — Round 2
 family: bmo
 year: '1993'
 level: BMO Round 2
+description: >-
+  British Mathematical Olympiad 1993 — Round 2: 4 quesiti (BMO Round 2, Regno
+  Unito). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo2_1993"></div>
 
@@ -21,7 +25,7 @@ level: BMO Round 2
 > 
 > Find the smallest possible value of $a + b + c$ for which such an angle unit can be chosen, and mark the corresponding values of the angles $a, \ldots, k$ in the diagram.
 
-![[src_bmo2_1993__Q01.png]]
+![[src_bmo2_1993__q01.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]
@@ -35,7 +39,7 @@ level: BMO Round 2
 
 *Il minimo di $a + b + c$ per un'unità d'angolo con tutti gli angoli distinti*
 
-![[src_bmo2_1993__Q01.png]]
+![[src_bmo2_1993__q01.png]]
 
 > Di solito gli angoli si misurano in gradi, ma si può usare qualunque altra unità. Per esempio, se si dice che $30^\circ$ è una nuova unità, allora gli angoli di un triangolo $30^\circ$, $60^\circ$, $90^\circ$ sarebbero uguali rispettivamente a $1$, $2$, $3$ nuove unità. La figura mostra un triangolo $ABC$ con un secondo triangolo $DEF$ inscritto. Tutti gli angoli della figura sono multipli di una nuova unità (sconosciuta); le loro misure $a, b, c, d, e, f, g, h, k$ rispetto a questa nuova unità d'angolo sono tutte distinte.
 >

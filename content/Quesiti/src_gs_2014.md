@@ -5,6 +5,10 @@ competition: Coppa Galileo 2014 - Gara a squadre (qualificazione)
 family: archimede
 year: '2014'
 level: squadre
+description: >-
+  Coppa Galileo 2014 - Gara a squadre (qualificazione): 24 quesiti (Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_gs_2014"></div>
 

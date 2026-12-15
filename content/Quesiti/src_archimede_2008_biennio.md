@@ -5,6 +5,9 @@ competition: Giochi di Archimede 2008 - Biennio
 family: archimede
 year: '2008'
 level: biennio
+description: >-
+  Giochi di Archimede 2008 - Biennio: 20 quesiti (biennio, Italia). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2008_biennio"></div>
 

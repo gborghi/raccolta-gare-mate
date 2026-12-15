@@ -5,6 +5,9 @@ competition: IMO 2018 (LIX International Mathematical Olympiad)
 family: imo
 year: '2018'
 level: IMO
+description: >-
+  IMO 2018 (LIX International Mathematical Olympiad): 5 quesiti (Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_2018"></div>
 
@@ -86,7 +89,7 @@ level: IMO
 > $$\begin{array}{ccccccc} & & & 4 & & & \\ & & 2 & & 6 & & \\ & 5 & & 7 & & 1 & \\ 8 & & 3 & & 10 & & 9 \end{array}$$
 > Does there exist an anti-Pascal triangle with 2018 rows which contains every integer from 1 to $1 + 2 + \cdots + 2018$?
 
-![[src_imho_2018__Q03.png]]
+![[src_imho_2018__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|method_casework]], [[method_invarianti|Invarianti]], [[method_casework|method_casework]], [[method_congruenze|Modular arithmetic / congruences]]
@@ -104,7 +107,7 @@ level: IMO
 > $$\begin{array}{ccccccc} & & & 4 & & & \\ & & 2 & & 6 & & \\ & 5 & & 7 & & 1 & \\ 8 & & 3 & & 10 & & 9 \end{array}$$
 > Esiste un triangolo anti-Pascal con 2018 righe che contenga tutti gli interi da 1 a $1 + 2 + \cdots + 2018$?
 
-![[src_imho_2018__Q03.png]]
+![[src_imho_2018__q03.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]

@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2003 — Nível 1 — Fase 2
 family: obm
 year: '2003'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2003 — Nível 1 — Fase 2: 13 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2003_n1_f2"></div>
 
@@ -138,7 +142,7 @@ level: OBM Nível 1
 
 > Quanti triangoli hanno i lati su qualcuno dei segmenti disegnati nella figura a lato?
 
-![[src_obm_2003_n1_f2__Q03.png]]
+![[src_obm_2003_n1_f2__q03.png]]
 
 **Risposta:** 17
 
@@ -158,7 +162,7 @@ level: OBM Nível 1
 
 > How many triangles are there whose sides lie on some of the segments drawn in the figure to the side?
 
-![[src_obm_2003_n1_f2__Q03.png]]
+![[src_obm_2003_n1_f2__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -193,7 +197,7 @@ level: OBM Nível 1
 
 > Uno studente con molto tempo libero e molta curiosità decise di fare così: ogni minuto, al cambio dell'ora sul suo orologio digitale, segnava una $X$ sul quaderno per ogni cifra $7$ che compariva sul display. Se l'orologio mostrava $\mathbf{02{:}07}$ segnava $X$, e quando mostrava $\mathbf{07{:}17}$ segnava $XX$. Cominciò quando l'orologio mostrava $\mathbf{01{:}00}$ e smise quasi dodici ore dopo, quando mostrava $\mathbf{12{:}59}$. Calcolare la metà del numero di $X$ che ha segnato sul quaderno.
 
-![[src_obm_2003_n1_f2__Q04.png]]
+![[src_obm_2003_n1_f2__q04.png]]
 
 **Risposta:** 66
 
@@ -213,7 +217,7 @@ level: OBM Nível 1
 
 > A student with lots of free time and curiosity decided to do the following: every minute, when changing the hour on his digital clock, he would mark an $X$ in his notebook for each digit $7$ that appeared on the display. So if his clock showed $\mathbf{02{:}07}$ he marked $X$, and when it showed $\mathbf{07{:}17}$ he marked $XX$. He started doing this when the clock showed $\mathbf{01{:}00}$ and stopped almost twelve hours later, when the clock showed $\mathbf{12{:}59}$. Calculate half the number of $X$'s he marked in his notebook.
 
-![[src_obm_2003_n1_f2__Q04.png]]
+![[src_obm_2003_n1_f2__q04.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -248,7 +252,7 @@ level: OBM Nível 1
 
 > La grande attrazione del parco dell'OBM è una ruota panoramica gigante (la figura ne mostra una, ma con meno cabine). Le cabine sono numerate $1, 2, 3, \ldots$ in senso orario. Quando la cabina $25$ è nel punto più basso della ruota, la cabina $8$ è nel punto più alto. Quante cabine ha la ruota?
 
-![[src_obm_2003_n1_f2__Q05.png]]
+![[src_obm_2003_n1_f2__q05.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_congruenze|Aritmetica modulare / congruenze]]
@@ -269,7 +273,7 @@ level: OBM Nível 1
 
 > The great attraction of OBM Park is a giant Ferris wheel (the figure shows a giant Ferris wheel, but with a smaller number of cabins). The cabins are numbered $1, 2, 3, \ldots$ in clockwise order. When cabin $25$ is at the lowest position of the Ferris wheel, cabin $8$ is at the highest position. How many cabins does the Ferris wheel have?
 
-![[src_obm_2003_n1_f2__Q05.png]]
+![[src_obm_2003_n1_f2__q05.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_congruenze|Modular arithmetic / congruences]]
@@ -355,7 +359,7 @@ level: OBM Nível 1
 
 > Su un dado ordinario la somma dei pallini di due facce opposte è sempre $7$. Beatriz ha costruito una torre con $4$ dadi identici, incollando le facce come in figura. Qual è il minimo numero di pallini che Beatriz può ottenere sommando tutti i pallini sulle facce esposte della torre?
 
-![[src_obm_2003_n1_f2__Q07.png]]
+![[src_obm_2003_n1_f2__q07.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Analisi per casi]]
@@ -376,7 +380,7 @@ level: OBM Nível 1
 
 > On a standard die the sum of dots on opposite faces is always $7$. Beatriz built a tower with $4$ identical dice, gluing the faces together as shown in the figure. What is the minimum number of dots that Beatriz can obtain by summing all the dots on the exposed faces of the tower?
 
-![[src_obm_2003_n1_f2__Q07.png]]
+![[src_obm_2003_n1_f2__q07.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]]
@@ -526,7 +530,7 @@ $$\begin{array}{r} 45 \\ \times\; a3 \\ \hline 3bcd \end{array}$$
 
 > Nove tessere di domino diverse sono sul tavolo, in parte coperte da un foglio. Si toccano in modo che $1$ pallino sia adiacente a $1$ pallino, $2$ pallini siano adiacenti a $2$ pallini, e così via. Qual è il numero totale di pallini nascosti dal foglio?
 
-![[src_obm_2003_n1_f2__Q10.png]]
+![[src_obm_2003_n1_f2__q10.png]]
 
 **Risposta:** 22
 
@@ -546,7 +550,7 @@ $$\begin{array}{r} 45 \\ \times\; a3 \\ \hline 3bcd \end{array}$$
 
 > Nine different domino pieces are placed on a table, partially covered by a piece of paper. The dominoes touch each other so that $1$ dot is adjacent to $1$ dot, $2$ dots are adjacent to $2$ dots, etc. What is the total number of dots hidden by the paper?
 
-![[src_obm_2003_n1_f2__Q10.png]]
+![[src_obm_2003_n1_f2__q10.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]], [[method_invarianti|Invarianti]]
@@ -629,7 +633,7 @@ $$\begin{array}{r} 45 \\ \times\; a3 \\ \hline 3bcd \end{array}$$
 
 > Nella figura il quadrato $ABCD$ ha area $64\text{ cm}^2$ e il quadrato $FHIJ$ ha area $36\text{ cm}^2$. I vertici $A$, $D$, $E$, $H$ e $I$ stanno sulla stessa retta. Calcolare l'area del quadrato $BEFG$.
 
-![[src_obm_2003_n1_f2__Q12.png]]
+![[src_obm_2003_n1_f2__q12.png]]
 
 **Risposta:** 100
 
@@ -649,7 +653,7 @@ $$\begin{array}{r} 45 \\ \times\; a3 \\ \hline 3bcd \end{array}$$
 
 > In the figure, square $ABCD$ has area $64\text{ cm}^2$ and square $FHIJ$ has area $36\text{ cm}^2$. The vertices $A$, $D$, $E$, $H$, and $I$ lie on the same straight line. Calculate the area of square $BEFG$.
 
-![[src_obm_2003_n1_f2__Q12.png]]
+![[src_obm_2003_n1_f2__q12.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]

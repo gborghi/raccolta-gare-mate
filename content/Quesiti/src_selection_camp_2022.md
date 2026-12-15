@@ -5,6 +5,10 @@ competition: Japan IMO Selection Camp 2022 — Selection Camp
 family: jcamp
 year: '2022'
 level: CAMP Selection Camp
+description: >-
+  Japan IMO Selection Camp 2022 — Selection Camp: 12 quesiti (CAMP Selection
+  Camp, Giappone). Argomenti principali: Combinatoria, Aritmetica / Teoria dei
+  Numeri, Equazioni funzionali / successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_selection_camp_2022"></div>
 

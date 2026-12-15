@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2009 — Yosen (Preliminary)
 family: jmo
 year: '2009'
 level: JMO Yosen
+description: >-
+  Japan Mathematical Olympiad 2009 — Yosen (Preliminary): 12 quesiti (JMO Yosen,
+  Giappone). Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo19yq_yosen"></div>
 
@@ -53,7 +57,7 @@ level: JMO Yosen
 
 > A circle $O_1$ of radius $2$ and a circle $O_2$ of radius $4$ are externally tangent at the point $P$. Points $A,B$ different from $P$ are taken on the circumferences of $O_1$ and $O_2$ respectively, and it happens that $A,P,B$ lie on a single straight line. If the length of segment $AB$ is $4$, find the length of segment $PB$.
 
-![[src_jmo19yq_yosen__Q02.png]]
+![[src_jmo19yq_yosen__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_coordinate|Coordinate]]
@@ -70,7 +74,7 @@ level: JMO Yosen
 
 > Una circonferenza $O_1$ di raggio $2$ e una circonferenza $O_2$ di raggio $4$ sono tangenti esternamente nel punto $P$. Si prendono punti $A,B$, diversi da $P$, rispettivamente sulle circonferenze di $O_1$ e di $O_2$, e accade che $A,P,B$ stiano su una stessa retta. Se il segmento $AB$ è lungo $4$, trovare la lunghezza del segmento $PB$.
 
-![[src_jmo19yq_yosen__Q02.png]]
+![[src_jmo19yq_yosen__q02.png]]
 
 **Argomento:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Sfruttamento della simmetria]], [[method_coordinate|Metodo delle coordinate]]

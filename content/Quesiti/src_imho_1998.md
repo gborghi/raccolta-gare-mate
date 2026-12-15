@@ -5,6 +5,10 @@ competition: IMO 1998 (XXXIX International Mathematical Olympiad)
 family: imo
 year: '1998'
 level: IMO
+description: >-
+  IMO 1998 (XXXIX International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1998"></div>
 

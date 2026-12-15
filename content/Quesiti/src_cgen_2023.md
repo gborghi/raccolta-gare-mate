@@ -5,6 +5,10 @@ competition: Concours Général des Lycées 2023 — Matematica
 family: concours_generale
 year: '2023'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 2023 — Matematica: 3 quesiti (Francia). Argomenti
+  principali: Algebra, Equazioni funzionali / successioni, Aritmetica / Teoria
+  dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_2023"></div>
 

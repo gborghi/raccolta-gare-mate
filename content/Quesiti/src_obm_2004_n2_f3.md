@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2004 — Nível 2 — Fase 3
 family: obm
 year: '2004'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2004 — Nível 2 — Fase 3: 6 quesiti (OBM
+  Nível 2). Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2004_n2_f3"></div>
 
@@ -45,7 +49,7 @@ level: OBM Nível 2
 >
 > c) Calcola la lunghezza del segmento $AC$.
 
-![[src_obm_2004_n2_f3__Q01.png]]
+![[src_obm_2004_n2_f3__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -67,7 +71,7 @@ level: OBM Nível 2
 > 
 > c) Calculate the length of segment $AC$.
 
-![[src_obm_2004_n2_f3__Q01.png]]
+![[src_obm_2004_n2_f3__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]

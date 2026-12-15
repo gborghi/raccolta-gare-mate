@@ -5,6 +5,9 @@ competition: China Mathematical Competition 2009
 family: cmc
 year: '2009'
 level: China Mathematical Competition
+description: >-
+  China Mathematical Competition 2009: 11 quesiti (Cina). Argomenti principali:
+  Algebra, Geometria analitica, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmc_2009"></div>
 
@@ -83,7 +86,7 @@ level: China Mathematical Competition
 
 > On a coordinate plane there are two regions $M$ and $N$. Region $M$ is confined by $\begin{cases} y \ge 0 \\ y \le x \end{cases}$, and region $N$ is determined by the inequalities $t \le x \le t + 1$, $0 \le t \le 1$. Then the size of the common area of $M$ and $N$ is given by $f(t) = $ \_\_\_\_.
 
-![[src_cn_cmc_2009__Q03.png]]
+![[src_cn_cmc_2009__q03.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_algebra|Algebra]], [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_casework|Casework]], [[method_coordinate|Coordinate method]]
@@ -100,7 +103,7 @@ level: China Mathematical Competition
 
 > In un piano cartesiano ci sono due regioni $M$ e $N$. La regione $M$ è delimitata da $\begin{cases} y \ge 0 \\ y \le x \end{cases}$, e la regione $N$ è determinata dalle disuguaglianze $t \le x \le t + 1$, $0 \le t \le 1$. Allora l'area della parte comune di $M$ e $N$ è data da $f(t) = $ \_\_\_\_.
 
-![[src_cn_cmc_2009__Q03.png]]
+![[src_cn_cmc_2009__q03.png]]
 
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_algebra|Algebra]], [[topic_geometria_piana|Geometria piana]]

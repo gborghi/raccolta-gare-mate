@@ -5,6 +5,9 @@ competition: Regional Mathematical Olympiad 1999
 family: rmo
 year: '1999'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 1999: 7 quesiti (RMO, India). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_1999"></div>
 

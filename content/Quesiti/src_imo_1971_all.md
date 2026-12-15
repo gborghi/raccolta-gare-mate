@@ -5,6 +5,9 @@ competition: IMO 1971 (Thirteenth International Olympiad)
 family: imo
 year: '1971'
 level: IMO
+description: >-
+  IMO 1971 (Thirteenth International Olympiad): 6 quesiti (Italia). Argomenti
+  principali: Combinatoria, Geometria piana, Geometria solida.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_1971_all"></div>
 

@@ -5,6 +5,10 @@ competition: Tournoi Français des Jeunes Mathématiciens (TFJM²) 2020
 family: tfjm
 year: '2020'
 level: TFJM²
+description: >-
+  Tournoi Français des Jeunes Mathématiciens (TFJM²) 2020: 8 quesiti (Francia).
+  Argomenti principali: Combinatoria, Geometria piana, Logica, giochi,
+  strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_tfjm_2020"></div>
 
@@ -83,7 +87,7 @@ level: TFJM²
 >
 > **7.** Proporre e studiare altri percorsi di ricerca.
 
-![[src_tfjm_2020__Q01.png]]
+![[src_tfjm_2020__q01.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
@@ -119,7 +123,7 @@ level: TFJM²
 > 
 > **7.** Propose and study other avenues of research.
 
-![[src_tfjm_2020__Q01.png]]
+![[src_tfjm_2020__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_conteggio|Conteggio]], [[method_invarianti|Invarianti]], [[method_colorazione|Colorazione]]
@@ -198,7 +202,7 @@ level: TFJM²
 >
 > **7.** Proporre e studiare altri percorsi di ricerca.
 
-![[src_tfjm_2020__Q02.png]]
+![[src_tfjm_2020__q02.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
@@ -230,7 +234,7 @@ level: TFJM²
 > 
 > **7.** Propose and study other avenues of research.
 
-![[src_tfjm_2020__Q02.png]]
+![[src_tfjm_2020__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]], [[method_conteggio|Conteggio]]
@@ -323,7 +327,7 @@ level: TFJM²
 >
 > **7.** Proporre e studiare altri percorsi di ricerca.
 
-![[src_tfjm_2020__Q03.png]]
+![[src_tfjm_2020__q03.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica, giochi, strategie]]
@@ -365,7 +369,7 @@ level: TFJM²
 > 
 > **7.** Propose and study other avenues of research.
 
-![[src_tfjm_2020__Q03.png]]
+![[src_tfjm_2020__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logic, games and strategies]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]], [[method_backward|Backward]], [[method_grafi|Grafi]], [[method_simmetria|Using symmetry]]
@@ -483,7 +487,7 @@ level: TFJM²
 >
 > **7.** Proporre e studiare altri percorsi di ricerca.
 
-![[src_tfjm_2020__Q04.png]]
+![[src_tfjm_2020__q04.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica, giochi, strategie]]
@@ -531,7 +535,7 @@ level: TFJM²
 > 
 > **7.** Propose and study other avenues of research.
 
-![[src_tfjm_2020__Q04.png]]
+![[src_tfjm_2020__q04.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logic, games and strategies]]
 **Metodo:** [[method_casework|Casework]], [[method_invarianti|Invarianti]], [[method_backward|Backward]], [[method_grafi|Grafi]], [[method_estremalita|Extremal principle]]
@@ -624,7 +628,7 @@ level: TFJM²
 >
 > **6.** Proporre e studiare altri percorsi di ricerca.
 
-![[src_tfjm_2020__Q05.png]]
+![[src_tfjm_2020__q05.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -664,7 +668,7 @@ level: TFJM²
 > 
 > **6.** Propose and study other avenues of research.
 
-![[src_tfjm_2020__Q05.png]]
+![[src_tfjm_2020__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]], [[method_induzione|Induzione]]
@@ -752,7 +756,7 @@ level: TFJM²
 >
 > **7.** Proporre e studiare altre vie di ricerca.
 
-![[src_tfjm_2020__Q06.png]]
+![[src_tfjm_2020__q06.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica, giochi, strategie]]
@@ -792,7 +796,7 @@ level: TFJM²
 > 
 > **7.** Propose and study other avenues of research.
 
-![[src_tfjm_2020__Q06.png]]
+![[src_tfjm_2020__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_grafi|Grafi]], [[method_casework|Casework]], [[method_induzione|Induzione]], [[method_estremalita|Estremalità]]
@@ -897,7 +901,7 @@ level: TFJM²
 >
 > **6.** Proporre e studiare altri percorsi di ricerca.
 
-![[src_tfjm_2020__Q07.png]]
+![[src_tfjm_2020__q07.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
@@ -945,7 +949,7 @@ level: TFJM²
 > 
 > **6.** Propose and study other avenues of research.
 
-![[src_tfjm_2020__Q07.png]]
+![[src_tfjm_2020__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_casework|Casework]], [[method_coordinate|Coordinate]], [[method_estremalita|Estremalità]]
@@ -1047,7 +1051,7 @@ level: TFJM²
 >
 > **6.** Proponiamo e studiamo altre direzioni di ricerca.
 
-![[src_tfjm_2020__Q08.png]]
+![[src_tfjm_2020__q08.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]], [[topic_funzionali|Equazioni funzionali / successioni]]
@@ -1090,7 +1094,7 @@ level: TFJM²
 > 
 > **6.** Propose and study other directions of research.
 
-![[src_tfjm_2020__Q08.png]]
+![[src_tfjm_2020__q08.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]], [[topic_funzionali|Functional equations / sequences]]
 **Metodo:** [[method_induzione|Induzione]], [[method_ricorsione|Ricorsione]], [[method_congruenze|Congruenze]], [[method_invarianti|Invarianti]], [[method_grafi|Graph theory]]

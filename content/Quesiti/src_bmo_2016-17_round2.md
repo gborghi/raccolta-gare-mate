@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 2016-17 — Round 2
 family: bmo
 year: '2017'
 level: BMO Round 2
+description: >-
+  British Mathematical Olympiad 2016-17 — Round 2: 4 quesiti (2017, BMO Round 2,
+  Regno Unito). Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria
+  piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_2016-17_round2"></div>
 

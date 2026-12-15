@@ -5,6 +5,9 @@ competition: Giochi di Archimede 2001 - Triennio
 family: archimede
 year: '2001'
 level: triennio
+description: >-
+  Giochi di Archimede 2001 - Triennio: 21 quesiti (triennio, Italia). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2001_triennio"></div>
 

@@ -5,6 +5,9 @@ competition: Coupe Animath Automne 2012
 family: coupe_animath
 year: '2012'
 level: Coupe Animath Automne
+description: >-
+  Coupe Animath Automne 2012: 12 quesiti (Francia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_canimath_2012_automne"></div>
 
@@ -139,7 +142,7 @@ level: Coupe Animath Automne
 
 > Su una scatola rettangolare di dimensioni $6\,\text{cm} \times 4\,\text{cm}$, un nastro è stato posizionato diagonalmente come mostrato nella figura di seguito (il nastro è rappresentato in grigio nella figura). È stato misurato che $AB = 1\,\text{cm}$ e $BC = 5\,\text{cm}$. Calcola la larghezza del nastro.
 
-![[src_canimath_2012_automne__Q03.png]]
+![[src_canimath_2012_automne__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]]
@@ -154,7 +157,7 @@ level: Coupe Animath Automne
 
 > On a rectangular box of dimensions $6\,\text{cm} \times 4\,\text{cm}$, a ribbon has been placed diagonally as shown in the figure below (the ribbon is represented in grey in the figure). It has been measured that $AB = 1\,\text{cm}$ and $BC = 5\,\text{cm}$. Compute the width of the ribbon.
 
-![[src_canimath_2012_automne__Q03.png]]
+![[src_canimath_2012_automne__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -274,7 +277,7 @@ level: Coupe Animath Automne
 
 > Considerate una stella a cinque punte (vedi figura). Determinare l'angolo $x$ indicato nella figura.
 
-![[src_canimath_2012_automne__Q06.png]]
+![[src_canimath_2012_automne__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Sfruttamento della simmetria]]
@@ -290,7 +293,7 @@ level: Coupe Animath Automne
 
 > Consider a regular five-pointed star (see figure). Determine the angle $x$ indicated in the figure.
 
-![[src_canimath_2012_automne__Q06.png]]
+![[src_canimath_2012_automne__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -367,7 +370,7 @@ level: Coupe Animath Automne
 
 > Considerate una stella a cinque punte (vedi figura). Determinare l'angolo $x$ indicato nella figura.
 
-![[src_canimath_2012_automne__Q08.png]]
+![[src_canimath_2012_automne__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Sfruttamento della simmetria]]
@@ -383,7 +386,7 @@ level: Coupe Animath Automne
 
 > Consider a regular five-pointed star (see figure). Determine the angle $x$ indicated in the figure.
 
-![[src_canimath_2012_automne__Q08.png]]
+![[src_canimath_2012_automne__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_simmetria|Using symmetry]]

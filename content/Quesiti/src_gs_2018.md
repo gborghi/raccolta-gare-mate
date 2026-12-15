@@ -5,6 +5,10 @@ competition: Coppa Gauss 2018 - Gara a squadre (qualificazione)
 family: archimede
 year: '2018'
 level: squadre
+description: >-
+  Coppa Gauss 2018 - Gara a squadre (qualificazione): 24 quesiti (Italia).
+  Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri, Logica,
+  giochi, strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_gs_2018"></div>
 

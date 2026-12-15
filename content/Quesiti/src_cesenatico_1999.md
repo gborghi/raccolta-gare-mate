@@ -5,6 +5,10 @@ competition: Gara Nazionale Cesenatico 1999
 family: archimede
 year: '1999'
 level: nazionale
+description: >-
+  Gara Nazionale Cesenatico 1999: 6 quesiti (nazionale, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Logica, giochi,
+  strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_1999"></div>
 

@@ -5,6 +5,9 @@ competition: Kangourou 2021 Junior - gara marzo (biennio)
 family: kangourou
 year: '2021'
 level: kangourou
+description: >-
+  Kangourou 2021 Junior - gara marzo (biennio): 30 quesiti (kangourou, Italia).
+  Argomenti principali: Algebra, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2021_junior_marzo"></div>
 

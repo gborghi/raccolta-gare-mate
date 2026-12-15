@@ -5,6 +5,9 @@ competition: IMO 1981 (Twenty-second International Olympiad)
 family: imo
 year: '1981'
 level: IMO
+description: >-
+  IMO 1981 (Twenty-second International Olympiad): 6 quesiti (Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_1981_all"></div>
 

@@ -5,6 +5,9 @@ competition: Indian National Mathematical Olympiad 1992
 family: inmo
 year: '1992'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 1992: 10 quesiti (INMO). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_1992"></div>
 

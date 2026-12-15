@@ -5,6 +5,10 @@ competition: Gara a Squadre 2026 - Semifinale 2 (nazionale)
 family: archimede
 year: '2026'
 level: squadre
+description: >-
+  Gara a Squadre 2026 - Semifinale 2 (nazionale): 16 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_squadre_2026_semifinale_cd"></div>
 

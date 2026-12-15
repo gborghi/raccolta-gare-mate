@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2015 — Nível 1 — Fase 1
 family: obm
 year: '2015'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2015 — Nível 1 — Fase 1: 20 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2015_n1_f1"></div>
 
@@ -328,7 +332,7 @@ level: OBM Nível 1
 > - **(D)** 29
 > - **(E)** 30
 
-![[src_obm_2015_n1_f1__Q05.png]]
+![[src_obm_2015_n1_f1__q05.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -352,7 +356,7 @@ level: OBM Nível 1
 > - **(D)** 29
 > - **(E)** 30
 
-![[src_obm_2015_n1_f1__Q05.png]]
+![[src_obm_2015_n1_f1__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_casework|Casework]]
@@ -402,7 +406,7 @@ level: OBM Nível 1
 > - **(D)** $1800\,\text{cm}^2$
 > - **(E)** $1600\,\text{cm}^2$
 
-![[src_obm_2015_n1_f1__Q06.png]]
+![[src_obm_2015_n1_f1__q06.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -426,7 +430,7 @@ level: OBM Nível 1
 > - **(D)** $1800\,\text{cm}^2$
 > - **(E)** $1600\,\text{cm}^2$
 
-![[src_obm_2015_n1_f1__Q06.png]]
+![[src_obm_2015_n1_f1__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]]
@@ -613,7 +617,7 @@ level: OBM Nível 1
 > - **(D)** 6
 > - **(E)** 7
 
-![[src_obm_2015_n1_f1__Q09.png]]
+![[src_obm_2015_n1_f1__q09.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -637,7 +641,7 @@ level: OBM Nível 1
 > - **(D)** 6
 > - **(E)** 7
 
-![[src_obm_2015_n1_f1__Q09.png]]
+![[src_obm_2015_n1_f1__q09.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_colorazione|Colorazione]]
@@ -751,7 +755,7 @@ level: OBM Nível 1
 > - **(D)** $200\,\text{cm}^2$
 > - **(E)** $250\,\text{cm}^2$
 
-![[src_obm_2015_n1_f1__Q11.png]]
+![[src_obm_2015_n1_f1__q11.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -774,7 +778,7 @@ level: OBM Nível 1
 > - **(D)** $200\,\text{cm}^2$
 > - **(E)** $250\,\text{cm}^2$
 
-![[src_obm_2015_n1_f1__Q11.png]]
+![[src_obm_2015_n1_f1__q11.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -822,7 +826,7 @@ level: OBM Nível 1
 > - **(D)** 4
 > - **(E)** 5
 
-![[src_obm_2015_n1_f1__Q12.png]]
+![[src_obm_2015_n1_f1__q12.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -846,7 +850,7 @@ level: OBM Nível 1
 > - **(D)** 4
 > - **(E)** 5
 
-![[src_obm_2015_n1_f1__Q12.png]]
+![[src_obm_2015_n1_f1__q12.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Simmetria]]
@@ -895,7 +899,7 @@ level: OBM Nível 1
 > - **(D)** 20
 > - **(E)** 24
 
-![[src_obm_2015_n1_f1__Q13.png]]
+![[src_obm_2015_n1_f1__q13.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -919,7 +923,7 @@ level: OBM Nível 1
 > - **(D)** 20
 > - **(E)** 24
 
-![[src_obm_2015_n1_f1__Q13.png]]
+![[src_obm_2015_n1_f1__q13.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]
@@ -1222,7 +1226,7 @@ level: OBM Nível 1
 > - **(D)** $105\,\text{cm}^3$
 > - **(E)** $220\,\text{cm}^3$
 
-![[src_obm_2015_n1_f1__Q17.png]]
+![[src_obm_2015_n1_f1__q17.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1246,7 +1250,7 @@ level: OBM Nível 1
 > - **(D)** $105\,\text{cm}^3$
 > - **(E)** $220\,\text{cm}^3$
 
-![[src_obm_2015_n1_f1__Q17.png]]
+![[src_obm_2015_n1_f1__q17.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]]
@@ -1367,7 +1371,7 @@ level: OBM Nível 1
 > - **(D)** 140
 > - **(E)** 144
 
-![[src_obm_2015_n1_f1__Q19.png]]
+![[src_obm_2015_n1_f1__q19.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1390,7 +1394,7 @@ level: OBM Nível 1
 > - **(D)** 140
 > - **(E)** 144
 
-![[src_obm_2015_n1_f1__Q19.png]]
+![[src_obm_2015_n1_f1__q19.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]

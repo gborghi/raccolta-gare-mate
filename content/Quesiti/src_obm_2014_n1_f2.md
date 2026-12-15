@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2014 — Nível 1 — Fase 2
 family: obm
 year: '2014'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2014 — Nível 1 — Fase 2: 9 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2014_n1_f2"></div>
 
@@ -123,7 +127,7 @@ level: OBM Nível 1
 
 > Compila la tabella con diversi numeri interi positivi, tutti maggiori di zero, in modo che, per ciascuno dei cinque riquadri grigi, la somma dei due numeri presenti nella sua riga sia uguale alla somma dei due numeri presenti nella sua colonna. Si noti che la somma di una riga non deve necessariamente essere uguale alla somma di un'altra riga. Trovare la somma minima possibile dei numeri che si possono scrivere nei tre piccoli riquadri grigi.
 
-![[src_obm_2014_n1_f2__Q03.png]]
+![[src_obm_2014_n1_f2__q03.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]]
@@ -139,7 +143,7 @@ level: OBM Nível 1
 
 > Fill in the table with different positive integers, all greater than zero, so that for each of the five grey squares, the sum of the two numbers in its row is equal to the sum of the two numbers in its column. Note that the sum of a row does not need to equal the sum of another row. Find the smallest possible sum of the numbers that can be written in the three grey small squares.
 
-![[src_obm_2014_n1_f2__Q03.png]]
+![[src_obm_2014_n1_f2__q03.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]]
@@ -172,7 +176,7 @@ level: OBM Nível 1
 
 > Carla pratica un taglio $MN$ parallelo al lato $AD$ nel rettangolo $ABCD$. Successivamente ruota il rettangolo $AMND$ per ottenere il rettangolo $MBCN$, poiché è possibile far coincidere i lati $CN$ e $AD$, come mostrato nella figura. Se il rettangolo $AMND$ ha $AD = 8$ cm e $AM = 4$ cm, qual è l'area del rettangolo $ABCD$, in $\mathrm{cm}^2$?
 
-![[src_obm_2014_n1_f2__Q04.png]]
+![[src_obm_2014_n1_f2__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -188,7 +192,7 @@ level: OBM Nível 1
 
 > Carla makes a cut $MN$ parallel to side $AD$ in rectangle $ABCD$. She then rotates rectangle $AMND$ to obtain rectangle $MBCN$, since it is possible to make sides $CN$ and $AD$ coincide, as shown in the figure. If rectangle $AMND$ has $AD = 8$ cm and $AM = 4$ cm, what is the area of rectangle $ABCD$, in $\mathrm{cm}^2$?
 
-![[src_obm_2014_n1_f2__Q04.png]]
+![[src_obm_2014_n1_f2__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -278,7 +282,7 @@ level: OBM Nível 1
 >
 > Qual è la somma dei numeri scritti nelle celle di bordo della scacchiera, rappresentate dalle celle grigie nella figura?
 
-![[src_obm_2014_n1_f2__Q06.png]]
+![[src_obm_2014_n1_f2__q06.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
@@ -296,7 +300,7 @@ level: OBM Nível 1
 > 
 > What is the sum of the numbers written in the border cells of the board, represented by the grey cells in the figure?
 
-![[src_obm_2014_n1_f2__Q06.png]]
+![[src_obm_2014_n1_f2__q06.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Simmetria]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]
@@ -392,7 +396,7 @@ level: OBM Nível 1
 > b) Qual è l'area del quadrato $EFGH$?
 > c) Qual è l'area del quadrato grigio all'interno del quadrato $EFGH$?
 
-![[src_obm_2014_n1_f2__Q08.png]]
+![[src_obm_2014_n1_f2__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -412,7 +416,7 @@ level: OBM Nível 1
 > b) What is the area of square $EFGH$?
 > c) What is the area of the grey square in the interior of square $EFGH$?
 
-![[src_obm_2014_n1_f2__Q08.png]]
+![[src_obm_2014_n1_f2__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]

@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2004 — Nível 2 — Fase 2
 family: obm
 year: '2004'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2004 — Nível 2 — Fase 2: 9 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2004_n2_f2"></div>
 
@@ -178,7 +182,7 @@ level: OBM Nível 2
 >
 > Trovare $x$ tale che l'area del poligono sia uguale all'area del triangolo $ABC$.
 
-![[src_obm_2004_n2_f2__Q04.png]]
+![[src_obm_2004_n2_f2__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -196,7 +200,7 @@ level: OBM Nível 2
 > 
 > Find $x$ such that the area of the polygon equals the area of triangle $ABC$.
 
-![[src_obm_2004_n2_f2__Q04.png]]
+![[src_obm_2004_n2_f2__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_coordinate|Coordinate]]

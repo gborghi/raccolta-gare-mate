@@ -5,6 +5,9 @@ competition: Giochi di Rosi 2010
 family: bocconi
 year: '2010'
 level: Giochi di Rosi
+description: >-
+  Giochi di Rosi 2010: 20 quesiti (Italia). Argomenti principali: Aritmetica /
+  Teoria dei Numeri, Algebra, Logica, giochi, strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_rosi_2010"></div>
 
@@ -260,7 +263,7 @@ level: Giochi di Rosi
 
 > **Quanti triangoli si vedono in figura?**
 
-![[src_bocconi_rosi_2010__Q08.png]]
+![[src_bocconi_rosi_2010__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -277,7 +280,7 @@ level: Giochi di Rosi
 
 > How many triangles can be seen in the figure?
 
-![[src_bocconi_rosi_2010__Q08.png]]
+![[src_bocconi_rosi_2010__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_conteggio|Combinatorial counting]], [[method_casework|Case analysis]]
@@ -642,7 +645,7 @@ level: Giochi di Rosi
 > 
 > (attenzione: un quadrato è un particolare rettangolo!)
 
-![[src_bocconi_rosi_2010__Q19.png]]
+![[src_bocconi_rosi_2010__q19.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_doppio_conteggio|Doppio conteggio]]
@@ -661,7 +664,7 @@ level: Giochi di Rosi
 >
 > (Note: a square is a special type of rectangle!)
 
-![[src_bocconi_rosi_2010__Q19.png]]
+![[src_bocconi_rosi_2010__q19.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_conteggio|Combinatorial counting]], [[method_doppio_conteggio|Double counting]]
@@ -681,7 +684,7 @@ level: Giochi di Rosi
 > 
 > **Quanto vale in gradi la misura dell'angolo $ACD$?**
 
-![[src_bocconi_rosi_2010__Q20.png]]
+![[src_bocconi_rosi_2010__q20.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Sfruttamento della simmetria]]
@@ -700,7 +703,7 @@ level: Giochi di Rosi
 >
 > **What is the measure of angle $ACD$ in degrees?**
 
-![[src_bocconi_rosi_2010__Q20.png]]
+![[src_bocconi_rosi_2010__q20.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_algebra|Algebra]]

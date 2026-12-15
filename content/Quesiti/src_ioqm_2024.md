@@ -5,6 +5,9 @@ competition: Indian Olympiad Qualifier in Mathematics (IOQM) 2024
 family: ioqm
 year: '2024'
 level: IOQM
+description: >-
+  Indian Olympiad Qualifier in Mathematics (IOQM) 2024: 30 quesiti. Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_ioqm_2024"></div>
 

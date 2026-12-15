@@ -5,6 +5,10 @@ competition: Japan Junior Mathematical Olympiad 2018 — Yosen (Preliminary)
 family: jjmo
 year: '2018'
 level: JJMO Yosen
+description: >-
+  Japan Junior Mathematical Olympiad 2018 — Yosen (Preliminary): 12 quesiti
+  (JJMO Yosen, Giappone). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo16yq_yosen"></div>
 
@@ -19,7 +23,7 @@ level: JJMO Yosen
 
 > An equilateral triangle $ABC$ is divided by drawing one line segment parallel to each of the three sides, as shown in the figure. The numbers in the figure represent the areas of the three inner equilateral triangles formed. Find the area of the equilateral triangle $ABC$.
 
-![[src_jjmo16yq_yosen__Q01.png]]
+![[src_jjmo16yq_yosen__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -36,7 +40,7 @@ level: JJMO Yosen
 
 > Un triangolo equilatero $ABC$ viene suddiviso tracciando un segmento di retta parallelo a ciascuno dei tre lati, come mostrato nella figura. I numeri presenti nella figura rappresentano le aree dei tre triangoli equilateri interni che si formano. Determinare l'area del triangolo equilatero $ABC$.
 
-![[src_jjmo16yq_yosen__Q01.png]]
+![[src_jjmo16yq_yosen__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -182,7 +186,7 @@ level: JJMO Yosen
 
 > On a grid plane, place $12$ tiles of the L-shaped tromino type shown (each covering $4$ unit squares in an L-shape) without overlap so that they exactly cover the cross-shaped region shown in the figure. How many ways are there? (Tiles may be rotated or flipped. Two tilings are considered the same if one can be obtained from the other by rotation or reflection of the entire board.)
 
-![[src_jjmo16yq_yosen__Q06.png]]
+![[src_jjmo16yq_yosen__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_colorazione|Colorazione]], [[method_simmetria|Simmetria]]
@@ -199,7 +203,7 @@ level: JJMO Yosen
 
 > Su un piano a griglia, disponi $12$ tessere del tipo tromino a forma di L mostrato (ciascuna copre $4$ quadrati unitari a forma di L) senza sovrapposizioni, in modo che coprano esattamente la regione a forma di croce mostrata nella figura. Quante sono le possibilità? (Le tessere possono essere ruotate o ribaltate. Due pavimentazioni si considerano identiche se una può essere ottenuta dall'altra mediante rotazione o riflessione dell'intero tabellone.)
 
-![[src_jjmo16yq_yosen__Q06.png]]
+![[src_jjmo16yq_yosen__q06.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Casework]], [[method_colorazione|Colorazione]], [[method_simmetria|Simmetria]]

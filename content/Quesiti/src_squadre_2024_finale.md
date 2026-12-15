@@ -5,6 +5,10 @@ competition: Gara a Squadre 2024 - Finale Nazionale
 family: archimede
 year: '2024'
 level: squadre
+description: >-
+  Gara a Squadre 2024 - Finale Nazionale: 21 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_squadre_2024_finale"></div>
 

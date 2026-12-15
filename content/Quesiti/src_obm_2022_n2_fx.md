@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2022 — Nível 2 — Fase x
 family: obm
 year: '2022'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2022 — Nível 2 — Fase x: 6 quesiti (OBM
+  Nível 2). Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2022_n2_fx"></div>
 
@@ -210,7 +214,7 @@ level: OBM Nível 2
 
 > Nella figura, $PQ$ e $BC$ sono paralleli, $AB = BC$, $MB = MC$. Inoltre, $\angle CQM = \angle MQP$ e $PQ$ sono tangenti al cerchio inscritto nel triangolo $ABC$. Dato che $AQ = 1$, determina il perimetro del triangolo $ABC$.
 
-![[src_obm_2022_n2_fx__Q04.png]]
+![[src_obm_2022_n2_fx__q04.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -226,7 +230,7 @@ level: OBM Nível 2
 
 > In the figure, $PQ$ and $BC$ are parallel, $AB = BC$, $MB = MC$. Furthermore, $\angle CQM = \angle MQP$ and $PQ$ is tangent to the circle inscribed in triangle $ABC$. Given that $AQ = 1$, find the perimeter of triangle $ABC$.
 
-![[src_obm_2022_n2_fx__Q04.png]]
+![[src_obm_2022_n2_fx__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Using symmetry]]

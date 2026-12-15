@@ -5,6 +5,9 @@ competition: Kangourou 2006 - Cadet (marzo)
 family: kangourou
 year: '2006'
 level: kangourou
+description: >-
+  Kangourou 2006 - Cadet (marzo): 30 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2006_cadet"></div>
 

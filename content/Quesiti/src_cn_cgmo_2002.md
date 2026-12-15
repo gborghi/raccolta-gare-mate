@@ -5,6 +5,9 @@ competition: China Girls' Mathematical Olympiad 2002
 family: cgmo
 year: '2002'
 level: China Girls' Mathematical Olympiad
+description: >-
+  China Girls' Mathematical Olympiad 2002: 8 quesiti (Cina). Argomenti
+  principali: Geometria piana, Algebra, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cgmo_2002"></div>
 
@@ -118,7 +121,7 @@ level: China Girls' Mathematical Olympiad
 
 > Circles $O_1$, $O_2$ intersect at two points $B$ and $C$, and $BC$ is the diameter of circle $O_1$. Construct a tangent line of circle $O_1$ at $C$ and intersecting circle $O_2$ at another point $A$. Join $AB$ to intersecting circle $O_1$ at point $E$, then join $CE$ and extend it to intersect circle $O_2$ at point $F$. Assume $H$ is an arbitrary point on line segment $AF$. Extend $HE$ and extend it to intersect circle $O_1$ at point $G$, and extend the line $HG$ to intersect the extension of line $AC$ at point $D$. Prove: $$\frac{AH}{HF} = \frac{CD}{CF}.$$ (posed by Xiong Bin)
 
-![[src_cn_cgmo_2002__Q04.png]]
+![[src_cn_cgmo_2002__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -216,7 +219,7 @@ level: China Girls' Mathematical Olympiad
 
 > An acute triangle $ABC$ has three altitudes $AD$, $BE$ and $CF$ respectively. Prove that the perimeter of triangle $DEF$ is not over half of the perimeter of triangle $ABC$. (posed by Qi Jianxin)
 
-![[src_cn_cgmo_2002__Q07.png]]
+![[src_cn_cgmo_2002__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_disuguaglianze|Disuguaglianze]]
@@ -250,7 +253,7 @@ level: China Girls' Mathematical Olympiad
 
 > Assume that $A_1, A_2, \ldots, A_8$ are eight points taken arbitrarily on a plane. For a directed line $l$ taken arbitrarily on the plane, the projections of $A_1, A_2, \ldots, A_8$ on line $l$ are $P_1, P_2, \ldots, P_8$ according to the direction of line $l$. We get one permutation for $1, 2, \ldots, 8$, namely, $i_1, i_2, i_3, i_4, i_5, i_6, i_7, i_8$. Assume that after these eight points are projected to every directed line on the plane, we get the number of different permutations as $N_8 = N(A_1, \ldots, A_8)$. Find the maximum value of $N_8$. (posed by Su Chun)
 
-![[src_cn_cgmo_2002__Q08.png]]
+![[src_cn_cgmo_2002__q08.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_analitica|Geometria analitica]], [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]], [[method_conteggio|Conteggio]]

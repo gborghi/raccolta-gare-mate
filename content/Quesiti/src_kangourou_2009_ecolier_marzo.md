@@ -5,6 +5,10 @@ competition: Kangourou 2009 - Ecolier (gara 19 marzo)
 family: kangourou
 year: '2009'
 level: kangourou
+description: >-
+  Kangourou 2009 - Ecolier (gara 19 marzo): 24 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Logica, giochi,
+  strategie, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2009_ecolier_marzo"></div>
 

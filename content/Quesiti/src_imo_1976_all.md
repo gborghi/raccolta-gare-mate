@@ -5,6 +5,9 @@ competition: IMO 1976 (Eighteenth International Olympiad)
 family: imo
 year: '1976'
 level: IMO
+description: >-
+  IMO 1976 (Eighteenth International Olympiad): 6 quesiti (Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_1976_all"></div>
 

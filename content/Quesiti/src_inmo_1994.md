@@ -5,6 +5,9 @@ competition: Indian National Mathematical Olympiad 1994
 family: inmo
 year: '1994'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 1994: 6 quesiti (INMO). Argomenti
+  principali: Algebra, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_1994"></div>
 

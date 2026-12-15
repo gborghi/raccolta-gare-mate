@@ -5,6 +5,10 @@ competition: Kangourou 2018 Gara di Marzo Student
 family: kangourou
 year: '2018'
 level: kangourou
+description: >-
+  Kangourou 2018 Gara di Marzo Student: 30 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Logica, giochi,
+  strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2018_student_marzo"></div>
 

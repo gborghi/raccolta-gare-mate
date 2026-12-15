@@ -5,6 +5,9 @@ competition: China Mathematical Competition (Complementary Test) 2011
 family: cmc-complementary-test
 year: '2011'
 level: China Mathematical Competition (Complementary Test)
+description: >-
+  China Mathematical Competition (Complementary Test) 2011: 4 quesiti (Cina).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmc-complementary-test_2011"></div>
 
@@ -19,7 +22,7 @@ level: China Mathematical Competition (Complementary Test)
 
 > (40 marks) As seen in Fig. 1.1, points $P$, $Q$ are, respectively, the midpoints of $AC$, $BD$ — the two diagonals of cyclic quadrilateral $ABCD$. Let $\angle BPA = \angle DPA$. Prove $\angle AQB = \angle CQD$.
 
-![[src_cn_cmc-complementary-test_b11_w69__Q01.png]]
+![[src_cn_cmc-complementary-test_b11_w69__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -35,7 +38,7 @@ level: China Mathematical Competition (Complementary Test)
 
 > (40 punti) Come si vede nella Fig. 1.1, i punti $P$, $Q$ sono rispettivamente i punti medi di $AC$, $BD$ — le due diagonali del quadrilatero ciclico $ABCD$. Sia $\angle BPA = \angle DPA$. Dimostrare $\angle AQB = \angle CQD$.
 
-![[src_cn_cmc-complementary-test_b11_w69__Q01.png]]
+![[src_cn_cmc-complementary-test_b11_w69__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -58,7 +61,7 @@ level: China Mathematical Competition (Complementary Test)
 > (2) For any positive integer $a$ and arbitrary $b$ ($b \ge 2$) positive integers $r_1, r_2, \ldots, r_b$ that are different from each other, we have
 > $$f(a) \ne f(r_1)f(r_2)\cdots f(r_b).$$
 
-![[src_cn_cmc-complementary-test_b11_w69__Q02.png]]
+![[src_cn_cmc-complementary-test_b11_w69__q02.png]]
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_fattorizzazione|Fattorizzazione]]
@@ -77,7 +80,7 @@ level: China Mathematical Competition (Complementary Test)
 > con le seguenti proprietà: (1) $a_0, a_1, \ldots, a_{n-1}$ sono tutti numeri interi positivi; (2) Per qualsiasi numero intero positivo $a$ e per arbitrari $b$ ($b \ge 2$) numeri interi positivi $r_1, r_2, \ldots, r_b$ tutti diversi tra loro, si ha
 > $$f(a) \ne f(r_1)f(r_2)\cdots f(r_b).$$
 
-![[src_cn_cmc-complementary-test_b11_w69__Q02.png]]
+![[src_cn_cmc-complementary-test_b11_w69__q02.png]]
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_fattorizzazione|Fattorizzazione]]

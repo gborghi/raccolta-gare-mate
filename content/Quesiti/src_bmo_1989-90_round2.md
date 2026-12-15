@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 1989-90 — Round 2
 family: bmo
 year: '1990'
 level: BMO Round 2
+description: >-
+  British Mathematical Olympiad 1989-90 — Round 2: 4 quesiti (1990, BMO Round 2,
+  Regno Unito). Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_1989-90_round2"></div>
 

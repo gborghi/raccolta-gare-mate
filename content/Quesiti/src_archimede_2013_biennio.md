@@ -5,6 +5,9 @@ competition: Giochi di Archimede 2013 - Biennio
 family: archimede
 year: '2013'
 level: biennio
+description: >-
+  Giochi di Archimede 2013 - Biennio: 16 quesiti (biennio, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2013_biennio"></div>
 

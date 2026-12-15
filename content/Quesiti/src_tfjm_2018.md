@@ -5,6 +5,10 @@ competition: Tournoi Français des Jeunes Mathématiciens (TFJM²) 2018
 family: tfjm
 year: '2018'
 level: TFJM²
+description: >-
+  Tournoi Français des Jeunes Mathématiciens (TFJM²) 2018: 9 quesiti (Francia).
+  Argomenti principali: Combinatoria, Logica, giochi, strategie, Aritmetica /
+  Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_tfjm_2018"></div>
 
@@ -46,7 +50,7 @@ level: TFJM²
 >
 > 7. Proposer et étudier d’autres directions de recherche.
 
-![[src_tfjm_2018__Q01.png]]
+![[src_tfjm_2018__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoire]], [[topic_aritmetica|Arithmétique / théorie des nombres]]
 **Metodo:** [[method_casework|Analyse par cas]], [[method_conteggio|Dénombrement]], [[method_simmetria|Exploitation de la symétrie]]
@@ -89,7 +93,7 @@ level: TFJM²
 >
 > 7. Si propongano e si studino altre direzioni di ricerca.
 
-![[src_tfjm_2018__Q01.png]]
+![[src_tfjm_2018__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_conteggio|Conteggio combinatorio]], [[method_simmetria|Sfruttamento della simmetria]]
@@ -131,7 +135,7 @@ level: TFJM²
 >
 > 7. Propose and study other lines of inquiry.
 
-![[src_tfjm_2018__Q01.png]]
+![[src_tfjm_2018__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_casework|Case analysis]], [[method_conteggio|Combinatorial counting]], [[method_simmetria|Using symmetry]]
@@ -186,7 +190,7 @@ level: TFJM²
 >
 > 9. Proposer et étudier d’autres directions de recherche.
 
-![[src_tfjm_2018__Q02.png]]
+![[src_tfjm_2018__q02.png]]
 
 **Topic:** [[topic_aritmetica|Arithmétique / théorie des nombres]], [[topic_algebra|Algèbre]], [[topic_funzionali|Équations fonctionnelles]]
 **Metodo:** [[method_congruenze|Arithmétique modulaire / congruences]], [[method_ricorsione|Récursion]], [[method_estremalita|Principe d'extrémalité]], [[method_casework|Analyse par cas]], [[method_induzione|Récurrence]]
@@ -239,7 +243,7 @@ level: TFJM²
 >
 > 9. Si propongano e si studino altre direzioni di ricerca.
 
-![[src_tfjm_2018__Q02.png]]
+![[src_tfjm_2018__q02.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]], [[topic_funzionali|Equazioni funzionali / successioni]]
 **Metodo:** [[method_congruenze|Aritmetica modulare / congruenze]], [[method_ricorsione|Ricorsione]], [[method_estremalita|Principio di estremalita]], [[method_casework|Analisi per casi]], [[method_induzione|Induzione]]
@@ -291,7 +295,7 @@ level: TFJM²
 >
 > 9. Propose and study other lines of inquiry.
 
-![[src_tfjm_2018__Q02.png]]
+![[src_tfjm_2018__q02.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_algebra|Algebra]], [[topic_funzionali|Functional equations / sequences]]
 **Metodo:** [[method_congruenze|Modular arithmetic / congruences]], [[method_ricorsione|Recursion]], [[method_estremalita|Extremal principle]], [[method_casework|Case analysis]], [[method_induzione|Induction]]
@@ -337,7 +341,7 @@ level: TFJM²
 >
 > 5. Proposer et étudier d’autres directions de recherche.
 
-![[src_tfjm_2018__Q03.png]]
+![[src_tfjm_2018__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoire]], [[topic_logica|Logique, jeux, stratégies]]
 **Metodo:** [[method_casework|Analyse par cas]], [[method_estremalita|Principe d'extrémalité]], [[method_backward|Raisonnement à rebours]]
@@ -381,7 +385,7 @@ level: TFJM²
 >
 > 5. Si propongano e si studino altre direzioni di ricerca.
 
-![[src_tfjm_2018__Q03.png]]
+![[src_tfjm_2018__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica, giochi, strategie]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_estremalita|Principio di estremalita]], [[method_backward|Ragionamento all'indietro]]
@@ -424,7 +428,7 @@ level: TFJM²
 >
 > 5. Propose and study other lines of inquiry.
 
-![[src_tfjm_2018__Q03.png]]
+![[src_tfjm_2018__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_logica|Logic, games and strategies]]
 **Metodo:** [[method_casework|Case analysis]], [[method_estremalita|Extremal principle]], [[method_backward|Working backwards]]
@@ -466,7 +470,7 @@ level: TFJM²
 >
 > 6. Proposer et étudier d’autres directions de recherche.
 
-![[src_tfjm_2018__Q04.png]]
+![[src_tfjm_2018__q04.png]]
 
 **Topic:** [[topic_probabilita|Probabilités et statistique]], [[topic_combinatoria|Combinatoire]]
 **Metodo:** [[method_casework|Analyse par cas]], [[method_conteggio|Dénombrement]]
@@ -506,7 +510,7 @@ level: TFJM²
 >
 > 6. Si propongano e si studino altre direzioni di ricerca.
 
-![[src_tfjm_2018__Q04.png]]
+![[src_tfjm_2018__q04.png]]
 
 **Topic:** [[topic_probabilita|Probabilita e statistica]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_casework|Analisi per casi]], [[method_conteggio|Conteggio combinatorio]]
@@ -545,7 +549,7 @@ level: TFJM²
 >
 > 6. Propose and study other lines of inquiry.
 
-![[src_tfjm_2018__Q04.png]]
+![[src_tfjm_2018__q04.png]]
 
 **Topic:** [[topic_probabilita|Probability and statistics]], [[topic_combinatoria|Combinatorics]]
 **Metodo:** [[method_casework|Case analysis]], [[method_conteggio|Combinatorial counting]]
@@ -588,7 +592,7 @@ level: TFJM²
 >
 > 6. Proposer et étudier d’autres directions de recherche.
 
-![[src_tfjm_2018__Q05.png]]
+![[src_tfjm_2018__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Géométrie plane]], [[topic_trigonometria|Trigonométrie]], [[topic_geometria_analitica|Géométrie analytique]]
 **Metodo:** [[method_trigonometria|Techniques trigonométriques]], [[method_coordinate|Méthode des coordonnées]], [[method_casework|Analyse par cas]], [[method_simmetria|Exploitation de la symétrie]]
@@ -629,7 +633,7 @@ level: TFJM²
 >
 > 6. Si propongano e si studino altre direzioni di ricerca.
 
-![[src_tfjm_2018__Q05.png]]
+![[src_tfjm_2018__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_trigonometria|Tecniche trigonometriche]], [[method_coordinate|Metodo delle coordinate]], [[method_casework|Analisi per casi]], [[method_simmetria|Sfruttamento della simmetria]]
@@ -669,7 +673,7 @@ level: TFJM²
 >
 > 6. Propose and study other lines of inquiry.
 
-![[src_tfjm_2018__Q05.png]]
+![[src_tfjm_2018__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_trigonometria|Trigonometry]], [[topic_geometria_analitica|Coordinate geometry]]
 **Metodo:** [[method_trigonometria|Trigonometric techniques]], [[method_coordinate|Coordinate method]], [[method_casework|Case analysis]], [[method_simmetria|Using symmetry]]

@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 1989 — Round 3
 family: pol
 year: '1989'
 level: Olimpiade Polacca Round 3
+description: >-
+  Olimpiade Matematica Polacca 1989 — Round 3: 6 quesiti (Olimpiade Polacca
+  Round 3, Polonia). Argomenti principali: Combinatoria, Geometria solida,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_1989_r3"></div>
 

@@ -5,6 +5,9 @@ competition: Kangourou 2007 Student finale (maggio)
 family: kangourou
 year: '2007'
 level: kangourou
+description: >-
+  Kangourou 2007 Student finale (maggio): 6 quesiti (kangourou, Italia).
+  Argomenti principali: Geometria piana, Logica, giochi, strategie, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2007_student_maggio"></div>
 
@@ -17,7 +20,7 @@ level: kangourou
 
 *Percorso piu breve sulla superficie del cono*
 
-![[src_kangourou_2007_student_maggio__probS1.png]]
+![[src_kangourou_2007_student_maggio__probs1.png]]
 
 > In un cono circolare retto il raggio del cerchio di base misura $3$ cm e la generatrice $6$ cm. Una formica vuole arrampicarsi sulla superficie laterale del cono dal punto $A$ sul cerchio di base al punto medio della generatrice opposta $BC$ (vedi figura). Quanto misura il percorso più breve che può fare la formica? (vedi figura)
 
@@ -34,7 +37,7 @@ level: kangourou
 
 *Shortest path on the surface of the cone*
 
-![[src_kangourou_2007_student_maggio__probS1.png]]
+![[src_kangourou_2007_student_maggio__probs1.png]]
 
 > In a right circular cone, the radius of the base circle is $3$ cm, and the slant height is $6$ cm. An ant wants to climb up the lateral surface of the cone from point $A$ on the base circle to the midpoint $BC$ of the opposite slant height (see figure). What is the length of the shortest path the ant can take? (see figure)
 
@@ -85,7 +88,7 @@ level: kangourou
 
 *Area minima del triangolo (altezze vincolate)*
 
-![[src_kangourou_2007_student_maggio__probS3.png]]
+![[src_kangourou_2007_student_maggio__probs3.png]]
 
 ```tikz
 \begin{document}
@@ -125,7 +128,7 @@ level: kangourou
 
 *Minimum area of the triangle (constrained altitudes)*
 
-![[src_kangourou_2007_student_maggio__probS3.png]]
+![[src_kangourou_2007_student_maggio__probs3.png]]
 
 ```tikz
 \begin{document}

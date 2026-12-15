@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2002 — Nível 3 — Fase 1
 family: obm
 year: '2002'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2002 — Nível 3 — Fase 1: 25 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2002_n3_f1"></div>
 
@@ -50,7 +54,7 @@ level: OBM Nível 3
 > - **(D)** In nessun semestre (periodo di sei mesi) il fatturato complessivo della società B è stato superiore a quello della società A.
 > - **(E)** La differenza tra i fatturati totali del semestre ha superato i 20 milioni di reais.
 
-![[src_obm_2002_n3_f1__Q01.png]]
+![[src_obm_2002_n3_f1__q01.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -74,7 +78,7 @@ level: OBM Nível 3
 > - **(D)** In no semester (six-month period) was company B's total billing greater than company A's.
 > - **(E)** The difference between the total billings of the semester exceeded 20 million reais.
 
-![[src_obm_2002_n3_f1__Q01.png]]
+![[src_obm_2002_n3_f1__q01.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_logica|Logica]]
 **Metodo:** [[method_casework|Casework]]
@@ -248,7 +252,7 @@ level: OBM Nível 3
 > Successivamente vediamo quattro recipienti in cui Angela verserà dell'acqua, prelevandola da un rubinetto a portata costante. I grafici A e B qui sotto rappresentano il livello dell'acqua (asse verticale) in due dei recipienti, in funzione del tempo (asse orizzontale). Quale dei recipienti corrisponde al grafico A e quale al grafico B, rispettivamente?
 > (A) 3 e 4 (B) 2 e 4 (C) 1 e 3 (D) 2 e 3 (E) 1 e 4
 
-![[src_obm_2002_n3_f1__Q04.png]]
+![[src_obm_2002_n3_f1__q04.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -267,7 +271,7 @@ level: OBM Nível 3
 > Next we see four vessels into which Angela will pour water, from a tap whose flow rate is constant. The graphs A and B below represent the water level (vertical axis) in two of the vessels, according to time (horizontal axis). Which of the vessels corresponds to graph A and which to graph B, respectively?
 > (A) 3 and 4 (B) 2 and 4 (C) 1 and 3 (D) 2 and 3 (E) 1 and 4
 
-![[src_obm_2002_n3_f1__Q04.png]]
+![[src_obm_2002_n3_f1__q04.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_insiemi_funzioni|Insiemi e funzioni]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -499,7 +503,7 @@ level: OBM Nível 3
 > La linea poligonale $AB$ viene tracciata mantenendo sempre lo stesso schema mostrato nella figura. La sua lunghezza totale è pari a:
 > (A) 31 (B) 88 (C) 90 (D) 97 (E) 105
 
-![[src_obm_2002_n3_f1__Q08.png]]
+![[src_obm_2002_n3_f1__q08.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -518,7 +522,7 @@ level: OBM Nível 3
 > The polygonal line $AB$ is drawn keeping always the same pattern shown in the figure. Its total length is equal to:
 > (A) 31 (B) 88 (C) 90 (D) 97 (E) 105
 
-![[src_obm_2002_n3_f1__Q08.png]]
+![[src_obm_2002_n3_f1__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_conteggio|Conteggio]]
@@ -559,7 +563,7 @@ level: OBM Nível 3
 
 > Tracciando segmenti di retta, possiamo dividere un quadrato in due quadrati congruenti, quattro trapezi congruenti e due triangoli congruenti, come indicato nel disegno qui sotto, a sinistra. Eliminando alcune di queste parti, possiamo comporre l'ottagono rappresentato a destra. Che frazione dell'area del quadrato è stata eliminata?
 
-![[src_obm_2002_n3_f1__Q09.png]]
+![[src_obm_2002_n3_f1__q09.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -579,7 +583,7 @@ level: OBM Nível 3
 >
 > (A) $\dfrac{1}{9}$ (B) $\dfrac{2}{9}$ (C) $\dfrac{1}{4}$ (D) $\dfrac{1}{3}$ (E) $\dfrac{3}{8}$
 
-![[src_obm_2002_n3_f1__Q09.png]]
+![[src_obm_2002_n3_f1__q09.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Using symmetry]]
@@ -1187,7 +1191,7 @@ level: OBM Nível 3
 > Nel cerchio sottostante, si ha che $AB=6$, $BC=2$, $AC$ è un diametro e gli angoli $A\hat{B}D$ e $C\hat{B}D$ sono uguali. Qual è il valore di $BD$?
 > (A) $2\sqrt3+1$ (B) $\dfrac{9}{\sqrt5}$ (C) $3\sqrt2$ (D) $2+\sqrt5$ (E) 4
 
-![[src_obm_2002_n3_f1__Q18.png]]
+![[src_obm_2002_n3_f1__q18.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -1206,7 +1210,7 @@ level: OBM Nível 3
 > In the circle below, we have that $AB=6$, $BC=2$, $AC$ is a diameter and the angles $A\hat{B}D$ and $C\hat{B}D$ are equal. What is the value of $BD$?
 > (A) $2\sqrt3+1$ (B) $\dfrac{9}{\sqrt5}$ (C) $3\sqrt2$ (D) $2+\sqrt5$ (E) 4
 
-![[src_obm_2002_n3_f1__Q18.png]]
+![[src_obm_2002_n3_f1__q18.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -1362,7 +1366,7 @@ level: OBM Nível 3
 > In un trapezio $ABCD$ di area 1, la base $BC$ è metà della base $AD$. Sia $K$ il punto medio della diagonale $AC$. La retta $DK$ taglia il lato $AB$ nel punto $L$. L'area del quadrilatero $BCKL$ è uguale a:
 > (A) $\dfrac{3}{4}$ (B) $\dfrac{2}{3}$ (C) $\dfrac{1}{3}$ (D) $\dfrac{2}{9}$ (E) $\dfrac{1}{9}$
 
-![[src_obm_2002_n3_f1__Q21.png]]
+![[src_obm_2002_n3_f1__q21.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -1384,7 +1388,7 @@ level: OBM Nível 3
 > In a trapezoid $ABCD$ of area 1, the base $BC$ measures half of the base $AD$. Let $K$ be the midpoint of the diagonal $AC$. The line $DK$ cuts the side $AB$ at the point $L$. The area of the quadrilateral $BCKL$ is equal to:
 > (A) $\dfrac{3}{4}$ (B) $\dfrac{2}{3}$ (C) $\dfrac{1}{3}$ (D) $\dfrac{2}{9}$ (E) $\dfrac{1}{9}$
 
-![[src_obm_2002_n3_f1__Q21.png]]
+![[src_obm_2002_n3_f1__q21.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -1545,7 +1549,7 @@ level: OBM Nível 3
 > Nel triangolo $ABC$ l'angolo $\hat{A}$ misura $60^\circ$ e l'angolo $\hat{B}$ misura $50^\circ$. Sia $M$ il punto medio del lato $AB$ e sia $P$ il punto del lato $BC$ tale che $AC+CP=BP$. Quanto misura l'angolo $M\hat{P}C$?
 > (A) $120^\circ$ (B) $125^\circ$ (C) $130^\circ$ (D) $135^\circ$ (E) $145^\circ$
 
-![[src_obm_2002_n3_f1__Q24.png]]
+![[src_obm_2002_n3_f1__q24.png]]
 
 **Risposta:** E
 
@@ -1566,7 +1570,7 @@ level: OBM Nível 3
 > In triangle $ABC$, angle $\hat{A}$ measures $60^\circ$ and angle $\hat{B}$ measures $50^\circ$. Let $M$ be the midpoint of side $AB$ and $P$ the point on side $BC$ such that $AC+CP=BP$. What is the measure of angle $M\hat{P}C$?
 > (A) $120^\circ$ (B) $125^\circ$ (C) $130^\circ$ (D) $135^\circ$ (E) $145^\circ$
 
-![[src_obm_2002_n3_f1__Q24.png]]
+![[src_obm_2002_n3_f1__q24.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]

@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 2001 — Round 1
 family: bmo
 year: '2001'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 2001 — Round 1: 5 quesiti (BMO Round 1, Regno
+  Unito). Argomenti principali: Geometria piana, Aritmetica / Teoria dei Numeri,
+  Trigonometria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo1_2001"></div>
 

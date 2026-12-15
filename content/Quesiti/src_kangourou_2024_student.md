@@ -5,6 +5,10 @@ competition: Kangourou 2024 Student (gara individuale)
 family: kangourou
 year: '2024'
 level: kangourou
+description: >-
+  Kangourou 2024 Student (gara individuale): 30 quesiti (kangourou, Italia).
+  Argomenti principali: Geometria piana, Logica, giochi, strategie, Aritmetica /
+  Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2024_student"></div>
 

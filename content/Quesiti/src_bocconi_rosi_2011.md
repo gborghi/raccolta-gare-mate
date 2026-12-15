@@ -5,6 +5,9 @@ competition: Giochi di Rosi 2011
 family: bocconi
 year: '2011'
 level: Giochi di Rosi
+description: >-
+  Giochi di Rosi 2011: 20 quesiti (Italia). Argomenti principali: Algebra,
+  Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_rosi_2011"></div>
 
@@ -52,7 +55,7 @@ level: Giochi di Rosi
 
 > **Quanti triangoli vedete in figura?**
 
-![[src_bocconi_rosi_2011__Q02.png]]
+![[src_bocconi_rosi_2011__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casi_conteggio|Conteggio per casi]]
@@ -69,7 +72,7 @@ level: Giochi di Rosi
 
 > How many triangles do you see in the figure?
 
-![[src_bocconi_rosi_2011__Q02.png]]
+![[src_bocconi_rosi_2011__q02.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_geometria_piana|Plane geometry]]
@@ -184,7 +187,7 @@ level: Giochi di Rosi
 > La figura è composta da quattro triangoli equilateri che hanno il lato di 1 m.
 > **Calcolate la lunghezza della diagonale $AC$.**
 
-![[src_bocconi_rosi_2011__Q06.png]]
+![[src_bocconi_rosi_2011__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Tecniche trigonometriche]]
@@ -201,7 +204,7 @@ level: Giochi di Rosi
 
 > The figure consists of four equilateral triangles with sides measuring 1 m. **Calculate the length of the diagonal $AC$.**
 
-![[src_bocconi_rosi_2011__Q06.png]]
+![[src_bocconi_rosi_2011__q06.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_trigonometria|Trigonometry]]
@@ -220,7 +223,7 @@ level: Giochi di Rosi
 
 > **Esprimete con una frazione il rapporto tra l'area del quadrato scuro e quella dell'intero quadrato.**
 
-![[src_bocconi_rosi_2011__Q07.png]]
+![[src_bocconi_rosi_2011__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]]
@@ -236,7 +239,7 @@ level: Giochi di Rosi
 
 > Express as a fraction the ratio of the area of the dark square to the area of the whole square.
 
-![[src_bocconi_rosi_2011__Q07.png]]
+![[src_bocconi_rosi_2011__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]], [[skill_manipolazione_algebrica|Algebraic manipulation]]
@@ -254,7 +257,7 @@ level: Giochi di Rosi
 > Il cerchio intermedio che compare in figura ha un raggio doppio di quello del cerchio piccolo. Il cerchio più grande ha invece un raggio che è tre volte quello del cerchio piccolo.
 > Sapendo che il cerchio grande ha un'area uguale a $1.113 \text{ cm}^2$, qual è l'area della zona bianca?
 
-![[src_bocconi_rosi_2011__Q08.png]]
+![[src_bocconi_rosi_2011__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_manipolazione_algebrica|Manipolazione algebrica]], [[skill_modellizzazione|Modellizzazione / traduzione del testo]]
@@ -270,7 +273,7 @@ level: Giochi di Rosi
 
 > The intermediate circle shown in the figure has a radius twice that of the small circle. The largest circle, however, has a radius three times that of the small circle. Given that the large circle has an area equal to $1.113 \text{ cm}^2$, what is the area of the white region?
 
-![[src_bocconi_rosi_2011__Q08.png]]
+![[src_bocconi_rosi_2011__q08.png]]
 
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
@@ -473,7 +476,7 @@ level: Giochi di Rosi
 > Tre delle cinque superfici che compaiono in figura hanno la stessa area.
 > **Quali sono?**
 
-![[src_bocconi_rosi_2011__Q15.png]]
+![[src_bocconi_rosi_2011__q15.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Lettura attenta]]
@@ -489,7 +492,7 @@ level: Giochi di Rosi
 
 > Three of the five surfaces shown in the figure have the same area. **Which ones are they?**
 
-![[src_bocconi_rosi_2011__Q15.png]]
+![[src_bocconi_rosi_2011__q15.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Abilita:** [[skill_ragionamento_geometrico|Geometric reasoning]], [[skill_lettura_attenta|Careful reading of the text]]
@@ -507,7 +510,7 @@ level: Giochi di Rosi
 > Disponete nei cerchi attorno al 55 otto numeri naturali, diversi tra di loro e inferiori a 100, in modo tale che il prodotto di tre numeri allineati sia sempre uguale a 1980.
 > **Qual è la somma degli otto numeri che avete disposto attorno al 55?**
 
-![[src_bocconi_rosi_2011__Q16.png]]
+![[src_bocconi_rosi_2011__q16.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_casework|Casework]]
@@ -524,7 +527,7 @@ level: Giochi di Rosi
 
 > Arrange eight distinct natural numbers less than 100 in circles around the 55 such that the product of three numbers aligned in a row is always equal to 1980. **What is the sum of the eight numbers you have arranged around the 55?**
 
-![[src_bocconi_rosi_2011__Q16.png]]
+![[src_bocconi_rosi_2011__q16.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]], [[method_casework|Case analysis]]
@@ -606,7 +609,7 @@ level: Giochi di Rosi
 > Nella piramide che vedete in figura, gli altri numeri (oltre a quelli già scritti) vengono collocati in modo che il numero in ogni mattoncino sia la somma dei numeri scritti nei due mattoncini che lo sostengono.
 > **Quale numero dovete scrivere nel mattoncino vuoto, in basso, in modo poi che nel mattoncino più in alto venga scritto effettivamente 396?**
 
-![[src_bocconi_rosi_2011__Q19.png]]
+![[src_bocconi_rosi_2011__q19.png]]
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_backward|Backward]]
@@ -623,7 +626,7 @@ level: Giochi di Rosi
 
 > In the pyramid shown in the figure, the other numbers (besides those already written) are placed so that the number in each block is the sum of the numbers written in the two blocks that support it. **What number must you write in the empty block at the bottom so that 396 is actually written in the topmost block?**
 
-![[src_bocconi_rosi_2011__Q19.png]]
+![[src_bocconi_rosi_2011__q19.png]]
 
 **Topic:** [[topic_algebra|Algebra]], [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_backward|Working backwards]]

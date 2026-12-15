@@ -5,6 +5,9 @@ competition: Kangourou 2020 Gara marzo Ecolier
 family: kangourou
 year: '2020'
 level: kangourou
+description: >-
+  Kangourou 2020 Gara marzo Ecolier: 24 quesiti (kangourou, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2020_ecolier_marzo"></div>
 

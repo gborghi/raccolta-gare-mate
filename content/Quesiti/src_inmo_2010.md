@@ -5,6 +5,9 @@ competition: Indian National Mathematical Olympiad 2010
 family: inmo
 year: '2010'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 2010: 6 quesiti (INMO). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_2010"></div>
 
@@ -19,7 +22,7 @@ level: INMO
 
 > Let $ABC$ be a triangle with circum-circle $\Gamma$. Let $M$ be a point in the interior of triangle $ABC$ which is also on the bisector of $\angle A$. Let $AM$, $BM$, $CM$ meet $\Gamma$ in $A_1$, $B_1$, $C_1$ respectively. Suppose $P$ is the point of intersection of $A_1C_1$ with $AB$; and $Q$ is the point of intersection of $A_1B_1$ with $AC$. Prove that $PQ$ is parallel to $BC$.
 
-![[src_inmo_2010__Q01.png]]
+![[src_inmo_2010__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -35,7 +38,7 @@ level: INMO
 
 > Sia $ABC$ un triangolo con circonferenza circoscritta $\Gamma$. Sia $M$ un punto interno al triangolo $ABC$ che giace anche sulla bisettrice di $\angle A$. Siano $AM$, $BM$, $CM$ tali che ciascuna intersechi $\Gamma$ rispettivamente nei punti $A_1$, $B_1$, $C_1$. Si supponga che $P$ sia il punto di intersezione di $A_1C_1$ con $AB$, e che $Q$ sia il punto di intersezione di $A_1B_1$ con $AC$. Dimostrare che $PQ$ è parallelo a $BC$.
 
-![[src_inmo_2010__Q01.png]]
+![[src_inmo_2010__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -154,7 +157,7 @@ level: INMO
 
 > Let $ABC$ be an acute-angled triangle with altitude $AK$. Let $H$ be its ortho-centre and $O$ be its circum-centre. Suppose $KOH$ is an acute-angled triangle and $P$ its circum-centre. Let $Q$ be the reflection of $P$ in the line $HO$. Show that $Q$ lies on the line joining the mid-points of $AB$ and $AC$.
 
-![[src_inmo_2010__Q05.png]]
+![[src_inmo_2010__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]
@@ -170,7 +173,7 @@ level: INMO
 
 > Sia $ABC$ un triangolo acutangolo con altezza $AK$. Sia $H$ il suo ortocentro e $O$ il suo circocentro. Si supponga che $KOH$ sia un triangolo acutangolo e che $P$ ne sia il circocentro. Sia $Q$ il riflesso di $P$ rispetto alla retta $HO$. Dimostrare che $Q$ giace sulla retta che congiunge i punti medi di $AB$ e $AC$.
 
-![[src_inmo_2010__Q05.png]]
+![[src_inmo_2010__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]]

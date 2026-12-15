@@ -5,6 +5,9 @@ competition: Concours Général des Lycées 2008 — Matematica
 family: concours_generale
 year: '2008'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 2008 — Matematica: 3 quesiti (Francia). Argomenti
+  principali: Algebra, Geometria analitica, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_2008"></div>
 

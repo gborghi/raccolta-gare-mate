@@ -5,6 +5,9 @@ competition: China National Team Selection Test 2021
 family: ctst
 year: '2021'
 level: China National Team Selection Test
+description: >-
+  China National Team Selection Test 2021: 24 quesiti (Cina). Argomenti
+  principali: Combinatoria, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_ctst_2021"></div>
 
@@ -153,7 +156,7 @@ level: China National Team Selection Test
 
 > As illustrated in Fig. 5.1, circle $\Gamma$ is tangent to $AB$ and $AC$ at $B$ and $C$ respectively; $D$ is the midpoint of $AC$; $O$ is the circumcenter of $\triangle ABC$. A circle $\Omega$ touches $BC$ and the minor arc $\widehat{BC}$ of $\Gamma$ at $P$, and meets $AB$ at $Q$ other than $A$. It is known that the midpoint $R$ of the minor arc $\widehat{PQ}$ (on $\Omega$) satisfies $CR \perp AB$. Let $L$ be the intersection of rays $PQ$ and $CA$; $M$ be the midpoint of $AL$; $N$ be the midpoint of $BR$; $X$ be the foot of the perpendicular from $M$ to $ON$. Show that the circumcircle of $\triangle DNX$ passes through the centre of circle $\Omega$.
 
-![[src_cn_ctst_2021__Q05.png]]
+![[src_cn_ctst_2021__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_coordinate|Coordinate]]
@@ -169,7 +172,7 @@ level: China National Team Selection Test
 
 > Come illustrato nella Fig. 5.1, il cerchio $\Gamma$ è tangente a $AB$ e a $AC$ rispettivamente nei punti $B$ e $C$; $D$ è il punto medio di $AC$; $O$ è il circocentro di $\triangle ABC$. Un cerchio $\Omega$ tocca $BC$ e l'arco minore $\widehat{BC}$ di $\Gamma$ nel punto $P$, e incontra $AB$ nel punto $Q$, diverso da $A$. È noto che il punto medio $R$ dell'arco minore $\widehat{PQ}$ (su $\Omega$) soddisfa $CR \perp AB$. Sia $L$ l'intersezione dei raggi $PQ$ e $CA$; sia $M$ il punto medio di $AL$; sia $N$ il punto medio di $BR$; sia $X$ il piede della perpendicolare condotta da $M$ a $ON$. Dimostrare che il cerchio circoscritto a $\triangle DNX$ passa per il centro del cerchio $\Omega$.
 
-![[src_cn_ctst_2021__Q05.png]]
+![[src_cn_ctst_2021__q05.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
@@ -229,7 +232,7 @@ level: China National Team Selection Test
 
 > As shown in Fig. 1.1, quadrilateral $ABCD$ is inscribed in circle $\Gamma$, with $AB = BC = CD$. Let $I$ be the incentre of $\triangle ABC$ and $J$ be the incentre of $\triangle BCD$. Let $K$ be a point on the circumcircle of $\triangle BIC$ (other than $B$, $I$, $C$), and let $E$, $F$ be the contact points of the incircles of $\triangle ABC$ and $\triangle BCD$ with $BC$ respectively. Let $P$ be the intersection of lines $CJ$ and $BK$. Prove that $A$, $C$, $P$ are collinear and that $P$ lies on circle $\Gamma$.
 
-![[src_cn_ctst_2021__Q07.png]]
+![[src_cn_ctst_2021__q07.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -245,7 +248,7 @@ level: China National Team Selection Test
 
 > Come mostrato nella Fig. 1.1, il quadrilatero $ABCD$ è inscritto nella circonferenza $\Gamma$, con $AB = BC = CD$. Sia $I$ l'incentro di $\triangle ABC$ e sia $J$ l'incentro di $\triangle BCD$. Sia $K$ un punto sulla circonferenza circoscritta a $\triangle BIC$ (diverso da $B$, $I$, $C$), e siano $E$, $F$ i punti di contatto delle cerchio inscritto di $\triangle ABC$ e $\triangle BCD$ con $BC$, rispettivamente. Sia $P$ l'intersezione delle rette $CJ$ e $BK$. Dimostrare che $A$, $C$, $P$ sono allineati e che $P$ giace sulla circonferenza $\Gamma$.
 
-![[src_cn_ctst_2021__Q07.png]]
+![[src_cn_ctst_2021__q07.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
@@ -660,7 +663,7 @@ level: China National Team Selection Test
 
 > As illustrated in Fig. 2.1, circle $\Omega$ is inscribed in triangle $\triangle ABC$; $I$ is the incentre of $\triangle ABC$; $O$ is the circumcenter of $\triangle ABC$. Let $M$ and $N$ be the midpoints of arc $\widehat{BAC}$ and arc $\widehat{BC}$ of the circumcircle, respectively. Let $D$ be a point on arc $\widehat{AC}$ (not containing $B$) such that $AD \parallel BC$. Let $F$ be a point inside $\triangle ABC$ satisfying $IF \parallel BC$ and $\angle BAF = \angle CAF$. Let $K$ be the intersection of lines $AF$ and $DI$; let $L$ be the intersection of lines $AF$ and the line through $N$ and some constructed point. Prove: $MK \perp NL$.
 
-![[src_cn_ctst_2021__Q20.png]]
+![[src_cn_ctst_2021__q20.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -674,7 +677,7 @@ level: China National Team Selection Test
 *Cerchio inscritto e incentro I di un triangolo; punto F tale che IF è parallela a BC e gli angoli alla base sono uguali; dimostrare una perpendicolarità.*
 > Come illustrato nella Fig. 2.1, il cerchio $\Omega$ è inscritto nel triangolo $\triangle ABC$; $I$ è l'incentro di $\triangle ABC$; $O$ è il circocentro di $\triangle ABC$. Siano $M$ e $N$ i punti medi dell'arco $\widehat{BAC}$ e dell'arco $\widehat{BC}$ della circonferenza circoscritta, rispettivamente. Sia $D$ un punto sull'arco $\widehat{AC}$ (che non contiene $B$) tale che $AD \parallel BC$. Sia $F$ un punto interno a $\triangle ABC$ che soddisfa $IF \parallel BC$ e $\angle BAF = \angle CAF$. Sia $K$ l'intersezione delle rette $AF$ e $DI$; sia $L$ l'intersezione della retta $AF$ e della retta passante per $N$ e un certo punto costruito. Dimostrare: $MK \perp NL$.
 
-![[src_cn_ctst_2021__Q20.png]]
+![[src_cn_ctst_2021__q20.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]

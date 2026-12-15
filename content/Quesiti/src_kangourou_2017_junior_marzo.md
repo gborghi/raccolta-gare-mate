@@ -5,6 +5,10 @@ competition: Kangourou 2017 Junior - Gara 16 marzo
 family: kangourou
 year: '2017'
 level: kangourou
+description: >-
+  Kangourou 2017 Junior - Gara 16 marzo: 30 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2017_junior_marzo"></div>
 

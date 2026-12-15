@@ -5,6 +5,9 @@ competition: Coppa Fermat 2005 - Gara a squadre (Genova)
 family: archimede
 year: '2005'
 level: squadre
+description: >-
+  Coppa Fermat 2005 - Gara a squadre (Genova): 24 quesiti (Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_gs_2005"></div>
 

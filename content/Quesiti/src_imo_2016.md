@@ -5,6 +5,9 @@ competition: IMO 2016 papers
 family: imo
 year: '2016'
 level: IMO
+description: >-
+  IMO 2016 papers: 6 quesiti (Italia). Argomenti principali: Combinatoria,
+  Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_2016"></div>
 

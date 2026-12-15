@@ -5,6 +5,10 @@ competition: Giochi di Archimede 2004 - Gara Triennio
 family: archimede
 year: '2004'
 level: triennio
+description: >-
+  Giochi di Archimede 2004 - Gara Triennio: 13 quesiti (triennio, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2004_triennio"></div>
 

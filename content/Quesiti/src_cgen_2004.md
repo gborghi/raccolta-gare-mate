@@ -5,6 +5,9 @@ competition: Concours Général des Lycées 2004 — Matematica
 family: concours_generale
 year: '2004'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 2004 — Matematica: 6 quesiti (Francia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_2004"></div>
 
@@ -75,7 +78,7 @@ level: Concours Général
 > 
 > b. Mostrare che, per rendere razionale il $L(n,k)$, è necessario e sufficiente soddisfare la seguente condizione: $(C_1)$: esiste un $a \in \mathbb{N}$ tale che $n(n-1) - k(k-1) = 4a^2$.
 
-![[src_cgen_2004__Q01.png]]
+![[src_cgen_2004__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Tecniche trigonometriche]], [[method_simmetria|Sfruttamento della simmetria]]
@@ -110,7 +113,7 @@ level: Concours Général
 >    b. Show that, in order for $L(n,k)$ to be rational, it is necessary and sufficient that the following condition be satisfied:
 >    $(C_1)$: there exists $a \in \mathbb{N}$ such that $n(n-1) - k(k-1) = 4a^2$.
 
-![[src_cgen_2004__Q01.png]]
+![[src_cgen_2004__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_simmetria|Simmetria]]
@@ -164,7 +167,7 @@ level: Concours Général
 > 
 > 4. Se $n$ è un numero intero strettamente superiore a $2$ e $k$ è un numero intero tale che $1 \le k \le n-1$. Dimostrare che $L(n,k)$ è razionale se, e solo se, i punti di $\Sigma$ dell'abcissa $n$ e ordinate $k$ hanno un numero intero.
 
-![[src_cgen_2004__Q02.png]]
+![[src_cgen_2004__q02.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_geometria_solida|Geometria solida]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]], [[method_simmetria|Sfruttamento della simmetria]], [[method_fattorizzazione|Fattorizzazione / manipolazione algebrica]]
@@ -190,7 +193,7 @@ level: Concours Général
 > 
 > 4. Let $n$ be an integer strictly greater than $2$ and $k$ an integer such that $1 \le k \le n-1$. Show that $L(n,k)$ is rational if, and only if, the points of $\Sigma$ of abscissa $n$ and ordinate $k$ have an integer cote.
 
-![[src_cgen_2004__Q02.png]]
+![[src_cgen_2004__q02.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_geometria_solida|Geometria solida]], [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Simmetria]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]

@@ -5,6 +5,9 @@ competition: Regional Mathematical Olympiad 1990
 family: rmo
 year: '1990'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 1990: 8 quesiti (RMO, India). Argomenti
+  principali: Geometria piana, Aritmetica / Teoria dei Numeri, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_1990"></div>
 

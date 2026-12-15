@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2009 — Nível 2 — Fase 2
 family: obm
 year: '2009'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 2009 — Nível 2 — Fase 2: 9 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2009_n2_f2"></div>
 
@@ -216,7 +220,7 @@ level: OBM Nível 2
 
 > Nella figura sottostante, $ABCD$ e $EFGH$ sono quadrati di lato lungo $48\,\text{cm}$. Sapendo che $A$ è il punto medio di $EF$ e che $G$ è il punto medio di $DC$, determina l'area della regione ombreggiata (evidenziata) in $\text{cm}^2$.
 
-![[src_obm_2009_n2_f2__Q05.png]]
+![[src_obm_2009_n2_f2__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_casework|Casework]]
@@ -232,7 +236,7 @@ level: OBM Nível 2
 
 > In the figure below, $ABCD$ and $EFGH$ are squares with side length $48\,\text{cm}$. Knowing that $A$ is the midpoint of $EF$ and $G$ is the midpoint of $DC$, determine the area of the shaded (highlighted) region in $\text{cm}^2$.
 
-![[src_obm_2009_n2_f2__Q05.png]]
+![[src_obm_2009_n2_f2__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_casework|Casework]]
@@ -283,7 +287,7 @@ level: OBM Nível 2
 >
 > Qual è la somma dei numeri nelle celle evidenziate?
 
-![[src_obm_2009_n2_f2__Q06.png]]
+![[src_obm_2009_n2_f2__q06.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_congruenze|Congruenze]], [[method_conteggio|Conteggio]]
@@ -303,7 +307,7 @@ level: OBM Nível 2
 > 
 > What is the sum of the numbers in the highlighted cells?
 
-![[src_obm_2009_n2_f2__Q06.png]]
+![[src_obm_2009_n2_f2__q06.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_congruenze|Congruenze]], [[method_conteggio|Conteggio]]

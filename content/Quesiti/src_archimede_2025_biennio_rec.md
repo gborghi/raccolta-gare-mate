@@ -5,6 +5,10 @@ competition: Giochi di Archimede 2025 - Biennio (prova di riserva)
 family: archimede
 year: '2025'
 level: biennio
+description: >-
+  Giochi di Archimede 2025 - Biennio (prova di riserva): 16 quesiti (biennio,
+  Italia). Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri,
+  Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2025_biennio_rec"></div>
 

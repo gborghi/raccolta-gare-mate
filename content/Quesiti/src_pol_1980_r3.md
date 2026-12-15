@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 1980 — Round 3
 family: pol
 year: '1980'
 level: Olimpiade Polacca Round 3
+description: >-
+  Olimpiade Matematica Polacca 1980 — Round 3: 6 quesiti (Olimpiade Polacca
+  Round 3, Polonia). Argomenti principali: Algebra, Combinatoria, Aritmetica /
+  Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_1980_r3"></div>
 

@@ -5,6 +5,9 @@ competition: China Mathematical Competition (Second Round) 2021
 family: cmc-second-round
 year: '2021'
 level: China Mathematical Competition (Second Round)
+description: >-
+  China Mathematical Competition (Second Round) 2021: 14 quesiti (Cina).
+  Argomenti principali: Algebra, Disuguaglianze, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmc-second-round_2021"></div>
 
@@ -52,7 +55,7 @@ level: China Mathematical Competition (Second Round)
 
 > (Test Paper A, Problem 2) As shown in the figure, in $\triangle ABC$, $M$ is the midpoint of side $AC$. $D$, $E$ are two points on the tangent of the circumcircle of $\triangle ABC$ at point $A$, satisfying $HD \parallel AB$ and $A$ is the midpoint of segment $DE$. The circle passing through points $A$, $B$, $E$ intersects side $AC$ at point $P$. The circle passing through points $A$, $D$, $P$ intersects the extension of $DM$ at point $Q$. Prove that $\angle BCQ = \angle BAC$.
 
-![[src_cn_cmc-second-round_2021__Q02.png]]
+![[src_cn_cmc-second-round_2021__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -68,7 +71,7 @@ level: China Mathematical Competition (Second Round)
 
 > (Schema d'esame A, Problema 2) Come mostrato nella figura, in $\triangle ABC$, $M$ è il punto medio del lato $AC$. $D$, $E$ sono due punti sulla tangente alla circonferenza circoscritta di $\triangle ABC$ nel punto $A$, tali che $HD \parallel AB$ e $A$ è il punto medio del segmento $DE$. La circonferenza passante per i punti $A$, $B$, $E$ interseca il lato $AC$ nel punto $P$. La circonferenza passante per i punti $A$, $D$, $P$ interseca il prolungamento di $DM$ nel punto $Q$. Dimostrare che $\angle BCQ = \angle BAC$.
 
-![[src_cn_cmc-second-round_2021__Q02.png]]
+![[src_cn_cmc-second-round_2021__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -148,7 +151,7 @@ level: China Mathematical Competition (Second Round)
 
 > (Test Paper A1, Problem 1) As shown in the figure, in $\triangle ABC$, $AB > AC$. Two points $X$, $Y$ in $\triangle ABC$ are on the bisector of $\angle BAC$ and satisfy $\angle ABX = \angle ACY$. Let the extension of $BX$ and segment $CY$ intersect at point $P$. The circumcircle $\omega_1$ of $\triangle BPY$ and the circumcircle $\omega_2$ of $\triangle CPX$ intersect at $P$ and another point $Q$. Prove that points $A$, $P$, $Q$ are collinear.
 
-![[src_cn_cmc-second-round_2021__Q05.png]]
+![[src_cn_cmc-second-round_2021__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -164,7 +167,7 @@ level: China Mathematical Competition (Second Round)
 
 > (Compito d'esame A1, Problema 1) Come mostrato nella figura, in $\triangle ABC$, $AB > AC$. Due punti $X$, $Y$ in $\triangle ABC$ giacciono sulla bisettrice di $\angle BAC$ e soddisfano $\angle ABX = \angle ACY$. Sia $P$ l'intersezione tra il prolungamento di $BX$ e il segmento $CY$. La circonferenza circoscritta $\omega_1$ di $\triangle BPY$ e la circonferenza circoscritta $\omega_2$ di $\triangle CPX$ si intersecano in $P$ e in un altro punto $Q$. Dimostrare che i punti $A$, $P$, $Q$ sono allineati.
 
-![[src_cn_cmc-second-round_2021__Q05.png]]
+![[src_cn_cmc-second-round_2021__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -248,7 +251,7 @@ level: China Mathematical Competition (Second Round)
 
 > (Test Paper B, Problem 1) As shown in the figure, $I$ is the incentre of $\triangle ABC$, $AB > AC$. Points $P$, $Q$ are the projections of $I$ on sides $AB$, $AC$, respectively. Line $PQ$ intersects the circumcircle of $\triangle ABC$ at points $X$, $Y$ ($P$ is between $X$ and $Y$). Given that points $B$, $I$, $P$, $X$ are concyclic, prove that points $C$, $I$, $Q$, $Y$ are concyclic.
 
-![[src_cn_cmc-second-round_2021__Q08.png]]
+![[src_cn_cmc-second-round_2021__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -264,7 +267,7 @@ level: China Mathematical Competition (Second Round)
 
 > (Compito d'esame B, Problema 1) Come mostrato nella figura, $I$ è il centro del cerchio inscritto di $\triangle ABC$, $AB > AC$. I punti $P$, $Q$ sono le proiezioni di $I$ sui lati $AB$, $AC$, rispettivamente. La retta $PQ$ interseca la circonferenza circoscritta a $\triangle ABC$ nei punti $X$, $Y$ ($P$ si trova tra $X$ e $Y$). Sapendo che i punti $B$, $I$, $P$, $X$ sono concyclici, dimostrare che i punti $C$, $I$, $Q$, $Y$ sono concyclici.
 
-![[src_cn_cmc-second-round_2021__Q08.png]]
+![[src_cn_cmc-second-round_2021__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -382,7 +385,7 @@ level: China Mathematical Competition (Second Round)
 
 > (Test Paper B1, Problem 2) As shown in the figure, in $\triangle ABC$, $AB > AC$. Points $X$, $Y$ in $\triangle ABC$ are on the bisector of $\angle BAC$, satisfying $\angle ABX = \angle ACY$. Let the extension of $BX$ and segment $CY$ intersect at point $P$. The circumcircle $\omega_1$ of $\triangle BPY$ and the circumcircle $\omega_2$ of $\triangle CPX$ intersect at $P$ and another point $Q$. Prove that points $A$, $P$, $Q$ are collinear.
 
-![[src_cn_cmc-second-round_2021__Q12.png]]
+![[src_cn_cmc-second-round_2021__q12.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -398,7 +401,7 @@ level: China Mathematical Competition (Second Round)
 
 > (Compito d'esame B1, Problema 2) Come mostrato nella figura, in $\triangle ABC$, $AB > AC$. I punti $X$, $Y$ in $\triangle ABC$ giacciono sull'asse bisettrice di $\angle BAC$, soddisfacendo $\angle ABX = \angle ACY$. Sia $P$ l'intersezione tra il prolungamento di $BX$ e il segmento $CY$. La circonferenza circoscritta $\omega_1$ di $\triangle BPY$ e la circonferenza circoscritta $\omega_2$ di $\triangle CPX$ si intersecano in $P$ e in un altro punto $Q$. Dimostrare che i punti $A$, $P$, $Q$ sono allineati.
 
-![[src_cn_cmc-second-round_2021__Q12.png]]
+![[src_cn_cmc-second-round_2021__q12.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]

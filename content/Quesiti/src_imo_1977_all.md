@@ -5,6 +5,10 @@ competition: IMO 1977 (Nineteenth International Olympiad)
 family: imo
 year: '1977'
 level: IMO
+description: >-
+  IMO 1977 (Nineteenth International Olympiad): 6 quesiti (Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Equazioni funzionali /
+  successioni, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_1977_all"></div>
 

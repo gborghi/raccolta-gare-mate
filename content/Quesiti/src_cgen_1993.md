@@ -5,6 +5,9 @@ competition: Concours Général des Lycées 1993 — Matematica
 family: concours_generale
 year: '1993'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 1993 — Matematica: 5 quesiti (Francia). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_1993"></div>
 

@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 1998 — Nível 2 — Fase 1
 family: obm
 year: '1998'
 level: OBM Nível 2
+description: >-
+  Olimpíada Brasileira de Matemática 1998 — Nível 2 — Fase 1: 20 quesiti (OBM
+  Nível 2). Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra,
+  Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_1998_n2_f1"></div>
 
@@ -280,7 +284,7 @@ level: OBM Nível 2
 > D) 3
 > E) 3.5
 
-![[src_obm_1998_n2_f1__Q05.png]]
+![[src_obm_1998_n2_f1__q05.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -302,7 +306,7 @@ level: OBM Nível 2
 > D) 3
 > E) 3.5
 
-![[src_obm_1998_n2_f1__Q05.png]]
+![[src_obm_1998_n2_f1__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate method]]
@@ -544,7 +548,7 @@ level: OBM Nível 2
 > D) 12.5
 > E) $5\sqrt{3}$
 
-![[src_obm_1998_n2_f1__Q09.png]]
+![[src_obm_1998_n2_f1__q09.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
@@ -566,7 +570,7 @@ level: OBM Nível 2
 > D) 12.5
 > E) $5\sqrt{3}$
 
-![[src_obm_1998_n2_f1__Q09.png]]
+![[src_obm_1998_n2_f1__q09.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -748,7 +752,7 @@ level: OBM Nível 2
 > D) 56
 > E) 42
 
-![[src_obm_1998_n2_f1__Q12.png]]
+![[src_obm_1998_n2_f1__q12.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Lettura attenta]]
@@ -769,7 +773,7 @@ level: OBM Nível 2
 > D) 56
 > E) 42
 
-![[src_obm_1998_n2_f1__Q12.png]]
+![[src_obm_1998_n2_f1__q12.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Abilita:** [[skill_modellizzazione|Modellizzazione]], [[skill_ragionamento_geometrico|Ragionamento geometrico]], [[skill_lettura_attenta|Lettura attenta]]
@@ -1169,7 +1173,7 @@ level: OBM Nível 2
 > D) 20
 > E) 16
 
-![[src_obm_1998_n2_f1__Q18.png]]
+![[src_obm_1998_n2_f1__q18.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_casework|Casework]], [[method_conteggio|Conteggio]]
@@ -1193,7 +1197,7 @@ level: OBM Nível 2
 > D) 20
 > E) 16
 
-![[src_obm_1998_n2_f1__Q18.png]]
+![[src_obm_1998_n2_f1__q18.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_casework|Casework]], [[method_conteggio|Conteggio]]

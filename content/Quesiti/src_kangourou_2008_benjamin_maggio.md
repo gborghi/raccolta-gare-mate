@@ -5,6 +5,10 @@ competition: Kangourou 2008 Benjamin finale (maggio)
 family: kangourou
 year: '2008'
 level: kangourou
+description: >-
+  Kangourou 2008 Benjamin finale (maggio): 6 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2008_benjamin_maggio"></div>
 
@@ -17,7 +21,7 @@ level: kangourou
 
 *Area triangolo equilatero inscritto vs meta cerchio*
 
-![[src_kangourou_2008_benjamin_maggio__probB1.png]]
+![[src_kangourou_2008_benjamin_maggio__probb1.png]]
 
 ```tikz
 \begin{document}
@@ -45,7 +49,7 @@ level: kangourou
 
 *Area of an inscribed equilateral triangle vs. half a circle*
 
-![[src_kangourou_2008_benjamin_maggio__probB1.png]]
+![[src_kangourou_2008_benjamin_maggio__probb1.png]]
 
 ```tikz
 \begin{document}
@@ -75,7 +79,7 @@ level: kangourou
 
 *Eliminare due caselle per rendere vera l'uguaglianza*
 
-![[src_kangourou_2008_benjamin_maggio__probB2.png]]
+![[src_kangourou_2008_benjamin_maggio__probb2.png]]
 
 > Nella griglia sottostante non si può eliminare il simbolo «$\times$», ma si possono eliminare due caselle, in modo che l'uguaglianza che ne risulta sia verificata. Scrivi tale uguaglianza.
 > 
@@ -94,7 +98,7 @@ level: kangourou
 
 *Remove two boxes to make the equality true*
 
-![[src_kangourou_2008_benjamin_maggio__probB2.png]]
+![[src_kangourou_2008_benjamin_maggio__probb2.png]]
 
 > In the grid below, the symbol "$\times$" cannot be removed, but two cells can be removed so that the resulting equality holds. Write such an equality.
 >

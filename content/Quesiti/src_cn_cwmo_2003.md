@@ -5,6 +5,9 @@ competition: China Western Mathematical Olympiad 2003
 family: cwmo
 year: '2003'
 level: China Western Mathematical Olympiad
+description: >-
+  China Western Mathematical Olympiad 2003: 8 quesiti (Cina). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cwmo_2003"></div>
 
@@ -19,7 +22,7 @@ level: China Western Mathematical Olympiad
 
 > Put numbers $1, 2, 3, 4, 5, 6, 7$ and $8$ at the vertices of a cube, such that the sum of any three numbers on any face is not less than $10$. Find the minimum sum of the four numbers on a face.
 
-![[src_cn_cwmo_2003__Q01.png]]
+![[src_cn_cwmo_2003__q01.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_solida|Solid geometry]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]]
@@ -36,7 +39,7 @@ level: China Western Mathematical Olympiad
 
 > Colloca i numeri $1, 2, 3, 4, 5, 6, 7$ e $8$ sui vertici di un cubo, in modo che la somma di tre numeri qualsiasi su una faccia qualsiasi non sia inferiore a $10$. Determinare la somma minima dei quattro numeri su una faccia.
 
-![[src_cn_cwmo_2003__Q01.png]]
+![[src_cn_cwmo_2003__q01.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_solida|Geometria solida]]
@@ -119,7 +122,7 @@ level: China Western Mathematical Olympiad
 
 > Suppose the sum of distances from any point $P$ on a convex quadrilateral $ABCD$ to lines $AB$, $BC$, $CD$ and $DA$ is constant. Prove that $ABCD$ is a parallelogram.
 
-![[src_cn_cwmo_2003__Q04.png]]
+![[src_cn_cwmo_2003__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -135,7 +138,7 @@ level: China Western Mathematical Olympiad
 
 > Supponiamo che la somma delle distanze da un qualunque punto $P$ appartenente a un quadrilatero convesso $ABCD$ alle rette $AB$, $BC$, $CD$ e $DA$ sia costante. Dimostrare che $ABCD$ è un parallelogramma.
 
-![[src_cn_cwmo_2003__Q04.png]]
+![[src_cn_cwmo_2003__q04.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -185,7 +188,7 @@ level: China Western Mathematical Olympiad
 
 > Suppose the convex quadrilateral $ABCD$ has an inscribed circle. The circle touches $AB$, $BC$, $CD$, $DA$ at $A_1$, $B_1$, $C_1$, $D_1$ respectively. Let $H$ be the midpoint of $D_1 A_1$, and lines $A_1 B_1$ and $D_1 C_1$ meet at $E$. Let $F$ and $G$ be the midpoints of sides $B_1 C_1$ and $D_1 A_1$ respectively, and lines $A_1 D_1$ and $B_1 C_1$ meet at point $I$. Prove that $E$, $F$, $G$, $H$ lie on one circle if and only if $ABCD$ is a cyclic quadrilateral.
 
-![[src_cn_cwmo_2003__Q06.png]]
+![[src_cn_cwmo_2003__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -201,7 +204,7 @@ level: China Western Mathematical Olympiad
 
 > Supponiamo che il quadrilatero convesso $ABCD$ abbia una circonferenza inscritta. La circonferenza è tangente a $AB$, $BC$, $CD$, $DA$ rispettivamente nei punti $A_1$, $B_1$, $C_1$, $D_1$. Sia $H$ il punto medio di $D_1 A_1$, e le rette $A_1 B_1$ e $D_1 C_1$ si incontrino in $E$. Siano $F$ e $G$ i punti medi dei lati $B_1 C_1$ e $D_1 A_1$ rispettivamente, e le rette $A_1 D_1$ e $B_1 C_1$ si incontrino nel punto $I$. Dimostrare che $E$, $F$, $G$, $H$ giacciono su una circonferenza se e solo se $ABCD$ è un quadrilatero ciclico.
 
-![[src_cn_cwmo_2003__Q06.png]]
+![[src_cn_cwmo_2003__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]

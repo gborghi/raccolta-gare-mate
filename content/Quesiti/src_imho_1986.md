@@ -5,6 +5,10 @@ competition: IMO 1986 (XXVII International Mathematical Olympiad)
 family: imo
 year: '1986'
 level: IMO
+description: >-
+  IMO 1986 (XXVII International Mathematical Olympiad): 5 quesiti (Italia).
+  Argomenti principali: Algebra, Geometria piana, Aritmetica / Teoria dei
+  Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_1986"></div>
 

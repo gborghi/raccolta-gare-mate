@@ -5,6 +5,9 @@ competition: Concours Général des Lycées 2016 — Matematica
 family: concours_generale
 year: '2016'
 level: Concours Général
+description: >-
+  Concours Général des Lycées 2016 — Matematica: 3 quesiti (Francia). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria analitica.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cgen_2016"></div>
 
@@ -229,7 +232,7 @@ level: Concours Général
 > 
 > Concludere che se l'osservatore vede la foresta attraverso la prima riga, allora vede fuori dalla foresta.
 
-![[src_cgen_2016__Q02.png]]
+![[src_cgen_2016__q02.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Metodo delle coordinate]], [[method_congruenze|Aritmetica modulare / congruenze]], [[method_simmetria|Sfruttamento della simmetria]], [[method_casework|Analisi per casi]], [[method_colorazione|Colorazione / parita]]
@@ -270,7 +273,7 @@ level: Concours Général
 > 
 > \textbf{6.} Conclude that if the observer sees the forest through the first row, then he sees out of the forest.
 
-![[src_cgen_2016__Q02.png]]
+![[src_cgen_2016__q02.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_geometria_piana|Plane geometry]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_congruenze|Congruenze]], [[method_simmetria|Simmetria]], [[method_casework|Casework]], [[method_colorazione|Colouring / parity]]

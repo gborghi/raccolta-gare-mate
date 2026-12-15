@@ -5,6 +5,9 @@ competition: Indian Olympiad Qualifier in Mathematics (IOQM) 2025 — Sep 28
 family: ioqm
 year: '2025'
 level: IOQM
+description: >-
+  Indian Olympiad Qualifier in Mathematics (IOQM) 2025 — Sep 28: 30 quesiti.
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_ioqm_2025_sep28"></div>
 

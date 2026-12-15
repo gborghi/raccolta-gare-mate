@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2005 — Nível 3 — Fase 1
 family: obm
 year: '2005'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2005 — Nível 3 — Fase 1: 25 quesiti (OBM
+  Nível 3). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2005_n3_f1"></div>
 
@@ -93,7 +97,7 @@ level: OBM Nível 3
 > $L$, $M$ e $N$ sono i punti medi dei spigoli del cubo, come mostra la figura. Qual è la misura dell'angolo $L\hat{M}N$?
 > (A) $90^\circ$ (B) $105^\circ$ (C) $120^\circ$ (D) $135^\circ$ (E) $150^\circ$
 
-![[src_obm_2005_n3_f1__Q02.png]]
+![[src_obm_2005_n3_f1__q02.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -112,7 +116,7 @@ level: OBM Nível 3
 > $L$, $M$ and $N$ are midpoints of edges of the cube, as the figure shows. What is the measure of the angle $L\hat{M}N$?
 > (A) $90^\circ$ (B) $105^\circ$ (C) $120^\circ$ (D) $135^\circ$ (E) $150^\circ$
 
-![[src_obm_2005_n3_f1__Q02.png]]
+![[src_obm_2005_n3_f1__q02.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometric techniques]]
@@ -151,7 +155,7 @@ level: OBM Nível 3
 > Nella figura, la retta $PQ$ tocca, in $N$, la circonferenza che passa per $L$, $M$ e $N$. La retta $LM$ interseca la retta $PQ$ in $R$. Se $LM = LN$ e la misura dell'angolo $P\hat{N}L$ è $\alpha$, con $\alpha < 60^\circ$, qual è la misura dell'angolo $L\hat{R}P$?
 > (A) $3\alpha - 180^\circ$ (B) $180^\circ - 2\alpha$ (C) $180^\circ - \alpha$ (D) $90^\circ - \dfrac{\alpha}{2}$ (E) $\alpha$
 
-![[src_obm_2005_n3_f1__Q03.png]]
+![[src_obm_2005_n3_f1__q03.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -169,7 +173,7 @@ level: OBM Nível 3
 > In the figure, the line $PQ$ touches at $N$ the circle that passes through $L$, $M$ and $N$. The line $LM$ cuts the line $PQ$ at $R$. If $LM = LN$ and the measure of the angle $P\hat{N}L$ is $\alpha$, with $\alpha < 60^\circ$, what is the measure of the angle $L\hat{R}P$?
 > (A) $3\alpha - 180^\circ$ (B) $180^\circ - 2\alpha$ (C) $180^\circ - \alpha$ (D) $90^\circ - \dfrac{\alpha}{2}$ (E) $\alpha$
 
-![[src_obm_2005_n3_f1__Q03.png]]
+![[src_obm_2005_n3_f1__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Abilita:** [[skill_ragionamento_geometrico|Ragionamento geometrico]]
@@ -379,7 +383,7 @@ level: OBM Nível 3
 > Un blocco di dimensioni $1 \times 2 \times 3$ viene collocato su una tavola $8 \times 8$, come mostra la figura, con una delle sue facce a contatto con l'angolo in basso a sinistra della tavola. Facciamo rotolare il blocco, facendolo girare attorno ai suoi spigoli sulla tavola, finché non torna nella posizione iniziale. In questo modo, il blocco, rotolando sulle sue facce $X$, $Y$ e $Z$, occupa diverse caselle della tavola. Quante caselle diverse della tavola sono state a contatto con il blocco?
 > (A) $18$ (B) $19$ (C) $20$ (D) $21$ (E) $22$
 
-![[src_obm_2005_n3_f1__Q07.png]]
+![[src_obm_2005_n3_f1__q07.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -398,7 +402,7 @@ level: OBM Nível 3
 > A block of dimensions $1 \times 2 \times 3$ is placed on an $8 \times 8$ board, as the figure shows, with one of its faces in contact with the lower left corner of the board. We roll the block, turning it over its edges around the board until it returns to the position it started from. In this way the block, rolling over its faces $X$, $Y$ and $Z$, occupies several squares of the board. How many different squares of the board were in contact with the block?
 > (A) $18$ (B) $19$ (C) $20$ (D) $21$ (E) $22$
 
-![[src_obm_2005_n3_f1__Q07.png]]
+![[src_obm_2005_n3_f1__q07.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -545,7 +549,7 @@ level: OBM Nível 3
 > La figura mostra un cubo con spigolo $1$ in cui sono state tracciate tutte e dodici le diagonali delle facce. In questo modo è stato creato un grafo con $14$ vertici ($8$ vertici del cubo e $6$ centri delle facce) e $36$ spigoli (i $12$ spigoli del cubo e $4$ su ciascuna faccia, per un totale di $24$ sugli $6$ facce). Qual è la lunghezza del percorso più breve, formato da spigoli del grafo, che passa per tutti i $14$ vertici?
 > (A) $1 + 6\sqrt{2}$ (B) $4 + 2\sqrt{2}$ (C) $6$ (D) $8 + 6\sqrt{2}$ (E) $12 + 12\sqrt{2}$
 
-![[src_obm_2005_n3_f1__Q10.png]]
+![[src_obm_2005_n3_f1__q10.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -564,7 +568,7 @@ level: OBM Nível 3
 > The figure shows a cube of edge $1$ in which all twelve face diagonals were drawn. With this, a network with $14$ vertices ($8$ vertices of the cube and $6$ centers of faces) and $36$ edges (the $12$ edges of the cube and $4$ on each face, totalling $24$ on the $6$ faces) was created. What is the length of the shortest path, formed by edges of the network, that passes through all $14$ vertices?
 > (A) $1 + 6\sqrt{2}$ (B) $4 + 2\sqrt{2}$ (C) $6$ (D) $8 + 6\sqrt{2}$ (E) $12 + 12\sqrt{2}$
 
-![[src_obm_2005_n3_f1__Q10.png]]
+![[src_obm_2005_n3_f1__q10.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_grafi|Grafi]], [[method_casework|Casework]]
@@ -940,7 +944,7 @@ level: OBM Nível 3
 > Nella figura, i cerchi hanno lo stesso raggio $r$ e i loro centri sono vertici di un quadrato. I cerchi toccano un cerchio di raggio maggiore, il cui centro coincide con il centro del quadrato, il quale ha i vertici in... Siano $a$ e $b$ le aree grigie indicate nella figura. Allora il rapporto $\dfrac{a}{b}$ è uguale a:
 > (A) $\dfrac{1}{2}$ (B) $\dfrac{2}{3}$ (C) $1$ (D) $\dfrac{3}{2}$ (E) $2$
 
-![[src_obm_2005_n3_f1__Q17.png]]
+![[src_obm_2005_n3_f1__q17.png]]
 
 > [!warning] Estratto/tradotto: da verificare con la fonte.
 
@@ -959,7 +963,7 @@ level: OBM Nível 3
 > In the figure, the circles have the same radius $r$ and their centers are vertices of a square. The circles touch a circle of larger radius whose center is at the center of the square, which has vertices at... Let $a$ and $b$ be the gray areas indicated in the figure. Then the ratio $\dfrac{a}{b}$ is equal to:
 > (A) $\dfrac{1}{2}$ (B) $\dfrac{2}{3}$ (C) $1$ (D) $\dfrac{3}{2}$ (E) $2$
 
-![[src_obm_2005_n3_f1__Q17.png]]
+![[src_obm_2005_n3_f1__q17.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Using symmetry]]

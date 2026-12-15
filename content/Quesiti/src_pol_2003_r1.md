@@ -5,6 +5,10 @@ competition: Olimpiade Matematica Polacca 2003 — Round 1
 family: pol
 year: '2003'
 level: Olimpiade Polacca Round 1
+description: >-
+  Olimpiade Matematica Polacca 2003 — Round 1: 12 quesiti (Olimpiade Polacca
+  Round 1, Polonia). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Combinatoria, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_pol_2003_r1"></div>
 

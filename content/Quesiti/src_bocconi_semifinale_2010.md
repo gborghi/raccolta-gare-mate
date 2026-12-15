@@ -5,6 +5,10 @@ competition: Semifinale Campionati Internazionali di Giochi Matematici 2010
 family: bocconi
 year: '2010'
 level: Semifinale Campionati Internazionali di Giochi Matematici
+description: >-
+  Semifinale Campionati Internazionali di Giochi Matematici 2010: 16 quesiti
+  (Italia). Argomenti principali: Aritmetica / Teoria dei Numeri, Logica,
+  giochi, strategie, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bocconi_semifinale_2010"></div>
 
@@ -19,7 +23,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > Eliminate due fiammiferi dalla figura in modo che l'addizione risulti esatta. (Nel foglio risposte, mettere una crocetta sui due fiammiferi da eliminare)
 
-![[src_bocconi_semifinale_2010__Q01.png]]
+![[src_bocconi_semifinale_2010__q01.png]]
 
 **Topic:** [[topic_logica|Logica]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]]
@@ -36,7 +40,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > Remove two matchsticks from the figure so that the addition is exact. (On the answer sheet, put a cross next to the two matchsticks to be removed.)
 
-![[src_bocconi_semifinale_2010__Q01.png]]
+![[src_bocconi_semifinale_2010__q01.png]]
 
 **Topic:** [[topic_logica|Logic, games, strategies]], [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_casework|Case analysis]]
@@ -54,7 +58,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > Nel labirinto della figura, una formica comincia il suo percorso partendo da $A$. Il regolamento della camminata prevede che possa passare più volte dallo stesso incrocio ma che non possa invece imboccare più di una volta lo stesso corridoio. Quale distanza al massimo può percorrere la formica (rispettando le regole)? Attenzione: la formica non deve obbligatoriamente tornare dove ha cominciato camminando al punto $A$; ogni tratto rettilineo (come indicato in figura) è di $1$ cm.
 
-![[src_bocconi_semifinale_2010__Q02.png]]
+![[src_bocconi_semifinale_2010__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]], [[topic_logica|Logica]]
 **Metodo:** [[method_grafi|Grafi]], [[method_estremalita|Estremalità]]
@@ -71,7 +75,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > In the labyrinth of the figure, an ant begins its journey from $A$. The rules of the walk stipulate that the ant may pass through the same junction multiple times but may not take the same corridor more than once. What is the maximum distance the ant can travel (while following the rules)? Note: the ant is not required to return to where it started by walking to point $A$; each straight segment (as indicated in the figure) is $1$ cm long.
 
-![[src_bocconi_semifinale_2010__Q02.png]]
+![[src_bocconi_semifinale_2010__q02.png]]
 
 **Topic:** [[topic_combinatoria|Combinatorics]], [[topic_logica|Logic, games, strategies]]
 **Metodo:** [[method_grafi|Graph theory]], [[method_estremalita|Extremal principle]]
@@ -89,7 +93,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > Le due scatole della figura contengono ognuna 6 numeri. Luca vuole riuscire a rendere uguali le somme delle due scatole, togliendo meno numeri possibili. Quali numeri deve togliere Luca?
 
-![[src_bocconi_semifinale_2010__Q03.png]]
+![[src_bocconi_semifinale_2010__q03.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_casi_conteggio|Casi e conteggio]]
@@ -106,7 +110,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > The two boxes in the figure each contain 6 numbers. Luca wants to make the sums of the two boxes equal by removing as few numbers as possible. Which numbers must Luca remove?
 
-![[src_bocconi_semifinale_2010__Q03.png]]
+![[src_bocconi_semifinale_2010__q03.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_casework|Case analysis]], [[method_casi_conteggio|Counting by cases]]
@@ -124,7 +128,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > Un quadrato magico $3 \times 3$ è uno schema quadrato di 9 caselle disposte su tre righe e tre colonne tale che la somma dei numeri di qualsiasi riga, di qualsiasi colonna e di ognuna delle due diagonali è sempre uguale. Un quadrato magico di questo tipo è stato scomposto in cinque pezzi, come indicato in figura. Ricostruite il quadrato magico, senza girare i pezzi.
 
-![[src_bocconi_semifinale_2010__Q04.png]]
+![[src_bocconi_semifinale_2010__q04.png]]
 
 **Topic:** [[topic_logica|Logica]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_invarianti|Invarianti]]
@@ -141,7 +145,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > A magic square $3 \times 3$ is a square arrangement of 9 cells arranged in three rows and three columns such that the sum of the numbers in any row, any column, and each of the two diagonals is always the same. A magic square of this type has been divided into five pieces, as shown in the figure. Reconstruct the magic square without rotating the pieces.
 
-![[src_bocconi_semifinale_2010__Q04.png]]
+![[src_bocconi_semifinale_2010__q04.png]]
 
 **Topic:** [[topic_logica|Logic, games, strategies]], [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_casework|Case analysis]], [[method_invarianti|Invariants / monovariants]]
@@ -283,7 +287,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > Dividete la figura (seguendo le linee tratteggiate) in due pezzi sovrapponibili. Attenzione: uno dei due pezzi potrà eventualmente essere ribaltato.
 
-![[src_bocconi_semifinale_2010__Q09.png]]
+![[src_bocconi_semifinale_2010__q09.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_logica|Logica]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_casework|Casework]]
@@ -300,7 +304,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > Divide the figure (along the dashed lines) into two pieces that can be superimposed. Note: one of the two pieces may possibly be flipped over.
 
-![[src_bocconi_semifinale_2010__Q09.png]]
+![[src_bocconi_semifinale_2010__q09.png]]
 
 **Topic:** [[topic_geometria_piana|Plane geometry]], [[topic_logica|Logic, games, strategies]]
 **Metodo:** [[method_simmetria|Using symmetry]], [[method_casework|Case analysis]]
@@ -413,7 +417,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > La somma di 13 numeri positivi è 2010. Qual è il più grande Massimo Comun Divisore dei 13 numeri?
 
-![[src_bocconi_semifinale_2010__Q13.png]]
+![[src_bocconi_semifinale_2010__q13.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]], [[method_estremalita|Estremalità]]
@@ -430,7 +434,7 @@ level: Semifinale Campionati Internazionali di Giochi Matematici
 
 > The sum of 13 positive numbers is 2010. What is the greatest possible greatest common divisor of the 13 numbers?
 
-![[src_bocconi_semifinale_2010__Q13.png]]
+![[src_bocconi_semifinale_2010__q13.png]]
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]
 **Metodo:** [[method_fattorizzazione|Factorisation / algebraic manipulation]], [[method_estremalita|Extremal principle]]

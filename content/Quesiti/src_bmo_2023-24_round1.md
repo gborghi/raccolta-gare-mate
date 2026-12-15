@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 2023-24 — Round 1
 family: bmo
 year: '2023'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 2023-24 — Round 1: 6 quesiti (BMO Round 1, Regno
+  Unito). Argomenti principali: Combinatoria, Algebra, Aritmetica / Teoria dei
+  Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_2023-24_round1"></div>
 

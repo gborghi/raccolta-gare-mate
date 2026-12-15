@@ -5,6 +5,9 @@ competition: Indian Olympiad Qualifier in Mathematics (IOQM) 2021
 family: ioqm
 year: '2021'
 level: IOQM
+description: >-
+  Indian Olympiad Qualifier in Mathematics (IOQM) 2021: 12 quesiti. Argomenti
+  principali: Combinatoria, Aritmetica / Teoria dei Numeri, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_ioqm_2021"></div>
 

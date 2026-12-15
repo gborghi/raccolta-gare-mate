@@ -5,6 +5,10 @@ competition: Coppa Fermat 2010 - Gara a squadre
 family: archimede
 year: '2010'
 level: squadre
+description: >-
+  Coppa Fermat 2010 - Gara a squadre: 24 quesiti (Italia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Combinatoria, Equazioni funzionali /
+  successioni.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_gs_2010_squadre"></div>
 

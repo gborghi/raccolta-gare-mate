@@ -5,6 +5,9 @@ competition: Regional Mathematical Olympiad 2019
 family: rmo
 year: '2019'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2019: 6 quesiti (RMO, India). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2019"></div>
 

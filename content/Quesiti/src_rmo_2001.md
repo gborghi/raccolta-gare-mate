@@ -5,6 +5,9 @@ competition: Regional Mathematical Olympiad 2001
 family: rmo
 year: '2001'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2001: 7 quesiti (RMO, India). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2001"></div>
 
@@ -19,7 +22,7 @@ level: RMO
 
 > Let $BE$ and $CF$ be the altitudes of an acute triangle $ABC$, with $E$ on $AC$ and $F$ on $AB$. Let $O$ be the point of intersection of $BE$ and $CF$. Take any line $KL$ through $O$ with $K$ on $AB$ and $L$ on $AC$. Suppose $M$ and $N$ are located on $BE$ and $CF$ respectively such that $KM$ is perpendicular to $BE$ and $LN$ is perpendicular to $CF$. Prove that $FM$ is parallel to $EN$.
 
-![[src_rmo_2001__Q01.png]]
+![[src_rmo_2001__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -35,7 +38,7 @@ level: RMO
 
 > Siano $BE$ e $CF$ le altezze di un triangolo acutangolo $ABC$, con $E$ su $AC$ e $F$ su $AB$. Sia $O$ il punto di intersezione di $BE$ e $CF$. Si prenda una retta qualsiasi $KL$ per $O$, con $K$ su $AB$ e $L$ su $AC$. Si supponga che $M$ e $N$ stiano su $BE$ e $CF$ rispettivamente in modo che $KM$ sia perpendicolare a $BE$ e $LN$ sia perpendicolare a $CF$. Dimostrare che $FM$ è parallela a $EN$.
 
-![[src_rmo_2001__Q01.png]]
+![[src_rmo_2001__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -158,7 +161,7 @@ level: RMO
 
 > In a triangle $ABC$, let $D$ be a point on $BC$ such that $AD$ is the internal bisector of $\angle A$. Suppose $\angle B = 2\angle C$ and $CD = AB$. Prove that $\angle A = 72^\circ$.
 
-![[src_rmo_2001__Q05.png]]
+![[src_rmo_2001__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_casework|Casework]]
@@ -174,7 +177,7 @@ level: RMO
 
 > Nel triangolo $ABC$, sia $D$ un punto di $BC$ tale che $AD$ sia la bisettrice interna di $\angle A$. Si supponga che $\angle B = 2\angle C$ e $CD = AB$. Dimostrare che $\angle A = 72^\circ$.
 
-![[src_rmo_2001__Q05.png]]
+![[src_rmo_2001__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_casework|Analisi per casi]]

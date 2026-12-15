@@ -5,6 +5,9 @@ competition: Coupe Animath Printemps 2010
 family: coupe_animath
 year: '2010'
 level: Coupe Animath Printemps
+description: >-
+  Coupe Animath Printemps 2010: 4 quesiti (Francia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_canimath_2010_printemps"></div>
 
@@ -199,7 +202,7 @@ Tavola di biliardo triangolare equalaterale: la palla da A verso P ritorna al bu
 > 
 > Domanda complementare (che deve essere affrontata solo se hai risolto tutti gli altri problemi della prova): dimostrare che due punti della tavola di biliardo $ABC$ sono incrociati ogni tre volte dalla palla.
 
-![[src_canimath_2010_printemps__Q06.png]]
+![[src_canimath_2010_printemps__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Sfruttamento della simmetria]], [[method_coordinate|Metodo delle coordinate]]
@@ -218,7 +221,7 @@ Tavola di biliardo triangolare equalaterale: la palla da A verso P ritorna al bu
 > 
 > Supplementary question (to be tackled only if you have solved all the other problems of the test): prove that two points of the billiard table $ABC$ are each crossed three times by the ball.
 
-![[src_canimath_2010_printemps__Q06.png]]
+![[src_canimath_2010_printemps__q06.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_coordinate|Coordinate]]

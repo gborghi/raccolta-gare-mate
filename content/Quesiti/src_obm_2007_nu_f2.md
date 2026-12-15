@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2007 — Nível Universitário
 family: obm
 year: '2007'
 level: OBM Nível Universitário
+description: >-
+  Olimpíada Brasileira de Matemática 2007 — Nível Universitário — Fase 2: 6
+  quesiti (OBM Nível Universitário). Argomenti principali: Algebra, Insiemi e
+  funzioni, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2007_nu_f2"></div>
 

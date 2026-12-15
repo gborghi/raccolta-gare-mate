@@ -5,6 +5,9 @@ competition: China Mathematical Olympiad 2005
 family: cmo
 year: '2005'
 level: China Mathematical Olympiad
+description: >-
+  China Mathematical Olympiad 2005: 6 quesiti (Cina). Argomenti principali:
+  Combinatoria, Disuguaglianze, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmo_2005"></div>
 
@@ -60,7 +63,7 @@ level: China Mathematical Olympiad
 
 > A circle intersects sides $BC$, $CA$, $AB$ of $\triangle ABC$ at two points for each side in the following order: $(D_1, D_2)$, $(E_1, E_2)$, $(F_1, F_2)$. Line segments $E_1F_2$ and $E_2F_1$ intersect at point $L$, $F_1D_2$ and $F_2D_1$ intersect at point $M$, $D_1E_2$ and $D_2E_1$ intersect at point $N$. Prove that $AL$, $BM$ and $CN$ are concurrent. (Posed by Ye Zhonghao)
 
-![[src_cn_cmo_2005__Q02.png]]
+![[src_cn_cmo_2005__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -76,7 +79,7 @@ level: China Mathematical Olympiad
 
 > Un cerchio interseca i lati $BC$, $CA$, $AB$ di $\triangle ABC$ in due punti per ciascun lato, nell'ordine seguente: $(D_1, D_2)$, $(E_1, E_2)$, $(F_1, F_2)$. I segmenti di retta $E_1F_2$ e $E_2F_1$ si intersecano nel punto $L$; $F_1D_2$ e $F_2D_1$ si intersecano nel punto $M$; $D_1E_2$ e $D_2E_1$ si intersecano nel punto $N$. Dimostrare che $AL$, $BM$ e $CN$ sono concorrenti. (Proposto da Ye Zhonghao)
 
-![[src_cn_cmo_2005__Q02.png]]
+![[src_cn_cmo_2005__q02.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -95,7 +98,7 @@ level: China Mathematical Olympiad
 
 > As seen in Figure 3, a circular pool is divided into $2n$ ($n \geq 5$) "grids". Two grids are said to be neighbors if they have a common side or an arc. When frogs jump simultaneously into the grids (with at least one frog per grid), an "eruption" occurs in a grid if there are at least three frogs in it. After an eruption in a grid, one frog jumps from that grid into each of its neighboring grids. Prove that after finitely many steps, the distribution of frogs will be in equilibrium (i.e., no eruption occurs). (Posed by Su Chun)
 
-![[src_cn_cmo_2005__Q03.png]]
+![[src_cn_cmo_2005__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_invarianti|Invarianti]], [[method_estremalita|Estremalità]]
@@ -111,7 +114,7 @@ level: China Mathematical Olympiad
 
 > Come si vede nella Figura 3, una piscina circolare è divisa in $2n$ ($n \geq 5$) "griglie". Due griglie si dicono vicine se hanno un lato o un arco in comune. Quando le rane saltano simultaneamente nelle griglie (con almeno una rana per griglia), in una griglia si verifica un'"eruzione" se in essa ci sono almeno tre rane. Dopo un'eruzione in una griglia, una rana salta da quella griglia in ciascuna delle griglie vicine. Dimostrare che, dopo un numero finito di passi, la distribuzione delle rane sarà in equilibrio (cioè non si verificherà alcuna eruzione). (Proposto da Su Chun)
 
-![[src_cn_cmo_2005__Q03.png]]
+![[src_cn_cmo_2005__q03.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_invarianti|Invarianti]], [[method_estremalita|Estremalità]]

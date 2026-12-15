@@ -5,6 +5,9 @@ competition: Kangourou 2011 squadre finale
 family: kangourou
 year: '2011'
 level: squadre
+description: >-
+  Kangourou 2011 squadre finale: 15 quesiti (Italia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Combinatoria, Logica, giochi, strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2011_squadre_finale"></div>
 

@@ -5,6 +5,9 @@ competition: XXV Olimpiade Italiana Cesenatico 2009
 family: archimede
 year: '2009'
 level: nazionale
+description: >-
+  XXV Olimpiade Italiana Cesenatico 2009: 6 quesiti (nazionale). Argomenti
+  principali: Geometria piana, Algebra, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2009"></div>
 

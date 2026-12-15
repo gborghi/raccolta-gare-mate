@@ -5,6 +5,10 @@ competition: Kangourou 2009 - Benjamin finale nazionale (Mirabilandia)
 family: kangourou
 year: '2009'
 level: kangourou
+description: >-
+  Kangourou 2009 - Benjamin finale nazionale (Mirabilandia): 6 quesiti
+  (kangourou, Italia). Argomenti principali: Combinatoria, Aritmetica / Teoria
+  dei Numeri, Logica, giochi, strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2009_benjamin_maggio"></div>
 
@@ -17,7 +21,7 @@ level: kangourou
 
 *Quanti modi di sistemare 4 monete su scacchiera 4x4*
 
-![[src_kangourou_2009_benjamin_maggio__probB1.png]]
+![[src_kangourou_2009_benjamin_maggio__probb1.png]]
 
 ```tikz
 \begin{document}
@@ -55,7 +59,7 @@ level: kangourou
 
 *How many ways are there to arrange 4 coins on a 4x4 chessboard?*
 
-![[src_kangourou_2009_benjamin_maggio__probB1.png]]
+![[src_kangourou_2009_benjamin_maggio__probb1.png]]
 
 ```tikz
 \begin{document}

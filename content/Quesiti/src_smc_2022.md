@@ -5,6 +5,9 @@ competition: Senior Mathematical Challenge 2022
 family: smc
 year: '2022'
 level: Senior Mathematical Challenge
+description: >-
+  Senior Mathematical Challenge 2022: 25 quesiti (Regno Unito). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_smc_2022"></div>
 
@@ -112,7 +115,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 8
 > - **(E)** more than 8
 
-![[src_smc_2022__Q03.png]]
+![[src_smc_2022__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -135,7 +138,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 8
 > - **(E)** più di 8
 
-![[src_smc_2022__Q03.png]]
+![[src_smc_2022__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_conteggio|Conteggio]], [[method_casework|Casework]]
@@ -159,7 +162,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $8:21$
 > - **(E)** $1:2$
 
-![[src_smc_2022__Q04.png]]
+![[src_smc_2022__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_simmetria|Using symmetry]]
@@ -182,7 +185,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $8:21$
 > - **(E)** $1:2$
 
-![[src_smc_2022__Q04.png]]
+![[src_smc_2022__q04.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
@@ -336,7 +339,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 84
 > - **(E)** 72
 
-![[src_smc_2022__Q08.png]]
+![[src_smc_2022__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -359,7 +362,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 84
 > - **(E)** 72
 
-![[src_smc_2022__Q08.png]]
+![[src_smc_2022__q08.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -467,7 +470,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 6
 > - **(E)** 33
 
-![[src_smc_2022__Q11.png]]
+![[src_smc_2022__q11.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]]
@@ -490,7 +493,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 6
 > - **(E)** 33
 
-![[src_smc_2022__Q11.png]]
+![[src_smc_2022__q11.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_fattorizzazione|Fattorizzazione]]
@@ -600,7 +603,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $\frac{20}{81}$
 > - **(E)** $\frac{1}{3}$
 
-![[src_smc_2022__Q14.png]]
+![[src_smc_2022__q14.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -623,7 +626,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $\frac{20}{81}$
 > - **(E)** $\frac{1}{3}$
 
-![[src_smc_2022__Q14.png]]
+![[src_smc_2022__q14.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -690,7 +693,7 @@ level: Senior Mathematical Challenge
 > - **(D)** [diagram D]
 > - **(E)** [diagram E]
 
-![[src_smc_2022__Q16.png]]
+![[src_smc_2022__q16.png]]
 
 **Topic:** [[topic_insiemi_funzioni|Insiemi e funzioni]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_casework|Casework]], [[method_simmetria|Using symmetry]]
@@ -713,7 +716,7 @@ level: Senior Mathematical Challenge
 > - **(D)** [diagramma D]
 > - **(E)** [diagramma E]
 
-![[src_smc_2022__Q16.png]]
+![[src_smc_2022__q16.png]]
 
 
 **Topic:** [[topic_insiemi_funzioni|Insiemi e funzioni]], [[topic_geometria_analitica|Geometria analitica]]
@@ -738,7 +741,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $3 - 2\sqrt{2} - \sqrt{3}$
 > - **(E)** $2\sqrt{2} - \sqrt{3}$
 
-![[src_smc_2022__Q17.png]]
+![[src_smc_2022__q17.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -761,7 +764,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $3 - 2\sqrt{2} - \sqrt{3}$
 > - **(E)** $2\sqrt{2} - \sqrt{3}$
 
-![[src_smc_2022__Q17.png]]
+![[src_smc_2022__q17.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -872,7 +875,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 40
 > - **(E)** $10\sqrt{2}$
 
-![[src_smc_2022__Q20.png]]
+![[src_smc_2022__q20.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -895,7 +898,7 @@ level: Senior Mathematical Challenge
 > - **(D)** 40
 > - **(E)** $10\sqrt{2}$
 
-![[src_smc_2022__Q20.png]]
+![[src_smc_2022__q20.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -919,7 +922,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $4 + \pi$
 > - **(E)** 12
 
-![[src_smc_2022__Q21.png]]
+![[src_smc_2022__q21.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -942,7 +945,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $4 + \pi$
 > - **(E)** 12
 
-![[src_smc_2022__Q21.png]]
+![[src_smc_2022__q21.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
@@ -1011,7 +1014,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $\frac{11}{2}\sqrt{40}$
 > - **(E)** 441
 
-![[src_smc_2022__Q23.png]]
+![[src_smc_2022__q23.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_coordinate|Coordinate]]
@@ -1034,7 +1037,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $\frac{11}{2}\sqrt{40}$
 > - **(E)** 441
 
-![[src_smc_2022__Q23.png]]
+![[src_smc_2022__q23.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_coordinate|Coordinate]]
@@ -1101,7 +1104,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $\frac{11}{3}\sqrt{5}$
 > - **(E)** $\frac{1}{3}\sqrt{6}$
 
-![[src_smc_2022__Q25.png]]
+![[src_smc_2022__q25.png]]
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -1124,7 +1127,7 @@ level: Senior Mathematical Challenge
 > - **(D)** $\frac{11}{3}\sqrt{5}$
 > - **(E)** $\frac{1}{3}\sqrt{6}$
 
-![[src_smc_2022__Q25.png]]
+![[src_smc_2022__q25.png]]
 
 
 **Topic:** [[topic_geometria_solida|Geometria solida]]

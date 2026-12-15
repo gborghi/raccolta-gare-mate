@@ -5,6 +5,10 @@ competition: IMO 2023 (LXIV International Mathematical Olympiad)
 family: imo
 year: '2023'
 level: IMO
+description: >-
+  IMO 2023 (LXIV International Mathematical Olympiad): 6 quesiti (Italia).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imho_2023"></div>
 
@@ -150,7 +154,7 @@ level: IMO
 > 
 > In terms of $n$, find the greatest $k$ such that in each Norwegian triangle there is a ninja path containing at least $k$ red circles.
 
-![[src_imho_2023__Q05.png]]
+![[src_imho_2023__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]], [[method_induzione|Induzione]]
@@ -168,7 +172,7 @@ level: IMO
 >
 > In termini di $n$, determina il più grande $k$ tale che, in ogni triangolo norvegese, esista un percorso ninja che contenga almeno $k$ cerchi rossi.
 
-![[src_imho_2023__Q05.png]]
+![[src_imho_2023__q05.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]], [[method_induzione|Induzione]]

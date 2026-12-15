@@ -5,6 +5,9 @@ competition: Coupe Animath Automne 2021
 family: coupe_animath
 year: '2021'
 level: Coupe Animath Automne
+description: >-
+  Coupe Animath Automne 2021: 15 quesiti (Francia). Argomenti principali:
+  Combinatoria, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_canimath_2021_automne"></div>
 

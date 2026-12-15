@@ -4,6 +4,9 @@ tipo: topic
 concept_id: topic_logica
 tags:
   - graph/topic
+description: >-
+  Argomento: Logica, giochi, strategie. 1.257 quesiti classificati sotto questo
+  argomento. Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/topic_logica.webp" alt="" loading="lazy">
 

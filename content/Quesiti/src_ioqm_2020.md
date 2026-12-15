@@ -5,6 +5,9 @@ competition: Indian Olympiad Qualifier in Mathematics (IOQM) 2020
 family: ioqm
 year: '2020'
 level: IOQM
+description: >-
+  Indian Olympiad Qualifier in Mathematics (IOQM) 2020: 30 quesiti. Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_ioqm_2020"></div>
 
@@ -366,7 +369,7 @@ level: IOQM
 
 > Given a pair of concentric circles, chords $AB, BC, CD, \ldots$ of the outer circle are drawn such that they all touch the inner circle. If $\angle ABC = 75^\circ$, how many chords can be drawn before returning to the starting point?
 
-![[src_ioqm_2020__Q12.png]]
+![[src_ioqm_2020__q12.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_trigonometria|Trigonometric techniques]]
@@ -383,7 +386,7 @@ level: IOQM
 
 > Dato un paio di cerchi concentrici, si tracciano corde $AB, BC, CD, \ldots$ del cerchio esterno in modo che tutte tocchino il cerchio interno. Se $\angle ABC = 75^\circ$, quante corde si possono tracciare prima di tornare al punto di partenza?
 
-![[src_ioqm_2020__Q12.png]]
+![[src_ioqm_2020__q12.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
@@ -814,7 +817,7 @@ level: IOQM
 
 > In the figure below, 4 of the 6 disks are to be colored black and 2 are to be colored white. Two colorings that can be obtained from one another by a rotation or a reflection of the entire figure are considered the same. There are only four such colorings for the given two colors, as shown in Figure 1. In how many ways can we color the 6 disks such that 2 are colored black, 2 are colored blue with the given identification condition?
 
-![[src_ioqm_2020__Q26.png]]
+![[src_ioqm_2020__q26.png]]
 
 **Topic:** [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_colorazione|Colorazione]], [[method_simmetria|Simmetria]], [[method_conteggio|Combinatorial counting]]
@@ -830,7 +833,7 @@ level: IOQM
 
 > Nella figura sottostante, 4 dei 6 dischi devono essere colorati di nero e 2 di bianco. Due colorazioni che possono essere ottenute l'una dall'altra mediante una rotazione o una riflessione dell'intera figura sono considerate identiche. Per i due colori dati, esistono solo quattro colorazioni di questo tipo, come mostrato nella Figura 1. In quanti modi si possono colorare i 6 dischi in modo che 2 siano colorati di nero, 2 di blu, con la condizione di identificazione data?
 
-![[src_ioqm_2020__Q26.png]]
+![[src_ioqm_2020__q26.png]]
 
 
 **Topic:** [[topic_combinatoria|Combinatoria]]

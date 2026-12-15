@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 1975 — Round 1
 family: bmo
 year: '1975'
 level: BMO Round 1
+description: >-
+  British Mathematical Olympiad 1975 — Round 1: 8 quesiti (BMO Round 1, Regno
+  Unito). Argomenti principali: Algebra, Geometria piana, Aritmetica / Teoria
+  dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo1_1975"></div>
 

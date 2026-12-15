@@ -5,6 +5,10 @@ competition: Kangourou Coppa squadre 2019 Finale
 family: kangourou
 year: '2019'
 level: squadre
+description: >-
+  Kangourou Coppa squadre 2019 Finale: 15 quesiti (Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Logica, giochi,
+  strategie.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2019_squadre_finale"></div>
 

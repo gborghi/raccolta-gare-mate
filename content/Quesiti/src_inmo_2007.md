@@ -5,6 +5,9 @@ competition: Indian National Mathematical Olympiad 2007
 family: inmo
 year: '2007'
 level: INMO
+description: >-
+  Indian National Mathematical Olympiad 2007: 6 quesiti (INMO). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Disuguaglianze.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_inmo_2007"></div>
 
@@ -20,7 +23,7 @@ level: INMO
 > In a triangle $ABC$ right-angled at $C$, the median through $B$ bisects the angle between $BA$ and the bisector of $\angle B$. Prove that
 > $$\frac{5}{2} < \frac{AB}{BC} < 3.$$
 
-![[src_inmo_2007__Q01.png]]
+![[src_inmo_2007__q01.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
 **Metodo:** [[method_trigonometria|Trigonometria]], [[method_casework|Casework]]
@@ -37,7 +40,7 @@ level: INMO
 > In un triangolo $ABC$ rettangolo in $C$, la mediana passante per $B$ biseca l'angolo compreso tra $BA$ e la bisettrice di $\angle B$. Dimostrare che
 > $$\frac{5}{2} < \frac{AB}{BC} < 3.$$
 
-![[src_inmo_2007__Q01.png]]
+![[src_inmo_2007__q01.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_trigonometria|Trigonometria]]
@@ -156,7 +159,7 @@ level: INMO
 > $$z^2 - (\lambda^3 - \lambda^2 - 2)z + 1 = 0.$$
 > Hence show that $\lambda \ge 2$ and $\lambda = 2$ if and only if $ABC$ is equilateral.
 
-![[src_inmo_2007__Q05.png]]
+![[src_inmo_2007__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]], [[topic_disuguaglianze|Inequalities]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]], [[method_disuguaglianze|Classical inequalities]]
@@ -176,7 +179,7 @@ level: INMO
 > $$z^2 - (\lambda^3 - \lambda^2 - 2)z + 1 = 0.$$
 > Pertanto, mostrare che $\lambda \ge 2$ e $\lambda = 2$ se e solo se $ABC$ è equilatero.
 
-![[src_inmo_2007__Q05.png]]
+![[src_inmo_2007__q05.png]]
 
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_algebra|Algebra]], [[topic_disuguaglianze|Disuguaglianze]]

@@ -5,6 +5,9 @@ competition: Kangourou 2022 Benjamin finale individuale
 family: kangourou
 year: '2022'
 level: kangourou
+description: >-
+  Kangourou 2022 Benjamin finale individuale: 6 quesiti (kangourou, Italia).
+  Argomenti principali: Combinatoria, Algebra, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2022_benjamin_finale"></div>
 
@@ -49,7 +52,7 @@ level: kangourou
 
 *Misura dell'angolo evidenziato con tre quadrati accostati*
 
-![[src_kangourou_2022_benjamin_finale__probB2.png]]
+![[src_kangourou_2022_benjamin_finale__probb2.png]]
 
 > In figura appaiono accostati tre quadrati. Quanti gradi misura l'angolo evidenziato? (vedi figura)
 
@@ -66,7 +69,7 @@ level: kangourou
 
 *How many degrees does the marked angle measure?*
 
-![[src_kangourou_2022_benjamin_finale__probB2.png]]
+![[src_kangourou_2022_benjamin_finale__probb2.png]]
 
 > The picture shows three squares placed side by side. How many degrees does the marked angle measure? (see the picture)
 

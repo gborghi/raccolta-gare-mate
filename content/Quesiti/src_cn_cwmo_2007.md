@@ -5,6 +5,9 @@ competition: China Western Mathematical Olympiad 2007
 family: cwmo
 year: '2007'
 level: China Western Mathematical Olympiad
+description: >-
+  China Western Mathematical Olympiad 2007: 7 quesiti (Cina). Argomenti
+  principali: Geometria piana, Algebra, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cwmo_2007"></div>
 
@@ -54,7 +57,7 @@ level: China Western Mathematical Olympiad
 
 > Let $C$ and $D$ be two intersection points of circle $O_1$ and circle $O_2$. A line, passing through $D$, intersects circle $O_1$ at points $A$ and $B$ respectively. The points $P$ and $Q$ are on circle $O_2$ and circle $O_1$, respectively. The lines $PD$ and $AC$ intersect at $M$, and the lines $QD$ and $BC$ intersect at $N$. Suppose $O$ is the circumcenter of the triangle $ABC$, prove that $OD \perp MN$ if and only if $P$, $Q$, $M$, $N$ are concyclic.
 
-![[src_cn_b07_w158__Q02.png]]
+![[src_cn_b07_w158__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]
@@ -70,7 +73,7 @@ level: China Western Mathematical Olympiad
 
 > Siano $C$ e $D$ due punti di intersezione della circonferenza $O_1$ e della circonferenza $O_2$. Una retta passante per $D$ interseca la circonferenza $O_1$ nei punti $A$ e $B$, rispettivamente. I punti $P$ e $Q$ appartengono rispettivamente alla circonferenza $O_2$ e alla circonferenza $O_1$. Le rette $PD$ e $AC$ si intersecano in $M$, e le rette $QD$ e $BC$ si intersecano in $N$. Supponiamo che $O$ sia il circocentro del triangolo $ABC$; dimostrare che $OD \perp MN$ se e solo se $P$, $Q$, $M$, $N$ sono concyclici.
 
-![[src_cn_b07_w158__Q02.png]]
+![[src_cn_b07_w158__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_trigonometria|Trigonometria]]

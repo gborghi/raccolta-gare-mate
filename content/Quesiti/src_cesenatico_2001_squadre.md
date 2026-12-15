@@ -5,6 +5,10 @@ competition: Gara Nazionale a Squadre Cesenatico 2001
 family: archimede
 year: '2001'
 level: squadre
+description: >-
+  Gara Nazionale a Squadre Cesenatico 2001: 25 quesiti (squadre, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Geometria piana,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2001_squadre"></div>
 

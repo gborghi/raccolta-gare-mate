@@ -5,6 +5,9 @@ competition: China Mathematical Competition 2012
 family: cmc
 year: '2012'
 level: China Mathematical Competition
+description: >-
+  China Mathematical Competition 2012: 6 quesiti (Cina). Argomenti principali:
+  Algebra, Geometria analitica, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cmc_2012"></div>
 
@@ -19,7 +22,7 @@ level: China Mathematical Competition
 
 > Let $P$ be a point on the image of $y = x + \dfrac{2}{x}$ ($x > 0$). Through $P$ draw lines perpendicular to $y = x$ and $y$-axis with foot points $A$, $B$, respectively. Then the value of $\overrightarrow{PA} \cdot \overrightarrow{PB}$ is \underline{\hspace{2cm}}.
 
-![[src_cn_cmc_b11_w42__Q01.png]]
+![[src_cn_cmc_b11_w42__q01.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_algebra|Algebra]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -36,7 +39,7 @@ level: China Mathematical Competition
 
 > Sia $P$ un punto sull'immagine di $y = x + \dfrac{2}{x}$ ($x > 0$). Passando per $P$, si traccino le rette perpendicolari a $y = x$ e all'asse $y$, con piedi rispettivamente in $A$ e $B$. Allora il valore di $\overrightarrow{PA} \cdot \overrightarrow{PB}$ è \underline{\hspace{2cm}}.
 
-![[src_cn_cmc_b11_w42__Q01.png]]
+![[src_cn_cmc_b11_w42__q01.png]]
 
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_algebra|Algebra]]
@@ -124,7 +127,7 @@ level: China Mathematical Competition
 > (1) Prove that $|OA| \cdot |OC|$ is a constant.
 > (2) When point $A$ is moving on the half circle $(x - 2)^2 + y^2 = 4$ ($2 \le x \le 4$), find the trace of $C$.
 
-![[src_cn_cmc_b11_w58__Q11.png]]
+![[src_cn_cmc_b11_w58__q11.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]
@@ -140,7 +143,7 @@ level: China Mathematical Competition
 
 > (20 punti) Come si vede nella Fig. 11.1, nel sistema di coordinate cartesiane $XOY$, il lato del rombo $ABCD$ è 4, e $|OB| = |OD| = 6$. (1) Dimostrare che $|OA| \cdot |OC|$ è una costante. (2) Quando il punto $A$ si muove sull'emicerchio $(x - 2)^2 + y^2 = 4$ ($2 \le x \le 4$), determina la traccia di $C$.
 
-![[src_cn_cmc_b11_w58__Q11.png]]
+![[src_cn_cmc_b11_w58__q11.png]]
 
 **Topic:** [[topic_geometria_analitica|Geometria analitica]], [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]]

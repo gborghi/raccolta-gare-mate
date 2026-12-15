@@ -5,6 +5,9 @@ competition: Gara Nazionale Classi Prime 2018
 family: archimede
 year: '2018'
 level: Classi Prime
+description: >-
+  Gara Nazionale Classi Prime 2018: 18 quesiti (Italia). Argomenti principali:
+  Algebra, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_garaprime_2018"></div>
 

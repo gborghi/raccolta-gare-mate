@@ -5,6 +5,10 @@ competition: Japan Junior Mathematical Olympiad 2008
 family: jjmo
 year: '2008'
 level: JJMO
+description: >-
+  Japan Junior Mathematical Olympiad 2008: 11 quesiti (JJMO, Giappone).
+  Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri, Geometria
+  piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jjmo6q"></div>
 
@@ -82,7 +86,7 @@ level: JJMO
 
 > Six points $A, B, C, D, E, F$ lie on a circle in this order such that arc $AB$, arc $BC$, arc $CD$, arc $DE$, arc $EF$, and arc $FA$ are all equal in length. Given that $\angle ACE = 68^\circ$, find $\angle BFD$.
 
-![[src_jjmo6q__Q03.png]]
+![[src_jjmo6q__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -98,7 +102,7 @@ level: JJMO
 
 > Sei punti $A, B, C, D, E, F$ giacciono su una circonferenza in questo ordine, in modo che l'arco $AB$, l'arco $BC$, l'arco $CD$, l'arco $DE$, l'arco $EF$ e l'arco $FA$ abbiano tutti la stessa lunghezza. Dato che $\angle ACE = 68^\circ$, determina $\angle BFD$.
 
-![[src_jjmo6q__Q03.png]]
+![[src_jjmo6q__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]]
@@ -150,7 +154,7 @@ level: JJMO
 
 > Let $ABCD$ be a unit square (side length $1$). Let $O$ be the centre of the circle with diameter $AD$, and let $E$ be a point on side $AB$. The line $CE$ is tangent to the circle with centre $O$. Find the area of triangle $CBE$.
 
-![[src_jjmo6q__Q05.png]]
+![[src_jjmo6q__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_coordinate|Coordinate]]
@@ -166,7 +170,7 @@ level: JJMO
 
 > Sia $ABCD$ un quadrato unitario (lato di lunghezza $1$). Sia $O$ il centro della circonferenza di diametro $AD$, e sia $E$ un punto sul lato $AB$. La retta $CE$ è tangente alla circonferenza di centro $O$. Determinare l'area del triangolo $CBE$.
 
-![[src_jjmo6q__Q05.png]]
+![[src_jjmo6q__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_geometria_analitica|Geometria analitica]]
 **Metodo:** [[method_coordinate|Coordinate]]

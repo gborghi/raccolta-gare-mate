@@ -5,6 +5,9 @@ competition: China Girls' Mathematical Olympiad 2008
 family: cgmo
 year: '2008'
 level: China Girls' Mathematical Olympiad
+description: >-
+  China Girls' Mathematical Olympiad 2008: 8 quesiti (Cina). Argomenti
+  principali: Algebra, Disuguaglianze, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cn_cgmo_2008"></div>
 
@@ -97,7 +100,7 @@ level: China Girls' Mathematical Olympiad
 
 > Find the smallest constant $a > 1$, such that for any point $P$ inside a square $ABCD$ there exist two triangles among $\triangle PAB$, $\triangle PBC$, $\triangle PCD$, $\triangle PDA$ with the ratio between their areas belonging to the interval $[a^{-1}, a]$. (Posed by Li Weigu)
 
-![[src_cn_cgmo_2008__Q03.png]]
+![[src_cn_cgmo_2008__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_disuguaglianze|Disuguaglianze]]
 **Metodo:** [[method_estremalita|Estremalità]], [[method_casework|Casework]], [[method_coordinate|Coordinate method]]
@@ -116,7 +119,7 @@ level: China Girls' Mathematical Olympiad
 
 > Trovare la costante minima $a > 1$ tale che, per ogni punto $P$ all'interno di un quadrato $ABCD$, esistano due triangoli tra $\triangle PAB$, $\triangle PBC$, $\triangle PCD$, $\triangle PDA$ il cui rapporto tra le aree appartenga all'intervallo $[a^{-1}, a]$. (Proposto da Li Weigu)
 
-![[src_cn_cgmo_2008__Q03.png]]
+![[src_cn_cgmo_2008__q03.png]]
 
 > [!warning] Estratto da verificare con la fonte.
 
@@ -137,7 +140,7 @@ level: China Girls' Mathematical Olympiad
 
 > Outside a convex quadrilateral $ABCD$ we construct equilateral triangles $ABQ$, $BCR$, $CDS$ and $DAP$. Denoting by $x$ the sum of the diagonals of $ABCD$, and by $y$ the sum of line segments joining the midpoints of opposite sides of $PQRS$, we find the maximum value of $\dfrac{y}{x}$. (Posed by Xiong Bin)
 
-![[src_cn_cgmo_2008__Q04.png]]
+![[src_cn_cgmo_2008__q04.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_disuguaglianze|Disuguaglianze]], [[topic_trigonometria|Trigonometry]]
 **Metodo:** [[method_coordinate|Coordinate]], [[method_trigonometria|Trigonometria]], [[method_estremalita|Estremalità]], [[method_simmetria|Using symmetry]]
@@ -156,7 +159,7 @@ level: China Girls' Mathematical Olympiad
 
 > All'esterno di un quadrilatero convesso $ABCD$ costruiamo i triangoli equilateri $ABQ$, $BCR$, $CDS$ e $DAP$. Indicando con $x$ la somma delle diagonali di $ABCD$ e con $y$ la somma dei segmenti che uniscono i punti medi dei lati opposti di $PQRS$, troviamo il valore massimo di $\dfrac{y}{x}$. (Proposto da Xiong Bin)
 
-![[src_cn_cgmo_2008__Q04.png]]
+![[src_cn_cgmo_2008__q04.png]]
 
 > [!warning] Estratto da verificare con la fonte.
 
@@ -177,7 +180,7 @@ level: China Girls' Mathematical Olympiad
 
 > Suppose that the convex quadrilateral $ABCD$ satisfies $AB = BC$, $AD = DC$. $E$ is a point on $AB$, and $F$ on $AD$, such that $B$, $E$, $F$, $D$ are concyclic. Draw $\triangle DPE$ directly similar to $\triangle ADC$, and draw $\triangle BQF$ directly similar to $\triangle ABC$. Prove that $A$, $P$, $Q$ are collinear. (Posed by Pao Zhonghao)
 
-![[src_cn_cgmo_2008__Q05.png]]
+![[src_cn_cgmo_2008__q05.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_coordinate|Coordinate]]
@@ -195,7 +198,7 @@ level: China Girls' Mathematical Olympiad
 
 > Supponiamo che il quadrilatero convesso $ABCD$ soddisfi $AB = BC$, $AD = DC$. $E$ è un punto su $AB$, e $F$ è un punto su $AD$, in modo che $B$, $E$, $F$, $D$ siano concyclici. Si tracci $\triangle DPE$ direttamente simile a $\triangle ADC$, e si tracci $\triangle BQF$ direttamente simile a $\triangle ABC$. Si dimostri che $A$, $P$, $Q$ sono allineati. (Proposto da Pao Zhonghao)
 
-![[src_cn_cgmo_2008__Q05.png]]
+![[src_cn_cgmo_2008__q05.png]]
 
 > [!warning] Estratto da verificare con la fonte.
 

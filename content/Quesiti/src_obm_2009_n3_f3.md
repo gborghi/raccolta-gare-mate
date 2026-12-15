@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2009 — Nível 3 — Fase 3
 family: obm
 year: '2009'
 level: OBM Nível 3
+description: >-
+  Olimpíada Brasileira de Matemática 2009 — Nível 3 — Fase 3: 6 quesiti (OBM
+  Nível 3). Argomenti principali: Combinatoria, Aritmetica / Teoria dei Numeri,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2009_n3_f3"></div>
 

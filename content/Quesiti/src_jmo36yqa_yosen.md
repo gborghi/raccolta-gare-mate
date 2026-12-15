@@ -5,6 +5,10 @@ competition: Japan Mathematical Olympiad 2026 — Yosen (Preliminary)
 family: jmo
 year: '2026'
 level: JMO Yosen
+description: >-
+  Japan Mathematical Olympiad 2026 — Yosen (Preliminary): 12 quesiti (JMO Yosen,
+  Giappone). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_jmo36yqa_yosen"></div>
 
@@ -88,7 +92,7 @@ level: JMO Yosen
 
 > On a circle there are five points $A$, $B$, $C$, $D$, $E$ in this order. Let $P$ and $Q$ be the intersections of chord $BE$ with chord $AC$, and of chord $BE$ with chord $AD$, respectively. Suppose $BP = PQ = QE$ holds. The areas of triangles $BCP$, $APQ$, and $DEQ$ are $2$, $9$, and $3$, respectively. Find the value of $\dfrac{AC}{AD}$, where $XY$ denotes the length of segment $XY$.
 
-![[src_jmo36yqa_yosen__Q03.png]]
+![[src_jmo36yqa_yosen__q03.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Simmetria]], [[method_coordinate|Coordinate]]
@@ -105,7 +109,7 @@ level: JMO Yosen
 
 > Su una circonferenza ci sono cinque punti $A$, $B$, $C$, $D$, $E$, in quest'ordine. Siano $P$ e $Q$ le intersezioni della corda $BE$ con la corda $AC$, e della corda $BE$ con la corda $AD$, rispettivamente. Si supponga che valga $BP = PQ = QE$. Le aree dei triangoli $BCP$, $APQ$ e $DEQ$ sono rispettivamente $2$, $9$ e $3$. Trovare il valore di $\dfrac{AC}{AD}$, dove $XY$ indica la lunghezza del segmento $XY$.
 
-![[src_jmo36yqa_yosen__Q03.png]]
+![[src_jmo36yqa_yosen__q03.png]]
 
 **Argomento:** [[topic_geometria_piana|Geometria piana]]
 **Metodo:** [[method_simmetria|Sfruttamento della simmetria]], [[method_coordinate|Metodo delle coordinate]]

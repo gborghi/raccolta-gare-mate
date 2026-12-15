@@ -5,6 +5,9 @@ competition: Regional Mathematical Olympiad 2015 — Region 5
 family: rmo
 year: '2015'
 level: RMO
+description: >-
+  Regional Mathematical Olympiad 2015 — Region 5: 5 quesiti (RMO, India).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_rmo_2015_r5"></div>
 

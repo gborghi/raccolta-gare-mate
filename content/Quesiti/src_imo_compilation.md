@@ -5,6 +5,9 @@ competition: IMO compilation 1959-2013
 family: imo
 year: ''
 level: IMO
+description: >-
+  IMO compilation 1959-2013: 7 quesiti (Italia). Argomenti principali:
+  Aritmetica / Teoria dei Numeri, Combinatoria, Geometria analitica.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_compilation"></div>
 

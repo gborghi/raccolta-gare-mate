@@ -5,6 +5,9 @@ competition: Giochi di Archimede 2009 - Triennio
 family: archimede
 year: '2009'
 level: triennio
+description: >-
+  Giochi di Archimede 2009 - Triennio: 14 quesiti (triennio, Italia). Argomenti
+  principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2009_triennio"></div>
 

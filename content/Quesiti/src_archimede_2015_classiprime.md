@@ -5,6 +5,9 @@ competition: Gara Nazionale Classi Prime 2015
 family: archimede
 year: '2015'
 level: Classi Prime
+description: >-
+  Gara Nazionale Classi Prime 2015: 18 quesiti (Italia). Argomenti principali:
+  Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2015_classiprime"></div>
 

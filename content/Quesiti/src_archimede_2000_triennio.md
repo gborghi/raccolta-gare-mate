@@ -5,6 +5,9 @@ competition: Giochi di Archimede 2000 - Triennio
 family: archimede
 year: '2000'
 level: triennio
+description: >-
+  Giochi di Archimede 2000 - Triennio: 20 quesiti (triennio, Italia). Argomenti
+  principali: Algebra, Aritmetica / Teoria dei Numeri, Geometria piana.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2000_triennio"></div>
 

@@ -4,6 +4,9 @@ tipo: topic
 concept_id: topic_aritmetica
 tags:
   - graph/topic
+description: >-
+  Argomento: Aritmetica / Teoria dei Numeri. 3.295 quesiti classificati sotto
+  questo argomento. Raccolta Gare di Matematica.
 ---
 <img class="section-decor" src="../static/decor/topic_aritmetica.webp" alt="" loading="lazy">
 

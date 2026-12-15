@@ -5,6 +5,9 @@ competition: Kangourou Semifinale individuale Ecolier 2024
 family: kangourou
 year: '2024'
 level: kangourou
+description: >-
+  Kangourou Semifinale individuale Ecolier 2024: 15 quesiti (kangourou, Italia).
+  Argomenti principali: Aritmetica / Teoria dei Numeri, Algebra, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_kangourou_2024_ecolier_semifinale"></div>
 

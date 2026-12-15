@@ -5,6 +5,10 @@ competition: British Mathematical Olympiad 1981-82 — Round 2
 family: bmo
 year: '1982'
 level: BMO Round 2
+description: >-
+  British Mathematical Olympiad 1981-82 — Round 2: 5 quesiti (1982, BMO Round 2,
+  Regno Unito). Argomenti principali: Aritmetica / Teoria dei Numeri,
+  Disuguaglianze, Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_bmo_1981-82_round2"></div>
 

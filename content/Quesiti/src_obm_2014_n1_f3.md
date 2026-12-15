@@ -5,6 +5,10 @@ competition: Olimpíada Brasileira de Matemática 2014 — Nível 1 — Fase 3
 family: obm
 year: '2014'
 level: OBM Nível 1
+description: >-
+  Olimpíada Brasileira de Matemática 2014 — Nível 1 — Fase 3: 5 quesiti (OBM
+  Nível 1). Argomenti principali: Aritmetica / Teoria dei Numeri, Combinatoria,
+  Algebra.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_obm_2014_n1_f3"></div>
 
@@ -43,7 +47,7 @@ level: OBM Nível 1
 >
 > b) Se esiste, quale figura ha esattamente 100 quadrati bianchi in più rispetto ai quadrati grigi?
 
-![[src_obm_2014_n1_f3__Q01.png]]
+![[src_obm_2014_n1_f3__q01.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
@@ -65,7 +69,7 @@ level: OBM Nível 1
 > 
 > b) If it exists, which figure has exactly 100 more white squares than gray squares?
 
-![[src_obm_2014_n1_f3__Q01.png]]
+![[src_obm_2014_n1_f3__q01.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]]
 **Metodo:** [[method_ricorsione|Ricorsione]], [[method_fattorizzazione|Factorisation / algebraic manipulation]]
@@ -112,7 +116,7 @@ level: OBM Nível 1
 >
 > c) Vuole assemblare un quadrato con area $3600\,\text{cm}^2$, utilizzando il minor numero possibile di carte, uguali o diverse. Quante carte sono?
 
-![[src_obm_2014_n1_f3__Q02.png]]
+![[src_obm_2014_n1_f3__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]
@@ -134,7 +138,7 @@ level: OBM Nível 1
 > 
 > c) She wants to assemble a square with area $3600\,\text{cm}^2$, using the smallest possible number of cards, equal or not. How many cards are these?
 
-![[src_obm_2014_n1_f3__Q02.png]]
+![[src_obm_2014_n1_f3__q02.png]]
 
 **Topic:** [[topic_geometria_piana|Geometria piana]], [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_casework|Casework]], [[method_estremalita|Estremalità]]
@@ -175,7 +179,7 @@ level: OBM Nível 1
 >
 > b) Geraldo vuole incollare alcune facce dei dadi tra loro, formando un cubo rigido. Le facce a contatto devono avere lo stesso numero di puntini, e la somma dei puntini su tutte e sei le facce del cubo deve essere $116$. Spiega come Geraldo dovrebbe incollare queste facce.
 
-![[src_obm_2014_n1_f3__Q03.png]]
+![[src_obm_2014_n1_f3__q03.png]]
 
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Geometria solida]]
@@ -195,7 +199,7 @@ level: OBM Nível 1
 > 
 > b) Geraldo wants to glue some faces of the dice together, forming a rigid cube. The faces in contact must have equal numbers of dots, and the sum of dots on all six faces of the cube must be $116$. Explain how Geraldo should glue these faces.
 
-![[src_obm_2014_n1_f3__Q03.png]]
+![[src_obm_2014_n1_f3__q03.png]]
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]], [[topic_combinatoria|Combinatoria]], [[topic_geometria_solida|Solid geometry]]
 **Metodo:** [[method_casework|Casework]], [[method_invarianti|Invarianti]]

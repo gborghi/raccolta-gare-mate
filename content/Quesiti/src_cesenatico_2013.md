@@ -5,6 +5,9 @@ competition: Olimpiade Italiana (Cesenatico) 2013 - soluzioni
 family: archimede
 year: '2013'
 level: nazionale
+description: >-
+  Olimpiade Italiana (Cesenatico) 2013 - soluzioni: 6 quesiti (nazionale).
+  Argomenti principali: Algebra, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_cesenatico_2013"></div>
 

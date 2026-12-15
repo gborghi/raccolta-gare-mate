@@ -5,6 +5,9 @@ competition: IMO 1979 (Twenty-first International Olympiad)
 family: imo
 year: '1979'
 level: IMO
+description: >-
+  IMO 1979 (Twenty-first International Olympiad): 6 quesiti (Italia). Argomenti
+  principali: Combinatoria, Algebra, Aritmetica / Teoria dei Numeri.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_imo_1979_all"></div>
 
