@@ -6,8 +6,8 @@ family: archimede
 year: '2026'
 level: triennio
 description: >-
-  Giochi di Archimede 2026 - Triennio: 17 quesiti (triennio, Italia). Argomenti
-  principali: Aritmetica / Teoria dei Numeri, Geometria piana, Combinatoria.
+  Giochi di Archimede 2026 - Triennio: 16 quesiti (triennio, Italia). Argomenti
+  principali: Geometria piana, Aritmetica / Teoria dei Numeri, Combinatoria.
 ---
 <div class="atom-reader" data-gara="Quesiti/src_archimede_2026_triennio"></div>
 
@@ -642,34 +642,3 @@ description: >-
 
 **Topic:** [[topic_geometria_piana|Plane geometry]]
 **Area:** [[Geometria|Geometry]]
-
-
-
-<span class="atom-split" id="q17" data-atom="q17" data-title="Quesito 17" data-tags="topic_aritmetica,method_congruenze,method_conteggio,skill_manipolazione_algebrica"></span>
-
-<div class="qlang-switch" data-default="it"></div>
-
-
-*Il problema 17 non c'è in questa prova*
-
-> **[Problema non presente]** La prova Archimede 2026 Gara Triennio (27 novembre 2025) è costituita da soli 16 problemi. Il problema 17 non esiste in questo documento.
-
-**Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
-**Metodo:** [[method_congruenze|Aritmetica modulare / congruenze]], [[method_conteggio|Conteggio combinatorio]]
-**Abilita:** [[skill_manipolazione_algebrica|Manipolazione algebrica]]
-**Area:** [[Aritmetica e Teoria dei Numeri]]
-**Fonte:** [apri PDF p.9](https://drive.google.com/file/d/1RGoDAGgGcuG2BBtu5OZKKWqbN3WR1MqQ/view)
-
-
-<div class="qlang-split" data-lang="en"></div>
-
-
-*Problem 17 is not in this paper*
-
-> **[Problem not present]** The Archimede 2026 Senior paper (27 November 2025) consists of only 16 problems. Problem 17 does not exist in this document.
-
-
-**Topic:** [[topic_aritmetica|Arithmetic / Number theory]]
-**Method:** [[method_congruenze|Modular arithmetic / congruences]], [[method_conteggio|Combinatorial counting]]
-**Skill:** [[skill_manipolazione_algebrica|Algebraic manipulation]]
-**Area:** [[Aritmetica e Teoria dei Numeri|Arithmetic and number theory]]

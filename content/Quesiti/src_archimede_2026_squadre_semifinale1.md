@@ -63,11 +63,8 @@ description: >-
 
 *Base B>6 in cui 61 è divisibile per 16*
 
-> La probabilità quindi
-> sarà P(d dispari)·P(a ha la stessa parità di bc) = 1
-> 2 · 1
-> 2 = 1
-> 4 e quindi la risposta è 1+4 = 5.
+> Hermita è impegnata nella traduzione di un manoscritto per il corso di Antiche Rune. In esso i calcoli sono svolti
+> in una base B (B > 6) nella quale il numero 61 è divisibile per 16. Quanto vale B?
 
 **Topic:** [[topic_aritmetica|Aritmetica / Teoria dei Numeri]]
 **Metodo:** [[method_congruenze|Aritmetica modulare / congruenze]]
@@ -82,11 +79,8 @@ description: >-
 
 *Base B>6 in cui 61 è divisibile per 16*
 
-> La probabilità quindi
-> sarà P(d dispari)·P(a ha la stessa parità di bc) = 1
-> 2 · 1
-> 2 = 1
-> 4 e quindi la risposta è 1+4 = 5.
+> Hermita is translating a manuscript for the Ancient Runes course. In it the calculations are carried out
+> in a base B (B > 6) in which the number 61 is divisible by 16. What is B?
 
 
 **Topic:** [[topic_aritmetica|Arithmetic / Number theory]]
