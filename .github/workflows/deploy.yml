@@ -38,7 +38,15 @@ jobs:
         env:
           PREPROCESS_VAULT: ${{ github.workspace }}/olimat/raccoltaGareMate/Knowledge Graph
           NODE_OPTIONS: --max-old-space-size=4096
-        run: node preprocess.mjs
+        # numpy serve a scripts/build-statistiche.py, che preprocess.mjs lancia in coda e che scrive
+        # quartz/static/statistiche.json (pagina /statistiche). Senza numpy il file restava quello
+        # committato: 19.007 quesiti e 1.653 gare invece di 19.833 e 1.747 (QA 15/12/2026).
+        # Se il calcolo fallisce, preprocess esce con errore (CI=true) e la build si ferma.
+        run: |
+          python3 -m venv "$RUNNER_TEMP/py"
+          "$RUNNER_TEMP/py/bin/pip" install --disable-pip-version-check numpy
+          export PATH="$RUNNER_TEMP/py/bin:$PATH"
+          node preprocess.mjs
       - name: Restore Quartz plugins (from quartz.lock.json)
         run: npx quartz plugin restore
       - name: Patch search fork (boolean queries)

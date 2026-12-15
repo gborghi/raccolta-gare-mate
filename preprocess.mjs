@@ -495,6 +495,16 @@ async function main() {
     if (!skipQuesitoPage) {
       const dest = path.join(CONTENT, loRel(rel))
       await fs.mkdir(path.dirname(dest), { recursive: true })
+      // meta description dal template sui metadati (mai testo scritto a mano), solo se manca
+      if (built && !data.description) {
+        const m = built.hero.match(
+          /area-hero-eyebrow">([^<]*)<.*?area-hero-title">([^<]*)<(?:.*?area-hero-lead">(.*?)<\/p>)?/s,
+        )
+        if (m) {
+          const lead = (m[3] || "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim()
+          data.description = `${m[1]}: ${m[2]}.${lead ? " " + lead : ""} Raccolta Gare di Matematica.`
+        }
+      }
       await fs.writeFile(dest, matter.stringify(newContent, data))
       written++
     }
@@ -526,12 +536,21 @@ async function main() {
   // keep their qlang-switch/qlang-split blocks inside the atom blob (qlang.inline.ts owns
   // them; atomRouter carries the blob opaquely and re-pokes qlang after each swap).
   let gareEmitted = 0
+  // etichette degli argomenti (id -> titolo) per le meta description delle gare
+  const topicLabel = new Map()
+  for (const rel of files) {
+    if (rel.split(path.sep)[0] !== "Topics") continue
+    const { data: td } = parseFrontmatter(await fs.readFile(path.join(VAULT, rel), "utf8"))
+    topicLabel.set(String(td.concept_id || path.basename(rel, ".md")), String(td.title || ""))
+  }
+  const usedDesc = new Set()
   for (const [stemSlug, atoms] of gareAtoms) {
     const parentRel = gareParents.get(stemSlug)
     const pdata = parentRel
       ? parseFrontmatter(await fs.readFile(path.join(VAULT, parentRel), "utf8")).data
       : {}
     const blocks = []
+    const topicCount = new Map()
     for (const a of atoms) {
       const { data: adata, content: acontent } = parseFrontmatter(
         await fs.readFile(path.join(VAULT, a.rel), "utf8"),
@@ -545,6 +564,7 @@ async function main() {
         null,
       ).body
       const atomTitle = adata.quesito ? `Quesito ${adata.quesito}` : a.atomId.toUpperCase()
+      for (const t of adata.topics || []) topicCount.set(t, (topicCount.get(t) || 0) + 1)
       const atags = [].concat(adata.topics || [], adata.methods || [], adata.skills || [])
       blocks.push(
         `\n\n<span class="atom-split" id="${a.atomId}" data-atom="${a.atomId}" ` +
@@ -560,6 +580,24 @@ async function main() {
       year: pdata.year ?? "",
       level: pdata.level ?? "",
     }
+    {
+      // meta description: gara, anno, livello, paese, numero di quesiti, argomenti più frequenti
+      const topTopics = [...topicCount.entries()]
+        .sort((a, b) => b[1] - a[1] || String(a[0]).localeCompare(String(b[0])))
+        .map(([t]) => topicLabel.get(t) || "")
+        .filter(Boolean)
+        .slice(0, 3)
+      const comp = String(pdata.competition || data.title)
+      const bits = [pdata.year, pdata.level, pdata.country].map((x) => String(x ?? "").trim()).filter(Boolean)
+      const extra = bits.filter((b) => !comp.includes(b))
+      let desc =
+        `${comp}: ${atoms.length} ${atoms.length === 1 ? "quesito" : "quesiti"}` +
+        (extra.length ? ` (${extra.join(", ")})` : "") +
+        (topTopics.length ? `. Argomenti principali: ${topTopics.join(", ")}.` : ".")
+      if (usedDesc.has(desc)) desc = desc.replace(/\.$/, "") + ` — pagina ${stemSlug.replace(/^Quesiti\//, "")}.`
+      usedDesc.add(desc)
+      data.description = desc
+    }
     const dest = path.join(CONTENT, parentRel ? loRel(parentRel) : `${stemSlug}.md`)
     await fs.mkdir(path.dirname(dest), { recursive: true })
     await fs.writeFile(
@@ -572,6 +610,70 @@ async function main() {
     gareEmitted++
   }
   console.log(`SPA: emitted ${gareEmitted} gara reader pages`)
+
+  // --- Pagine indice (cartelle e etichette) con meta description da template sui dati ---
+  // Quartz le genera da solo e senza descrizione; un index.md con frontmatter gliela dà.
+  {
+    const nFiles = (dir) => files.filter((r) => r.split(path.sep)[0] === dir).length
+    const nQ = quesiti.length
+    const nG = gareAtoms.size
+    const it = (n) => itNum(String(n))
+    const clusterNames = files
+      .filter((r) => r.split(path.sep)[0] === "Clusters")
+      .map((r) => path.basename(r, ".md"))
+    const idx = {
+      "Clusters/index.md": [
+        "Clusters",
+        `Le ${nFiles("Clusters")} macro-aree della raccolta di gare di matematica (${clusterNames.join("; ")}): ogni area riunisce argomenti e quesiti, ${it(nQ)} quesiti in ${it(nG)} gare.`,
+      ],
+      "Topics/index.md": [
+        "Topics",
+        `I ${nFiles("Topics")} argomenti di matematica con cui sono classificati i ${it(nQ)} quesiti di ${it(nG)} gare: algebra, aritmetica, combinatoria, geometria e altri.`,
+      ],
+      "Methods/index.md": [
+        "Methods",
+        `I ${nFiles("Methods")} metodi risolutivi (casework, induzione, invarianti, doppio conteggio e altri) con i quesiti che li usano, su ${it(nQ)} quesiti di ${it(nG)} gare.`,
+      ],
+      "Skills/index.md": [
+        "Skills",
+        `Le ${nFiles("Skills")} abilità richieste dai quesiti (manipolazione algebrica, ragionamento geometrico, modellizzazione e altre), su ${it(nQ)} quesiti di ${it(nG)} gare.`,
+      ],
+      "tags/index.md": [
+        "Indice etichette",
+        `Indice delle etichette della raccolta di gare di matematica: macro-aree, argomenti, metodi e abilità con cui sono classificati i ${it(nQ)} quesiti.`,
+      ],
+      "tags/graph.md": [
+        "graph",
+        `Etichette di classificazione della raccolta di gare di matematica: macro-aree, argomenti, metodi e abilità (${it(nQ)} quesiti di ${it(nG)} gare).`,
+      ],
+      "tags/graph/cluster.md": [
+        "graph/cluster",
+        `Le ${nFiles("Clusters")} macro-aree della raccolta di gare di matematica, con gli argomenti che ciascuna comprende.`,
+      ],
+      "tags/graph/topic.md": [
+        "graph/topic",
+        `I ${nFiles("Topics")} argomenti di matematica della raccolta, con il numero di quesiti classificati sotto ciascuno.`,
+      ],
+      "tags/graph/method.md": [
+        "graph/method",
+        `I ${nFiles("Methods")} metodi risolutivi della raccolta, con i quesiti che si risolvono con ciascuno.`,
+      ],
+      "tags/graph/skill.md": [
+        "graph/skill",
+        `Le ${nFiles("Skills")} abilità richieste dai quesiti della raccolta, con i quesiti che le mettono alla prova.`,
+      ],
+    }
+    for (const [rel, [title, description]] of Object.entries(idx)) {
+      const dest = path.join(CONTENT, rel)
+      try {
+        await fs.access(dest) // non sovrascrive una pagina che esiste già
+        continue
+      } catch {}
+      await fs.mkdir(path.dirname(dest), { recursive: true })
+      await fs.writeFile(dest, matter.stringify(description + "\n", { title, description }))
+    }
+    console.log(`index pages with description: ${Object.keys(idx).length}`)
+  }
 
   await fs.mkdir(path.dirname(STATIC_JSON), { recursive: true })
   await fs.writeFile(STATIC_JSON, JSON.stringify(quesiti))
@@ -774,7 +876,16 @@ Conteggi sugli aggregatori già nel sito. Il filtro di paese, gara e anni sta ne
         path.join(OUT, "quartz", "static", "statistiche.json"),
       ],
       (e, out, err) => {
-        if (e) console.warn("WARN: statistiche.json non rigenerato:", (err || e.message || "").trim())
+        if (e) {
+          const msg = (err || e.message || "").trim()
+          // In CI un fallimento deve fermare la build: statistiche.json non resta quello vecchio
+          // (7 e 15/12/2026: numpy mancante, pagina ferma a 19.007 quesiti).
+          if (process.env.CI) {
+            console.error("ERRORE: statistiche.json non rigenerato:", msg)
+            process.exit(1)
+          }
+          console.warn("WARN: statistiche.json non rigenerato:", msg)
+        }
         else if (out && out.trim()) console.log(out.trim())
         res()
       },
