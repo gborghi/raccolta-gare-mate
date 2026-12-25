@@ -87,6 +87,21 @@ async function stubFolderPage(rel, redirectTo, label) {
   console.log(`${rel}: ${(sz / 1e6).toFixed(1)}MB -> stub redirect (${redirectTo})`)
 }
 
+async function writeAlias(rel, redirectTo, label) {
+  const p = `${PUB}/${rel}`
+  await fs.mkdir(p.slice(0, p.lastIndexOf("/")), { recursive: true })
+  const html = `<!DOCTYPE html><html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="refresh" content="0; url=${redirectTo}">
+<link rel="canonical" href="${redirectTo}">
+<title>${label}</title></head>
+<body style="font-family:system-ui,sans-serif;padding:2rem">
+<p>Elenco completo troppo grande per il browser mobile. Reindirizzamento a <a href="${redirectTo}">${label}</a>…</p>
+</body></html>`
+  await fs.writeFile(p, html)
+  console.log(`${rel}: alias -> ${redirectTo}`)
+}
+
 async function writeMobileIndex() {
   const p = `${PUB}/static/contentIndex.json`
   let idx
@@ -138,6 +153,8 @@ runNode("scripts/build-search-shards.mjs")
 runNode("scripts/kw-translations.mjs")              // quesiti_kw.json: anche le parole delle traduzioni IT/EN
 // from /Quesiti/index.html, "../cerca/" is the faceted search page
 await stubFolderPage("Quesiti/index.html", "../cerca/", "Cerca quesiti")
+// GitHub Pages e Cloudflare distinguono le maiuscole: /quesiti/ non è /Quesiti/.
+await writeAlias("quesiti/index.html", "../cerca/", "Cerca quesiti")
 // --- single published output (GitHub Pages = reference, Cloudflare = byte-exact mirror) ---
 // Everything that used to run only in the Cloudflare job now runs here, so both hosts
 // serve the same files. These steps are idempotent (the CF job may run them again
